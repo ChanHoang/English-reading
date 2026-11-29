@@ -1055,6 +1055,18 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Shinkansen_500_series_W2_formation.jpg",
 "q": "500 series Shinkansen"
 },
+"a2-p3-06": {
+"f": "a2-p3-06.webp",
+"v": "abbd9341",
+"w": 960,
+"h": 540,
+"t": "Malaysia Federal Highway Traffic Jam.jpg",
+"by": "Countryball mys123",
+"lic": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Malaysia_Federal_Highway_Traffic_Jam.jpg",
+"q": "traffic jam highway"
+},
 "b1-p1-01": {
 "f": "b1-p1-01.webp",
 "v": "f4b3f7bc",

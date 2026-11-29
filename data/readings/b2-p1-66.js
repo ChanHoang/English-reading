@@ -11,6 +11,7 @@ wrong~n|n|/rɔːŋ/|an unfair or bad action; behavior that is not morally right|
 EI.reading({
   id: 'b2-p1-66', level: 'B2', pass: 1, n: 66,
   title: 'She Does Not Exist',
+  image: { q: 'Caroline Norton', auto: true },
   topic: 'history', era: '1836 · 1839 · 1857', year: 1839, region: 'England',
   predict: { q: 'Ở Anh đầu thế kỷ 19, khi một cặp vợ chồng chia tay, theo luật thì con cái thuộc về ai?', o: ['Người cha', 'Người mẹ', 'Tòa án quyết định theo lợi ích của trẻ'] },
   targets: ['ashamed', 'bar~v', 'divorce', 'equal~n', 'hurt~n', 'jury', 'wrong~n'],

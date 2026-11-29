@@ -28,6 +28,7 @@ transmit|v|/trænsˈmɪt/|to send a signal or a message by radio or another syst
 EI.reading({
   id: 'b2-p1-32', level: 'B2', pass: 1, n: 32,
   title: 'Enough Boats for Everyone',
+  image: { q: 'RMS Titanic lifeboats', auto: true },
   topic: 'engineering', era: '1901–1945', year: 1912, region: 'North Atlantic Ocean',
   predict: { q: 'Tàu Titanic năm 1912 chỉ có xuồng cứu sinh đủ cho khoảng một nửa số người trên tàu. Theo bạn, vì sao như vậy?', o: ['Luật thời đó tính số xuồng theo kích thước tàu, không theo số người, và Titanic thậm chí còn có nhiều hơn mức bắt buộc', 'Họ quên mang xuồng lên tàu', 'Xuồng bị bão cuốn mất trước khi tàu chìm'] },
   targets: ['additional', 'adequate', 'adequately', 'committee', 'compulsory', 'convention', 'fraction', 'framework', 'govern', 'guideline', 'implication', 'majority', 'maximum', 'moreover', 'obey', 'obligation', 'ongoing', 'proportion', 'receiver', 'reinforce', 'requirement', 'subsequent', 'ton', 'transmit'],

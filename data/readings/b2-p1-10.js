@@ -28,6 +28,7 @@ trait|n|/treɪt/|a particular quality in somebody’s character|Patience is a us
 EI.reading({
   id: 'b2-p1-10', level: 'B2', pass: 1, n: 10,
   title: 'No Longer Gage?',
+  image: { q: 'Phineas Gage', auto: true },
   topic: 'body', era: '1848–1860', year: 1848, region: 'USA / Chile',
   predict: { q: 'Năm 1848, một thanh sắt dài hơn 1 mét xuyên qua đầu một công nhân đường sắt ở Mỹ. Theo bạn, chuyện gì xảy ra với ông ấy?', o: ['Ông sống sót, vẫn nói chuyện được ngay sau đó', 'Ông chết ngay lập tức', 'Ông hôn mê suốt đời'] },
   targets: ['adapt', 'alter', 'apparently', 'assumption', 'blind', 'capable', 'capacity', 'cope', 'crew', 'emotional', 'emphasize', 'extent', 'fame', 'fortunate', 'impatient', 'interpretation', 'psychology', 'recovery', 'routine', 'severe', 'skull', 'survival', 'textbook', 'trait'],

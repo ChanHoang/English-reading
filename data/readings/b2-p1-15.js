@@ -28,6 +28,7 @@ wound|v, n|/wuːnd/|(v) to hurt somebody, especially with a weapon or in an acci
 EI.reading({
   id: 'b2-p1-15', level: 'B2', pass: 1, n: 15,
   title: 'Nine Minutes Past Nine',
+  image: { q: 'Halifax Explosion 1917', auto: true },
   topic: 'history', era: '1917–today', year: 1917, region: 'Canada (Halifax)',
   predict: { q: 'Mỗi năm, tỉnh Nova Scotia (Canada) tặng thành phố Boston (Mỹ) một cây thông Noel khổng lồ. Theo bạn, vì sao?', o: ['Để cảm ơn Boston đã cứu trợ sau một vụ nổ khủng khiếp năm 1917', 'Vì Boston mua cây thông từ Nova Scotia', 'Vì hai thành phố có cùng một thị trưởng'] },
   targets: ['aid', 'annual', 'bound', 'command', 'destruction', 'distribute', 'district', 'donation', 'entire', 'flame', 'homeless', 'massive', 'overnight', 'relief', 'rescue', 'resident', 'ruin', 'shelter', 'shock', 'shore', 'temporarily', 'tsunami', 'volume', 'wound'],

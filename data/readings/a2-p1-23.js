@@ -15,6 +15,7 @@ fit|adj|/fɪt/|healthy and strong, especially because of exercise|I walk to work
 EI.reading({
   id: 'a2-p1-23', level: 'A2', pass: 1, n: 23,
   title: 'Two Peach Baskets and Thirteen Rules',
+  image: { q: 'James Naismith basketball peach basket', auto: true },
   topic: 'life', era: '1891', year: 1891, region: 'USA',
   predict: { q: 'Trận bóng rổ đầu tiên năm 1891 kết thúc với tỉ số bao nhiêu?', o: ['1–0', '50–48', '10–10'] },
   targets: ['basketball', 'soccer', 'coach', 'score', 'instructor', 'education', 'competition', 'board', 'jump', 'fit'],

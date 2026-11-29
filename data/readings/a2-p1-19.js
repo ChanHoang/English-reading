@@ -18,6 +18,7 @@ incredible|adj|/ɪnˈkredəbl/|very difficult to believe; also, very great or ve
 EI.reading({
   id: 'a2-p1-19', level: 'A2', pass: 1, n: 19,
   title: 'The Slowest Drop in the World',
+  image: { q: 'pitch drop experiment Queensland', auto: true },
   topic: 'science', era: '1927 · nay', year: 1927, region: 'Australia',
   predict: { q: 'Một thí nghiệm ở Úc bắt đầu năm 1927. Đến nay, nó đã cho ra bao nhiêu giọt?', o: ['Khoảng 9 giọt', 'Khoảng 900 giọt', 'Hàng triệu giọt'] },
   targets: ['film', 'recording', 'speed', 'physics', 'anybody', 'itself', 'regular', 'rock', 'bit', 'predict', 'extremely', 'incredible', 'case'],

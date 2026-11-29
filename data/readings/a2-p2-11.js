@@ -1,6 +1,7 @@
 EI.reading({
   id: 'a2-p2-11', level: 'A2', pass: 2, n: 11,
   title: 'The King Who Had to Say Yes',
+  image: { q: 'Magna Carta', auto: true },
   topic: 'history', era: '1215–1225', year: 1215, region: 'England',
   predict: { q: 'Năm 1215, các nam tước Anh buộc vua John chấp nhận một văn bản. Văn bản đó nói gì là chính?', o: ['Nhà vua cũng phải tuân theo luật', 'Nhà vua được thu thuế tùy ý', 'Nước Anh sẽ có tổng thống'] },
   targets: ['castle', 'god', 'peace', 'fight', 'gun', 'promise', 'united', 'role', 'argue', 'argument', 'lawyer', 'belong', 'avoid', 'present', 'later', 'yet', 'while', 'whose', 'wish', 'act', 'please', 'refuse', 'number'],

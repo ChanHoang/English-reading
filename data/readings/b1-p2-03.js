@@ -1,6 +1,7 @@
 EI.reading({
   id: 'b1-p2-03', level: 'B1', pass: 2, n: 3,
   title: 'Around the World With One Small Bag',
+  image: { q: 'Nellie Bly 1890', auto: true },
   topic: 'travel', era: '1887–1890', year: 1889, region: 'United States & the world',
   predict: { q: 'Năm 1889, nhà báo Nellie Bly đi vòng quanh thế giới để thắng thời gian của một nhân vật trong tiểu thuyết (80 ngày). Theo bạn, cô mất bao nhiêu ngày?', o: ['72 ngày', '79 ngày', '95 ngày'] },
   targets: ['editor', 'departure', 'arrival', 'competitor', 'challenge', 'imaginary', 'excitement', 'ahead', 'tight', 'rough', 'private', 'mental', 'pretend', 'doubt', 'port', 'reality', 'destination'],

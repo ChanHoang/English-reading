@@ -1,6 +1,7 @@
 EI.reading({
   id: 'b1-p2-11', level: 'B1', pass: 2, n: 11,
   title: 'The Wolves Come Home',
+  image: { q: 'gray wolf Yellowstone', auto: true },
   topic: 'nature', era: '1926–2023', year: 1995, region: 'United States & Canada',
   predict: { q: 'Năm 1995, người ta đưa chó sói từ Canada về công viên Yellowstone (Mỹ), 70 năm sau khi sói biến mất ở đó. Theo bạn, điều gì đã thay đổi sau đó?', o: ['Số nai sừng tấm giảm, và một số loài cây mọc lại', 'Sói giết hết bò của nông dân quanh vùng', 'Không có gì thay đổi'] },
   targets: ['hunt', 'poison', 'impact', 'influence', 'complex', 'release', 'native', 'court', 'legal', 'expected', 'currently', 'previously', 'reaction', 'supporter'],

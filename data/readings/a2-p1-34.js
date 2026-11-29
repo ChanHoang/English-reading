@@ -20,6 +20,7 @@ queen|n|/kwiːn/|the woman who rules a country, or the wife of a king|The {queen
 EI.reading({
   id: 'a2-p1-34', level: 'A2', pass: 1, n: 34,
   title: 'The King Who Built a Fairy-Tale Castle',
+  image: { q: 'Neuschwanstein Castle', auto: true },
   topic: 'travel', era: '1869–1892', year: 1869, region: 'Germany',
   predict: { q: 'Vua Ludwig II xây lâu đài Neuschwanstein. Ông ở trong đó được bao lâu trước khi qua đời?', o: ['Rất ngắn, chỉ một thời gian ngắn', 'Hơn 30 năm', 'Ông chưa bao giờ đến đó'] },
   targets: ['castle', 'tower', 'tour', 'tourism', 'architect', 'architecture', 'bridge', 'crazy', 'electric', 'wish', 'comfortable', 'book', 'high', 'peace', 'queen'],

@@ -19,6 +19,7 @@ worry~n|n|/ˈwɜːri/|a feeling of being nervous about a problem, or a problem t
 EI.reading({
   id: 'b1-p1-34', level: 'B1', pass: 1, n: 34,
   title: 'The Best Thing Since Sliced Bread',
+  image: { q: 'Rohwedder bread slicer', auto: true },
   topic: 'food', era: '1912–1943', year: 1928, region: 'United States',
   predict: { q: 'Năm 1943, chính phủ Mỹ từng cấm bán một thứ rất quen thuộc trong bữa sáng. Đó là gì?', o: ['Bánh mì cắt lát sẵn', 'Cà phê', 'Trứng gà'] },
   targets: ['agent', 'bake', 'consume', 'daily~adv', 'now~conj', 'plenty', 'request~v', 'rise~n', 'separate~v', 'since~adv', 'slice', 'store~v', 'while~n', 'whole~n', 'worry~n'],

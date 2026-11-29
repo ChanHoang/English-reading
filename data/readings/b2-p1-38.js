@@ -28,6 +28,7 @@ zone|n|/zoʊn/|an area that has a particular use or quality|This is a no-parking
 EI.reading({
   id: 'b2-p1-38', level: 'B2', pass: 1, n: 38,
   title: 'Never Again',
+  image: { q: 'Oosterscheldekering Delta Works', auto: true },
   topic: 'engineering', era: '1946–1960', year: 1953, region: 'Netherlands (Zeeland)',
   predict: { q: 'Sau trận lụt năm 1953 làm chết 1.836 người, Hà Lan xây một hệ thống đê đập khổng lồ. Theo bạn, phải mất bao lâu thì hệ thống này mới hoàn thành?', o: ['Hơn 40 năm', 'Khoảng 5 năm', 'Một năm'] },
   targets: ['accomplish', 'anticipate', 'comprehensive', 'comprise', 'core', 'decrease', 'dependent', 'expectation', 'facility', 'flexible', 'furthermore', 'indication', 'industrial', 'inform', 'installation', 'limitation', 'long-term', 'predictable', 'preparation', 'prospect', 'realistic', 'regional', 'warming', 'zone'],

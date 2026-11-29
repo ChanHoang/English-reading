@@ -1,6 +1,7 @@
 EI.reading({
   id: 'a2-p2-03', level: 'A2', pass: 2, n: 3,
   title: 'The Train That Was Like Flying',
+  image: { q: 'Shinkansen 0 series', auto: true },
   topic: 'travel', era: '1964', year: 1964, region: 'Japan',
   predict: { q: 'Năm 1964, tàu cao tốc đầu tiên của Nhật chạy từ Tokyo đến Osaka. Trước đó, chuyến tàu nhanh nhất mất bao lâu?', o: ['Khoảng 6 tiếng rưỡi', 'Khoảng 2 tiếng', 'Khoảng 1 ngày'] },
   targets: ['railway', 'platform', 'route', 'transport', 'service', 'opportunity', 'tour', 'tourism', 'traveler', 'direction', 'middle', 'couple', 'wide', 'straight', 'bridge', 'technology', 'develop', 'industry', 'zero', 'book', 'available', 'driving', 'drive'],

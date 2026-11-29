@@ -28,6 +28,7 @@ willing|adj|/ˈwɪlɪŋ/|happy to do something if it is needed|He is {willing} t
 EI.reading({
   id: 'b2-p1-30', level: 'B2', pass: 1, n: 30,
   title: 'The Game That Forgot Its Inventor',
+  image: { q: 'The Landlord\'s Game Lizzie Magie', auto: true },
   topic: 'work', era: '1901–1945', year: 1904, region: 'United States',
   predict: { q: 'Trò chơi cờ tỷ phú Monopoly bắt nguồn từ một trò chơi do một phụ nữ phát minh năm 1904. Theo bạn, trò chơi gốc được làm ra với mục đích gì?', o: ['Để chỉ ra rằng việc vài người sở hữu hết đất đai là bất công', 'Để dạy trẻ em cách làm giàu', 'Để quảng cáo cho một ngân hàng'] },
   targets: ['acquire', 'approve', 'characteristic', 'classic', 'combination', 'creativity', 'debt', 'distinguish', 'dominate', 'entrepreneur', 'gain', 'income', 'inevitably', 'justice', 'largely', 'moral', 'notion', 'owe', 'philosophy', 'register', 'submit', 'subsequently', 'unfortunate', 'willing'],

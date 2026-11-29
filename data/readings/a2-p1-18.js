@@ -24,6 +24,7 @@ brilliant|adj|/ˈbrɪliənt/|extremely clever or extremely good|That is a {brill
 EI.reading({
   id: 'a2-p1-18', level: 'A2', pass: 1, n: 18,
   title: 'The Viking Village and the Storm on the Sun',
+  image: { q: 'L\'Anse aux Meadows', auto: true },
   topic: 'history', era: '1021', year: 1021, region: 'Canada',
   predict: { q: 'Làm sao các nhà khoa học biết người Viking đã chặt cây ở châu Mỹ đúng vào năm 1021?', o: ['Nhờ một tờ giấy cổ có ghi năm', 'Nhờ dấu vết của một cơn bão Mặt Trời trong vòng năm của gỗ', 'Nhờ một đồng tiền Viking'] },
   targets: ['storm', 'ring', 'data', 'mark', 'possibility', 'grass', 'couple', 'inside', 'adventure', 'least', 'typical', 'item', 'certainly', 'consider', 'surprising', 'link', 'mention', 'sort', 'brilliant'],

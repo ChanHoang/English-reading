@@ -28,6 +28,7 @@ weakness|n|/ˈwiːknəs/|a part of a system or a person that is not good or stro
 EI.reading({
   id: 'b2-p1-14', level: 'B2', pass: 1, n: 14,
   title: 'The Day a Jet Became a Glider',
+  image: { q: 'Gimli Glider Boeing 767 C-GAUN', auto: true },
   topic: 'travel', era: '1983–2008', year: 1983, region: 'Canada',
   predict: { q: 'Năm 1983, một máy bay Boeing 767 gần như mới của Air Canada hết sạch nhiên liệu ở độ cao 41.000 feet. Theo bạn, nguyên nhân chính là gì?', o: ['Nhầm lẫn đơn vị: tính nhiên liệu bằng pound thay vì kilogram', 'Bình nhiên liệu bị thủng', 'Phi công quên đổ nhiên liệu'] },
   targets: ['aircraft', 'accurately', 'automatically', 'blame', 'crash', 'equivalent', 'handle', 'inquiry', 'instantly', 'landing', 'multiply', 'outcome', 'overcome', 'proceed', 'rely', 'remarkably', 'risky', 'scenario', 'shortly', 'slide', 'sufficient', 'suspend', 'vertical', 'weakness'],

@@ -18,6 +18,7 @@ transport~v|v|/trænˈspɔːrt/|to take people or goods from one place to anothe
 EI.reading({
   id: 'b1-p1-37', level: 'B1', pass: 1, n: 37,
   title: 'One Shilling to Loughborough',
+  image: { q: 'Thomas Cook', auto: true },
   topic: 'travel', era: '1841–1892', year: 1841, region: 'England',
   predict: { q: 'Năm 1841, Thomas Cook tổ chức chuyến du lịch bằng tàu hỏa trọn gói đầu tiên. Mục đích của chuyến đi là gì?', o: ['Đưa người đến một buổi họp chống uống rượu', 'Đưa người đi biển nghỉ mát', 'Đưa công nhân đến nhà máy mới'] },
   targets: ['alternative~adj', 'benefit~v', 'border', 'deal~n', 'drunk', 'experience~v', 'favor', 'like~n', 'neighborhood', 'relaxed', 'that~adv', 'this~adv', 'tour~v', 'transport~v'],

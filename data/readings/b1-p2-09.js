@@ -1,6 +1,7 @@
 EI.reading({
   id: 'b1-p2-09', level: 'B1', pass: 2, n: 9,
   title: 'Fish That Froze in the Air',
+  image: { q: 'Clarence Birdseye', auto: true },
   topic: 'food', era: '1912–1930', year: 1930, region: 'Canada & United States',
   predict: { q: 'Clarence Birdseye học được cách làm thực phẩm đông lạnh ngon ở vùng Labrador (Canada). Theo bạn, bí quyết là gì?', o: ['Làm lạnh thật nhanh ở nhiệt độ rất thấp', 'Ướp thật nhiều muối trước khi làm lạnh', 'Làm lạnh thật chậm trong nhiều ngày'] },
   targets: ['freeze', 'frozen', 'consumer', 'package', 'marketing', 'brand', 'supply', 'convenient', 'container', 'store~v', 'invest', 'technique', 'remote', 'fur', 'surface', 'promote', 'ad', 'worth'],

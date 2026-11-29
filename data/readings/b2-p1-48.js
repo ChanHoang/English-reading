@@ -21,6 +21,7 @@ virtual|adj|/ˈvɜːrtʃuəl/|almost complete or almost the same as something; a
 EI.reading({
   id: 'b2-p1-48', level: 'B2', pass: 1, n: 48,
   title: 'A Hundred Trillion Dollars for a Few Eggs',
+  image: { q: 'Zimbabwe hundred trillion dollar note', auto: true },
   topic: 'work', era: '2001–present', year: 2008, region: 'Zimbabwe',
   predict: { q: 'Tháng 1/2009, Zimbabwe phát hành tờ tiền mệnh giá 100 nghìn tỷ đô la Zimbabwe. Theo bạn, lúc đó nó đổi được khoảng bao nhiêu đô la Mỹ?', o: ['Khoảng 30 đô la Mỹ', 'Khoảng 1 triệu đô la Mỹ', 'Khoảng 100 nghìn đô la Mỹ'] },
   targets: ['accountant', 'analyst', 'basket', 'bond', 'comic', 'comparative', 'domestic', 'economics', 'governor', 'grocery', 'inflation', 'monthly', 'mortgage', 'pension', 'recession', 'trillion', 'virtual'],

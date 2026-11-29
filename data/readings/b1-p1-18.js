@@ -24,6 +24,7 @@ trick|n|/trɪk/|something that you do to make somebody believe something that is
 EI.reading({
   id: 'b1-p1-18', level: 'B1', pass: 1, n: 18,
   title: 'Fairies at the Bottom of the Garden',
+  image: { q: 'Cottingley Fairies', auto: true },
   topic: 'culture', era: '1917–1983', year: 1917, region: 'United Kingdom',
   predict: { q: 'Năm 1917, hai cô bé ở Anh chụp ảnh mình chơi với những nàng tiên nhỏ. Tác giả của Sherlock Holmes tin những bức ảnh là thật. Theo bạn, sự thật được nói ra khi nào?', o: ['Hơn 60 năm sau', 'Ngay hôm sau', 'Không bao giờ'] },
   targets: ['childhood', 'embarrassed', 'embarrassing', 'frighten', 'hand', 'honest', 'indicate', 'keen', 'leaf', 'lie', 'naturally', 'note', 'odd', 'personally', 'pin', 'point', 'reflect', 'surely', 'theme', 'trick'],

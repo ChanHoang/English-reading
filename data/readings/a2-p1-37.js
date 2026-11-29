@@ -19,6 +19,7 @@ context|n|/ˈkɑːntekst/|the situation in which something happens, or the words
 EI.reading({
   id: 'a2-p1-37', level: 'A2', pass: 1, n: 37,
   title: 'Did Einstein Fail Math?',
+  image: { q: 'Albert Einstein 1905', auto: true },
   topic: 'science', era: '1895–1935', year: 1895, region: 'Germany & Switzerland',
   predict: { q: 'Nhiều người nói Albert Einstein từng thi trượt môn toán. Đúng không?', o: ['Không đúng', 'Đúng, ông trượt nhiều lần', 'Đúng, nhưng chỉ một lần'] },
   targets: ['column', 'essay', 'future', 'attend', 'lecture', 'lazy', 'thinking', 'understanding', 'creative', 'teaching', 'discussion', 'instruction', 'context', 'worst'],

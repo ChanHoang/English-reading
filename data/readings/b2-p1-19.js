@@ -28,6 +28,7 @@ weird|adj|/wɪrd/|very strange or unusual|It felt {weird} to eat lunch at ten o�
 EI.reading({
   id: 'b2-p1-19', level: 'B2', pass: 1, n: 19,
   title: 'The Man Who Wanted More Evening',
+  image: { q: 'William Willett', auto: true },
   topic: 'life', era: '1784–1925', year: 1916, region: 'UK, Germany, Canada',
   predict: { q: 'Nhiều nước chỉnh đồng hồ nhanh thêm một giờ vào mùa hè (giờ mùa hè). Theo bạn, ý tưởng này được đưa vào luật lần đầu tiên vì lý do gì?', o: ['Để tiết kiệm nhiên liệu trong Chiến tranh thế giới thứ nhất', 'Để học sinh đi học sớm hơn', 'Để các đài phát thanh dễ phát chương trình'] },
   targets: ['awkward', 'beneficial', 'candle', 'confusing', 'confusion', 'conservation', 'controversy', 'convenience', 'defeat', 'embrace', 'fond', 'fortune', 'humorous', 'implement', 'lighting', 'opponent', 'parliament', 'permanently', 'ridiculous', 'rival', 'spare', 'suburb', 'voluntary', 'weird'],

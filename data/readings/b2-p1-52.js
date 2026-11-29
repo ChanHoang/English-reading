@@ -14,6 +14,7 @@ thumb|n|/θʌm/|the short thick finger at the side of your hand|He hurt his {thu
 EI.reading({
   id: 'b2-p1-52', level: 'B2', pass: 1, n: 52,
   title: 'The Mouse That Learned to Whistle',
+  image: { q: 'Steamboat Willie', auto: true },
   topic: 'culture', era: '1928 · 2024', year: 1928, region: 'United States (New York)',
   predict: { q: 'Năm 1928, Walt Disney đã làm hai phim câm về chuột Mickey nhưng không ai chịu phát hành. Theo bạn, ông đã làm gì để phim thứ ba thành công?', o: ['Thêm âm thanh khớp với hình ảnh', 'Đổi Mickey thành một con thỏ', 'Làm phim dài hai tiếng'] },
   targets: ['animation', 'charming', 'curved', 'cute', 'disc', 'gang', 'globalization', 'logo', 'resort', 'thumb'],

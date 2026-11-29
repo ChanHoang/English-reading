@@ -1,6 +1,7 @@
 EI.reading({
   id: 'a2-p2-20', level: 'A2', pass: 2, n: 20,
   title: 'Listening Without Shoes',
+  image: { q: 'Evelyn Glennie', auto: true },
   topic: 'culture', era: 'nay', year: 1985, region: 'Scotland',
   predict: { q: 'Evelyn Glennie là nghệ sĩ bộ gõ nổi tiếng thế giới, nhưng bà bị điếc nặng từ năm 12 tuổi. Bà “nghe” âm nhạc bằng cách nào?', o: ['Cảm nhận rung động bằng cơ thể', 'Chỉ nhìn bản nhạc', 'Đeo một chiếc máy trợ thính đặc biệt'] },
   targets: ['instrument', 'musical', 'classical', 'listener', 'perform', 'audience', 'singing', 'pop', 'jazz', 'touch', 'sense', 'shake', 'neck', 'brilliant', 'express', 'expression', 'teenage', 'all right', 'better', 'anyway', 'depend', 'either', 'between'],

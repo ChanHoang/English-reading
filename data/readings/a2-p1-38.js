@@ -17,6 +17,7 @@ any more|adv|/ˌeni ˈmɔːr/|no longer; not now, as in the past (American Engli
 EI.reading({
   id: 'a2-p1-38', level: 'A2', pass: 1, n: 38,
   title: 'The First Train Under a City',
+  image: { q: 'Metropolitan Railway 1863 Baker Street', auto: true },
   topic: 'engineering', era: '1863 · nay', year: 1863, region: 'England',
   predict: { q: 'Tàu điện ngầm đầu tiên trên thế giới chạy bằng gì?', o: ['Hơi nước', 'Điện', 'Ngựa kéo'] },
   targets: ['platform', 'passenger', 'transport', 'electricity', 'circle', 'direction', 'driving', 'helpful', 'smoking', 'cigarette', 'burn', 'any more'],

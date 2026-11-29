@@ -1,6 +1,7 @@
 EI.reading({
   id: 'a2-p2-05', level: 'A2', pass: 2, n: 5,
   title: 'The Nurse Who Counted',
+  image: { q: 'Florence Nightingale Scutari', auto: true },
   topic: 'body', era: '1854–1860', year: 1854, region: 'Turkey & Britain',
   predict: { q: 'Trong Chiến tranh Krym (1854–1856), ở bệnh viện quân đội Anh, phần lớn binh lính chết vì lý do nào?', o: ['Vì bệnh tật', 'Vì vết thương trên chiến trường', 'Vì đói'] },
   targets: ['soap', 'wash', 'patient', 'illness', 'prevent', 'reduce', 'rate', 'per cent', 'evidence', 'data', 'figure', 'drawing', 'pattern', 'clearly', 'immediately', 'lamp', 'knowledge', 'report', 'sadly', 'response', 'column', 'collect', 'per'],

@@ -12,6 +12,7 @@ seat~v|v|/siːt/|to give somebody a place to sit; also to have enough seats for 
 EI.reading({
   id: 'b2-p1-60', level: 'B2', pass: 1, n: 60,
   title: 'A Hotel on Wheels',
+  image: { q: 'Orient Express 1883', auto: true },
   topic: 'travel', era: '1883 · 1929 · 1977', year: 1883, region: 'Paris, Vienna, Constantinople (Istanbul)',
   predict: { q: 'Chuyến tàu Orient Express đầu tiên (1883) đi từ Paris đến Constantinople (Istanbul). Hành khách có đi tàu hỏa suốt cả chặng không?', o: ['Không: họ phải đi phà qua sông Danube và tàu thủy qua Biển Đen', 'Có, tàu chạy thẳng', 'Không: họ đi máy bay ở chặng cuối'] },
   targets: ['blanket', 'cabin', 'corridor', 'fare', 'folding~adj', 'lower~v', 'romance', 'seat~v'],

@@ -28,6 +28,7 @@ workforce|n|/ˈwɜːrkfɔːrs/|all the people who work in a company, an industry
 EI.reading({
   id: 'b2-p1-16', level: 'B2', pass: 1, n: 16,
   title: 'One Cent per Tail',
+  image: { q: 'Hanoi 1900s old quarter', auto: true },
   topic: 'history', era: '1897–1906', year: 1902, region: 'Vietnam (Hanoi)',
   predict: { q: 'Năm 1902, chính quyền thuộc địa Pháp ở Hà Nội trả 1 xu cho mỗi cái đuôi chuột để diệt chuột. Theo bạn, kết quả ra sao?', o: ['Số chuột không giảm, vì người ta cắt đuôi rồi thả chuột và còn nuôi chuột để lấy đuôi', 'Hà Nội hết sạch chuột chỉ sau một tháng', 'Không ai tham gia vì tiền thưởng quá ít'] },
   targets: ['boost', 'capture', 'colony', 'consequently', 'evident', 'exploit', 'genuinely', 'hidden', 'household', 'illusion', 'incentive', 'infrastructure', 'inspector', 'intended', 'mass', 'racial', 'remark', 'reward', 'rid', 'strike', 'tackle', 'trap', 'wage', 'workforce'],

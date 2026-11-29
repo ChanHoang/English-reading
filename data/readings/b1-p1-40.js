@@ -14,6 +14,7 @@ used~adj|adj|/juːzd/|not new; that has already had an owner before|We bought a 
 EI.reading({
   id: 'b1-p1-40', level: 'B1', pass: 1, n: 40,
   title: 'A Moon Suit From an Underwear Factory',
+  image: { q: 'Apollo A7L spacesuit', auto: true },
   topic: 'space', era: '1932–1969', year: 1969, region: 'United States',
   predict: { q: 'Bộ đồ Neil Armstrong mặc khi đặt chân lên Mặt Trăng năm 1969 do công ty nào may?', o: ['Một công ty sản xuất đồ lót', 'Một hãng máy bay lớn', 'Một xưởng may quân phục'] },
   targets: ['close~adv', 'cloth~n', 'covered~adj', 'glove', 'pull~n', 'push~n', 'shell', 'suit~v', 'underwear', 'used~adj'],

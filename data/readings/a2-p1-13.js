@@ -1,6 +1,7 @@
 EI.reading({
   id: 'a2-p1-13', level: 'A2', pass: 1, n: 13,
   title: 'The Olympic Race With a Car, a Dog and Some Apples',
+  image: { q: '1904 Olympic marathon St. Louis', auto: true },
   topic: 'life', era: '1904', year: 1904, region: 'USA',
   predict: { q: 'Ở cuộc thi marathon Olympic năm 1904, người về đích đầu tiên không được công nhận chiến thắng. Theo bạn, vì sao?', o: ['Anh ta chạy sai đường', 'Anh ta đã đi ô tô một đoạn dài', 'Anh ta không phải vận động viên'] },
   targets: ['race', 'runner', 'winner', 'athlete', 'finish', 'joke', 'stomach', 'trainer', 'fan', 'ride', 'compete', 'hill', 'pants', 'impossible', 'lead', 'pass', 'injury', 'awful', 'extreme', 'lucky', 'fair', 'badly', 'hurt'],

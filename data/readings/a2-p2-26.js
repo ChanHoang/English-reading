@@ -1,6 +1,7 @@
 EI.reading({
   id: 'a2-p2-26', level: 'A2', pass: 2, n: 26,
   title: 'Thirty People in a Basement',
+  image: { q: 'Lumière Cinématographe', auto: true },
   topic: 'culture', era: '1895', year: 1895, region: 'France',
   predict: { q: 'Ngày 28/12/1895, ở một căn phòng dưới tầng hầm một quán cà phê ở Paris, khoảng 30 người trả một franc để xem một thứ mới. Đó là gì?', o: ['Buổi chiếu phim có bán vé đầu tiên', 'Buổi nghe radio đầu tiên', 'Chiếc điện thoại đầu tiên'] },
   targets: ['film', 'comedy', 'downstairs', 'stair', 'item', 'laughter', 'blank', 'notice', 'realize', 'produce', 'recognize', 'voice', 'speaker', 'recording', 'drama', 'all', 'happily', 'gate', 'push', 'cycle', 'crowded'],

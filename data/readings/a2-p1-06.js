@@ -1,6 +1,7 @@
 EI.reading({
   id: 'a2-p1-06', level: 'A2', pass: 1, n: 6,
   title: 'The Guest Who Gave Away Too Much Gold',
+  image: { q: 'Mansa Musa Catalan Atlas', auto: true },
   topic: 'history', era: '1324', year: 1324, region: 'West Africa',
   predict: { q: 'Năm 1324, một vị vua châu Phi ghé Cairo và tặng vàng cho rất nhiều người. Theo bạn, chuyện gì xảy ra với thành phố sau đó?', o: ['Mọi người giàu lên và vui vẻ', 'Vàng mất giá trong nhiều năm', 'Nhà vua bị đuổi đi'] },
   targets: ['gold', 'desert', 'gift', 'crowd', 'cross', 'continent', 'palace', 'traveler', 'route', 'region', 'power', 'symbol', 'offer', 'guest', 'silver', 'exactly', 'certain', 'report', 'image', 'count', 'increase', 'reduce', 'own', 'source'],

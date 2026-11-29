@@ -28,6 +28,7 @@ worst~n|n|/wɜːrst/|the most bad thing or situation that can happen|At {worst},
 EI.reading({
   id: 'b2-p1-53', level: 'B2', pass: 1, n: 53,
   title: 'One Page, One Picture',
+  image: { q: 'Hawthorne Works Western Electric', auto: true },
   topic: 'work', era: '1924 · today', year: 1924, region: 'United States (Hawthorne Works, near Chicago)',
   predict: { q: 'Năm 1924, kỹ sư Walter Shewhart viết một bản ghi nhớ chỉ dài khoảng một trang cho sếp. Một phần ba trang là một hình vẽ đơn giản. Theo bạn, hình vẽ đó là gì?', o: ['Biểu đồ kiểm soát đầu tiên', 'Bản vẽ một chiếc điện thoại mới', 'Sơ đồ dây chuyền lắp ráp'] },
   targets: ['account~v', 'address~v', 'chart~v', 'detail~v', 'extreme~n', 'figure~v', 'file~v', 'high~n', 'issue~v', 'level~v', 'low~n', 'model~v', 'plot~v', 'process~v', 'range~v', 'rate~v', 'sample~v', 'schedule~v', 'shift~v', 'structure~v', 'track~v', 'value~v', 'worse~n', 'worst~n'],

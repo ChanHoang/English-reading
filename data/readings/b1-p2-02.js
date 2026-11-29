@@ -1,6 +1,7 @@
 EI.reading({
   id: 'b1-p2-02', level: 'B1', pass: 2, n: 2,
   title: 'Twelve Seconds Over the Sand',
+  image: { q: 'Wright Flyer 1903 first flight', auto: true },
   topic: 'engineering', era: '1896–1948', year: 1903, region: 'United States',
   predict: { q: 'Ngày 17/12/1903, anh em Wright bay chiếc máy bay có động cơ đầu tiên. Theo bạn, chuyến bay đầu tiên dài bao lâu?', o: ['12 giây', '12 phút', '1 giờ'] },
   targets: ['wing', 'balance', 'sand', 'weigh', 'length', 'measure', 'prove', 'successfully', 'photographer', 'chain', 'suitable', 'damage', 'flood', 'mud', 'donate', 'repair~n', 'level~adj', 'experiment~v'],

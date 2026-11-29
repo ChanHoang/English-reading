@@ -1,6 +1,7 @@
 EI.reading({
   id: 'b1-p2-06', level: 'B1', pass: 2, n: 6,
   title: 'A Milkmaid, a Boy and a Cow Called Blossom',
+  image: { q: 'Edward Jenner vaccination', auto: true },
   topic: 'body', era: '1721–1980', year: 1796, region: 'England & the world',
   predict: { q: 'Năm 1796, bác sĩ Edward Jenner thử một cách phòng bệnh đậu mùa trên một cậu bé tám tuổi. Theo bạn, ông lấy chất phòng bệnh từ đâu?', o: ['Từ vết bệnh đậu bò trên tay một cô vắt sữa', 'Từ một loại cây thuốc', 'Từ máu của người đã khỏi bệnh đậu mùa'] },
   targets: ['symptom', 'suffer', 'victim', 'treatment', 'theory', 'investigate', 'conclusion', 'risk', 'official', 'worldwide', 'prisoner', 'mild', 'percentage', 'decade', 'essential', 'award~v', 'consequence'],

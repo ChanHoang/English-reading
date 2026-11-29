@@ -306,7 +306,7 @@ with sync_playwright() as pw:
     # ---- picture for a reading (img/index.js, made by tools/fetch-images.py)
     cx = b.new_context(viewport={'width': 1280, 'height': 860}); pi = cx.new_page(); perr = []; pi.on('pageerror', lambda x: perr.append(str(x)))
     pi.goto(URL); pi.wait_for_selector('.shell'); pi.wait_for_function("() => !!window.EI && !!EI.imgIndex", timeout=5000)
-    rid = pi.evaluate("() => Object.keys(EI.imgIndex)[0] || ''")
+    rid = pi.evaluate("() => Object.keys(EI.imgIndex).find(k => EI.imgIndex[k].f) || ''")
     if rid:
         pi.evaluate("id => EIui.go({v:'reading', level: EI.rById(id).level, rid: id})", rid); pi.wait_for_selector('figure.hero img')
         pi.wait_for_function("() => { const i = document.querySelector('figure.hero img'); return i && i.complete && i.naturalWidth > 0; }", timeout=5000)

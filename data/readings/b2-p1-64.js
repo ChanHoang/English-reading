@@ -14,6 +14,7 @@ spokeswoman|n|/ˈspoʊkswʊmən/|a woman who speaks officially for an organizati
 EI.reading({
   id: 'b2-p1-64', level: 'B2', pass: 1, n: 64,
   title: 'Strongly Agree',
+  image: { q: 'questionnaire survey form', auto: true },
   topic: 'work', era: '1932 · today', year: 1932, region: 'United States',
   predict: { q: 'Thang đo “Rất không đồng ý … Rất đồng ý” trong các phiếu khảo sát mang tên Rensis Likert. Tên ông được đọc thế nào cho đúng?', o: ['LICK-ert (như “lick”)', 'LIKE-ert (như “like”)', 'li-KERT (nhấn âm sau)'] },
   targets: ['hire~n', 'leaflet', 'leave~n', 'placement', 'questionnaire', 'satisfaction', 'scholarship', 'self', 'seminar', 'spokeswoman'],

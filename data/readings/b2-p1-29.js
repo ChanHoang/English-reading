@@ -28,6 +28,7 @@ whom|pronoun|/huːm/|used in place of “who” when the person is the object, f
 EI.reading({
   id: 'b2-p1-29', level: 'B2', pass: 1, n: 29,
   title: 'Going, Going, Gone',
+  image: { q: 'Banksy Girl with Balloon', auto: true },
   topic: 'culture', era: '2001–2025', year: 2018, region: 'United Kingdom (London)',
   predict: { q: 'Năm 2018, một bức tranh của Banksy vừa được bán đấu giá hơn 1 triệu bảng thì tự cắt vụn ngay trong khung. Ba năm sau, phần còn lại được bán lại với giá bao nhiêu?', o: ['Khoảng 18,6 triệu bảng', 'Khoảng 100.000 bảng', 'Không ai mua'] },
   targets: ['artistic', 'artwork', 'auction', 'balloon', 'beyond', 'bid', 'bold', 'creation', 'entirely', 'exhibit', 'fee', 'identical', 'imply', 'instant', 'loan', 'observer', 'partly', 'potentially', 'prompt', 'purchase', 'retain', 'shocking', 'ultimate', 'whom'],

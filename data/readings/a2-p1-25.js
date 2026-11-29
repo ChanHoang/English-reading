@@ -14,6 +14,7 @@ smartphone|n|/ˈsmɑːrtfoʊn/|a mobile phone that can also be used like a small
 EI.reading({
   id: 'a2-p1-25', level: 'A2', pass: 1, n: 25,
   title: 'The King Who Gave His People an Alphabet',
+  image: { q: 'Hunminjeongeum', auto: true },
   topic: 'history', era: '1443', year: 1443, region: 'Korea',
   predict: { q: 'Hình dạng một số chữ cái tiếng Hàn (Hangul) được vua Sejong tạo ra dựa trên điều gì?', o: ['Hình dạng miệng và lưỡi khi phát âm', 'Hình các con vật', 'Hình những ngôi sao'] },
   targets: ['celebrate', 'national', 'straight', 'pronounce', 'express', 'society', 'learning', 'text', 'smartphone'],

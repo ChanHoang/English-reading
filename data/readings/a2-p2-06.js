@@ -1,6 +1,7 @@
 EI.reading({
   id: 'a2-p2-06', level: 'A2', pass: 2, n: 6,
   title: 'Twenty-Seven Dollars',
+  image: { q: 'Grameen Bank Bangladesh', auto: true },
   topic: 'work', era: '1976–2006', year: 1976, region: 'Bangladesh',
   predict: { q: 'Năm 1976, một giáo sư kinh tế ở Bangladesh thấy 42 người dân trong làng nợ tổng cộng bao nhiêu tiền?', o: ['27 đô la', '27.000 đô la', '2,7 triệu đô la'] },
   targets: ['cash', 'credit', 'penny', 'borrow', 'lend', 'earn', 'save', 'deal', 'receive', 'provide', 'community', 'individual', 'separate', 'necessary', 'regular', 'daily', 'possession', 'future', 'benefit', 'advantage', 'farm', 'farming', 'independent', 'relationship', 'unhappy'],

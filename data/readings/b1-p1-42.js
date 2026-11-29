@@ -9,6 +9,7 @@ worst~adv|adv|/wɜːrst/|most badly; more badly than all others|Which part of th
 EI.reading({
   id: 'b1-p1-42', level: 'B1', pass: 1, n: 42,
   title: 'The Girl Who Swam the Channel',
+  image: { q: 'Gertrude Ederle 1926', auto: true },
   topic: 'sport', era: '1905–2003', year: 1926, region: 'United States',
   predict: { q: 'Năm 1926, Gertrude Ederle là người phụ nữ đầu tiên bơi qua eo biển Manche. Thời gian của cô so với kỷ lục của nam giới thì sao?', o: ['Nhanh hơn gần hai tiếng', 'Chậm hơn khoảng năm tiếng', 'Bằng đúng kỷ lục cũ'] },
   targets: ['coach~v', 'go~n', 'shy', 'swim~n', 'worst~adv'],

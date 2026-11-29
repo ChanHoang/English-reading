@@ -18,6 +18,7 @@ wrong|adv|/rɔːŋ/|in a way that is not correct|You spelled my name {wrong}.|go
 EI.reading({
   id: 'b1-p1-29', level: 'B1', pass: 1, n: 29,
   title: 'The Machine That Beat the Champion',
+  image: { q: 'Deep Blue IBM chess computer', auto: true },
   topic: 'science', era: '1985–1997', year: 1997, region: 'United States',
   predict: { q: 'Năm 1997, máy tính Deep Blue của IBM thắng nhà vô địch cờ vua thế giới Garry Kasparov. Bạn đoán ván quyết định kéo dài bao lâu?', o: ['Chưa đến một giờ', 'Khoảng năm giờ', 'Hai ngày'] },
   targets: ['advise', 'annoyed', 'annoying', 'application', 'channel', 'cheat', 'define', 'latest', 'repeat', 'revise', 'robot', 'summarize', 'viewer', 'wrong'],

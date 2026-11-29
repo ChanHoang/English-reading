@@ -28,6 +28,7 @@ withdraw|v|/wɪðˈdrɔː/|to take something away or out of a place, or to stop 
 EI.reading({
   id: 'b2-p1-17', level: 'B2', pass: 1, n: 17,
   title: 'Why the Bottle Is Hard to Open',
+  image: { q: 'tamper-evident seal bottle cap', auto: true },
   topic: 'work', era: '1982–1989', year: 1982, region: 'USA (Chicago)',
   predict: { q: 'Ngày nay, lọ thuốc mua ở hiệu thuốc thường có màng niêm phong và nắp khó mở. Theo bạn, điều này bắt đầu từ sự kiện nào?', o: ['Một vụ đầu độc thuốc giảm đau ở Chicago năm 1982', 'Một nhà máy thuốc bị cháy', 'Trẻ em uống nhầm thuốc trong nhà'] },
   targets: ['chairman', 'commitment', 'corporate', 'decline', 'distribution', 'dramatically', 'executive', 'federal', 'guarantee', 'hesitate', 'honesty', 'incident', 'medication', 'nightmare', 'openly', 'priority', 'rebuild', 'regulate', 'retail', 'secure', 'terror', 'testing', 'trust', 'withdraw'],

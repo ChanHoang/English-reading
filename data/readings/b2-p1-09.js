@@ -28,6 +28,7 @@ unique|adj|/juˈniːk/|being the only one of its kind; very special or unusual|E
 EI.reading({
   id: 'b2-p1-09', level: 'B2', pass: 1, n: 9,
   title: 'The Ship Under the Field',
+  image: { q: 'Sutton Hoo helmet', auto: true },
   topic: 'history', era: 'c. 625 / 1939', year: 1939, region: 'England (Suffolk)',
   predict: { q: 'Năm 1939, một người đào khảo cổ tự học tìm thấy dưới một gò đất ở Anh hình dạng của một con thuyền dài 27 mét. Theo bạn, con thuyền đó được làm bằng gì khi người ta tìm thấy?', o: ['Gần như không còn gỗ, chỉ còn hình in trong cát và đinh sắt', 'Gỗ còn nguyên vẹn như mới', 'Hoàn toàn bằng vàng'] },
   targets: ['acknowledge', 'ancestor', 'contemporary', 'credit', 'empire', 'era', 'estate', 'fragment', 'helmet', 'initially', 'insight', 'loyal', 'modest', 'numerous', 'outline', 'precious', 'professional', 'rank', 'significance', 'sophisticated', 'status', 'stunning', 'tunnel', 'unique'],

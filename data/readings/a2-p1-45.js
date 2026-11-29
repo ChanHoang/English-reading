@@ -15,6 +15,7 @@ touch|v|/tʌtʃ/|to put your hand or another part of your body on somebody or so
 EI.reading({
   id: 'a2-p1-45', level: 'A2', pass: 1, n: 45,
   title: 'How Do You Say Hello?',
+  image: { q: 'people shaking hands greeting', auto: true },
   topic: 'life', era: 'nay', year: 2024, region: 'World',
   predict: { q: 'Ở New Zealand, người Māori chào nhau bằng cách nào?', o: ['Chạm trán và mũi vào nhau', 'Vỗ tay ba lần', 'Lè lưỡi'] },
   targets: ['polite', 'rude', 'manner', 'invite', 'please', 'pleased', 'sir', 'welcome', 'shake', 'touch'],

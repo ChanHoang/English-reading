@@ -14,6 +14,7 @@ worse~adv|adv|/wɜːrs/|less well; more badly|He played {worse} than last week.|
 EI.reading({
   id: 'b1-p1-39', level: 'B1', pass: 1, n: 39,
   title: 'The Women in the Photo',
+  image: { q: 'ENIAC programmers', auto: true },
   topic: 'science', era: '1945–2011', year: 1946, region: 'United States',
   predict: { q: 'Năm 1946, máy tính điện tử ENIAC ra mắt. Sáu người đầu tiên lập trình cho nó là ai?', o: ['Sáu nhà toán học nữ', 'Sáu kỹ sư quân đội', 'Sáu giáo sư đại học'] },
   targets: ['better~n', 'campus', 'count~n', 'it~n', 'original~n', 'program~v', 'qualification', 'reference', 'sort~v', 'worse~adv'],

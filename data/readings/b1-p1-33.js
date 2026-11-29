@@ -19,6 +19,7 @@ within|preposition|/wɪˈðɪn/|before a period of time has passed; inside a dis
 EI.reading({
   id: 'b1-p1-33', level: 'B1', pass: 1, n: 33,
   title: 'Caught by a Wireless Message',
+  image: { q: 'SS Montrose 1910 Crippen', auto: true },
   topic: 'history', era: '1910', year: 1910, region: 'England / Atlantic Ocean',
   predict: { q: 'Năm 1910, lần đầu tiên cảnh sát bắt được một kẻ bỏ trốn nhờ một công nghệ mới. Đó là gì?', o: ['Điện báo vô tuyến trên tàu biển', 'Dấu vân tay', 'Điện thoại'] },
   targets: ['arrest', 'board~v', 'by~adv', 'commit', 'criminal~adj', 'despite', 'guilty', 'lead~n', 'murder', 'once~conj', 'poison', 'sex', 'unlike', 'whether', 'within'],

@@ -28,6 +28,7 @@ violence|n|/ˈvaɪələns/|physical force that is used to hurt people or to dama
 EI.reading({
   id: 'b2-p1-37', level: 'B2', pass: 1, n: 37,
   title: 'A Handful of Salt',
+  image: { q: 'Salt March Gandhi Dandi', auto: true },
   topic: 'history', era: '1901–1945', year: 1930, region: 'India (Gujarat)',
   predict: { q: 'Năm 1930, Gandhi đi bộ khoảng 240 dặm ra biển để làm một việc rất đơn giản nhưng bị luật cấm. Đó là việc gì?', o: ['Nhặt muối trên bờ biển', 'Đánh cá', 'Dựng cờ Ấn Độ'] },
   targets: ['advance', 'alongside', 'aspect', 'cite', 'civil', 'considerably', 'defend', 'desire', 'emphasis', 'engage', 'ethical', 'excessive', 'harm', 'independence', 'jail', 'justify', 'leadership', 'negotiate', 'negotiation', 'settle', 'strengthen', 'unacceptable', 'undertake', 'violence'],

@@ -28,6 +28,7 @@ wealth|n|/welθ/|a large amount of money, property or other valuable things that
 EI.reading({
   id: 'b2-p1-02', level: 'B2', pass: 1, n: 2,
   title: 'Not Even One Pig',
+  image: { q: 'Domesday Book', auto: true },
   topic: 'history', era: '1085–1086', year: 1086, region: 'England',
   predict: { q: 'Năm 1086, vua William của Anh cho ghi lại mọi mảnh đất, mọi chiếc cày, mọi cối xay trong vương quốc. Theo bạn, tại sao người dân lại gọi cuốn sổ đó là “Domesday” (ngày phán xét)?', o: ['Vì những gì ghi trong sổ là cuối cùng, không thể khiếu nại', 'Vì sổ được viết vào ngày tận thế', 'Vì nhà vua chết ngay sau khi sổ xong'] },
   targets: ['administration', 'appeal', 'assess', 'assessment', 'commission', 'county', 'detailed', 'display', 'estimate', 'extraordinary', 'impose', 'inhabitant', 'invasion', 'lord', 'military', 'ownership', 'preserve', 'regard', 'survey~v', 'territory', 'thorough', 'threat', 'treasure', 'wealth'],

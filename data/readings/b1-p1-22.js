@@ -22,6 +22,7 @@ union|n|/ˈjuːniən/|an organization or a group that joins people or groups tog
 EI.reading({
   id: 'b1-p1-22', level: 'B1', pass: 1, n: 22,
   title: 'Noodles from a Garden Shed',
+  image: { q: 'Momofuku Ando Chicken Ramen', auto: true },
   topic: 'food', era: '1910–2007', year: 1958, region: 'Japan',
   predict: { q: 'Mì ăn liền được phát minh năm 1958. Khi đó nhà phát minh Momofuku Ando bao nhiêu tuổi?', o: ['48 tuổi', '22 tuổi', '70 tuổi'] },
   targets: ['branch', 'fry', 'grain', 'importance', 'located', 'mix', 'mixture', 'pan', 'poverty', 'powder', 'prepared', 'prisoner', 'quit', 'repeated', 'retire', 'spicy', 'tax', 'union'],

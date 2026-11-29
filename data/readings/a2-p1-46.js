@@ -14,6 +14,7 @@ attractive|adj|/əˈtræktɪv/|nice to look at; also interesting and good, so th
 EI.reading({
   id: 'a2-p1-46', level: 'A2', pass: 1, n: 46,
   title: 'Cash, Cards and Tips',
+  image: { q: 'credit card payment terminal', auto: true },
   topic: 'work', era: '1950 · nay', year: 1950, region: 'USA & World',
   predict: { q: 'Thẻ tín dụng nhiều người dùng đầu tiên ra đời năm 1950 và dùng để trả tiền ở đâu?', o: ['Nhà hàng', 'Trạm xăng', 'Siêu thị'] },
   targets: ['cash', 'credit', 'check', 'tip', 'apply', 'arrangement', 'any', 'better', 'attractive'],

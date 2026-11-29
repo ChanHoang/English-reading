@@ -1,6 +1,7 @@
 EI.reading({
   id: 'a2-p1-15', level: 'A2', pass: 1, n: 15,
   title: 'The Doctor in the Hut',
+  image: { q: 'Alexandre Yersin', auto: true },
   topic: 'history', era: '1894', year: 1894, region: 'Vietnam',
   predict: { q: 'Năm 1894, bác sĩ Yersin tìm ra vi khuẩn gây bệnh dịch hạch. Theo bạn, ông làm việc ở đâu?', o: ['Trong một phòng thí nghiệm lớn ở Paris', 'Trong một túp lều cạnh bệnh viện ở Hồng Kông', 'Trên một con tàu ngoài biển'] },
   targets: ['alive', 'insect', 'foreign', 'hero', 'plant', 'search', 'provide', 'enter', 'catch', 'manage', 'several', 'while', 'whose', 'against', 'among', 'almost', 'identify', 'fortunately', 'knowledge', 'including', 'abroad'],

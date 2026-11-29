@@ -22,6 +22,7 @@ win|n|/wɪn/|the result of being the best in a game or a competition|It was the 
 EI.reading({
   id: 'b1-p1-27', level: 'B1', pass: 1, n: 27,
   title: 'Under Four Minutes',
+  image: { q: 'Roger Bannister four minute mile 1954', auto: true },
   topic: 'sport', era: '1945–2018', year: 1954, region: 'England',
   predict: { q: 'Năm 1954, Roger Bannister là người đầu tiên chạy 1 dặm (khoảng 1,6 km) dưới 4 phút. Khi đó anh đang làm gì?', o: ['Học y', 'Làm lính', 'Làm giáo viên thể dục'] },
   targets: ['ambition', 'balance', 'bell', 'champion', 'current', 'expected', 'friendship', 'injure', 'outdoor', 'outdoors', 'painful', 'pleasant', 'racing', 'retired', 'secondary', 'slow', 'stadium', 'win'],

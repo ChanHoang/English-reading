@@ -20,6 +20,7 @@ specific|adj|/spəˈsɪfɪk/|only for one particular person, thing or use; also,
 EI.reading({
   id: 'a2-p1-20', level: 'A2', pass: 1, n: 20,
   title: 'The Elephants Who Call Each Other by Name',
+  image: { q: 'African elephants Amboseli', auto: true },
   topic: 'nature', era: '2024', year: 2024, region: 'Kenya',
   predict: { q: 'Một nghiên cứu năm 2024 cho thấy voi châu Phi có thể làm gì giống con người?', o: ['Gọi nhau bằng tên riêng', 'Đếm đến mười', 'Nhận ra mình trong gương'] },
   targets: ['voice', 'respond', 'response', 'program', 'listener', 'speaker', 'communicate', 'train', 'noise', 'towards', 'code', 'greet', 'social', 'reply', 'specific'],

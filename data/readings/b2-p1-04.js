@@ -28,6 +28,7 @@ unexpected|adj|/ˌʌnɪkˈspektɪd/|surprising, because you did not think it wou
 EI.reading({
   id: 'b2-p1-04', level: 'B2', pass: 1, n: 4,
   title: 'The Bridge That Walked With Its Walkers',
+  image: { q: 'Millennium Bridge London', auto: true },
   topic: 'engineering', era: '1996–2002', year: 2000, region: 'England',
   predict: { q: 'Năm 2000, một cây cầu đi bộ mới ở London phải đóng cửa chỉ hai ngày sau khi khánh thành vì nó rung lắc sang hai bên. Theo bạn, cái gì làm nó rung?', o: ['Chính những người đi bộ trên cầu', 'Gió mạnh trên sông Thames', 'Tàu thuyền chạy bên dưới'] },
   targets: ['absorb', 'adjust', 'alarm~v', 'budget', 'cable', 'conduct', 'conscious', 'critical', 'deck', 'elegant', 'eliminate', 'extensive', 'feedback', 'frequency', 'install', 'motion', 'modify', 'phenomenon', 'procedure', 'rhythm', 'shallow', 'stable', 'steel', 'unexpected'],

@@ -25,6 +25,7 @@ worth~n|n|/wɜːrθ/|the value of something; also, after an amount of money, the
 EI.reading({
   id: 'b2-p1-54', level: 'B2', pass: 1, n: 54,
   title: 'The Box That Changed the World',
+  image: { q: 'shipping containers port', auto: true },
   topic: 'work', era: '1937 · 1956 · today', year: 1956, region: 'United States (New Jersey, Texas)',
   predict: { q: 'Năm 1956, xếp hàng lên tàu bằng tay tốn khoảng 5,83 đô la mỗi tấn. Malcom McLean dùng container và chi phí giảm còn bao nhiêu?', o: ['Chưa đến 16 xu mỗi tấn', 'Khoảng 3 đô la mỗi tấn', 'Khoảng 5 đô la mỗi tấn'] },
   targets: ['fuel~v', 'highway', 'house~v', 'latest~n', 'line~v', 'motor', 'package~v', 'plus~conj', 'position~v', 'power~v', 'price~v', 'reach~n', 'ship~v', 'speed~v', 'spread~n', 'step~v', 'stuff~v', 'switch~n', 'terminal', 'time~v', 'worth~n'],

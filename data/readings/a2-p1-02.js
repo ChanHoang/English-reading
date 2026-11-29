@@ -1,6 +1,7 @@
 EI.reading({
   id: 'a2-p1-02', level: 'A2', pass: 1, n: 2,
   title: 'The River That Ate an Army',
+  image: { q: 'Bach Dang river Vietnam', auto: true },
   topic: 'history', era: '938', year: 938, region: 'Vietnam',
   predict: { q: 'Năm 938, một đội quân nhỏ hơn đã thắng một đội tàu lớn trên sông Bạch Đằng. Theo bạn, thứ gì giúp họ nhiều nhất?', o: ['Tàu lớn hơn và nhiều vũ khí hơn', 'Con nước lên xuống của dòng sông', 'Một cơn bão bất ngờ'] },
   targets: ['army', 'attack', 'soldier', 'war', 'leader', 'ship', 'wooden', 'deep', 'hide', 'destroy', 'king', 'rise', 'fight', 'coast', 'sail', 'control', 'huge', 'expect', 'disappear', 'protect', 'independent', 'succeed', 'bottom', 'metal'],

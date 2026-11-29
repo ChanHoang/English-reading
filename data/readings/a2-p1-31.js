@@ -23,6 +23,7 @@ request|n|/rɪˈkwest/|the act of asking for something in a polite or formal way
 EI.reading({
   id: 'a2-p1-31', level: 'A2', pass: 1, n: 31,
   title: 'One Day, Two Concerts, the Whole World',
+  image: { q: 'Live Aid 1985 Wembley', auto: true },
   topic: 'culture', era: '1985', year: 1985, region: 'England & USA',
   predict: { q: 'Ngày 13/7/1985, khoảng bao nhiêu người trên thế giới xem cùng một buổi hòa nhạc từ thiện trên TV?', o: ['Khoảng 1,9 tỷ người', 'Khoảng 2 triệu người', 'Khoảng 72.000 người'] },
   targets: ['charity', 'pop', 'perform', 'singing', 'promise', 'available', 'seat', 'musical', 'instrument', 'start', 'double', 'as', 'all', 'free', 'excellent', 'role', 'strategy', 'request'],

@@ -33,6 +33,7 @@ fall|n|/fɔːl/|(American English) the time of the year between summer and winte
 EI.reading({
   id: 'a2-p1-27', level: 'A2', pass: 1, n: 27,
   title: 'Is It a Lorry or a Truck?',
+  image: { q: 'lorry truck British road', auto: true },
   topic: 'language', era: '1783 · nay', year: 1828, region: 'Britain & USA',
   predict: { q: 'Người Anh gọi xe tải là “lorry”, người Mỹ gọi là “truck”. Bạn đoán: một người đã làm cho chính tả Anh và Mỹ khác nhau là ai?', o: ['Một thầy giáo viết sách và từ điển', 'Một vị vua nước Anh', 'Một công ty máy tính'] },
   targets: ['lorry', 'truck', 'petrol', 'gas', 'rubbish', 'bin', 'biscuit', 'cooker', 'cupboard', 'pub', 'bar', 'maths', 'mathematics', 'chip', 'mobile', 'sweet', 'railway', 'parking', 'behaviour', 'traveller', 'jewellery', 'differently', 'expression', 'informal', 'formal', 'refer', 'general', 'fall'],

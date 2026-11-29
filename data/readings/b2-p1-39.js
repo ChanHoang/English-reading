@@ -28,6 +28,7 @@ excuse|n, v|/ɪkˈskjuːs/|(n) a reason that you give to explain a mistake or a 
 EI.reading({
   id: 'b2-p1-39', level: 'B2', pass: 1, n: 39,
   title: 'The Summer Strasbourg Could Not Stop Dancing',
+  image: { q: 'Dancing Mania Hondius Bruegel', auto: true },
   topic: 'history', era: '1501–1600', year: 1518, region: 'France (Strasbourg)',
   predict: { q: 'Mùa hè năm 1518, ở thành phố Strasbourg, hàng trăm người nhảy múa không ngừng suốt nhiều ngày, có người kiệt sức mà chết. Hội đồng thành phố ban đầu làm gì?', o: ['Thuê nhạc công và dựng sân khấu để họ nhảy tiếp cho hết bệnh', 'Bắt giam tất cả người nhảy', 'Đuổi họ ra khỏi thành phố ngay lập tức'] },
   targets: ['accommodate', 'appropriate', 'associate', 'assure', 'cast', 'circumstance', 'coincidence', 'concerned', 'depressed', 'duration', 'evil', 'excuse', 'holy', 'lively', 'occasionally', 'perception', 'psychologist', 'reasonable', 'root', 'scare', 'stare', 'stiff', 'stimulate', 'stroke'],

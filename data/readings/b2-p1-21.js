@@ -28,6 +28,7 @@ wander|v|/ˈwɑːndər/|to walk or travel slowly with no fixed direction or purp
 EI.reading({
   id: 'b2-p1-21', level: 'B2', pass: 1, n: 21,
   title: 'Half of What He Saw',
+  image: { q: 'Marco Polo', auto: true },
   topic: 'history', era: '1254–1324', year: 1298, region: 'Italy, China',
   predict: { q: 'Marco Polo kể về chuyến đi tới Trung Hoa của mình trong một cuốn sách nổi tiếng. Theo bạn, ông viết cuốn sách đó ở đâu?', o: ['Trong một nhà tù ở Genoa, nhờ một người bạn tù chép lại', 'Trong cung điện của Hốt Tất Liệt', 'Trên tàu khi trở về Venice'] },
   targets: ['accompany', 'afterwards', 'astonishing', 'civilization', 'commander', 'convinced', 'distant', 'elsewhere', 'encounter', 'exotic', 'fabulous', 'imagination', 'literally', 'magnificent', 'obtain', 'passage', 'possess', 'publication', 'scholar', 'silk', 'tale', 'tribe', 'unknown', 'wander'],

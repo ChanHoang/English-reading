@@ -26,6 +26,7 @@ sense~v|v|/sens/|to feel or understand that something is true or is happening, w
 EI.reading({
   id: 'b2-p1-58', level: 'B2', pass: 1, n: 58,
   title: 'When Words Change',
+  image: { q: 'fireworks Guy Fawkes night', auto: true },
   topic: 'language', era: '1300 · 1795 · 1902 · today', year: 1795, region: 'England, France, United States',
   predict: { q: 'Từ “gorgeous” (tuyệt đẹp) có lẽ liên quan đến một từ tiếng Pháp chỉ bộ phận nào của cơ thể?', o: ['Cổ họng (gorge)', 'Bàn tay', 'Mái tóc'] },
   targets: ['affair', 'appropriately', 'cry~n', 'democratic', 'feel~n', 'firework', 'gay', 'gorgeous', 'hilarious', 'lately', 'making~n', 'offensive', 'punk', 'racism', 'racist', 'sense~v', 'sexy', 'slave', 'subject~adj', 'terms~n', 'terrorism', 'terrorist'],

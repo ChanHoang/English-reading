@@ -25,6 +25,7 @@ translate|v|/trænsˈleɪt/|to change words from one language into another|Can y
 EI.reading({
   id: 'b1-p1-14', level: 'B1', pass: 1, n: 14,
   title: 'The Computer from the Bottom of the Sea',
+  image: { q: 'Antikythera mechanism', auto: true },
   topic: 'history', era: 'c. 150–60 BC; 1900–today', year: 1901, region: 'Greece',
   predict: { q: 'Năm 1901, thợ lặn tìm thấy trong một xác tàu cổ một khối đồng nhỏ bị ăn mòn. Theo bạn, nó là gì?', o: ['Một cỗ máy tính toán thiên văn hơn 2.000 năm tuổi', 'Một chiếc đồng hồ thế kỷ 18', 'Một bức tượng bị vỡ'] },
   targets: ['amazed', 'coin', 'comparison', 'complex', 'contrast', 'cultural', 'fascinating', 'function', 'historical', 'indeed', 'mess', 'prediction', 'range', 'rarely', 'scan', 'shiny', 'similarity', 'similarly', 'solid', 'specifically', 'translate'],

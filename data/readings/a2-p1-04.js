@@ -1,6 +1,7 @@
 EI.reading({
   id: 'a2-p1-04', level: 'A2', pass: 1, n: 4,
   title: 'The Medicine That Waited Ten Years',
+  image: { q: 'Alexander Fleming laboratory penicillin', auto: true },
   topic: 'history', era: '1928', year: 1928, region: 'Britain',
   predict: { q: 'Năm 1928, một nhà khoa học tìm ra penicillin. Theo bạn, bao lâu sau thì nó cứu được người bệnh đầu tiên?', o: ['Vài tuần', 'Khoảng một năm', 'Hơn mười năm'] },
   targets: ['disease', 'medicine', 'drug', 'patient', 'medical', 'lab', 'plate', 'kill', 'research', 'researcher', 'publish', 'prize', 'save', 'death', 'ill', 'illness', 'fail', 'develop', 'amount', 'receive', 'luck', 'cause', 'effect', 'sadly', 'serious'],

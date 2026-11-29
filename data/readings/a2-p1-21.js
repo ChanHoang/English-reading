@@ -16,6 +16,7 @@ opportunity|n|/ˌɑːpərˈtuːnəti/|a time when you can do something that you 
 EI.reading({
   id: 'a2-p1-21', level: 'A2', pass: 1, n: 21,
   title: 'The Tapestry That Is Not a Tapestry',
+  image: { q: 'Bayeux Tapestry', auto: true },
   topic: 'history', era: '1066 · nay', year: 1066, region: 'England / France',
   predict: { q: '“Tấm thảm Bayeux” dài khoảng 70 mét, kể chuyện năm 1066. Điều gì sau đây là đúng về nó?', o: ['Nó thật ra không phải tấm thảm dệt, mà là đồ thêu', 'Nó được làm trong thế kỷ 20', 'Nó chưa bao giờ rời nước Pháp'] },
   targets: ['borrow', 'lend', 'scene', 'character', 'series', 'public', 'hall', 'gallery', 'tradition', 'ending', 'opportunity'],

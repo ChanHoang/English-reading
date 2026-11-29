@@ -20,6 +20,7 @@ whatever|determiner, pronoun|/wətˈevər/|any or every thing; it does not matte
 EI.reading({
   id: 'b1-p1-35', level: 'B1', pass: 1, n: 35,
   title: 'The Boy Who Ran With the Ball',
+  image: { q: 'William Webb Ellis rugby plaque', auto: true },
   topic: 'sport', era: '1823–1871', year: 1823, region: 'England',
   predict: { q: 'Môn rugby mang tên một ngôi trường ở Anh. Theo truyền thuyết, nó bắt đầu thế nào?', o: ['Một cậu học sinh ôm bóng chạy trong trận bóng đá', 'Một giáo viên viết luật mới', 'Một đội lính chơi trên bãi biển'] },
   targets: ['backwards', 'cap', 'comment~v', 'custom', 'feature~v', 'further~adv', 'mention~n', 'ought', 'pass~n', 'rugby', 'state~v', 'theirs', 'unless', 'upon', 'view~v', 'whatever'],

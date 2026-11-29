@@ -16,6 +16,7 @@ written|adj|/ˈrɪtn/|expressed in writing, not only in speech|Please send us a 
 EI.reading({
   id: 'b1-p1-30', level: 'B1', pass: 1, n: 30,
   title: 'Into the Eye of the Storm',
+  image: { q: 'AT-6 Texan aircraft', auto: true },
   topic: 'nature', era: '1943–1946', year: 1943, region: 'United States',
   predict: { q: 'Năm 1943, viên phi công Joe Duckworth lần đầu cố ý bay vào một cơn bão lớn. Bạn đoán vì sao ông làm vậy?', o: ['Vì một vụ cá cược', 'Vì được lệnh của tướng chỉ huy', 'Vì máy bay bị lạc'] },
   targets: ['annoy', 'bother', 'careless', 'fancy', 'fighting', 'glad', 'helicopter', 'hurricane', 'locate', 'mad', 'relaxing', 'written'],

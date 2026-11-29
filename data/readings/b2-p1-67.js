@@ -9,6 +9,7 @@ try~n|n|/traɪ/|an attempt to do something|It didn’t work the first time, but 
 EI.reading({
   id: 'b2-p1-67', level: 'B2', pass: 1, n: 67,
   title: 'The Empty Wall',
+  image: { q: 'Vincenzo Peruggia', auto: true },
   topic: 'culture', era: '1911 · 1913', year: 1911, region: 'Paris (France), Florence (Italy)',
   predict: { q: 'Năm 1911, bức Mona Lisa bị lấy cắp khỏi bảo tàng Louvre. Người ta phát hiện ra khi nào?', o: ['Ngày hôm sau, khi một họa sĩ thấy bức tường trống', 'Ngay lập tức, vì chuông báo động reo', 'Sau một năm'] },
   targets: ['catch~n', 'chain~v', 'hunt~n', 'robbery', 'try~n'],

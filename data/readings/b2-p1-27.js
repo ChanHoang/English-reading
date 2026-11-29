@@ -28,6 +28,7 @@ wherever|conjunction|/werˈevər/|in or to any place; in every place that|You ca
 EI.reading({
   id: 'b2-p1-27', level: 'B2', pass: 1, n: 27,
   title: 'Immediately, Without Delay',
+  image: { q: 'Berlin Wall November 1989', auto: true },
   topic: 'history', era: '1961–1990', year: 1989, region: 'Germany (Berlin)',
   predict: { q: 'Tối 9/11/1989, một quan chức Đông Đức trả lời câu hỏi của nhà báo về luật đi lại mới. Theo bạn, câu trả lời đó đã gây ra chuyện gì?', o: ['Hàng nghìn người kéo đến biên giới và Bức tường Berlin mở ra ngay đêm đó', 'Luật mới bị hủy bỏ', 'Nhà báo bị trục xuất'] },
   targets: ['broadcast', 'brief', 'casual', 'commonly', 'democracy', 'demonstration', 'division', 'elect', 'exit', 'freedom', 'gesture', 'historian', 'journalism', 'protester', 'refugee', 'relieve', 'shocked', 'somehow', 'spokesman', 'unite', 'unity', 'valid', 'visa', 'wherever'],

@@ -6,6 +6,7 @@ sail~n|n|/seɪl/|a large piece of strong cloth on a boat that catches the wind a
 EI.reading({
   id: 'b1-p1-49', level: 'B1', pass: 1, n: 49,
   title: 'The White Sails of Sydney',
+  image: { q: 'Sydney Opera House', auto: true },
   topic: 'engineering', era: '1954–2008', year: 1973, region: 'Australia',
   predict: { q: 'Kiến trúc sư Jørn Utzon thiết kế Nhà hát Opera Sydney. Ông có được thấy công trình hoàn thành không?', o: ['Không, ông rời Úc năm 1966 và không bao giờ quay lại', 'Có, ông cắt băng khánh thành năm 1973', 'Có, ông sống ở đó đến cuối đời'] },
   targets: ['cream~adj', 'sail~n'],

@@ -24,6 +24,7 @@ violent|adj|/ˈvaɪələnt/|very strong and causing damage; also using force to 
 EI.reading({
   id: 'b1-p1-19', level: 'B1', pass: 1, n: 19,
   title: 'A Ghost Story for a Rainy Summer',
+  image: { q: 'Villa Diodati', auto: true },
   topic: 'language', era: '1815–1831', year: 1816, region: 'Switzerland',
   predict: { q: 'Năm 1816, một nhóm nhà văn trẻ bị kẹt trong nhà vì mưa và thi nhau viết truyện ma. Người viết được tác phẩm nổi tiếng nhất là ai?', o: ['Một cô gái 18 tuổi', 'Nhà thơ nổi tiếng nhất trong nhóm', 'Vị bác sĩ của nhóm'] },
   targets: ['atmosphere', 'cruel', 'ghost', 'host', 'indoors', 'kind', 'literature', 'marriage', 'muscle', 'narrative', 'pale', 'passion', 'plot', 'poem', 'poet', 'poetry', 'portrait', 'quotation', 'rent', 'violent'],

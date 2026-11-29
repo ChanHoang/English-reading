@@ -15,6 +15,7 @@ home|adj|/hoʊm/|of the place or the country where you live or come from|I call 
 EI.reading({
   id: 'a2-p1-39', level: 'A2', pass: 1, n: 39,
   title: 'Marie Curie and Her Little Vans',
+  image: { q: 'Marie Curie radiological car World War I', auto: true },
   topic: 'science', era: '1867–1934', year: 1903, region: 'Poland & France',
   predict: { q: 'Marie Curie là người đầu tiên làm được điều gì?', o: ['Nhận hai giải Nobel', 'Bay vào vũ trụ', 'Phát minh ra máy tính'] },
   targets: ['chemistry', 'female', 'degree', 'award', 'cycle', 'vehicle', 'van', 'first', 'unit', 'home'],

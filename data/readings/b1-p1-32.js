@@ -12,6 +12,7 @@ warn|v|/wɔːrn/|to tell somebody about a danger or a problem that may happen|Th
 EI.reading({
   id: 'b1-p1-32', level: 'B1', pass: 1, n: 32,
   title: 'Five Minutes in 1983',
+  image: { q: 'Stanislav Petrov', auto: true },
   topic: 'science', era: '1983–2017', year: 1983, region: 'Soviet Union',
   predict: { q: 'Đêm 26/9/1983, máy tính báo Mỹ vừa phóng 5 tên lửa hạt nhân vào Liên Xô. Sĩ quan trực Stanislav Petrov đã làm gì?', o: ['Báo cáo đó là lỗi hệ thống', 'Báo ngay lên cấp trên để phản công', 'Bỏ chạy khỏi hầm'] },
   targets: ['assignment', 'documentary', 'far', 'fire', 'nuclear', 'relation', 'shift', 'warn'],

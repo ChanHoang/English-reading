@@ -6,6 +6,7 @@ hate~n|n|/heɪt/|a very strong feeling of not liking somebody or something|There
 EI.reading({
   id: 'b1-p1-51', level: 'B1', pass: 1, n: 51,
   title: 'Ruby Goes to School',
+  image: { q: 'Ruby Bridges 1960', auto: true },
   topic: 'history', era: '1954–2011', year: 1960, region: 'United States',
   predict: { q: 'Năm 1960, cô bé Ruby Bridges sáu tuổi đến trường tiểu học ở New Orleans. Trong cả năm học đầu, lớp của em có bao nhiêu học sinh?', o: ['Chỉ một mình em', 'Khoảng 30 em', 'Chỉ có các bạn da đen'] },
   targets: ['grade', 'hate~n'],

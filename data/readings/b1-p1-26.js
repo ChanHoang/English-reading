@@ -24,6 +24,7 @@ tend|v|/tend/|with “to”, to usually do something, or to be likely to do it|P
 EI.reading({
   id: 'b1-p1-26', level: 'B1', pass: 1, n: 26,
   title: 'The Island at America’s Door',
+  image: { q: 'Ellis Island immigrants', auto: true },
   topic: 'travel', era: '1892–1954', year: 1892, region: 'United States',
   predict: { q: 'Từ năm 1892 đến 1954, hơn 12 triệu người nhập cư vào Mỹ qua đảo Ellis. Bạn đoán bao nhiêu phần trăm bị từ chối?', o: ['Khoảng 2%', 'Khoảng 25%', 'Khoảng 50%'] },
   targets: ['absolutely', 'account', 'addition', 'apart', 'bride', 'category', 'ceiling', 'consist', 'currency', 'difficulty', 'disadvantage', 'engaged', 'entrance', 'kiss', 'move', 'necessarily', 'primary', 'romantic', 'stuff', 'tend'],

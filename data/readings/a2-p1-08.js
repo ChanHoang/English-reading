@@ -1,6 +1,7 @@
 EI.reading({
   id: 'a2-p1-08', level: 'A2', pass: 1, n: 8,
   title: 'A Year in a Shed, and Dinner in Three Minutes',
+  image: { q: 'Momofuku Ando instant noodles museum', auto: true },
   topic: 'history', era: '1958', year: 1958, region: 'Japan',
   predict: { q: 'Mì ăn liền ra đời ở Nhật năm 1958. Theo bạn, người phát minh đã tìm ra cách làm khô sợi mì từ đâu?', o: ['Từ một cuốn sách khoa học', 'Từ việc nhìn vợ ông chiên đồ ăn', 'Từ một nhà máy ở Mỹ'] },
   targets: ['bowl', 'boil', 'recipe', 'taste', 'dry', 'fresh', 'sale', 'businessman', 'successful', 'habit', 'fork', 'goal', 'method', 'oil', 'hope', 'simple', 'factory', 'remove', 'process', 'billion', 'international', 'earn', 'serve', 'low'],

@@ -28,6 +28,7 @@ screening|n|/ˈskriːnɪŋ/|the testing or checking of people or things to find 
 EI.reading({
   id: 'b2-p1-42', level: 'B2', pass: 1, n: 42,
   title: 'The Woman Who Said “Not Yet”',
+  image: { q: 'Frances Oldham Kelsey', auto: true },
   topic: 'body', era: '1901–2000', year: 1960, region: 'United States (Washington, D.C.)',
   predict: { q: 'Năm 1960, một công ty dược Mỹ xin phép bán thuốc thalidomide, loại thuốc đã được dùng rộng rãi ở châu Âu. Người duyệt hồ sơ ở FDA là một bác sĩ mới vào làm được một tháng. Theo bạn, bà đã làm gì?', o: ['Từ chối nhiều lần vì thiếu bằng chứng an toàn', 'Duyệt ngay vì châu Âu đã dùng', 'Chuyển hồ sơ cho cấp trên quyết định'] },
   targets: ['agency', 'aggressive', 'applicant', 'aside', 'coverage', 'disability', 'disabled', 'disagreement', 'discourage', 'dull', 'healthcare', 'hearing', 'junior', 'nerve', 'norm', 'pill', 'pregnant', 'principal', 'promotion', 'reporting', 'resolve', 'retirement', 'satisfy', 'screening'],

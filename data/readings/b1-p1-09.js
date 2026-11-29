@@ -27,6 +27,7 @@ weigh|v|/weɪ/|to have a particular weight; also to measure how heavy something 
 EI.reading({
   id: 'b1-p1-09', level: 'B1', pass: 1, n: 9,
   title: 'The Tower That Was Meant to Go',
+  image: { q: 'Eiffel Tower construction 1888', auto: true },
   topic: 'engineering', era: '1887–1910', year: 1889, region: 'France',
   predict: { q: 'Khi tháp Eiffel được xây năm 1889, nó chỉ được phép đứng trong 20 năm. Theo bạn, điều gì đã cứu nó?', o: ['Nó hữu ích cho việc truyền tín hiệu vô tuyến', 'Người Paris bỏ phiếu giữ lại', 'Không ai có đủ tiền để dỡ nó'] },
   targets: ['agreement', 'ambitious', 'base', 'celebration', 'climb', 'communication', 'currently', 'entry', 'frame', 'generally', 'giant', 'incredibly', 'iron', 'laboratory', 'layer', 'protest', 'reaction', 'signal', 'slightly', 'strongly', 'technique', 'ugly', 'weigh'],

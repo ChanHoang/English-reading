@@ -25,6 +25,7 @@ welfare|n|/ˈwelfer/|the health and happiness of people; also help given by the 
 EI.reading({
   id: 'b2-p1-47', level: 'B2', pass: 1, n: 47,
   title: 'The Cow That Did Not Do It',
+  image: { q: 'Great Chicago Fire 1871', auto: true },
   topic: 'history', era: '1801–1900', year: 1871, region: 'United States (Chicago)',
   predict: { q: 'Năm 1871, một đám cháy lớn thiêu rụi phần lớn Chicago. Suốt hơn 100 năm, người ta đổ lỗi cho con bò của bà O’Leary đá đổ chiếc đèn. Theo bạn, câu chuyện con bò đến từ đâu?', o: ['Một phóng viên bịa ra, và sau này thừa nhận', 'Bà O’Leary tự kể với cảnh sát', 'Lính cứu hỏa thấy tận mắt'] },
   targets: ['brick', 'dairy', 'depressing', 'downtown', 'drought', 'editorial', 'elementary', 'firefighter', 'housing', 'immigration', 'insurance', 'ladder', 'martial', 'mayor', 'nasty', 'settler', 'spill', 'troop', 'urban', 'weekly', 'welfare'],

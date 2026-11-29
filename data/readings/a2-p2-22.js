@@ -1,6 +1,7 @@
 EI.reading({
   id: 'a2-p2-22', level: 'A2', pass: 2, n: 22,
   title: 'Fifty Years of Doctors’ Letters',
+  image: { q: 'Richard Doll', auto: true },
   topic: 'body', era: '1951–2004', year: 1951, region: 'Britain',
   predict: { q: 'Năm 1951, hai nhà khoa học Anh gửi thư hỏi hàng chục nghìn bác sĩ về việc hút thuốc, rồi theo dõi họ suốt 50 năm. Họ phát hiện điều gì?', o: ['Người hút thuốc lá điếu chết sớm hơn khoảng 10 năm', 'Hút thuốc không ảnh hưởng gì', 'Chỉ hút tẩu mới nguy hiểm'] },
   targets: ['smoking', 'smoke', 'cigarette', 'survey', 'research', 'effect', 'affect', 'likely', 'increase', 'rise', 'population', 'average', 'habit', 'lifestyle', 'factor', 'certain', 'certainly', 'expect', 'blood', 'stomach', 'normally', 'worse', 'worst'],

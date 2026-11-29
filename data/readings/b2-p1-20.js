@@ -28,6 +28,7 @@ vary|v|/ˈveri/|to be different in size, amount or level; to change|The results 
 EI.reading({
   id: 'b2-p1-20', level: 'B2', pass: 1, n: 20,
   title: 'The American Who Taught Japan to Measure',
+  image: { q: 'W. Edwards Deming', auto: true },
   topic: 'work', era: '1900–1993', year: 1950, region: 'Japan, USA',
   predict: { q: 'Năm 1950, một nhà thống kê người Mỹ giảng về kiểm soát chất lượng cho các kỹ sư và lãnh đạo doanh nghiệp Nhật. Theo bạn, người Mỹ biết đến ông rộng rãi từ khi nào?', o: ['Năm 1980, nhờ một phim tài liệu truyền hình', 'Ngay năm 1950', 'Chỉ sau khi ông mất'] },
   targets: ['accuracy', 'complicated', 'concept', 'considerable', 'constantly', 'consultant', 'efficient', 'essentially', 'evaluate', 'expense', 'fundamental', 'initiative', 'manufacturing', 'output', 'overall', 'primarily', 'reduction', 'sector', 'significantly', 'so-called', 'struggle', 'transform', 'variation', 'vary'],

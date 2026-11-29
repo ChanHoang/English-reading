@@ -28,6 +28,7 @@ wrap|v|/ræp/|to cover something completely with paper, cloth or another materia
 EI.reading({
   id: 'b2-p1-22', level: 'B2', pass: 1, n: 22,
   title: 'The Light That Went Through Walls',
+  image: { q: 'Röntgen X-ray hand Bertha', auto: true },
   topic: 'science', era: '1895–1923', year: 1895, region: 'Germany',
   predict: { q: 'Năm 1895, nhà vật lý Wilhelm Röntgen tìm ra tia X. Theo bạn, vì sao ông gọi nó là tia “X”?', o: ['Vì chữ X trong toán học chỉ một điều chưa biết', 'Vì đó là thí nghiệm thứ mười của ông', 'Vì tia này có hình chữ X'] },
   targets: ['barely', 'briefly', 'darkness', 'emerge', 'equip', 'expose', 'exposure', 'freely', 'generate', 'genius', 'greatly', 'inner', 'institute', 'observation', 'prior', 'radiation', 'rapid', 'shadow', 'terribly', 'thoroughly', 'trace', 'visual', 'whereas', 'wrap'],

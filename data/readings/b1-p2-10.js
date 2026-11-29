@@ -1,6 +1,7 @@
 EI.reading({
   id: 'b1-p2-10', level: 'B1', pass: 2, n: 10,
   title: 'A Friend on the Other Team',
+  image: { q: 'Jesse Owens Luz Long 1936', auto: true },
   topic: 'sport', era: '1913–1980', year: 1936, region: 'Germany & United States',
   predict: { q: 'Ở Olympic Berlin 1936, vận động viên Mỹ Jesse Owens và vận động viên Đức Luz Long thi nhảy xa với nhau. Theo bạn, sau cuộc thi hai người thế nào?', o: ['Trở thành bạn bè', 'Không bao giờ nói chuyện với nhau', 'Cãi nhau trên sân'] },
   targets: ['champion', 'stadium', 'qualify', 'brave', 'friendship', 'contact', 'treat', 'unfair', 'lead~n', 'respect', 'spirit', 'equal', 'ignore', 'talented', 'win'],

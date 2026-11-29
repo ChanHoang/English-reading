@@ -1,6 +1,7 @@
 EI.reading({
   id: 'a2-p2-02', level: 'A2', pass: 2, n: 2,
   title: 'The Princess and the Golden Fork',
+  image: { q: 'antique silver fork', auto: true },
   topic: 'history', era: 'Middle Ages · 1004–1700s', year: 1004, region: 'Italy',
   predict: { q: 'Khoảng năm 1004, một cô dâu từ Constantinople ăn bằng nĩa vàng ở Venice. Theo bạn, một người của nhà thờ đã nói gì về chuyện đó?', o: ['Đó là thói kiểu cách, không tốt', 'Đó là cách ăn lịch sự nhất', 'Mọi người nên làm theo ngay'] },
   targets: ['fork', 'knife', 'spoon', 'plate', 'bowl', 'manner', 'polite', 'lady', 'church', 'guest', 'invitation', 'invite', 'behave', 'behavior', 'traditional', 'tradition', 'fashion', 'typical', 'formal', 'rather', 'ancient', 'surprised', 'gold', 'silver'],

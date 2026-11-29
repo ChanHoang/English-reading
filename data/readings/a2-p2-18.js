@@ -1,6 +1,7 @@
 EI.reading({
   id: 'a2-p2-18', level: 'A2', pass: 2, n: 18,
   title: 'Glasses for a Telescope',
+  image: { q: 'Hubble Space Telescope servicing mission', auto: true },
   topic: 'space', era: '1990–1993', year: 1990, region: 'USA / space',
   predict: { q: 'Năm 1990, kính thiên văn Hubble chụp những bức ảnh đầu tiên từ không gian. Vấn đề là gì?', o: ['Ảnh bị mờ vì gương mài sai một chút', 'Kính không mở được', 'Pin hết sau một ngày'] },
   targets: ['mirror', 'repair', 'moon', 'control', 'land', 'position', 'task', 'photograph', 'scene', 'unit', 'quietly', 'continue', 'involve', 'consider', 'matter', 'recent', 'recently', 'chance', 'suppose', 'review', 'mind', 'double', 'progress'],

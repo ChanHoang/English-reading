@@ -12,6 +12,7 @@ stupid|adj|/ˈstuːpɪd/|not clever; showing that somebody does not think well|I
 EI.reading({
   id: 'a2-p1-50', level: 'A2', pass: 1, n: 50,
   title: 'Old Stories Inside Everyday Words',
+  image: { q: 'Old English manuscript', auto: true },
   topic: 'language', era: '1540 · nay', year: 1605, region: 'England & USA',
   predict: { q: 'Chữ “goodbye” (tạm biệt) bắt nguồn từ câu nào?', o: ['“God be with you”', '“Good day”', '“Go by”'] },
   targets: ['guy', 'god', 'secretary', 'jazz', 'lemon', 'mirror', 'stupid'],

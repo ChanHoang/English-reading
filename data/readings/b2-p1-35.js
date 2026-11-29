@@ -28,6 +28,7 @@ whisper|v, n|/ˈwɪspər/|(v) to speak very quietly; (n) a very quiet voice|She 
 EI.reading({
   id: 'b2-p1-35', level: 'B2', pass: 1, n: 35,
   title: 'The Noise That Would Not Go Away',
+  image: { q: 'Holmdel Horn Antenna', auto: true },
   topic: 'space', era: '1961–1990', year: 1964, region: 'United States (New Jersey)',
   predict: { q: 'Năm 1964, hai nhà khoa học nghe thấy một tiếng nhiễu lạ trong ăng-ten mà họ không cách nào loại bỏ, kể cả sau khi đuổi lũ chim bồ câu làm tổ trong đó. Theo bạn, tiếng nhiễu ấy đến từ đâu?', o: ['Từ “dư âm” của vụ nổ Big Bang, khắp vũ trụ', 'Từ thành phố New York gần đó', 'Từ một vệ tinh quân sự'] },
   targets: ['altogether', 'clarify', 'closely', 'differ', 'disturb', 'examination', 'external', 'fundamentally', 'hence', 'infer', 'input', 'internal', 'interrupt', 'likewise', 'means', 'newly', 'probable', 'puzzle', 'random', 'reasonably', 'sensitive', 'universe', 'unfold', 'whisper'],

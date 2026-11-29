@@ -19,6 +19,7 @@ worm|n|/wɜːrm/|a small creature with a long soft body and no legs|There were {
 EI.reading({
   id: 'b2-p1-49', level: 'B2', pass: 1, n: 49,
   title: 'Two Oranges and a Lemon',
+  image: { q: 'James Lind scurvy', auto: true },
   topic: 'body', era: '1701–1800', year: 1747, region: 'At sea (off the coast of England and France)',
   predict: { q: 'Năm 1747, bác sĩ hải quân James Lind chia 12 thủy thủ bị bệnh scorbut (thiếu vitamin C) thành sáu cặp và cho mỗi cặp một cách chữa khác nhau. Theo bạn, cặp nào khỏi nhanh nhất?', o: ['Cặp ăn cam và chanh', 'Cặp uống nước biển', 'Cặp uống giấm'] },
   targets: ['compound', 'cruise', 'delivery', 'goodness', 'herb', 'immune', 'nursing', 'organic', 'packet', 'protein', 'spice', 'spoil', 'sticky', 'vitamin', 'worm'],

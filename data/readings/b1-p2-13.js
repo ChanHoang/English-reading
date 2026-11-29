@@ -1,6 +1,7 @@
 EI.reading({
   id: 'b1-p2-13', level: 'B1', pass: 2, n: 13,
   title: 'A Little Bit of Scruff',
+  image: { q: 'Jocelyn Bell Burnell', auto: true },
   topic: 'science', era: '1943–2018', year: 1967, region: 'United Kingdom',
   predict: { q: 'Năm 1967, nghiên cứu sinh Jocelyn Bell thấy một tín hiệu lạ đều đặn từ bầu trời. Lúc đầu nhóm của cô đùa rằng nó đến từ đâu?', o: ['Từ “những người xanh nhỏ bé” (người ngoài hành tinh)', 'Từ một đài phát thanh ở London', 'Từ Mặt Trăng'] },
   targets: ['analysis', 'analyze', 'regularly', 'aware', 'confirm', 'attach', 'frame', 'upset', 'graduate', 'encourage', 'concentrate', 'tiny', 'odd', 'wonder'],

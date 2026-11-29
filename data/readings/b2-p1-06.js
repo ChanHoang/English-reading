@@ -28,6 +28,7 @@ vast|adj|/væst/|extremely large in area, size or amount|A {vast} amount of plas
 EI.reading({
   id: 'b2-p1-06', level: 'B2', pass: 1, n: 6,
   title: 'The Lake That Breathed Out',
+  image: { q: 'Lake Nyos', auto: true },
   topic: 'nature', era: '1986–2019', year: 1986, region: 'Cameroon',
   predict: { q: 'Đêm 21/8/1986, hơn 1.700 người ở các làng quanh một hồ nước ở Cameroon chết trong một đêm, nhưng nhà cửa vẫn nguyên vẹn. Theo bạn, điều gì đã xảy ra?', o: ['Hồ thả ra một đám khí CO₂ khổng lồ', 'Một trận động đất làm sập nhà', 'Nước hồ bị nhiễm độc'] },
   targets: ['abandon', 'apparent', 'carbon', 'cliff', 'concentration', 'depth', 'erupt', 'gradually', 'monitor', 'mysterious', 'oxygen', 'rapidly', 'rural', 'scale', 'silence', 'steep', 'survivor', 'threaten', 'tragedy', 'tragic', 'trigger', 'tropical', 'unconscious', 'vast'],

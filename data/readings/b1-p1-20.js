@@ -26,6 +26,7 @@ typically|adv|/ˈtɪpɪkli/|usually; in a way that is normal for somebody or som
 EI.reading({
   id: 'b1-p1-20', level: 'B1', pass: 1, n: 20,
   title: 'The Store Where You Helped Yourself',
+  image: { q: 'Piggly Wiggly store 1918', auto: true },
   topic: 'work', era: '1916–1923', year: 1916, region: 'United States',
   predict: { q: 'Trước năm 1916, khi vào một cửa hàng tạp hóa ở Mỹ, người mua phải làm gì?', o: ['Đưa danh sách cho nhân viên lấy hàng', 'Tự lấy hàng trên kệ', 'Đặt hàng qua điện thoại'] },
   targets: ['brand', 'cheap', 'consumer', 'convenient', 'cool', 'effective', 'fence', 'flour', 'goods', 'improvement', 'mall', 'market', 'marketing', 'package', 'practical', 'promote', 'share', 'shelf', 'spending', 'tin', 'trend', 'typically'],

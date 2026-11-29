@@ -1,6 +1,7 @@
 EI.reading({
   id: 'b1-p2-04', level: 'B1', pass: 2, n: 4,
   title: 'One Message, Three Ways of Writing',
+  image: { q: 'Rosetta Stone', auto: true },
   topic: 'language', era: '196 BC · 1799–1822', year: 1799, region: 'Egypt, France & Britain',
   predict: { q: 'Phiến đá Rosetta giúp người ta đọc được chữ tượng hình Ai Cập. Theo bạn, vì sao?', o: ['Nó ghi cùng một nội dung bằng ba kiểu chữ, có cả tiếng Hy Lạp cổ', 'Nó là một cuốn từ điển khắc trên đá', 'Nó có tranh vẽ giải thích từng chữ'] },
   targets: ['translation', 'translate', 'royal', 'priest', 'religious', 'version', 'comparison', 'similarity', 'clue', 'mystery', 'originally', 'spoken', 'written', 'sculpture', 'bomb', 'attract', 'request~v'],

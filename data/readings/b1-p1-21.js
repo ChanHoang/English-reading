@@ -23,6 +23,7 @@ youth|n|/juːθ/|young people as a group; also the time of life when you are you
 EI.reading({
   id: 'b1-p1-21', level: 'B1', pass: 1, n: 21,
   title: 'Two Immigrants and a Pair of Pants',
+  image: { q: 'Levi Strauss jeans rivets', auto: true },
   topic: 'work', era: '1853–1890s', year: 1873, region: 'United States',
   predict: { q: 'Quần jean nổi tiếng của Levi Strauss được cấp bằng sáng chế năm 1873. Ai đã nghĩ ra ý tưởng gắn đinh tán kim loại vào quần?', o: ['Một thợ may ở Nevada', 'Chính Levi Strauss', 'Một người thợ mỏ'] },
   targets: ['ban', 'client', 'costume', 'cotton', 'export', 'forever', 'hire', 'immigrant', 'leather', 'mine', 'nail', 'needle', 'profession', 'smart', 'successfully', 'uncomfortable', 'western', 'young', 'youth'],

@@ -28,6 +28,7 @@ transfer|n, v|/ˈtrænsfɜːr, trænsˈfɜːr/|(v) to move somebody or something
 EI.reading({
   id: 'b2-p1-01', level: 'B2', pass: 1, n: 1,
   title: 'Lost in Translation, Lost in Space',
+  image: { q: 'Mars Climate Orbiter', auto: true },
   topic: 'space', era: '1998–1999', year: 1999, region: 'USA / Mars',
   predict: { q: 'Năm 1999, NASA mất một tàu vũ trụ trị giá hơn 300 triệu đô la ngay khi nó đến sao Hỏa. Theo bạn, nguyên nhân là gì?', o: ['Hai nhóm dùng hai hệ đơn vị khác nhau (pound và newton)', 'Một thiên thạch đâm vào tàu', 'Pin mặt trời bị hỏng'] },
   targets: ['accurate', 'assume', 'calculate', 'concern', 'convert', 'crucial', 'dismiss', 'document', 'ensure', 'failure', 'fault', 'frequent', 'incorrect', 'investigation', 'launch', 'measurement', 'minor', 'mission', 'navigation', 'panel', 'reveal', 'solar', 'specify', 'transfer'],

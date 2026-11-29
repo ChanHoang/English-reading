@@ -28,6 +28,7 @@ victory|n|/ˈvɪktəri/|success in a game, a competition or a war|The team celeb
 EI.reading({
   id: 'b2-p1-24', level: 'B2', pass: 1, n: 24,
   title: 'The Man Who Lost the Marathon and Won the Crowd',
+  image: { q: 'Dorando Pietri 1908 marathon', auto: true },
   topic: 'sport', era: '1908', year: 1908, region: 'UK (London)',
   predict: { q: 'Ở Thế vận hội London 1908, Dorando Pietri về đích đầu tiên ở môn marathon nhưng không được huy chương vàng. Theo bạn, vì sao?', o: ['Vì các quan chức đã đỡ ông qua vạch đích', 'Vì ông chạy sai đường từ đầu', 'Vì ông không phải vận động viên chính thức'] },
   targets: ['anxiety', 'chase', 'completion', 'courage', 'disappointment', 'dozen', 'extension', 'fellow', 'furious', 'grab', 'joy', 'marathon', 'minimum', 'nevertheless', 'rob', 'rush', 'scream', 'shame', 'sporting', 'stretch', 'sympathy', 'tear', 'venue', 'victory'],

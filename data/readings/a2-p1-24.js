@@ -12,6 +12,7 @@ zero|number|/ˈzɪroʊ/|the number 0|Set the caliper to {zero} before you measur
 EI.reading({
   id: 'a2-p1-24', level: 'A2', pass: 1, n: 24,
   title: 'One Twin in Space, One Twin on Earth',
+  image: { q: 'Scott Kelly Mark Kelly twins', auto: true },
   topic: 'body', era: '2015–2019', year: 2015, region: 'USA / space',
   predict: { q: 'Sau gần một năm trên trạm vũ trụ, cơ thể của phi hành gia Scott Kelly thay đổi thế nào so với người anh em sinh đôi ở Trái Đất?', o: ['Phần lớn thay đổi trở lại bình thường sau khi về', 'Ông già đi mười tuổi', 'Không có gì thay đổi'] },
   targets: ['twin', 'flu', 'virus', 'focus', 'worse', 'stress', 'zero'],

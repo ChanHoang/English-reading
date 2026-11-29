@@ -15,6 +15,7 @@ personality|n|/ˌpɜːrsəˈnæləti/|the kind of person you are, shown by the w
 EI.reading({
   id: 'a2-p1-43', level: 'A2', pass: 1, n: 43,
   title: 'The Little Man Who Made the World Laugh',
+  image: { q: 'Charlie Chaplin tramp', auto: true },
   topic: 'culture', era: '1889–1977', year: 1914, region: 'England & USA',
   predict: { q: 'Nhân vật “The Tramp” (gã lang thang) của Charlie Chaplin nổi tiếng nhờ điều gì?', o: ['Phim câm hài hước', 'Những bài hát', 'Những cuốn tiểu thuyết'] },
   targets: ['comedy', 'star', 'suit', 'act', 'speech', 'cry', 'loud', 'loudly', 'curly', 'personality'],

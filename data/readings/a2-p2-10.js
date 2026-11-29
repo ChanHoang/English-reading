@@ -1,6 +1,7 @@
 EI.reading({
   id: 'a2-p2-10', level: 'A2', pass: 2, n: 10,
   title: 'The Nurse in the Sky',
+  image: { q: 'Ellen Church stewardess 1930', auto: true },
   topic: 'work', era: '1930', year: 1930, region: 'USA',
   predict: { q: 'Năm 1930, một hãng hàng không ở Mỹ thuê những nữ tiếp viên đầu tiên. Họ phải có nghề gì?', o: ['Y tá', 'Đầu bếp', 'Phi công'] },
   targets: ['airline', 'pilot', 'passenger', 'flying', 'uniform', 'weight', 'height', 'single', 'marry', 'employ', 'employer', 'employee', 'salary', 'pay', 'request', 'permission', 'offer', 'apply', 'schedule', 'nervous', 'scared', 'stress', 'working'],

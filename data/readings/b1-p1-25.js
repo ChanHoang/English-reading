@@ -28,6 +28,7 @@ unemployment|n|/ˌʌnɪmˈplɔɪmənt/|the situation when people want a job but 
 EI.reading({
   id: 'b1-p1-25', level: 'B1', pass: 1, n: 25,
   title: 'Three Hundred Miles for Work',
+  image: { q: 'Jarrow March 1936', auto: true },
   topic: 'work', era: '1930s', year: 1936, region: 'England',
   predict: { q: 'Năm 1936, 200 người đàn ông thất nghiệp ở thị trấn Jarrow (Anh) đi bộ gần 300 dặm đến London. Họ muốn gì?', o: ['Việc làm cho thị trấn', 'Đất để làm nông', 'Tiền thưởng chiến tranh'] },
   targets: ['accommodation', 'cheerful', 'coal', 'complaint', 'determine', 'disappointed', 'disappointing', 'due', 'employment', 'fairly', 'fixed', 'frequently', 'intend', 'involved', 'length', 'living', 'local', 'neither', 'nor', 'organized', 'planning', 'though', 'unemployed', 'unemployment'],

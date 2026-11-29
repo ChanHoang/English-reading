@@ -1,6 +1,7 @@
 EI.reading({
   id: 'a2-p2-28', level: 'A2', pass: 2, n: 28,
   title: 'Two Golf Balls on the Moon',
+  image: { q: 'Alan Shepard Apollo 14 golf', auto: true },
   topic: 'space', era: '1971', year: 1971, region: 'USA / space',
   predict: { q: 'Năm 1971, một phi hành gia Mỹ mang theo một thứ bí mật lên Mặt Trăng. Đó là gì?', o: ['Một cây gậy golf và hai quả bóng', 'Một chiếc đàn guitar', 'Một con mèo'] },
   targets: ['golf', 'sock', 'physics', 'gift', 'celebrity', 'any'],

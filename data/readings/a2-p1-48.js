@@ -11,6 +11,7 @@ sure|adv|/ʃʊr/|(informal, especially American English) yes; of course|“Can y
 EI.reading({
   id: 'a2-p1-48', level: 'A2', pass: 1, n: 48,
   title: 'Sports Words at the Office',
+  image: { q: 'baseball game stadium', auto: true },
   topic: 'language', era: 'nay', year: 2024, region: 'USA & Britain',
   predict: { q: 'Đồng nghiệp người Mỹ viết: “Can you give me a ballpark figure?” Anh ấy muốn gì?', o: ['Một con số ước chừng', 'Một con số thật chính xác', 'Một vé xem bóng chày'] },
   targets: ['baseball', 'golf', 'sailing', 'running', 'run', 'sure'],

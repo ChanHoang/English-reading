@@ -1,6 +1,7 @@
 EI.reading({
   id: 'b1-p2-07', level: 'B1', pass: 2, n: 7,
   title: 'The Cheese in Mr. Pepys’s Garden',
+  image: { q: 'Great Fire of London 1666 painting', auto: true },
   topic: 'history', era: '1666–1677', year: 1666, region: 'England',
   predict: { q: 'Năm 1666, một đám cháy bắt đầu từ một lò bánh mì và thiêu rụi phần lớn thành phố London. Theo bạn, cuối cùng người ta dập được lửa bằng cách nào?', o: ['Dùng thuốc súng phá nhà để lửa không lan được, và gió yếu đi', 'Dùng máy bơm nước lớn', 'Trời mưa to suốt ba ngày'] },
   targets: ['emergency', 'bury', 'valuable', 'property', 'escape', 'frightening', 'sight', 'explode', 'explosion', 'authority', 'advise', 'innocent', 'guilty', 'punishment', 'ban', 'goods', 'historic'],

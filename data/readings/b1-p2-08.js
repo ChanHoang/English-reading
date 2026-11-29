@@ -1,6 +1,7 @@
 EI.reading({
   id: 'b1-p2-08', level: 'B1', pass: 2, n: 8,
   title: 'The Woman Who Finished the Bridge',
+  image: { q: 'Brooklyn Bridge 1883', auto: true },
   topic: 'engineering', era: '1869–1884', year: 1883, region: 'United States',
   predict: { q: 'Cầu Brooklyn ở New York khánh thành năm 1883. Theo bạn, ai là người đầu tiên đi qua cầu?', o: ['Vợ của kỹ sư trưởng, Emily Roebling', 'Tổng thống Mỹ', 'Một đàn voi của rạp xiếc'] },
   targets: ['engineering', 'pressure', 'management', 'assist', 'communication', 'politician', 'persuade', 'belief', 'technical', 'painful', 'ceremony', 'celebration', 'injured', 'connection', 'safety', 'frightened', 'deliver'],

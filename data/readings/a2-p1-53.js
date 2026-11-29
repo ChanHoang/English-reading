@@ -9,6 +9,7 @@ deal|v|/diːl/|(used with “with”) to do what is needed to solve a problem or
 EI.reading({
   id: 'a2-p1-53', level: 'A2', pass: 1, n: 53,
   title: 'Two Wheels, Three Wheels',
+  image: { q: 'Benz Patent-Motorwagen', auto: true },
   topic: 'engineering', era: '1885–1888', year: 1885, region: 'Germany',
   predict: { q: 'Năm 1888, Bertha Benz mua nhiên liệu cho chiếc ô tô ở đâu?', o: ['Ở một hiệu thuốc', 'Ở một trạm xăng', 'Ở một cửa hàng xe máy'] },
   targets: ['motorcycle', 'wheel', 'forward', 'deal'],

@@ -28,6 +28,7 @@ wire|n|/ˈwaɪər/|thin metal in the form of a long, narrow piece; also a piece 
 EI.reading({
   id: 'b2-p1-26', level: 'B2', pass: 1, n: 26,
   title: 'The Smallest Enemy of the Biggest Project',
+  image: { q: 'Panama Canal construction Culebra Cut', auto: true },
   topic: 'engineering', era: '1881–1914', year: 1914, region: 'Panama',
   predict: { q: 'Người Pháp đã thất bại khi đào kênh đào Panama vào những năm 1880. Theo bạn, kẻ thù lớn nhất của họ là gì?', o: ['Muỗi mang bệnh sốt vàng da và sốt rét', 'Những ngọn núi đá quá cứng', 'Bão biển'] },
   targets: ['approval', 'asset', 'canal', 'chief', 'construct', 'deadline', 'disappoint', 'dump', 'exceed', 'float', 'investment', 'investor', 'mechanical', 'mount', 'obstacle', 'operator', 'pursue', 'resign', 'slope', 'steam', 'strictly', 'sweep', 'transportation', 'wire'],

@@ -29,6 +29,7 @@ decade|n|/ˈdekeɪd/|a period of ten years|The machine has worked well for a {de
 EI.reading({
   id: 'b1-p1-01', level: 'B1', pass: 1, n: 1,
   title: 'The Book That Made Its Maker Poor',
+  image: { q: 'Gutenberg Bible', auto: true },
   topic: 'history', era: '1450s', year: 1455, region: 'Germany',
   predict: { q: 'Johannes Gutenberg in cuốn Kinh Thánh đầu tiên bằng chữ kim loại rời ở Mainz khoảng năm 1455. Theo bạn, chuyện gì đã xảy ra với ông?', o: ['Ông thua kiện và mất phần lớn máy móc vào tay người cho vay', 'Ông trở thành người giàu nhất nước Đức', 'Ông bị cấm in sách'] },
   targets: ['printing', 'press', 'production', 'invest', 'profit', 'court', 'loss', 'approximately', 'pour', 'liquid', 'spread', 'value', 'valuable', 'eventually', 'throughout', 'translation', 'religious', 'supply', 'chapter', 'remain', 'survive', 'damage', 'decade'],

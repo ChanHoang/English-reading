@@ -1,6 +1,7 @@
 EI.reading({
   id: 'b1-p2-15', level: 'B1', pass: 2, n: 15,
   title: 'One More Season in the Valley',
+  image: { q: 'Tutankhamun tomb Howard Carter', auto: true },
   topic: 'history', era: '1891–2025', year: 1922, region: 'Egypt',
   predict: { q: 'Năm 1922, nhà tài trợ của Howard Carter muốn dừng việc đào ở Thung lũng các Vị vua vì 5 năm không tìm được gì. Theo bạn, chuyện gì đã giúp công việc tiếp tục?', o: ['Carter đề nghị tự trả tiền cho mùa đào cuối', 'Chính phủ Ai Cập trả tiền', 'Một nhà báo Mỹ tài trợ'] },
   targets: ['fascinating', 'collection', 'determined', 'effort', 'disappointed', 'truth', 'solid', 'statue', 'shiny', 'possibly', 'claim', 'examine', 'impressive', 'announce', 'exhibition'],

@@ -15,6 +15,7 @@ tonne|n|/tʌn/|a unit for measuring weight, equal to 1,000 kilograms|The truck c
 EI.reading({
   id: 'b2-p1-51', level: 'B2', pass: 1, n: 51,
   title: 'Who Cut Down the Trees?',
+  image: { q: 'Moai Rapa Nui', auto: true },
   topic: 'nature', era: 'c. 1200 · 1722 · today', year: 1722, region: 'Easter Island (Rapa Nui), Pacific Ocean',
   predict: { q: 'Đảo Phục Sinh (Rapa Nui) từng có rừng cọ lớn, nhưng khi người châu Âu đến năm 1722 thì gần như không còn cây. Nhiều nhà khoa học hiện cho rằng có một “thủ phạm” quan trọng ngoài con người. Theo bạn, đó là gì?', o: ['Chuột ăn hạt cọ', 'Núi lửa phun trào', 'Một cơn sóng thần'] },
   targets: ['bush', 'chop', 'craft', 'decoration', 'dot', 'fossil', 'hook', 'palm', 'rat', 'shade', 'tonne'],

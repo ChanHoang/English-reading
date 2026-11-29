@@ -1,6 +1,7 @@
 EI.reading({
   id: 'a2-p1-11', level: 'A2', pass: 1, n: 11,
   title: 'The Farmers Who Dug for Water and Found an Army',
+  image: { q: 'Terracotta Army Xi\'an', auto: true },
   topic: 'history', era: '210 BC · found 1974', year: -210, region: 'China',
   predict: { q: 'Năm 1974, vài nông dân Trung Quốc đào giếng tìm nước. Theo bạn, họ tìm thấy gì?', o: ['Một kho vàng', 'Hàng nghìn người lính bằng đất sét', 'Một thành phố dưới lòng đất'] },
   targets: ['ancient', 'figure', 'individual', 'bright', 'separate', 'exact', 'technology', 'system', 'criminal', 'steal', 'surprise', 'united', 'secret', 'underground', 'level', 'possession', 'chance', 'original', 'major', 'field', 'dark', 'empty'],

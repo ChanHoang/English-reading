@@ -28,6 +28,7 @@ wealthy|adj|/ˈwelθi/|having a lot of money and valuable things; rich|Venice wa
 EI.reading({
   id: 'b2-p1-05', level: 'B2', pass: 1, n: 5,
   title: 'Thirty Days on a Rocky Island',
+  image: { q: 'Dubrovnik Lazareti', auto: true },
   topic: 'history', era: '1348–1642', year: 1377, region: 'Croatia (Dubrovnik)',
   predict: { q: 'Từ “quarantine” (cách ly) có gốc từ tiếng Ý “quaranta” nghĩa là 40. Nhưng luật cách ly đầu tiên trên thế giới, năm 1377, bắt người đến phải ở lại bao nhiêu ngày?', o: ['30 ngày', '40 ngày', '14 ngày'] },
   targets: ['approach', 'attempt', 'citizen', 'council', 'crisis', 'deadly', 'derive', 'desperate', 'extend', 'inspire', 'isolate', 'isolated', 'maintain', 'origin', 'panic', 'penalty', 'permit', 'protection', 'regulation', 'restrict', 'restriction', 'strict', 'suspect', 'wealthy'],

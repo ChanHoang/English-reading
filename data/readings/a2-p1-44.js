@@ -14,6 +14,7 @@ number|v|/ˈnʌmbər/|to give 1, 2, 3 and so on to the things in a group|We {num
 EI.reading({
   id: 'a2-p1-44', level: 'A2', pass: 1, n: 44,
   title: 'A Hotel Room the Size of a Bed',
+  image: { q: 'capsule hotel Japan', auto: true },
   topic: 'travel', era: '1979 · nay', year: 1979, region: 'Japan',
   predict: { q: 'Khách sạn con nhộng đầu tiên trên thế giới mở ở đâu?', o: ['Osaka, Nhật Bản', 'New York, Mỹ', 'London, Anh'] },
   targets: ['reception', 'towel', 'lamp', 'included', 'pack', 'shut', 'need', 'tidy', 'number'],

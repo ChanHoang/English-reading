@@ -26,6 +26,7 @@ way~adv|adv|/weɪ/|(informal) very far, or very much (used before words like “
 EI.reading({
   id: 'b2-p1-55', level: 'B2', pass: 1, n: 55,
   title: 'Colour or Color?',
+  image: { q: 'Noah Webster dictionary 1828', auto: true },
   topic: 'language', era: '1828 · 1912 · today', year: 1828, region: 'Britain, United States, Australia, Canada',
   predict: { q: 'Ở Úc, người ta viết “labour” theo kiểu Anh. Nhưng đảng lớn nhất nước lại tên là “Australian Labor Party”, không có chữ u. Theo bạn, vì sao?', o: ['Không ai chắc chắn; có thể chỉ do người lo việc in báo cáo hội nghị', 'Vì luật Úc cấm chữ u', 'Vì đảng được thành lập ở Mỹ'] },
   targets: ['academic~n', 'accent', 'clerk', 'colorful', 'curriculum', 'defense', 'favor~v', 'flavor', 'fulfill', 'harbor', 'honor', 'humor', 'judgment', 'labor', 'license', 'liter', 'offense', 'print~n', 'term~v', 'title~v', 'very~adj', 'way~adv'],

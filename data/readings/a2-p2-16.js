@@ -1,6 +1,7 @@
 EI.reading({
   id: 'a2-p2-16', level: 'A2', pass: 2, n: 16,
   title: 'The Volcano and the Monster',
+  image: { q: 'Tambora volcano caldera', auto: true },
   topic: 'nature', era: '1815–1818', year: 1815, region: 'Indonesia & Switzerland',
   predict: { q: 'Năm 1815, một núi lửa ở Indonesia phun trào. Một năm sau, điều này góp phần làm ra đời một tiểu thuyết nổi tiếng. Đó là cuốn nào?', o: ['Frankenstein', 'Robinson Crusoe', 'Harry Potter'] },
   targets: ['climate', 'cloud', 'sky', 'storm', 'novel', 'author', 'fiction', 'scary', 'character', 'dream', 'fear', 'hero', 'ending', 'series', 'image', 'appear', 'appearance', 'continent', 'foreign', 'abroad', 'dark', 'disaster', 'birth'],

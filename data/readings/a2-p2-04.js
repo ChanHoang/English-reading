@@ -1,6 +1,7 @@
 EI.reading({
   id: 'a2-p2-04', level: 'A2', pass: 2, n: 4,
   title: 'The Glue That Did Not Hold',
+  image: { q: 'Post-it notes', auto: true },
   topic: 'work', era: '1968–1980', year: 1968, region: 'USA',
   predict: { q: 'Năm 1968, một nhà hóa học ở công ty 3M làm ra một loại keo rất yếu. Theo bạn, loại keo “thất bại” ấy về sau trở thành gì?', o: ['Giấy nhớ Post-it', 'Băng keo điện', 'Keo dán gỗ'] },
   targets: ['colleague', 'boss', 'manager', 'manage', 'assistant', 'secretary', 'conference', 'organization', 'professional', 'suggest', 'suggestion', 'support', 'decision', 'discussion', 'disagree', 'process', 'helpful', 'sort', 'chemistry', 'method', 'use', 'purpose', 'react', 'stupid', 'bit', 'accept'],

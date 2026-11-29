@@ -18,6 +18,7 @@ secondly|adv|/ˈsekəndli/|used to give the second point in a list|{Secondly}, w
 EI.reading({
   id: 'a2-p1-36', level: 'A2', pass: 1, n: 36,
   title: 'From a Penny Stamp to a Christmas Text',
+  image: { q: 'Penny Black stamp', auto: true },
   topic: 'life', era: '1840 · 1992', year: 1840, region: 'Britain',
   predict: { q: 'Trước năm 1840 ở Anh, ai trả tiền gửi thư?', o: ['Người nhận thư', 'Người gửi thư', 'Không ai cả'] },
   targets: ['stamp', 'mail', 'penny', 'print', 'printer', 'sheet', 'electronic', 'chat', 'tablet', 'download', 'profile', 'firstly', 'secondly'],

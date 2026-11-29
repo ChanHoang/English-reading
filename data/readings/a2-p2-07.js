@@ -1,6 +1,7 @@
 EI.reading({
   id: 'a2-p2-07', level: 'A2', pass: 2, n: 7,
   title: 'A Wheel Bigger Than Paris',
+  image: { q: 'Ferris Wheel 1893 Chicago', auto: true },
   topic: 'engineering', era: '1893', year: 1893, region: 'USA',
   predict: { q: 'Năm 1893, Chicago muốn có một công trình đánh bại tháp Eiffel. Một kỹ sư 33 tuổi đề xuất gì?', o: ['Một vòng quay khổng lồ chở người', 'Một tháp cao hơn tháp Eiffel', 'Một cây cầu dài nhất thế giới'] },
   targets: ['wheel', 'ride', 'engine', 'vehicle', 'enormous', 'structure', 'round', 'owner', 'businessman', 'designer', 'director', 'lucky', 'look', 'bright', 'circle', 'attractive', 'advertise', 'advertisement', 'advertising', 'drop', 'experience', 'major', 'poster'],

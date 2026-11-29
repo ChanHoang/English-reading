@@ -28,6 +28,7 @@ loose|adj|/luːs/|not firmly fixed; also not tight; also not exact|One of the sc
 EI.reading({
   id: 'b2-p1-36', level: 'B2', pass: 1, n: 36,
   title: 'The Day the Solar System Lost a Planet',
+  image: { q: 'Pluto New Horizons', auto: true },
   topic: 'space', era: '2001–2025', year: 2006, region: 'Czech Republic (Prague)',
   predict: { q: 'Năm 2006, các nhà thiên văn bỏ phiếu và Sao Diêm Vương không còn là hành tinh. Theo bạn, vì sao?', o: ['Nó không đáp ứng một trong ba tiêu chí mới: “dọn sạch” vùng quỹ đạo của mình', 'Nó bị phát hiện là một ngôi sao', 'Nó đã biến mất khỏi Hệ Mặt Trời'] },
   targets: ['absolute', 'broad', 'classify', 'consideration', 'criterion', 'critically', 'emotionally', 'institution', 'loose', 'membership', 'objective', 'offend', 'opposed', 'opposition', 'passionate', 'perspective', 'representative', 'resolution', 'revision', 'session', 'stance', 'tendency', 'viewpoint', 'voting'],

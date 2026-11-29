@@ -1,6 +1,7 @@
 EI.reading({
   id: 'b1-p2-01', level: 'B1', pass: 2, n: 1,
   title: 'The Factory Worker Who Flew to Space',
+  image: { q: 'Valentina Tereshkova', auto: true },
   topic: 'space', era: '1937–1963', year: 1963, region: 'Soviet Union',
   predict: { q: 'Năm 1963, Valentina Tereshkova, một công nhân nhà máy dệt, trở thành người phụ nữ đầu tiên bay vào vũ trụ. Theo bạn, sở thích nào giúp cô được chọn?', o: ['Nhảy dù', 'Lái máy bay', 'Leo núi'] },
   targets: ['childhood', 'cotton', 'experienced', 'aim', 'candidate', 'eventually', 'signal', 'nation', 'combine', 'total', 'scientific', 'atmosphere', 'approximately', 'achievement', 'remain', 'previous'],

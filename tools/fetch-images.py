@@ -3,6 +3,8 @@
 
 Each reading may have  image: { q: 'search words' }  or  image: { file: 'Commons file name.jpg', cap: '…', alt: '…' }.
 
+  q + auto: true -> the first freely licensed search result (at least 500 px wide) is used directly, no review.
+             If nothing is found, img/index.js keeps an empty entry for that search so it is not tried again.
   q only  -> a review sheet: tools/img-review/<id>.jpg (numbered thumbnails) and <id>.json (file names, licences).
              Only freely licensed files are listed: public domain, CC0, CC BY, CC BY-SA. NC and ND licences are skipped.
   file    -> img/<id>.webp (at most 960 px wide) and an entry in img/index.js with the author and licence that
@@ -70,7 +72,7 @@ def meta(page):
     g = lambda k: text((em.get(k) or {}).get('value', ''))
     return {'title': page.get('title', '')[5:], 'thumb': ii.get('thumburl'), 'w': ii.get('thumbwidth'), 'h': ii.get('thumbheight'),
             'by': g('Artist')[:160], 'lic': g('LicenseShortName'), 'lu': g('LicenseUrl'), 'desc': g('ImageDescription')[:300],
-            'date': g('DateTimeOriginal')[:40], 'src': ii.get('descriptionurl', '')}
+            'date': g('DateTimeOriginal')[:40], 'src': ii.get('descriptionurl', ''), 'ow': ii.get('width') or 0}
 
 
 def free(lic):
@@ -113,10 +115,25 @@ def review(it):
     print('review', it['id'], len(cands), 'candidates')
 
 
-def fetch(it, ix):
+def auto(it, ix):
+    r = api(action='query', generator='search', gsrsearch=it['q'] + ' filetype:bitmap', gsrnamespace=6, gsrlimit=15,
+            prop='imageinfo', iiprop='url|extmetadata|size|mime', iiurlwidth=WIDTH)
+    pages = sorted((r.get('query') or {}).get('pages', []), key=lambda p: p.get('index', 0))
+    for page in pages:
+        m = meta(page)
+        if m['thumb'] and m['ow'] >= 500 and free(m['lic']) and fetch(it, ix, page):
+            ix[it['id']]['q'] = it['q']
+            return True
+    ix[it['id']] = {'q': it['q'], 'f': ''}
+    print('NOTHING FOUND:', it['id'], it['q'])
+    return False
+
+
+def fetch(it, ix, page=None):
     from PIL import Image
-    r = api(action='query', titles='File:' + it['file'], prop='imageinfo', iiprop='url|extmetadata|size|mime', iiurlwidth=WIDTH)
-    page = r['query']['pages'][0]
+    if page is None:
+        r = api(action='query', titles='File:' + it['file'], prop='imageinfo', iiprop='url|extmetadata|size|mime', iiurlwidth=WIDTH)
+        page = r['query']['pages'][0]
     if page.get('missing') or not page.get('imageinfo'):
         print('MISSING on Commons:', it['id'], it['file'])
         return False
@@ -149,12 +166,13 @@ def fetch(it, ix):
 
 def plan():
     its, ix = items(), read_index()
-    want = {it['id'] for it in its if it['file']}
+    want = {it['id'] for it in its if it['file'] or it['auto']}
+    todo_auto = [it for it in its if not it['file'] and it['auto'] and it['q'] and ix.get(it['id'], {}).get('q') != it['q']]
     todo_fetch = [it for it in its if it['file'] and (ix.get(it['id'], {}).get('t', '').replace('_', ' ') != it['file'].replace('_', ' ')
                                                        or not os.path.exists(os.path.join(IMG, it['id'] + '.webp')))]
     todo_rev = []
     for it in its:
-        if it['file'] or not it['q']:
+        if it['file'] or it['auto'] or not it['q']:
             continue
         try:
             if json.load(open(os.path.join(REV, it['id'] + '.json'), encoding='utf8')).get('q') == it['q']:
@@ -163,22 +181,24 @@ def plan():
             pass
         todo_rev.append(it)
     stale = [k for k in ix if k not in want]
-    return its, ix, todo_fetch, todo_rev, stale
+    return its, ix, todo_fetch, todo_rev, stale, todo_auto
 
 
 def main():
-    its, ix, todo_fetch, todo_rev, stale = plan()
+    its, ix, todo_fetch, todo_rev, stale, todo_auto = plan()
     if '--check' in sys.argv:
         for it in todo_fetch:
             print('to fetch:', it['id'], it['file'])
         for it in todo_rev:
             print('to review:', it['id'], it['q'])
+        for it in todo_auto:
+            print('to search and fetch:', it['id'], it['q'])
         for k in stale:
             print('stale:', k)
-        sys.exit(1 if (todo_fetch or todo_rev or stale) else 0)
+        sys.exit(1 if (todo_fetch or todo_rev or stale or todo_auto) else 0)
     for k in stale:
-        p = os.path.join(IMG, ix[k]['f'])
-        if os.path.exists(p):
+        p = os.path.join(IMG, ix[k].get('f') or '-')
+        if ix[k].get('f') and os.path.exists(p):
             os.remove(p)
         del ix[k]
         print('removed', k)
@@ -187,6 +207,14 @@ def main():
             fetch(it, ix)
         except Exception as e:  # noqa: BLE001 - one bad file must not stop the others
             print('FAILED', it['id'], it['file'], e)
+        time.sleep(1)
+    for i, it in enumerate(todo_auto):
+        try:
+            auto(it, ix)
+        except Exception as e:  # noqa: BLE001
+            print('FAILED auto', it['id'], e)
+        if i % 20 == 19:
+            write_index(ix)
         time.sleep(1)
     write_index(ix)
     for it in todo_rev:

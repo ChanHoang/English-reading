@@ -25,6 +25,7 @@ trouble~v|v|/ˈtrʌbl/|to make somebody worried or upset|The test results {troub
 EI.reading({
   id: 'b2-p1-57', level: 'B2', pass: 1, n: 57,
   title: 'Yellow, Take It Easy',
+  image: { q: 'referee yellow card', auto: true },
   topic: 'sport', era: '1962 · 1966 · 1970', year: 1966, region: 'England, Chile, Mexico',
   predict: { q: 'Thẻ vàng và thẻ đỏ trong bóng đá chỉ có từ năm 1970. Người nghĩ ra chúng lấy ý tưởng từ đâu?', o: ['Từ đèn giao thông, khi đang lái xe về nhà', 'Từ một trò chơi bài', 'Từ cờ của một đội bóng'] },
   targets: ['association', 'back~v', 'blow~n', 'booking', 'chair~v', 'close~n', 'dive', 'divide~n', 'host~v', 'impressed~adj', 'kit', 'national~n', 'official~n', 'outfit', 'referee', 'round~n', 'spot~v', 'stage~v', 'stand~n', 'trip~v', 'trouble~v'],

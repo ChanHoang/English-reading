@@ -10,6 +10,7 @@ musical~n|n|/ˈmjuːzɪkl/|a play or film in which part of the story is told wit
 EI.reading({
   id: 'b1-p1-43', level: 'B1', pass: 1, n: 43,
   title: 'The Real Family Behind The Sound of Music',
+  image: { q: 'von Trapp family singers', auto: true },
   topic: 'culture', era: '1905–1987', year: 1938, region: 'Austria',
   predict: { q: 'Trong phim “The Sound of Music”, gia đình von Trapp trốn khỏi Áo bằng cách vượt núi. Ngoài đời thật, họ rời đi bằng cách nào?', o: ['Đi tàu hỏa', 'Đi máy bay', 'Đi bộ qua núi, giống trong phim'] },
   targets: ['act~n', 'album', 'curtain', 'following~n', 'gentleman', 'musical~n'],

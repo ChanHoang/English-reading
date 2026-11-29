@@ -28,6 +28,7 @@ wise|adj|/waɪz/|able to make good decisions because of knowledge and experience
 EI.reading({
   id: 'b2-p1-34', level: 'B2', pass: 1, n: 34,
   title: 'The Village That Stayed',
+  image: { q: 'Eyam plague village cottages', auto: true },
   topic: 'history', era: '1601–1700', year: 1666, region: 'England (Derbyshire)',
   predict: { q: 'Năm 1665, dịch hạch đến làng Eyam ở Anh qua một kiện vải từ London. Theo truyền thống, dân làng đã làm gì để dịch không lan sang các làng khác?', o: ['Tự cách ly cả làng, không ai ra ngoài ranh giới', 'Bỏ làng chạy lên núi', 'Đốt hết nhà cửa'] },
   targets: ['annually', 'beg', 'comfort', 'convey', 'dare', 'deposit', 'depart', 'drag', 'formerly', 'minister', 'miserable', 'necessity', 'perceive', 'pity', 'somewhat', 'soul', 'spite', 'spiritual', 'suffering', 'surrounding', 'terrify', 'truly', 'urge', 'wise'],

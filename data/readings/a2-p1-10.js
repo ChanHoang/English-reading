@@ -1,6 +1,7 @@
 EI.reading({
   id: 'a2-p1-10', level: 'A2', pass: 1, n: 10,
   title: 'Half Asleep, Half Awake',
+  image: { q: 'bottlenose dolphin sleeping', auto: true },
   topic: 'nature', era: 'today', year: null, region: 'ocean',
   predict: { q: 'Cá heo sống dưới nước nhưng phải ngoi lên để thở. Theo bạn, cá heo ngủ như thế nào?', o: ['Ngủ rất ngắn, vài phút mỗi lần, cả hai mắt nhắm', 'Một nửa bộ não ngủ, nửa kia thức', 'Cá heo không bao giờ ngủ'] },
   targets: ['asleep', 'rest', 'active', 'pattern', 'mind', 'dream', 'ability', 'behave', 'seem', 'instead', 'especially', 'actually', 'either', 'half', 'record', 'wave', 'attention', 'movement', 'condition', 'normally', 'flying', 'middle', 'outside', 'quietly'],

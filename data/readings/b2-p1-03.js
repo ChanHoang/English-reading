@@ -28,6 +28,7 @@ widely|adv|/ˈwaɪdli/|by a lot of people; in many places|This method is {widely
 EI.reading({
   id: 'b2-p1-03', level: 'B2', pass: 1, n: 3,
   title: 'The Doctor Who Drank the Proof',
+  image: { q: 'Helicobacter pylori', auto: true },
   topic: 'science', era: '1981–2005', year: 1984, region: 'Australia',
   predict: { q: 'Năm 1984, một bác sĩ trẻ ở Úc tự uống một cốc chứa vi khuẩn. Theo bạn, ông muốn chứng minh điều gì?', o: ['Vi khuẩn, chứ không phải căng thẳng, gây ra bệnh loét dạ dày', 'Vi khuẩn đó hoàn toàn vô hại', 'Một loại thuốc mới có tác dụng'] },
   targets: ['accidentally', 'acid', 'bacteria', 'cancer', 'controversial', 'conventional', 'cure', 'deliberately', 'determination', 'establish', 'funding', 'harmful', 'hypothesis', 'infection', 'insist', 'presence', 'proof', 'recognition', 'recover', 'surgery', 'swallow', 'tissue', 'trial', 'widely'],

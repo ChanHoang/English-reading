@@ -1,6 +1,7 @@
 EI.reading({
   id: 'a2-p1-16', level: 'A2', pass: 1, n: 16,
   title: 'The Dog Walk That Gave Us Velcro',
+  image: { q: 'Velcro hook and loop close up', auto: true },
   topic: 'engineering', era: '1941–1955', year: 1941, region: 'Switzerland',
   predict: { q: 'Ý tưởng làm ra miếng dán Velcro (xé dán) đến từ đâu?', o: ['Từ một chiếc máy trong nhà máy dệt', 'Từ những quả gai bám vào quần và lông chó sau một chuyến đi bộ', 'Từ một thí nghiệm của NASA'] },
   targets: ['material', 'nature', 'copy', 'pick', 'carefully', 'button', 'tie', 'plastic', 'everyday', 'clothing', 'toy', 'easily', 'last', 'yet', 'lock', 'able', 'structure', 'kid', 'throw', 'round', 'progress'],

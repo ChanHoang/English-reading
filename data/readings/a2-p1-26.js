@@ -12,6 +12,7 @@ community|n|/kəˈmjuːnəti/|the people who live in one area, or a group of peo
 EI.reading({
   id: 'a2-p1-26', level: 'A2', pass: 1, n: 26,
   title: 'A Hello in Vietnamese, Far Out in Space',
+  image: { q: 'Voyager Golden Record', auto: true },
   topic: 'space', era: '1977 · nay', year: 1977, region: 'space',
   predict: { q: 'Năm 1977, NASA đưa vào không gian một chiếc đĩa có lời chào bằng 55 ngôn ngữ. Có tiếng Việt không?', o: ['Có', 'Không', 'Chỉ có tiếng Anh'] },
   targets: ['laughter', 'distance', 'assistant', 'musician', 'classical', 'variety', 'community'],

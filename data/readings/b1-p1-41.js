@@ -12,6 +12,7 @@ sexual|adj|/ˈsekʃuəl/|connected with the way in which a male and a female ani
 EI.reading({
   id: 'b1-p1-41', level: 'B1', pass: 1, n: 41,
   title: 'Dolly, the Sheep With Three Mothers',
+  image: { q: 'Dolly the sheep National Museum of Scotland', auto: true },
   topic: 'science', era: '1996–2017', year: 1996, region: 'United Kingdom',
   predict: { q: 'Cừu Dolly (1996) đặc biệt vì sao?', o: ['Là động vật có vú đầu tiên được nhân bản từ tế bào của một con vật trưởng thành', 'Là con cừu sống lâu nhất thế giới', 'Là con cừu đầu tiên được đưa vào vũ trụ'] },
   targets: ['age~v', 'average~v', 'chest', 'clear~v', 'deep~adv', 'next~n', 'normal~n', 'sexual'],

@@ -19,11 +19,8 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 | v0.8 | B2 · Pass 1, phần 2 | 20 bài, 480 từ B2 (`tasks/v0.8.md`) | Xong |
 | v0.9 | B2 · Pass 1, phần 3 | 13 bài, 253 từ B2; ngữ pháp B2 nhóm 2 (`tasks/v0.9.md`). Còn khoảng 235 mục B2, xem `DECISIONS.md` §34 | Xong |
 | v0.10 | B2 · Pass 1, phần 4 | 17 bài, 234 mục từ B2 còn lại (phần lớn dùng khóa nghĩa): **đủ 1.424/1.424 mục B2 nội dung** (`tasks/v0.10.md`) | Xong |
-| v0.11 | C1 · Pass 1, phần 1 | Khoảng 18 bài (1.300–1.600 từ/bài), khoảng 440 từ C1 | Chưa làm |
-| v0.12 | C1 · Pass 1, phần 2 | Khoảng 18 bài, khoảng 440 từ C1 | Chưa làm |
-| v1.0 | C1 · Pass 1, phần 3 | Khoảng 18 bài, khoảng 430 từ C1 còn lại: **đủ bộ từ A2–C1** | Chưa làm |
 
-Sau v1.0 (tùy chọn): Pass 2 cho B2 và C1, theo cùng cách đánh số (v1.1, v1.2…).
+**C1 đã bỏ khỏi kế hoạch hiện tại** (chủ dự án, 2026-11-29). Kế hoạch C1 cũ (v0.11, v0.12, v1.0: khoảng 54 bài, khoảng 1.310 từ C1) chỉ còn để tham khảo nếu sau này làm lại. Có thể làm sau: Pass 2 cho B2.
 
 ## Nhật ký phiên bản
 

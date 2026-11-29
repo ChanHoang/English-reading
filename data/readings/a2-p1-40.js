@@ -14,6 +14,7 @@ biology|n|/baɪˈɑːlədʒi/|the study of living things, for example animals an
 EI.reading({
   id: 'a2-p1-40', level: 'A2', pass: 1, n: 40,
   title: 'The First Space Travelers Were Not People',
+  image: { q: 'Laika dog Sputnik 2', auto: true },
   topic: 'space', era: '1947–1998', year: 1947, region: 'USA & Soviet Union',
   predict: { q: 'Những sinh vật đầu tiên lên vũ trụ là gì?', o: ['Ruồi giấm', 'Chó', 'Khỉ'] },
   targets: ['fly', 'monkey', 'frog', 'spider', 'pet', 'teenage', 'feed', 'biology', 'sense'],

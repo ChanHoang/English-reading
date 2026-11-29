@@ -27,6 +27,7 @@ all right|adj, adv, exclamation|/ˌɔːl ˈraɪt/|well, safe or good enough; als
 EI.reading({
   id: 'a2-p1-30', level: 'A2', pass: 1, n: 30,
   title: 'Eleven Days Without Agatha Christie',
+  image: { q: 'Agatha Christie 1926', auto: true },
   topic: 'culture', era: '1926', year: 1926, region: 'England',
   predict: { q: 'Năm 1926, nhà văn trinh thám Agatha Christie mất tích 11 ngày. Bà được tìm thấy ở đâu?', o: ['Trong một khách sạn, dưới một cái tên khác', 'Dưới đáy một cái hồ', 'Ở nhà một người bạn tại Pháp'] },
   targets: ['author', 'novel', 'fiction', 'divorced', 'marry', 'wedding', 'lake', 'stay', 'relationship', 'appearance', 'suppose', 'definitely', 'comment', 'talk', 'drive', 'later', 'stage', 'audience', 'drama', 'anyway', 'anywhere', 'all right'],

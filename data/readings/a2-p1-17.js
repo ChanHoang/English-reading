@@ -1,6 +1,7 @@
 EI.reading({
   id: 'a2-p1-17', level: 'A2', pass: 1, n: 17,
   title: 'The Lost City That Was Never Lost',
+  image: { q: 'Machu Picchu', auto: true },
   topic: 'history', era: '1450 · 1911', year: 1911, region: 'Peru',
   predict: { q: 'Năm 1911, nhà nghiên cứu Mỹ Hiram Bingham lên tới Machu Picchu. Ai đã dẫn ông đến những bức tường đá?', o: ['Một nhóm lính Peru', 'Một cậu bé sống ngay trên núi', 'Một nhà khoa học châu Âu'] },
   targets: ['stone', 'valley', 'guide', 'farm', 'site', 'argue', 'forest', 'recently', 'belong', 'based', 'collect', 'document', 'rather', 'along', 'flat', 'following', 'disagree', 'clear', 'contain', 'lost'],

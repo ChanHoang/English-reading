@@ -9,6 +9,7 @@ between|prep, adv|/bɪˈtwiːn/|in the space or time that separates two things o
 EI.reading({
   id: 'a2-p1-51', level: 'A2', pass: 1, n: 51,
   title: 'The First Airline',
+  image: { q: 'Benoist XIV airboat 1914 St. Petersburg', auto: true },
   topic: 'travel', era: '1914', year: 1914, region: 'Florida, USA',
   predict: { q: 'Chuyến bay chở khách theo lịch của hãng hàng không đầu tiên (năm 1914) kéo dài bao lâu?', o: ['23 phút', '3 giờ', '12 giờ'] },
   targets: ['airline', 'direct', 'gate', 'between'],

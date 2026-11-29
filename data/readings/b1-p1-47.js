@@ -9,6 +9,7 @@ repair~n|n|/rɪˈper/|work that you do to fix something that is broken or damage
 EI.reading({
   id: 'b1-p1-47', level: 'B1', pass: 1, n: 47,
   title: 'The Brown Candy Test',
+  image: { q: 'Van Halen 1978', auto: true },
   topic: 'work', era: '1972–2020', year: 1982, region: 'United States',
   predict: { q: 'Ban nhạc rock Van Halen ghi trong hợp đồng: “Không được có kẹo M&M màu nâu ở hậu trường.” Theo bạn, vì sao?', o: ['Để kiểm tra xem bên tổ chức có đọc kỹ hợp đồng không', 'Vì ca sĩ bị dị ứng màu nâu', 'Vì kẹo nâu đắt hơn'] },
   targets: ['clause', 'drum', 'extra~n', 'indoor', 'repair~n'],

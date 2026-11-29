@@ -28,6 +28,7 @@ undergo|v|/ˌʌndərˈɡoʊ/|to experience something, especially a change or a m
 EI.reading({
   id: 'b2-p1-31', level: 'B2', pass: 1, n: 31,
   title: 'The Loneliest Creature in the World',
+  image: { q: 'Lonesome George tortoise', auto: true },
   topic: 'nature', era: '1961–1990', year: 1971, region: 'Ecuador (Galápagos Islands)',
   predict: { q: 'Năm 1971, một nhà khoa học tìm thấy một con rùa khổng lồ trên một hòn đảo ở Galápagos, nơi loài rùa này được cho là đã tuyệt chủng. Theo bạn, vì sao gần như không còn con nào?', o: ['Con người săn bắt chúng, rồi đàn dê được thả lên đảo ăn hết cây cỏ', 'Một ngọn núi lửa phun trào', 'Chúng bị bệnh do khí hậu lạnh'] },
   targets: ['anniversary', 'attachment', 'awareness', 'biological', 'creature', 'distinct', 'elderly', 'evolution', 'evolve', 'extensively', 'gene', 'genetic', 'habitat', 'icon', 'inherit', 'invade', 'mate', 'nearby', 'seek', 'species', 'surround', 'sustainable', 'thus', 'undergo'],

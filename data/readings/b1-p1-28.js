@@ -21,6 +21,7 @@ will|n|/wɪl/|the strong wish and ability to do what you want, even when it is h
 EI.reading({
   id: 'b1-p1-28', level: 'B1', pass: 1, n: 28,
   title: 'Water in One Hand',
+  image: { q: 'Helen Keller Anne Sullivan', auto: true },
   topic: 'language', era: '1880–1968', year: 1887, region: 'United States',
   predict: { q: 'Helen Keller bị mù và điếc từ khi 19 tháng tuổi. Bạn đoán cô hiểu ra “mọi thứ đều có tên” nhờ thứ gì?', o: ['Nước chảy qua tay', 'Một cuốn sách in nổi', 'Một bản nhạc'] },
   targets: ['confuse', 'continuous', 'cottage', 'definition', 'dislike', 'educate', 'educated', 'happiness', 'intelligence', 'kick', 'lip', 'place', 'pleasure', 'spoken', 'throat', 'tongue', 'will'],

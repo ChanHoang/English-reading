@@ -7,6 +7,7 @@ water~v|v|/ˈwɔːtər/|(of the eyes) to become wet, for example because of smok
 EI.reading({
   id: 'b1-p1-52', level: 'B1', pass: 1, n: 52,
   title: 'Your Body Moves Before You Think',
+  image: { q: 'patellar reflex test', auto: true },
   topic: 'body', era: '1875–today', year: 1888, region: 'Europe and the United States',
   predict: { q: 'Khi bác sĩ gõ nhẹ dưới đầu gối, chân bạn tự đá lên. Tín hiệu đó được xử lý ở đâu?', o: ['Ở tủy sống', 'Ở não, sau khi bạn suy nghĩ', 'Ngay trong đầu gối'] },
   targets: ['knock~n', 'toe', 'water~v'],

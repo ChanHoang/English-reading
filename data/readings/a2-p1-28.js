@@ -33,6 +33,7 @@ organize|v|/ˈɔːrɡənaɪz/|to plan something and get it ready|Who will {organ
 EI.reading({
   id: 'a2-p1-28', level: 'A2', pass: 1, n: 28,
   title: 'Four Days of Work, Five Days of Pay',
+  image: { q: 'office workers desk', auto: true },
   topic: 'work', era: '2022–2024', year: 2022, region: 'Britain',
   predict: { q: 'Năm 2022, 61 công ty ở Anh cho nhân viên làm 4 ngày một tuần mà vẫn giữ nguyên lương. Sau 6 tháng, bao nhiêu công ty muốn làm tiếp?', o: ['56 trên 61', 'Khoảng một nửa', 'Không công ty nào'] },
   targets: ['employee', 'employer', 'employ', 'salary', 'pay', 'boss', 'schedule', 'task', 'organization', 'survey', 'per cent', 'benefit', 'advantage', 'working', 'lifestyle', 'option', 'choice', 'depend', 'affect', 'factor', 'achieve', 'involve', 'less', 'care', 'service', 'suggestion', 'experience', 'organize'],

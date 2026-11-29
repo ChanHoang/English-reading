@@ -19,6 +19,7 @@ further|adj|/ˈfɜːrðər/|more; extra|For {further} information, please call m
 EI.reading({
   id: 'a2-p1-35', level: 'A2', pass: 1, n: 35,
   title: 'What the Iceman’s Body Tells Us',
+  image: { q: 'Otzi iceman reconstruction', auto: true },
   topic: 'body', era: 'khoảng 3300 TCN', year: -3300, region: 'Italy & Austria',
   predict: { q: 'Năm 1991, người ta tìm thấy xác một người đàn ông trong băng trên dãy Alps. Ông sống cách đây bao lâu?', o: ['Khoảng 5.300 năm', 'Khoảng 500 năm', 'Khoảng 50 năm'] },
   targets: ['knee', 'ankle', 'pain', 'belt', 'male', 'fat', 'light', 'smoke', 'sock', 'dentist', 'climate', 'look', 'wait', 'further'],

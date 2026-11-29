@@ -23,6 +23,7 @@ introduction|n|/ˌɪntrəˈdʌkʃn/|the act of bringing something new into a pla
 EI.reading({
   id: 'a2-p1-33', level: 'A2', pass: 1, n: 33,
   title: 'A Hundred Years in a Bowl of Pho',
+  image: { q: 'pho bo Hanoi', auto: true },
   topic: 'food', era: '1900s · nay', year: 1908, region: 'Vietnam',
   predict: { q: 'Phở xuất hiện khoảng bao giờ?', o: ['Đầu thế kỷ 20', 'Từ thời nhà Lý', 'Sau năm 1975'] },
   targets: ['beef', 'bean', 'sauce', 'spoon', 'chef', 'cook', 'traditional', 'corner', 'recommend', 'shoulder', 'farming', 'everywhere', 'quantity', 'close', 'use', 'background', 'particular', 'introduction'],

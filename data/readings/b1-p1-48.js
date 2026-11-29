@@ -7,6 +7,7 @@ wave~v|v|/weɪv/|to move your hand from side to side in the air to say hello or 
 EI.reading({
   id: 'b1-p1-48', level: 'B1', pass: 1, n: 48,
   title: 'An Appointment at Three O’Clock',
+  image: { q: 'Grace Kelly Prince Rainier', auto: true },
   topic: 'life', era: '1929–1956', year: 1956, region: 'Monaco',
   predict: { q: 'Năm 1955, ngôi sao Hollywood Grace Kelly gặp Hoàng tử Rainier của Monaco lần đầu. Cuộc gặp đó do ai sắp xếp?', o: ['Một tạp chí ảnh của Pháp', 'Bố mẹ của hai người', 'Một hãng phim Hollywood'] },
   targets: ['appointment', 'princess', 'wave~v'],

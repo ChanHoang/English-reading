@@ -1,6 +1,7 @@
 EI.reading({
   id: 'a2-p1-12', level: 'A2', pass: 1, n: 12,
   title: 'The Doctor Who Asked Doctors to Wash Their Hands',
+  image: { q: 'Ignaz Semmelweis', auto: true },
   topic: 'science', era: '1847', year: 1847, region: 'Austria',
   predict: { q: 'Năm 1847, một bác sĩ ở Vienna tìm ra cách làm giảm mạnh số sản phụ tử vong. Theo bạn, các đồng nghiệp đã phản ứng thế nào?', o: ['Họ cảm ơn và làm theo ngay', 'Phần lớn không tin và không làm theo', 'Họ trao cho ông một giải thưởng'] },
   targets: ['birth', 'rate', 'knife', 'colleague', 'professor', 'director', 'accept', 'refuse', 'argument', 'suggest', 'drop', 'smell', 'dead', 'unhappy', 'connect', 'clearly', 'support', 'worried', 'beat', 'training', 'soap', 'permission', 'single'],

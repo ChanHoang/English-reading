@@ -18,6 +18,7 @@ rating|n|/ˈreɪtɪŋ/|a measurement of how good, strong, powerful or popular so
 EI.reading({
   id: 'b2-p1-61', level: 'B2', pass: 1, n: 61,
   title: 'From Billiard Balls to Phone Cases',
+  image: { q: 'injection molding machine', auto: true },
   topic: 'work', era: '1863 · 1872 · 1946', year: 1872, region: 'United States',
   predict: { q: 'Máy ép phun nhựa đầu tiên (1872) ra đời gần như vì một trò chơi. Đó là trò gì?', o: ['Bi-a: người ta cần vật liệu thay ngà voi làm bi', 'Bóng đá', 'Cờ vua'] },
   targets: ['burn~n', 'current~n', 'even~adj', 'feed~n', 'fix~n', 'hold~n', 'litter', 'make~n', 'matching~adj', 'material~adj', 'mechanic', 'negative~n', 'positive~n', 'rating'],

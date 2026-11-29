@@ -1,6 +1,7 @@
 EI.reading({
   id: 'a2-p2-17', level: 'A2', pass: 2, n: 17,
   title: 'The Team That Was Too Good',
+  image: { q: 'Dick, Kerr Ladies football', auto: true },
   topic: 'sport', era: '1917–1971', year: 1920, region: 'England',
   predict: { q: 'Năm 1920, một đội bóng đá nữ ở Anh thu hút khoảng 53.000 khán giả. Một năm sau, Liên đoàn Bóng đá Anh (FA) đã làm gì?', o: ['Cấm phụ nữ đá bóng trên sân của các câu lạc bộ thành viên', 'Trao cúp cho đội nữ', 'Lập giải vô địch nữ'] },
   targets: ['soccer', 'fan', 'ground', 'female', 'male', 'hit', 'throw', 'jump', 'physical', 'active', 'charity', 'against', 'fair', 'public', 'society', 'social', 'score', 'shout', 'loud', 'loudly', 'injury', 'knee', 'ankle', 'hurt'],

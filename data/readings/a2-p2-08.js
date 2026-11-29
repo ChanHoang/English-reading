@@ -1,6 +1,7 @@
 EI.reading({
   id: 'a2-p2-08', level: 'A2', pass: 2, n: 8,
   title: 'Spiders in the Sky',
+  image: { q: 'spider ballooning', auto: true },
   topic: 'science', era: '1832 · 2018', year: 2018, region: 'Britain',
   predict: { q: 'Nhện không có cánh. Theo một nghiên cứu năm 2018, điều gì giúp chúng bay lên trời?', o: ['Điện trong không khí', 'Ánh nắng mặt trời', 'Tiếng ồn'] },
   targets: ['spider', 'insect', 'web', 'electric', 'electrical', 'wave', 'frog', 'monkey', 'fly', 'nature', 'hide', 'danger', 'forest', 'grass', 'wood', 'valley', 'lake', 'identify', 'predict', 'itself', 'little', 'fun', 'plant'],

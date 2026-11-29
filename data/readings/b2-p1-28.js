@@ -28,6 +28,7 @@ timing|n|/ˈtaɪmɪŋ/|the choice of the right time or speed for something to ha
 EI.reading({
   id: 'b2-p1-28', level: 'B2', pass: 1, n: 28,
   title: 'Sushi on a Moving Belt',
+  image: { q: 'conveyor belt sushi', auto: true },
   topic: 'food', era: '1946–1960', year: 1958, region: 'Japan (Osaka)',
   predict: { q: 'Người phát minh ra nhà hàng sushi băng chuyền lấy ý tưởng từ đâu?', o: ['Từ băng chuyền chở chai bia trong một nhà máy bia', 'Từ dây chuyền lắp ráp ô tô', 'Từ băng chuyền hành lý ở sân bay'] },
   targets: ['affordable', 'automatic', 'counter', 'curve', 'efficiently', 'enjoyable', 'expansion', 'founder', 'increasingly', 'initial', 'innovative', 'mechanism', 'nowadays', 'operate', 'overseas', 'portion', 'preference', 'raw', 'relatively', 'select', 'selection', 'shaped', 'tag', 'timing'],

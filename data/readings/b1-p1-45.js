@@ -7,6 +7,7 @@ fold|v|/foʊld/|to bend something such as paper or cloth so that one part lies o
 EI.reading({
   id: 'b1-p1-45', level: 'B1', pass: 1, n: 45,
   title: 'The Man Who Gave Paper Life',
+  image: { q: 'Akira Yoshizawa origami', auto: true },
   topic: 'culture', era: '1797–2012', year: 1954, region: 'Japan',
   predict: { q: 'Akira Yoshizawa, bậc thầy origami (gấp giấy) Nhật Bản, lần đầu dùng origami vào việc gì?', o: ['Dạy hình học cho công nhân mới trong nhà máy', 'Trang trí cửa hàng bánh kẹo', 'Làm đồ chơi để bán ở chợ'] },
   targets: ['double~adv', 'educational', 'fold'],

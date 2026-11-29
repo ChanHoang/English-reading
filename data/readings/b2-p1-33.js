@@ -28,6 +28,7 @@ upwards|adv|/ˈʌpwərdz/|toward a higher place or position|The smoke rose {upwa
 EI.reading({
   id: 'b2-p1-33', level: 'B2', pass: 1, n: 33,
   title: 'Too Much to Remember',
+  image: { q: 'Boeing Model 299', auto: true },
   topic: 'engineering', era: '1901–1945', year: 1935, region: 'United States (Ohio)',
   predict: { q: 'Năm 1935, nguyên mẫu máy bay ném bom hiện đại nhất của Boeing rơi ngay khi cất cánh dù phi công rất giàu kinh nghiệm. Theo bạn, vụ tai nạn đã dẫn đến phát minh nào?', o: ['Bảng kiểm tra (checklist) cho phi công', 'Ghế phóng thoát hiểm', 'Hộp đen ghi dữ liệu chuyến bay'] },
   targets: ['activate', 'component', 'contract', 'distract', 'enable', 'enhance', 'evaluation', 'exclude', 'expertise', 'finding', 'firmly', 'fully', 'incorporate', 'multiple', 'otherwise', 'phase', 'precede', 'relevant', 'senior', 'severely', 'significant', 'specialist', 'stall', 'upwards'],

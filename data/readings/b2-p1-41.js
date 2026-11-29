@@ -28,6 +28,7 @@ trading|n|/ˈtreɪdɪŋ/|the activity of buying and selling goods or shares|{Tra
 EI.reading({
   id: 'b2-p1-41', level: 'B2', pass: 1, n: 41,
   title: 'The Year Everyone Wanted Shares',
+  image: { q: 'South Sea Bubble', auto: true },
   topic: 'work', era: '1701–1800', year: 1720, region: 'England (London)',
   predict: { q: 'Năm 1720, giá cổ phiếu của Công ty Biển Nam ở London tăng từ khoảng 128 bảng lên hơn 1.000 bảng chỉ trong vài tháng. Đến tháng 12 năm đó, theo bạn giá còn bao nhiêu?', o: ['Khoảng 124 bảng', 'Khoảng 5.000 bảng', 'Vẫn khoảng 1.000 bảng'] },
   targets: ['bargain', 'bet', 'bias', 'certificate', 'conspiracy', 'corporation', 'decent', 'delighted', 'dishonest', 'economist', 'finance', 'fool', 'golden', 'grand', 'hollow', 'illustration', 'impress', 'lottery', 'offender', 'parallel', 'saving', 'seeker', 'stock', 'trading'],

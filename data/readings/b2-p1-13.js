@@ -28,6 +28,7 @@ widespread|adj|/ˈwaɪdspred/|existing or happening in many places or among many
 EI.reading({
   id: 'b2-p1-13', level: 'B2', pass: 1, n: 13,
   title: 'Food for Pigs, Flowers for a Queen',
+  image: { q: 'Antoine-Augustin Parmentier potato', auto: true },
   topic: 'food', era: '1756–1813', year: 1772, region: 'France',
   predict: { q: 'Giữa thế kỷ 18, phần lớn người Pháp không chịu ăn khoai tây. Theo bạn, vì sao?', o: ['Họ coi khoai tây là thức ăn cho lợn và tin rằng nó gây bệnh', 'Khoai tây quá đắt', 'Pháp không trồng được khoai tây'] },
   targets: ['agriculture', 'armed', 'consumption', 'contest', 'convincing', 'crop', 'curious', 'declare', 'deserve', 'grant', 'hunger', 'nutrition', 'popularity', 'prohibit', 'publicity', 'recall', 'resist', 'revolution', 'scheme', 'shortage', 'starve', 'theft', 'wheat', 'widespread'],

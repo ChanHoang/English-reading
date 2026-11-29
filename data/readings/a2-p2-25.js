@@ -1,6 +1,7 @@
 EI.reading({
   id: 'a2-p2-25', level: 'A2', pass: 2, n: 25,
   title: 'The Number Everyone Wears',
+  image: { q: 'Jackie Robinson Brooklyn Dodgers', auto: true },
   topic: 'sport', era: '1947', year: 1947, region: 'USA',
   predict: { q: 'Mỗi năm vào ngày 15 tháng 4, mọi cầu thủ bóng chày chuyên nghiệp ở Mỹ đều mặc áo số 42. Vì sao?', o: ['Để nhớ cầu thủ da màu đầu tiên của giải đấu lớn thời hiện đại', 'Vì đó là số may mắn', 'Vì một luật mới năm 2020'] },
   targets: ['baseball', 'basketball', 'run', 'officer', 'back', 'president', 'greet', 'second', 'state', 'fit', 'welcome', 'record', 'goal', 'past', 'question', 'any more'],

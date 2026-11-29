@@ -9,6 +9,7 @@ super~adj|adj|/ˈsuːpər/|(informal) very good or very pleasant|We had a {super
 EI.reading({
   id: 'b2-p1-68', level: 'B2', pass: 1, n: 68,
   title: 'The Average Man',
+  image: { q: 'Adolphe Quetelet', auto: true },
   topic: 'body', era: '1832 · 1972 · today', year: 1832, region: 'Belgium, United States',
   predict: { q: 'Chỉ số BMI (cân nặng chia bình phương chiều cao) được một nhà khoa học nghĩ ra năm 1832. Ông ban đầu dùng nó để làm gì?', o: ['Để mô tả “con người trung bình” của xã hội, không phải để khám bệnh', 'Để chọn lính cho quân đội', 'Để tính giá vé tàu'] },
   targets: ['fold~n', 'make-up', 'obesity', 'produce~n', 'super~adj'],

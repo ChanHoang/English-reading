@@ -7,6 +7,7 @@ tip~v|v|/tɪp/|to give somebody an extra amount of money to thank them for a ser
 EI.reading({
   id: 'b1-p1-50', level: 'B1', pass: 1, n: 50,
   title: 'Tall, Grande, Venti',
+  image: { q: 'Starbucks Pike Place original store', auto: true },
   topic: 'food', era: '1971–2018', year: 1987, region: 'United States',
   predict: { q: 'Ở Starbucks, cốc “grande” (tiếng Ý nghĩa là “lớn”) thực ra là cỡ nào?', o: ['Cỡ vừa', 'Cỡ lớn nhất', 'Cỡ nhỏ nhất'] },
   targets: ['apologize', 'medium~adj', 'tip~v'],

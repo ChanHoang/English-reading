@@ -1,6 +1,7 @@
 EI.reading({
   id: 'a2-p2-27', level: 'A2', pass: 2, n: 27,
   title: 'Catching the Flu on Purpose',
+  image: { q: 'ferret', auto: true },
   topic: 'science', era: '1933', year: 1933, region: 'England',
   predict: { q: 'Năm 1933, ba nhà nghiên cứu ở London tìm ra nguyên nhân thật của bệnh cúm. Con vật nào đã giúp họ?', o: ['Chồn sương (ferret)', 'Chuột', 'Khỉ'] },
   targets: ['flu', 'virus', 'researcher', 'drug', 'headache', 'bone', 'raise', 'third', 'best', 'recommend'],

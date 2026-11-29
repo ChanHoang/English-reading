@@ -9,6 +9,7 @@ string|n|/strɪŋ/|thin rope; also one of the thin pieces of metal on a guitar, 
 EI.reading({
   id: 'b1-p1-44', level: 'B1', pass: 1, n: 44,
   title: 'Silent Night: A Song From a Hard Time',
+  image: { q: 'Silent Night chapel Oberndorf', auto: true },
   topic: 'culture', era: '1816–1914', year: 1818, region: 'Austria',
   predict: { q: 'Bài “Silent Night” (Đêm Thánh Vô Cùng) được hát lần đầu năm 1818 với nhạc cụ nào?', o: ['Đàn ghi-ta', 'Đàn organ lớn của nhà thờ', 'Dàn nhạc giao hưởng'] },
   targets: ['killing~n', 'ours', 'pray', 'prayer', 'string'],

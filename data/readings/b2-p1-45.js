@@ -28,6 +28,7 @@ tune|n|/tuːn/|a series of musical notes that are nice to hear and easy to remem
 EI.reading({
   id: 'b2-p1-45', level: 'B2', pass: 1, n: 45,
   title: 'The Concert He Could Not Hear',
+  image: { q: 'Beethoven Ninth Symphony manuscript', auto: true },
   topic: 'culture', era: '1801–1900', year: 1824, region: 'Austria (Vienna)',
   predict: { q: 'Tối 7/5/1824 ở Vienna, Beethoven đứng trên sân khấu trong buổi công diễn đầu tiên bản Giao hưởng số 9 của mình. Khi bản nhạc kết thúc, khán giả vỗ tay vang dội. Theo bạn, Beethoven đã làm gì?', o: ['Ông không biết, đến khi một ca sĩ xoay ông lại', 'Ông lập tức cúi chào khán giả', 'Ông rời sân khấu trước khi nhạc kết thúc'] },
   targets: ['additionally', 'audio', 'ballet', 'being', 'broadly', 'choir', 'clip', 'compose', 'composer', 'conservative', 'format', 'genre', 'heaven', 'ink', 'integrate', 'lyric', 'metaphor', 'notebook', 'opera', 'orchestra', 'progressive', 'sibling', 'sincere', 'tune'],

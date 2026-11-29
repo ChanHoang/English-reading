@@ -26,6 +26,7 @@ various|adj|/ˈveriəs/|several different|We tested the parts at {various} tempe
 EI.reading({
   id: 'b1-p1-24', level: 'B1', pass: 1, n: 24,
   title: 'Thirty-Two Thousand Names',
+  image: { q: 'Kate Sheppard', auto: true },
   topic: 'history', era: '1885–1893', year: 1893, region: 'New Zealand',
   predict: { q: 'Năm 1893, quốc gia tự trị đầu tiên trên thế giới cho tất cả phụ nữ trưởng thành quyền bầu cử. Đó là nước nào?', o: ['New Zealand', 'Anh', 'Mỹ'] },
   targets: ['aged', 'campaign', 'candidate', 'election', 'encourage', 'face', 'force', 'gather', 'head', 'old-fashioned', 'organizer', 'participate', 'peaceful', 'policy', 'politics', 'presentation', 'proper', 'qualify', 'related', 'result', 'supporter', 'various'],

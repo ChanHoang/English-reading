@@ -1,6 +1,7 @@
 EI.reading({
   id: 'a2-p2-13', level: 'A2', pass: 2, n: 13,
   title: 'Dinner in a Bottle',
+  image: { q: 'Nicolas Appert', auto: true },
   topic: 'food', era: '1795–1810', year: 1810, region: 'France',
   predict: { q: 'Chính phủ Pháp treo giải 12.000 franc cho ai tìm ra cách giữ thức ăn lâu ngày. Người thắng giải làm nghề gì?', o: ['Đầu bếp làm bánh kẹo', 'Bác sĩ quân đội', 'Kỹ sư làm hộp thiếc'] },
   targets: ['can', 'oven', 'boil', 'recipe', 'sauce', 'beef', 'bean', 'nut', 'jam', 'lemon', 'biscuit', 'chef', 'cook', 'taste', 'smell', 'fresh', 'oil', 'fat', 'quantity', 'quality', 'store', 'prize', 'contain'],

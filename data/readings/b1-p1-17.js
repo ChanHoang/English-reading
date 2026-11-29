@@ -25,6 +25,7 @@ upset|adj|/ʌpˈset/|unhappy or worried because something bad has happened|She w
 EI.reading({
   id: 'b1-p1-17', level: 'B1', pass: 1, n: 17,
   title: 'The Night the Martians Did Not Land',
+  image: { q: 'War of the Worlds Orson Welles radio 1938', auto: true },
   topic: 'culture', era: '1938', year: 1938, region: 'United States',
   predict: { q: 'Năm 1938, một chương trình radio kể rằng người sao Hỏa đang tấn công nước Mỹ. Báo chí hôm sau viết rằng cả nước hoảng loạn. Theo bạn, thật sự có bao nhiêu người hoảng loạn?', o: ['Ít hơn nhiều so với báo chí viết', 'Hàng triệu người bỏ nhà chạy trốn', 'Không ai nghe chương trình'] },
   targets: ['ad', 'confused', 'editor', 'entertain', 'entertainment', 'episode', 'excitement', 'imaginary', 'impression', 'live', 'obviously', 'performance', 'pretend', 'producer', 'quote', 'script', 'sensible', 'setting', 'silly', 'studio', 'upset'],

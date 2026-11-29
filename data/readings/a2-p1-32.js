@@ -17,6 +17,7 @@ fun|adj|/fʌn/|making you happy because you like doing it|Our team trip was real
 EI.reading({
   id: 'a2-p1-32', level: 'A2', pass: 1, n: 32,
   title: 'The President and the Bear',
+  image: { q: 'Teddy bear 1906 Steiff', auto: true },
   topic: 'history', era: '1902–1906', year: 1902, region: 'USA & Germany',
   predict: { q: 'Gấu bông tiếng Anh là “teddy bear”. Chữ “Teddy” là tên của ai?', o: ['Một tổng thống Mỹ', 'Một cậu bé ở Đức', 'Một con gấu trong sở thú'] },
   targets: ['bear', 'president', 'cartoon', 'store', 'gun', 'drawing', 'invitation', 'hit', 'adult', 'best', 'industry', 'fun'],

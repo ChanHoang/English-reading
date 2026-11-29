@@ -28,6 +28,7 @@ visible|adj|/ˈvɪzəbl/|that can be seen|The weld line is {visible} on the surf
 EI.reading({
   id: 'b2-p1-08', level: 'B2', pass: 1, n: 8,
   title: 'Saving the Tower Without Straightening It',
+  image: { q: 'Leaning Tower of Pisa', auto: true },
   topic: 'engineering', era: '1173–2001', year: 1999, region: 'Italy (Pisa)',
   predict: { q: 'Năm 1990, tháp nghiêng Pisa bị đóng cửa vì có nguy cơ đổ. Các kỹ sư đã cứu nó bằng cách nào mà vẫn giữ nó nghiêng?', o: ['Lấy bớt đất từ dưới phía bên kia của móng', 'Dựng thêm cột chống ở phía bị nghiêng', 'Đổ bê tông vào toàn bộ phần đất dưới tháp'] },
   targets: ['acceptable', 'angle', 'collapse', 'concrete', 'construction', 'delay', 'dramatic', 'foundation', 'lean', 'load', 'monument', 'observe', 'pace', 'permanent', 'precise', 'proposal', 'propose', 'remarkable', 'restore', 'revenue', 'slight', 'temporary', 'ultimately', 'visible'],

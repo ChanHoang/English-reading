@@ -1,6 +1,7 @@
 EI.reading({
   id: 'a2-p1-14', level: 'A2', pass: 1, n: 14,
   title: 'The Year February Had 30 Days',
+  image: { q: 'Gregorian calendar 1582', auto: true },
   topic: 'history', era: '1582–1923', year: 1582, region: 'Europe',
   predict: { q: 'Năm 1582 ở Ý, ngay sau ngày 4 tháng 10 là ngày nào?', o: ['Ngày 5 tháng 10', 'Ngày 15 tháng 10', 'Ngày 1 tháng 11'] },
   targets: ['season', 'planet', 'error', 'correctly', 'church', 'government', 'decision', 'law', 'state', 'although', 'already', 'since', 'complain', 'shout', 'sign', 'painter', 'replace', 'unfortunately', 'matter', 'daily', 'worry', 'average', 'noisy'],

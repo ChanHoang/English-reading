@@ -1,6 +1,7 @@
 EI.reading({
   id: 'a2-p2-15', level: 'A2', pass: 2, n: 15,
   title: 'A Phone the Size of a Brick',
+  image: { q: 'Motorola DynaTAC 8000X', auto: true },
   topic: 'engineering', era: '1973–1983', year: 1973, region: 'USA',
   predict: { q: 'Năm 1973, Martin Cooper gọi cuộc điện thoại di động đầu tiên trên đường phố New York. Ông gọi cho ai?', o: ['Một người ở công ty đối thủ', 'Mẹ của ông', 'Tổng thống Mỹ'] },
   targets: ['mobile', 'smartphone', 'app', 'download', 'digital', 'device', 'electronic', 'screen', 'tablet', 'user', 'network', 'text', 'chat', 'link', 'profile', 'error', 'talk', 'reply', 'connected', 'button', 'feature', 'general', 'everywhere', 'anywhere'],

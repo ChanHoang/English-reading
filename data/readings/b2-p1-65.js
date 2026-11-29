@@ -11,6 +11,7 @@ spring~v|v|/sprɪŋ/|to move or jump suddenly and quickly; also (used with “to
 EI.reading({
   id: 'b2-p1-65', level: 'B2', pass: 1, n: 65,
   title: 'Down the Steps on Mathew Street',
+  image: { q: 'Cavern Club Liverpool', auto: true },
   topic: 'culture', era: '1957 · 1961 · 1963', year: 1961, region: 'Liverpool (England), Hamburg (Germany)',
   predict: { q: 'Ban nhạc Beatles diễn ở Cavern Club ở Liverpool bao nhiêu lần từ 1961 đến 1963?', o: ['292 lần', 'Khoảng 20 lần', 'Chỉ một lần'] },
   targets: ['basement', 'beat~n', 'bill~v', 'gig', 'hell', 'opening~n', 'spring~v'],

@@ -16,6 +16,7 @@ environment|n|/ɪnˈvaɪrənmənt/|the air, water and land where people, animals
 EI.reading({
   id: 'a2-p1-41', level: 'A2', pass: 1, n: 41,
   title: 'A Park on Top of a Volcano',
+  image: { q: 'Yellowstone Grand Prismatic Spring', auto: true },
   topic: 'travel', era: '1872 · nay', year: 1872, region: 'USA',
   predict: { q: 'Công viên quốc gia đầu tiên trên thế giới là công viên nào?', o: ['Yellowstone (Mỹ)', 'Phong Nha – Kẻ Bàng (Việt Nam)', 'Một công viên ở London'] },
   targets: ['camp', 'camping', 'fish', 'fishing', 'cloud', 'wet', 'blow', 'scary', 'square', 'past', 'environment'],

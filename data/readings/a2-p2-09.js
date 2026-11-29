@@ -1,6 +1,7 @@
 EI.reading({
   id: 'a2-p2-09', level: 'A2', pass: 2, n: 9,
   title: 'A Dictionary for a Language with Six Tones',
+  image: { q: 'Dictionarium Annamiticum Lusitanum et Latinum', auto: true },
   topic: 'language', era: '1617–1651', year: 1651, region: 'Vietnam',
   predict: { q: 'Năm 1651, một cuốn từ điển tiếng Việt viết bằng chữ cái Latin được in lần đầu. Nó được in ở đâu?', o: ['Ở Rome', 'Ở Hà Nội', 'Ở Lisbon'] },
   targets: ['pronounce', 'term', 'refer', 'context', 'speech', 'print', 'printer', 'explanation', 'particular', 'specific', 'variety', 'unusual', 'introduction', 'essay', 'diary', 'firstly', 'secondly', 'although', 'among', 'especially', 'guide', 'mostly', 'usual', 'differently', 'already'],

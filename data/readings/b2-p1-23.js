@@ -28,6 +28,7 @@ vital|adj|/ˈvaɪtl/|necessary or extremely important|Good data is {vital} for a
 EI.reading({
   id: 'b2-p1-23', level: 'B2', pass: 1, n: 23,
   title: 'Four Men, One Medicine and a Lot of Anger',
+  image: { q: 'Banting Best insulin', auto: true },
   topic: 'body', era: '1920–1923', year: 1922, region: 'Canada (Toronto)',
   predict: { q: 'Năm 1922, một cậu bé 14 tuổi ở Toronto (Canada) trở thành người đầu tiên được tiêm insulin. Trước đó, cách điều trị duy nhất cho trẻ bị tiểu đường type 1 là gì?', o: ['Ăn cực ít để kéo dài sự sống thêm vài tháng', 'Uống thuốc từ thảo dược', 'Phẫu thuật tụy'] },
   targets: ['anger', 'anxious', 'assign', 'clinic', 'demand', 'desperately', 'extract', 'fever', 'heal', 'inevitable', 'lifetime', 'mixed', 'organ', 'patience', 'promising', 'pure', 'purely', 'recruit', 'sufficiently', 'surgeon', 'therapy', 'tough', 'urgent', 'vital'],

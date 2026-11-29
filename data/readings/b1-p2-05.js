@@ -1,6 +1,7 @@
 EI.reading({
   id: 'b1-p2-05', level: 'B1', pass: 2, n: 5,
   title: 'Four Boys and a Hole in the Hill',
+  image: { q: 'Lascaux cave painting', auto: true },
   topic: 'culture', era: 'c. 20,000 years ago · 1940–2016', year: 1940, region: 'France',
   predict: { q: 'Năm 1940, bốn thiếu niên Pháp chui xuống một cái hố trên đồi và tìm thấy những bức tranh khoảng 20.000 năm tuổi. Theo bạn, vì sao hang phải đóng cửa với khách năm 1963?', o: ['Hơi thở của quá nhiều khách làm hỏng tranh', 'Hang bị sập', 'Chiến tranh nổ ra'] },
   targets: ['explore', 'breathe', 'breath', 'admire', 'beauty', 'decorate', 'ceiling', 'amazed', 'spread', 'limit', 'survive', 'mix', 'mixture', 'tube', 'iron', 'giant', 'guard', 'entrance', 'located'],

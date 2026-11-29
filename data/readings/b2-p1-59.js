@@ -22,6 +22,7 @@ shot~n|n|/ʃɑːt/|the act of firing a gun or another weapon; also an attempt to
 EI.reading({
   id: 'b2-p1-59', level: 'B2', pass: 1, n: 59,
   title: 'The Crooked Stick and the Grey Goose Wing',
+  image: { q: 'Battle of Agincourt longbow', auto: true },
   topic: 'history', era: '1415 · 1545', year: 1415, region: 'Agincourt (France), England',
   predict: { q: 'Năm 1415 ở Agincourt, đội quân Anh ít người hơn đã thắng quân Pháp. Theo nhiều nhà sử học, yếu tố nào quan trọng nhất?', o: ['Mặt đất: một cánh đồng hẹp, lầy bùn giữa hai khu rừng', 'Người Anh có súng thần công', 'Quân Pháp không có kỵ binh'] },
   targets: ['arms~n', 'arrow', 'battle~v', 'bear~v', 'discount~v', 'failed~adj', 'feather', 'forward~adj', 'free~v', 'function~v', 'hunting', 'moving~adj', 'narrow~v', 'pointed~adj', 'rose~n', 'rub', 'shooting~n', 'shot~n'],

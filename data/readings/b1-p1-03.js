@@ -29,6 +29,7 @@ victim|n|/ˈvɪktɪm/|a person who is hurt or killed by something bad, such as a
 EI.reading({
   id: 'b1-p1-03', level: 'B1', pass: 1, n: 3,
   title: 'The Doctor Who Took the Handle',
+  image: { q: 'John Snow Broad Street pump', auto: true },
   topic: 'body', era: '1854', year: 1854, region: 'England',
   predict: { q: 'Năm 1854, một trận dịch tả giết hơn 600 người ở khu Soho, London. Bác sĩ John Snow dùng một công cụ gì để tìm ra nguyên nhân?', o: ['Một tấm bản đồ đánh dấu nhà các nạn nhân', 'Một chiếc kính hiển vi hiện đại', 'Một máy đo không khí'] },
   targets: ['breathe', 'conclusion', 'consequence', 'convince', 'deliver', 'dirt', 'examine', 'immediate', 'investigate', 'obvious', 'official', 'particularly', 'persuade', 'priest', 'prove', 'punishment', 'regularly', 'reject', 'scientific', 'staff', 'statistic', 'suffer', 'symptom', 'theory', 'victim'],

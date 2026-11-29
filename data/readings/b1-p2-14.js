@@ -1,6 +1,7 @@
 EI.reading({
   id: 'b1-p2-14', level: 'B1', pass: 2, n: 14,
   title: 'The Cave Where Clouds Come Out',
+  image: { q: 'Son Doong cave', auto: true },
   topic: 'travel', era: '1990–2014', year: 2009, region: 'Vietnam',
   predict: { q: 'Năm 1990, ông Hồ Khanh trú mưa ở Quảng Bình và thấy một cửa hang có mây và gió thổi ra. Theo bạn, vì sao gần 20 năm sau người ta mới vào được hang?', o: ['Ông không tìm lại được đường đến cửa hang', 'Hang bị cấm vào', 'Hang ngập nước suốt 20 năm'] },
   targets: ['expedition', 'edge', 'path', 'tent', 'climb', 'unable', 'attraction', 'local', 'gather', 'fitness', 'sudden', 'flow', 'highlight', 'shine'],

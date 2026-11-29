@@ -17,6 +17,7 @@ washing|n|/ˈwɑːʃɪŋ/|clothes that you need to clean or have just cleaned|I 
 EI.reading({
   id: 'a2-p1-54', level: 'A2', pass: 1, n: 54,
   title: 'Home Words at Work',
+  image: { q: 'office meeting room', auto: true },
   topic: 'language', era: 'nay', year: 2026, region: 'English at work',
   predict: { q: 'Đồng nghiệp người Anh nói “The printer has a paper jam.” Có chuyện gì?', o: ['Máy in bị kẹt giấy', 'Máy in dính mứt', 'Máy in hết giấy'] },
   targets: ['brush', 'conference', 'good', 'happily', 'headache', 'jam', 'lawyer', 'little', 'lovely', 'nut', 'review', 'washing'],

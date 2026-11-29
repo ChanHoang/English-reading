@@ -28,6 +28,7 @@ whoever|pronoun|/huːˈevər/|any person who; the person who|{Whoever} finishes 
 EI.reading({
   id: 'b2-p1-43', level: 'B2', pass: 1, n: 43,
   title: 'Cold Rubber',
+  image: { q: 'Space Shuttle Challenger', auto: true },
   topic: 'engineering', era: '1901–2000', year: 1986, region: 'United States (Florida)',
   predict: { q: 'Đêm trước khi tàu con thoi Challenger phóng (28/1/1986), các kỹ sư của hãng làm tên lửa đẩy khuyên không nên phóng vì trời quá lạnh. Theo bạn, chuyện gì đã xảy ra với lời khuyên đó?', o: ['Các quản lý bỏ phiếu bác bỏ, và tàu vẫn được phóng', 'NASA hoãn phóng một tuần', 'Các kỹ sư tự sửa vòng đệm trong đêm'] },
   targets: ['abstract', 'associated', 'besides', 'broadcaster', 'bullet', 'cancel', 'ethic', 'jet', 'melt', 'memorable', 'mode', 'partnership', 'peer', 'plain', 'pose', 'pupil', 'relieved', 'rocket', 'rubber', 'short-term', 'signature', 'spokesperson', 'tank', 'whoever'],

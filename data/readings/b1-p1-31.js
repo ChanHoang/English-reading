@@ -14,6 +14,7 @@ wool|n|/wʊl/|the soft hair of sheep, or the material made from it|This sweater 
 EI.reading({
   id: 'b1-p1-31', level: 'B1', pass: 1, n: 31,
   title: 'The Rabbit That Saved the Hills',
+  image: { q: 'Hill Top Beatrix Potter', auto: true },
   topic: 'nature', era: '1866–1943', year: 1905, region: 'England',
   predict: { q: 'Beatrix Potter, tác giả “Peter Rabbit”, để lại một món quà lớn cho nước Anh khi bà mất năm 1943. Đó là gì?', o: ['Hơn 4.000 mẫu Anh đất và nhiều trang trại', 'Một bảo tàng đồ chơi', 'Một trường vẽ'] },
   targets: ['appreciate', 'countryside', 'decorate', 'environmental', 'folk', 'leisure', 'net', 'pot', 'soil', 'wool'],

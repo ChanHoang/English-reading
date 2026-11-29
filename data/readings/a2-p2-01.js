@@ -1,6 +1,7 @@
 EI.reading({
   id: 'a2-p2-01', level: 'A2', pass: 2, n: 1,
   title: 'The Man Who Won Without Shoes',
+  image: { q: 'Abebe Bikila Rome 1960', auto: true },
   topic: 'sport', era: '1960 · 1964', year: 1960, region: 'Ethiopia & Italy',
   predict: { q: 'Năm 1960, Abebe Bikila thắng marathon Olympic ở Rome. Theo bạn, vì sao anh chạy chân trần?', o: ['Giày cũ hỏng, giày mới mua làm đau chân', 'Ở Ethiopia không ai đi giày khi chạy', 'Luật thi đấu năm đó cấm giày'] },
   targets: ['athlete', 'runner', 'running', 'race', 'compete', 'competition', 'winner', 'award', 'coach', 'trainer', 'training', 'train', 'speed', 'distance', 'beat', 'succeed', 'successful', 'achieve', 'extremely', 'incredible', 'final', 'finish', 'international'],

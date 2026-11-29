@@ -28,6 +28,7 @@ transition|n|/trænˈzɪʃn/|the process of changing from one situation or form 
 EI.reading({
   id: 'b2-p1-44', level: 'B2', pass: 1, n: 44,
   title: 'The 5,000-to-1 Champions',
+  image: { q: 'Leicester City 2016 champions', auto: true },
   topic: 'sport', era: '2001–present', year: 2016, region: 'England (Leicester)',
   predict: { q: 'Trước mùa bóng 2015–16, nhà cái Anh đặt tỉ lệ 5.000 ăn 1 cho khả năng Leicester City vô địch Ngoại hạng Anh. Theo bạn, Leicester đứng thứ mấy cuối mùa?', o: ['Thứ nhất, hơn đội nhì 10 điểm', 'Thứ 14, vừa đủ trụ hạng', 'Bị xuống hạng'] },
   targets: ['balanced', 'bunch', 'challenging', 'championship', 'cue', 'defender', 'delight', 'diversity', 'dynamic', 'entertaining', 'fantasy', 'full-time', 'hopefully', 'league', 'master', 'part-time', 'parade', 'pitch', 'reckon', 'slip', 'sometime', 'teens', 'tournament', 'transition'],

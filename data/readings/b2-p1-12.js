@@ -28,6 +28,7 @@ technological|adj|/ˌteknəˈlɑːdʒɪkl/|connected with technology|Robots are 
 EI.reading({
   id: 'b2-p1-12', level: 'B2', pass: 1, n: 12,
   title: 'One Hour, Fifty-Nine Minutes, Forty Seconds',
+  image: { q: 'Eliud Kipchoge Vienna 2019', auto: true },
   topic: 'sport', era: '2017–2019', year: 2019, region: 'Austria (Vienna)',
   predict: { q: 'Năm 2019, Eliud Kipchoge trở thành người đầu tiên chạy marathon (42,195 km) dưới 2 giờ. Theo bạn, vì sao thành tích này không được công nhận là kỷ lục thế giới?', o: ['Vì ông có nhiều người chạy dẫn tốc thay phiên và được đưa nước bằng xe đạp', 'Vì đường chạy ngắn hơn 42 km', 'Vì ông dùng thuốc tăng lực'] },
   targets: ['assistance', 'cheer', 'confidence', 'consistently', 'criticize', 'deliberate', 'discipline', 'faith', 'forecast', 'formation', 'innovation', 'interval', 'limited', 'medal', 'motivation', 'potential', 'precisely', 'project~v', 'psychological', 'spectator', 'split', 'sponsor', 'steadily', 'technological'],

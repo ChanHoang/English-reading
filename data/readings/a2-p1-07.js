@@ -1,6 +1,7 @@
 EI.reading({
   id: 'a2-p1-07', level: 'A2', pass: 1, n: 7,
   title: 'The Pen That Left the Moon',
+  image: { q: 'Apollo 11 lunar module Eagle', auto: true },
   topic: 'space', era: '1969', year: 1969, region: 'Moon',
   predict: { q: 'Năm 1969, một công tắc nhỏ trong tàu đổ bộ Mặt Trăng bị gãy. Theo bạn, phi hành gia đã dùng gì để xử lý?', o: ['Một dụng cụ sửa chữa đặc biệt', 'Một cây bút', 'Ngón tay'] },
   targets: ['moon', 'engine', 'broken', 'fix', 'finger', 'tool', 'sky', 'electrical', 'solution', 'pilot', 'land', 'ground', 'earth', 'step', 'lift', 'trouble', 'nervous', 'sleep', 'position', 'safe', 'repair', 'knock', 'thought'],

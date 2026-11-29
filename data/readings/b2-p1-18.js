@@ -28,6 +28,7 @@ wildlife|n|/ˈwaɪldlaɪf/|animals, birds and plants that live in natural condit
 EI.reading({
   id: 'b2-p1-18', level: 'B2', pass: 1, n: 18,
   title: 'The Forest That Fell Down',
+  image: { q: 'Tunguska event trees 1927', auto: true },
   topic: 'science', era: '1908–today', year: 1908, region: 'Russia (Siberia)',
   predict: { q: 'Năm 1908, khoảng 80 triệu cây ở một khu rừng Siberia bị quật đổ trong một buổi sáng, nhưng người ta không tìm thấy hố va chạm nào. Theo bạn, vì sao?', o: ['Vật thể từ vũ trụ đã nổ tung trên không, cách mặt đất vài km', 'Đó là một trận động đất', 'Một cơn bão lớn quật đổ cây'] },
   targets: ['alien', 'arise', 'certainty', 'debate', 'deny', 'dig', 'existence', 'exploration', 'fund', 'globe', 'illustrate', 'intense', 'interpret', 'landscape', 'mineral', 'outer', 'probability', 'satellite', 'speculate', 'speculation', 'spectacular', 'uncertainty', 'upper', 'wildlife'],

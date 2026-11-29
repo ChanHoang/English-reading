@@ -11,6 +11,7 @@ third|n|/θɜːrd/|one of three parts of the same size|About a {third} of the pa
 EI.reading({
   id: 'a2-p1-49', level: 'A2', pass: 1, n: 49,
   title: 'A Diary in the Back House',
+  image: { q: 'Anne Frank House Achterhuis', auto: true },
   topic: 'history', era: '1942–1947', year: 1942, region: 'Netherlands',
   predict: { q: 'Anne Frank nhận cuốn nhật ký nổi tiếng của mình vào dịp nào?', o: ['Sinh nhật lần thứ 13', 'Ngày đầu tiên đi học', 'Ngày Giáng sinh'] },
   targets: ['diary', 'upstairs', 'downstairs', 'roof', 'back', 'third'],

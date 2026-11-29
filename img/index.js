@@ -2111,6 +2111,10 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Howard_Clifford_running_off_the_Tacoma_Narrows_Bridge_during_collapse,_Tacoma,_Washington_(4861196144).jpg",
 "q": "Tacoma Narrows Bridge 1940 collapse"
 },
+"b1-p3-07": {
+"q": "Hawaii false missile alert phone",
+"f": ""
+},
 "b2-p1-01": {
 "f": "b2-p1-01.webp",
 "v": "3ecb101b",

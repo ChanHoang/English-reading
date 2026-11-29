@@ -1111,6 +1111,18 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:China_Airlines_%E4%B8%AD%E8%8F%AF%E8%88%AA%E7%A9%BA_meal_food_tray_n_food_box_n_white_drinking_cup_Feb-2013.JPG",
 "q": "airline meal tray"
 },
+"a2-p3-12": {
+"f": "a2-p3-12.webp",
+"v": "ba67d274",
+"w": 960,
+"h": 719,
+"t": "Dabbawala.jpg",
+"by": "Joe Zachs from Pune, India",
+"lic": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Dabbawala.jpg",
+"q": "Mumbai dabbawala"
+},
 "b1-p1-01": {
 "f": "b1-p1-01.webp",
 "v": "f4b3f7bc",

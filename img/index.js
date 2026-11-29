@@ -1099,6 +1099,18 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Approximately_30_Gros_Michel_Bananas.jpg",
 "q": "Gros Michel banana"
 },
+"a2-p3-11": {
+"f": "a2-p3-11.webp",
+"v": "60f7f907",
+"w": 960,
+"h": 720,
+"t": "China Airlines 中華航空 meal food tray n food box n white drinking cup Feb-2013.JPG",
+"by": "Tiowiafuk",
+"lic": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:China_Airlines_%E4%B8%AD%E8%8F%AF%E8%88%AA%E7%A9%BA_meal_food_tray_n_food_box_n_white_drinking_cup_Feb-2013.JPG",
+"q": "airline meal tray"
+},
 "b1-p1-01": {
 "f": "b1-p1-01.webp",
 "v": "f4b3f7bc",

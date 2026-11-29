@@ -50,15 +50,15 @@ EI.imgIndex = {
 },
 "a2-p1-05": {
 "f": "a2-p1-05.webp",
-"v": "7d1ba1a9",
+"v": "81fdac7b",
 "w": 960,
-"h": 299,
-"t": "Goosebumps 2015 logo.png",
-"by": "Sony Pictures Animation / Village Roadshow Pictures",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:Goosebumps_2015_logo.png",
-"q": "goosebumps"
+"h": 720,
+"t": "Goose bumps.jpg",
+"by": "EverJean",
+"lic": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Goose_bumps.jpg",
+"q": "piloerection"
 },
 "a2-p1-06": {
 "f": "a2-p1-06.webp",

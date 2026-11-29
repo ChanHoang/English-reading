@@ -2167,6 +2167,10 @@ EI.imgIndex = {
 "q": "ICAO spelling alphabet chart Alfa Bravo Charlie",
 "f": ""
 },
+"b1-p3-15": {
+"q": "John Paul Stapp rocket sled Gee Whiz Edwards",
+"f": ""
+},
 "b2-p1-01": {
 "f": "b2-p1-01.webp",
 "v": "3ecb101b",

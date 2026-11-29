@@ -2115,6 +2115,18 @@ EI.imgIndex = {
 "q": "Hawaii false missile alert phone",
 "f": ""
 },
+"b1-p3-08": {
+"f": "b1-p3-08.webp",
+"v": "013119b3",
+"w": 960,
+"h": 642,
+"t": "New York Stock Exchange trading floor on Wall Street, New York, New York LCCN2011634218.tif",
+"by": "Carol M. Highsmith",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_trading_floor_on_Wall_Street,_New_York,_New_York_LCCN2011634218.tif",
+"q": "New York Stock Exchange trading floor"
+},
 "b2-p1-01": {
 "f": "b2-p1-01.webp",
 "v": "3ecb101b",

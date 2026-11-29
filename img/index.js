@@ -1067,6 +1067,18 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Malaysia_Federal_Highway_Traffic_Jam.jpg",
 "q": "traffic jam highway"
 },
+"a2-p3-07": {
+"f": "a2-p3-07.webp",
+"v": "edd33ab0",
+"w": 960,
+"h": 646,
+"t": "Swiss cheese model of accident causation.png",
+"by": "Davidmack",
+"lic": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Swiss_cheese_model_of_accident_causation.png",
+"q": "Swiss cheese model"
+},
 "b1-p1-01": {
 "f": "b1-p1-01.webp",
 "v": "f4b3f7bc",

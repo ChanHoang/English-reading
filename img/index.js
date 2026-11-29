@@ -2099,6 +2099,18 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Marshmallow_JRA_Horse_3_IMG_1035_20130210.JPG",
 "q": "marshmallow"
 },
+"b1-p3-06": {
+"f": "b1-p3-06.webp",
+"v": "7f1691b4",
+"w": 768,
+"h": 614,
+"t": "Howard Clifford running off the Tacoma Narrows Bridge during collapse, Tacoma, Washington (4861196144).jpg",
+"by": "UW Digital Collections",
+"lic": "No restrictions",
+"lu": "https://www.flickr.com/commons/usage/",
+"src": "https://commons.wikimedia.org/wiki/File:Howard_Clifford_running_off_the_Tacoma_Narrows_Bridge_during_collapse,_Tacoma,_Washington_(4861196144).jpg",
+"q": "Tacoma Narrows Bridge 1940 collapse"
+},
 "b2-p1-01": {
 "f": "b2-p1-01.webp",
 "v": "3ecb101b",

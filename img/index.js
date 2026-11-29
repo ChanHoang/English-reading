@@ -1,8 +1,16 @@
 /* Pictures for readings, made by tools/fetch-images.py from Wikimedia Commons. Do not edit by hand. */
 EI.imgIndex = {
 "a2-p1-01": {
-"q": "Percy Spencer microwave oven Radarange",
-"f": ""
+"f": "a2-p1-01.webp",
+"v": "3fd34a5e",
+"w": 960,
+"h": 484,
+"t": "Microwave Oven.jpg",
+"by": "Srini297",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Microwave_Oven.jpg",
+"q": "microwave oven"
 },
 "a2-p1-02": {
 "f": "a2-p1-02.webp",
@@ -17,8 +25,16 @@ EI.imgIndex = {
 "q": "Bach Dang river Vietnam"
 },
 "a2-p1-03": {
-"q": "octopus Inky National Aquarium New Zealand",
-"f": ""
+"f": "a2-p1-03.webp",
+"v": "a288cd54",
+"w": 960,
+"h": 1067,
+"t": "Octopus vulgaris Merculiano.jpg",
+"by": "Comingio Merculiano (1845-1915) in Jatta Giuseppe (1860-1903)",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Octopus_vulgaris_Merculiano.jpg",
+"q": "common octopus"
 },
 "a2-p1-04": {
 "f": "a2-p1-04.webp",
@@ -34,15 +50,15 @@ EI.imgIndex = {
 },
 "a2-p1-05": {
 "f": "a2-p1-05.webp",
-"v": "73820a46",
+"v": "7d1ba1a9",
 "w": 960,
-"h": 653,
-"t": "Bump on Goose Head.jpg",
-"by": "turtlemom4bacon",
-"lic": "CC BY-SA 2.0",
-"lu": "https://creativecommons.org/licenses/by-sa/2.0",
-"src": "https://commons.wikimedia.org/wiki/File:Bump_on_Goose_Head.jpg",
-"q": "goose bumps skin"
+"h": 299,
+"t": "Goosebumps 2015 logo.png",
+"by": "Sony Pictures Animation / Village Roadshow Pictures",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Goosebumps_2015_logo.png",
+"q": "goosebumps"
 },
 "a2-p1-06": {
 "f": "a2-p1-06.webp",
@@ -92,8 +108,16 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Vasa_above_bow1.jpg"
 },
 "a2-p1-10": {
-"q": "bottlenose dolphin sleeping",
-"f": ""
+"f": "a2-p1-10.webp",
+"v": "e349e052",
+"w": 960,
+"h": 640,
+"t": "010 Atlantic bottlenose dolphin jumping at Pelican point Photo by Giles Laurent.jpg",
+"by": "Giles Laurent",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:010_Atlantic_bottlenose_dolphin_jumping_at_Pelican_point_Photo_by_Giles_Laurent.jpg",
+"q": "bottlenose dolphin"
 },
 "a2-p1-11": {
 "f": "a2-p1-11.webp",
@@ -228,8 +252,16 @@ EI.imgIndex = {
 "q": "Bayeux Tapestry"
 },
 "a2-p1-22": {
-"q": "Trojan Room coffee pot",
-"f": ""
+"f": "a2-p1-22.webp",
+"v": "83b34eaf",
+"w": 960,
+"h": 1521,
+"t": "Stainless steel french press.png",
+"by": "Shisma",
+"lic": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Stainless_steel_french_press.png",
+"q": "coffee pot filter"
 },
 "a2-p1-23": {
 "f": "a2-p1-23.webp",
@@ -340,8 +372,16 @@ EI.imgIndex = {
 "q": "Live Aid 1985 Wembley"
 },
 "a2-p1-32": {
-"q": "Teddy bear 1906 Steiff",
-"f": ""
+"f": "a2-p1-32.webp",
+"v": "bd12397c",
+"w": 960,
+"h": 1003,
+"t": "2023 Pluszowy miś.jpg",
+"by": "Jacek Halicki",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:2023_Pluszowy_mi%C5%9B.jpg",
+"q": "teddy bear"
 },
 "a2-p1-33": {
 "f": "a2-p1-33.webp",
@@ -429,15 +469,15 @@ EI.imgIndex = {
 },
 "a2-p1-40": {
 "f": "a2-p1-40.webp",
-"v": "aa76b38f",
-"w": 659,
-"h": 399,
-"t": "Photograph of Sputnik 2 taken from Patrick AFB in March 1958.jpg",
-"by": "Unknown author",
+"v": "be8ac471",
+"w": 811,
+"h": 505,
+"t": "Posta Romana - 1959 - Laika 120 B.jpg",
+"by": "Colectivul Dumitrana",
 "lic": "Public domain",
 "lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:Photograph_of_Sputnik_2_taken_from_Patrick_AFB_in_March_1958.jpg",
-"q": "Laika dog Sputnik 2"
+"src": "https://commons.wikimedia.org/wiki/File:Posta_Romana_-_1959_-_Laika_120_B.jpg",
+"q": "Laika"
 },
 "a2-p1-41": {
 "f": "a2-p1-41.webp",
@@ -452,8 +492,16 @@ EI.imgIndex = {
 "q": "Yellowstone Grand Prismatic Spring"
 },
 "a2-p1-42": {
-"q": "Kamikatsu waste sorting",
-"f": ""
+"f": "a2-p1-42.webp",
+"v": "aa53e923",
+"w": 960,
+"h": 712,
+"t": "Kamikatsu town office.jpg",
+"by": "Navian",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Kamikatsu_town_office.jpg",
+"q": "Kamikatsu"
 },
 "a2-p1-43": {
 "f": "a2-p1-43.webp",
@@ -565,15 +613,15 @@ EI.imgIndex = {
 },
 "a2-p1-52": {
 "f": "a2-p1-52.webp",
-"v": "40f5d355",
-"w": 960,
-"h": 1440,
-"t": "Jurassic World Fallen Kingdom Japan Premiere Red Carpet Sumida Moeno (29233134418).jpg",
-"by": "Dick Thomas Johnson from Tokyo, Japan",
-"lic": "CC BY 2.0",
-"lu": "https://creativecommons.org/licenses/by/2.0",
-"src": "https://commons.wikimedia.org/wiki/File:Jurassic_World_Fallen_Kingdom_Japan_Premiere_Red_Carpet_Sumida_Moeno_(29233134418).jpg",
-"q": "red carpet premiere"
+"v": "a7744c96",
+"w": 697,
+"h": 745,
+"t": "Red carpet in Ashdod.jpg",
+"by": "דוד שי at Hebrew Wikipedia",
+"lic": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Red_carpet_in_Ashdod.jpg",
+"q": "red carpet"
 },
 "a2-p1-53": {
 "f": "a2-p1-53.webp",
@@ -733,15 +781,15 @@ EI.imgIndex = {
 },
 "a2-p2-12": {
 "f": "a2-p2-12.webp",
-"v": "31bd00a4",
+"v": "e789e3be",
 "w": 800,
-"h": 1133,
-"t": "Royal Letter of king rama x to Tham Luang cave rescue (English version).jpg",
-"by": "Rama X of Thailand",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:Royal_Letter_of_king_rama_x_to_Tham_Luang_cave_rescue_(English_version).jpg",
-"q": "Tham Luang cave rescue"
+"h": 600,
+"t": "Rescue equipment in Tham Luang entrance chamber (cropped3).jpg",
+"by": "NBT",
+"lic": "CC BY 3.0",
+"lu": "https://creativecommons.org/licenses/by/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Rescue_equipment_in_Tham_Luang_entrance_chamber_(cropped3).jpg",
+"q": "Tham Luang"
 },
 "a2-p2-13": {
 "f": "a2-p2-13.webp",
@@ -757,15 +805,15 @@ EI.imgIndex = {
 },
 "a2-p2-14": {
 "f": "a2-p2-14.webp",
-"v": "556df6a5",
-"w": 640,
-"h": 1138,
-"t": "Nature vs Neglect- A clash between nature and human neglect. Erosion of a once well-intentioned drainage system now struggles with discarded plastic bags, figuratively our consequences on the environment..jpg",
-"by": "Tall Black",
+"v": "0edbd003",
+"w": 960,
+"h": 640,
+"t": "Contre-jour photograph of a plastic bag with sunlight shining through in the countryside of Laos.jpg",
+"by": "Basile Morin",
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Nature_vs_Neglect-_A_clash_between_nature_and_human_neglect._Erosion_of_a_once_well-intentioned_drainage_system_now_struggles_with_discarded_plastic_bags,_figuratively_our_consequences_on_the_environment..jpg",
-"q": "plastic bags Kenya"
+"src": "https://commons.wikimedia.org/wiki/File:Contre-jour_photograph_of_a_plastic_bag_with_sunlight_shining_through_in_the_countryside_of_Laos.jpg",
+"q": "plastic bag"
 },
 "a2-p2-15": {
 "f": "a2-p2-15.webp",
@@ -876,8 +924,16 @@ EI.imgIndex = {
 "q": "Isabella Stewart Gardner Museum empty frame"
 },
 "a2-p2-24": {
-"q": "Hubert Cecil Booth vacuum cleaner Puffing Billy",
-"f": ""
+"f": "a2-p2-24.webp",
+"v": "52444b12",
+"w": 960,
+"h": 681,
+"t": "Hubert Cecil Booth Straßenstaubsauger von 1901.jpg",
+"by": "Unknown author",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Hubert_Cecil_Booth_Stra%C3%9Fenstaubsauger_von_1901.jpg",
+"q": "Hubert Cecil Booth"
 },
 "a2-p2-25": {
 "f": "a2-p2-25.webp",
@@ -1048,8 +1104,16 @@ EI.imgIndex = {
 "q": "Eiffel Tower construction 1888"
 },
 "b1-p1-10": {
-"q": "Apollo 13 CO2 filter adapter",
-"f": ""
+"f": "b1-p1-10.webp",
+"v": "eb35bf03",
+"w": 960,
+"h": 486,
+"t": "Apollo 13 Flown Silver Robbins Medallion (SN-354).jpg",
+"by": "Struck by Robbins Company for NASA",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Apollo_13_Flown_Silver_Robbins_Medallion_(SN-354).jpg",
+"q": "Apollo 13"
 },
 "b1-p1-11": {
 "f": "b1-p1-11.webp",
@@ -1472,8 +1536,16 @@ EI.imgIndex = {
 "q": "Akira Yoshizawa origami"
 },
 "b1-p1-46": {
-"q": "UPC barcode Wrigley gum Marsh supermarket",
-"f": ""
+"f": "b1-p1-46.webp",
+"v": "837570bb",
+"w": 960,
+"h": 1280,
+"t": "Barcode scanner for customers (supermarket).JPG",
+"by": "User:Mattes",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Barcode_scanner_for_customers_(supermarket).JPG",
+"q": "barcode scanner supermarket"
 },
 "b1-p1-47": {
 "f": "b1-p1-47.webp",
@@ -1908,8 +1980,16 @@ EI.imgIndex = {
 "q": "Halifax Explosion 1917"
 },
 "b2-p1-16": {
-"q": "Hanoi 1900s old quarter",
-"f": ""
+"f": "b2-p1-16.webp",
+"v": "0996d10a",
+"w": 960,
+"h": 712,
+"t": "Unidentified monument in French Hanoi (1900's).jpg",
+"by": "Uncredited photographer.",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Unidentified_monument_in_French_Hanoi_(1900%27s).jpg",
+"q": "Hanoi 1900"
 },
 "b2-p1-17": {
 "f": "b2-p1-17.webp",
@@ -2212,15 +2292,15 @@ EI.imgIndex = {
 },
 "b2-p1-42": {
 "f": "b2-p1-42.webp",
-"v": "cefffb46",
-"w": 800,
-"h": 240,
-"t": "Aug07 Frances Kelsey Thalidomide.png",
-"by": "Victuallers",
-"lic": "CC BY-SA 3.0",
-"lu": "https://creativecommons.org/licenses/by-sa/3.0",
-"src": "https://commons.wikimedia.org/wiki/File:Aug07_Frances_Kelsey_Thalidomide.png",
-"q": "Frances Oldham Kelsey"
+"v": "90fdb477",
+"w": 960,
+"h": 1247,
+"t": "Frances Oldham Kelsey and John F. Kennedy.jpg",
+"by": "Unknown author",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Frances_Oldham_Kelsey_and_John_F._Kennedy.jpg",
+"q": "Frances Kelsey Kennedy 1962"
 },
 "b2-p1-43": {
 "f": "b2-p1-43.webp",
@@ -2245,6 +2325,18 @@ EI.imgIndex = {
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Sevilla_FC-Leicester_City._mi%C3%A9rcoles_22_de_febrero_de_2017,_octavos_de_final_UEFA_Champions_League_-partido_de_Ida-.jpg",
 "q": "Leicester City 2016 champions"
+},
+"b2-p1-45": {
+"f": "b2-p1-45.webp",
+"v": "6f5310f1",
+"w": 960,
+"h": 758,
+"t": "Ninth Symphony original.png",
+"by": "Ludwig van Beethoven",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Ninth_Symphony_original.png",
+"q": "Beethoven Ninth Symphony manuscript"
 },
 "b2-p1-46": {
 "f": "b2-p1-46.webp",
@@ -2437,12 +2529,28 @@ EI.imgIndex = {
 "q": "injection molding machine"
 },
 "b2-p1-62": {
-"q": "March of Dimes polio vaccine 1955",
-"f": ""
+"f": "b2-p1-62.webp",
+"v": "96d986b2",
+"w": 960,
+"h": 1299,
+"t": "Jonas Salk candid.jpg",
+"by": "SAS Scandinavian Airlines",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Jonas_Salk_candid.jpg",
+"q": "Jonas Salk"
 },
 "b2-p1-63": {
-"q": "IBM 7094 MIT CTSS",
-"f": ""
+"f": "b2-p1-63.webp",
+"v": "00c53aac",
+"w": 960,
+"h": 720,
+"t": "IBM 7094 console3.agr.jpg",
+"by": "ArnoldReinhold",
+"lic": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:IBM_7094_console3.agr.jpg",
+"q": "IBM 7094"
 },
 "b2-p1-64": {
 "f": "b2-p1-64.webp",

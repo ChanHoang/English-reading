@@ -2179,6 +2179,10 @@ EI.imgIndex = {
 "q": "New Coke can 1985",
 "f": ""
 },
+"b1-p3-18": {
+"q": "Y2K millennium bug 2000 computer clock",
+"f": ""
+},
 "b2-p1-01": {
 "f": "b2-p1-01.webp",
 "v": "3ecb101b",

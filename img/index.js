@@ -1159,6 +1159,18 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Erasto_Mpemba_(1963).jpg",
 "q": "Erasto Mpemba"
 },
+"a2-p3-16": {
+"f": "a2-p3-16.webp",
+"v": "1164ed49",
+"w": 960,
+"h": 813,
+"t": "Manhattan at night north of Rockefeller Center (11226).jpg",
+"by": "Rhododendrites",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Manhattan_at_night_north_of_Rockefeller_Center_(11226).jpg",
+"q": "Citigroup Center New York"
+},
 "b1-p1-01": {
 "f": "b1-p1-01.webp",
 "v": "f4b3f7bc",

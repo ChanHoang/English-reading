@@ -234,7 +234,7 @@ with sync_playwright() as pw:
     p.evaluate("txt => { EI.importState(EI.parseBackup(txt), 'merge'); EI.save(); }", txt)
     ok('Merge keeps the copy with more history', state(p)['words'] == before['words'])
     p.evaluate("() => EIui.go({v:'progress'})"); p.wait_for_selector('#p-facts')
-    ok('Progress shows scores, coverage, forecast, fact timeline and sentences', p.locator('#p-score tr').count() >= 2 and p.locator('#p-cover .meter').count() == 9 and p.locator('.bars div').count() == 7 and p.locator('.tl .fact').count() >= 1 and p.locator('.sent').count() >= 1)
+    ok('Progress shows scores, coverage, forecast, fact timeline and sentences', p.locator('#p-score tr').count() >= 2 and p.locator('#p-cover .meter').count() == 10 and p.locator('.bars div').count() == 7 and p.locator('.tl .fact').count() >= 1 and p.locator('.sent').count() >= 1)
     shot(p, '10-progress')
     p.evaluate("() => EIui.go({v:'info'})"); p.wait_for_selector('#i-src')
     ok('Info lists sources for every story', p.locator('#i-src details').count() == p.evaluate("() => EI.R.length") and p.locator('#i-src details a').count() >= 2 * p.evaluate("() => EI.R.length"))

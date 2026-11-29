@@ -622,3 +622,11 @@ Yêu cầu của chủ dự án và cách làm:
 - **Giải thích chi tiết hơn** khi trả lời chưa đúng: câu trong bài kèm bản dịch; từng chỗ trống sai kèm từ, nghĩa, câu và bản dịch, nói rõ “đúng từ, sai dạng” hay “sai chính tả một chữ”; câu ngữ pháp kèm công thức và một lỗi người Việt hay mắc; câu từ vựng kèm thẻ từ có nút nghe.
 - **Grammar map** (Progress): 48 chủ điểm A2–B2, mỗi chủ điểm hiện Not started / Practising / Solid (6 câu gần nhất đúng từ 80%) và tỉ lệ đúng, tính từ Practice bài đọc, bài ngữ pháp và lượt ôn (`S.gstat`, có đồng bộ).
 - Mã: `js/core.js` (`EI.focus`, `EI.drillItem`, `EI.drillQueue`, `EI.mainGram`, `EI.gNote`, `EI.gLevel`, `EI.practiceQueue`, `EI.cloze`, thứ tự ôn có dạng `V`), `js/ui.js`, `css/app.css`, `sw.js` (v34). Kiểm thử giao diện viết lại các kiểm tra liên quan và thêm kiểm tra mới (131/131). Không sửa dữ liệu bài đọc.
+
+## 41. v0.10.6: dạy lại đủ mọi từ; lộ trình thêm Pass 3 (2026-11-29)
+
+- Chủ dự án: tôi đã hiểu nhầm ý “giữ số từ”. Ý đúng: giữ nguyên số từ của mỗi bài, và thay đổi từ gốc rễ. Hỏi lại và chủ dự án chọn: (1) **làm thêm Pass 3** với nội dung mới mẻ, hữu ích, lạ, đọc thấy hứng thú; (2) **dạy lại đủ mọi từ ngay**.
+- Bỏ cơ chế 10–12 từ trọng tâm của §40: `EI.focus(r)` nay trả về mọi từ mục tiêu, nên mọi từ lại được tô trong bài, học ở Learn words, hỏi trong “The story with gaps” và đưa vào lịch ôn. Mục “Also in this story” không còn.
+- Giữ các phần khác của §40: Check yourself, ôn theo bậc có dạng nhìn tiếng Việt gõ tiếng Anh, chủ điểm ngữ pháp chính, Grammar map, Practice ngắn và giải thích chi tiết. Vì mỗi bài có lại 20–26 từ, Check yourself đổi thành: mỗi từ một câu nhìn tiếng Việt gõ tiếng Anh, từ độ khó 3 thêm một câu chọn nghĩa trong câu của bài (tối đa khoảng 30 câu). Practice có 11–18 câu (chỗ trống của bài chia khoảng 4 chỗ mỗi câu hỏi).
+- **Pass 3** (v0.11 A2, v0.12 B1, v0.13 B2): chuyện mới, không thêm từ, chỉ dùng từ đã học, chọn theo ba tiêu chí lạ, có ích, có móc câu; mỗi bài A2 Pass 3 đọc được ngay sau một bài Pass 1 nhất định (chỉ dùng từ của các bài trước đó), để người học đang ở đầu A2 không phải chờ hết 54 bài. Quy định và 12 ứng viên (chưa tra nguồn) ở `tasks/v0.11.md`.
+- Mã: `js/core.js` (`EI.focus`, `EI.drillQueue`), `js/ui.js` (Learn words), `sw.js` (v35). Kiểm thử giao diện sửa lại các kiểm tra liên quan.

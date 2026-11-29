@@ -20,6 +20,12 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 | v0.9 | B2 · Pass 1, phần 3 | 13 bài, 253 từ B2; ngữ pháp B2 nhóm 2 (`tasks/v0.9.md`). Còn khoảng 235 mục B2, xem `DECISIONS.md` §34 | Xong |
 | v0.10 | B2 · Pass 1, phần 4 | 17 bài, 234 mục từ B2 còn lại (phần lớn dùng khóa nghĩa): **đủ 1.424/1.424 mục B2 nội dung** (`tasks/v0.10.md`) | Xong |
 
+| v0.11 | A2 · Pass 3 | Khoảng 20 chuyện mới lạ, có ích, **không thêm từ mới**; mỗi bài đọc được ngay sau một bài Pass 1 nhất định (`tasks/v0.11.md`) | Kế hoạch |
+| v0.12 | B1 · Pass 3 | Khoảng 15 chuyện mới lạ, không thêm từ mới | Kế hoạch |
+| v0.13 | B2 · Pass 3 | Khoảng 15 chuyện mới lạ, không thêm từ mới | Kế hoạch |
+
+**Pass 3** (chủ dự án, 2026-11-29): giữ nguyên số từ của mỗi bài Pass 1; thay vì giảm từ, thêm một lượt chuyện mới chỉ dùng từ đã học, chọn chuyện lạ và có ích để đọc thấy hứng thú. Quy định ở `tasks/v0.11.md`.
+
 **C1 đã bỏ khỏi kế hoạch hiện tại** (chủ dự án, 2026-11-29). Kế hoạch C1 cũ (v0.11, v0.12, v1.0: khoảng 54 bài, khoảng 1.310 từ C1) chỉ còn để tham khảo nếu sau này làm lại. Có thể làm sau: Pass 2 cho B2.
 
 ## Nhật ký phiên bản
@@ -50,3 +56,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.10.3** (2026-11-29): mọi bài đọc (219/219) có ảnh từ Wikimedia Commons. 214 bài mới được chọn ảnh tự động (kết quả tìm kiếm đầu tiên có giấy phép mở), không qua duyệt từng ảnh. Bỏ C1 khỏi kế hoạch hiện tại. Không thêm từ hay bài. Xem `DECISIONS.md` §38.
 - **v0.10.4** (2026-11-29): ảnh bài đọc không còn đẩy bài xuống dưới: màn hình rộng (từ 1.360 px) đặt ảnh ở cột trống bên trái bài, phía trên khung nghĩa từ; màn hình hẹp và điện thoại hiện ảnh nhỏ bên trái chú thích. Xem `DECISIONS.md` §39.
 - **v0.10.5** (2026-11-29): làm lại cách học, không thêm từ hay bài. Mỗi bài chỉ học 10–12 từ trọng tâm (các từ khác để ở “Also in this story”); Learn words có lượt “Check yourself” (chọn nghĩa trong câu, nhìn tiếng Việt gõ tiếng Anh); ôn tập đi từ điền từ trong bài → nghe gõ → nhìn tiếng Việt gõ tiếng Anh → câu mới → tự viết câu; mỗi bài có một chủ điểm ngữ pháp chính đi dần từ A2 lên B2, bước Grammar dạy kỹ chủ điểm đó; Practice còn khoảng 14 câu, khó hơn (gõ từ nhớ, không có khung từ), giải thích chi tiết hơn; Progress có Grammar map. Xem `DECISIONS.md` §40.
+- **v0.10.6** (2026-11-29): dạy lại đủ mọi từ mục tiêu của mỗi bài (bỏ cơ chế 10–12 từ trọng tâm của v0.10.5). Check yourself: mỗi từ một câu nhìn tiếng Việt gõ tiếng Anh, từ khó nhất thêm một câu chọn nghĩa trong câu của bài. Giữ Practice ngắn (11–18 câu, gõ từ nhớ), chủ điểm ngữ pháp chính, Grammar map. Lộ trình thêm Pass 3 (v0.11–v0.13). Xem `DECISIONS.md` §41.

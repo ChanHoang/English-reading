@@ -514,8 +514,8 @@ function vLesson(r) {
       h += '<p class="eyebrow">Check yourself · ' + (D.i + 1) + ' / ' + D.q.length + '</p>' + dots(D.q.length, D.i) + itemHTML() + '<div class="rowg"><button class="btn ghost" data-a="stage" data-s="read">Skip to the story</button></div>';
     }
   } else if (L.stage === 'learn') {
-    const fo = EI.focus(r), also = r.targets.filter(w => !fo.includes(w) && EI.W[w]), todo = EI.drillQueue(r).length / 2;
-    h += predictRev(r, L, !!L.prevOpen) + '<p class="vi">' + (r.pass === 2 ? 'Ôn lại ' + fo.length + ' từ trọng tâm bạn đã gặp ở Pass 1, lần này trong một chuyện mới.' : fo.length + ' từ trọng tâm của bài. Đọc nghĩa, nghe, xem câu ví dụ; sau đó làm lượt “Check yourself” để tự nhớ lại từng từ.') + ' Từ nào biết chắc rồi thì bấm Known.</p><section class="card">' + fo.map(w => {
+    const fo = EI.focus(r), also = [], todo = EI.focus(r).filter(w => EI.status(w) !== 'Known').length;
+    h += predictRev(r, L, !!L.prevOpen) + '<p class="vi">' + (r.pass === 2 ? 'Ôn lại ' + fo.length + ' từ bạn đã gặp ở Pass 1, lần này trong một chuyện mới.' : fo.length + ' từ mục tiêu của bài. Đọc nghĩa, nghe, xem câu ví dụ; sau đó làm lượt “Check yourself” để tự nhớ lại từng từ.') + ' Từ nào biết chắc rồi thì bấm Known.</p><section class="card">' + fo.map(w => {
       const e = EI.W[w]; if (!e) return '';
       if (EI.status(w) === 'Known') return '<div class="lw known"><div class="rowg"><b>' + esc(e.hw) + '</b><span class="chip">Known</span><button class="btn ghost" data-a="lKnown" data-w="' + esc(w) + '">undo</button></div></div>';
       return '<div class="lw"><div class="rowg"><b class="def">' + esc(e.hw) + '</b><span class="small muted">' + esc(e.pos) + '</span><span class="ipa">' + esc(e.ipa) + '</span><button class="btn icon ghost" data-a="say" data-t="' + esc(e.hw) + '" aria-label="Hear the word">' + ic('phones') + '</button><span class="small">' + cambA(w, 'Cambridge') + '</span><button class="btn ghost" style="margin-left:auto" data-a="lKnown" data-w="' + esc(w) + '">Known</button></div>' +

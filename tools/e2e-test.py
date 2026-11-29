@@ -70,7 +70,7 @@ with sync_playwright() as pw:
     rid = p.evaluate("() => EI.S.cur.rid"); R = p.evaluate("id => { const r = EI.rById(id); return {targets: EI.focus(r), all: r.targets, n: EI.practiceQueue(r).length} }", rid)   # targets = focus words (v0.11)
     ok('Start opens a reading lesson directly (prediction question, not graded)', p.evaluate("() => EI.S.cur.v") == 'reading' and p.locator('[data-a=guess]').count() >= 2)
     p.click('[data-a=guess] >> nth=0'); p.wait_for_selector('.lw')
-    ok('Learn words lists the 10–12 focus words, the other target words folded under “Also in this story”', p.locator('.lw').count() == len(R['targets']) and 10 <= len(R['targets']) <= 12 and p.locator('.alsol > div').count() == len(R['all']) - len(R['targets']), (p.locator('.lw').count(), len(R['all'])))
+    ok('Learn words lists every target word of the story', p.locator('.lw').count() == len(R['targets']) == len(R['all']), (p.locator('.lw').count(), len(R['all'])))
     ok('Before you read can be seen again after the first guess (with the guess shown)', p.locator('details.prev').count() == 1 and 'your guess' in p.inner_text('details.prev summary'))
     p.click('details.prev summary'); p.click('details.prev [data-a=reguess] >> nth=1')
     p.click('[data-a=drillStart]'); p.wait_for_selector('.qcard')
@@ -81,8 +81,9 @@ with sync_playwright() as pw:
         if i == 0: first_bad = p.locator('.fb.bad .note').count() == 1 and 'Continue' in p.inner_text('.fb')
         nxt(p)
     D = state(p)['lessons'][rid]['dr']
-    ok('Check yourself: every focus word is asked twice (meaning in the story, then Vietnamese → English typed)', kinds == {'mc', 'gap'} and len(set(D['first'])) == 2 * len(R['targets']), (kinds, len(D['first'])))
-    ok('Check yourself: a wrong answer shows the word card and comes back once at the end', first_bad and len(D['q']) == 2 * len(R['targets']) + 1)
+    nM = p.evaluate("id => EI.drillQueue(EI.rById(id)).filter(k => k[0] === 'M').length", rid)
+    ok('Check yourself: every word typed from its Vietnamese meaning (hardest words also asked for their meaning in the story)', 'gap' in kinds and len(set(D['first'])) == len(R['targets']) + nM, (kinds, len(D['first'])))
+    ok('Check yourself: a wrong answer shows the word card and comes back once at the end', first_bad and len(D['q']) == len(R['targets']) + nM + 1)
     p.click('.stages [data-s=learn]')
     ok('The guess can be changed later, without leaving Learn words', p.evaluate("() => EI.S.lessons[EI.S.cur.rid].guess") == 1 and p.locator('.lw').count() == len(R['targets']) and p.locator('details.prev[open] .opt.picked').count() == 1)
     ok('Vietnamese meaning is hidden until asked', p.locator('.lw .vim').count() == 0)
@@ -142,8 +143,8 @@ with sync_playwright() as pw:
     ok('Practice has three parts in order: understanding, vocabulary, grammar', ''.join(sorted(set(secs), key=secs.index)) == 'cwg' and secs == sorted(secs, key='cwg'.index), secs)
     ok('Practice mixes several item types', len({x['t'] for x in seen}) >= 5, {x['t'] for x in seen})
     tested = {w for x in seen if x['cz'] for w in x['cz']}
-    ok('Every focus word of the story is tested inside the story text (typed, no word box)', tested == set(R['targets']), set(R['targets']) - tested)
-    ok('Practice is short: about 15 questions', 11 <= len([x for x in seen if not x['fu']]) <= 18, len([x for x in seen if not x['fu']]))
+    ok('Every target word of the story is tested inside the story text (typed, no word box)', tested == set(R['targets']), set(R['targets']) - tested)
+    ok('Practice is shorter than before: at most about 20 questions', 11 <= len([x for x in seen if not x['fu']]) <= 21, len([x for x in seen if not x['fu']]))
     ok('Grammar part asks only the story’s main grammar point', {x['k'] for x in seen if x['sec'] == 'g'} == {'g:' + p.evaluate("id => EI.mainGram(EI.rById(id))", rid)})
     p.wait_for_selector('#scorecard'); s = state(p); sc = s['scores'][rid]; L = s['lessons'][rid]
     got = sum(L['sc'][k][0] for k in 'cwg'); of = sum(L['sc'][k][1] for k in 'cwg')
@@ -154,7 +155,7 @@ with sync_playwright() as pw:
     ok('Writing task shows a model to compare (not graded)', p.locator('.fb blockquote').count() == 1)
     p.click('[data-a=finishLesson]'); p.wait_for_selector('.fact'); s = state(p)
     ok('Lesson finished: fact card collected and extra true detail shown', rid in s['facts'] and p.locator('.fact').count() == 1)
-    ok('Only the focus words enter the review plan', all(w in s['words'] for w in R['targets']) and not any(w in s['words'] for w in R['all'] if w not in R['targets']))
+    ok('All target words enter the review plan', all(w in s['words'] for w in R['all']))
     ok('The score is shown next to the story title in the Reading list', p.locator('.li.on .chip.score').inner_text() == f"{sc['last']}%")
     shot(p, '07-lesson-done')
     # ---- end-of-lesson recall

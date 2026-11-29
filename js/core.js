@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.10.5';
+EI.VERSION = 'v0.10.6';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -275,19 +275,10 @@ EI.cloze = r => {
 };
 EI.sec = it => (it.k && it.k[0] === 'g') ? 'g' : (it.k && it.k[0] === 'w') ? 'w' : 'c';
 
-/* ---------- focus words (v0.10.5): each story teaches 10–12 words; its other target words are only met ----------
-   Chosen from the content alone, so the choice never changes: harder words first, then words used in more stories
-   (more useful), then words with collocations. */
-EI.FOCUS = { A2: 10, B1: 11, B2: 12 };
-EI.focus = r => {
-  if (r._fo) return r._fo;
-  const n = EI.FOCUS[r.level] || 12, ok = r.targets.filter(w => EI.W[w]);
-  if (ok.length <= n) return (r._fo = ok);
-  const stories = w => new Set(EI.sentsOf(w).filter(x => x.kind === 'r').map(x => x.rid)).size;
-  const score = w => { const e = EI.W[w]; return e.diff * 10 + Math.min(stories(w), 6) * 2 + (e.col.length ? 1 : 0); };
-  const pick = new Set(ok.slice().sort((a, b) => score(b) - score(a) || hash(r.id + a) - hash(r.id + b)).slice(0, n));
-  return (r._fo = ok.filter(w => pick.has(w)));   // story order
-};
+/* ---------- the words a story teaches ----------
+   v0.10.5 taught only 10–12 "focus words" per story; the owner wanted every target word kept (v0.10.6), so this is
+   every target word again. Fewer new words per text comes from Pass 3 (new stories, no new words), not from hiding words. */
+EI.focus = r => r._fo || (r._fo = r.targets.filter(w => EI.W[w]));
 EI.isFocus = (r, w) => EI.focus(r).includes(w);
 
 /* ---------- "Check yourself" round after Learn words: meaning in the story sentence, then Vietnamese → English ---------- */
@@ -304,7 +295,8 @@ EI.drillItem = (r, key) => {
   }
   return { t: 'gap', vi: 'Tiếng Việt: ' + e.vi + ' (' + e.pos + ')', q: e.exCloze, a: [e.exSurf, e.hw], head: 'Check yourself · Vietnamese → English', w, hard: true };   // the word card is shown after every answer
 };
-EI.drillQueue = r => { const ws = EI.focus(r).filter(w => EI.status(w) !== 'Known'); return [...ws.map(w => 'M|' + w), ...ws.map(w => 'V|' + w)]; };
+// every word once, typed from the Vietnamese meaning; the hardest words (difficulty 3) first get a meaning-in-the-story question
+EI.drillQueue = r => { const ws = EI.focus(r).filter(w => EI.status(w) !== 'Known'); return [...ws.filter(w => EI.W[w].diff === 3).map(w => 'M|' + w), ...ws.map(w => 'V|' + w)]; };
 
 /* ---------- one main grammar point per story, in order A2 → B2 ----------
    Stories are taken in course order; each gets, among the grammar lessons it links to, one of its own level

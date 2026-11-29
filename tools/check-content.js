@@ -135,7 +135,8 @@ for (const r of EI.R) {
   (r.extra || []).forEach((it, i) => checkItem(r.id + ' extra ' + (i + 1), it, r));
   const Q = EI.practiceQueue(r), secOf = x => x[0] === 'z' ? 'w' : x[0] === 'g' ? 'g' : EI.sec(x[0] === 'p' ? r.practice[+x.slice(1)] : r.extra[+x.slice(1)]);
   const parts = { c: 0, w: 0, g: 0 }; Q.forEach(x => parts[secOf(x)]++);
-  if (parts.c < 6) Wn(r.id, 'only ' + parts.c + ' comprehension items (aim for 6 or more)');
+  const nC = [...r.practice, ...(r.extra || [])].filter(it => EI.sec(it) === 'c').length;   // written items; the app picks 5 of them (v0.10.5)
+  if (nC < 6) Wn(r.id, 'only ' + nC + ' comprehension items written (aim for 6 or more)');
   if (parts.g < 4) Wn(r.id, 'only ' + parts.g + ' grammar items (aim for 4 or more)');
   if (Object.keys(unknown).length) Wn(r.id, 'words not in the reference list and not glossed: ' + Object.keys(unknown).join(', '));
   const dens = tgTok / r.wc * 100, ab = aboveN / wordsN * 100;

@@ -594,3 +594,12 @@ Yêu cầu của chủ dự án và cách làm:
   - ngay sau bài đọc ở bước Read & listen, mở sẵn, để đọc xong đối chiếu với dự đoán.
 - Bấm phương án khác thì đổi lựa chọn, không chuyển bước, vẫn không tính điểm. Dữ liệu bài đọc không có đáp án cho câu đoán (đây là câu đoán, không phải câu hỏi chấm điểm), nên app không nói đúng hay sai; người học tự đối chiếu với bài.
 - Mã: `js/ui.js` (`predictRev`, `A.reguess`), `css/app.css` (`.prev`, `.opt.picked`), `sw.js` (bộ nhớ đệm v31). Kiểm thử giao diện thêm 2 kiểm tra (127/127).
+
+## 38. v0.10.3: ảnh cho mọi bài đọc; bỏ C1 khỏi kế hoạch (2026-11-29)
+
+- Chủ dự án: thêm ảnh cho các bài còn lại, bỏ C1 khỏi kế hoạch hiện tại, không cần quá khắt khe về nguồn gốc ảnh, tránh tốn usage, làm hết.
+- **Chọn ảnh tự động.** Mỗi bài có `image: { q: '…', auto: true }`: một từ khóa tìm do Claude viết theo chuyện (tên người, địa danh, vật). `tools/fetch-images.py` lấy kết quả đầu tiên trên Wikimedia Commons có giấy phép mở (phạm vi công cộng, CC0, CC BY, CC BY-SA) và rộng từ 500 px, không qua bảng ảnh. Giấy phép vẫn giữ như cũ vì đó là điều kiện để được dùng ảnh; chỉ bỏ bước duyệt từng ảnh.
+- Kiểm tra nhẹ: xem 4 bảng ảnh nhỏ của cả 219 ảnh (khoảng 3.000 token), đổi từ khóa cho 19 bài: 12 bài không tìm thấy ảnh, 1 bài lỗi tải (PNG có khối chữ quá lớn, đã sửa công cụ), 6 bài lệch rõ (con ngỗng cho “goose bumps”, ảnh mờ, trang văn bản, một bé gái trên thảm đỏ, logo phim “Goosebumps”).
+- Kết quả: 219/219 bài có ảnh, `img/` khoảng 21 MB. Ảnh tự động **không có chú thích** (`cap`) và chưa được duyệt kỹ: có thể có ảnh chỉ liên quan chung (ví dụ chiếc ghế văn phòng cho bài làm việc bốn ngày một tuần) hoặc ảnh người thật không phải nhân vật chính. Gặp ảnh không hợp thì đổi `q` trong bài, workflow tự tải lại.
+- **C1 bỏ khỏi kế hoạch hiện tại.** `ROADMAP.md` không còn các dòng v0.11, v0.12, v1.0; Info → Roadmap và “Not available yet” ghi tương ứng. Chưa có đợt nội dung kế tiếp.
+- Mã: `tools/fetch-images.py` (chế độ `auto`; bài không tìm thấy ảnh được ghi một mục rỗng để không tìm lại mỗi lần; cho phép PNG có khối chữ lớn), `tools/image-items.js`, `js/ui.js` (bỏ qua mục rỗng; alt mặc định là tên bài), `sw.js` (v32). Kiểm thử giao diện 127/127, `check-content` 0 lỗi.

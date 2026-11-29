@@ -94,6 +94,7 @@ EI.reading({
 - Bước 1, tìm: thêm `image: { q: 'từ khóa tìm' }` vào bài rồi đẩy lên `main`. Workflow “Fetch images” tạo `tools/img-review/<id>.jpg` (12 ảnh đánh số) và `<id>.json` (tên file, tác giả, giấy phép).
 - Bước 2, chọn: xem bảng ảnh, thay bằng `image: { file: '<tên file trên Commons>', cap: '…', alt: '…' }`. Workflow tải ảnh về `img/<id>.webp` (rộng tối đa 960 px, dưới khoảng 250 KB), ghi tác giả và giấy phép mà Commons báo vào `img/index.js`, rồi xóa bảng ảnh của bài đó.
 - `cap`: một câu tiếng Anh ngắn, đúng sự thật, ở trình độ của bài; chỉ nói điều bài hoặc trang ảnh trên Commons nói (không đoán ngày, không đoán người trong ảnh). `alt`: tả ảnh cho người không nhìn thấy.
+- **Cách nhanh (từ v0.10.3, dùng cho phần lớn bài):** `image: { q: 'từ khóa tìm', auto: true }`. Workflow lấy luôn kết quả đầu tiên có giấy phép mở và rộng từ 500 px, không qua bảng ảnh, không có chú thích (alt là tên bài). Nếu ảnh không hợp, đổi `q` rồi đẩy lại. Muốn ảnh chính xác hơn thì dùng hai bước ở trên.
 - Không sửa `img/` bằng tay. Shell của phiên Claude không vào được Commons, nên mọi việc tải ảnh chạy trên GitHub.
 
 ## 4. Practice: bài kiểm tra ba phần, có chấm điểm

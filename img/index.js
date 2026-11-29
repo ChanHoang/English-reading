@@ -2063,6 +2063,18 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Benford_Karoubi_2009.png",
 "q": "Benford law distribution"
 },
+"b1-p3-03": {
+"f": "b1-p3-03.webp",
+"v": "b33d41c1",
+"w": 960,
+"h": 577,
+"t": "Carlton's Monty Hall Problem Simple Solution Decision Tree.png",
+"by": "Glkanter",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Carlton%27s_Monty_Hall_Problem_Simple_Solution_Decision_Tree.png",
+"q": "Monty Hall problem doors goat"
+},
 "b2-p1-01": {
 "f": "b2-p1-01.webp",
 "v": "3ecb101b",

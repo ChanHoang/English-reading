@@ -1080,12 +1080,28 @@ EI.imgIndex = {
 "q": "Swiss cheese model"
 },
 "a2-p3-08": {
-"q": "Emu War 1932 Lewis gun",
-"f": ""
+"f": "a2-p3-08.webp",
+"v": "204a69e2",
+"w": 960,
+"h": 768,
+"t": "Emu 1 - Tidbinbilla.jpg",
+"by": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Emu_1_-_Tidbinbilla.jpg",
+"q": "emu Dromaius"
 },
 "a2-p3-09": {
-"q": "Project Pigeon nose cone Skinner",
-"f": ""
+"f": "a2-p3-09.webp",
+"v": "b4bb8e2f",
+"w": 960,
+"h": 686,
+"t": "US Navy 050206-N-5345W-027 A Sailor fires a .12-gauge shotgun while shooting skeet from the forecastle during a holiday routine aboard the Arleigh Burke-class guided missile destroyer USS Mason (DDG 87).jpg",
+"by": "U.S. Navy photo by Photographer's Mate Airman Kristopher Wilson",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:US_Navy_050206-N-5345W-027_A_Sailor_fires_a_.12-gauge_shotgun_while_shooting_skeet_from_the_forecastle_during_a_holiday_routine_aboard_the_Arleigh_Burke-class_guided_missile_destroyer_USS_Mason_(DDG_87).jpg",
+"q": "pigeon guided missile"
 },
 "a2-p3-10": {
 "f": "a2-p3-10.webp",
@@ -1184,8 +1200,16 @@ EI.imgIndex = {
 "q": "Sholes and Glidden typewriter"
 },
 "a2-p3-18": {
-"q": "SS Schenectady broken",
-"f": ""
+"f": "a2-p3-18.webp",
+"v": "da660e45",
+"w": 886,
+"h": 694,
+"t": "TankerSchenectady.jpg",
+"by": "",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:TankerSchenectady.jpg",
+"q": "Schenectady tanker"
 },
 "a2-p3-19": {
 "f": "a2-p3-19.webp",

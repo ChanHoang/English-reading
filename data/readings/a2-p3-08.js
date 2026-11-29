@@ -1,7 +1,7 @@
 EI.reading({
   id: 'a2-p3-08', level: 'A2', pass: 3, n: 8,
   title: 'The War Against the Emus',
-  image: { q: 'Emu War 1932 Lewis gun', auto: true },
+  image: { q: 'emu Dromaius', auto: true },
   topic: 'history', era: '1932', year: 1932, region: 'Australia',
   predict: { q: 'Năm 1932, quân đội Úc mang súng máy đi đánh 20.000 con chim emu. Theo bạn, ai thắng?', o: ['Những con chim emu', 'Quân đội, chỉ trong vài ngày', 'Không bên nào, chiến dịch bị hủy trước khi bắt đầu'] },
   targets: ['extremely', 'nervous', 'hurt', 'reduce', 'level', 'attack', 'purpose', 'either', 'while', 'argue', 'public', 'suggest', 'goal', 'rather', 'respond', 'towards', 'film', 'couple', 'refuse', 'since', 'certainly', 'successful', 'luck'],

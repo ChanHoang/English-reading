@@ -1,7 +1,7 @@
 EI.reading({
   id: 'a2-p3-18', level: 'A2', pass: 3, n: 18,
   title: 'The Ship That Broke in Calm Water',
-  image: { q: 'SS Schenectady broken', auto: true },
+  image: { q: 'Schenectady tanker', auto: true },
   topic: 'engineering', era: '1942 – 1946', year: 1943, region: 'United States',
   predict: { q: 'Năm 1943, một con tàu mới tinh gãy làm đôi khi đang neo ở cảng, trời lặng gió. Nguyên nhân chính là gì?', o: ['Thép trở nên giòn khi trời lạnh', 'Một quả bom', 'Sóng lớn'] },
   targets: ['noisy', 'physics', 'per cent', 'symbol', 'reporter', 'fall', 'wooden', 'sail', 'chemistry', 'twin', 'plate', 'rate', 'oil', 'headache', 'celebrate', 'finish', 'employ'],

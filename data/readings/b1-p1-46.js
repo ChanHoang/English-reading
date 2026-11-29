@@ -8,7 +8,7 @@ tube|n|/tuːb/|a long, thin, round piece of glass, metal or plastic that is empt
 EI.reading({
   id: 'b1-p1-46', level: 'B1', pass: 1, n: 46,
   title: 'The Pack of Gum That Changed Shopping',
-  image: { q: 'UPC barcode Wrigley gum Marsh supermarket', auto: true },
+  image: { q: 'barcode scanner supermarket', auto: true },
   topic: 'engineering', era: '1949–1989', year: 1974, region: 'United States',
   predict: { q: 'Món hàng đầu tiên được quét mã vạch ở siêu thị (năm 1974) là gì?', o: ['Một gói kẹo cao su', 'Một chai sữa', 'Một hộp ngũ cốc'] },
   targets: ['discount', 'key~v', 'pack~n', 'tube'],

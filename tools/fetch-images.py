@@ -131,6 +131,8 @@ def auto(it, ix):
 
 def fetch(it, ix, page=None):
     from PIL import Image
+    from PIL import PngImagePlugin
+    PngImagePlugin.MAX_TEXT_CHUNK = 100 * 1024 * 1024   # some Commons PNGs carry large text chunks
     if page is None:
         r = api(action='query', titles='File:' + it['file'], prop='imageinfo', iiprop='url|extmetadata|size|mime', iiurlwidth=WIDTH)
         page = r['query']['pages'][0]

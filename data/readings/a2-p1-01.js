@@ -1,7 +1,7 @@
 EI.reading({
   id: 'a2-p1-01', level: 'A2', pass: 1, n: 1,
   title: 'The Chocolate Bar That Changed Every Kitchen',
-  image: { q: 'Percy Spencer microwave oven Radarange', auto: true },
+  image: { q: 'microwave oven', auto: true },
   topic: 'engineering', era: '1945', year: 1945, region: 'USA',
   predict: { q: 'Một thanh sô-cô-la chảy ra trong túi áo một kỹ sư. Theo bạn, chuyện gì đã làm nó chảy?', o: ['Trời hôm đó quá nóng', 'Một cỗ máy ở gần đó', 'Ông ấy để quên nó cạnh bếp'] },
   targets: ['engineer', 'pocket', 'notice', 'strange', 'heat', 'realize', 'experiment', 'energy', 'equipment', 'discover', 'discovery', 'invent', 'invention', 'oven', 'enormous', 'weight', 'height', 'expert', 'immediately', 'surprised', 'produce', 'accident', 'ordinary', 'fridge'],

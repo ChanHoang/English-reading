@@ -1,7 +1,7 @@
 EI.reading({
   id: 'a2-p2-12', level: 'A2', pass: 2, n: 12,
   title: 'Seventeen Days Under the Mountain',
-  image: { q: 'Tham Luang cave rescue', auto: true },
+  image: { q: 'Tham Luang', auto: true },
   topic: 'life', era: '2018', year: 2018, region: 'Thailand',
   predict: { q: 'Năm 2018, 12 cậu bé và huấn luyện viên bị mắc kẹt trong hang ở Thái Lan. Theo bạn, vì sao họ không tự ra được?', o: ['Mưa lớn làm nước ngập lối ra', 'Họ bị lạc vì không có đèn', 'Đá rơi chặn cửa hang'] },
   targets: ['enter', 'rock', 'stone', 'narrow', 'wait', 'hope', 'worried', 'worry', 'careful', 'fortunately', 'unfortunately', 'extreme', 'impossible', 'completely', 'level', 'pick', 'lift', 'underground', 'inside', 'outside', 'lost', 'sleep', 'asleep'],

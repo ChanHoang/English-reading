@@ -14,7 +14,7 @@ screen~v|v|/skriːn/|to check people or things to find out whether they are safe
 EI.reading({
   id: 'b2-p1-63', level: 'B2', pass: 1, n: 63,
   title: 'The First Stolen Password',
-  image: { q: 'IBM 7094 MIT CTSS', auto: true },
+  image: { q: 'IBM 7094', auto: true },
   topic: 'engineering', era: '1961 · 1962 · today', year: 1962, region: 'MIT (United States)',
   predict: { q: 'Mật khẩu máy tính đầu tiên ra đời khoảng năm 1961. Vụ đánh cắp mật khẩu đầu tiên được ghi nhận xảy ra vì lý do gì?', o: ['Một nghiên cứu sinh muốn có thêm giờ dùng máy tính', 'Một ngân hàng bị cướp tiền', 'Một nhân viên muốn đọc thư của sếp'] },
   targets: ['disk', 'forum', 'gaming', 'grade~v', 'id', 'info', 'password', 'pick~n', 'registration', 'screen~v'],

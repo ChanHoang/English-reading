@@ -1,7 +1,7 @@
 EI.reading({
   id: 'a2-p2-24', level: 'A2', pass: 2, n: 24,
   title: 'Puffing Billy',
-  image: { q: 'Hubert Cecil Booth vacuum cleaner Puffing Billy', auto: true },
+  image: { q: 'Hubert Cecil Booth', auto: true },
   topic: 'engineering', era: '1901–1902', year: 1901, region: 'England',
   predict: { q: 'Năm 1901, một kỹ sư ở London nghĩ: thay vì thổi bụi đi, sao không hút bụi vào? Chiếc máy hút bụi đầu tiên của ông trông thế nào?', o: ['Một cỗ máy lớn chạy xăng, do ngựa kéo, đỗ ngoài đường', 'Một máy nhỏ cầm tay chạy pin', 'Một chiếc chổi có quạt điện'] },
   targets: ['carpet', 'noise', 'noisy', 'celebrate', 'parking', 'blow', 'brush', 'petrol', 'gas', 'complain', 'awful', 'crazy', 'lovely', 'home', 'arrangement', 'arrange', 'attend', 'need', 'after', 'nowhere', 'good', 'close', 'as'],

@@ -12,7 +12,7 @@ target~v|v|/ˈtɑːrɡɪt/|to aim something at a particular group, place or thin
 EI.reading({
   id: 'b2-p1-62', level: 'B2', pass: 1, n: 62,
   title: 'A March of Dimes',
-  image: { q: 'March of Dimes polio vaccine 1955', auto: true },
+  image: { q: 'Jonas Salk', auto: true },
   topic: 'science', era: '1938 · 1954 · 1955', year: 1954, region: 'United States',
   predict: { q: 'Năm 1938, người Mỹ gửi đến Nhà Trắng hơn hai triệu rưỡi đồng xu 10 xu (dime). Tiền đó dùng để làm gì?', o: ['Chống bệnh bại liệt', 'Xây một bảo tàng', 'Mua máy bay cho quân đội'] },
   targets: ['aids~n', 'badge', 'depression', 'envelope', 'participation', 'patient~adj', 'sponsorship', 'target~v'],

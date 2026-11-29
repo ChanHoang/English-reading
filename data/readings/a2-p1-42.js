@@ -14,7 +14,7 @@ feature|n|/ˈfiːtʃər/|an important or interesting part of something|The best 
 EI.reading({
   id: 'a2-p1-42', level: 'A2', pass: 1, n: 42,
   title: 'The Town With 45 Kinds of Rubbish',
-  image: { q: 'Kamikatsu waste sorting', auto: true },
+  image: { q: 'Kamikatsu', auto: true },
   topic: 'life', era: '1997 · nay', year: 2003, region: 'Japan',
   predict: { q: 'Thị trấn Kamikatsu ở Nhật phân loại rác thành bao nhiêu loại?', o: ['45 loại', '3 loại', '10 loại'] },
   targets: ['recycle', 'wash', 'pollution', 'population', 'can', 'furniture', 'alternative', 'ideal', 'feature'],

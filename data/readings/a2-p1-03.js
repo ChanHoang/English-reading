@@ -1,7 +1,7 @@
 EI.reading({
   id: 'a2-p1-03', level: 'A2', pass: 1, n: 3,
   title: 'Inky Leaves Without Saying Goodbye',
-  image: { q: 'octopus Inky National Aquarium New Zealand', auto: true },
+  image: { q: 'common octopus', auto: true },
   topic: 'nature', era: '2016', year: null, region: 'New Zealand',
   predict: { q: 'Một con bạch tuộc biến mất khỏi bể kính trong thủy cung vào ban đêm. Theo bạn, nó đã đi đâu?', o: ['Nó trốn trong một bể khác', 'Nó bò ra biển', 'Có người lấy trộm nó'] },
   targets: ['brain', 'heart', 'blood', 'ocean', 'hole', 'intelligent', 'soft', 'bone', 'skin', 'clever', 'solve', 'manager', 'missing', 'track', 'shape', 'wild', 'recognize', 'human', 'behavior', 'reach', 'pull', 'push', 'size', 'gap', 'alone', 'narrow'],

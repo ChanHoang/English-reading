@@ -26,7 +26,7 @@ warning|n|/ˈwɔːrnɪŋ/|something that tells people about a possible danger|Th
 EI.reading({
   id: 'b1-p1-10', level: 'B1', pass: 1, n: 10,
   title: 'A Square Peg in a Round Hole',
-  image: { q: 'Apollo 13 CO2 filter adapter', auto: true },
+  image: { q: 'Apollo 13', auto: true },
   topic: 'space', era: '1970', year: 1970, region: 'United States',
   predict: { q: 'Năm 1970, một bình oxy trên tàu Apollo 13 phát nổ khi tàu đang trên đường lên Mặt Trăng. Ba phi hành gia dùng thứ gì làm “xuồng cứu sinh”?', o: ['Tàu đổ bộ Mặt Trăng', 'Một tàu cứu hộ được phóng lên', 'Bộ đồ phi hành gia'] },
   targets: ['alarm', 'attach', 'battery', 'breath', 'breathing', 'combine', 'concentrate', 'container', 'duty', 'element', 'fuel', 'limit', 'mood', 'poisonous', 'silent', 'suitable', 'switch', 'tape', 'technical', 'unnecessary', 'update', 'warning'],

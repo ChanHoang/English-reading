@@ -10,7 +10,7 @@ present|v|/prɪˈzent/|to give something to somebody at a special event; to show
 EI.reading({
   id: 'a2-p1-52', level: 'A2', pass: 1, n: 52,
   title: 'The Red Carpet',
-  image: { q: 'red carpet premiere', auto: true },
+  image: { q: 'red carpet', auto: true },
   topic: 'culture', era: '458 BC · nay', year: 1902, region: 'Greece & USA',
   predict: { q: 'Tấm thảm đỏ cổ nhất mà ta biết xuất hiện ở đâu?', o: ['Trong một vở kịch Hy Lạp năm 458 TCN', 'Ở lễ trao giải Oscar đầu tiên', 'Ở một nhà ga tại New York'] },
   targets: ['carpet', 'advertise', 'advertising', 'fashion', 'present'],

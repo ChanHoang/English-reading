@@ -17,7 +17,7 @@ digital|adj|/ˈdɪdʒɪtl/|using a computer system; storing information as numbe
 EI.reading({
   id: 'a2-p1-22', level: 'A2', pass: 1, n: 22,
   title: 'The First Webcam Watched a Coffee Pot',
-  image: { q: 'Trojan Room coffee pot', auto: true },
+  image: { q: 'coffee pot filter', auto: true },
   topic: 'engineering', era: '1991–2001', year: 1991, region: 'England',
   predict: { q: 'Chiếc webcam thường được gọi là đầu tiên trên thế giới (Cambridge, 1991) được làm ra để quan sát cái gì?', o: ['Một bình cà phê', 'Một con mèo', 'Cửa ra vào phòng thí nghiệm'] },
   targets: ['web', 'screen', 'network', 'department', 'owner', 'quality', 'device', 'per', 'laptop', 'app', 'user', 'digital'],

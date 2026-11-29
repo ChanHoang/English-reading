@@ -1,7 +1,7 @@
 EI.reading({
   id: 'a2-p1-05', level: 'A2', pass: 1, n: 5,
   title: 'Why Your Skin Remembers Fur',
-  image: { q: 'goose bumps skin', auto: true },
+  image: { q: 'goosebumps', auto: true },
   topic: 'body', era: 'today', year: null, region: 'world',
   predict: { q: 'Khi lạnh hoặc sợ, ta nổi da gà. Theo bạn, ở con người ngày nay việc nổi da gà có tác dụng gì?', o: ['Giữ ấm cơ thể rất tốt', 'Gần như không có tác dụng gì', 'Giúp da khỏe hơn'] },
   targets: ['fear', 'scared', 'thick', 'thin', 'neck', 'react', 'temperature', 'danger', 'purpose', 'explanation', 'connected', 'memory', 'suddenly', 'normal', 'physical', 'likely', 'perhaps', 'evidence', 'recent', 'cover', 'raise', 'appear', 'exist', 'mostly'],

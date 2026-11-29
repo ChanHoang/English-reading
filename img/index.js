@@ -995,6 +995,42 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Childs%27_rare_flowers,_vegetables,_and_fruits_(1913)_(20420365930).jpg",
 "q": "parcel post child 1913"
 },
+"a2-p3-01": {
+"f": "a2-p3-01.webp",
+"v": "e4d71b28",
+"w": 960,
+"h": 1440,
+"t": "Pointing and calling, JR West Osaka Higashi Line train driver 20260801.jpg",
+"by": "gog.creator",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Pointing_and_calling,_JR_West_Osaka_Higashi_Line_train_driver_20260801.jpg",
+"q": "shisa kanko pointing and calling Japan station"
+},
+"a2-p3-02": {
+"f": "a2-p3-02.webp",
+"v": "c9e111ff",
+"w": 775,
+"h": 1024,
+"t": "Ebbinghaus2.jpg",
+"by": "Unknown author",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Ebbinghaus2.jpg",
+"q": "Hermann Ebbinghaus"
+},
+"a2-p3-03": {
+"f": "a2-p3-03.webp",
+"v": "f0409583",
+"w": 543,
+"h": 259,
+"t": "De Havilland Comet 1 BOAC Heathrow 1953.jpg",
+"by": "DH_Comet_1_BOAC_Heathrow_1953.jpg : RuthAS derivative work: Altair78 ( talk )",
+"lic": "CC BY 3.0",
+"lu": "https://creativecommons.org/licenses/by/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:De_Havilland_Comet_1_BOAC_Heathrow_1953.jpg",
+"q": "de Havilland Comet 1 BOAC"
+},
 "b1-p1-01": {
 "f": "b1-p1-01.webp",
 "v": "f4b3f7bc",

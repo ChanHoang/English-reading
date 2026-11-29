@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.10.4';
+EI.VERSION = 'v0.10.5';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -103,7 +103,7 @@ EI.blank = () => ({
   v: 1, created: EI.today(), lastExport: null, lastKind: null,
   settings: { theme: 'system', fs: 1, cap: 15, replayKey: 'Alt+R', keys: null, seek: 5, voice: '', vsrc: 'ai', rate: 1, hl: true,
     topics: { history: 2, science: 1, engineering: 1, nature: 1, body: 1, space: 1, life: 1, work: 1, travel: 1, food: 1, culture: 1, sport: 1, language: 1 } },
-  words: {}, gq: {}, lessons: {}, gram: {}, days: {}, errors: [], facts: [], sentences: [], scanned: {}, scores: {}, mine: {},
+  words: {}, gq: {}, lessons: {}, gram: {}, days: {}, errors: [], facts: [], sentences: [], scanned: {}, scores: {}, mine: {}, gstat: {},
   cur: { v: 'today' }
 });
 EI.load = () => {
@@ -221,17 +221,19 @@ EI.reviewItem = key => {
   if (key[0] === 'm') return EI.mineItem(key);
   if (key[0] === 'g') { const x = EI.gItem(key); return x ? Object.assign({}, x.it, { rv: { key, ty: 'G' }, head: 'Grammar · ' + x.g.title }) : null; }
   const w = key.slice(2), e = EI.W[w], rec = EI.S.words[w]; if (!e || !rec) return null;
-  const ss = EI.sentsOf(w), order = ['A', 'B', 'C', 'D', 'E'];
-  const avail = ty => ty === 'A' ? ss.some(s => s.kind === 'r') : ty === 'C' ? EI.audio.ok : ty === 'D' ? Object.keys(EI.W).length > 3 : true;
+  const ss = EI.sentsOf(w), order = ['A', 'C', 'V', 'B', 'E'];   // from v0.10.5: story gap → listen → Vietnamese to English → new sentence → own sentence
+  const avail = ty => ty === 'A' ? ss.some(s => s.kind === 'r') : ty === 'C' ? EI.audio.ok : ty === 'D' ? Object.keys(EI.W).length > 3 : ty === 'V' ? !!e.vi : true;
   let ty = rec.lap >= 3 ? 'D' : rec.step >= 5 ? order[1 + rec.h.length % 4] : order[Math.min(4, rec.step)];
   for (let i = 0; i < 5 && (ty === rec.lt || !avail(ty)); i++) ty = order[(order.indexOf(ty) + 1) % 5];
   const read = i => ss[i].kind === 'r' && EI.lessonDone(ss[i].rid);   // prefer sentences from stories the learner has read
-  let pool = ss.map((s, i) => i).filter(i => ty === 'A' ? read(i) : ty === 'B' ? (ss[i].kind === 'x' || ss.length === 1) : (ss[i].kind === 'x' || read(i)));
+  let pool = ss.map((s, i) => i).filter(i => ty === 'A' ? read(i) : (ty === 'B' || ty === 'V') ? (ss[i].kind === 'x' || ss.length === 1) : (ss[i].kind === 'x' || read(i)));
   if (!pool.length && ty === 'A') pool = ss.map((s, i) => i).filter(i => ss[i].kind === 'r');
   const cands = pool.length ? pool : ss.map((s, i) => i);
   const fresh = cands.filter(i => i !== rec.ls), from = fresh.length ? fresh : cands; // after a miss, never the same sentence again
   const s = ss[from[rec.h.length % from.length]], rv = { key, ty, si: ss.indexOf(s), w };
   const hard = rec.lap >= 3;
+  if (ty === 'V')   // production: the Vietnamese meaning is given, the learner recalls the English word
+    return { t: 'gap', vi: 'Tiếng Việt: ' + e.vi + ' (' + e.pos + ')', q: s.cloze, a: [s.surf, e.hw], why: e.hw + ' — ' + e.def, rv, hard, head: 'Vietnamese → English · type the word' };
   if (ty === 'A' || ty === 'B' || ty === 'C')
     return { t: 'gap', q: s.cloze, a: [s.surf, e.hw], why: e.hw + ' — ' + e.def, rv, hard, audio: ty === 'C' ? s.plain : null,
       head: ty === 'A' ? 'From “' + s.title + '” · type the missing word' : ty === 'B' ? 'A new sentence · type the missing word' : 'Listen, then type the missing word' };
@@ -260,35 +262,92 @@ EI.lessonDone = id => !!(EI.S.lessons[id] || {}).doneDay;
 EI.cloze = r => {
   if (r._cz) return r._cz;
   const occ = {}, perP = {}, perS = {}, pick = [];
-  r.S.forEach(o => o.tk.forEach((t, j) => { if (t.tg && r.targets.includes(t.lem)) (occ[t.lem] = occ[t.lem] || []).push({ si: o.i, j, p: o.p, surf: t.t, lem: t.lem }); }));
+  const fo = EI.focus(r);
+  r.S.forEach(o => o.tk.forEach((t, j) => { if (t.tg && fo.includes(t.lem)) (occ[t.lem] = occ[t.lem] || []).push({ si: o.i, j, p: o.p, surf: t.t, lem: t.lem }); }));
   Object.keys(occ).sort((a, b) => occ[a].length - occ[b].length || a.localeCompare(b)).forEach(lem => {
     const best = occ[lem].slice().sort((a, b) => (perS[a.si] || 0) - (perS[b.si] || 0) || (perP[a.p] || 0) - (perP[b.p] || 0) || a.si - b.si)[0];
     perP[best.p] = (perP[best.p] || 0) + 1; perS[best.si] = (perS[best.si] || 0) + 1; pick.push(best);
   });
-  const chunks = [];
-  [...new Set(r.S.map(o => o.p))].forEach(p => {
-    const sents = r.S.filter(o => o.p === p), bl = pick.filter(b => b.p === p).sort((a, b) => a.si - b.si || a.j - b.j);
-    if (!bl.length) return;
-    if (bl.length <= 5) { chunks.push({ sents: sents.map(o => o.i), blanks: bl }); return; }
-    const cut = bl[Math.ceil(bl.length / 2) - 1].si, a = bl.filter(b => b.si <= cut), b2 = bl.filter(b => b.si > cut);
-    chunks.push({ sents: sents.filter(o => o.i <= cut).map(o => o.i), blanks: a });
-    if (b2.length) chunks.push({ sents: sents.filter(o => o.i > cut).map(o => o.i), blanks: b2 });
-  });
+  // v0.10.5: only the sentences that hold a gap, in story order, about 4 gaps per question (10–12 focus words → 3 questions)
+  const chunks = [], bl = pick.sort((a, b) => a.si - b.si || a.j - b.j), per = Math.ceil(bl.length / Math.max(1, Math.round(bl.length / 4)));
+  for (let i = 0; i < bl.length; i += per) { const part = bl.slice(i, i + per); chunks.push({ sents: [...new Set(part.map(x => x.si))], blanks: part }); }
   return (r._cz = chunks);
 };
 EI.sec = it => (it.k && it.k[0] === 'g') ? 'g' : (it.k && it.k[0] === 'w') ? 'w' : 'c';
+
+/* ---------- focus words (v0.10.5): each story teaches 10–12 words; its other target words are only met ----------
+   Chosen from the content alone, so the choice never changes: harder words first, then words used in more stories
+   (more useful), then words with collocations. */
+EI.FOCUS = { A2: 10, B1: 11, B2: 12 };
+EI.focus = r => {
+  if (r._fo) return r._fo;
+  const n = EI.FOCUS[r.level] || 12, ok = r.targets.filter(w => EI.W[w]);
+  if (ok.length <= n) return (r._fo = ok);
+  const stories = w => new Set(EI.sentsOf(w).filter(x => x.kind === 'r').map(x => x.rid)).size;
+  const score = w => { const e = EI.W[w]; return e.diff * 10 + Math.min(stories(w), 6) * 2 + (e.col.length ? 1 : 0); };
+  const pick = new Set(ok.slice().sort((a, b) => score(b) - score(a) || hash(r.id + a) - hash(r.id + b)).slice(0, n));
+  return (r._fo = ok.filter(w => pick.has(w)));   // story order
+};
+EI.isFocus = (r, w) => EI.focus(r).includes(w);
+
+/* ---------- "Check yourself" round after Learn words: meaning in the story sentence, then Vietnamese → English ---------- */
+EI.drillItem = (r, key) => {
+  const [ty, w] = [key[0], key.slice(2)], e = EI.W[w]; if (!e) return null;
+  if (ty === 'M') {
+    const o0 = r.S.find(o => o.tk.some(t => t.tg && t.lem === w)), tk = o0 && o0.tk.find(t => t.tg && t.lem === w);
+    const q = o0 ? o0.plain : e.exPlain, surf = tk ? tk.t : e.exSurf;
+    const others = EI.focus(r).filter(x => x !== w && EI.W[x] && EI.W[x].def !== e.def).map(x => EI.W[x])
+      .sort((a, b) => (b.pos === e.pos) - (a.pos === e.pos) || hash(a.w + w) - hash(b.w + w)).slice(0, 2);
+    const o = [[e.def, 'Đúng: ở câu này “' + surf + '” là ' + e.hw + ' (' + e.pos + ') = ' + e.vi + '.' + (o0 ? ' Câu này dịch là: ' + o0.vi : '')],
+      ...others.map(x => [x.def, 'Sai: đây là nghĩa của ' + x.hw + ' (' + x.pos + ') = ' + x.vi + ', một từ khác của bài này.'])];
+    return { t: 'mc', q, mark: surf, sub: 'In this sentence, “' + surf + '” means…', o, a: 0, head: 'Check yourself · meaning in the story', w };
+  }
+  return { t: 'gap', vi: 'Tiếng Việt: ' + e.vi + ' (' + e.pos + ')', q: e.exCloze, a: [e.exSurf, e.hw], head: 'Check yourself · Vietnamese → English', w, hard: true };   // the word card is shown after every answer
+};
+EI.drillQueue = r => { const ws = EI.focus(r).filter(w => EI.status(w) !== 'Known'); return [...ws.map(w => 'M|' + w), ...ws.map(w => 'V|' + w)]; };
+
+/* ---------- one main grammar point per story, in order A2 → B2 ----------
+   Stories are taken in course order; each gets, among the grammar lessons it links to, one of its own level
+   that has been the main point least often so far (earlier lessons first). */
+EI.mainGram = r => {
+  if (!EI._mg) {
+    EI._mg = {}; const used = {}, LV = { A2: 0, B1: 1, B2: 2, C1: 3 };
+    EI.R.slice().sort((a, b) => LV[a.level] - LV[b.level] || a.pass - b.pass || a.n - b.n).forEach(x => {
+      const cnt = {}; (x.grammar || []).forEach(g => { if (EI.gById(g[0])) cnt[g[0]] = (cnt[g[0]] || 0) + 1; });
+      const ids = Object.keys(cnt); if (!ids.length) return;
+      const g = id => EI.gById(id), lvOk = id => g(id).level === x.level ? 0 : LV[g(id).level] < LV[x.level] ? 1 : 2;
+      ids.sort((a, b) => lvOk(a) - lvOk(b) || (used[a] || 0) - (used[b] || 0) || g(a).n - g(b).n || cnt[b] - cnt[a]);
+      EI._mg[x.id] = ids[0]; used[ids[0]] = (used[ids[0]] || 0) + 1;
+    });
+  }
+  return EI._mg[r.id] || null;
+};
+EI.gNote = (gid, res) => {   // accuracy per grammar point, for the Grammar map
+  const S = EI.S, st = (S.gstat || (S.gstat = {}))[gid] || (S.gstat[gid] = { n: 0, ok: 0, h: [] });
+  st.n++; if (res === 'ok') st.ok++; else if (res === 'hint') st.ok += 0.5;
+  st.h.push(res === 'ok' ? 1 : res === 'hint' ? 0.5 : 0); if (st.h.length > 12) st.h.shift(); st.last = EI.today();
+};
+EI.gLevel = gid => {   // Not started · Practising · Solid (the last 6 answers at least 80% right)
+  const st = (EI.S.gstat || {})[gid]; if (!st || !st.n) return 0;
+  const h = st.h.slice(-6); return h.length >= 6 && h.reduce((a, b) => a + b, 0) / h.length >= 0.8 ? 2 : 1;
+};
 // Queue of item references: p<i> practice, x<i> extra, z<i> story-with-gaps chunk, g|<lesson>|<i> question from a linked grammar lesson.
+// From v0.10.5 the test is shorter and harder (about 15 items): 4 questions on the story + 1 dictation, the story with
+// gaps typed from memory (focus words only), at most 2 word questions on focus words, and 4 questions on the main
+// grammar point — the story's own first, then typed ones (gap, error, order) from its grammar lesson.
 EI.practiceQueue = r => {
   const all = [...(r.practice || []).map((it, i) => ['p' + i, it]), ...(r.extra || []).map((it, i) => ['x' + i, it])];
   const of = s => all.filter(x => EI.sec(x[1]) === s);
-  const C = of('c').sort((a, b) => (a[1].t === 'dict') - (b[1].t === 'dict')).map(x => x[0]);
-  const gl = [], cnt = {};
-  (r.grammar || []).forEach(x => { cnt[x[0]] = (cnt[x[0]] || 0) + 1; });
-  Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a] || a.localeCompare(b)).forEach(gid => {
-    const g = EI.gById(gid); if (!g || gl.length >= 2 || all.some(x => x[1].k === 'g:' + gid)) return;
-    const cand = g.q.map((it, i) => i).filter(i => g.q[i].t !== 'write'); if (cand.length) gl.push('g|' + gid + '|' + cand[EI.hash(r.id + gid) % cand.length]);
-  });
-  return [...C, ...EI.cloze(r).map((_, i) => 'z' + i), ...of('w').map(x => x[0]), ...of('g').map(x => x[0]), ...gl];
+  const hard = it => (it.t === 'mc' && it.o && it.o[0] === 'True') ? 0 : it.t === 'mc' ? 1 : 2;   // true/false is the easiest
+  const cs = of('c'), dict = cs.filter(x => x[1].t === 'dict').slice(0, 1);
+  const C = cs.filter(x => x[1].t !== 'dict').map((x, i) => [x, i]).sort((a, b) => hard(b[0][1]) - hard(a[0][1]) || a[1] - b[1]).slice(0, 4).sort((a, b) => a[1] - b[1]).map(x => x[0][0]);
+  const fo = EI.focus(r), W = of('w').filter(x => fo.includes(x[1].k.slice(2))).slice(0, 2).map(x => x[0]);
+  const mg = EI.mainGram(r), G = mg ? of('g').filter(x => x[1].k === 'g:' + mg).slice(0, 2).map(x => x[0]) : [];
+  if (mg) {
+    const g = EI.gById(mg), typed = g.q.map((it, i) => i).filter(i => ['gap', 'error', 'order'].includes(g.q[i].t)), rest = g.q.map((it, i) => i).filter(i => g.q[i].t === 'mc');
+    [...typed, ...rest].sort((a, b) => (typed.includes(b) - typed.includes(a)) || EI.hash(r.id + a) - EI.hash(r.id + b)).slice(0, 4 - G.length).forEach(i => G.push('g|' + mg + '|' + i));
+  }
+  return [...C, ...dict.map(x => x[0]), ...EI.cloze(r).map((_, i) => 'z' + i), ...W, ...G];
 };
 EI.nextReading = () => {
   const S = EI.S, left = EI.R.filter(r => !EI.lessonDone(r.id));
@@ -357,6 +416,7 @@ EI.importState = (o, mode) => {
   S.errors = uniq([...S.errors, ...(inc.errors || [])], x => x.d + '|' + x.k + '|' + x.q).slice(-300);
   Object.assign(S.scanned, inc.scanned || {});
   S.mine = S.mine || {}; for (const k in inc.mine || {}) { const a = S.mine[k], b = inc.mine[k]; if (!a || b.h.length > a.h.length) S.mine[k] = b; }
+  S.gstat = S.gstat || {}; for (const k in inc.gstat || {}) { const a = S.gstat[k], b = inc.gstat[k]; if (!a || b.n > a.n) S.gstat[k] = b; }
   S.created = Math.min(S.created, inc.created || S.created);
 };
 
@@ -367,7 +427,7 @@ EI.importState = (o, mode) => {
 EI.SYNC_URL = 'https://ei-sync.chanhoang226.workers.dev';   // the deployed Worker (empty = sync hidden)
 (function () {
   const Y = EI.sync = {}, CK = 'ei.sync', AL = '0123456789ABCDEFGHJKMNPQRSTVWXYZ';
-  const FIELDS = ['created', 'words', 'gq', 'lessons', 'scores', 'gram', 'days', 'facts', 'sentences', 'errors', 'scanned', 'mine'];
+  const FIELDS = ['created', 'words', 'gq', 'lessons', 'scores', 'gram', 'days', 'facts', 'sentences', 'errors', 'scanned', 'mine', 'gstat'];
   const ls = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { /* storage blocked */ } return null; };
   Y.url = () => (ls('ei.syncUrl') || EI.SYNC_URL || '').replace(/\/+$/, '');   // ei.syncUrl: override for tests
   Y.available = () => !EI.inlined && !!Y.url() && typeof fetch === 'function' && !!(window.crypto && crypto.getRandomValues);

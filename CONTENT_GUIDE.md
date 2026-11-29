@@ -99,6 +99,13 @@ EI.reading({
 
 ## 4. Practice: bài kiểm tra ba phần, có chấm điểm
 
+> **Từ v0.10.5 (2026-11-29), app tự rút gọn bài kiểm tra từ dữ liệu có sẵn** (không cần sửa bài):
+> - Mỗi bài có **10–12 từ trọng tâm** (`EI.focus`: A2 10, B1 11, B2 12), chọn từ `targets` theo độ khó, số bài có từ đó và cụm từ đi kèm. Chỉ từ trọng tâm được tô trong bài, học ở Learn words, hỏi trong Practice và đưa vào lịch ôn. Các từ mục tiêu khác hiện ở mục “Also in this story”.
+> - Learn words có lượt **Check yourself** (không chấm điểm): mỗi từ trọng tâm hai câu, chọn nghĩa trong câu của bài rồi nhìn nghĩa tiếng Việt gõ từ tiếng Anh; sai thì hỏi lại một lần ở cuối.
+> - Practice khoảng 14 câu: 4 câu hiểu bài (bỏ bớt câu đúng/sai trước) + 1 câu nghe chép; “The story with gaps” chỉ gồm các câu có chỗ trống, khoảng 4 chỗ mỗi câu hỏi, **gõ từ nhớ** (có chữ cái đầu, không có khung từ; đúng từ sai dạng được nửa điểm); tối đa 2 câu từ vựng về từ trọng tâm; 4 câu về **chủ điểm ngữ pháp chính** của bài (`EI.mainGram`), ưu tiên câu phải gõ (gap, error, order) từ bài ngữ pháp đó.
+> - Khi trả lời chưa đúng, phần giải thích hiện thêm bản dịch câu trong bài, thẻ từ (nghĩa, phát âm, cụm từ, ghi chú) và công thức của chủ điểm ngữ pháp kèm một lỗi người Việt hay mắc.
+> Người viết bài mới vẫn viết `practice` đầy đủ như dưới đây; app chọn câu.
+
 Ứng dụng tự ghép bài kiểm tra của mỗi bài đọc từ `practice` **và** `extra` (cả hai đều được hỏi), theo ba phần:
 
 1. **Understanding the story** — mọi câu có `k: 'c:…'`; câu nghe chép (`dict`) đứng cuối phần. Nên có từ 6 câu: ý chính, chi tiết, trình tự, suy luận, đúng/sai.

@@ -11,7 +11,7 @@ res = []
 def ok(name, cond, extra=''):
     res.append(bool(cond)); print(('PASS  ' if cond else 'FAIL  ') + name + (('  — ' + str(extra)) if extra and not cond else ''))
 def cur(p): return p.evaluate("""() => { const r = EIui.cur(); return r ? {sig: r.sig || '', t: r.it.t, a: r.it.a, o: r.it.o ? r.it.o.length : 0, wrong: r.it.wrong, q: r.it.q || '', n: r.words ? r.words.length : 0,
-    pairs: r.it.pairs ? r.it.pairs.length : 0, k: r.it.k || '', fu: !!r.it.fu, sec: EI.sec(r.it), cz: r.it.chunk ? r.it.chunk.blanks.map(b => b.lem) : null, bank: r.bank || null} : null }""")
+    pairs: r.it.pairs ? r.it.pairs.length : 0, k: r.it.k || '', fu: !!r.it.fu, sec: EI.sec(r.it), cz: r.it.chunk ? r.it.chunk.blanks.map(b => b.lem) : null, czs: r.it.chunk ? r.it.chunk.blanks.map(b => b.surf) : null} : null }""")
 def answer(p, right=True):
     it = cur(p); t = it['t']; Q = '.qcard[data-q="' + it['sig'] + '"] '
     if t == 'mc':
@@ -32,9 +32,7 @@ def answer(p, right=True):
         for i in range(it['pairs']): p.select_option(Q + f'select[data-m="{i}"]', str(i if right else (i + 1) % it['pairs']))
         p.click(Q + '[data-a=check]')
     elif t == 'cloze':
-        picks = list(it['cz'])
-        if not right: picks[0] = [w for w in it['bank'] if w not in it['cz']][0]     # one wrong gap
-        for w in picks: p.click(Q + f'[data-a=czPick][data-w="{w}"]')
+        for k, w in enumerate(it['czs']): p.fill(Q + f'[data-cz="{k}"]', 'zzzz' if (k == 0 and not right) else w)     # typed from memory; one wrong gap
         p.click(Q + '[data-a=check]')
     elif t == 'write':
         p.fill(Q + '[data-ans]', 'This is my own sentence.'); p.click(Q + '[data-a=showModel]'); p.click(Q + ('[data-a=self][data-r="ok"]' if right else '[data-a=self]:not([data-r="ok"])'))
@@ -69,12 +67,23 @@ with sync_playwright() as pw:
     ok('Back / forward arrows sit at the top of the list column, not in the menu', p.locator('.list [data-a=navBack]').is_visible() and p.locator('.rail [data-a=navBack]').count() == 0)
     shot(p, '01-today-desktop')
     p.click('[data-a=start]'); p.wait_for_selector('[data-a=guess]')
-    rid = p.evaluate("() => EI.S.cur.rid"); R = p.evaluate("id => { const r = EI.rById(id); return {targets: r.targets, n: EI.practiceQueue(r).length} }", rid)
+    rid = p.evaluate("() => EI.S.cur.rid"); R = p.evaluate("id => { const r = EI.rById(id); return {targets: EI.focus(r), all: r.targets, n: EI.practiceQueue(r).length} }", rid)   # targets = focus words (v0.11)
     ok('Start opens a reading lesson directly (prediction question, not graded)', p.evaluate("() => EI.S.cur.v") == 'reading' and p.locator('[data-a=guess]').count() >= 2)
     p.click('[data-a=guess] >> nth=0'); p.wait_for_selector('.lw')
-    ok('Learn words lists every target word', p.locator('.lw').count() == len(R['targets']), p.locator('.lw').count())
+    ok('Learn words lists the 10–12 focus words, the other target words folded under “Also in this story”', p.locator('.lw').count() == len(R['targets']) and 10 <= len(R['targets']) <= 12 and p.locator('.alsol > div').count() == len(R['all']) - len(R['targets']), (p.locator('.lw').count(), len(R['all'])))
     ok('Before you read can be seen again after the first guess (with the guess shown)', p.locator('details.prev').count() == 1 and 'your guess' in p.inner_text('details.prev summary'))
     p.click('details.prev summary'); p.click('details.prev [data-a=reguess] >> nth=1')
+    p.click('[data-a=drillStart]'); p.wait_for_selector('.qcard')
+    kinds = set(); first_bad = None
+    for i in range(60):
+        if p.locator('[data-a=drillStart][data-again]').count(): break
+        it = cur(p); kinds.add(it['t']); answer(p, right=(i != 0))
+        if i == 0: first_bad = p.locator('.fb.bad .note').count() == 1 and 'Continue' in p.inner_text('.fb')
+        nxt(p)
+    D = state(p)['lessons'][rid]['dr']
+    ok('Check yourself: every focus word is asked twice (meaning in the story, then Vietnamese → English typed)', kinds == {'mc', 'gap'} and len(set(D['first'])) == 2 * len(R['targets']), (kinds, len(D['first'])))
+    ok('Check yourself: a wrong answer shows the word card and comes back once at the end', first_bad and len(D['q']) == 2 * len(R['targets']) + 1)
+    p.click('.stages [data-s=learn]')
     ok('The guess can be changed later, without leaving Learn words', p.evaluate("() => EI.S.lessons[EI.S.cur.rid].guess") == 1 and p.locator('.lw').count() == len(R['targets']) and p.locator('details.prev[open] .opt.picked').count() == 1)
     ok('Vietnamese meaning is hidden until asked', p.locator('.lw .vim').count() == 0)
     top = lambda: p.evaluate("() => document.querySelector('#main').scrollTop")
@@ -133,7 +142,9 @@ with sync_playwright() as pw:
     ok('Practice has three parts in order: understanding, vocabulary, grammar', ''.join(sorted(set(secs), key=secs.index)) == 'cwg' and secs == sorted(secs, key='cwg'.index), secs)
     ok('Practice mixes several item types', len({x['t'] for x in seen}) >= 5, {x['t'] for x in seen})
     tested = {w for x in seen if x['cz'] for w in x['cz']}
-    ok('Every target word of the story is tested inside the story text', tested == set(R['targets']), set(R['targets']) - tested)
+    ok('Every focus word of the story is tested inside the story text (typed, no word box)', tested == set(R['targets']), set(R['targets']) - tested)
+    ok('Practice is short: about 15 questions', 11 <= len([x for x in seen if not x['fu']]) <= 18, len([x for x in seen if not x['fu']]))
+    ok('Grammar part asks only the story’s main grammar point', {x['k'] for x in seen if x['sec'] == 'g'} == {'g:' + p.evaluate("id => EI.mainGram(EI.rById(id))", rid)})
     p.wait_for_selector('#scorecard'); s = state(p); sc = s['scores'][rid]; L = s['lessons'][rid]
     got = sum(L['sc'][k][0] for k in 'cwg'); of = sum(L['sc'][k][1] for k in 'cwg')
     ok('Score is computed and shown after the practice', sc['last'] == round(got / of * 100) and 80 <= sc['last'] < 100 and f"{sc['last']}%" in p.inner_text('#scorecard'), sc)
@@ -143,7 +154,7 @@ with sync_playwright() as pw:
     ok('Writing task shows a model to compare (not graded)', p.locator('.fb blockquote').count() == 1)
     p.click('[data-a=finishLesson]'); p.wait_for_selector('.fact'); s = state(p)
     ok('Lesson finished: fact card collected and extra true detail shown', rid in s['facts'] and p.locator('.fact').count() == 1)
-    ok('All target words enter the review plan', all(w in s['words'] for w in R['targets']))
+    ok('Only the focus words enter the review plan', all(w in s['words'] for w in R['targets']) and not any(w in s['words'] for w in R['all'] if w not in R['targets']))
     ok('The score is shown next to the story title in the Reading list', p.locator('.li.on .chip.score').inner_text() == f"{sc['last']}%")
     shot(p, '07-lesson-done')
     # ---- end-of-lesson recall

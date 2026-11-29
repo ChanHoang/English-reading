@@ -1093,15 +1093,15 @@ EI.imgIndex = {
 },
 "a2-p3-09": {
 "f": "a2-p3-09.webp",
-"v": "b4bb8e2f",
+"v": "eafc56ed",
 "w": 960,
-"h": 686,
-"t": "US Navy 050206-N-5345W-027 A Sailor fires a .12-gauge shotgun while shooting skeet from the forecastle during a holiday routine aboard the Arleigh Burke-class guided missile destroyer USS Mason (DDG 87).jpg",
-"by": "U.S. Navy photo by Photographer's Mate Airman Kristopher Wilson",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:US_Navy_050206-N-5345W-027_A_Sailor_fires_a_.12-gauge_shotgun_while_shooting_skeet_from_the_forecastle_during_a_holiday_routine_aboard_the_Arleigh_Burke-class_guided_missile_destroyer_USS_Mason_(DDG_87).jpg",
-"q": "pigeon guided missile"
+"h": 641,
+"t": "Common pigeon at Waterlow Park, London 01.jpg",
+"by": "Satdeep Gill",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Common_pigeon_at_Waterlow_Park,_London_01.jpg",
+"q": "Columba livia rock dove"
 },
 "a2-p3-10": {
 "f": "a2-p3-10.webp",

@@ -2175,6 +2175,10 @@ EI.imgIndex = {
 "q": "Pepsi bottle cap crown Philippines 1992",
 "f": ""
 },
+"b1-p3-17": {
+"q": "New Coke can 1985",
+"f": ""
+},
 "b2-p1-01": {
 "f": "b2-p1-01.webp",
 "v": "3ecb101b",

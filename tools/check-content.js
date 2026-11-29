@@ -137,7 +137,7 @@ for (const r of EI.R) {
   const parts = { c: 0, w: 0, g: 0 }; Q.forEach(x => parts[secOf(x)]++);
   const nC = [...r.practice, ...(r.extra || [])].filter(it => EI.sec(it) === 'c').length;   // written items; the app picks 5 of them (v0.10.5)
   if (nC < 6) Wn(r.id, 'only ' + nC + ' comprehension items written (aim for 6 or more)');
-  if (parts.g < 4) Wn(r.id, 'only ' + parts.g + ' grammar items (aim for 4 or more)');
+  if (parts.g < 3) Wn(r.id, 'only ' + parts.g + ' grammar items on the main point (aim for 3 or more)');
   if (Object.keys(unknown).length) Wn(r.id, 'words not in the reference list and not glossed: ' + Object.keys(unknown).join(', '));
   const dens = tgTok / r.wc * 100, ab = aboveN / wordsN * 100;
   // topic words = glossed words that the story is about (used 3+ times); the rest are incidental

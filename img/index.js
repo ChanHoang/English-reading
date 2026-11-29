@@ -1079,6 +1079,10 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Swiss_cheese_model_of_accident_causation.png",
 "q": "Swiss cheese model"
 },
+"a2-p3-08": {
+"q": "Emu War 1932 Lewis gun",
+"f": ""
+},
 "b1-p1-01": {
 "f": "b1-p1-01.webp",
 "v": "f4b3f7bc",

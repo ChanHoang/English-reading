@@ -1,7 +1,7 @@
 EI.reading({
   id: 'a2-p3-13', level: 'A2', pass: 3, n: 13,
   title: 'Why You Cannot Tickle Yourself',
-  image: { q: 'tickling feet', auto: true },
+  image: { q: 'white feather macro', auto: true },
   topic: 'body', era: '1971 – 2000', year: 1998, region: 'Britain',
   predict: { q: 'Các nhà khoa học ở London tìm ra một cách để bạn có thể tự cù mình. Họ dùng gì?', o: ['Một robot làm chậm cú chạm một chút', 'Một loại thuốc', 'Một chiếc gương'] },
   targets: ['error', 'pattern', 'care', 'behave', 'pick', 'argument', 'arrangement', 'region', 'distance', 'button', 'happily', 'route', 'present', 'relationship', 'context', 'kid', 'outside', 'tip', 'look', 'working', 'wait'],

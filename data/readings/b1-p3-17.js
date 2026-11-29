@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b1-p3-17', level: 'B1', pass: 3, n: 17,
   title: 'Seventy-Nine Days of New Coke',
-  image: { q: 'New Coke', auto: true },
+  image: { q: 'Coca-Cola glass bottle', auto: true },
   topic: 'work', era: '1985', year: 1985, region: 'USA',
   predict: { q: 'Năm 1985, Coca-Cola đổi công thức sau khi gần 200.000 người thử nếm thích vị mới hơn. Chuyện gì xảy ra?', o: ['Người tiêu dùng phản đối dữ dội, và công thức cũ quay lại sau 79 ngày', 'Doanh số tăng gấp đôi ngay lập tức', 'Không ai nhận ra sự thay đổi'] },
   targets: ['consumer', 'brand', 'marketing', 'protest', 'content', 'substance', 'row', 'historical', 'custom', 'normal~n', 'legal', 'kind', 'mad', 'embarrassing', 'uncomfortable', 'pleasant', 'painful', 'occasion', 'drop~n', 'clear~v', 'empty~v', 'dislike', 'following~n', 'force', 'category'],

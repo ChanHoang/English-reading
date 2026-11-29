@@ -603,3 +603,10 @@ Yêu cầu của chủ dự án và cách làm:
 - Kết quả: 219/219 bài có ảnh, `img/` khoảng 21 MB. Ảnh tự động **không có chú thích** (`cap`) và chưa được duyệt kỹ: có thể có ảnh chỉ liên quan chung (ví dụ chiếc ghế văn phòng cho bài làm việc bốn ngày một tuần) hoặc ảnh người thật không phải nhân vật chính. Gặp ảnh không hợp thì đổi `q` trong bài, workflow tự tải lại.
 - **C1 bỏ khỏi kế hoạch hiện tại.** `ROADMAP.md` không còn các dòng v0.11, v0.12, v1.0; Info → Roadmap và “Not available yet” ghi tương ứng. Chưa có đợt nội dung kế tiếp.
 - Mã: `tools/fetch-images.py` (chế độ `auto`; bài không tìm thấy ảnh được ghi một mục rỗng để không tìm lại mỗi lần; cho phép PNG có khối chữ lớn), `tools/image-items.js`, `js/ui.js` (bỏ qua mục rỗng; alt mặc định là tên bài), `sw.js` (v32). Kiểm thử giao diện 127/127, `check-content` 0 lỗi.
+
+## 39. v0.10.4: ảnh nằm bên trái bài đọc (2026-11-29)
+
+- Chủ dự án: ảnh nên nằm bên trái bài đọc, để bài không dài thêm khi kéo.
+- Màn hình rộng (vùng đọc từ 1.360 px, như máy 1920 px): ở bước Read & listen, ảnh và chú thích nằm ở cột trống bên trái bài, ngay trên khung nghĩa từ và câu; bấm một từ thì khung nghĩa hiện dưới ảnh, ảnh vẫn giữ. Bài đọc bắt đầu ngay dưới các nút.
+- Màn hình hẹp hơn và điện thoại (cột trái không có chỗ): ảnh thu nhỏ (rộng khoảng 42%, cao tối đa khoảng 11rem), chú thích nằm bên phải ảnh, nên chỉ chiếm vài dòng. Bước Before you read cũng dùng cách hiện nhỏ này.
+- Mã: `js/ui.js` (cột trái gồm `.sidepic` và `#side`), `css/app.css`, `sw.js` (v33). Kiểm thử giao diện: kiểm tra ảnh nằm ở cột trái trên màn hình 1920 px (127/127).

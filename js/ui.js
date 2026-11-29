@@ -489,7 +489,8 @@ function vLesson(r) {
       '<p class="vi">Bấm vào một từ để xem nghĩa và nghe; bấm vào một câu để nghe và xem bản dịch. Khi đang phát, bấm vào câu nào thì đọc ngay từ câu đó. Bấm giữ một câu để hiện bản dịch ngay dưới câu.</p>' +
       heroHTML(r) + '<article class="reader' + (S.settings.hl ? ' hl' : '') + (c.gr ? ' gr' : '') + (c.veil ? ' veil' : '') + '" id="reader">' + readerHTML(r) + '</article>' + predictRev(r, L, L.prevOpen !== false) +
       '<div class="rowg"><button class="btn primary" data-a="stage" data-s="gram">Next: grammar in this story</button><button class="btn" data-a="stage" data-s="practice">Go to practice</button></div>';
-    return '<div class="rdgrid"><aside class="side" id="side" aria-label="Word and sentence">' + SIDE0 + '</aside>' + page(h) + '</div>' + playerHTML();
+    // wide screen: the picture sits in the free column on the left of the story (above the word / sentence panel), so the story stays short
+    return '<div class="rdgrid"><aside class="side" aria-label="Picture, word and sentence">' + (heroHTML(r) ? '<div class="sidepic">' + heroHTML(r) + '</div>' : '') + '<div class="sidebox" id="side">' + SIDE0 + '</div></aside>' + page(h) + '</div>' + playerHTML();
   } else if (L.stage === 'gram') {
     const ids = [...new Set((r.grammar || []).map(x => x[0]))].filter(id => EI.gById(id));
     h += '<p class="vi">Các cấu trúc chính của bài, giải thích bằng chính câu trong bài. Phần Practice sẽ hỏi về những cấu trúc này.</p>' + ids.map(id => {

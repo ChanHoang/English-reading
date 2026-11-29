@@ -2139,6 +2139,10 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Ariane_5_with_James_Webb_Space_Telescope_Prelaunch_(NHQ202112230012).jpg",
 "q": "Ariane 5 rocket launch Kourou"
 },
+"b1-p3-10": {
+"q": "Northeast blackout 2003 New York satellite",
+"f": ""
+},
 "b2-p1-01": {
 "f": "b2-p1-01.webp",
 "v": "3ecb101b",

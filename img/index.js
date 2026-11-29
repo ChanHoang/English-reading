@@ -2183,6 +2183,10 @@ EI.imgIndex = {
 "q": "Y2K millennium bug 2000 computer clock",
 "f": ""
 },
+"b1-p3-19": {
+"q": "Raven progressive matrices test item",
+"f": ""
+},
 "b2-p1-01": {
 "f": "b2-p1-01.webp",
 "v": "3ecb101b",

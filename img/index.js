@@ -2039,6 +2039,18 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Hussein_Abdel_Rassoul_a_water_carrier_on_Howard_Carter_Tutankhamun_tomb_excavation.jpg",
 "q": "Tutankhamun tomb Howard Carter"
 },
+"b1-p3-01": {
+"f": "b1-p3-01.webp",
+"v": "84e761d0",
+"w": 700,
+"h": 500,
+"t": "Simpsons paradox - animation.gif",
+"by": "Pace~svwiki",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Simpsons_paradox_-_animation.gif",
+"q": "Simpson paradox"
+},
 "b2-p1-01": {
 "f": "b2-p1-01.webp",
 "v": "3ecb101b",

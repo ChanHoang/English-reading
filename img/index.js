@@ -2051,6 +2051,18 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Simpsons_paradox_-_animation.gif",
 "q": "Simpson paradox"
 },
+"b1-p3-02": {
+"f": "b1-p3-02.webp",
+"v": "bc806c1e",
+"w": 960,
+"h": 720,
+"t": "Benford Karoubi 2009.png",
+"by": "Lotze",
+"lic": "CC BY 3.0",
+"lu": "https://creativecommons.org/licenses/by/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Benford_Karoubi_2009.png",
+"q": "Benford law distribution"
+},
 "b2-p1-01": {
 "f": "b2-p1-01.webp",
 "v": "3ecb101b",

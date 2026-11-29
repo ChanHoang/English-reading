@@ -100,7 +100,7 @@ EI.reading({
     [
       ["There is a {term} for what Nakatsu did: biomimicry, which means learning from nature to solve human problems.", "Có một thuật ngữ cho việc Nakatsu đã làm: phỏng sinh học (biomimicry), tức là học từ thiên nhiên để giải quyết vấn đề của con người."],
       ["Nature has an {advantage} over us: it has tested its designs for millions of years.", "Thiên nhiên có một lợi thế so với chúng ta: nó đã thử nghiệm các thiết kế của mình trong hàng triệu năm."],
-      ["A forest is a good place to see that {environment} and design are connected.", "Khu rừng là nơi tốt để thấy môi trường và thiết kế gắn liền với nhau."],
+      ["A {forest} is a good place to see that {environment} and design are connected.", "Khu rừng là nơi tốt để thấy môi trường và thiết kế gắn liền với nhau."],
       ["An owl that makes noise does not catch its dinner, and a kingfisher that makes a big splash goes hungry.", "Một con cú gây tiếng động thì không bắt được bữa tối, và một con chim bói cá làm bắn nước nhiều thì phải chịu đói."],
       ["Nakatsu did not invent the kingfisher's beak.", "Nakatsu không phát minh ra mỏ chim bói cá."],
       ["He just noticed it, because he looked at the world outside his job.", "Ông chỉ để ý đến nó, vì ông quan sát thế giới bên ngoài công việc của mình."],

@@ -275,6 +275,7 @@ EI.files = [
   // B1 · Pass 3 (v0.12): long readings, no new words
   'data/readings/b1-p3-01.js',
   'data/readings/b1-p3-02.js',
+  'data/readings/b1-p3-03.js',
   'data/grammar-b2.js',
   'data/grammar-b2-02.js',
   // b2-p1-01 (tasks/v0.7.md)

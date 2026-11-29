@@ -2075,6 +2075,18 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Carlton%27s_Monty_Hall_Problem_Simple_Solution_Decision_Tree.png",
 "q": "Monty Hall problem doors goat"
 },
+"b1-p3-04": {
+"f": "b1-p3-04.webp",
+"v": "786e46b7",
+"w": 960,
+"h": 678,
+"t": "Lemon.jpg",
+"by": "André Karwath aka Aka",
+"lic": "CC BY-SA 2.5",
+"lu": "https://creativecommons.org/licenses/by-sa/2.5",
+"src": "https://commons.wikimedia.org/wiki/File:Lemon.jpg",
+"q": "lemon juice"
+},
 "b2-p1-01": {
 "f": "b2-p1-01.webp",
 "v": "3ecb101b",

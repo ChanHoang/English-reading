@@ -2163,6 +2163,10 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Clinac_vnitrek.jpg",
 "q": "linear accelerator radiation therapy machine"
 },
+"b1-p3-14": {
+"q": "ICAO spelling alphabet chart Alfa Bravo Charlie",
+"f": ""
+},
 "b2-p1-01": {
 "f": "b2-p1-01.webp",
 "v": "3ecb101b",

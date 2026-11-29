@@ -1043,6 +1043,18 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Ikea_Frustration_(27879380013).jpg",
 "q": "flat pack furniture assembly"
 },
+"a2-p3-05": {
+"f": "a2-p3-05.webp",
+"v": "08fc548a",
+"w": 960,
+"h": 657,
+"t": "Shinkansen 500 series W2 formation.jpg",
+"by": "JobanLineE531 at Japanese Wikipedia",
+"lic": "CC BY 3.0",
+"lu": "https://creativecommons.org/licenses/by/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Shinkansen_500_series_W2_formation.jpg",
+"q": "500 series Shinkansen"
+},
 "b1-p1-01": {
 "f": "b1-p1-01.webp",
 "v": "f4b3f7bc",

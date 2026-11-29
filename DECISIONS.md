@@ -646,3 +646,12 @@ Yêu cầu của chủ dự án và cách làm:
 - Số từ ôn: 25 → 16. Từ khoảng bài 12, nhóm từ A2 mới gặp ở 1–2 bài còn lại chủ yếu là danh từ cụ thể (sock, spoon, castle…), khó đưa vào chuyện thật mà không gượng, nên các bài cuối ôn 16–21 từ. Quyết định: chấp nhận ít từ hơn thay vì nhét từ. Tổng 424 từ không trùng.
 - Khi rà lại đã bỏ các chi tiết không có trong nguồn đã mở (ví dụ năm mất của James Reason, hệ giảm chấn chạy điện ở Citicorp, thử hầm gió, “vài học sinh cười to” khi Osborne đến trường, công ty chặt rừng mở đồn điền chuối). Chi tiết một nguồn và kiến thức phổ thông ghi ở `note`.
 - Không đổi mã ứng dụng (chỉ đổi số phiên bản và bộ nhớ đệm). Ảnh: `image: { q, auto: true }`, bot “Fetch images” tự lấy.
+
+## 44. v0.12: B1 · Pass 3 đủ 20 bài (2026-11-30)
+
+- Chủ dự án: “Hãy tiếp tục làm tiếp, tự động chạy tiếp nếu hết usage giữa chừng và sau đó usage reset”. Viết 20 bài B1 · Pass 3 (b1-p3-01 … 20), mỗi bài một commit; khi hết usage giữa chừng, lời nhắc hẹn giờ cho phiên chạy tiếp từ bài chưa commit.
+- Chủ đề nghiêng về sự cố và bài học cho người làm chất lượng – đo lường: số liệu gộp đánh lừa (Simpson), kiểm tra dữ liệu giả (Benford, Kobe Steel), phần mềm dùng lại không kiểm tra giả định (Ariane 5, Therac-25, Knight Capital), báo động hỏng im lặng (mất điện 2003), lời nói hai nghĩa và văn hóa dám hỏi (Tenerife, Alfa–Bravo, New Coke), nhiễm bẩn môi trường đo (Patterson), chuẩn cũ và hiệu chuẩn (Flynn), phòng ngừa trông như thừa (Y2K), thay đổi quy trình không kiểm tra lại (Pepsi 349), thiết kế để không lắp sai được (Murphy).
+- Mỗi bài 25 từ B1 ôn, mỗi từ ở ít nhất hai câu, đúng nghĩa của khóa nghĩa (ví dụ `wrong` trạng từ, `set` danh từ, `worry~n`); không trùng giữa các bài; tổng 500 từ. Độ dài 1.379–1.589 từ; từ vượt cấp ngẫu nhiên dưới 5% sau khi đơn giản hóa.
+- Khi nguồn mâu thuẫn, bài nói rõ (số cuộc gọi của New Coke theo từng nguồn, cách giải thích lỗi 349, các lời kể khác nhau về định luật Murphy, năm công bố tuổi Trái Đất, con số trên báo so với bài báo khoa học về hiệu ứng Flynn). Khi rà lại đã bỏ những câu thêm vào để đủ hai lần xuất hiện của từ ôn nhưng không có nguồn (ví dụ chi tiết về nạn nhân ở Manila, lời phỏng vấn khách hàng New Coke, kế hoạch tuyển người của Kobe Steel), thay bằng câu nhận xét chung của bài viết. Không nêu tên bệnh nhân Therac-25.
+- Không đổi mã ứng dụng (chỉ đổi số phiên bản và bộ nhớ đệm). Coverage có thêm dòng B1 · Pass 3.
+

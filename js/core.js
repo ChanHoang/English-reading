@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.10.6';
+EI.VERSION = 'v0.10.7';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -380,8 +380,9 @@ EI.cover = () => {
   const out = [];
   for (const level of ['A2', 'B1', 'B2', 'C1']) {
     const total = Object.values(EI.W).filter(e => e.level === level).length;
-    for (const pass of [1, 2]) {
+    for (const pass of [1, 2, 3]) {
       const rs = EI.R.filter(r => r.level === level && r.pass === pass), set = new Set();
+      if (pass === 3 && !rs.length) continue;
       rs.filter(r => EI.lessonDone(r.id)).forEach(r => r.targets.forEach(w => set.add(w)));
       out.push({ level, pass, total, covered: set.size, readings: rs.length, done: rs.filter(r => EI.lessonDone(r.id)).length });
     }

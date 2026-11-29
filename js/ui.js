@@ -449,7 +449,7 @@ function lReading() {
   let h = '<div class="rowg">' + LV.map(l => '<button class="chip' + (c.level === l ? ' on' : '') + '" data-a="level" data-l="' + l + '">' + l + '</button>').join('') + '</div>';
   if (!c.level) return h + '<p class="vi">Chọn một cấp độ để xem các lượt (pass) và danh sách bài.</p>';
   const cr = c.rid && EI.rById(c.rid), pass = c.pass || (cr && cr.level === c.level ? cr.pass : 1);
-  h += '<div class="rowg">' + [1, 2].map(n => '<button class="chip' + (pass === n ? ' on' : '') + '" data-a="pass" data-n="' + n + '">Pass ' + n + ' <span class="muted small num">' + EI.R.filter(r => r.level === c.level && r.pass === n).length + '</span></button>').join('') + '</div>';
+  h += '<div class="rowg">' + [1, 2, 3].filter(n => n < 3 || EI.R.some(r => r.level === c.level && r.pass === 3)).map(n => '<button class="chip' + (pass === n ? ' on' : '') + '" data-a="pass" data-n="' + n + '">Pass ' + n + ' <span class="muted small num">' + EI.R.filter(r => r.level === c.level && r.pass === n).length + '</span></button>').join('') + '</div>';
   {
     const rs = EI.R.filter(r => r.level === c.level && r.pass === pass);
     h += '<p class="eyebrow">' + c.level + ' · Pass ' + pass + '</p>';
@@ -515,7 +515,7 @@ function vLesson(r) {
     }
   } else if (L.stage === 'learn') {
     const fo = EI.focus(r), also = [], todo = EI.focus(r).filter(w => EI.status(w) !== 'Known').length;
-    h += predictRev(r, L, !!L.prevOpen) + '<p class="vi">' + (r.pass === 2 ? 'Ôn lại ' + fo.length + ' từ bạn đã gặp ở Pass 1, lần này trong một chuyện mới.' : fo.length + ' từ mục tiêu của bài. Đọc nghĩa, nghe, xem câu ví dụ; sau đó làm lượt “Check yourself” để tự nhớ lại từng từ.') + ' Từ nào biết chắc rồi thì bấm Known.</p><section class="card">' + fo.map(w => {
+    h += predictRev(r, L, !!L.prevOpen) + '<p class="vi">' + (r.pass === 3 ? 'Bài đọc dài, không có từ mới: ' + fo.length + ' từ ' + r.level + ' lấy ngẫu nhiên trong cả cấp. Bạn đã học ' + fo.filter(w => EI.status(w) !== 'New').length + ' / ' + fo.length + ' từ này; từ chưa học thì xem nghĩa ở đây trước khi đọc.' : r.pass === 2 ? 'Ôn lại ' + fo.length + ' từ bạn đã gặp ở Pass 1, lần này trong một chuyện mới.' : fo.length + ' từ mục tiêu của bài. Đọc nghĩa, nghe, xem câu ví dụ; sau đó làm lượt “Check yourself” để tự nhớ lại từng từ.') + ' Từ nào biết chắc rồi thì bấm Known.</p><section class="card">' + fo.map(w => {
       const e = EI.W[w]; if (!e) return '';
       if (EI.status(w) === 'Known') return '<div class="lw known"><div class="rowg"><b>' + esc(e.hw) + '</b><span class="chip">Known</span><button class="btn ghost" data-a="lKnown" data-w="' + esc(w) + '">undo</button></div></div>';
       return '<div class="lw"><div class="rowg"><b class="def">' + esc(e.hw) + '</b><span class="small muted">' + esc(e.pos) + '</span><span class="ipa">' + esc(e.ipa) + '</span><button class="btn icon ghost" data-a="say" data-t="' + esc(e.hw) + '" aria-label="Hear the word">' + ic('phones') + '</button><span class="small">' + cambA(w, 'Cambridge') + '</span><button class="btn ghost" style="margin-left:auto" data-a="lKnown" data-w="' + esc(w) + '">Known</button></div>' +

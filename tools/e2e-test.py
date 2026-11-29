@@ -234,7 +234,7 @@ with sync_playwright() as pw:
     p.evaluate("txt => { EI.importState(EI.parseBackup(txt), 'merge'); EI.save(); }", txt)
     ok('Merge keeps the copy with more history', state(p)['words'] == before['words'])
     p.evaluate("() => EIui.go({v:'progress'})"); p.wait_for_selector('#p-facts')
-    ok('Progress shows scores, coverage, forecast, fact timeline and sentences', p.locator('#p-score tr').count() >= 2 and p.locator('#p-cover .meter').count() == 8 and p.locator('.bars div').count() == 7 and p.locator('.tl .fact').count() >= 1 and p.locator('.sent').count() >= 1)
+    ok('Progress shows scores, coverage, forecast, fact timeline and sentences', p.locator('#p-score tr').count() >= 2 and p.locator('#p-cover .meter').count() == 9 and p.locator('.bars div').count() == 7 and p.locator('.tl .fact').count() >= 1 and p.locator('.sent').count() >= 1)
     shot(p, '10-progress')
     p.evaluate("() => EIui.go({v:'info'})"); p.wait_for_selector('#i-src')
     ok('Info lists sources for every story', p.locator('#i-src details').count() == p.evaluate("() => EI.R.length") and p.locator('#i-src details a').count() >= 2 * p.evaluate("() => EI.R.length"))
@@ -315,6 +315,13 @@ with sync_playwright() as pw:
     ok('No JavaScript errors with recorded audio', not aerr, aerr[:3])
     cx.close()
 
+    # ---- Pass 3: long readings, no new words
+    p3 = b.new_page(viewport={'width': 1280, 'height': 860}); p3.goto(URL); p3.wait_for_selector('.shell')
+    p3.evaluate("() => EIui.go({v:'reading', level:'A2'})"); p3.wait_for_selector('[data-a=pass]')
+    ok('Reading: A2 has a Pass 3 button when Pass 3 stories exist', p3.locator('[data-a=pass][data-n="3"]').count() == 1)
+    p3.evaluate("() => EIui.go({v:'reading', level:'A2', rid:'a2-p3-01'})"); p3.wait_for_selector('[data-a=guess]'); p3.click('[data-a=guess] >> nth=0'); p3.wait_for_selector('.lw')
+    ok('Pass 3 Learn words says how many of its review words you have learned', 'Bạn đã học' in p3.inner_text('main') and p3.evaluate("() => EI.rById('a2-p3-01').wc") >= 1000)
+    p3.close()
     # ---- picture for a reading (img/index.js, made by tools/fetch-images.py)
     cx = b.new_context(viewport={'width': 1920, 'height': 1000}); pi = cx.new_page(); perr = []; pi.on('pageerror', lambda x: perr.append(str(x)))
     pi.goto(URL); pi.wait_for_selector('.shell'); pi.wait_for_function("() => !!window.EI && !!EI.imgIndex", timeout=5000)

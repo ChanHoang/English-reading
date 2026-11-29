@@ -116,6 +116,10 @@ EI.files = [
   'data/readings/a2-p2-28.js',
   // a2-p2-29: thêm sau v0.2 cho các từ A2 còn gặp một lần
   'data/readings/a2-p2-29.js',
+  // A2 · Pass 3 (v0.11): long readings, no new words
+  'data/readings/a2-p3-01.js',
+  'data/readings/a2-p3-02.js',
+  'data/readings/a2-p3-03.js',
   'data/grammar-b1.js',
   // b1-p1-01 (tasks/v0.3.md)
   'data/readings/b1-p1-01.js',

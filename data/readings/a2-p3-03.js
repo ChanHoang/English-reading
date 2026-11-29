@@ -1,0 +1,150 @@
+EI.reading({
+  id: 'a2-p3-03', level: 'A2', pass: 3, n: 3,
+  title: 'Why Plane Windows Have Round Corners',
+  image: { q: 'de Havilland Comet 1 BOAC', auto: true },
+  topic: 'engineering', era: '1952–1954', year: 1954, region: 'Britain / Italy',
+  predict: { q: 'Năm 1954, các kỹ sư Anh thả cả thân một chiếc máy bay chở khách vào một bể nước khổng lồ. Họ muốn làm gì?', o: ['Tìm vì sao máy bay bị vỡ trên trời', 'Thử xem máy bay có nổi trên biển không', 'Rửa máy bay trước khi bán'] },
+  targets: ['unfortunately', 'invention', 'huge', 'weight', 'discovery', 'round', 'square', 'corner', 'engine', 'pilot', 'enormous', 'broken', 'wet', 'separate', 'case', 'impossible', 'figure', 'lead', 'organize', 'department', 'bottom', 'exist'],
+  text: [
+    [
+      ["Look at the windows the next time you get on a plane.", "Lần tới khi lên máy bay, hãy nhìn vào các cửa sổ."],
+      ["They are not {square}.", "Chúng không vuông."],
+      ["They have {round} {corners=corner}, or they are oval, like an egg.", "Chúng có góc bo tròn, hoặc có hình bầu dục như quả trứng."],
+      ["This is not because designers like soft shapes.", "Điều này không phải vì các nhà thiết kế thích hình dáng mềm mại."],
+      ["It is because of a terrible story from the 1950s, and a test in a {huge} tank of water.", "Mà là vì một câu chuyện khủng khiếp từ những năm 1950, và một cuộc thử nghiệm trong một bể nước khổng lồ."]
+    ],
+    [
+      ["In 1952, Britain had a new {invention} that the whole world wanted to see: the de Havilland Comet.", "Năm 1952, nước Anh có một phát minh mới mà cả thế giới muốn được thấy: chiếc de Havilland Comet."],
+      ["It was the first jet plane in the world that carried passengers.", "Đó là chiếc máy bay phản lực chở khách đầu tiên trên thế giới."],
+      ["For many people, it was the most exciting {invention} since the first planes.", "Với nhiều người, đó là phát minh thú vị nhất kể từ những chiếc máy bay đầu tiên."],
+      ["It had four jet {engines=engine}, and it was quiet and beautiful.", "Nó có bốn động cơ phản lực, chạy êm và rất đẹp."],
+      ["The {engines=engine} were inside the wings, not under them.", "Các động cơ nằm bên trong cánh, không treo bên dưới cánh."],
+      ["It flew about twice as fast as the old planes with propellers, and about twice as high.", "Nó bay nhanh gần gấp đôi những máy bay cánh quạt cũ, và cao gần gấp đôi."],
+      ["Up there, the air is too thin for people to breathe, so the inside of the plane had to be filled with air at a higher pressure.", "Ở độ cao đó, không khí quá loãng để con người thở được, nên bên trong máy bay phải được bơm không khí với áp suất cao hơn."],
+      ["On every flight, the body of the plane went up, was filled with air like a balloon, and then came down and let the air out.", "Mỗi chuyến bay, thân máy bay bay lên, được bơm đầy không khí như một quả bóng, rồi hạ xuống và xả không khí ra."],
+      ["Britain seemed ready to {lead} the world in jet travel.", "Nước Anh dường như sẵn sàng dẫn đầu thế giới về du lịch bằng máy bay phản lực."]
+    ],
+    [
+      ["{Unfortunately}, the story did not stay happy for long.", "Không may, câu chuyện không vui được lâu."],
+      ["On January 10, 1954, a Comet left Rome for London.", "Ngày 10 tháng 1 năm 1954, một chiếc Comet rời Rome đi London."],
+      ["The weather was good, and the flight seemed normal.", "Thời tiết tốt, và chuyến bay có vẻ bình thường."],
+      ["Then, suddenly, nothing.", "Rồi đột nhiên, im lặng."],
+      ["The plane broke into pieces in the air near the island of Elba, in Italy, and all 35 people on it died.", "Chiếc máy bay vỡ thành nhiều mảnh trên không gần đảo Elba, ở Ý, và cả 35 người trên máy bay đều thiệt mạng."],
+      ["All the Comets stopped flying while engineers looked for a reason.", "Tất cả các chiếc Comet ngừng bay trong khi các kỹ sư tìm nguyên nhân."],
+      ["They made some changes, and in March the planes started flying again.", "Họ thay đổi một số thứ, và đến tháng 3 các máy bay bay lại."],
+      ["Sixteen days later, on April 8, another Comet broke up in the air near Naples, and 21 more people died.", "Mười sáu ngày sau, ngày 8 tháng 4, một chiếc Comet khác vỡ trên không gần Naples, và thêm 21 người thiệt mạng."],
+      ["The changes had not touched the real problem.", "Những thay đổi đó đã không chạm tới vấn đề thật sự."],
+      ["{Unfortunately}, nobody knew {yet} what the real problem was.", "Không may là chưa ai biết vấn đề thật sự là gì."]
+    ],
+    [
+      ["Now nobody wanted to fly in a Comet, and it seemed {impossible} to find out why.", "Lúc này không ai muốn bay trên một chiếc Comet, và việc tìm ra nguyên nhân dường như là không thể."],
+      ["Without the {broken} plane, the engineers had only guesses.", "Không có chiếc máy bay bị vỡ, các kỹ sư chỉ có những phỏng đoán."],
+      ["The second plane was at the {bottom} of the sea, about a thousand meters down, too deep to reach.", "Chiếc máy bay thứ hai nằm dưới đáy biển, sâu khoảng một nghìn mét, quá sâu để tiếp cận."],
+      ["Very little could be brought up from the {bottom} at that depth.", "Ở độ sâu đó, chỉ đưa lên được rất ít thứ từ đáy biển."],
+      ["The first plane was in shallower water near Elba, so the Royal Navy {organized=organize} a search.", "Chiếc máy bay thứ nhất nằm ở vùng nước nông hơn gần Elba, nên Hải quân Hoàng gia tổ chức một cuộc tìm kiếm."],
+      ["For the first time, searchers used underwater television cameras to look at the sea floor.", "Lần đầu tiên, những người tìm kiếm dùng máy quay truyền hình dưới nước để nhìn xuống đáy biển."],
+      ["It was not {impossible} after all.", "Rốt cuộc, việc đó không phải là không thể."],
+      ["Little by little, they brought up {broken} pieces of the plane.", "Từng chút một, họ đưa lên những mảnh vỡ của máy bay."],
+      ["By the end of August, they had about 70 percent of it.", "Đến cuối tháng 8, họ đã có khoảng 70% chiếc máy bay."],
+      ["It was a slow, carefully {organized=organize} search.", "Đó là một cuộc tìm kiếm chậm rãi và được tổ chức cẩn thận."],
+      ["At the same time, the government asked Sir Arnold Hall, the head of the Royal Aircraft Establishment at Farnborough, to find the cause.", "Cùng lúc đó, chính phủ giao cho ngài Arnold Hall, người đứng đầu Viện Hàng không Hoàng gia ở Farnborough, tìm ra nguyên nhân."],
+      ["His {department} had some of the best aircraft engineers in the country.", "Cơ quan của ông có một số kỹ sư máy bay giỏi nhất nước."],
+      ["Hall's {department} also sent another Comet into the air for test flights.", "Cơ quan của Hall còn cho một chiếc Comet khác bay thử nghiệm trên không."]
+    ],
+    [
+      ["Hall's team had an idea that sounds crazy.", "Nhóm của Hall có một ý tưởng nghe có vẻ điên rồ."],
+      ["They took another Comet, one with the name Yoke Uncle, and built an {enormous} steel tank around its body.", "Họ lấy một chiếc Comet khác, chiếc có tên Yoke Uncle, và xây một bể thép khổng lồ bao quanh thân nó."],
+      ["The tank was about 34 meters long, 18 meters high and 6 meters wide.", "Cái bể dài khoảng 34 mét, cao 18 mét và rộng 6 mét."],
+      ["The wings came out through the sides of the tank, and then they filled the whole thing with water.", "Hai cánh thò ra qua hai bên thành bể, rồi họ đổ đầy nước vào toàn bộ."],
+      ["The plane stood in the tank, {wet} from end to end, and it never left the ground.", "Chiếc máy bay đứng trong bể, ướt từ đầu đến cuối, và không bao giờ rời mặt đất."],
+      ["Inside, they took out everything until only the {wet} metal body and the wings were left.", "Bên trong, họ tháo hết mọi thứ cho đến khi chỉ còn lại thân kim loại ướt đẫm và hai cánh."],
+      ["Why water and not air?", "Vì sao lại dùng nước mà không dùng không khí?"],
+      ["Water hardly gets smaller when you push on it, so a crack in the body of the plane would not cause a big explosion.", "Nước hầu như không bị nén lại khi bạn ép nó, nên một vết nứt trên thân máy bay sẽ không gây ra một vụ nổ lớn."],
+      ["They could find the crack, repair it and test the plane again.", "Họ có thể tìm ra vết nứt, sửa nó và thử nghiệm máy bay lại."],
+      ["Day and night, machines pumped water into the plane and then let it out again.", "Ngày lẫn đêm, máy bơm nước vào máy bay rồi lại xả ra."],
+      ["Each time was like one flight: up, full, down, empty.", "Mỗi lần giống như một chuyến bay: lên, đầy, xuống, rỗng."],
+      ["In this way, they could make the plane do many flights in a few weeks without a {pilot} or a passenger.", "Bằng cách này, họ có thể bắt máy bay “bay” rất nhiều chuyến trong vài tuần mà không cần phi công hay hành khách."]
+    ],
+    [
+      ["Yoke Uncle had already made 1,230 real flights.", "Yoke Uncle đã thực hiện 1.230 chuyến bay thật."],
+      ["After 1,830 more “flights” in the tank, its body suddenly broke open.", "Sau thêm 1.830 “chuyến bay” trong bể, thân nó đột nhiên nứt toác."],
+      ["The crack started at the {corner} of a window that was almost {square}.", "Vết nứt bắt đầu từ góc của một cửa sổ gần như hình vuông."],
+      ["Here was the {discovery}.", "Đây chính là phát hiện."],
+      ["At a sharp {corner}, the force in the metal grows much bigger than in the rest of the body.", "Ở một góc nhọn, lực trong kim loại tăng lên lớn hơn nhiều so với phần còn lại của thân máy bay."],
+      ["Every flight bends the metal a tiny bit.", "Mỗi chuyến bay làm kim loại cong đi một chút xíu."],
+      ["No {pilot} can see it or feel it.", "Không phi công nào có thể nhìn thấy hay cảm nhận được điều đó."],
+      ["After many times, a very small crack can appear, and then it grows.", "Sau rất nhiều lần, một vết nứt rất nhỏ có thể xuất hiện, rồi nó lớn dần."],
+      ["Engineers call this metal fatigue: the metal gets “tired.”", "Các kỹ sư gọi hiện tượng này là sự mỏi kim loại: kim loại bị “mệt”."],
+      ["Metal fatigue was not new, and it {existed=exist} in bridges and trains, but nobody had understood how much it mattered for this new kind of plane.", "Mỏi kim loại không phải điều mới, nó tồn tại ở cầu và tàu hỏa, nhưng chưa ai hiểu nó quan trọng đến mức nào với loại máy bay mới này."],
+      ["The danger {existed=exist} in every Comet, from the first flight.", "Mối nguy đã tồn tại trong mọi chiếc Comet, ngay từ chuyến bay đầu tiên."],
+      ["Now look at these {figures=figure}: the plane from Elba had made only 1,290 flights, and the plane from Naples only 900.", "Giờ hãy nhìn những con số này: chiếc máy bay ở Elba chỉ mới bay 1.290 chuyến, và chiếc ở Naples chỉ 900 chuyến."],
+      ["These {figures=figure} were much smaller than anyone expected.", "Những con số này nhỏ hơn nhiều so với điều mọi người nghĩ."],
+      ["The makers had hoped that a Comet could fly about 10,000 times.", "Nhà sản xuất từng hy vọng một chiếc Comet có thể bay khoảng 10.000 lần."]
+    ],
+    [
+      ["The tank told the engineers where to look.", "Cái bể cho các kỹ sư biết phải tìm ở đâu."],
+      ["They studied where pieces would fall if the body broke at that point, and the Navy searched a new area of the sea.", "Họ tính xem các mảnh sẽ rơi ở đâu nếu thân máy bay vỡ tại điểm đó, và Hải quân tìm kiếm ở một vùng biển mới."],
+      ["Within hours, they found a piece from the top of the Elba plane.", "Chỉ trong vài giờ, họ tìm thấy một mảnh trên nóc chiếc máy bay ở Elba."],
+      ["It had two small openings for the radio aerials of the plane's navigation system.", "Nó có hai lỗ nhỏ dành cho ăng-ten radio của hệ thống dẫn đường."],
+      ["They looked like small windows, and they had {square} {corners=corner} too.", "Chúng trông như những ô cửa sổ nhỏ, và cũng có góc vuông."],
+      ["The crack at one {corner} showed the clear signs of metal fatigue.", "Vết nứt ở một góc cho thấy dấu hiệu rõ ràng của mỏi kim loại."],
+      ["So the famous story about passenger windows is not completely {exact}: the first crack was in one of these small openings.", "Vì vậy câu chuyện nổi tiếng về cửa sổ hành khách không hoàn toàn chính xác: vết nứt đầu tiên nằm ở một trong những lỗ nhỏ này."],
+      ["But the lesson was the same: sharp {corners=corner} and pressure are a dangerous mix.", "Nhưng bài học thì như nhau: góc nhọn cộng với áp suất là một sự kết hợp nguy hiểm."]
+    ],
+    [
+      ["There was one more lesson, and it is useful for anyone who tests things.", "Còn một bài học nữa, và nó hữu ích cho bất kỳ ai làm công việc thử nghiệm."],
+      ["Before the Comet went into service, its makers had tested a {separate} body of the plane in a water tank too.", "Trước khi Comet được đưa vào sử dụng, nhà sản xuất cũng đã thử một thân máy bay riêng trong bể nước."],
+      ["It was a {separate} piece, made only for testing, not a plane that had flown.", "Đó là một bộ phận riêng, làm ra chỉ để thử nghiệm, không phải một chiếc máy bay đã từng bay."],
+      ["That test body lasted 16,000 times before a window {corner} broke.", "Thân máy bay thử nghiệm đó chịu được 16.000 lần trước khi một góc cửa sổ bị nứt."],
+      ["The problem was that, before this test, they had filled it with air at very high pressure, much higher than in a real flight.", "Vấn đề là trước cuộc thử này, họ đã bơm không khí vào nó với áp suất rất cao, cao hơn nhiều so với một chuyến bay thật."],
+      ["That made the metal at the {corners=corner} stronger, so the test body was not the same as the planes that people flew in.", "Việc đó làm kim loại ở các góc chắc hơn, nên thân máy bay thử nghiệm không giống những chiếc máy bay mà người ta thật sự đi."],
+      ["In that {case}, the test gave a good number for the wrong thing.", "Trong trường hợp đó, cuộc thử cho ra một con số đẹp cho một thứ không đúng."],
+      ["Today, the American aviation office uses the Comet as a {case} study, and one of its lessons is simple: test parts must be the same as the parts that you sell.", "Ngày nay, cơ quan hàng không Mỹ dùng chiếc Comet làm một bài học điển hình, và một trong các bài học của nó rất đơn giản: chi tiết thử nghiệm phải giống hệt chi tiết bạn bán ra."]
+    ],
+    [
+      ["The Comet came back about four years later, bigger and stronger, with oval windows.", "Chiếc Comet quay trở lại khoảng bốn năm sau, lớn hơn và chắc hơn, với cửa sổ hình bầu dục."],
+      ["But by then, other planes had taken the {lead}.", "Nhưng khi đó, những máy bay khác đã vượt lên dẫn đầu."],
+      ["The {weight} of those two crashes was too much for the Comet's name.", "Sức nặng của hai vụ tai nạn đó quá lớn đối với danh tiếng của chiếc Comet."],
+      ["It carries a {weight} for every engineer too: a small {corner} can bring down a {huge} machine.", "Nó cũng mang một sức nặng với mọi kỹ sư: một góc nhỏ có thể làm rơi cả một cỗ máy khổng lồ."],
+      ["So when you sit by a plane window and see its {round} {corners=corner}, remember the {enormous} tank at Farnborough, the plane inside it, and the 1,830 “flights” that never left the ground.", "Vì vậy khi bạn ngồi bên cửa sổ máy bay và thấy những góc bo tròn của nó, hãy nhớ đến cái bể khổng lồ ở Farnborough, chiếc máy bay bên trong, và 1.830 “chuyến bay” không bao giờ rời mặt đất."],
+      ["Those {round} {corners=corner} are not decoration.", "Những góc bo tròn đó không phải để trang trí."],
+      ["They are a {discovery} that cost many lives.", "Đó là một phát hiện phải trả bằng nhiều mạng người."]
+    ]
+  ],
+  gloss: { oval: 'hình bầu dục', propellers: 'cánh quạt (máy bay)', jet: 'phản lực', pressure: 'áp suất', balloon: 'quả bóng bay', tank: 'bể chứa lớn', crack: 'vết nứt', explosion: 'vụ nổ', repair: 'sửa chữa', pumped: 'bơm', steel: 'thép', wings: 'cánh (máy bay)', navy: 'hải quân', underwater: 'dưới nước', shallower: 'nông hơn', aircraft: 'máy bay', establishment: 'cơ quan, viện', fatigue: 'sự mỏi (kim loại)', aerials: 'ăng-ten', navigation: 'dẫn đường', aviation: 'hàng không', decoration: 'đồ trang trí', crashes: 'vụ tai nạn (máy bay)', bends: 'uốn cong', tiny: 'rất nhỏ', mattered: 'quan trọng', designers: 'nhà thiết kế', makers: 'nhà sản xuất', searchers: 'người tìm kiếm', lasted: 'chịu được, kéo dài', sharp: 'nhọn, sắc', engineers: 'kỹ sư', engineer: 'kỹ sư', yoke: '(tên gọi) Yoke', breathe: 'thở', crazy: 'điên rồ', de: '(tên riêng) de Havilland', terrible: 'khủng khiếp', service: 'sự đưa vào sử dụng' },
+  grammar: [['past-perfect', 'had already made 1,230 real flights'], ['passive', 'was filled with air like a balloon'], ['comparatives', 'about twice as fast as the old planes'], ['past-simple', 'all 35 people on it died'], ['modals-obligation', 'test parts must be the same as the parts that you sell'], ['relative-clauses', 'a window that was almost square'], ['purpose-and-patterns', 'too deep to reach'], ['linking', 'so the Royal Navy organized a search']],
+  practiceNote: 'Bài Pass 3: không có từ mới, ôn 22 từ A2 lấy ngẫu nhiên trong cả cấp. Bài có nhiều con số (1.230, 1.830, 1.290, 900, 10.000, 16.000), nên câu hiểu bài hỏi con số nào thuộc chiếc máy bay nào, và vì sao cuộc thử nghiệm đầu tiên cho kết quả sai; câu từ vựng hỏi huge/enormous, invention/discovery, case.',
+  practice: [
+    { t: 'mc', k: 'c:main', q: 'What is the main idea of the story?', o: [['Comet planes broke up because of metal fatigue at sharp corners, and a water tank test showed it.', 'Đúng: bể nước ở Farnborough cho thấy vết nứt mỏi kim loại bắt đầu ở góc vuông.'], ['The Comet was the fastest plane of the 1950s.', 'Sai vì chỉ là một chi tiết: tốc độ chỉ giới thiệu chiếc Comet ở đoạn 2.'], ['Pilots made mistakes in bad weather.', 'Sai: bài nói “The weather was good” ở vụ Elba; nguyên nhân là kim loại bị mỏi.']], a: 0, why: 'Ý chính: góc nhọn + áp suất lặp đi lặp lại → mỏi kim loại → cửa sổ ngày nay có góc tròn.' },
+    { t: 'mc', k: 'c:water', q: 'Why did the engineers use water in the tank, not air?', o: [['Water hardly gets smaller when you push on it, so a crack would not cause a big explosion.', 'Đúng: “a crack … would not cause a big explosion”, nên họ có thể sửa và thử lại.'], ['Water made the plane lighter.', 'Sai: bài không nói nước làm máy bay nhẹ hơn.'], ['They wanted to copy the sea near Elba.', 'Sai: bể nước không mô phỏng biển; mỗi lần bơm và xả giống một chuyến bay.']], a: 0, why: 'Nước gần như không nén được → an toàn hơn khi thử bằng áp suất.', ref: 'a crack in the body of the plane would not cause a big explosion' },
+    { t: 'mc', k: 'c:numbers', q: 'How many “flights” did Yoke Uncle make in the tank before it broke?', o: [['1,830', 'Đúng: “After 1,830 more ‘flights’ in the tank, its body suddenly broke open.”'], ['1,230', 'Sai: 1.230 là số chuyến bay THẬT trước khi vào bể.'], ['1,290', 'Sai: 1.290 là số chuyến của chiếc máy bay rơi ở Elba.']], a: 0, why: 'Ba con số gần nhau: 1.230 (bay thật), 1.830 (trong bể), 1.290 (máy bay Elba).', ref: 'After 1,830 more “flights” in the tank' },
+    { t: 'mc', k: 'c:myth', q: 'What does the story say about the “passenger windows” story?', o: [['It is not completely exact: the first crack was at a small opening for radio aerials.', 'Đúng: “the first crack was in one of these small openings”, nhưng bài học vẫn như nhau.'], ['It is completely true: the first crack was in a passenger window.', 'Sai: mảnh tìm thấy có hai lỗ nhỏ cho ăng-ten, không phải cửa sổ hành khách.'], ['It is not true, and windows do not matter.', 'Sai vì chỉ đúng một phần: góc vuông vẫn là vấn đề — “sharp corners and pressure are a dangerous mix”.']], a: 0, why: 'Phân biệt câu chuyện phổ biến với chi tiết trong báo cáo.', ref: 'the first crack was in one of these small openings' },
+    { t: 'mc', k: 'c:test', q: 'Why did the first test (16,000 times) give a wrong idea?', o: [['The test body was filled with air at very high pressure first, which made its corners stronger than in real planes.', 'Đúng: “That made the metal at the corners stronger, so the test body was not the same as the planes that people flew in.”'], ['The test was too short.', 'Sai ngược: 16.000 lần là rất nhiều; vấn đề là vật thử không giống máy bay thật.'], ['The tank was too small.', 'Sai: bài không nói bể thử ban đầu quá nhỏ.']], a: 0, why: 'Bài học kiểm định: mẫu thử phải giống sản phẩm thật.', ref: 'That made the metal at the corners stronger' },
+    { t: 'mc', k: 'c:tf', q: 'True or false? “After the Elba crash, the changes to the Comet solved the problem.”', o: [['True', 'Sai: 16 ngày sau khi bay lại, một chiếc Comet khác vỡ gần Naples; “The changes had not touched the real problem.”'], ['False', 'Đúng: các thay đổi không chạm tới vấn đề thật.']], a: 1, why: 'Đọc câu kết đoạn 3.', ref: 'The changes had not touched the real problem' },
+    { t: 'mc', k: 'c:infer', q: 'Why could the Navy find the piece from the top of the plane “within hours”?', o: [['The tank test showed where the body broke, so they knew where the pieces would fall.', 'Đúng: “The tank told the engineers where to look.”'], ['Underwater cameras were used for the first time that day.', 'Sai: máy quay dưới nước đã dùng từ đầu cuộc tìm kiếm; điều mới là vùng biển được tính từ kết quả thử trong bể.'], ['The piece was on the beach.', 'Sai: họ tìm “a new area of the sea”.']], a: 0, why: 'Suy luận: kết quả thử nghiệm → dự đoán vị trí mảnh vỡ.', ref: 'The tank told the engineers where to look' },
+    { t: 'order', k: 'c:sequence', a: 'The crack started at the corner of a window.', why: 'start at = bắt đầu ở (một điểm).', ref: 'The crack started at the corner of a window' },
+    { t: 'dict', k: 'c:listen', a: 'They are not square.', why: 'square /skwer/; are not = aren’t.' }
+  ],
+  extra: [
+    { t: 'mc', k: 'w:invention', q: 'In 1952, Britain had a new ______ that the whole world wanted to see.', o: [['invention', 'Đúng: invention = thứ mới được tạo ra lần đầu (chiếc máy bay Comet).'], ['discovery', 'Sai nghĩa: discovery = phát hiện điều đã có sẵn (như mỏi kim loại ở góc vuông); máy bay là thứ con người làm ra.'], ['invent', 'Sai từ loại: invent là động từ; sau a new cần danh từ.']], a: 0, why: 'invention (tạo ra cái mới) ≠ discovery (tìm ra cái có sẵn). Trong bài có cả hai.', ref: 'Britain had a new invention' },
+    { t: 'mc', k: 'w:case', q: 'The American aviation office uses the Comet as a ______ study.', o: [['case', 'Đúng: case study = bài học từ một trường hợp có thật.'], ['box', 'Sai nghĩa: case cũng có nghĩa là cái hộp, nhưng ở đây là “trường hợp”; box chỉ có nghĩa hộp.'], ['cause', 'Sai: cause = nguyên nhân, gần chữ nhưng khác nghĩa và cách đọc.']], a: 0, why: 'case = trường hợp; in that case = trong trường hợp đó.', ref: 'uses the Comet as a case study' },
+    { t: 'mc', k: 'w:separate', q: 'Its makers had tested a ______ body of the plane in a water tank too.', o: [['separate', 'Đúng: separate = riêng, tách biệt (một thân máy bay khác, không phải máy bay chở khách).'], ['same', 'Sai nghĩa: điểm then chốt là thân thử nghiệm KHÔNG giống máy bay thật.'], ['separately', 'Sai từ loại: separately là trạng từ; trước danh từ body cần tính từ.']], a: 0, why: 'separate (adj) đứng trước danh từ; separately (adv) bổ nghĩa cho động từ.', ref: 'tested a separate body of the plane' },
+    { t: 'gap', k: 'w:bottom', q: 'The second plane was at the ______ of the sea, about a thousand meters down.', a: ['bottom'], why: 'the bottom of = đáy của.', ref: 'at the bottom of the sea' },
+    { t: 'gap', k: 'w:unfortunately', q: '______, the story did not stay happy for long. (used to say that something is sad or bad)', a: ['Unfortunately'], why: 'Unfortunately = không may là; đứng đầu câu, có dấu phẩy.', ref: 'Unfortunately, the story did not stay happy for long' },
+    { t: 'match', k: 'w:set-p3-03', q: 'Match the words with their meanings.', pairs: [['enormous', 'very, very big'], ['broken', 'in pieces; not working'], ['wet', 'with water on it or in it'], ['figure', 'a number']], why: 'enormous = khổng lồ (= huge); broken = vỡ; wet = ướt; figure (ở bài này) = con số.' },
+    { t: 'mc', k: 'g:past-perfect', q: 'Yoke Uncle ______ 1,230 real flights before the tank test.', o: [['had already made', 'Đúng: quá khứ hoàn thành (had + V3) cho việc xảy ra TRƯỚC một mốc trong quá khứ (cuộc thử trong bể).'], ['has already made', 'Sai thì: hiện tại hoàn thành nối với hiện tại; chuyện năm 1954 cần had.'], ['already made', 'Chưa đúng ở đây: quá khứ đơn không cho thấy rõ việc này xảy ra trước cuộc thử.']], a: 0, why: 'had + V3: việc xảy ra trước một việc khác trong quá khứ.', ref: 'had already made 1,230 real flights' },
+    { t: 'mc', k: 'g:passive', q: 'On every flight, the body of the plane ______ with air like a balloon.', o: [['was filled', 'Đúng: bị động quá khứ (was + V3): thân máy bay được bơm đầy khí.'], ['filled', 'Sai: thân máy bay không tự bơm khí; cần bị động.'], ['was fill', 'Sai dạng: sau was cần V3 (filled).']], a: 0, why: 'be + V3 khi chủ ngữ chịu tác động.', ref: 'was filled with air like a balloon' },
+    { t: 'error', k: 'g:comparatives', q: 'It flew about twice as fast than the old planes.', wrong: 'than', fix: 'as', why: 'So sánh bằng/gấp mấy lần: twice as + adj/adv + as (không dùng than).' },
+    { t: 'mc', k: 'g:modals-obligation', q: 'Test parts ______ be the same as the parts that you sell.', o: [['must', 'Đúng: must + V nguyên mẫu = phải (quy tắc, bắt buộc).'], ['must to', 'Sai dạng: sau must không có to.'], ['musts', 'Sai dạng: động từ khuyết thiếu không thêm -s.']], a: 0, why: 'must + V; have to + V.', ref: 'test parts must be the same as the parts that you sell' }
+  ],
+  write: { vi: 'Viết 2–4 câu: trong công việc của bạn, vì sao mẫu thử phải giống sản phẩm thật? Dùng ý từ bài.', use: ['test', 'same', 'corner', 'case', 'discovery'], model: 'In the Comet case, the test body was not the same as the real planes. If our test part is different from the real part, the test gives a good number for the wrong thing. So the sample must be the same as the part that we sell.' },
+  fact: { card: 'Năm 1954, sau hai vụ máy bay Comet vỡ trên không, các kỹ sư Anh thử cả thân máy bay trong bể nước ở Farnborough; vết nứt mỏi kim loại bắt đầu ở góc gần vuông. Từ đó cửa sổ máy bay có góc bo tròn.', bonus: 'The first Comet crash was in May 1953, near Calcutta, in a big storm; the official cause was too much force from the storm or from the controls.', bonusSrc: 'FAA, Lessons Learned: de Havilland DH-106 Comet 1' },
+  sources: [
+    { t: 'FAA — Lessons Learned: de Havilland DH-106 Comet 1', u: 'https://www.faa.gov/lessons_learned/transport_airplane/accidents/G-ALYV' },
+    { t: 'Engineers Ireland — Beyond the limits of imagination: what do the Comet aircraft failures teach us', u: 'https://www.engineersireland.ie/Engineers-Journal/Mechanical/beyond-the-limits-of-imagination-what-do-the-comet-aircraft-failures-teach-us' },
+    { t: 'TIME — Science: The Fate of Yoke Peter (1954)', u: 'https://content.time.com/time/subscriber/article/0,33009,823674,00.html' },
+    { t: 'Aviation Safety Network — Comet 1 G-ALYP, 10 January 1954', u: 'https://aviation-safety.net/wikibase/335195' }
+  ],
+  note: 'Pass 3 (không có từ mới): 22 từ A2 lấy ngẫu nhiên trong nhóm từ A2 mới gặp ở 1–2 bài, rồi chọn những từ hợp với chuyện. FAA: chuyến bay chở khách phản lực có điều áp đầu tiên ngày 2/5/1952; Elba 10/1/1954, 35 người chết; Naples 8/4/1954, 21 người chết, xác máy bay ở độ sâu khoảng 3.300 ft (khoảng 1.000 m, khớp với Engineers Ireland); đội bay ngừng sau Elba, bay lại 23/3/1954 sau những thay đổi không xử lý mỏi thân; lần đầu dùng máy quay truyền hình dưới nước; đến cuối tháng 8/1954 thu hồi 70%; G-ALYU 1.230 chuyến thật + 1.830 “chuyến” trong bể, hỏng ở góc cửa thoát hiểm phía trước gần vuông; Elba 1.290, Naples 900; mảnh ADF trên nóc được tìm thấy trong vài giờ ở vùng mới tính từ kết quả bể; tuổi thọ dự kiến 10.000 chu kỳ; thân thử nghiệm ban đầu bị nén quá áp (2P) trước khi thử mỏi 16.000 chu kỳ nên các góc cửa sổ chắc hơn; Comet 1XB đổi sang cửa sổ bầu dục; Comet 4 bay thương mại khoảng bốn năm sau. Engineers Ireland: Comet bay nhanh gấp đôi và cao gấp đôi máy bay cánh quạt; 16 ngày sau khi bay lại thì rơi ở Naples; Churchill giao Sir Arnold Hall (RAE Farnborough). TIME (1954): bể thép 112 × 60 × 20 ft (bài đổi ra khoảng 34 × 18 × 6 m), cánh thò ra qua lớp cao su chống nước. Aviation Safety Network: “cửa sổ” ADF thật ra là lỗ cho ăng-ten với tấm sợi thủy tinh. Việc Hải quân Hoàng gia tổ chức tìm kiếm là kiến thức phổ thông (FAA chỉ nói việc thu hồi). Mỏi kim loại đã được biết ở cầu và tàu hỏa là kiến thức phổ thông; động cơ Comet nằm trong cánh là kiến thức phổ thông. Engineers Ireland: họ tháo hết bên trong chiếc Comet đến khi chỉ còn thân và cánh; TIME: một chiếc Comet khác (Able Victor) bay thử nghiệm. Đoạn cuối và câu về người làm thử nghiệm là nhận xét của bài viết.',
+  verified: '2026-11-29'
+});

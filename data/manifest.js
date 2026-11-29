@@ -131,6 +131,7 @@ EI.files = [
   'data/readings/a2-p3-12.js',
   'data/readings/a2-p3-13.js',
   'data/readings/a2-p3-14.js',
+  'data/readings/a2-p3-15.js',
   'data/grammar-b1.js',
   // b1-p1-01 (tasks/v0.3.md)
   'data/readings/b1-p1-01.js',

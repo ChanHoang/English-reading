@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b1-p3-10', level: 'B1', pass: 3, n: 10,
   title: 'The Alarm That Stayed Silent',
-  image: { q: 'Northeast blackout 2003 New York satellite', auto: true },
+  image: { q: 'Northeast blackout of 2003', auto: true },
   topic: 'engineering', era: '2003', year: 2003, region: 'USA / Canada',
   predict: { q: 'Ngày 14/8/2003, khoảng 50 triệu người ở Mỹ và Canada mất điện. Theo báo cáo điều tra, điều gì khiến nhân viên điều độ ở Ohio không phản ứng kịp?', o: ['Hệ thống báo động của họ đã ngừng hoạt động mà không ai biết', 'Họ đang nghỉ trưa', 'Một cuộc tấn công mạng'] },
   targets: ['continuous', 'spot', 'nation', 'intend', 'within', 'separate~v', 'experience~v', 'communication', 'supply', 'update', 'unnecessary', 'mainly', 'chain', 'difficulty', 'recommendation', 'deliver', 'hang', 'consume', 'view~v', 'location', 'version', 'generally', 'primary', 'alternative~adj', 'gather'],

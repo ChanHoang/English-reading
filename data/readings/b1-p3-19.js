@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b1-p3-19', level: 'B1', pass: 3, n: 19,
   title: 'Smarter Than Our Grandparents?',
-  image: { q: 'Raven progressive matrices test item', auto: true },
+  image: { q: 'Raven Progressive Matrices', auto: true },
   topic: 'science', era: '1984–2018', year: 1984, region: 'International',
   predict: { q: 'Suốt thế kỷ 20, điểm IQ trung bình ở nhiều nước tăng khoảng 3 điểm mỗi thập kỷ. Nhà nghiên cứu James Flynn giải thích điều này thế nào?', o: ['Con người không “thông minh hơn” về gen; cách sống và học khiến ta giỏi hơn ở kiểu tư duy trừu tượng mà bài test đo', 'Gen người thay đổi rất nhanh', 'Các bài kiểm tra ngày càng dễ đoán đáp án hơn'] },
   targets: ['talent', 'competitive', 'editor', 'journal', 'laboratory', 'application', 'file', 'educate', 'promote', 'age~v', 'northern', 'indirect', 'happiness', 'identity', 'award~v', 'mood', 'disadvantage', 'weigh', 'press', 'invest', 'ambition', 'employment', 'close~adv', 'private', 'theirs'],

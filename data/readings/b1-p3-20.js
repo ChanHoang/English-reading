@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b1-p3-20', level: 'B1', pass: 3, n: 20,
   title: 'The Numbers on the Certificate',
-  image: { q: 'Kobe Steel headquarters Kobelco building', auto: true },
+  image: { q: 'Kobe Steel', auto: true },
   topic: 'work', era: '2017–2018', year: 2017, region: 'Japan',
   predict: { q: 'Năm 2017, hãng thép Kobe Steel thừa nhận đã sửa dữ liệu kiểm tra trên giấy chứng nhận sản phẩm. Theo các báo cáo, việc này kéo dài bao lâu?', o: ['Nhiều năm, có trường hợp hàng chục năm', 'Chỉ một tuần', 'Chỉ một lô hàng'] },
   targets: ['illegal', 'import', 'export', 'departure', 'printing', 'repair~n', 'quit', 'hire', 'guard', 'trick', 'innocent', 'embarrassed', 'average~v', 'container', 'medium~adj', 'pleasure', 'passion', 'double~adv', 'ban', 'spirit', 'graduate', 'located', 'western', 'ugly', 'shelf'],

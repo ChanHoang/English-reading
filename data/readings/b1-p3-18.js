@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b1-p3-18', level: 'B1', pass: 3, n: 18,
   title: 'The Bug That Did Not Bite',
-  image: { q: 'Y2K millennium bug 2000 computer clock', auto: true },
+  image: { q: 'Year 2000 problem', auto: true },
   topic: 'engineering', era: '1960s–2000', year: 2000, region: 'International',
   predict: { q: 'Thế giới chi khoảng 300 tỷ USD để sửa lỗi “Y2K” trước năm 2000. Ngày 1/1/2000 hầu như không có gì hỏng. Vậy số tiền đó có lãng phí không?', o: ['Nhiều chuyên gia cho rằng không: không có gì hỏng chính vì đã sửa trước', 'Có, lỗi đó chưa bao giờ tồn tại', 'Không ai biết lỗi đó là gì'] },
   targets: ['count~n', 'trend', 'statistic', 'spending', 'waste', 'economy', 'benefit~v', 'treat', 'solid', 'old-fashioned', 'grateful', 'annoyed', 'admire', 'payment', 'goods', 'move', 'deep~adv', 'repeat', 'except~conj', 'flood', 'key~v', 'arrival', 'academic', 'political', 'neither'],

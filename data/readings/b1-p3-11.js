@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b1-p3-11', level: 'B1', pass: 3, n: 11,
   title: 'Two Words in the Fog',
-  image: { q: 'Tenerife North Airport Los Rodeos runway', auto: true },
+  image: { q: 'Tenerife North Airport', auto: true },
   topic: 'work', era: '1977', year: 1977, region: 'Spain (Canary Islands)',
   predict: { q: 'Năm 1977, hai máy bay Boeing 747 đâm nhau trên đường băng ở Tenerife, 583 người chết. Sau tai nạn, ngành hàng không đổi cách dùng một từ trong liên lạc vô tuyến. Đó là từ nào?', o: ['“takeoff” (cất cánh)', '“hello”', '“fuel” (nhiên liệu)'] },
   targets: ['captain', 'signal', 'silent', 'fuel', 'wing', 'tail', 'announce', 'explosion', 'assist', 'face', 'once~conj', 'reaction', 'request~v', 'path', 'atmosphere', 'involved', 'impressive', 'though', 'plenty', 'duty', 'surface', 'edge', 'frighten', 'planning', 'secondary'],

@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b1-p3-14', level: 'B1', pass: 3, n: 14,
   title: 'Alfa, Bravo, Charlie',
-  image: { q: 'ICAO spelling alphabet chart Alfa Bravo Charlie', auto: true },
+  image: { q: 'NATO phonetic alphabet', auto: true },
   topic: 'language', era: '1932–1956', year: 1956, region: 'International',
   predict: { q: 'Bảng chữ cái “Alfa, Bravo, Charlie…” được chọn sau những gì?', o: ['Hàng trăm nghìn lần thử nghe hiểu với người của 31 quốc tịch', 'Một cuộc bỏ phiếu trên báo', 'Một quyết định của một vị tướng'] },
   targets: ['channel', 'switch', 'definition', 'expand', 'type', 'spoken', 'tongue', 'native', 'translation', 'written', 'cultural', 'agreement', 'historic', 'battle', 'fear~v', 'worry~n', 'mess', 'while~n', 'feature~v', 'set', 'worse~adv', 'unfair', 'annoying', 'educated', 'peaceful'],

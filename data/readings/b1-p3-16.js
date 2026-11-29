@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b1-p3-16', level: 'B1', pass: 3, n: 16,
   title: 'The Number 349',
-  image: { q: 'Pepsi bottle cap crown Philippines 1992', auto: true },
+  image: { q: 'Pepsi bottle cap', auto: true },
   topic: 'work', era: '1992', year: 1992, region: 'Philippines',
   predict: { q: 'Năm 1992, Pepsi Philippines công bố số trúng giải một triệu peso là 349. Chuyện gì đã xảy ra?', o: ['Khoảng 800.000 nắp chai đã được in số 349', 'Không ai có nắp số 349', 'Chỉ có đúng một người trúng'] },
   targets: ['reality', 'excitement', 'celebration', 'share', 'announcement', 'transport~v', 'mix', 'comment~v', 'violent', 'generous', 'highlight', 'access', 'whole~n', 'deal~n', 'currency', 'bomb', 'victim', 'unpleasant', 'poverty', 'daily~adv', 'forever', 'head', 'sort~v', 'amazed', 'cheat'],

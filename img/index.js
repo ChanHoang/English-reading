@@ -2147,6 +2147,10 @@ EI.imgIndex = {
 "q": "Tenerife North Airport Los Rodeos runway",
 "f": ""
 },
+"b1-p3-12": {
+"q": "Clair Patterson geochemist Caltech",
+"f": ""
+},
 "b2-p1-01": {
 "f": "b2-p1-01.webp",
 "v": "3ecb101b",

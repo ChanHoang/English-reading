@@ -2187,6 +2187,10 @@ EI.imgIndex = {
 "q": "Raven progressive matrices test item",
 "f": ""
 },
+"b1-p3-20": {
+"q": "Kobe Steel headquarters Kobelco building",
+"f": ""
+},
 "b2-p1-01": {
 "f": "b2-p1-01.webp",
 "v": "3ecb101b",

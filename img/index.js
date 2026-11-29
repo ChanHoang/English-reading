@@ -2089,15 +2089,15 @@ EI.imgIndex = {
 },
 "b1-p3-05": {
 "f": "b1-p3-05.webp",
-"v": "cd985d6e",
+"v": "724adf1b",
 "w": 960,
-"h": 720,
-"t": "Marshmallow JRA Horse 3 IMG 1035 20130210.JPG",
-"by": "Ogiyoshisan",
-"lic": "CC BY-SA 3.0",
-"lu": "https://creativecommons.org/licenses/by-sa/3.0",
-"src": "https://commons.wikimedia.org/wiki/File:Marshmallow_JRA_Horse_3_IMG_1035_20130210.JPG",
-"q": "marshmallow"
+"h": 640,
+"t": "Sweet potato pie, toasted marshmallow, brown sugar.jpg",
+"by": "City Foodsters",
+"lic": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Sweet_potato_pie,_toasted_marshmallow,_brown_sugar.jpg",
+"q": "Marshmallows on a plate"
 },
 "b1-p3-06": {
 "f": "b1-p3-06.webp",
@@ -2112,8 +2112,16 @@ EI.imgIndex = {
 "q": "Tacoma Narrows Bridge 1940 collapse"
 },
 "b1-p3-07": {
-"q": "Hawaii false missile alert phone",
-"f": ""
+"f": "b1-p3-07.webp",
+"v": "9db3436a",
+"w": 768,
+"h": 343,
+"t": "2018 Hawaii missile alert (cropped).jpg",
+"by": "Apple Inc.",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:2018_Hawaii_missile_alert_(cropped).jpg",
+"q": "2018 Hawaii false missile alert"
 },
 "b1-p3-08": {
 "f": "b1-p3-08.webp",
@@ -2140,16 +2148,40 @@ EI.imgIndex = {
 "q": "Ariane 5 rocket launch Kourou"
 },
 "b1-p3-10": {
-"q": "Northeast blackout 2003 New York satellite",
-"f": ""
+"f": "b1-p3-10.webp",
+"v": "d42a397d",
+"w": 960,
+"h": 720,
+"t": "Northeast blackout 2003.gif",
+"by": "National Oceanic and Atmospheric Administration Defense Meteorological Satellite Program",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Northeast_blackout_2003.gif",
+"q": "Northeast blackout of 2003"
 },
 "b1-p3-11": {
-"q": "Tenerife North Airport Los Rodeos runway",
-"f": ""
+"f": "b1-p3-11.webp",
+"v": "cf3cd525",
+"w": 960,
+"h": 720,
+"t": "At Tenerife 2023 1753 - Binter Canarias aircraft (EC-MPI) at Tenerife North Airport.jpg",
+"by": "Photograph by Mike Peel ( www.mikepeel.net ).",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:At_Tenerife_2023_1753_-_Binter_Canarias_aircraft_(EC-MPI)_at_Tenerife_North_Airport.jpg",
+"q": "Tenerife North Airport"
 },
 "b1-p3-12": {
-"q": "Clair Patterson geochemist Caltech",
-"f": ""
+"f": "b1-p3-12.webp",
+"v": "381f2169",
+"w": 960,
+"h": 340,
+"t": "Frise âge de la Terre.png",
+"by": "T. Le Berre",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Frise_%C3%A2ge_de_la_Terre.png",
+"q": "Clair Cameron Patterson"
 },
 "b1-p3-13": {
 "f": "b1-p3-13.webp",
@@ -2164,32 +2196,88 @@ EI.imgIndex = {
 "q": "linear accelerator radiation therapy machine"
 },
 "b1-p3-14": {
-"q": "ICAO spelling alphabet chart Alfa Bravo Charlie",
-"f": ""
+"f": "b1-p3-14.webp",
+"v": "1293dfd8",
+"w": 960,
+"h": 1358,
+"t": "Alphabet phonétique de l'OTAN.png",
+"by": "Hartmann Benjamin",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Alphabet_phon%C3%A9tique_de_l%27OTAN.png",
+"q": "NATO phonetic alphabet"
 },
 "b1-p3-15": {
-"q": "John Paul Stapp rocket sled Gee Whiz Edwards",
-"f": ""
+"f": "b1-p3-15.webp",
+"v": "2dfdd811",
+"w": 960,
+"h": 720,
+"t": "Opname 100e aflevering Nooit Geweten, Bibliotheek Utrecht, 17-11-2024 - 03 - John Paul Stapp.jpg",
+"by": "OlafJanssen",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Opname_100e_aflevering_Nooit_Geweten,_Bibliotheek_Utrecht,_17-11-2024_-_03_-_John_Paul_Stapp.jpg",
+"q": "John Paul Stapp"
 },
 "b1-p3-16": {
-"q": "Pepsi bottle cap crown Philippines 1992",
-"f": ""
+"f": "b1-p3-16.webp",
+"v": "8a007607",
+"w": 960,
+"h": 978,
+"t": "Pepsi Number Fever 349 winning bottle cap.jpg",
+"by": "Interior of bottle cap contains unprotected \"mere data\" by Philppine copyright law and has no known author. Photograph by Geric Cruz.",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Pepsi_Number_Fever_349_winning_bottle_cap.jpg",
+"q": "Pepsi bottle cap"
 },
 "b1-p3-17": {
-"q": "New Coke can 1985",
-"f": ""
+"f": "b1-p3-17.webp",
+"v": "52b864fe",
+"w": 960,
+"h": 588,
+"t": "Pittsburgh Glass and Coke Company coke plant.jpg",
+"by": "United Coke and Gas Company. A Short Treatise on the Destructive Distillation of Bituminous Coal. With Reference to the United-Otto System of By-Product Coke Ov",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Pittsburgh_Glass_and_Coke_Company_coke_plant.jpg",
+"q": "New Coke"
 },
 "b1-p3-18": {
-"q": "Y2K millennium bug 2000 computer clock",
-"f": ""
+"f": "b1-p3-18.webp",
+"v": "71f6499a",
+"w": 640,
+"h": 480,
+"t": "Bug de l'an 2000.jpg",
+"by": "Bug de l'an 2000",
+"lic": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Bug_de_l%27an_2000.jpg",
+"q": "Year 2000 problem"
 },
 "b1-p3-19": {
-"q": "Raven progressive matrices test item",
-"f": ""
+"f": "b1-p3-19.webp",
+"v": "649d609d",
+"w": 550,
+"h": 641,
+"t": "Min's Advanced Progressive Matrices.jpg",
+"by": "Wles05",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Min%27s_Advanced_Progressive_Matrices.jpg",
+"q": "Raven Progressive Matrices"
 },
 "b1-p3-20": {
-"q": "Kobe Steel headquarters Kobelco building",
-"f": ""
+"f": "b1-p3-20.webp",
+"v": "58cce71b",
+"w": 960,
+"h": 1013,
+"t": "東京本社ONビル.jpg",
+"by": "コベルコ",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E4%BA%AC%E6%9C%AC%E7%A4%BEON%E3%83%93%E3%83%AB.jpg",
+"q": "Kobe Steel"
 },
 "b2-p1-01": {
 "f": "b2-p1-01.webp",

@@ -1135,6 +1135,18 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Foot_fetishism_-_gay_and_straight.jpg",
 "q": "tickling feet"
 },
+"a2-p3-14": {
+"f": "a2-p3-14.webp",
+"v": "cd8d4dbc",
+"w": 960,
+"h": 1374,
+"t": "Warren Gamaliel Harding, 1865-1923, three-quarters length, speaking into funnel microphone, making voice recording LCCN2006689846.jpg",
+"by": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Warren_Gamaliel_Harding,_1865-1923,_three-quarters_length,_speaking_into_funnel_microphone,_making_voice_recording_LCCN2006689846.jpg",
+"q": "voice recording microphone"
+},
 "b1-p1-01": {
 "f": "b1-p1-01.webp",
 "v": "f4b3f7bc",

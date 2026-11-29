@@ -2127,6 +2127,18 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_trading_floor_on_Wall_Street,_New_York,_New_York_LCCN2011634218.tif",
 "q": "New York Stock Exchange trading floor"
 },
+"b1-p3-09": {
+"f": "b1-p3-09.webp",
+"v": "ee36cf16",
+"w": 960,
+"h": 1325,
+"t": "Ariane 5 with James Webb Space Telescope Prelaunch (NHQ202112230012).jpg",
+"by": "Bill Ingalls",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Ariane_5_with_James_Webb_Space_Telescope_Prelaunch_(NHQ202112230012).jpg",
+"q": "Ariane 5 rocket launch Kourou"
+},
 "b2-p1-01": {
 "f": "b2-p1-01.webp",
 "v": "3ecb101b",

@@ -2233,15 +2233,15 @@ EI.imgIndex = {
 },
 "b1-p3-17": {
 "f": "b1-p3-17.webp",
-"v": "8223b9b8",
-"w": 960,
-"h": 1226,
-"t": "Coca Cola - Mexican death sentence.jpg",
-"by": "Tomascastelazo",
-"lic": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Coca_Cola_-_Mexican_death_sentence.jpg",
-"q": "Coca-Cola glass bottle"
+"v": "193a8ce2",
+"w": 600,
+"h": 900,
+"t": "Coca-Cola 1915 Contour bottle.jpg",
+"by": "nagualdesign",
+"lic": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"src": "https://commons.wikimedia.org/wiki/File:Coca-Cola_1915_Contour_bottle.jpg",
+"q": "Coca-Cola contour bottle"
 },
 "b1-p3-18": {
 "f": "b1-p3-18.webp",

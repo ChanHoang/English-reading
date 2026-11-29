@@ -2151,6 +2151,18 @@ EI.imgIndex = {
 "q": "Clair Patterson geochemist Caltech",
 "f": ""
 },
+"b1-p3-13": {
+"f": "b1-p3-13.webp",
+"v": "f7e74002",
+"w": 960,
+"h": 1283,
+"t": "Clinac vnitrek.jpg",
+"by": "No machine-readable author provided. Egg assumed (based on copyright claims).",
+"lic": "CC BY-SA 2.5",
+"lu": "https://creativecommons.org/licenses/by-sa/2.5",
+"src": "https://commons.wikimedia.org/wiki/File:Clinac_vnitrek.jpg",
+"q": "linear accelerator radiation therapy machine"
+},
 "b2-p1-01": {
 "f": "b2-p1-01.webp",
 "v": "3ecb101b",

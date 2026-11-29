@@ -2089,15 +2089,15 @@ EI.imgIndex = {
 },
 "b1-p3-05": {
 "f": "b1-p3-05.webp",
-"v": "724adf1b",
+"v": "1d4c4605",
 "w": 960,
-"h": 640,
-"t": "Sweet potato pie, toasted marshmallow, brown sugar.jpg",
-"by": "City Foodsters",
-"lic": "CC BY 2.0",
-"lu": "https://creativecommons.org/licenses/by/2.0",
-"src": "https://commons.wikimedia.org/wiki/File:Sweet_potato_pie,_toasted_marshmallow,_brown_sugar.jpg",
-"q": "Marshmallows on a plate"
+"h": 720,
+"t": "Chocolate Coated Marshmallows @ Melba’s Chocolate Factory 7Aug23.jpg",
+"by": "RegionVisitor90",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Chocolate_Coated_Marshmallows_@_Melba%E2%80%99s_Chocolate_Factory_7Aug23.jpg",
+"q": "Marshmallows"
 },
 "b1-p3-06": {
 "f": "b1-p3-06.webp",
@@ -2209,15 +2209,15 @@ EI.imgIndex = {
 },
 "b1-p3-15": {
 "f": "b1-p3-15.webp",
-"v": "2dfdd811",
+"v": "08da7700",
 "w": 960,
 "h": 720,
-"t": "Opname 100e aflevering Nooit Geweten, Bibliotheek Utrecht, 17-11-2024 - 03 - John Paul Stapp.jpg",
-"by": "OlafJanssen",
-"lic": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Opname_100e_aflevering_Nooit_Geweten,_Bibliotheek_Utrecht,_17-11-2024_-_03_-_John_Paul_Stapp.jpg",
-"q": "John Paul Stapp"
+"t": "Lieutenant Colonel John Stapp Demonstrates the Rocket Sled (GRC-1956-C-41773).jpg",
+"by": "NASA Glenn Research Center",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Lieutenant_Colonel_John_Stapp_Demonstrates_the_Rocket_Sled_(GRC-1956-C-41773).jpg",
+"q": "Stapp rocket sled deceleration"
 },
 "b1-p3-16": {
 "f": "b1-p3-16.webp",
@@ -2233,15 +2233,15 @@ EI.imgIndex = {
 },
 "b1-p3-17": {
 "f": "b1-p3-17.webp",
-"v": "52b864fe",
+"v": "8223b9b8",
 "w": 960,
-"h": 588,
-"t": "Pittsburgh Glass and Coke Company coke plant.jpg",
-"by": "United Coke and Gas Company. A Short Treatise on the Destructive Distillation of Bituminous Coal. With Reference to the United-Otto System of By-Product Coke Ov",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:Pittsburgh_Glass_and_Coke_Company_coke_plant.jpg",
-"q": "New Coke"
+"h": 1226,
+"t": "Coca Cola - Mexican death sentence.jpg",
+"by": "Tomascastelazo",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Coca_Cola_-_Mexican_death_sentence.jpg",
+"q": "Coca-Cola glass bottle"
 },
 "b1-p3-18": {
 "f": "b1-p3-18.webp",

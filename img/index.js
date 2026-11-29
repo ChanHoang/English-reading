@@ -1141,15 +1141,15 @@ EI.imgIndex = {
 },
 "a2-p3-13": {
 "f": "a2-p3-13.webp",
-"v": "d2b97f30",
+"v": "7c851c6c",
 "w": 960,
-"h": 540,
-"t": "Foot fetishism - gay and straight.jpg",
-"by": "SmellyMaleFeet",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:Foot_fetishism_-_gay_and_straight.jpg",
-"q": "tickling feet"
+"h": 640,
+"t": "White feathers (Dandelion).jpg",
+"by": "Vipinjacobdavid",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:White_feathers_(Dandelion).jpg",
+"q": "white feather macro"
 },
 "a2-p3-14": {
 "f": "a2-p3-14.webp",

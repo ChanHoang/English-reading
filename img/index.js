@@ -1031,6 +1031,18 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:De_Havilland_Comet_1_BOAC_Heathrow_1953.jpg",
 "q": "de Havilland Comet 1 BOAC"
 },
+"a2-p3-04": {
+"f": "a2-p3-04.webp",
+"v": "2ffb651d",
+"w": 960,
+"h": 548,
+"t": "Ikea Frustration (27879380013).jpg",
+"by": "Bruce Szalwinski",
+"lic": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Ikea_Frustration_(27879380013).jpg",
+"q": "flat pack furniture assembly"
+},
 "b1-p1-01": {
 "f": "b1-p1-01.webp",
 "v": "f4b3f7bc",

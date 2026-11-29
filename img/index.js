@@ -1183,6 +1183,10 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Remington_No._1_typewriter,_made_by_Remington_%26_Songs,_Ilion,_NY,_1873-1878,_the_first_Sholes_%26_Glidden_model_typewriter_made_by_Remington_-_Wisconsin_Historical_Museum_-_DSC02806.JPG",
 "q": "Sholes and Glidden typewriter"
 },
+"a2-p3-18": {
+"q": "SS Schenectady broken",
+"f": ""
+},
 "b1-p1-01": {
 "f": "b1-p1-01.webp",
 "v": "f4b3f7bc",

@@ -20,9 +20,9 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 | v0.9 | B2 · Pass 1, phần 3 | 13 bài, 253 từ B2; ngữ pháp B2 nhóm 2 (`tasks/v0.9.md`). Còn khoảng 235 mục B2, xem `DECISIONS.md` §34 | Xong |
 | v0.10 | B2 · Pass 1, phần 4 | 17 bài, 234 mục từ B2 còn lại (phần lớn dùng khóa nghĩa): **đủ 1.424/1.424 mục B2 nội dung** (`tasks/v0.10.md`) | Xong |
 
-| v0.11 | A2 · Pass 3 | Khoảng 20 chuyện mới lạ, có ích, **không thêm từ mới**; mỗi bài đọc được ngay sau một bài Pass 1 nhất định (`tasks/v0.11.md`) | Kế hoạch |
-| v0.12 | B1 · Pass 3 | Khoảng 15 chuyện mới lạ, không thêm từ mới | Kế hoạch |
-| v0.13 | B2 · Pass 3 | Khoảng 15 chuyện mới lạ, không thêm từ mới | Kế hoạch |
+| v0.11 | A2 · Pass 3 | Khoảng 20 bài đọc dài (1.000–1.300 từ), chuyện mới lạ, có ích, **không thêm từ mới**; từ ôn lấy ngẫu nhiên trong toàn bộ từ A2 (`tasks/v0.11.md`) | Kế hoạch |
+| v0.12 | B1 · Pass 3 | Khoảng 15 bài đọc dài (1.300–1.600 từ), không thêm từ mới, từ ôn ngẫu nhiên trong toàn bộ từ B1 | Kế hoạch |
+| v0.13 | B2 · Pass 3 | Khoảng 15 bài đọc dài (1.600–2.000 từ), không thêm từ mới, từ ôn ngẫu nhiên trong toàn bộ từ B2 | Kế hoạch |
 
 **Pass 3** (chủ dự án, 2026-11-29): giữ nguyên số từ của mỗi bài Pass 1; thay vì giảm từ, thêm một lượt chuyện mới chỉ dùng từ đã học, chọn chuyện lạ và có ích để đọc thấy hứng thú. Quy định ở `tasks/v0.11.md`.
 

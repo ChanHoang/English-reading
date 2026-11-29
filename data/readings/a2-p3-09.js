@@ -1,7 +1,7 @@
 EI.reading({
   id: 'a2-p3-09', level: 'A2', pass: 3, n: 9,
   title: 'Three Pigeons in a Bomb',
-  image: { q: 'pigeon guided missile', auto: true },
+  image: { q: 'Columba livia rock dove', auto: true },
   topic: 'science', era: '1940 – 1953', year: 1943, region: 'United States',
   predict: { q: 'Trong Thế chiến II, một nhà tâm lý học Mỹ muốn dùng chim bồ câu để làm gì?', o: ['Lái bom bay đến mục tiêu', 'Mang thư bí mật qua chiến tuyến', 'Phát hiện khí độc'] },
   targets: ['worried', 'bright', 'sign', 'hit', 'regular', 'role', 'contain', 'possibility', 'develop', 'audience', 'disaster', 'background', 'anyway', 'forward', 'whose', 'nature', 'track', 'start', 'competition', 'lazy', 'program', 'independent'],

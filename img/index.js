@@ -1087,6 +1087,18 @@ EI.imgIndex = {
 "q": "Project Pigeon nose cone Skinner",
 "f": ""
 },
+"a2-p3-10": {
+"f": "a2-p3-10.webp",
+"v": "de9f4eda",
+"w": 960,
+"h": 720,
+"t": "Approximately 30 Gros Michel Bananas.jpg",
+"by": "Zwifree",
+"lic": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Approximately_30_Gros_Michel_Bananas.jpg",
+"q": "Gros Michel banana"
+},
 "b1-p1-01": {
 "f": "b1-p1-01.webp",
 "v": "f4b3f7bc",

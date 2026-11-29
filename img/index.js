@@ -1147,6 +1147,18 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Warren_Gamaliel_Harding,_1865-1923,_three-quarters_length,_speaking_into_funnel_microphone,_making_voice_recording_LCCN2006689846.jpg",
 "q": "voice recording microphone"
 },
+"a2-p3-15": {
+"f": "a2-p3-15.webp",
+"v": "9ab6afe3",
+"w": 701,
+"h": 520,
+"t": "Erasto Mpemba (1963).jpg",
+"by": "Unknown author",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Erasto_Mpemba_(1963).jpg",
+"q": "Erasto Mpemba"
+},
 "b1-p1-01": {
 "f": "b1-p1-01.webp",
 "v": "f4b3f7bc",

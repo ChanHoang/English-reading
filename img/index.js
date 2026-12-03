@@ -3236,15 +3236,15 @@ EI.imgIndex = {
 },
 "car-12": {
 "f": "car-12.webp",
-"v": "e7e412bd",
+"v": "d2033e57",
 "w": 960,
-"h": 540,
-"t": "President Trump and Ukrainian President Zelenskyy Clash During Meeting in Oval Office, Feb. 28, 2025.jpg",
-"by": "The White House",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:President_Trump_and_Ukrainian_President_Zelenskyy_Clash_During_Meeting_in_Oval_Office,_Feb._28,_2025.jpg",
-"q": "office meeting"
+"h": 1298,
+"t": "Extremely open plan office - geograph.org.uk - 5279397.jpg",
+"by": "Neil Owen",
+"lic": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Extremely_open_plan_office_-_geograph.org.uk_-_5279397.jpg",
+"q": "open plan office"
 },
 "car-13": {
 "f": "car-13.webp",
@@ -3260,27 +3260,27 @@ EI.imgIndex = {
 },
 "car-14": {
 "f": "car-14.webp",
-"v": "9db68671",
-"w": 960,
-"h": 960,
-"t": "Email-map-simple-animation.gif",
-"by": "George Shuklin ( talk )",
-"lic": "CC BY-SA 3.0",
-"lu": "https://creativecommons.org/licenses/by-sa/3.0",
-"src": "https://commons.wikimedia.org/wiki/File:Email-map-simple-animation.gif",
-"q": "email"
+"v": "0555d55c",
+"w": 500,
+"h": 356,
+"t": "Screenshot of the ESO News newsletter as seen in an email client (ann13041b).tiff",
+"by": "ESO",
+"lic": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Screenshot_of_the_ESO_News_newsletter_as_seen_in_an_email_client_(ann13041b).tiff",
+"q": "email client screenshot"
 },
 "car-15": {
 "f": "car-15.webp",
-"v": "96c7a1a6",
-"w": 960,
-"h": 1192,
-"t": "Presentation by Pietro Longhi.jpg",
-"by": "Pietro Longhi",
+"v": "894bf13f",
+"w": 761,
+"h": 526,
+"t": "800px-Pareto fr.png",
+"by": "en:User:Metacomet et Sanao (traduction)",
 "lic": "Public domain",
 "lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:Presentation_by_Pietro_Longhi.jpg",
-"q": "presentation"
+"src": "https://commons.wikimedia.org/wiki/File:800px-Pareto_fr.png",
+"q": "Pareto chart"
 },
 "car-16": {
 "f": "car-16.webp",
@@ -3308,15 +3308,15 @@ EI.imgIndex = {
 },
 "car-18": {
 "f": "car-18.webp",
-"v": "7904238c",
+"v": "3422f747",
 "w": 960,
-"h": 728,
-"t": "Marriage A-la-Mode 3, The Inspection - William Hogarth.jpg",
-"by": "William Hogarth",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:Marriage_A-la-Mode_3,_The_Inspection_-_William_Hogarth.jpg",
-"q": "quality inspection"
+"h": 602,
+"t": "Processes Flowchart.jpg",
+"by": "CPortero (WMF)",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Processes_Flowchart.jpg",
+"q": "process flowchart"
 },
 "car-19": {
 "f": "car-19.webp",

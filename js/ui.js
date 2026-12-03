@@ -10,6 +10,8 @@ const viT = (open, vi, a, w) => '<div class="vit"><button class="btn small' + (o
 const P = { on: false, i: 0, seq: 0, rid: null };                 // reading player
 const rec = { mr: null, chunks: [], url: null, on: false, err: '' }; // speak-along recorder (memory only)
 const LV = ['A2', 'B1', 'B2', 'C1'];
+const CAR = 'CAREER';   // Career: readings and metrology words for work and job interviews (v0.13), outside the A2–C1 levels
+const lvName = l => l === CAR ? 'Career' : l;
 const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const ICON = {
   phones: '<path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/>',
@@ -27,10 +29,11 @@ const ICON = {
   vocab: '<path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/>',
   grammar: '<path d="M4 6h16M4 12h10M4 18h7"/><path d="M16 16l2 2 4-5"/>',
   reading: '<path d="M12 6c-2-1.5-5-2-8-2v14c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2zM12 6v14"/>',
-  progress: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>'
+  progress: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+  career: '<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/>'
 };
 const ic = n => '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">' + ICON[n] + '</svg>';
-const NAV = [['today', 'Today'], ['vocab', 'Vocabulary'], ['grammar', 'Grammar'], ['reading', 'Reading'], ['progress', 'Progress']];
+const NAV = [['today', 'Today'], ['vocab', 'Vocabulary'], ['grammar', 'Grammar'], ['reading', 'Reading'], ['career', 'Career'], ['progress', 'Progress']];
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const norm = s => String(s).toLowerCase().replace(/’/g, "'").replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim();
 const lev = (a, b) => { const d = Array.from({ length: a.length + 1 }, (_, i) => [i]); for (let j = 1; j <= b.length; j++) d[0][j] = j;
@@ -78,7 +81,7 @@ function render() {
   document.querySelectorAll('.qcard[data-q] [data-cz]').forEach(x => { const r = runs.get(x.closest('.qcard').dataset.q); if (r && !r.done) r.fill[+x.dataset.cz] = x.value; });
   const c = S.cur, v = c.v;
   applyTheme();
-  const sec = { review: 'today', scan: 'vocab' }[v] || v;
+  const sec = v === 'reading' && c.level === CAR ? 'career' : { review: 'today', scan: 'vocab' }[v] || v;
   const noList = v === 'review' || v === 'scan';
   const detail = !((v === 'vocab' && !c.w) || (v === 'grammar' && !c.gid) || (v === 'reading' && !c.rid));
   const focus = v === 'reading' && c.rid && c.focus;
@@ -122,7 +125,7 @@ function mainHTML() {
     case 'vocab': return c.w && EI.W[c.w] ? vWord(EI.W[c.w]) : page('<div class="ph"><h1>Vocabulary</h1></div><p class="vi">Chọn một từ ở cột bên trái để xem chi tiết.</p>');
     case 'scan': return vScan();
     case 'grammar': return c.gid && EI.gById(c.gid) ? vGram(EI.gById(c.gid)) : page('<div class="ph"><h1>Grammar</h1></div><p class="vi">Chọn một chủ điểm ở cột bên trái. Mỗi bài xong trong một lần ngồi.</p>');
-    case 'reading': return c.rid && EI.rById(c.rid) ? vLesson(EI.rById(c.rid)) : page('<div class="ph"><h1>Reading</h1></div><p class="vi">Chọn cấp độ, rồi chọn một câu chuyện. Không khóa thứ tự — đọc bài nào bạn thấy tò mò.</p>');
+    case 'reading': return c.rid && EI.rById(c.rid) ? vLesson(EI.rById(c.rid)) : c.level === CAR ? page('<div class="ph"><h1>Career</h1></div><p class="vi">Bài đọc cho công việc đo lường và phỏng vấn: giới thiệu bản thân, chương trình CMM, GD&amp;T, FAI, Gage R&amp;R, Cp/Cpk/SPC, đo 2D và quang học, phỏng vấn, giao tiếp với khách hàng. Mỗi bài có từ vựng đo lường mới. Chọn một bài ở cột bên trái.</p>') : page('<div class="ph"><h1>Reading</h1></div><p class="vi">Chọn cấp độ, rồi chọn một câu chuyện. Không khóa thứ tự — đọc bài nào bạn thấy tò mò.</p>');
     case 'progress': return vProgress();
     case 'settings': return vSettings();
     case 'info': return vInfo();
@@ -359,7 +362,7 @@ function lVocab() {
   const c = S.cur, vi = c.sl === 'vi'; lastLv = c.lv || 'A2';
   return '<div class="rowg" style="flex-wrap:nowrap"><input type="search" id="vq" style="flex:1;min-width:0" placeholder="' + (vi ? 'Gõ nghĩa tiếng Việt, vd: ky su' : 'Search a word') + '" aria-label="Search" value="' + esc(c.q || '') + '">' +
     '<select id="vsl" style="width:auto" aria-label="Search language"><option value="en"' + (vi ? '' : ' selected') + '>English</option><option value="vi"' + (vi ? ' selected' : '') + '>Tiếng Việt</option></select></div>' +
-    '<div class="rowg">' + LV.map(l => '<button class="chip' + ((c.lv || 'A2') === l ? ' on' : '') + '" data-a="vlevel" data-l="' + l + '">' + l + '</button>').join('') + '</div>' +
+    '<div class="rowg">' + LV.concat([CAR]).map(l => '<button class="chip' + ((c.lv || 'A2') === l ? ' on' : '') + '" data-a="vlevel" data-l="' + l + '">' + lvName(l) + '</button>').join('') + '</div>' +
     '<select id="vst" aria-label="Filter by memory state">' + ['all', 'New', 'Learning', 'Familiar', 'Strong', 'Mastered', 'Known'].map(s => '<option value="' + s + '"' + ((c.st || 'all') === s ? ' selected' : '') + '>' + (s === 'all' ? 'All states' : s) + '</option>').join('') + '</select>' +
     '<button class="btn" data-a="go" data-v="scan">Quick scan</button><div id="vrows">' + vRows() + '</div>';
 }
@@ -379,7 +382,7 @@ A.vEye = d => { if (vmOpen.has(d.w)) vmOpen.delete(d.w); else vmOpen.add(d.w); $
 A.word = d => go(Object.assign({}, S.cur, { v: 'vocab', w: d.w }));
 function vWord(e) {
   const r = S.words[e.w], st = EI.status(e.w);
-  let h = '<div class="ph"><p class="eyebrow">' + e.level + ' · ' + esc(e.pos) + '</p><div class="word-h"><h1>' + esc(e.hw) + '</h1><span class="ipa">' + esc(e.ipa) + '</span>' +
+  let h = '<div class="ph"><p class="eyebrow">' + lvName(e.level) + ' · ' + esc(e.pos) + '</p><div class="word-h"><h1>' + esc(e.hw) + '</h1><span class="ipa">' + esc(e.ipa) + '</span>' +
     '<button class="btn icon" data-a="say" data-t="' + esc(e.hw) + '" aria-label="Hear the word">' + ic('phones') + '</button><span class="chip"><i class="st ' + st + '"></i>' + st + '</span><span class="small">' + cambA(e.w, 'Cambridge Dictionary') + '</span></div></div>';
   h += '<p class="def">' + esc(e.def) + '</p>' + viT(viOpen, e.vi, 'showVi') + '<p class="exq">' + mark(e.exPlain, e.exSurf) + ' <button class="btn icon ghost" data-a="say" data-t="' + esc(e.exPlain) + '" aria-label="Hear the example">' + ic('phones') + '</button></p>';
   if (e.col.length || e.fam) h += '<dl class="kv">' + (e.col.length ? '<dt>Often with</dt><dd>' + esc(e.col.join(' · ')) + '</dd>' : '') + (e.fam ? '<dt>Word family</dt><dd>' + esc(e.fam) + '</dd>' : '') + '</dl>';
@@ -400,7 +403,7 @@ A.wKnown = d => { EI.setKnown(d.w, EI.status(d.w) !== 'Known'); EI.save(); keep(
 A.openR = d => { const r = EI.rById(d.id); go({ v: 'reading', level: r.level, rid: r.id }); };
 function vScan() {
   const lv = S.cur.lv || lastLv || 'A2', ws = Object.values(EI.W).filter(e => e.level === lv).sort((a, b) => a.w.localeCompare(b.w));
-  return page('<div class="ph"><p class="eyebrow">Vocabulary · ' + lv + '</p><h1>Quick scan</h1></div><p class="vi">Đánh dấu những từ bạn đã biết chắc (hiểu nghĩa và dùng được). Chúng sẽ được lướt qua trong bài đọc và không vào hàng ôn. Có thể bỏ đánh dấu bất cứ lúc nào.</p>' +
+  return page('<div class="ph"><p class="eyebrow">Vocabulary · ' + lvName(lv) + '</p><h1>Quick scan</h1></div><p class="vi">Đánh dấu những từ bạn đã biết chắc (hiểu nghĩa và dùng được). Chúng sẽ được lướt qua trong bài đọc và không vào hàng ôn. Có thể bỏ đánh dấu bất cứ lúc nào.</p>' +
     '<div class="scan">' + ws.map(e => '<label><input type="checkbox" data-scan="' + esc(e.w) + '"' + (EI.status(e.w) === 'Known' ? ' checked' : '') + '> ' + esc(e.hw) + '</label>').join('') + '</div>' +
     '<div class="rowg"><button class="btn primary" data-a="back">Done</button></div>');
 }
@@ -446,6 +449,10 @@ const snapRun = r => { const o = {}; SNAP.forEach(k => { if (r[k] != null && r[k
 /* ================= Reading ================= */
 function lReading() {
   const c = S.cur;
+  if (c.level === CAR) {
+    const rs = EI.R.filter(r => r.level === CAR);
+    return '<p class="eyebrow">Career · Metrology</p>' + (rs.length ? rs.map(r => '<button class="li' + (c.rid === r.id ? ' on' : '') + '" data-a="openR" data-id="' + r.id + '"><span class="t">' + r.n + '. ' + esc(r.title) + '</span><span class="m"><span>' + EI.TOPICS[r.topic] + '</span>' + (S.scores[r.id] ? '<span class="chip score">' + S.scores[r.id].last + '%</span>' : '') + (S.lessons[r.id] && S.lessons[r.id].doneDay ? '<span class="chip">done ✓</span>' : '') + '</span></button>').join('') : '<p class="vi">Chưa có bài Career.</p>');
+  }
   let h = '<div class="rowg">' + LV.map(l => '<button class="chip' + (c.level === l ? ' on' : '') + '" data-a="level" data-l="' + l + '">' + l + '</button>').join('') + '</div>';
   if (!c.level) return h + '<p class="vi">Chọn một cấp độ để xem các lượt (pass) và danh sách bài.</p>';
   const cr = c.rid && EI.rById(c.rid), pass = c.pass || (cr && cr.level === c.level ? cr.pass : 1);
@@ -497,7 +504,7 @@ function vLesson(r) {
   const L = S.lessons[r.id] || (S.lessons[r.id] = { stage: 'predict', pi: 0, q: null, added: {}, miss: {}, start: EI.today() });
   if (L.q && (!L.sc || !L.res || L.qv !== 2 || L.q.some(x => typeof x === 'number'))) { newTest(r, L); if (L.stage === 'practice') L.pi = 0; }   // older test formats (before v0.10.5) start again in the new, shorter form   // progress saved by an older version (one question per page)
   const sKey = { predict: 'learn', learn: 'learn', drill: 'learn', read: 'read', gram: 'gram', practice: 'practice', write: 'practice', done: 'practice' }[L.stage];
-  let h = '<div class="ph"><p class="eyebrow">' + r.level + ' · Pass ' + r.pass + ' · ' + EI.TOPICS[r.topic] + ' · ' + esc(r.era) + '</p><h1>' + esc(r.title) + '</h1>' +
+  let h = '<div class="ph"><p class="eyebrow">' + (r.level === CAR ? 'Career · ' + r.n : r.level + ' · Pass ' + r.pass) + ' · ' + EI.TOPICS[r.topic] + ' · ' + esc(r.era) + '</p><h1>' + esc(r.title) + '</h1>' +
     '<div class="stages" role="tablist" aria-label="Lesson steps">' + STAGES.map(s => '<button role="tab" aria-selected="' + (s[0] === sKey) + '" class="' + (s[0] === sKey ? 'on' : '') + '" data-a="stage" data-s="' + s[0] + '">' + s[1] + '</button>').join('') + '</div></div>';
   if (L.stage === 'predict') {
     h += heroHTML(r) + '<section class="card"><h2>Before you read</h2><p>' + esc(r.predict.q) + '</p><div class="opts">' + r.predict.o.map((o, i) => '<button class="btn opt" data-a="guess" data-i="' + i + '">' + esc(o) + '</button>').join('') + '</div><p class="vi">Đoán nhanh thôi, không tính đúng sai. Đoán trước giúp bạn đọc có mục đích. Bạn có thể dừng ở bất kỳ bước nào và quay lại sau.</p></section>';
@@ -930,7 +937,7 @@ function vInfo() {
 
 /* ================= events ================= */
 const vLv = () => ((S.cur.v === 'vocab' || S.cur.v === 'scan') && S.cur.lv) || lastLv || 'A2';
-A.go = d => go(d.v === 'vocab' ? { v: 'vocab', lv: vLv(), per: 20, pg: 1 } : d.v === 'scan' ? { v: 'scan', lv: vLv() } : d.v === 'reading' ? { v: 'reading', level: (S.cur.v === 'reading' && S.cur.level) || null } : { v: d.v });
+A.go = d => go(d.v === 'vocab' ? { v: 'vocab', lv: vLv(), per: 20, pg: 1 } : d.v === 'scan' ? { v: 'scan', lv: vLv() } : d.v === 'career' ? { v: 'reading', level: CAR } : d.v === 'reading' ? { v: 'reading', level: (S.cur.v === 'reading' && S.cur.level !== CAR && S.cur.level) || null } : { v: d.v });
 A.back = () => { const c = S.cur; if (c.v === 'vocab') go(Object.assign({}, c, { w: null })); else if (c.v === 'grammar') go({ v: 'grammar' }); else if (c.v === 'reading') go({ v: 'reading', level: c.level }); else if (c.v === 'scan') go({ v: 'vocab', lv: vLv(), per: 20, pg: 1 }); else go({ v: 'today' }); };
 const runOf = el => { const qc = el.closest && el.closest('.qcard[data-q]'); return qc ? runs.get(qc.dataset.q) || null : null; };
 document.addEventListener('click', e => {

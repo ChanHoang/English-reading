@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.12';
+EI.VERSION = 'v0.13';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -342,7 +342,7 @@ EI.practiceQueue = r => {
   return [...C, ...dict.map(x => x[0]), ...EI.cloze(r).map((_, i) => 'z' + i), ...W, ...G];
 };
 EI.nextReading = () => {
-  const S = EI.S, left = EI.R.filter(r => !EI.lessonDone(r.id));
+  const S = EI.S, left = EI.R.filter(r => r.level !== 'CAREER' && !EI.lessonDone(r.id));   // Career readings are opened from the Career menu, not from Today
   if (!left.length) return null;
   const first = left[0], pool = left.filter(r => r.level === first.level && r.pass === first.pass);
   const done = EI.R.filter(r => EI.lessonDone(r.id)), cnt = {}, W = S.settings.topics;

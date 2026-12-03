@@ -269,7 +269,7 @@ span.blank{cursor:default;font-weight:600;color:var(--ink)}
   .list{border:0;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
   .shell.detail .list{display:none}
   .shell:not(.detail):not(.no-list) .main{display:none}
-  .tabs{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);background:var(--surface);padding-bottom:env(safe-area-inset-bottom,0px)}
+  .tabs{display:grid;grid-template-columns:repeat(6,1fr);border-top:1px solid var(--line);background:var(--surface);padding-bottom:env(safe-area-inset-bottom,0px)}
   .tab{display:flex;flex-direction:column;align-items:center;gap:.1rem;padding:.45rem .1rem .4rem;border:0;background:none;font-size:.68em;color:var(--muted);cursor:pointer;min-height:3.4rem}
   .tab.on{color:var(--accent);font-weight:600}
   .tab .ic{width:1.5rem;height:1.5rem}

@@ -270,9 +270,11 @@ with sync_playwright() as pw:
     # ---- phone + offline
     ph = b.new_context(**pw.devices['Pixel 7']); m = ph.new_page(); merr = []; m.on('pageerror', lambda e: merr.append(str(e)))
     m.goto(URL); m.wait_for_selector('.shell')
-    ok('Phone: bottom tab bar with the five sections', m.locator('.tabs .tab').count() == 5 and m.locator('.tabs').is_visible() and not m.locator('.rail').is_visible())
+    ok('Phone: bottom tab bar with the six sections', m.locator('.tabs .tab').count() == 6 and m.locator('.tabs').is_visible() and not m.locator('.rail').is_visible())
     shot(m, '11-phone-today')
     ok('Phone: page does not scroll sideways', m.evaluate("() => document.documentElement.scrollWidth <= window.innerWidth + 1"))
+    m.click('.tab[data-v=career]'); m.wait_for_selector('.li')
+    ok('Phone: Career tab lists the career readings', m.locator('.li').count() == m.evaluate("() => EI.R.filter(r => r.level === 'CAREER').length") and 'on' in (m.get_attribute('.tab[data-v=career]', 'class') or ''))
     m.click('.tab[data-v=reading]'); m.click('[data-a=level][data-l=A2]'); m.wait_for_selector('.li')
     ok('Phone: choosing A2 lists Pass 1 stories with topic and era, no word count or time', m.locator('.li').count() == m.evaluate("() => EI.R.filter(r => r.level === 'A2' && r.pass === 1).length") and 'words' not in m.inner_text('.li >> nth=0') and 'min' not in m.inner_text('.li >> nth=0'))
     m.click('[data-a=pass][data-n="2"]'); ok('Phone: the Pass 2 chip shows only Pass 2 stories', m.locator('.li').count() == m.evaluate("() => EI.R.filter(r => r.level === 'A2' && r.pass === 2).length"))

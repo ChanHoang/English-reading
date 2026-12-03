@@ -655,3 +655,11 @@ Yêu cầu của chủ dự án và cách làm:
 - Khi nguồn mâu thuẫn, bài nói rõ (số cuộc gọi của New Coke theo từng nguồn, cách giải thích lỗi 349, các lời kể khác nhau về định luật Murphy, năm công bố tuổi Trái Đất, con số trên báo so với bài báo khoa học về hiệu ứng Flynn). Khi rà lại đã bỏ những câu thêm vào để đủ hai lần xuất hiện của từ ôn nhưng không có nguồn (ví dụ chi tiết về nạn nhân ở Manila, lời phỏng vấn khách hàng New Coke, kế hoạch tuyển người của Kobe Steel), thay bằng câu nhận xét chung của bài viết. Không nêu tên bệnh nhân Therac-25.
 - Không đổi mã ứng dụng (chỉ đổi số phiên bản và bộ nhớ đệm). Coverage có thêm dòng B1 · Pass 3.
 
+## 45. v0.13: mục Career (2026-12-03)
+
+- Chủ dự án: “Hãy tạo riêng 10 tổ hợp bài đọc liên quan tới CV của tôi cũng như JD của samtec … chứa các từ vựng liên quan tới đo lường”; chủ đề: Gage R&R, tạo chương trình, FAI, giới thiệu bản thân, tốt nghiệp, Cp/Cpk/SPC, đo 2D và quang học, phỏng vấn và giao tiếp với khách hàng; “ngang cấp với Vocabulary và Reading và đặt tên là Career”.
+- Cấp mới `CAREER` (không phải cấp CEFR): bài `car-01` … `car-10` (`level: 'CAREER', pass: 1, n`), mỗi bài khai báo 15 từ mới bằng `EI.words('CAREER', …)` ở đầu file; tổng 150 từ. Bài dài 900–1.300 từ; định nghĩa chỉ dùng từ đến B1; công cụ kiểm tra bỏ phần so cấp CEFR cho từ CAREER (`RANK.CAREER = 3`, `LEN.CAREER`).
+- Ứng dụng: tab Career (biểu tượng cặp tài liệu) giữa Reading và Progress, liệt kê bài theo số; nhãn bài “Career · n”; Vocabulary có chip Career; `EI.nextReading` bỏ qua bài Career để Today giữ lộ trình CEFR; thanh tab điện thoại 6 cột.
+- Nguồn: CV của chủ dự án (tệp tải lên trong phiên) và tin tuyển dụng Samtec Metrology Programmer (bản trên NSBE Career Center; không mở được đoạn chat “C-v” và trang Jobvite gốc). Phần kỹ thuật dựa trên nguồn đã mở (ZEISS, ASME/Wevolver, AS9102, Quality Magazine, Minitab, NIST, TIBCO, Keyence, OGP, Nikon, AHK Vietnam…). Bài dựa trên CV được ghi rõ là bài luyện tập trong `note`; thư mẫu và câu trả lời phỏng vấn mẫu là ví dụ do bài viết đặt ra; không bịa kinh nghiệm (bài phỏng vấn nói thẳng khoảng 3 năm so với yêu cầu 6+ năm).
+- Riêng tư: không đưa ngày sinh, điện thoại, email, họ tên lên web; tên công ty và trường trong CV vẫn xuất hiện (repo và web công khai).
+

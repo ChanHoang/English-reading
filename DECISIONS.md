@@ -663,3 +663,10 @@ Yêu cầu của chủ dự án và cách làm:
 - Nguồn: CV của chủ dự án (tệp tải lên trong phiên) và tin tuyển dụng Samtec Metrology Programmer (bản trên NSBE Career Center; không mở được đoạn chat “C-v” và trang Jobvite gốc). Phần kỹ thuật dựa trên nguồn đã mở (ZEISS, ASME/Wevolver, AS9102, Quality Magazine, Minitab, NIST, TIBCO, Keyence, OGP, Nikon, AHK Vietnam…). Bài dựa trên CV được ghi rõ là bài luyện tập trong `note`; thư mẫu và câu trả lời phỏng vấn mẫu là ví dụ do bài viết đặt ra; không bịa kinh nghiệm (bài phỏng vấn nói thẳng khoảng 3 năm so với yêu cầu 6+ năm).
 - Riêng tư: không đưa ngày sinh, điện thoại, email, họ tên lên web; tên công ty và trường trong CV vẫn xuất hiện (repo và web công khai).
 
+## 46. v0.14: Career, phần 2 (2026-12-03)
+
+- Chủ dự án: “tiếp tục làm các bài liên quan tới chủ đề này, thêm các bài introduce”. Viết thêm 10 bài Career (car-11 … car-20), cùng cấp `CAREER`, mỗi bài 15 từ mới, 900–1.300 từ.
+- Năm bài giới thiệu và giao tiếp, mỗi bài một tình huống: elevator pitch (car-11), ngày đầu với nhóm mới (car-12), họp khởi động qua video với khách hàng (car-13), email giới thiệu (car-14), trình bày kết quả FAI trong cuộc họp (car-15). Lời khuyên lấy từ trang hướng nghiệp đại học, trang việc làm và trang quản lý dự án đã mở; các nhân vật, cuộc gọi, email và con số mẫu là ví dụ được đặt ra và ghi rõ trong bài và `note`; câu giới thiệu mẫu chỉ dùng dữ kiện trong CV. Không đưa họ tên, biệt danh, ngày sinh, điện thoại, email của chủ dự án.
+- Năm bài kỹ thuật bổ sung cho đợt 1: dụng cụ cầm tay (car-16), thử khuôn T0–T2 (car-17, nói rõ các nguồn khác nhau về T0), PPAP (car-18), nhiệt độ tham chiếu 20 °C (car-19, nói rõ ngày 15 hay 17/4/1931 và năm khuyến nghị ISO khác nhau giữa các nguồn), 8D và năm câu hỏi tại sao (car-20, nói rõ nguồn gốc 5 Whys còn tranh luận).
+- Bài học khi viết: dấu nháy thẳng trong chuỗi nháy đơn làm hỏng tệp; tránh dạng rút gọn trong văn bản hoặc khai báo trong `gloss`; định nghĩa không được dùng chính từ đó (ví dụ không viết “(in \"Pareto chart\")”). Không đổi mã ứng dụng; chỉ đổi số phiên bản và bộ nhớ đệm.
+

@@ -20,7 +20,7 @@ checklist|n|/ˈtʃeklɪst/|a list of things that you must check or do|Our FAI {c
 EI.reading({
   id: 'car-05', level: 'CAREER', pass: 1, n: 5,
   title: 'The First Article',
-  image: { q: 'first article inspection ballooned drawing', auto: true },
+  image: { q: 'engineering drawing', auto: true },
   topic: 'work', era: 'today', year: 2026, region: 'Vietnam / USA',
   predict: { q: 'Báo cáo FAI theo chuẩn AS9102 của ngành hàng không gồm mấy biểu mẫu (form)?', o: ['Ba', 'Một', 'Mười'] },
   targets: ['specification', 'cavity', 'tooling', 'dimension', 'deviation', 'shrinkage', 'warpage', 'nonconforming', 'discrepancy', 'conformance', 'ejector', 'verify', 'duplicate', 'resin', 'checklist'],

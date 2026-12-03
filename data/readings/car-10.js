@@ -20,7 +20,7 @@ calibrate|v|/ˈkælɪbreɪt/|to check a measuring tool against a known standard 
 EI.reading({
   id: 'car-10', level: 'CAREER', pass: 1, n: 10,
   title: 'Customers, Operators and Support Tickets',
-  image: { q: 'quality engineer email customer laptop factory', auto: true },
+  image: { q: 'quality control inspection', auto: true },
   topic: 'work', era: 'today', year: 2026, region: 'Vietnam / USA',
   predict: { q: 'Khi khách hàng báo một kích thước ngoài dung sai mà bạn đo lại thấy đạt, việc đầu tiên nên làm là gì?', o: ['So sánh phương pháp đo của hai bên', 'Trả lời ngay là khách hàng sai', 'Không trả lời'] },
   targets: ['stakeholder', 'ticket', 'consumable', 'escalate', 'workaround', 'downtime', 'concession', 'notify', 'courteous', 'responsive', 'inventory', 'onboarding', 'trainee', 'recap', 'calibrate'],

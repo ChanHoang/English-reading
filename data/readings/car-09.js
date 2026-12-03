@@ -20,7 +20,7 @@ adaptable|adj|/əˈdæptəbl/|able to change your ideas or ways of working when 
 EI.reading({
   id: 'car-09', level: 'CAREER', pass: 1, n: 9,
   title: 'The Interview',
-  image: { q: 'job interview handshake office', auto: true },
+  image: { q: 'job interview', auto: true },
   topic: 'work', era: 'today', year: 2026, region: 'USA / Vietnam',
   predict: { q: 'Tin tuyển dụng Metrology Programmer của Samtec ghi mong muốn bao nhiêu năm kinh nghiệm đo lường?', o: ['6 năm trở lên', '1 năm', 'Không yêu cầu'] },
   targets: ['interviewer', 'recruiter', 'troubleshoot', 'urgency', 'motivated', 'curiosity', 'prioritize', 'onsite', 'collaborate', 'mentor', 'relocate', 'multitask', 'proficient', 'versatile', 'adaptable'],

@@ -20,7 +20,7 @@ workpiece|n|/ˈwɜːrkpiːs/|a part that is being measured or made on a machine|
 EI.reading({
   id: 'car-03', level: 'CAREER', pass: 1, n: 3,
   title: 'Building a CMM Program',
-  image: { q: 'Zeiss coordinate measuring machine stylus probe', auto: true },
+  image: { q: 'coordinate measuring machine probe', auto: true },
   topic: 'engineering', era: 'today', year: 2026, region: 'Vietnam / Germany',
   predict: { q: 'Bước nào phải làm trước khi một chương trình CMM đo được bất kỳ kích thước nào?', o: ['Hiệu chuẩn đầu dò và dựng hệ tọa độ chi tiết', 'In báo cáo', 'Gửi kết quả cho khách hàng'] },
   targets: ['coordinate', 'probe', 'stylus', 'sphere', 'alignment', 'axis', 'nominal', 'clearance', 'collision', 'simulation', 'offline', 'granite', 'scanning', 'retract', 'workpiece'],

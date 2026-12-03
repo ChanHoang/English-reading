@@ -20,7 +20,7 @@ tighten|v|/ˈtaɪtn/|to make something tighter, or a rule harder to meet|The cus
 EI.reading({
   id: 'car-07', level: 'CAREER', pass: 1, n: 7,
   title: 'Cp, Cpk and the Control Chart',
-  image: { q: 'control chart statistical process control', auto: true },
+  image: { file: 'ControlChart.svg', cap: 'A control chart: results over time, with a center line and upper and lower control limits.', alt: 'Control chart with center line and control limits' },
   topic: 'science', era: '1924–today', year: 1924, region: 'USA',
   predict: { q: 'Biểu đồ kiểm soát (control chart) đầu tiên xuất hiện ở đâu?', o: ['Trong một bản ghi nhớ nội bộ ở Bell Telephone Laboratories năm 1924', 'Trong một nhà máy ô tô Nhật năm 1980', 'Trong một cuốn sách năm 2000'] },
   targets: ['capability', 'sigma', 'histogram', 'variability', 'statistical', 'drift', 'outlier', 'subgroup', 'symmetric', 'assignable', 'formula', 'centered', 'ratio', 'median', 'tighten'],

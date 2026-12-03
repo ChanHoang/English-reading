@@ -20,7 +20,7 @@ conform|v|/kənˈfɔːrm/|to match a rule or a standard|Every feature must {conf
 EI.reading({
   id: 'car-04', level: 'CAREER', pass: 1, n: 4,
   title: 'Reading the Print: Datums and GD&T',
-  image: { q: 'geometric dimensioning and tolerancing feature control frame', auto: true },
+  image: { q: 'geometric dimensioning and tolerancing', auto: true },
   topic: 'engineering', era: 'today', year: 2018, region: 'USA / International',
   predict: { q: 'Một lỗ có dung sai vị trí Ø0.1 kèm ký hiệu Ⓜ (MMC). Khi lỗ được làm to hơn kích thước nhỏ nhất, dung sai vị trí thay đổi thế nào?', o: ['Tăng thêm (bonus tolerance)', 'Giảm đi', 'Không đổi'] },
   targets: ['datum', 'tolerance', 'flatness', 'perpendicularity', 'parallelism', 'runout', 'modifier', 'annotation', 'intent', 'bonus', 'diameter', 'radius', 'cylindrical', 'geometric', 'conform'],

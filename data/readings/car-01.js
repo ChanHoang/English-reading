@@ -20,7 +20,7 @@ independently|adv|/ˌɪndɪˈpendəntli/|without help from other people|I now wr
 EI.reading({
   id: 'car-01', level: 'CAREER', pass: 1, n: 1,
   title: 'Introducing Myself',
-  image: { q: 'coordinate measuring machine ZEISS', auto: true },
+  image: { q: 'coordinate measuring machine', auto: true },
   topic: 'work', era: '2019–2026', year: 2026, region: 'Vietnam',
   predict: { q: 'Trong buổi phỏng vấn cho vị trí Metrology Programmer, câu “Tell me about yourself” nên tập trung vào điều gì trước?', o: ['Kinh nghiệm đo lường và kỹ năng lập trình máy đo', 'Sở thích cá nhân', 'Quê quán và gia đình'] },
   targets: ['metrology', 'dimensional', 'inspection', 'precision', 'automotive', 'injection', 'mold', 'stamping', 'technician', 'apprenticeship', 'internship', 'competency', 'resume', 'programmer', 'independently'],

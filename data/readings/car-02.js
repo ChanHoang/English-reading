@@ -20,7 +20,7 @@ tuition|n|/tuˈɪʃn/|the money you pay to study at a school or university|Appre
 EI.reading({
   id: 'car-02', level: 'CAREER', pass: 1, n: 2,
   title: 'From Apprentice to Engineer',
-  image: { q: 'Bosch apprentice training workshop', auto: true },
+  image: { q: 'lathe apprentice', auto: true },
   topic: 'work', era: '2019–2026', year: 2026, region: 'Vietnam',
   predict: { q: 'Trong chương trình học nghề kép của Đức tại Bosch Việt Nam, học viên học thực hành ở đâu là chủ yếu?', o: ['Tại trung tâm đào tạo của doanh nghiệp', 'Hoàn toàn ở trường', 'Học trực tuyến ở nhà'] },
   targets: ['vocational', 'dual', 'machining', 'assembly', 'diploma', 'bachelor', 'semester', 'enroll', 'transcript', 'lathe', 'milling', 'theoretical', 'graduation', 'chamber', 'tuition'],

@@ -20,7 +20,7 @@ repeatable|adj|/rɪˈpiːtəbl/|giving the same result when done again in the sa
 EI.reading({
   id: 'car-06', level: 'CAREER', pass: 1, n: 6,
   title: 'Can We Trust the Gauge? Gage R&R',
-  image: { q: 'measurement systems analysis gauge calibration micrometer', auto: true },
+  image: { q: 'micrometer', auto: true },
   topic: 'science', era: 'today', year: 2026, region: 'USA / International',
   predict: { q: 'Theo tiêu chí AIAG thường dùng, %GRR bao nhiêu thì hệ thống đo được coi là chấp nhận được?', o: ['Dưới 10%', 'Dưới 50%', 'Trên 30%'] },
   targets: ['gauge', 'repeatability', 'reproducibility', 'appraiser', 'variance', 'linearity', 'calibration', 'traceability', 'randomize', 'validate', 'decimal', 'increment', 'spreadsheet', 'percent', 'repeatable'],

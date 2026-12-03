@@ -20,7 +20,7 @@ coaxial|adj|/koʊˈæksiəl/|(of light) shining along the same line as the camer
 EI.reading({
   id: 'car-08', level: 'CAREER', pass: 1, n: 8,
   title: 'Measuring with Light',
-  image: { q: 'video measuring machine vision inspection', auto: true },
+  image: { q: 'optical comparator', auto: true },
   topic: 'engineering', era: 'today', year: 2026, region: 'USA / Japan / Vietnam',
   predict: { q: 'Với một chi tiết nhựa mỏng, phẳng, loại đèn nào thường cho đường biên rõ nhất khi đo trên máy đo hình ảnh?', o: ['Đèn nền chiếu từ dưới lên (backlight)', 'Đèn phòng thông thường', 'Không cần đèn'] },
   targets: ['optical', 'magnification', 'illumination', 'pixel', 'contour', 'backlight', 'silhouette', 'zoom', 'reflective', 'transparent', 'telecentric', 'glare', 'camera', 'comparator', 'coaxial'],

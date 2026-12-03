@@ -20,7 +20,7 @@ punctual|adj|/ˈpʌŋktʃuəl/|arriving or doing something at the right time; no
 EI.reading({
   id: 'car-12', level: 'CAREER', pass: 1, n: 12,
   title: 'Day One: Meeting a New Team',
-  image: { q: 'office meeting', auto: true },
+  image: { q: 'open plan office', auto: true },
   topic: 'work', era: 'today', year: 2026, region: 'any workplace',
   predict: { q: 'Theo các hướng dẫn nghề nghiệp, ngày đầu đi làm nên đến sớm khoảng bao lâu?', o: ['15–30 phút', 'Đúng giờ, không sớm hơn', '2 tiếng'] },
   targets: ['newcomer', 'icebreaker', 'nickname', 'hometown', 'workstation', 'orientation', 'cafeteria', 'coworker', 'acquaintance', 'handshake', 'supervisor', 'roster', 'locker', 'rapport', 'punctual'],

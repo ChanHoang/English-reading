@@ -20,7 +20,7 @@ rehearsal|n|/rɪˈhɜːrsl/|a practice of a talk or a show before the real one|O
 EI.reading({
   id: 'car-15', level: 'CAREER', pass: 1, n: 15,
   title: 'Presenting FAI Results',
-  image: { q: 'presentation', auto: true },
+  image: { q: 'Pareto chart', auto: true },
   topic: 'work', era: 'today', year: 2026, region: 'Vietnam',
   predict: { q: 'Theo nhiều hướng dẫn trình bày, khi báo cáo kết quả cho cấp quản lý, nên nói điều gì trước?', o: ['Kết luận chính', 'Toàn bộ dữ liệu theo thứ tự đo', 'Lịch sử dự án'] },
   targets: ['verdict', 'findings', 'presenter', 'appendix', 'rework', 'pareto', 'breakdown', 'readout', 'narrate', 'spotlight', 'scrap', 'yield', 'disposition', 'dashboard', 'rehearsal'],

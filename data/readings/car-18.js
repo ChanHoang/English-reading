@@ -20,7 +20,7 @@ manual|n|/ˈmænjuəl/|a book that tells you how to do something or how to use s
 EI.reading({
   id: 'car-18', level: 'CAREER', pass: 1, n: 18,
   title: 'PPAP: Proving the Process',
-  image: { q: 'quality inspection', auto: true },
+  image: { q: 'process flowchart', auto: true },
   topic: 'work', era: '1993–today', year: 1993, region: 'USA / worldwide',
   predict: { q: 'Bộ hồ sơ PPAP đầy đủ theo AIAG có tối đa bao nhiêu thành phần (element)?', o: ['18', '5', '100'] },
   targets: ['submission', 'warrant', 'retention', 'flowchart', 'layout', 'certify', 'declaration', 'rejection', 'resubmit', 'compile', 'packaging', 'prototype', 'binder', 'cosmetic', 'manual'],

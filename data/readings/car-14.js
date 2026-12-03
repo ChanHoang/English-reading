@@ -20,7 +20,7 @@ jargon|n|/ˈdʒɑːrɡən/|special words used by a group of people that others f
 EI.reading({
   id: 'car-14', level: 'CAREER', pass: 1, n: 14,
   title: 'Introducing Yourself by Email',
-  image: { q: 'email', auto: true },
+  image: { q: 'email client screenshot', auto: true },
   topic: 'work', era: 'today', year: 2026, region: 'Vietnam / USA',
   predict: { q: 'Theo các hướng dẫn viết email, phần nào của email giới thiệu là thứ đầu tiên người nhận nhìn thấy?', o: ['Dòng tiêu đề (subject line)', 'Chữ ký cuối thư', 'Tệp đính kèm'] },
   targets: ['introductory', 'recipient', 'salutation', 'regards', 'sincerely', 'inbox', 'proofread', 'cc', 'bcc', 'typo', 'etiquette', 'template', 'placeholder', 'referral', 'jargon'],

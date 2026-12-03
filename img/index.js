@@ -3102,5 +3102,53 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_with_its_reflection_(cropped).jpg"
+},
+"car-01": {
+"q": "coordinate measuring machine ZEISS",
+"f": ""
+},
+"car-02": {
+"q": "Bosch apprentice training workshop",
+"f": ""
+},
+"car-03": {
+"q": "Zeiss coordinate measuring machine stylus probe",
+"f": ""
+},
+"car-04": {
+"q": "geometric dimensioning and tolerancing feature control frame",
+"f": ""
+},
+"car-05": {
+"q": "first article inspection ballooned drawing",
+"f": ""
+},
+"car-06": {
+"q": "measurement systems analysis gauge calibration micrometer",
+"f": ""
+},
+"car-07": {
+"f": "car-07.webp",
+"v": "9e0842a0",
+"w": 960,
+"h": 450,
+"t": "Control Chart (tr).png",
+"by": "ControlChart.svg : The original uploader was DanielPenfield at English Wikipedia . derivative work : DeeMusil ( talk ) - ControlChart cz.svg derivative work: An",
+"lic": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Control_Chart_(tr).png",
+"q": "control chart statistical process control"
+},
+"car-08": {
+"q": "video measuring machine vision inspection",
+"f": ""
+},
+"car-09": {
+"q": "job interview handshake office",
+"f": ""
+},
+"car-10": {
+"q": "quality engineer email customer laptop factory",
+"f": ""
 }
 };

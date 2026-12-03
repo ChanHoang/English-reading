@@ -3104,51 +3104,122 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_with_its_reflection_(cropped).jpg"
 },
 "car-01": {
-"q": "coordinate measuring machine ZEISS",
-"f": ""
+"f": "car-01.webp",
+"v": "7a644d94",
+"w": 960,
+"h": 720,
+"t": "5 Axis Scanning Coordinate Measurement Machine (CMM).png",
+"by": "AB Technology (Newark) Ltd .",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:5_Axis_Scanning_Coordinate_Measurement_Machine_(CMM).png",
+"q": "coordinate measuring machine"
 },
 "car-02": {
-"q": "Bosch apprentice training workshop",
-"f": ""
+"f": "car-02.webp",
+"v": "029c7bf3",
+"w": 640,
+"h": 426,
+"t": "The apprentice workshop - geograph.org.uk - 1341846.jpg",
+"by": "Bill Nicholls",
+"lic": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:The_apprentice_workshop_-_geograph.org.uk_-_1341846.jpg",
+"q": "lathe apprentice"
 },
 "car-03": {
-"q": "Zeiss coordinate measuring machine stylus probe",
-"f": ""
+"f": "car-03.webp",
+"v": "f61180fa",
+"w": 960,
+"h": 1286,
+"t": "Example of a Cylindrical Coordinate Measuring Machine.jpg",
+"by": "Turbonut",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Example_of_a_Cylindrical_Coordinate_Measuring_Machine.jpg",
+"q": "coordinate measuring machine probe"
 },
 "car-04": {
-"q": "geometric dimensioning and tolerancing feature control frame",
-"f": ""
+"f": "car-04.webp",
+"v": "929a8ac2",
+"w": 659,
+"h": 403,
+"t": "GD&T.PNG",
+"by": "Eggz^2",
+"lic": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"src": "https://commons.wikimedia.org/wiki/File:GD%26T.PNG",
+"q": "geometric dimensioning and tolerancing"
 },
 "car-05": {
-"q": "first article inspection ballooned drawing",
-"f": ""
+"f": "car-05.webp",
+"v": "f25a33a6",
+"w": 960,
+"h": 1081,
+"t": "HC Mais drawings 1883 -- Wire cable tramways, mechanisms 002.png",
+"by": "Henry Coathupe Mais",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:HC_Mais_drawings_1883_--_Wire_cable_tramways,_mechanisms_002.png",
+"q": "engineering drawing"
 },
 "car-06": {
-"q": "measurement systems analysis gauge calibration micrometer",
-"f": ""
+"f": "car-06.webp",
+"v": "c357ce3e",
+"w": 960,
+"h": 540,
+"t": "Micrometer (screw gauge).jpg",
+"by": "Al Riaz Uddin",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Micrometer_(screw_gauge).jpg",
+"q": "micrometer"
 },
 "car-07": {
 "f": "car-07.webp",
-"v": "9e0842a0",
+"v": "53b62bc3",
 "w": 960,
-"h": 450,
-"t": "Control Chart (tr).png",
-"by": "ControlChart.svg : The original uploader was DanielPenfield at English Wikipedia . derivative work : DeeMusil ( talk ) - ControlChart cz.svg derivative work: An",
-"lic": "CC BY-SA 3.0",
-"lu": "https://creativecommons.org/licenses/by-sa/3.0",
-"src": "https://commons.wikimedia.org/wiki/File:Control_Chart_(tr).png",
-"q": "control chart statistical process control"
+"h": 451,
+"t": "ControlChart.svg",
+"by": "Original uploader was DanielPenfield at en.wikipedia",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:ControlChart.svg"
 },
 "car-08": {
-"q": "video measuring machine vision inspection",
-"f": ""
+"f": "car-08.webp",
+"v": "51543a01",
+"w": 960,
+"h": 1280,
+"t": "Optical comparator J and L 001 with DRO.jpg",
+"by": "Three-quarter-ten",
+"lic": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Optical_comparator_J_and_L_001_with_DRO.jpg",
+"q": "optical comparator"
 },
 "car-09": {
-"q": "job interview handshake office",
-"f": ""
+"f": "car-09.webp",
+"v": "135546c3",
+"w": 960,
+"h": 992,
+"t": "Interviewees queueing for social worker interview at Xibeiwang Town (20220914080525).jpg",
+"by": "N509FZ",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Interviewees_queueing_for_social_worker_interview_at_Xibeiwang_Town_(20220914080525).jpg",
+"q": "job interview"
 },
 "car-10": {
-"q": "quality engineer email customer laptop factory",
-"f": ""
+"f": "car-10.webp",
+"v": "b7c6706f",
+"w": 960,
+"h": 720,
+"t": "Quality Control of Ceramic Mugs.jpg",
+"by": "Encik Tekateki",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Quality_Control_of_Ceramic_Mugs.jpg",
+"q": "quality control inspection"
 }
 };

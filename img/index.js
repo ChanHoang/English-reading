@@ -3139,6 +3139,22 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Mendeleev%27s_periodic_table_(1869_year).jpg",
 "q": "Mendeleev periodic table 1869"
 },
+"b2-p2-04": {
+"f": "b2-p2-04.webp",
+"v": "c8c6e3ef",
+"w": 640,
+"h": 864,
+"t": "Tycho-Brahe-Mural-Quadrant.jpg",
+"by": "Unknown author",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Tycho-Brahe-Mural-Quadrant.jpg",
+"q": "Tycho Brahe mural quadrant"
+},
+"b2-p2-05": {
+"q": "Genichi Taguchi loss function graph",
+"f": ""
+},
 "b2-p3-01": {
 "f": "b2-p3-01.webp",
 "v": "e3e35eec",

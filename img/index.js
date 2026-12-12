@@ -3103,6 +3103,66 @@ EI.imgIndex = {
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_with_its_reflection_(cropped).jpg"
 },
+"b2-p3-01": {
+"f": "b2-p3-01.webp",
+"v": "e3e35eec",
+"w": 708,
+"h": 808,
+"t": "Standard kilogram, 2.jpg",
+"by": "Unknown author",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Standard_kilogram,_2.jpg",
+"q": "International Prototype of the Kilogram"
+},
+"b2-p3-02": {
+"f": "b2-p3-02.webp",
+"v": "f34162a3",
+"w": 587,
+"h": 853,
+"t": "Hyatt Regency Crown Center Kansas City MO.jpg",
+"by": "user:Charvex",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Hyatt_Regency_Crown_Center_Kansas_City_MO.jpg",
+"q": "Hyatt Regency Kansas City"
+},
+"b2-p3-03": {
+"f": "b2-p3-03.webp",
+"v": "ee9b738b",
+"w": 960,
+"h": 697,
+"t": "Elementary school female students exam, Vazvan - 1966.jpg",
+"by": "Unknown author",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Elementary_school_female_students_exam,_Vazvan_-_1966.jpg",
+"q": "students exam"
+},
+"b2-p3-04": {
+"f": "b2-p3-04.webp",
+"v": "47b09532",
+"w": 824,
+"h": 523,
+"t": "Hawthorne Works--The New 110 Acre Plant of the Western Electric Company.At Hawthorne, Ill (NBY 429093).jpg",
+"by": "Unknown author",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Hawthorne_Works--The_New_110_Acre_Plant_of_the_Western_Electric_Company.At_Hawthorne,_Ill_(NBY_429093).jpg",
+"q": "Hawthorne Works Western Electric"
+},
+"b2-p3-05": {
+"f": "b2-p3-05.webp",
+"v": "89ca25cb",
+"w": 960,
+"h": 960,
+"t": "Qr Code Free.png",
+"by": "Superplural",
+"lic": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Qr_Code_Free.png",
+"q": "QR code"
+},
 "car-01": {
 "f": "car-01.webp",
 "v": "7a644d94",

@@ -3159,6 +3159,18 @@ EI.imgIndex = {
 "q": "kanban card Toyota",
 "f": ""
 },
+"b2-p2-07": {
+"f": "b2-p2-07.webp",
+"v": "9d87d088",
+"w": 960,
+"h": 1515,
+"t": "Genealogical and personal history of western Pennsylvania; (1915) (14594595117).jpg",
+"by": "Jordan, John W. (John Woolf), 1840-1921, ed",
+"lic": "No restrictions",
+"lu": "https://www.flickr.com/commons/usage/",
+"src": "https://commons.wikimedia.org/wiki/File:Genealogical_and_personal_history_of_western_Pennsylvania;_(1915)_(14594595117).jpg",
+"q": "Heinz horseradish bottle 1869"
+},
 "b2-p3-01": {
 "f": "b2-p3-01.webp",
 "v": "e3e35eec",

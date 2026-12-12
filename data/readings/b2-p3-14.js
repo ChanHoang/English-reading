@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b2-p3-14', level: 'B2', pass: 3, n: 14,
   title: 'The Wheel That Was Going to Stop at 10',
-  image: { q: 'wheel of fortune numbers', auto: true },
+  image: { q: 'roulette wheel', auto: true },
   topic: 'science', era: '1974–2006', year: 1974, region: 'USA / Germany',
   predict: { q: 'Người tham gia quay một vòng quay số ngẫu nhiên rồi đoán tỷ lệ nước châu Phi trong Liên Hợp Quốc. Con số trên vòng quay có ảnh hưởng đến câu trả lời không?', o: ['Có — người thấy số 65 đoán cao hơn hẳn người thấy số 10', 'Không — ai cũng biết con số đó là ngẫu nhiên', 'Chỉ ảnh hưởng đến trẻ em'] },
   targets: ['assign', 'reckon', 'requirement', 'indication', 'reduction', 'unknown', 'interaction', 'genuine', 'era', 'executive', 'myth', 'economics', 'rate~v', 'equivalent', 'delay', 'incentive', 'means', 'pose', 'coincidence', 'sum', 'terribly', 'promising', 'efficiently', 'commitment', 'dull'],

@@ -3103,6 +3103,42 @@ EI.imgIndex = {
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_with_its_reflection_(cropped).jpg"
 },
+"b2-p2-01": {
+"f": "b2-p2-01.webp",
+"v": "a9df42be",
+"w": 523,
+"h": 749,
+"t": "Maudslay screw-cutting lathes of circa 1797 and 1800.png",
+"by": "Unknown photographer",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Maudslay_screw-cutting_lathes_of_circa_1797_and_1800.png",
+"q": "Maudslay screw-cutting lathe"
+},
+"b2-p2-02": {
+"f": "b2-p2-02.webp",
+"v": "5741528e",
+"w": 960,
+"h": 640,
+"t": "Clock that changed the world (H4, 1759) - Flickr - Tatters ❀.jpg",
+"by": "Tatters ❀ from Brisbane, Australia",
+"lic": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Clock_that_changed_the_world_(H4,_1759)_-_Flickr_-_Tatters_%E2%9D%80.jpg",
+"q": "Harrison H4 marine timekeeper"
+},
+"b2-p2-03": {
+"f": "b2-p2-03.webp",
+"v": "9887fbf6",
+"w": 619,
+"h": 784,
+"t": "Mendeleev's periodic table (1869 year).jpg",
+"by": "Dmitri Mendeleev",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Mendeleev%27s_periodic_table_(1869_year).jpg",
+"q": "Mendeleev periodic table 1869"
+},
 "b2-p3-01": {
 "f": "b2-p3-01.webp",
 "v": "e3e35eec",

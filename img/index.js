@@ -3273,15 +3273,15 @@ EI.imgIndex = {
 },
 "b2-p3-12": {
 "f": "b2-p3-12.webp",
-"v": "2e0f7199",
+"v": "5f154997",
 "w": 960,
-"h": 1280,
-"t": "Main Parachutes Open, Airbags Inflate 4-3-12 (7091257511).jpg",
-"by": "BLM Nevada",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:Main_Parachutes_Open,_Airbags_Inflate_4-3-12_(7091257511).jpg",
-"q": "airbag inflator"
+"h": 640,
+"t": "Abandoned car interior showing a deployed airbag and a worn steering wheel in a forgotten location.jpg",
+"by": "Shixart1985",
+"lic": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Abandoned_car_interior_showing_a_deployed_airbag_and_a_worn_steering_wheel_in_a_forgotten_location.jpg",
+"q": "car airbag deployed"
 },
 "b2-p3-13": {
 "f": "b2-p3-13.webp",
@@ -3297,15 +3297,15 @@ EI.imgIndex = {
 },
 "b2-p3-14": {
 "f": "b2-p3-14.webp",
-"v": "7744b138",
+"v": "a8cfb5a5",
 "w": 960,
-"h": 1126,
-"t": "British Library digitised image from page 65 of \"Cousin Cecil, or, The Wheel of fortune. A domestic romance\" (11039598016).jpg",
-"by": "British Library",
-"lic": "No restrictions",
-"lu": "https://www.flickr.com/commons/usage/",
-"src": "https://commons.wikimedia.org/wiki/File:British_Library_digitised_image_from_page_65_of_%22Cousin_Cecil,_or,_The_Wheel_of_fortune._A_domestic_romance%22_(11039598016).jpg",
-"q": "wheel of fortune numbers"
+"h": 638,
+"t": "13-02-27-spielbank-wiesbaden-by-RalfR-093.jpg",
+"by": "Ralf Roletschek",
+"lic": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:13-02-27-spielbank-wiesbaden-by-RalfR-093.jpg",
+"q": "roulette wheel"
 },
 "b2-p3-15": {
 "f": "b2-p3-15.webp",

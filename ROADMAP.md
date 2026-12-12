@@ -71,3 +71,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.15.1** (2026-12-13): B2 · Pass 2, đợt 1: 3 bài (b2-p2-01 Maudslay, Whitworth và chuẩn ren vít; b2-p2-02 John Harrison và bài toán kinh độ; b2-p2-03 Mendeleev, chỗ trống trong bảng tuần hoàn và gallium), 1.053–1.276 từ mỗi bài, ôn 60 từ B2 mới gặp một lần, không thêm từ. Kế hoạch ở `tasks/v0.16.md`.
 - **v0.15.2** (2026-12-13): B2 · Pass 2, đợt 2: 2 bài (b2-p2-04 Tycho Brahe, Kepler và tám phút cung; b2-p2-05 hàm tổn thất Taguchi và câu chuyện tivi Sony), ôn 40 từ B2 mới gặp một lần, không thêm từ.
 - **v0.15.3** (2026-12-13): B2 · Pass 2: b2-p2-06 kanban và “siêu thị” trong xưởng cơ khí của Toyota (truyền thuyết và ghi chép), ôn 20 từ B2 mới gặp một lần, không thêm từ.
+- **v0.15.4** (2026-12-13): B2 · Pass 2: b2-p2-07 Henry Heinz, chai thủy tinh trong suốt và Đạo luật Thực phẩm 1906, ôn 20 từ B2 mới gặp một lần, không thêm từ.

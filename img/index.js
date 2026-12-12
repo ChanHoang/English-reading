@@ -3155,6 +3155,10 @@ EI.imgIndex = {
 "q": "Genichi Taguchi loss function graph",
 "f": ""
 },
+"b2-p2-06": {
+"q": "kanban card Toyota",
+"f": ""
+},
 "b2-p3-01": {
 "f": "b2-p3-01.webp",
 "v": "e3e35eec",

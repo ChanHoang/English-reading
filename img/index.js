@@ -3163,6 +3163,58 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Qr_Code_Free.png",
 "q": "QR code"
 },
+"b2-p3-06": {
+"f": "b2-p3-06.webp",
+"v": "652a25d1",
+"w": 960,
+"h": 1570,
+"t": "Statue of Liberty -- Liberty Island New York Harbor (NY) April 2016 (26714239775).jpg",
+"by": "Ron Cogswell from Arlington, Virginia, USA",
+"lic": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty_--_Liberty_Island_New_York_Harbor_(NY)_April_2016_(26714239775).jpg",
+"q": "Statue of Liberty restoration 1984"
+},
+"b2-p3-07": {
+"q": "placebo pills bottle",
+"f": ""
+},
+"b2-p3-08": {
+"f": "b2-p3-08.webp",
+"v": "e1f873cd",
+"w": 598,
+"h": 218,
+"t": "6 Sigma Normal distribution.jpg",
+"by": "Jayen466, Fleshgrinder",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:6_Sigma_Normal_distribution.jpg",
+"q": "normal distribution standard deviation sigma"
+},
+"b2-p3-09": {
+"f": "b2-p3-09.webp",
+"v": "a12a43f8",
+"w": 960,
+"h": 320,
+"t": "Lithium Ion Battery Cell - Cylindrical Cell, Prismatic Cell, Pouch Cell.png",
+"by": "CRBAman",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Lithium_Ion_Battery_Cell_-_Cylindrical_Cell,_Prismatic_Cell,_Pouch_Cell.png",
+"q": "lithium-ion pouch battery cell"
+},
+"b2-p3-10": {
+"f": "b2-p3-10.webp",
+"v": "2362a80a",
+"w": 960,
+"h": 732,
+"t": "COR-2-STND-CHEST-LUNGS.jpg",
+"by": "Ptrump16",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:COR-2-STND-CHEST-LUNGS.jpg",
+"q": "chest CT scan lung"
+},
 "car-01": {
 "f": "car-01.webp",
 "v": "7a644d94",

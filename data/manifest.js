@@ -465,5 +465,10 @@ EI.files = [
   'data/readings/b2-p3-08.js',
   'data/readings/b2-p3-09.js',
   'data/readings/b2-p3-10.js',
+  'data/readings/b2-p3-11.js',
+  'data/readings/b2-p3-12.js',
+  'data/readings/b2-p3-13.js',
+  'data/readings/b2-p3-14.js',
+  'data/readings/b2-p3-15.js',
   'audio/index.js'
 ];

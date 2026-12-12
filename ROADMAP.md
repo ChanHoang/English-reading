@@ -24,11 +24,12 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 | v0.12 | B1 · Pass 3 | 20 bài đọc dài (1.300–1.600 từ), không thêm từ mới; 500 từ B1 ôn lại, lấy ngẫu nhiên (`tasks/v0.11.md`) | Xong (2026-11-30) |
 | v0.13 | Career | Mục mới ngang hàng Vocabulary và Reading: 10 bài đọc nghề đo lường (900–1.300 từ) dựa trên CV của chủ dự án và tin tuyển dụng Metrology Programmer của Samtec; 150 từ CAREER mới | Xong (2026-12-03) |
 | v0.14 | Career, phần 2 | 10 bài Career nữa (car-11 … 20): 5 bài giới thiệu và giao tiếp (elevator pitch, ngày đầu với nhóm mới, họp khởi động, email giới thiệu, trình bày kết quả FAI) và 5 bài kỹ thuật (dụng cụ cầm tay, thử khuôn, PPAP, nhiệt độ 20 °C, 8D); 150 từ CAREER mới | Xong (2026-12-03) |
-| v0.15 | B2 · Pass 3 | Khoảng 15 bài đọc dài (1.600–2.000 từ), không thêm từ mới, từ ôn ngẫu nhiên trong toàn bộ từ B2 | Kế hoạch |
+| v0.15 | B2 · Pass 3 | 15 bài đọc dài (1.600–2.000 từ), không thêm từ mới; 375 từ B2 ôn lại, lấy ngẫu nhiên trong toàn bộ từ B2 (`tasks/v0.11.md`) | Xong (2026-12-13) |
+| v0.16 | B2 · Pass 2 | Khoảng 15 chuyện mới (1.000–1.300 từ), không thêm từ mới; ôn các từ B2 chỉ gặp ở một bài Pass 1, giống A2 · Pass 2 và B1 · Pass 2 (`tasks/v0.16.md`) | Đang làm |
 
 **Pass 3** (chủ dự án, 2026-11-29): giữ nguyên số từ của mỗi bài Pass 1; thay vì giảm từ, thêm một lượt chuyện mới chỉ dùng từ đã học, chọn chuyện lạ và có ích để đọc thấy hứng thú. Quy định ở `tasks/v0.11.md`.
 
-**C1 đã bỏ khỏi kế hoạch hiện tại** (chủ dự án, 2026-11-29). Kế hoạch C1 cũ (v0.11, v0.12, v1.0: khoảng 54 bài, khoảng 1.310 từ C1) chỉ còn để tham khảo nếu sau này làm lại. Có thể làm sau: Pass 2 cho B2.
+**C1 đã bỏ khỏi kế hoạch hiện tại** (chủ dự án, 2026-11-29). Kế hoạch C1 cũ (v0.11, v0.12, v1.0: khoảng 54 bài, khoảng 1.310 từ C1) chỉ còn để tham khảo nếu sau này làm lại. Pass 2 cho B2 là v0.16.
 
 ## Nhật ký phiên bản
 
@@ -66,3 +67,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.14** (2026-12-03): Career, phần 2: 10 bài car-11 … 20, mỗi bài 15 từ CAREER mới (tổng 300 từ CAREER sau hai đợt). Năm bài giới thiệu và giao tiếp: elevator pitch 30 giây, giới thiệu với nhóm mới ngày đầu, giới thiệu trong buổi họp khởi động qua video, email giới thiệu với khách hàng, trình bày kết quả FAI. Năm bài kỹ thuật: thước cặp – panme – chốt đo, thử khuôn T0–T2 và khuyết tật ép nhựa, PPAP, nhiệt độ tham chiếu 20 °C (Doiron, NIST), 8D và năm câu hỏi tại sao. Không đổi mã ứng dụng (chỉ số phiên bản và bộ nhớ đệm). B2 · Pass 3 dời sang v0.15. Xem `DECISIONS.md` §46.
 - **v0.14.1** (2026-12-13): B2 · Pass 3, đợt 1: 5 bài đọc dài không có từ mới (b2-p3-01 kilôgam Le Grand K và định nghĩa lại năm 2019, b2-p3-02 vụ sập lối đi Hyatt Regency 1981, b2-p3-03 hiệu ứng kiểm tra của Roediger và Karpicke, b2-p3-04 dữ liệu gốc của thí nghiệm ánh sáng Hawthorne, b2-p3-05 mã QR ra đời ở nhà máy Denso), 1.619–1.693 từ mỗi bài, 25 từ B2 ôn mỗi bài (125 từ, lấy ngẫu nhiên trong cả cấp). Không đổi mã ứng dụng.
 - **v0.14.2** (2026-12-13): B2 · Pass 3, đợt 2: 5 bài (b2-p3-06 tượng Nữ thần Tự do và ăn mòn điện hóa, b2-p3-07 giả dược không giấu của Kaptchuk, b2-p3-08 con số 3,4 của Six Sigma và độ dịch 1,5 sigma, b2-p3-09 hai lỗi pin khác nhau của Galaxy Note 7, b2-p3-10 con khỉ đột trong ảnh CT phổi và kiểm tra ngoại quan), 1.680–1.814 từ mỗi bài, 25 từ B2 ôn mỗi bài (tổng 250 từ sau hai đợt). Không đổi mã ứng dụng.
+- **v0.15** (2026-12-13): B2 · Pass 3 đủ 15 bài (b2-p3-11 thiên kiến người sống sót và huyền thoại Abraham Wald, b2-p3-12 túi khí Takata và dữ liệu thử nghiệm bị làm giả, b2-p3-13 quy tắc 72 của Pacioli, b2-p3-14 hiệu ứng neo của Tversky và Kahneman, b2-p3-15 thân nhiệt 37 °C còn là bình thường không). 1.619–1.814 từ mỗi bài, không có từ mới, 25 từ B2 ôn mỗi bài, tổng 375 từ không trùng. Không đổi mã ứng dụng. Xem `DECISIONS.md` §47.

@@ -3215,6 +3215,66 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:COR-2-STND-CHEST-LUNGS.jpg",
 "q": "chest CT scan lung"
 },
+"b2-p3-11": {
+"f": "b2-p3-11.webp",
+"v": "6738332a",
+"w": 960,
+"h": 773,
+"t": "\"Photograph made from B-17 Flying Fortress of the 8th AAF Bomber Command on 31 Dec. when they attacked the vital CAM bal - NARA - 535712.jpg",
+"by": "Unknown author Unknown author or not provided",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:%22Photograph_made_from_B-17_Flying_Fortress_of_the_8th_AAF_Bomber_Command_on_31_Dec._when_they_attacked_the_vital_CAM_bal_-_NARA_-_535712.jpg",
+"q": "B-17 Flying Fortress World War II"
+},
+"b2-p3-12": {
+"f": "b2-p3-12.webp",
+"v": "2e0f7199",
+"w": 960,
+"h": 1280,
+"t": "Main Parachutes Open, Airbags Inflate 4-3-12 (7091257511).jpg",
+"by": "BLM Nevada",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Main_Parachutes_Open,_Airbags_Inflate_4-3-12_(7091257511).jpg",
+"q": "airbag inflator"
+},
+"b2-p3-13": {
+"f": "b2-p3-13.webp",
+"v": "272570a5",
+"w": 800,
+"h": 1143,
+"t": "Titelbladet till \"Summa de arithmetica ...\".jpg",
+"by": "Stockholms Universitetsbibliotek from Stockholm, Sweden",
+"lic": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Titelbladet_till_%22Summa_de_arithmetica_...%22.jpg",
+"q": "Luca Pacioli Summa de arithmetica 1494"
+},
+"b2-p3-14": {
+"f": "b2-p3-14.webp",
+"v": "7744b138",
+"w": 960,
+"h": 1126,
+"t": "British Library digitised image from page 65 of \"Cousin Cecil, or, The Wheel of fortune. A domestic romance\" (11039598016).jpg",
+"by": "British Library",
+"lic": "No restrictions",
+"lu": "https://www.flickr.com/commons/usage/",
+"src": "https://commons.wikimedia.org/wiki/File:British_Library_digitised_image_from_page_65_of_%22Cousin_Cecil,_or,_The_Wheel_of_fortune._A_domestic_romance%22_(11039598016).jpg",
+"q": "wheel of fortune numbers"
+},
+"b2-p3-15": {
+"f": "b2-p3-15.webp",
+"v": "03aea108",
+"w": 960,
+"h": 546,
+"t": "2023 Elektroniczny termometr lekarski.jpg",
+"by": "Jacek Halicki",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:2023_Elektroniczny_termometr_lekarski.jpg",
+"q": "clinical thermometer"
+},
 "car-01": {
 "f": "car-01.webp",
 "v": "7a644d94",

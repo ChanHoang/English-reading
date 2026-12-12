@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b2-p3-07', level: 'B2', pass: 3, n: 7,
   title: 'The Pill That Said “Placebo” on the Bottle',
-  image: { q: 'placebo pills bottle', auto: true },
+  image: { q: 'pills capsules', auto: true },
   topic: 'body', era: '2009–2021', year: 2010, region: 'USA',
   predict: { q: 'Năm 2010, các nhà nghiên cứu Harvard đưa cho bệnh nhân một lọ thuốc ghi rõ chữ “placebo” (thuốc giả). Bạn đoán kết quả thế nào?', o: ['Nhiều bệnh nhân vẫn thấy đỡ hơn nhóm không uống gì', 'Không ai thấy đỡ vì họ biết là thuốc giả', 'Bệnh nhân từ chối uống'] },
   targets: ['satisfaction', 'fully', 'exceed', 'gradually', 'emphasize', 'perception', 'notion', 'consult', 'outcome', 'incorrect', 'urge', 'critic', 'alongside', 'comfort', 'honesty', 'devote', 'recruit', 'reinforce', 'inevitable', 'perspective', 'swallow', 'comprehensive', 'establish', 'optimistic', 'remark'],

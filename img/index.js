@@ -3176,8 +3176,16 @@ EI.imgIndex = {
 "q": "Statue of Liberty restoration 1984"
 },
 "b2-p3-07": {
-"q": "placebo pills bottle",
-"f": ""
+"f": "b2-p3-07.webp",
+"v": "cd13f816",
+"w": 960,
+"h": 1280,
+"t": "Pills and medicines 01.jpg",
+"by": "BuhaM",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Pills_and_medicines_01.jpg",
+"q": "pills capsules"
 },
 "b2-p3-08": {
 "f": "b2-p3-08.webp",

@@ -2533,15 +2533,15 @@ EI.imgIndex = {
 },
 "b2-p1-22": {
 "f": "b2-p1-22.webp",
-"v": "38be4224",
+"v": "d477026f",
 "w": 960,
-"h": 1380,
-"t": "First medical X-ray by Wilhelm Röntgen of his wife Anna Bertha Ludwig's hand - 18951222.jpg",
-"by": "Wilhelm Röntgen",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg",
-"q": "Röntgen X-ray hand Bertha"
+"h": 720,
+"t": "Adrian Fluoroscope operating controls.jg.jpg",
+"by": "Maury Markowitz",
+"lic": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Adrian_Fluoroscope_operating_controls.jg.jpg",
+"q": "shoe-fitting fluoroscope"
 },
 "b2-p1-23": {
 "f": "b2-p1-23.webp",
@@ -2593,15 +2593,15 @@ EI.imgIndex = {
 },
 "b2-p1-27": {
 "f": "b2-p1-27.webp",
-"v": "36ecdcee",
+"v": "ecc32f14",
 "w": 960,
-"h": 1419,
-"t": "Juggling on the Berlin Wall 1a.jpg",
-"by": "Juggling_on_the_Berlin_Wall_1.jpg : Yann Forget derivative work: Durova ( talk )",
+"h": 720,
+"t": "Picnic harang.JPG",
+"by": "Kaboldy",
 "lic": "CC BY-SA 3.0",
-"lu": "http://creativecommons.org/licenses/by-sa/3.0/",
-"src": "https://commons.wikimedia.org/wiki/File:Juggling_on_the_Berlin_Wall_1a.jpg",
-"q": "Berlin Wall November 1989"
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Picnic_harang.JPG",
+"q": "Pan-European Picnic memorial Sopron"
 },
 "b2-p1-28": {
 "f": "b2-p1-28.webp",

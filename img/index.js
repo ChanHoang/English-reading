@@ -121,15 +121,15 @@ EI.imgIndex = {
 },
 "a2-p1-11": {
 "f": "a2-p1-11.webp",
-"v": "bc487ba6",
+"v": "14b03778",
 "w": 960,
-"h": 636,
-"t": "51714-Terracota-Army.jpg",
-"by": "xiquinhosilva",
-"lic": "CC BY 2.0",
-"lu": "https://creativecommons.org/licenses/by/2.0",
-"src": "https://commons.wikimedia.org/wiki/File:51714-Terracota-Army.jpg",
-"q": "Terracotta Army Xi'an"
+"h": 1217,
+"t": "At the British Museum 2024 207.jpg",
+"by": "Photograph by Mike Peel ( www.mikepeel.net ).",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:At_the_British_Museum_2024_207.jpg",
+"q": "Hoxne Hoard British Museum"
 },
 "a2-p1-12": {
 "f": "a2-p1-12.webp",
@@ -193,15 +193,15 @@ EI.imgIndex = {
 },
 "a2-p1-17": {
 "f": "a2-p1-17.webp",
-"v": "774260c9",
+"v": "e1893608",
 "w": 960,
-"h": 937,
-"t": "80 - Machu Picchu - Juin 2009 - edit.jpg",
-"by": "Martin St-Amant ( S23678 )",
-"lic": "CC BY-SA 3.0",
-"lu": "https://creativecommons.org/licenses/by-sa/3.0",
-"src": "https://commons.wikimedia.org/wiki/File:80_-_Machu_Picchu_-_Juin_2009_-_edit.jpg",
-"q": "Machu Picchu"
+"h": 640,
+"t": "Colombia - Ciudad Perdida trek 77.jpg",
+"by": "McKay Savage",
+"lic": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Colombia_-_Ciudad_Perdida_trek_77.jpg",
+"q": "Ciudad Perdida Teyuna terraces"
 },
 "a2-p1-18": {
 "f": "a2-p1-18.webp",
@@ -289,15 +289,15 @@ EI.imgIndex = {
 },
 "a2-p1-25": {
 "f": "a2-p1-25.webp",
-"v": "cedc1f1c",
-"w": 626,
-"h": 710,
-"t": "Hunminjeongum.jpg",
-"by": "Sejong the Great of Joseon",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:Hunminjeongum.jpg",
-"q": "Hunminjeongeum"
+"v": "11c0117a",
+"w": 960,
+"h": 720,
+"t": "Online N'ko classroom via WhatsApp.jpg",
+"by": "Coleman Donaldson",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Online_N%27ko_classroom_via_WhatsApp.jpg",
+"q": "Nko alphabet script"
 },
 "a2-p1-26": {
 "f": "a2-p1-26.webp",
@@ -433,15 +433,15 @@ EI.imgIndex = {
 },
 "a2-p1-37": {
 "f": "a2-p1-37.webp",
-"v": "d2be1d34",
+"v": "d2d4f4d0",
 "w": 960,
-"h": 1255,
-"t": "Einstein patentoffice.jpg",
-"by": "Lucien Chavan [ 1 ] (1868 - 1942), a friend of Einstein's when he was living in Berne.",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:Einstein_patentoffice.jpg",
-"q": "Albert Einstein 1905"
+"h": 719,
+"t": "Primary school students, Praia - UNESCO - PHOTO0000000547 0001.tiff",
+"by": "Dominique Roger",
+"lic": "CC BY-SA 3.0 igo",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+"src": "https://commons.wikimedia.org/wiki/File:Primary_school_students,_Praia_-_UNESCO_-_PHOTO0000000547_0001.tiff",
+"q": "blackboard chalk mathematics classroom"
 },
 "a2-p1-38": {
 "f": "a2-p1-38.webp",

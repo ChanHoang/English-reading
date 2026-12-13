@@ -3231,6 +3231,34 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Aswan_Nile_R23.jpg",
 "q": "Aswan Nile Egypt"
 },
+"b2-p2-13": {
+"q": "aramid fiber fabric yellow",
+"f": ""
+},
+"b2-p2-14": {
+"f": "b2-p2-14.webp",
+"v": "6ceae81f",
+"w": 960,
+"h": 788,
+"t": "Unloading of tensile sheet from mold - DPLA - 9a7fe54b575e876d87a79953c5057933.jpg",
+"by": "Naval Air Experimental Station; United States. Navy",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Unloading_of_tensile_sheet_from_mold_-_DPLA_-_9a7fe54b575e876d87a79953c5057933.jpg",
+"q": "vulcanized rubber sheet"
+},
+"b2-p2-15": {
+"f": "b2-p2-15.webp",
+"v": "81411e05",
+"w": 960,
+"h": 1440,
+"t": "Polaroid Land Camera Model 95 - MIT Museum - DSC03766.JPG",
+"by": "Daderot",
+"lic": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"src": "https://commons.wikimedia.org/wiki/File:Polaroid_Land_Camera_Model_95_-_MIT_Museum_-_DSC03766.JPG",
+"q": "Polaroid Land Camera Model 95"
+},
 "b2-p3-01": {
 "f": "b2-p3-01.webp",
 "v": "e3e35eec",

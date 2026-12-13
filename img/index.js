@@ -2005,15 +2005,15 @@ EI.imgIndex = {
 },
 "b1-p2-15": {
 "f": "b1-p2-15.webp",
-"v": "c9c651da",
+"v": "b09645a9",
 "w": 960,
-"h": 651,
-"t": "Hussein Abdel Rassoul a water carrier on Howard Carter Tutankhamun tomb excavation.jpg",
-"by": "Miroslaw Magola",
-"lic": "CC0",
-"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-"src": "https://commons.wikimedia.org/wiki/File:Hussein_Abdel_Rassoul_a_water_carrier_on_Howard_Carter_Tutankhamun_tomb_excavation.jpg",
-"q": "Tutankhamun tomb Howard Carter"
+"h": 1707,
+"t": "Reggio Calabria - Museo archeologico nazionale - Bronzi di Riace - 01.jpg",
+"by": "Benjamin Smith",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Reggio_Calabria_-_Museo_archeologico_nazionale_-_Bronzi_di_Riace_-_01.jpg",
+"q": "Riace bronzes Reggio Calabria museum"
 },
 "b1-p3-01": {
 "f": "b1-p3-01.webp",
@@ -2629,15 +2629,15 @@ EI.imgIndex = {
 },
 "b2-p1-32": {
 "f": "b2-p1-32.webp",
-"v": "243609f9",
+"v": "cac4a5f7",
 "w": 960,
-"h": 1430,
-"t": "LuxuriesVersusLifeboatsPuckMagazine1912.jpg",
-"by": "Keppler, Udo J., 1872-1956, artist",
+"h": 257,
+"t": "Wreck of the Eastland, Chicago, 1915.jpg",
+"by": "Kaufmann, Weimer & Fabry Co.",
 "lic": "Public domain",
 "lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:LuxuriesVersusLifeboatsPuckMagazine1912.jpg",
-"q": "RMS Titanic lifeboats"
+"src": "https://commons.wikimedia.org/wiki/File:Wreck_of_the_Eastland,_Chicago,_1915.jpg",
+"q": "SS Eastland Chicago River 1915"
 },
 "b2-p1-33": {
 "f": "b2-p1-33.webp",

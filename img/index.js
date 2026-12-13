@@ -3232,8 +3232,16 @@ EI.imgIndex = {
 "q": "Aswan Nile Egypt"
 },
 "b2-p2-13": {
-"q": "aramid fiber fabric yellow",
-"f": ""
+"f": "b2-p2-13.webp",
+"v": "55d30fe4",
+"w": 960,
+"h": 638,
+"t": "ATV shielding after impact test ESA313132.jpg",
+"by": "European Space Agency",
+"lic": "CC BY-SA 3.0 igo",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+"src": "https://commons.wikimedia.org/wiki/File:ATV_shielding_after_impact_test_ESA313132.jpg",
+"q": "Kevlar fabric"
 },
 "b2-p2-14": {
 "f": "b2-p2-14.webp",

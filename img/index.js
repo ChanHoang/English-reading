@@ -3235,6 +3235,30 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Polaroid_Land_Camera_Model_95_-_MIT_Museum_-_DSC03766.JPG",
 "q": "Polaroid Land Camera Model 95"
 },
+"b2-p2-16": {
+"f": "b2-p2-16.webp",
+"v": "c392eeaa",
+"w": 960,
+"h": 1440,
+"t": "Hose-Coupling. - DPLA - 23b21fa76b5ab466a6edb68aec754c04 (page 1).jpg",
+"by": "Dolen, Felix P",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Hose-Coupling._-_DPLA_-_23b21fa76b5ab466a6edb68aec754c04_(page_1).jpg",
+"q": "fire hydrant hose coupling"
+},
+"b2-p2-17": {
+"f": "b2-p2-17.webp",
+"v": "dd6a93e2",
+"w": 960,
+"h": 349,
+"t": "Eldfell, Heimaey, Islas Vestman, Suðurland, Islandia, 2014-08-17, DD 066.jpg",
+"by": "Diego Delso",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Eldfell,_Heimaey,_Islas_Vestman,_Su%C3%B0urland,_Islandia,_2014-08-17,_DD_066.jpg",
+"q": "Eldfell Heimaey volcano"
+},
 "b2-p3-01": {
 "f": "b2-p3-01.webp",
 "v": "e3e35eec",

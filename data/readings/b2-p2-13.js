@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b2-p2-13', level: 'B2', pass: 2, n: 13,
   title: 'The Cloudy Liquid Nobody Wanted',
-  image: { q: 'aramid fiber fabric yellow', auto: true },
+  image: { q: 'Kevlar fabric', auto: true },
   topic: 'science', era: '1946–1999', year: 1965, region: 'USA',
   predict: { q: 'Năm 1965, nhà hóa học Stephanie Kwolek có một dung dịch đục, loãng như nước — loại thường bị đổ đi. Chuyện gì xảy ra khi cô cho kéo nó thành sợi?', o: ['Nó thành một loại sợi rất bền, về sau gọi là Kevlar', 'Nó làm hỏng máy và bị bỏ', 'Nó thành một loại sơn mới'] },
   targets: ['steel', 'cable', 'dump', 'obstacle', 'pursue', 'resist', 'tough', 'stretch', 'flexible', 'fabric', 'rubber', 'hesitate', 'workplace', 'medal', 'motivation', 'enthusiasm', 'deserve', 'bullet', 'lifetime', 'mass'],

@@ -680,3 +680,12 @@ Yêu cầu của chủ dự án và cách làm:
 - Bài quy tắc 72 và bài thân nhiệt ghi rõ không phải lời khuyên tài chính hay y tế.
 - Kiểm thử giao diện: thêm một thanh Coverage (B2 · Pass 3) nên số thanh trong `tools/e2e-test.py` đổi 10 → 11. Không đổi mã ứng dụng khác (chỉ số phiên bản và bộ nhớ đệm).
 - Phần kế tiếp theo lộ trình: v0.16 B2 · Pass 2 (`tasks/v0.16.md`).
+
+## 48. v0.16: B2 · Pass 2 đủ 15 bài (2026-12-13)
+
+- Tiếp theo §47 (“Sau khi xong hãy tiếp tục làm phần kế”). Viết 15 bài B2 · Pass 2 (b2-p2-01 … 15) qua các bản v0.15.1 … v0.15.7 và v0.16: chuẩn ren Whitworth, Harrison và kinh độ, Mendeleev và gallium, Tycho – Kepler, hàm tổn thất Taguchi, kanban, Heinz và chai trong, Galton và con bò, thang điểm Apgar, Mariner 1, Chuông Tự do, Eratosthenes, Kwolek và Kevlar, Goodyear và cao su lưu hóa, Edwin Land và Polaroid.
+- Mỗi bài 1.017–1.276 từ, 20 từ B2 chỉ gặp ở một bài Pass 1 (công cụ tạm `b2once.js` lọc bỏ từ đã là mục tiêu Pass 2), không trùng giữa các bài, mỗi từ ở ít nhất hai câu, đúng nghĩa của mục từ; tổng 300 từ. Từ có nghĩa khác mục từ thì không chọn (ví dụ `cast` nghĩa “đúc”, `tone` của chuông, `estate` nghĩa “di sản”, `positive~n`/`negative~n` nghĩa ảnh âm/dương bản). Sau đợt này còn khoảng 740 mục B2 mới gặp một lần.
+- Từ vượt cấp ngẫu nhiên giữ dưới 5% bằng cách đổi từ đơn giản hơn và bỏ chi tiết phụ (ví dụ “syrup” → “honey”, “steered” → “controlled”).
+- Khi nguồn khác nhau, bài nói rõ: lời kể của Goodyear (công ty Goodyear: “vô tình làm rơi”; Grace’s Guide: ông phản đối gọi là tai nạn), năm mẹo nhớ APGAR (1961–1963 → “đầu những năm 1960”), “dấu gạch nối” của Mariner 1 (báo chí và trang NASA cũ) so với gạch trên (NASA, Smithsonian ngày nay), năm đặt tên “Liberty Bell” (1835 hay 1839 → “những năm 1830”), cách đo khoảng cách của Eratosthenes. Giai thoại ghi rõ (mẩu giấy của Apgar, cái giếng ở Syene). Khi rà lại đã bỏ các câu không có nguồn (cảm xúc của Pass và Stow, “Norris vẫn chưa hài lòng”, giới tính Sĩ quan An toàn Trường bắn, “nhiều người cho rằng Kwolek xứng đáng hơn”, “nhiều người nghĩ Goodyear giàu”, lý do Polaroid suy giảm).
+- b2-p3-11 (Pass 3) được viết lại: chủ dự án đã biết chuyện Abraham Wald và máy bay trở về, nên thay bằng chuyện Enrico Fermi thả giấy ở Trinity và bài toán Fermi; giữ 24 từ ôn, thay `shooting~n` bằng `roughly`; chỉ nói ở mức giai thoại lịch sử, không có chi tiết kỹ thuật vũ khí. Bài Apgar ghi rõ không phải lời khuyên y tế.
+- Không đổi mã ứng dụng (chỉ số phiên bản và bộ nhớ đệm). Lộ trình hiện tại đã hết các giai đoạn đã lên kế hoạch; phần tiếp theo chờ chủ dự án chọn.

@@ -25,7 +25,7 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 | v0.13 | Career | Mục mới ngang hàng Vocabulary và Reading: 10 bài đọc nghề đo lường (900–1.300 từ) dựa trên CV của chủ dự án và tin tuyển dụng Metrology Programmer của Samtec; 150 từ CAREER mới | Xong (2026-12-03) |
 | v0.14 | Career, phần 2 | 10 bài Career nữa (car-11 … 20): 5 bài giới thiệu và giao tiếp (elevator pitch, ngày đầu với nhóm mới, họp khởi động, email giới thiệu, trình bày kết quả FAI) và 5 bài kỹ thuật (dụng cụ cầm tay, thử khuôn, PPAP, nhiệt độ 20 °C, 8D); 150 từ CAREER mới | Xong (2026-12-03) |
 | v0.15 | B2 · Pass 3 | 15 bài đọc dài (1.600–2.000 từ), không thêm từ mới; 375 từ B2 ôn lại, lấy ngẫu nhiên trong toàn bộ từ B2 (`tasks/v0.11.md`) | Xong (2026-12-13) |
-| v0.16 | B2 · Pass 2 | Khoảng 15 chuyện mới (1.000–1.300 từ), không thêm từ mới; ôn các từ B2 chỉ gặp ở một bài Pass 1, giống A2 · Pass 2 và B1 · Pass 2 (`tasks/v0.16.md`) | Đang làm |
+| v0.16 | B2 · Pass 2 | Khoảng 15 chuyện mới (1.000–1.300 từ), không thêm từ mới; ôn các từ B2 chỉ gặp ở một bài Pass 1, giống A2 · Pass 2 và B1 · Pass 2 (`tasks/v0.16.md`) | Xong (2026-12-13) |
 
 **Pass 3** (chủ dự án, 2026-11-29): giữ nguyên số từ của mỗi bài Pass 1; thay vì giảm từ, thêm một lượt chuyện mới chỉ dùng từ đã học, chọn chuyện lạ và có ích để đọc thấy hứng thú. Quy định ở `tasks/v0.11.md`.
 
@@ -75,3 +75,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.15.5** (2026-12-13): B2 · Pass 2: b2-p2-08 Francis Galton và cuộc thi đoán cân nặng con bò (1907; đính chính của Wallis 2014). Viết lại b2-p3-11 thành chuyện Enrico Fermi thả giấy ở Trinity và bài toán Fermi (thay chuyện Abraham Wald, chủ dự án đã biết); thay shooting~n bằng roughly.
 - **v0.15.6** (2026-12-13): B2 · Pass 2: b2-p2-09 Virginia Apgar và thang điểm trẻ sơ sinh, b2-p2-10 Mariner 1 và gạch trên bị thiếu; mỗi bài ôn 20 từ B2 mới gặp một lần, không thêm từ.
 - **v0.15.7** (2026-12-13): B2 · Pass 2: b2-p2-11 Chuông Tự do (đúc lại hai lần, khoan chặn năm 1846), b2-p2-12 Eratosthenes đo Trái Đất bằng bóng gậy; mỗi bài ôn 20 từ B2, không thêm từ.
+- **v0.16** (2026-12-13): B2 · Pass 2 đủ 15 bài (b2-p2-13 Stephanie Kwolek và dung dịch đục trở thành Kevlar, b2-p2-14 Charles Goodyear và cao su lưu hóa, b2-p2-15 câu hỏi của Jennifer Land và máy ảnh Polaroid). 1.017–1.276 từ mỗi bài, 20 từ B2 ôn mỗi bài, tổng 300 từ B2 mới gặp một lần được gặp lại, không trùng giữa các bài. Không đổi mã ứng dụng. Xem `DECISIONS.md` §48.

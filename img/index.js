@@ -3183,6 +3183,30 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:The_wild_white_cattle_of_Great_Britain._An_account_of_their_origin,_history,_and_present_state_(1879)_(14781126331).jpg",
 "q": "ox cattle show England"
 },
+"b2-p2-09": {
+"f": "b2-p2-09.webp",
+"v": "9c635c86",
+"w": 960,
+"h": 654,
+"t": "HumanNewborn.JPG",
+"by": "Ernest F",
+"lic": "CC BY-SA 3.0",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/",
+"src": "https://commons.wikimedia.org/wiki/File:HumanNewborn.JPG",
+"q": "newborn baby hospital"
+},
+"b2-p2-10": {
+"f": "b2-p2-10.webp",
+"v": "617e2a44",
+"w": 960,
+"h": 1200,
+"t": "Atlas Agena with Mariner 1.jpg",
+"by": "NASA",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Atlas_Agena_with_Mariner_1.jpg",
+"q": "Atlas Agena rocket launch 1962"
+},
 "b2-p3-01": {
 "f": "b2-p3-01.webp",
 "v": "e3e35eec",

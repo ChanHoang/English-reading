@@ -1849,15 +1849,15 @@ EI.imgIndex = {
 },
 "b1-p2-02": {
 "f": "b1-p2-02.webp",
-"v": "21cf7055",
+"v": "a8eb261c",
 "w": 960,
-"h": 622,
-"t": "First flight3.jpg",
-"by": "John T. Daniels",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:First_flight3.jpg",
-"q": "Wright Flyer 1903 first flight"
+"h": 614,
+"t": "Copy of the glider O. Lilienthal in the Deutsches Museum. Munich, Germany.jpg",
+"by": "Ввласенко",
+"lic": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Copy_of_the_glider_O._Lilienthal_in_the_Deutsches_Museum._Munich,_Germany.jpg",
+"q": "Lilienthal Normalsegelapparat glider museum"
 },
 "b1-p2-03": {
 "f": "b1-p2-03.webp",
@@ -1873,15 +1873,15 @@ EI.imgIndex = {
 },
 "b1-p2-04": {
 "f": "b1-p2-04.webp",
-"v": "37600cfc",
+"v": "0d016e62",
 "w": 960,
-"h": 1123,
-"t": "Rosetta Stone.JPG",
-"by": "Hans Hillewaert",
-"lic": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG",
-"q": "Rosetta Stone"
+"h": 392,
+"t": "Clay Tablet inscribed with Linear B script.jpg",
+"by": "vintagedept",
+"lic": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Clay_Tablet_inscribed_with_Linear_B_script.jpg",
+"q": "Linear B clay tablet Knossos"
 },
 "b1-p2-05": {
 "f": "b1-p2-05.webp",

@@ -3323,6 +3323,30 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Svalbard_Global_Seed_Vault_is_well_guarded.jpg",
 "q": "Svalbard Global Seed Vault entrance"
 },
+"b2-p2-24": {
+"f": "b2-p2-24.webp",
+"v": "be74c914",
+"w": 960,
+"h": 700,
+"t": "Dundee Tay Bridge01 2008-04-03.jpg",
+"by": "Klaus with K",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Dundee_Tay_Bridge01_2008-04-03.jpg",
+"q": "Tay Bridge old piers Dundee"
+},
+"b2-p2-25": {
+"f": "b2-p2-25.webp",
+"v": "994a5f5e",
+"w": 960,
+"h": 600,
+"t": "A Post Medieval copper alloy toy cannon (late 17th – first half 18th century) (FindID 243791).jpg",
+"by": "Museum of London, Kate Sumnall, 2016-10-14 11:57:16",
+"lic": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:A_Post_Medieval_copper_alloy_toy_cannon_(late_17th_%E2%80%93_first_half_18th_century)_(FindID_243791).jpg",
+"q": "cannon boring machine 18th century"
+},
 "b2-p3-01": {
 "f": "b2-p3-01.webp",
 "v": "e3e35eec",

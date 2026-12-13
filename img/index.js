@@ -3379,6 +3379,18 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Space_Pen_1.jpg",
 "q": "Fisher Space Pen AG7"
 },
+"b2-p2-30": {
+"f": "b2-p2-30.webp",
+"v": "b668f238",
+"w": 960,
+"h": 690,
+"t": "Κάστρο Μονζουίκ 3231 - 3233.jpg",
+"by": "C messier",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:%CE%9A%CE%AC%CF%83%CF%84%CF%81%CE%BF_%CE%9C%CE%BF%CE%BD%CE%B6%CE%BF%CF%85%CE%AF%CE%BA_3231_-_3233.jpg",
+"q": "Montjuïc castle Barcelona"
+},
 "b2-p3-01": {
 "f": "b2-p3-01.webp",
 "v": "e3e35eec",

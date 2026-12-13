@@ -1473,15 +1473,15 @@ EI.imgIndex = {
 },
 "b1-p1-22": {
 "f": "b1-p1-22.webp",
-"v": "b204d43c",
+"v": "dde87d78",
 "w": 960,
-"h": 1280,
-"t": "Laboratory of Momofuku (4).jpg",
-"by": "Mr.ちゅらさん",
+"h": 720,
+"t": "Currywurst Stand Berlin.jpg",
+"by": "Geoprofi Lars",
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Laboratory_of_Momofuku_(4).jpg",
-"q": "Momofuku Ando Chicken Ramen"
+"src": "https://commons.wikimedia.org/wiki/File:Currywurst_Stand_Berlin.jpg",
+"q": "Currywurst Berlin stand"
 },
 "b1-p1-23": {
 "f": "b1-p1-23.webp",
@@ -2783,16 +2783,8 @@ EI.imgIndex = {
 "q": "Leicester City 2016 champions"
 },
 "b2-p1-45": {
-"f": "b2-p1-45.webp",
-"v": "6f5310f1",
-"w": 960,
-"h": 758,
-"t": "Ninth Symphony original.png",
-"by": "Ludwig van Beethoven",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:Ninth_Symphony_original.png",
-"q": "Beethoven Ninth Symphony manuscript"
+"q": "Fanny Hensel Das Jahr manuscript",
+"f": ""
 },
 "b2-p1-46": {
 "f": "b2-p1-46.webp",

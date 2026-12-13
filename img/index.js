@@ -1556,16 +1556,8 @@ EI.imgIndex = {
 "q": "Helen Keller Anne Sullivan"
 },
 "b1-p1-29": {
-"f": "b1-p1-29.webp",
-"v": "973a83d6",
-"w": 800,
-"h": 1067,
-"t": "Say hello to Deep Blue (2586059148).jpg",
-"by": "Erik Pitti from San Diego, CA, USA",
-"lic": "CC BY 2.0",
-"lu": "https://creativecommons.org/licenses/by/2.0",
-"src": "https://commons.wikimedia.org/wiki/File:Say_hello_to_Deep_Blue_(2586059148).jpg",
-"q": "Deep Blue IBM chess computer"
+"q": "Mechanical Turk chess automaton engraving",
+"f": ""
 },
 "b1-p1-30": {
 "f": "b1-p1-30.webp",
@@ -1845,15 +1837,15 @@ EI.imgIndex = {
 },
 "b1-p2-01": {
 "f": "b1-p2-01.webp",
-"v": "f4562b7e",
+"v": "1536380c",
 "w": 960,
-"h": 969,
-"t": "RIAN archive 612748 Valentina Tereshkova.jpg",
-"by": "Alexander Mokletsov / Александр Моклецов",
-"lic": "CC BY-SA 3.0",
-"lu": "https://creativecommons.org/licenses/by-sa/3.0",
-"src": "https://commons.wikimedia.org/wiki/File:RIAN_archive_612748_Valentina_Tereshkova.jpg",
-"q": "Valentina Tereshkova"
+"h": 768,
+"t": "Atlantis docked to MIR - GPN-2000-001315.jpg",
+"by": "NASA",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Atlantis_docked_to_MIR_-_GPN-2000-001315.jpg",
+"q": "Mir space station"
 },
 "b1-p2-02": {
 "f": "b1-p2-02.webp",

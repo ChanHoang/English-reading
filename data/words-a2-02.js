@@ -147,7 +147,7 @@ daily|adj|/ˈdeɪli/|happening or done every day|Walking is part of my {daily} l
 worry|v|/ˈwɜːri/|to keep thinking about problems or bad things that might happen|Don’t {worry}; the samples will arrive tomorrow.|worry about something; worry that…; don’t worry|lo lắng|1|worry ABOUT something. worried (tính từ) = cảm thấy lo: I am worried.|worried (adj), worry (n)
 average|adj|/ˈævərɪdʒ/|usual for a group; in maths, the number you get when you add some numbers and then share the result between them|The {average} weight of the five samples is 12.4 grams.|the average age; average weight; on average|trung bình|2|Nhấn âm đầu: AV-er-age, ba âm tiết. on average = tính trung bình.|average (n)
 noisy|adj|/ˈnɔɪzi/|making a lot of loud sounds|The machines in this part of the factory are very {noisy}.|a noisy room; a noisy street; noisy children|ồn ào|1|noise (danh từ) → noisy (tính từ). Trái nghĩa: quiet.|noise (n), noisily (adv)
-# ---- a2-p1-15 The Doctor in the Hut
+# ---- a2-p1-15 A Hall Named After an Insect
 alive|adj|/əˈlaɪv/|living; not dead|The fish was still {alive} when we bought it.|stay alive; keep something alive; still alive|còn sống|1|alive đứng sau động từ (is alive, stay alive), không đứng trước danh từ: không nói “an alive fish”, nói “a living fish”.|live (v), life (n)
 insect|n|/ˈɪnsekt/|a very small animal with six legs, for example a fly|There are a lot of {insects} near the lake in summer.|a small insect; insect bites|côn trùng|1|Nhấn âm đầu: IN-sect.|
 foreign|adj|/ˈfɔːrən/|from or in another country|Our factory has many {foreign} customers.|a foreign language; a foreign country; foreign workers|nước ngoài|2|Chữ g câm: FOR-ən. Người nước ngoài: a foreigner (lịch sự hơn: people from other countries).|foreigner (n)

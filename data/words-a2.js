@@ -27,7 +27,7 @@ produce|v|/prəˈduːs/|to make or grow something|This line {produces} two thous
 accident|n|/ˈæksɪdənt/|something bad that happens when nobody planned it; a thing that happens by chance|He hurt his hand in an {accident} at work.|by accident; a car accident|tai nạn; sự tình cờ|2|by accident = tình cờ (trái nghĩa: on purpose).|accidentally (adv)
 ordinary|adj|/ˈɔːrdneri/|normal; not special or different|It was an {ordinary} Monday, and nothing special happened.|ordinary people; an ordinary day|bình thường, thông thường|2||
 fridge|n|/frɪdʒ/|a machine in a kitchen that keeps food cold|Is there any milk in the {fridge}?|in the fridge; put it in the fridge|tủ lạnh|1|Dạng đầy đủ: refrigerator.|
-# ---- a2-p1-02 The River That Ate an Army
+# ---- a2-p1-02 The Ships at the Bottom of the Bay
 army|n|/ˈɑːrmi/|a large group of soldiers who fight on land|He was in the {army} for two years.|join the army; in the army|quân đội, đội quân|1||
 attack|v, n|/əˈtæk/|to try to hurt or beat a person or a place|The dog did not {attack} anyone; it only barked.|attack a city; attack from behind|tấn công|2|Cũng là danh từ: an attack on the city.|attack (n), attacker (n)
 soldier|n|/ˈsoʊldʒər/|a person in an army|The young {soldier} wrote a letter to his mother.|a young soldier; soldiers fight|người lính, binh sĩ|2|Chữ d đọc thành /dʒ/: SOHL-jər.|

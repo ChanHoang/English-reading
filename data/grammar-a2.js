@@ -9,7 +9,7 @@ EI.grammar({ id: 'past-simple', n: 1, level: 'A2', title: 'Past simple', vi: 'Th
     ['Wh- question', 'Wh- + did + S + V?', 'Why did the ships follow the small boats?', 'Câu hỏi Wh-: từ hỏi + did + chủ ngữ + V. Hỏi về chủ ngữ thì không dùng did: Who discovered penicillin?'],
     ['be', 'was / were (not)', 'The first oven was enormous. The stakes were under the water.', 'Động từ be không dùng did: was not, were not; Was it…? Were they…?']
   ],
-  ex: [['He left school when he was only twelve years old.', 'Ông nghỉ học khi mới mười hai tuổi.', 'a2-p1-01'], ['They did not know that the river in front of them was hiding something.', 'Họ không biết rằng con sông trước mặt đang giấu một thứ.', 'a2-p1-02'], ['Aldrin pushed the pen into the small hole.', 'Aldrin ấn cây bút vào cái lỗ nhỏ.', 'a2-p1-07'], ['Why did it take so long?', 'Vì sao lại lâu đến thế?', 'a2-p1-04']],
+  ex: [['He left school when he was only twelve years old.', 'Ông nghỉ học khi mới mười hai tuổi.', 'a2-p1-01'], ['The Korean king had to build ships for the war, because the Mongols came from the land and did not know the sea.', 'Vua Triều Tiên phải đóng tàu cho cuộc chiến, vì người Mông Cổ đến từ đất liền và không quen biển.', 'a2-p1-02'], ['Aldrin pushed the pen into the small hole.', 'Aldrin ấn cây bút vào cái lỗ nhỏ.', 'a2-p1-07'], ['Why did it take so long?', 'Vì sao lại lâu đến thế?', 'a2-p1-04']],
   errors: [['He did not went home.', 'He did not go home.', 'Sau did not / Did…? luôn là động từ nguyên mẫu.'], ['Yesterday I go to the factory.', 'Yesterday I went to the factory.', 'Có mốc thời gian quá khứ thì động từ phải ở dạng quá khứ; tiếng Việt không đổi động từ nên rất dễ quên.'], ['Did he was at work?', 'Was he at work?', 'Với be, đảo was/were lên đầu; không dùng did.']],
   note: '7 câu: bốn dạng câu, động từ bất quy tắc và động từ be — chủ điểm rộng và là thì dùng nhiều nhất trong các bài đọc.',
   q: [
@@ -48,7 +48,7 @@ EI.grammar({ id: 'past-simple-vs-continuous', n: 3, level: 'A2', title: 'Past si
     ['Event during', 'while + was/were + V-ing, … V2', 'While the men were sleeping, the engineers looked for a solution.', 'Trong lúc hai ông ngủ, các kỹ sư tìm giải pháp.'],
     ['One after another', 'V2 … and (then) V2', 'He put popcorn near the magnetron and waited.', 'Đặt bắp xuống, rồi chờ: hai việc nối tiếp.']
   ],
-  ex: [['When he came back, some mold was growing on that plate.', 'Khi ông trở về, có nấm mốc đang mọc trên chiếc đĩa đó.', 'a2-p1-04'], ['The Southern Han ruler was coming with more ships.', 'Vua Nam Hán đang kéo thêm tàu tới (thì nghe tin và quay đầu).', 'a2-p1-02']],
+  ex: [['When he came back, some mold was growing on that plate.', 'Khi ông trở về, có nấm mốc đang mọc trên chiếc đĩa đó.', 'a2-p1-04'], ['While fishermen were working near Takashima, they sometimes found old things in their nets, but they did not find the ships themselves.', 'Khi ngư dân làm việc gần Takashima, đôi khi họ thấy đồ cổ trong lưới, nhưng không tìm thấy bản thân những con tàu.', 'a2-p1-02']],
   errors: [['When I was arriving, he cooked.', 'When I arrived, he was cooking.', 'Việc ngắn (arrive) ở quá khứ đơn; việc đang dở (cook) ở quá khứ tiếp diễn.'], ['While he walked, he was finding a pen.', 'While he was walking, he found a pen.', 'Sau while thường là việc dài (tiếp diễn).']],
   note: '4 câu: bài so sánh, mỗi câu buộc phải chọn giữa hai thì trong cùng một tình huống.',
   q: [
@@ -66,7 +66,7 @@ EI.grammar({ id: 'comparatives', n: 4, level: 'A2', title: 'Comparatives and sup
     ['Irregular', 'good → better → the best; bad → worse → the worst', 'He understood the river better than the enemy.', 'Phải học thuộc. far → farther/further.'],
     ['Adverb', 'more + adverb + than', 'New hair grew more slowly.', 'Trạng từ đuôi -ly dùng more/most.']
   ],
-  ex: [['It was enormous: almost two meters in height, taller than a fridge.', 'Nó khổng lồ: cao gần hai mét, cao hơn một chiếc tủ lạnh.', 'a2-p1-01'], ['No enemy expected that the most dangerous thing on this coast was the water.', 'Không kẻ địch nào ngờ rằng thứ nguy hiểm nhất ở vùng bờ biển này lại là nước.', 'a2-p1-02'], ['The inside of an octopus is even stranger than the outside.', 'Bên trong con bạch tuộc còn lạ hơn cả bên ngoài.', 'a2-p1-03']],
+  ex: [['It was enormous: almost two meters in height, taller than a fridge.', 'Nó khổng lồ: cao gần hai mét, cao hơn một chiếc tủ lạnh.', 'a2-p1-01'], ['The second attack was much bigger than the first.', 'Cuộc tấn công thứ hai lớn hơn nhiều so với lần đầu.', 'a2-p1-02'], ['The inside of an octopus is even stranger than the outside.', 'Bên trong con bạch tuộc còn lạ hơn cả bên ngoài.', 'a2-p1-03']],
   errors: [['more bigger than', 'bigger than', 'Không dùng more cùng với -er.'], ['He is taller that me.', 'He is taller than me.', 'So sánh hơn đi với than, không phải that.'], ['the most big city', 'the biggest city', 'Tính từ ngắn dùng -est.']],
   note: '5 câu: ngắn/dài, bất quy tắc, và lỗi “more + -er”.',
   q: [
@@ -85,7 +85,7 @@ EI.grammar({ id: 'modals-obligation', n: 5, level: 'A2', title: 'have to, had to
     ['Not necessary', 'S + do/does/did not have to + V', 'A small cut did not have to mean death anymore.', 'Không cần phải, không nhất thiết.'],
     ['Ability in the past', 'S + could / could not + V', 'The ships could not move.', 'Câu hỏi: Could they see the stakes?']
   ],
-  ex: [['He had to cross the Sahara.', 'Ông phải băng qua Sahara.', 'a2-p1-06'], ['He could not come down to help them.', 'Ông không thể xuống giúp họ.', 'a2-p1-07'], ['The enemy had to enter it to get into the country.', 'Quân địch phải đi vào con sông ấy mới vào được trong nước.', 'a2-p1-02']],
+  ex: [['He had to cross the Sahara.', 'Ông phải băng qua Sahara.', 'a2-p1-06'], ['He could not come down to help them.', 'Ông không thể xuống giúp họ.', 'a2-p1-07'], ['The wooden parts were very soft after so many years in the water, so the team had to work slowly.', 'Các phần bằng gỗ rất mềm sau ngần ấy năm dưới nước, nên nhóm phải làm việc chậm rãi.', 'a2-p1-02']],
   errors: [['He must to go.', 'He must go.', 'Sau must, can, could không có to.'], ['Yesterday I must work late.', 'Yesterday I had to work late.', 'must không có dạng quá khứ; dùng had to.'], ['You don’t have to smoke here. (ý: cấm)', 'You must not smoke here.', 'don’t have to = không cần; must not = cấm.']],
   note: '5 câu: had to, could not, và cặp dễ nhầm don’t have to / must not.',
   q: [
@@ -159,7 +159,7 @@ EI.grammar({ id: 'linking', n: 9, level: 'A2', title: 'because, so, but, althoug
     ['Contrast', 'A, but B', 'The price was not low, but it was successful.', 'Giá không thấp, nhưng nó vẫn thành công.'],
     ['Contrast', 'Although A, B', 'Although the price was high, people bought it.', 'Mặc dù giá cao, người ta vẫn mua.']
   ],
-  ex: [['This blood is blue, because it contains copper.', 'Máu này màu xanh lam vì nó chứa đồng.', 'a2-p1-03'], ['The enemy thought they were winning, so the huge ships followed.', 'Quân địch tưởng mình đang thắng, nên những con tàu lớn đuổi theo.', 'a2-p1-02'], ['Fresh noodles are soft and wet, so they go bad quickly.', 'Mì tươi mềm và ướt, nên rất nhanh hỏng.', 'a2-p1-08']],
+  ex: [['This blood is blue, because it contains copper.', 'Máu này màu xanh lam vì nó chứa đồng.', 'a2-p1-03'], ['The Japanese expected the army to come back, so they were ready.', 'Người Nhật đã đoán đội quân sẽ quay lại, nên họ đã sẵn sàng.', 'a2-p1-02'], ['Fresh noodles are soft and wet, so they go bad quickly.', 'Mì tươi mềm và ướt, nên rất nhanh hỏng.', 'a2-p1-08']],
   errors: [['Because it was late, so I went home.', 'Because it was late, I went home. / It was late, so I went home.', 'Không dùng because và so trong cùng một câu.'], ['Although it was expensive, but people bought it.', 'Although it was expensive, people bought it.', 'Không dùng although cùng với but.']],
   note: '4 câu, tập trung vào hai lỗi “vì… nên” và “tuy… nhưng”.',
   q: [
@@ -292,7 +292,7 @@ EI.grammar({ id: 'present-simple-vs-continuous', n: 0, level: 'A2', title: 'Pres
     ['Present continuous +', 'S + am / is / are + V-ing', 'Your body is trying to raise a coat.', 'Việc đang diễn ra.'],
     ['Present continuous − / ?', 'S + be + not + V-ing · Be + S + V-ing? · Wh- + be + S + V-ing?', 'The machine is not working. Is it raining? What are you doing?', 'Phủ định thêm not; câu hỏi đảo be lên đầu.']
   ],
-  ex: [['Near the sea, the water in this river rises and falls every day.', 'Ở gần biển, nước của con sông này lên và xuống mỗi ngày.', 'a2-p1-02'], ['Your body is trying to raise a coat that you lost a very long time ago.', 'Cơ thể bạn đang cố dựng lên một bộ lông mà bạn đã mất từ rất lâu.', 'a2-p1-05'], ['Today, factories produce microwave ovens in many sizes.', 'Ngày nay, các nhà máy sản xuất lò vi sóng với nhiều kích cỡ.', 'a2-p1-01']],
+  ex: [['Today, divers still go deep into the bay to look for more ships.', 'Ngày nay, thợ lặn vẫn lặn sâu xuống vịnh để tìm thêm tàu.', 'a2-p1-02'], ['Your body is trying to raise a coat that you lost a very long time ago.', 'Cơ thể bạn đang cố dựng lên một bộ lông mà bạn đã mất từ rất lâu.', 'a2-p1-05'], ['Today, factories produce microwave ovens in many sizes.', 'Ngày nay, các nhà máy sản xuất lò vi sóng với nhiều kích cỡ.', 'a2-p1-01']],
   errors: [['He work in a factory.', 'He works in a factory.', 'Ngôi thứ ba số ít phải thêm -s. Tiếng Việt không chia động từ nên đây là lỗi rất phổ biến.'], ['I am knowing the answer.', 'I know the answer.', 'know là động từ trạng thái.'], ['She is work now.', 'She is working now.', 'Sau be phải là V-ing.'], ['Does he works here?', 'Does he work here?', 'Sau does, động từ về nguyên mẫu.']],
   note: '6 câu: hai thì, ngôi thứ ba số ít, câu hỏi với does và động từ trạng thái.',
   q: [

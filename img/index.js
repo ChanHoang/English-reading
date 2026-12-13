@@ -3307,6 +3307,22 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Shasta_Dam,_California_in_June_1942_construction_detail,_from-_Central_tower_from_which_cable_buckets_carry_materials_1a34232v_(cropped).jpg",
 "q": "Kodak color film 1950s"
 },
+"b2-p2-22": {
+"q": "Piltdown gravel pit Sussex",
+"f": ""
+},
+"b2-p2-23": {
+"f": "b2-p2-23.webp",
+"v": "7d56b3c4",
+"w": 960,
+"h": 720,
+"t": "Svalbard Global Seed Vault is well guarded.jpg",
+"by": "Dag Endresen",
+"lic": "CC BY 3.0",
+"lu": "https://creativecommons.org/licenses/by/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Svalbard_Global_Seed_Vault_is_well_guarded.jpg",
+"q": "Svalbard Global Seed Vault entrance"
+},
 "b2-p3-01": {
 "f": "b2-p3-01.webp",
 "v": "e3e35eec",

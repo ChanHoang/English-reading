@@ -3347,6 +3347,22 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:A_Post_Medieval_copper_alloy_toy_cannon_(late_17th_%E2%80%93_first_half_18th_century)_(FindID_243791).jpg",
 "q": "cannon boring machine 18th century"
 },
+"b2-p2-26": {
+"f": "b2-p2-26.webp",
+"v": "91292442",
+"w": 960,
+"h": 1207,
+"t": "Rear-Admiral Sir Francis Beaufort 1774-1857 RMG BHC2541.tiff",
+"by": "Stephen Pearce",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Rear-Admiral_Sir_Francis_Beaufort_1774-1857_RMG_BHC2541.tiff",
+"q": "Beaufort scale table"
+},
+"b2-p2-27": {
+"q": "Atwater respiration calorimeter Wesleyan",
+"f": ""
+},
 "b2-p3-01": {
 "f": "b2-p3-01.webp",
 "v": "e3e35eec",

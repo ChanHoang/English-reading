@@ -38,15 +38,15 @@ EI.imgIndex = {
 },
 "a2-p1-04": {
 "f": "a2-p1-04.webp",
-"v": "e2b8a893",
+"v": "87539154",
 "w": 960,
-"h": 1363,
-"t": "Synthetic Production of Penicillin TR1468.jpg",
-"by": "Official photographer",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:Synthetic_Production_of_Penicillin_TR1468.jpg",
-"q": "Alexander Fleming laboratory penicillin"
+"h": 547,
+"t": "Prontosil molecule ball.png",
+"by": "Jynto ( more from this user )",
+"lic": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"src": "https://commons.wikimedia.org/wiki/File:Prontosil_molecule_ball.png",
+"q": "Prontosil"
 },
 "a2-p1-05": {
 "f": "a2-p1-05.webp",
@@ -457,15 +457,15 @@ EI.imgIndex = {
 },
 "a2-p1-39": {
 "f": "a2-p1-39.webp",
-"v": "5c1deb31",
-"w": 800,
-"h": 1243,
-"t": "La radiologie et la guerre (1921) (14758186365).jpg",
-"by": "Curie, Marie, 1867-1934; Borel, Emile, 1871-1956; Curie, Pierre, 1859-1906",
-"lic": "No restrictions",
-"lu": "https://www.flickr.com/commons/usage/",
-"src": "https://commons.wikimedia.org/wiki/File:La_radiologie_et_la_guerre_(1921)_(14758186365).jpg",
-"q": "Marie Curie radiological car World War I"
+"v": "c0385780",
+"w": 960,
+"h": 640,
+"t": "Galveston Railroad Museum March 2022 18 (Western Fruit Express Refrigerator Car No. 66354).jpg",
+"by": "Michael Barera",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Galveston_Railroad_Museum_March_2022_18_(Western_Fruit_Express_Refrigerator_Car_No._66354).jpg",
+"q": "refrigerator railroad car"
 },
 "a2-p1-40": {
 "f": "a2-p1-40.webp",
@@ -1237,15 +1237,15 @@ EI.imgIndex = {
 },
 "b1-p1-01": {
 "f": "b1-p1-01.webp",
-"v": "f4b3f7bc",
+"v": "aef1a369",
 "w": 960,
-"h": 640,
-"t": "Gutenberg Bible, New York Public Library, USA. Pic 01.jpg",
-"by": "Joshua Keller",
-"lic": "CC BY 2.0",
-"lu": "https://creativecommons.org/licenses/by/2.0",
-"src": "https://commons.wikimedia.org/wiki/File:Gutenberg_Bible,_New_York_Public_Library,_USA._Pic_01.jpg",
-"q": "Gutenberg Bible"
+"h": 960,
+"t": "Wicked Bible (1631 KJV).png",
+"by": "Narrington77",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Wicked_Bible_(1631_KJV).png",
+"q": "Wicked Bible 1631"
 },
 "b1-p1-02": {
 "f": "b1-p1-02.webp",
@@ -1717,15 +1717,15 @@ EI.imgIndex = {
 },
 "b1-p1-41": {
 "f": "b1-p1-41.webp",
-"v": "0af1d871",
+"v": "ec837c1c",
 "w": 960,
-"h": 641,
-"t": "Dolly the Sheep National Museum of Scotland.jpg",
-"by": "Sgerbic",
-"lic": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Dolly_the_Sheep_National_Museum_of_Scotland.jpg",
-"q": "Dolly the sheep National Museum of Scotland"
+"h": 540,
+"t": "Somniosus microcephalus okeanos.jpg",
+"by": "NOAA Okeanos Explorer Program",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Somniosus_microcephalus_okeanos.jpg",
+"q": "Greenland shark Somniosus microcephalus"
 },
 "b1-p1-42": {
 "f": "b1-p1-42.webp",
@@ -1921,15 +1921,15 @@ EI.imgIndex = {
 },
 "b1-p2-06": {
 "f": "b1-p2-06.webp",
-"v": "25e7304d",
-"w": 640,
-"h": 800,
-"t": "Edward Jenner by James Northcote.jpg",
-"by": "James Northcote",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:Edward_Jenner_by_James_Northcote.jpg",
-"q": "Edward Jenner vaccination"
+"v": "cb75ee10",
+"w": 960,
+"h": 640,
+"t": "Newgate Prison, Inner Court, 18th century. Wellcome L0001330.jpg",
+"by": "",
+"lic": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Newgate_Prison,_Inner_Court,_18th_century._Wellcome_L0001330.jpg",
+"q": "Newgate Prison London 18th century"
 },
 "b1-p2-07": {
 "f": "b1-p2-07.webp",

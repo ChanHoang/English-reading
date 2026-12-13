@@ -3171,6 +3171,18 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Genealogical_and_personal_history_of_western_Pennsylvania;_(1915)_(14594595117).jpg",
 "q": "Heinz horseradish bottle 1869"
 },
+"b2-p2-08": {
+"f": "b2-p2-08.webp",
+"v": "2cc15461",
+"w": 800,
+"h": 628,
+"t": "The wild white cattle of Great Britain. An account of their origin, history, and present state (1879) (14781126331).jpg",
+"by": "Internet Archive Book Images",
+"lic": "No restrictions",
+"lu": "https://www.flickr.com/commons/usage/",
+"src": "https://commons.wikimedia.org/wiki/File:The_wild_white_cattle_of_Great_Britain._An_account_of_their_origin,_history,_and_present_state_(1879)_(14781126331).jpg",
+"q": "ox cattle show England"
+},
 "b2-p3-01": {
 "f": "b2-p3-01.webp",
 "v": "e3e35eec",
@@ -3293,15 +3305,15 @@ EI.imgIndex = {
 },
 "b2-p3-11": {
 "f": "b2-p3-11.webp",
-"v": "6738332a",
+"v": "64255c65",
 "w": 960,
-"h": 773,
-"t": "\"Photograph made from B-17 Flying Fortress of the 8th AAF Bomber Command on 31 Dec. when they attacked the vital CAM bal - NARA - 535712.jpg",
-"by": "Unknown author Unknown author or not provided",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:%22Photograph_made_from_B-17_Flying_Fortress_of_the_8th_AAF_Bomber_Command_on_31_Dec._when_they_attacked_the_vital_CAM_bal_-_NARA_-_535712.jpg",
-"q": "B-17 Flying Fortress World War II"
+"h": 720,
+"t": "Piano Tuning Hammer and Mutes.jpg",
+"by": "Onascout",
+"lic": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Piano_Tuning_Hammer_and_Mutes.jpg",
+"q": "piano tuning hammer"
 },
 "b2-p3-12": {
 "f": "b2-p3-12.webp",

@@ -74,3 +74,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.15.4** (2026-12-13): B2 · Pass 2: b2-p2-07 Henry Heinz, chai thủy tinh trong suốt và Đạo luật Thực phẩm 1906, ôn 20 từ B2 mới gặp một lần, không thêm từ.
 - **v0.15.5** (2026-12-13): B2 · Pass 2: b2-p2-08 Francis Galton và cuộc thi đoán cân nặng con bò (1907; đính chính của Wallis 2014). Viết lại b2-p3-11 thành chuyện Enrico Fermi thả giấy ở Trinity và bài toán Fermi (thay chuyện Abraham Wald, chủ dự án đã biết); thay shooting~n bằng roughly.
 - **v0.15.6** (2026-12-13): B2 · Pass 2: b2-p2-09 Virginia Apgar và thang điểm trẻ sơ sinh, b2-p2-10 Mariner 1 và gạch trên bị thiếu; mỗi bài ôn 20 từ B2 mới gặp một lần, không thêm từ.
+- **v0.15.7** (2026-12-13): B2 · Pass 2: b2-p2-11 Chuông Tự do (đúc lại hai lần, khoan chặn năm 1846), b2-p2-12 Eratosthenes đo Trái Đất bằng bóng gậy; mỗi bài ôn 20 từ B2, không thêm từ.

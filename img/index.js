@@ -14,15 +14,15 @@ EI.imgIndex = {
 },
 "a2-p1-02": {
 "f": "a2-p1-02.webp",
-"v": "860e0350",
+"v": "ab3086e4",
 "w": 960,
 "h": 720,
-"t": "Cua song Bach Dang.JPG",
-"by": "Viethavvh at vi.wikipedia",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:Cua_song_Bach_Dang.JPG",
-"q": "Bach Dang river Vietnam"
+"t": "Imari Bay and Takashima Island from train near Maehama Station 3.jpg",
+"by": "そらみみ",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Imari_Bay_and_Takashima_Island_from_train_near_Maehama_Station_3.jpg",
+"q": "Takashima Imari Bay Nagasaki"
 },
 "a2-p1-03": {
 "f": "a2-p1-03.webp",
@@ -169,15 +169,15 @@ EI.imgIndex = {
 },
 "a2-p1-15": {
 "f": "a2-p1-15.webp",
-"v": "a4901084",
-"w": 761,
-"h": 1000,
-"t": "Alexandre Yersin 1946.jpg",
-"by": "Réf. image : 03085 Yersin (Alexandre) 20e siècle Ouvrage : Recherches, découvertes et inventions de médecins suisses Edition : Bâle : Ciba Société, 1946 Cote : ",
-"lic": "CC0",
-"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-"src": "https://commons.wikimedia.org/wiki/File:Alexandre_Yersin_1946.jpg",
-"q": "Alexandre Yersin"
+"v": "d52b9e42",
+"w": 960,
+"h": 638,
+"t": "Cactoblastis Memorial Hall, Boonarga (2006).jpg",
+"by": "Heritage branch staff",
+"lic": "CC BY 3.0",
+"lu": "https://creativecommons.org/licenses/by/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Cactoblastis_Memorial_Hall,_Boonarga_(2006).jpg",
+"q": "Cactoblastis Memorial Hall Boonarga"
 },
 "a2-p1-16": {
 "f": "a2-p1-16.webp",
@@ -385,15 +385,15 @@ EI.imgIndex = {
 },
 "a2-p1-33": {
 "f": "a2-p1-33.webp",
-"v": "df87d14f",
+"v": "b2f0e03f",
 "w": 960,
 "h": 720,
-"t": "Phố Hàng Bồ.JPG",
-"by": "Hoangvantoanajc",
+"t": "Yokosuka Navy Curry DSCN2599 20111026.JPG",
+"by": "Ogiyoshisan",
 "lic": "CC BY-SA 3.0",
 "lu": "https://creativecommons.org/licenses/by-sa/3.0",
-"src": "https://commons.wikimedia.org/wiki/File:Ph%E1%BB%91_H%C3%A0ng_B%E1%BB%93.JPG",
-"q": "pho bo Hanoi"
+"src": "https://commons.wikimedia.org/wiki/File:Yokosuka_Navy_Curry_DSCN2599_20111026.JPG",
+"q": "Yokosuka navy curry"
 },
 "a2-p1-34": {
 "f": "a2-p1-34.webp",
@@ -745,15 +745,15 @@ EI.imgIndex = {
 },
 "a2-p2-09": {
 "f": "a2-p2-09.webp",
-"v": "384770d8",
-"w": 560,
-"h": 810,
-"t": "Dictionarium Annamiticum Lusitanum et Latinum.jpg",
-"by": "Alexandre de Rhodes",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:Dictionarium_Annamiticum_Lusitanum_et_Latinum.jpg",
-"q": "Dictionarium Annamiticum Lusitanum et Latinum"
+"v": "2b0e27f5",
+"w": 960,
+"h": 720,
+"t": "Cherokee Heritage Center - New Hope Church - Bible pages in Cherokee script (2015-05-27 14.09.31 by Wesley Fryer).jpg",
+"by": "Wesley Fryer from Oklahoma City, Oklahoma, USA",
+"lic": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Cherokee_Heritage_Center_-_New_Hope_Church_-_Bible_pages_in_Cherokee_script_(2015-05-27_14.09.31_by_Wesley_Fryer).jpg",
+"q": "Cherokee syllabary"
 },
 "a2-p2-10": {
 "f": "a2-p2-10.webp",
@@ -2017,15 +2017,15 @@ EI.imgIndex = {
 },
 "b1-p2-14": {
 "f": "b1-p2-14.webp",
-"v": "57db47f9",
+"v": "ffcb7ab2",
 "w": 960,
-"h": 856,
-"t": "Son Doong Cave DB (2)-edited.jpg",
-"by": "Dave Bunnell , edited by Cart",
+"h": 640,
+"t": "Veryovkina cave. Babatunda pit.jpg",
+"by": "Petr Lyubimov",
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Son_Doong_Cave_DB_(2)-edited.jpg",
-"q": "Son Doong cave"
+"src": "https://commons.wikimedia.org/wiki/File:Veryovkina_cave._Babatunda_pit.jpg",
+"q": "Veryovkina cave"
 },
 "b1-p2-15": {
 "f": "b1-p2-15.webp",

@@ -3259,6 +3259,30 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Eldfell,_Heimaey,_Islas_Vestman,_Su%C3%B0urland,_Islandia,_2014-08-17,_DD_066.jpg",
 "q": "Eldfell Heimaey volcano"
 },
+"b2-p2-18": {
+"f": "b2-p2-18.webp",
+"v": "daf2716d",
+"w": 960,
+"h": 749,
+"t": "Mary Hunt, believed to be on the left, with a fellow worker inside Peoria’s USDA Northern Regional Research Laboratory, ca. 1943.jpg",
+"by": "United States Department of Agriculture",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Mary_Hunt,_believed_to_be_on_the_left,_with_a_fellow_worker_inside_Peoria%E2%80%99s_USDA_Northern_Regional_Research_Laboratory,_ca._1943.jpg",
+"q": "Northern Regional Research Laboratory Peoria"
+},
+"b2-p2-19": {
+"f": "b2-p2-19.webp",
+"v": "bfc42ea2",
+"w": 960,
+"h": 770,
+"t": "Inflatable dummy weapons - NARA - 292565.jpg",
+"by": "Unknown author Unknown author or not provided",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Inflatable_dummy_weapons_-_NARA_-_292565.jpg",
+"q": "inflatable dummy tank World War II"
+},
 "b2-p3-01": {
 "f": "b2-p3-01.webp",
 "v": "e3e35eec",

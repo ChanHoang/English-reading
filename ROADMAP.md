@@ -72,3 +72,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.15.2** (2026-12-13): B2 · Pass 2, đợt 2: 2 bài (b2-p2-04 Tycho Brahe, Kepler và tám phút cung; b2-p2-05 hàm tổn thất Taguchi và câu chuyện tivi Sony), ôn 40 từ B2 mới gặp một lần, không thêm từ.
 - **v0.15.3** (2026-12-13): B2 · Pass 2: b2-p2-06 kanban và “siêu thị” trong xưởng cơ khí của Toyota (truyền thuyết và ghi chép), ôn 20 từ B2 mới gặp một lần, không thêm từ.
 - **v0.15.4** (2026-12-13): B2 · Pass 2: b2-p2-07 Henry Heinz, chai thủy tinh trong suốt và Đạo luật Thực phẩm 1906, ôn 20 từ B2 mới gặp một lần, không thêm từ.
+- **v0.15.5** (2026-12-13): B2 · Pass 2: b2-p2-08 Francis Galton và cuộc thi đoán cân nặng con bò (1907; đính chính của Wallis 2014). Viết lại b2-p3-11 thành chuyện Enrico Fermi thả giấy ở Trinity và bài toán Fermi (thay chuyện Abraham Wald, chủ dự án đã biết); thay shooting~n bằng roughly.

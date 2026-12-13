@@ -8,7 +8,7 @@ EI.grammar({ id: 'past-perfect', n: 1, level: 'B1', title: 'Past perfect', vi: '
     ['Yes/No question', 'Had + S + V3?', 'Had the meeting started when you arrived? — Yes, it had.', 'Đảo had lên đầu câu.'],
     ['Wh- question', 'Wh- + had + S + V3?', 'What had he done before he moved to Mainz?', 'Từ hỏi + had + chủ ngữ + V3.']
   ],
-  ex: [['Gutenberg, who had worked with metal, had a different idea.', 'Gutenberg, người từng làm việc với kim loại, có một ý tưởng khác.', 'b1-p1-01'], ['Printers in China and Korea had done it much earlier.', 'Thợ in Trung Quốc và Hàn Quốc đã làm điều đó sớm hơn nhiều.', 'b1-p1-01'], ['When the inspector arrived, the operator had already measured ten parts.', 'Khi người kiểm tra đến, người vận hành đã đo xong mười chi tiết.']],
+  ex: [['The translators had worked on it for about seven years, and it became the most important religious book in the English language.', 'Các dịch giả đã làm việc trên nó khoảng bảy năm, và nó trở thành cuốn sách tôn giáo quan trọng nhất trong tiếng Anh.', 'b1-p1-01'], ['Barker’s father had run the same printing house before him, and the family had printed books for the royal family for years.', 'Cha của Barker đã điều hành chính nhà in đó trước ông, và gia đình ông đã in sách cho hoàng gia nhiều năm.', 'b1-p1-01'], ['When the inspector arrived, the operator had already measured ten parts.', 'Khi người kiểm tra đến, người vận hành đã đo xong mười chi tiết.']],
   errors: [['When I arrived, the train already left.', 'When I arrived, the train had already left.', 'Việc “tàu đi” xảy ra trước việc “tôi đến”: cần had + V3. Tiếng Việt chỉ dùng “đã” cho cả hai nên dễ quên.'], ['I had went there before.', 'I had gone there before.', 'Sau had là V3 (gone), không dùng V2 (went).'], ['Yesterday I had finished the report.', 'Yesterday I finished the report.', 'Chỉ một việc trong quá khứ, không có việc nào sau nó: dùng quá khứ đơn.']],
   note: '6 câu: phân biệt với quá khứ đơn là điểm khó nhất, thêm dạng V3 bất quy tắc.',
   q: [
@@ -28,7 +28,7 @@ EI.grammar({ id: 'used-to', n: 2, level: 'B1', title: 'Used to and would', vi: '
     ['Yes/No question', 'Did + S + use to + V?', 'Did you use to live in Hanoi?', 'Câu hỏi cũng dùng use to.'],
     ['would', 'S + would + V (hành động lặp lại)', 'On Sundays, my grandfather would take us to the market.', 'Không dùng would cho tình trạng: KHÔNG nói I would live in Hue.']
   ],
-  ex: [['Before Gutenberg, books in Europe used to be copied by hand.', 'Trước Gutenberg, sách ở châu Âu từng được chép tay.', 'b1-p1-01'], ['We used to measure every part with a caliper; now the CMM does most of the work.', 'Trước đây chúng tôi đo mọi chi tiết bằng thước cặp; giờ máy CMM làm phần lớn công việc.']],
+  ex: [['Type used to be set by hand, one small metal letter at a time.', 'Ngày xưa chữ in được sắp bằng tay, từng con chữ kim loại nhỏ một.', 'b1-p1-01'], ['We used to measure every part with a caliper; now the CMM does most of the work.', 'Trước đây chúng tôi đo mọi chi tiết bằng thước cặp; giờ máy CMM làm phần lớn công việc.']],
   errors: [['I use to play football when I was young.', 'I used to play football when I was young.', 'Câu khẳng định viết used to (có d), dù đọc /juːstə/.'], ['Did you used to work there?', 'Did you use to work there?', 'Sau did, động từ về nguyên mẫu: use to.'], ['I would live in Da Nang.', 'I used to live in Da Nang.', 'would không dùng cho tình trạng (live, have, be).'], ['I used to working at night.', 'I am used to working at night.', 'Quen với = be used to + V-ing, khác used to + V.']],
   note: '6 câu: used to / use to, would chỉ cho hành động, và nhầm với be used to.',
   q: [
@@ -87,7 +87,7 @@ EI.grammar({ id: 'reported-speech', n: 5, level: 'B1', title: 'Reported speech',
     ['Wh- question', 'S + asked + wh- + S + V', '“Where do you work?” → She asked where I worked.', ''],
     ['Order / request', 'S + told/asked + người + to V', '“Please wait.” → He asked me to wait.', 'Mệnh lệnh: told/asked somebody (not) to do.']
   ],
-  ex: [['A future pope saw some of them in 1454 and wrote that you could read them without glasses.', 'Một vị giáo hoàng tương lai thấy vài trang vào năm 1454 và viết rằng người ta có thể đọc chúng mà không cần kính.', 'b1-p1-01'], ['The customer said that the parts had arrived late.', 'Khách hàng nói rằng hàng đã đến muộn.']],
+  ex: [['An old report on the case said that it was one of the two worst mistakes in the book, among many smaller ones.', 'Một bản báo cáo cũ về vụ việc nói rằng đây là một trong hai lỗi tệ nhất của cuốn sách.', 'b1-p1-01'], ['The customer said that the parts had arrived late.', 'Khách hàng nói rằng hàng đã đến muộn.']],
   errors: [['He said me that he was busy.', 'He told me that he was busy. / He said that he was busy.', 'say không có tân ngữ chỉ người ngay sau; dùng tell + người.'], ['She asked me where did I live.', 'She asked me where I lived.', 'Câu hỏi tường thuật không đảo trợ động từ.'], ['He told that the machine is broken.', 'He said that the machine was broken.', 'told cần người phía sau; và lùi thì is → was khi kể lại chuyện đã qua.']],
   note: '7 câu: lùi thì, say/tell, câu hỏi và mệnh lệnh tường thuật — chủ điểm rộng, dùng nhiều trong email công việc.',
   q: [
@@ -108,7 +108,7 @@ EI.grammar({ id: 'gerund-infinitive', n: 6, level: 'B1', title: 'Verb + -ing or 
     ['stop', 'stop doing ≠ stop to do', 'He stopped printing red titles. / He stopped to drink some water.', 'Nghĩa khác nhau hoàn toàn.'],
     ['after a preposition', 'preposition + V-ing', 'Thank you for helping me. She is good at drawing.', '']
   ],
-  ex: [['At first, Gutenberg printed the titles in red, but he stopped doing that because it took too long.', 'Lúc đầu, Gutenberg in tiêu đề bằng mực đỏ, nhưng ông thôi làm vậy vì quá mất thời gian.', 'b1-p1-01'], ['Please remember to send the report before Friday.', 'Nhớ gửi báo cáo trước thứ Sáu nhé.']],
+  ex: [['The printers had to stop selling the book, and most copies were destroyed.', 'Hai thợ in phải ngừng bán sách, và phần lớn các bản bị tiêu hủy.', 'b1-p1-01'], ['Please remember to send the report before Friday.', 'Nhớ gửi báo cáo trước thứ Sáu nhé.']],
   errors: [['I enjoy to work with numbers.', 'I enjoy working with numbers.', 'enjoy + V-ing.'], ['We decided changing the supplier.', 'We decided to change the supplier.', 'decide + to V.'], ['I am interested in learn English.', 'I am interested in learning English.', 'Sau giới từ (in) dùng V-ing.'], ['He stopped to smoke last year.', 'He stopped smoking last year.', 'Bỏ thuốc = stop smoking; stop to smoke = dừng lại để hút.']],
   note: '7 câu: hai nhóm động từ, động từ đổi nghĩa và V-ing sau giới từ.',
   q: [
@@ -130,7 +130,7 @@ EI.grammar({ id: 'modals-deduction', n: 7, level: 'B1', title: 'Must, might, can
     ['Continuous', 'S + must / might + be + V-ing', 'She isn’t answering. She might be driving.', 'Suy đoán việc đang xảy ra.'],
     ['Past', 'S + must / might / can’t + have + V3', 'The pieces might have belonged to a bishop.', 'Suy đoán về việc đã xảy ra trong quá khứ.']
   ],
-  ex: [['Today, a complete copy of one book could sell for more than 35 million dollars.', 'Ngày nay, một bản trọn vẹn của một cuốn sách có thể bán được hơn 35 triệu đô la.', 'b1-p1-01'], ['The reading is 0.5 mm too big; the probe might be dirty.', 'Kết quả đo lớn hơn 0,5 mm; có thể đầu dò bị bẩn.'], ['They might have belonged to a trader, a local leader, a prince or a bishop.', 'Chúng có thể đã thuộc về một thương nhân, một thủ lĩnh địa phương, một hoàng tử hay một giám mục.', 'b1-p1-07']],
+  ex: [['It might have been a simple accident: when you set thousands of letters by hand, it is easy to miss one short word.', 'Có thể đó chỉ là một tai nạn đơn giản: khi sắp hàng nghìn con chữ bằng tay, rất dễ bỏ sót một chữ ngắn.', 'b1-p1-01'], ['The reading is 0.5 mm too big; the probe might be dirty.', 'Kết quả đo lớn hơn 0,5 mm; có thể đầu dò bị bẩn.'], ['They might have belonged to a trader, a local leader, a prince or a bishop.', 'Chúng có thể đã thuộc về một thương nhân, một thủ lĩnh địa phương, một hoàng tử hay một giám mục.', 'b1-p1-07']],
   errors: [['He mustn’t be at home — his car is not here.', 'He can’t be at home — his car is not here.', 'Suy đoán phủ định dùng can’t; mustn’t nghĩa là “không được phép”.'], ['She must to be tired.', 'She must be tired.', 'Sau must không có to.'], ['It might is broken.', 'It might be broken.', 'Sau might là V nguyên mẫu: be.']],
   note: '6 câu: ba mức chắc chắn và lỗi mustn’t / can’t.',
   q: [
@@ -151,7 +151,7 @@ EI.grammar({ id: 'passive-tenses', n: 8, level: 'B1', title: 'Passive in differe
     ['Modal', 'can / must / should be + V3', 'The gauge must be checked every month.', 'Rất hay gặp trong quy trình (MSOP).'],
     ['Past continuous', 'was/were being + V3', 'When I arrived, the parts were being measured.', '']
   ],
-  ex: [['Before Gutenberg, books in Europe used to be copied by hand.', 'Trước Gutenberg, sách ở châu Âu từng được chép tay.', 'b1-p1-01'], ['The samples must be measured at 23 °C.', 'Mẫu phải được đo ở 23 °C.'], ['Your order has been shipped.', 'Đơn hàng của bạn đã được gửi đi.']],
+  ex: [['The printers had to stop selling the book, and most copies were destroyed.', 'Hai thợ in phải ngừng bán sách, và phần lớn các bản bị tiêu hủy.', 'b1-p1-01'], ['The samples must be measured at 23 °C.', 'Mẫu phải được đo ở 23 °C.'], ['Your order has been shipped.', 'Đơn hàng của bạn đã được gửi đi.']],
   errors: [['The parts have measured already.', 'The parts have been measured already.', 'Bị động hoàn thành cần been: have been + V3.'], ['The mold is repairing now.', 'The mold is being repaired now.', 'Khuôn không tự sửa: is being + V3.'], ['The gauge must checked every month.', 'The gauge must be checked every month.', 'Sau động từ khuyết thiếu: be + V3.']],
   note: '7 câu: bốn thì và động từ khuyết thiếu — dạng câu hay dùng trong báo cáo FAI và MSOP.',
   q: [

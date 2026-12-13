@@ -9,7 +9,7 @@ EI.grammar({ id: 'past-simple', n: 1, level: 'A2', title: 'Past simple', vi: 'Th
     ['Wh- question', 'Wh- + did + S + V?', 'Why did the ships follow the small boats?', 'Câu hỏi Wh-: từ hỏi + did + chủ ngữ + V. Hỏi về chủ ngữ thì không dùng did: Who discovered penicillin?'],
     ['be', 'was / were (not)', 'The first oven was enormous. The stakes were under the water.', 'Động từ be không dùng did: was not, were not; Was it…? Were they…?']
   ],
-  ex: [['He left school when he was only twelve years old.', 'Ông nghỉ học khi mới mười hai tuổi.', 'a2-p1-01'], ['The Korean king had to build ships for the war, because the Mongols came from the land and did not know the sea.', 'Vua Triều Tiên phải đóng tàu cho cuộc chiến, vì người Mông Cổ đến từ đất liền và không quen biển.', 'a2-p1-02'], ['Aldrin pushed the pen into the small hole.', 'Aldrin ấn cây bút vào cái lỗ nhỏ.', 'a2-p1-07'], ['Why did it take so long?', 'Vì sao lại lâu đến thế?', 'a2-p1-04']],
+  ex: [['He left school when he was only twelve years old.', 'Ông nghỉ học khi mới mười hai tuổi.', 'a2-p1-01'], ['The Korean king had to build ships for the war, because the Mongols came from the land and did not know the sea.', 'Vua Triều Tiên phải đóng tàu cho cuộc chiến, vì người Mông Cổ đến từ đất liền và không quen biển.', 'a2-p1-02'], ['Aldrin pushed the pen into the small hole.', 'Aldrin ấn cây bút vào cái lỗ nhỏ.', 'a2-p1-07'], ['Why did it work only there?', 'Vì sao nó chỉ có tác dụng ở đó?', 'a2-p1-04']],
   errors: [['He did not went home.', 'He did not go home.', 'Sau did not / Did…? luôn là động từ nguyên mẫu.'], ['Yesterday I go to the factory.', 'Yesterday I went to the factory.', 'Có mốc thời gian quá khứ thì động từ phải ở dạng quá khứ; tiếng Việt không đổi động từ nên rất dễ quên.'], ['Did he was at work?', 'Was he at work?', 'Với be, đảo was/were lên đầu; không dùng did.']],
   note: '7 câu: bốn dạng câu, động từ bất quy tắc và động từ be — chủ điểm rộng và là thì dùng nhiều nhất trong các bài đọc.',
   q: [
@@ -48,7 +48,7 @@ EI.grammar({ id: 'past-simple-vs-continuous', n: 3, level: 'A2', title: 'Past si
     ['Event during', 'while + was/were + V-ing, … V2', 'While the men were sleeping, the engineers looked for a solution.', 'Trong lúc hai ông ngủ, các kỹ sư tìm giải pháp.'],
     ['One after another', 'V2 … and (then) V2', 'He put popcorn near the magnetron and waited.', 'Đặt bắp xuống, rồi chờ: hai việc nối tiếp.']
   ],
-  ex: [['When he came back, some mold was growing on that plate.', 'Khi ông trở về, có nấm mốc đang mọc trên chiếc đĩa đó.', 'a2-p1-04'], ['While fishermen were working near Takashima, they sometimes found old things in their nets, but they did not find the ships themselves.', 'Khi ngư dân làm việc gần Takashima, đôi khi họ thấy đồ cổ trong lưới, nhưng không tìm thấy bản thân những con tàu.', 'a2-p1-02']],
+  ex: [['While he was working on the new drug, his young daughter, Hildegarde, hurt herself, and the cut became badly infected.', 'Trong khi ông đang nghiên cứu thuốc mới, con gái nhỏ của ông bị thương, và vết thương bị nhiễm trùng nặng.', 'a2-p1-04'], ['While fishermen were working near Takashima, they sometimes found old things in their nets, but they did not find the ships themselves.', 'Khi ngư dân làm việc gần Takashima, đôi khi họ thấy đồ cổ trong lưới, nhưng không tìm thấy bản thân những con tàu.', 'a2-p1-02']],
   errors: [['When I was arriving, he cooked.', 'When I arrived, he was cooking.', 'Việc ngắn (arrive) ở quá khứ đơn; việc đang dở (cook) ở quá khứ tiếp diễn.'], ['While he walked, he was finding a pen.', 'While he was walking, he found a pen.', 'Sau while thường là việc dài (tiếp diễn).']],
   note: '4 câu: bài so sánh, mỗi câu buộc phải chọn giữa hai thì trong cùng một tình huống.',
   q: [
@@ -104,7 +104,7 @@ EI.grammar({ id: 'passive', n: 6, level: 'A2', title: 'Passive: is made, was bui
     ['Negative', 'S + be + not + V3', 'The stakes were not seen by the enemy.', 'Thêm not sau be.'],
     ['Question', 'Be + S + V3? / Wh- + be + S + V3?', 'When was the microwave oven invented?', 'Đảo be lên trước chủ ngữ.']
   ],
-  ex: [['It was called the Radarange.', 'Nó được gọi là Radarange.', 'a2-p1-01'], ['Long ago, the animals that we come from were covered in thick hair.', 'Ngày xưa, tổ tiên của chúng ta được bao phủ bởi lớp lông dày.', 'a2-p1-05'], ['He was hurt when bombs fell on the city of Southampton.', 'Ông bị thương khi bom rơi xuống thành phố Southampton.', 'a2-p1-04']],
+  ex: [['It was called the Radarange.', 'Nó được gọi là Radarange.', 'a2-p1-01'], ['Long ago, the animals that we come from were covered in thick hair.', 'Ngày xưa, tổ tiên của chúng ta được bao phủ bởi lớp lông dày.', 'a2-p1-05'], ['The new drug was called Prontosil.', 'Loại thuốc mới được gọi là Prontosil.', 'a2-p1-04']],
   errors: [['The oven was invent in 1945.', 'The oven was invented in 1945.', 'Sau be phải là V3 (thường có -ed). Tiếng Việt không đổi động từ nên hay quên.'], ['The accident was happened yesterday.', 'The accident happened yesterday.', 'happen, die, arrive, appear không có bị động.'], ['It made in Vietnam.', 'It is made in Vietnam.', 'Không được bỏ be.']],
   note: '6 câu: bị động khác hẳn tiếng Việt (“bị/được”) và là cấu trúc người Việt sai nhiều nhất trong báo cáo, nên luyện đủ hiện tại, quá khứ, câu hỏi và động từ không có bị động.',
   q: [
@@ -123,7 +123,7 @@ EI.grammar({ id: 'relative-clauses', n: 7, level: 'A2', title: 'who, which, that
     ['Things', 'noun + that / which + verb', 'a pipe that goes to the ocean', 'đường ống (mà) dẫn ra đại dương'],
     ['As object', 'noun + (that) + S + V', 'the hair that we still have', 'Khi that là tân ngữ, có thể bỏ: the hair we still have.']
   ],
-  ex: [['His research was about bacteria, the very small living things that cause many diseases.', 'Nghiên cứu của ông là về vi khuẩn, những sinh vật rất nhỏ gây ra nhiều bệnh.', 'a2-p1-04'], ['It was the only engine that could lift them off the Moon.', 'Đó là động cơ duy nhất có thể nâng họ rời khỏi Mặt Trăng.', 'a2-p1-07'], ['People who had gold before his visit became a little poorer.', 'Những người có vàng từ trước chuyến thăm nghèo đi một chút.', 'a2-p1-06']],
+  ex: [['The mice that got the red dye lived, and the mice that did not get it died.', 'Những con chuột được dùng chất nhuộm đỏ thì sống, còn những con không được dùng thì chết.', 'a2-p1-04'], ['It was the only engine that could lift them off the Moon.', 'Đó là động cơ duy nhất có thể nâng họ rời khỏi Mặt Trăng.', 'a2-p1-07'], ['People who had gold before his visit became a little poorer.', 'Những người có vàng từ trước chuyến thăm nghèo đi một chút.', 'a2-p1-06']],
   errors: [['The man who he invented it was an engineer.', 'The man who invented it was an engineer.', 'who đã là chủ ngữ; không thêm he.'], ['The machine who makes the parts…', 'The machine that makes the parts…', 'who chỉ dùng cho người.'], ['This is the report that I wrote it.', 'This is the report that I wrote.', 'that đã thay cho it; không lặp lại.']],
   note: '5 câu: who/that, bỏ đại từ lặp, và ghép câu.',
   q: [
@@ -141,7 +141,7 @@ EI.grammar({ id: 'purpose-and-patterns', n: 8, level: 'A2', title: 'to + verb: w
     ['After a noun', 'noun + to + V', 'a method to remove the water', 'một phương pháp để loại bỏ nước'],
     ['With for', 'for + noun', 'He went to the shed for his work.', 'for + danh từ; không nói “for work on it” với nghĩa động từ.']
   ],
-  ex: [['Nobody used penicillin to save a life for more than ten years.', 'Suốt hơn mười năm không ai dùng penicillin để cứu một mạng người.', 'a2-p1-04'], ['Aldrin looked at the wall of switches to find the empty place.', 'Aldrin nhìn lên bảng công tắc để tìm chỗ bị trống.', 'a2-p1-07'], ['To find the explanation, we have to look at animals with thick hair.', 'Để tìm lời giải thích, ta phải nhìn vào những loài vật có lông dày.', 'a2-p1-05']],
+  ex: [['He wanted to publish results from real hospitals first, with many patients.', 'Ông muốn công bố kết quả từ các bệnh viện thật trước, với nhiều bệnh nhân.', 'a2-p1-04'], ['Aldrin looked at the wall of switches to find the empty place.', 'Aldrin nhìn lên bảng công tắc để tìm chỗ bị trống.', 'a2-p1-07'], ['To find the explanation, we have to look at animals with thick hair.', 'Để tìm lời giải thích, ta phải nhìn vào những loài vật có lông dày.', 'a2-p1-05']],
   errors: [['I use a caliper for measure the part.', 'I use a caliper to measure the part.', '“để” + động từ = to + V, không phải for + V.'], ['He went there for to sell noodles.', 'He went there to sell noodles.', 'Không ghép for với to.']],
   note: '4 câu: chủ điểm hẹp, một quy tắc chính và một lỗi rất phổ biến (for + V).',
   q: [
@@ -271,7 +271,7 @@ EI.grammar({ id: 'quantifiers', n: 15, level: 'A2', title: 'much, many, a few, a
     ['Both', 'a lot of / some / any + noun', 'a lot of hope · a lot of people', 'Dùng được cho cả hai.'],
     ['One piece', 'a piece of + uncountable', 'a piece of equipment · a piece of evidence', 'Muốn đếm danh từ không đếm được thì dùng a piece of.']
   ],
-  ex: [['The mold made only a very small amount of the drug.', 'Nấm mốc chỉ tạo ra một lượng thuốc rất nhỏ.', 'a2-p1-04'], ['He tried one method after another, and he failed many times.', 'Ông thử hết phương pháp này đến phương pháp khác, và thất bại nhiều lần.', 'a2-p1-08'], ['The skin around each hair goes up a little.', 'Vùng da quanh mỗi sợi lông nhô lên một chút.', 'a2-p1-05']],
+  ex: [['Most chemicals failed: the mice did not get better.', 'Phần lớn hóa chất thất bại: chuột không khỏe lên.', 'a2-p1-04'], ['He tried one method after another, and he failed many times.', 'Ông thử hết phương pháp này đến phương pháp khác, và thất bại nhiều lần.', 'a2-p1-08'], ['The skin around each hair goes up a little.', 'Vùng da quanh mỗi sợi lông nhô lên một chút.', 'a2-p1-05']],
   errors: [['many equipments', 'a lot of equipment', 'equipment không đếm được: không thêm s, không dùng many.'], ['How much parts did you measure?', 'How many parts did you measure?', 'parts đếm được → How many.'], ['I have few time.', 'I have little time.', 'time (thời gian) không đếm được → little.'], ['a large amount of people', 'a large number of people', 'amount cho không đếm được; number cho đếm được.']],
   note: '6 câu: phải nắm cả quy tắc lẫn danh sách danh từ không đếm được hay gặp trong công việc (equipment, information, evidence, research).',
   q: [

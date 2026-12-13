@@ -79,7 +79,7 @@ size|n|/saɪz/|how big or small something is|What {size} are these shoes?|the si
 gap|n|/ɡæp/|a small open space between two things|There is a small {gap} between the door and the floor.|a gap between; fill a gap|khe hở, khoảng trống|2||
 alone|adj, adv|/əˈloʊn/|with no other people or things|I like to work {alone} in the morning.|live alone; all alone|một mình|2|alone = một mình (không buồn). lonely = cô đơn. Không đứng trước danh từ: không nói “an alone man”.|
 narrow|adj|/ˈnæroʊ/|not wide; with only a short distance from one side to the other|The street is too {narrow} for a truck.|a narrow street; a narrow gap|hẹp|2|Trái nghĩa: wide.|
-# ---- a2-p1-04 The Medicine That Waited Ten Years
+# ---- a2-p1-04 The Red Medicine
 disease|n|/dɪˈziːz/|a medical problem in the body that makes a person, an animal or a plant sick|Heart {disease} is common in older people.|heart disease; a serious disease|bệnh, bệnh tật|2|Hai chữ s đều đọc /z/: di-ZEEZ.|
 medicine|n|/ˈmedɪsn/|something that you take to make you better when you are ill|Take this {medicine} after dinner.|take medicine; study medicine|thuốc; y học|2|Dùng take medicine, không nói “drink medicine”. Đọc hai hoặc ba âm tiết: MED-sn.|medical (adj)
 drug|n|/drʌɡ/|a medicine, or a thing that people use to make a medicine|This new {drug} helps people with heart problems.|a new drug; take drugs|thuốc (dược phẩm); ma túy|2|drug còn có nghĩa ma túy; ngữ cảnh cho biết nghĩa nào.|

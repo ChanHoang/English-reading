@@ -3207,6 +3207,30 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Atlas_Agena_with_Mariner_1.jpg",
 "q": "Atlas Agena rocket launch 1962"
 },
+"b2-p2-11": {
+"f": "b2-p2-11.webp",
+"v": "4341a4d2",
+"w": 512,
+"h": 768,
+"t": "The famous crack in the Liberty Bell is really a repair job. In 1846, workmen widened a thin crack using a repair called \"stop (1a2f76b0-155d-451f-67ff-067dedba95a4).jpg",
+"by": "NPS photo",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:The_famous_crack_in_the_Liberty_Bell_is_really_a_repair_job._In_1846,_workmen_widened_a_thin_crack_using_a_repair_called_%22stop_(1a2f76b0-155d-451f-67ff-067dedba95a4).jpg",
+"q": "Liberty Bell crack close-up"
+},
+"b2-p2-12": {
+"f": "b2-p2-12.webp",
+"v": "426c15b0",
+"w": 960,
+"h": 638,
+"t": "Aswan Nile R23.jpg",
+"by": "Marc Ryckaert ( MJJR )",
+"lic": "CC BY 3.0",
+"lu": "https://creativecommons.org/licenses/by/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Aswan_Nile_R23.jpg",
+"q": "Aswan Nile Egypt"
+},
 "b2-p3-01": {
 "f": "b2-p3-01.webp",
 "v": "e3e35eec",

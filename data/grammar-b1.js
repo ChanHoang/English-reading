@@ -173,7 +173,7 @@ EI.grammar({ id: 'third-conditional', n: 9, level: 'B1', title: 'Third condition
     ['Question', 'What would + S + have + V3 + if …?', 'What would you have done if the CMM had broken?', ''],
     ['Possible result', 'If + S + had + V3, S + could/might have + V3', 'If we had sent the parts earlier, they might have arrived on time.', 'could have = đã có thể; might have = có lẽ đã.']
   ],
-  ex: [['If I had known about the meeting, I would have come.', 'Nếu tôi biết về cuộc họp thì tôi đã đến (nhưng tôi không biết).'], ['If the tank had been tested, the disaster might not have happened.', 'Nếu bồn chứa được kiểm tra, có lẽ thảm họa đã không xảy ra.'], ['If he had seen the drawing move, he would not have lost the game.', 'Nếu ông nhìn ra nước cầm hòa, ông đã không thua ván đó.', 'b1-p1-29']],
+  ex: [['If I had known about the meeting, I would have come.', 'Nếu tôi biết về cuộc họp thì tôi đã đến (nhưng tôi không biết).'], ['If the tank had been tested, the disaster might not have happened.', 'Nếu bồn chứa được kiểm tra, có lẽ thảm họa đã không xảy ra.'], ['If the doors had shown an empty cabinet, the trick would not have worked.', 'Nếu cánh cửa để lộ một chiếc tủ trống, mánh khóe đã không thành công.', 'b1-p1-29']],
   errors: [['If I would have known, I would have helped.', 'If I had known, I would have helped.', 'Không dùng would trong vế if: If + had + V3.'], ['If he had came earlier, he would have seen it.', 'If he had come earlier, he would have seen it.', 'Sau had dùng V3: come – came – come.'], ['If we had left on time, we would catch the train.', 'If we had left on time, we would have caught the train.', 'Kết quả trong quá khứ: would have + V3.']],
   note: '6 câu: hai vế đều lùi về quá khứ; lỗi hay gặp là đặt would vào vế if.',
   q: [

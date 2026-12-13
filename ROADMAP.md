@@ -26,6 +26,7 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 | v0.14 | Career, phần 2 | 10 bài Career nữa (car-11 … 20): 5 bài giới thiệu và giao tiếp (elevator pitch, ngày đầu với nhóm mới, họp khởi động, email giới thiệu, trình bày kết quả FAI) và 5 bài kỹ thuật (dụng cụ cầm tay, thử khuôn, PPAP, nhiệt độ 20 °C, 8D); 150 từ CAREER mới | Xong (2026-12-03) |
 | v0.15 | B2 · Pass 3 | 15 bài đọc dài (1.600–2.000 từ), không thêm từ mới; 375 từ B2 ôn lại, lấy ngẫu nhiên trong toàn bộ từ B2 (`tasks/v0.11.md`) | Xong (2026-12-13) |
 | v0.16 | B2 · Pass 2 | Khoảng 15 chuyện mới (1.000–1.300 từ), không thêm từ mới; ôn các từ B2 chỉ gặp ở một bài Pass 1, giống A2 · Pass 2 và B1 · Pass 2 (`tasks/v0.16.md`) | Xong (2026-12-13) |
+| v0.17 | B2 · Pass 2, đợt 2 | 15 chuyện mới (b2-p2-16 … 30, 1.000–1.300 từ), không thêm từ mới; 300 từ B2 mới gặp một lần được ôn (`tasks/v0.17.md`) | Xong (2026-12-13) |
 
 **Pass 3** (chủ dự án, 2026-11-29): giữ nguyên số từ của mỗi bài Pass 1; thay vì giảm từ, thêm một lượt chuyện mới chỉ dùng từ đã học, chọn chuyện lạ và có ích để đọc thấy hứng thú. Quy định ở `tasks/v0.11.md`.
 
@@ -95,3 +96,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.16.17** (2026-12-13): B2 · Pass 2, đợt 2: b2-p2-24 sập cầu Tay năm 1879 — không tính tải trọng gió, khuyết tật gang bị trám, bu lông lỏng trong lỗ và nứt mỏi (nghiên cứu 2002), b2-p2-25 Bá tước Rumford làm nước sôi bằng ma sát khi khoan nòng pháo (1798) và tranh luận về “chất nhiệt”. Mỗi bài ôn 20 từ B2 mới gặp một lần.
 - **v0.16.18** (2026-12-13): B2 · Pass 2, đợt 2: b2-p2-26 thang sức gió Beaufort — từ lượng buồm của chiến hạm (1805/1806) đến cấp 13–17 cho bão nhiệt đới, b2-p2-27 nhiệt lượng kế hô hấp của Atwater (từ 1896) và nguồn gốc hệ số 4-9-4 trên nhãn thực phẩm. Mỗi bài ôn 20 từ B2 mới gặp một lần.
 - **v0.16.19** (2026-12-13): B2 · Pass 2, đợt 2: b2-p2-28 nâng khu trung tâm Chicago bằng hàng nghìn kích vít để xây cống (1858–1865), b2-p2-29 huyền thoại “bút không gian triệu đô” — bút chì 128,89 đô của NASA năm 1965 và bút Fisher do tư nhân phát triển. Mỗi bài ôn 20 từ B2 mới gặp một lần.
+- **v0.17** (2026-12-13): B2 · Pass 2, đợt 2 hoàn tất (15 bài b2-p2-16 … 30, 300 từ B2 ôn lại). Bài cuối b2-p2-30: Méchain đo vĩ độ Barcelona hai lần không khớp và giấu sai số khi xác định mét (1792–1804); thay cho chuyện trò lừa Dreadnought đã dự kiến. Xem `DECISIONS.md` §50.

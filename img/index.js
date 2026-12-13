@@ -1365,15 +1365,15 @@ EI.imgIndex = {
 },
 "b1-p1-13": {
 "f": "b1-p1-13.webp",
-"v": "f63e17de",
+"v": "cb37c50d",
 "w": 960,
 "h": 720,
-"t": "First Web Server.jpg",
-"by": "User:Coolcaesar at en.wikipedia",
-"lic": "CC BY-SA 3.0",
-"lu": "http://creativecommons.org/licenses/by-sa/3.0/",
-"src": "https://commons.wikimedia.org/wiki/File:First_Web_Server.jpg",
-"q": "first web server NeXT CERN"
+"t": "Minitel B1 terminal 1986 02.JPG",
+"by": "Philafrenzy",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Minitel_B1_terminal_1986_02.JPG",
+"q": "Minitel terminal"
 },
 "b1-p1-14": {
 "f": "b1-p1-14.webp",
@@ -1389,15 +1389,15 @@ EI.imgIndex = {
 },
 "b1-p1-15": {
 "f": "b1-p1-15.webp",
-"v": "76de61c2",
-"w": 828,
-"h": 494,
-"t": "Edmund Hillary and Tenzing Norgay.jpg",
-"by": "Jamling Tenzing Norgay",
-"lic": "CC BY-SA 3.0",
-"lu": "https://creativecommons.org/licenses/by-sa/3.0",
-"src": "https://commons.wikimedia.org/wiki/File:Edmund_Hillary_and_Tenzing_Norgay.jpg",
-"q": "Tenzing Norgay Hillary Everest 1953"
+"v": "b9e5f4ab",
+"w": 960,
+"h": 720,
+"t": "Kangchenjunga Mountain view from Darjeeling.jpg",
+"by": "Samakhtar",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Kangchenjunga_Mountain_view_from_Darjeeling.jpg",
+"q": "Kangchenjunga mountain from Darjeeling"
 },
 "b1-p1-16": {
 "f": "b1-p1-16.webp",

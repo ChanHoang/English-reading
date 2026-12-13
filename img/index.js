@@ -469,15 +469,15 @@ EI.imgIndex = {
 },
 "a2-p1-40": {
 "f": "a2-p1-40.webp",
-"v": "be8ac471",
-"w": 811,
-"h": 505,
-"t": "Posta Romana - 1959 - Laika 120 B.jpg",
-"by": "Colectivul Dumitrana",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:Posta_Romana_-_1959_-_Laika_120_B.jpg",
-"q": "Laika"
+"v": "77bb12bc",
+"w": 960,
+"h": 720,
+"t": "Kaldari Phidippus johnsoni female 05.jpg",
+"by": "Kaldari",
+"lic": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"src": "https://commons.wikimedia.org/wiki/File:Kaldari_Phidippus_johnsoni_female_05.jpg",
+"q": "Phidippus johnsoni jumping spider"
 },
 "a2-p1-41": {
 "f": "a2-p1-41.webp",
@@ -576,16 +576,8 @@ EI.imgIndex = {
 "q": "baseball game stadium"
 },
 "a2-p1-49": {
-"f": "a2-p1-49.webp",
-"v": "b20d9338",
-"w": 960,
-"h": 1339,
-"t": "AnneFrankHouse Bookcase.jpg",
-"by": "Bungle",
-"lic": "CC BY-SA 3.0",
-"lu": "https://creativecommons.org/licenses/by-sa/3.0",
-"src": "https://commons.wikimedia.org/wiki/File:AnneFrankHouse_Bookcase.jpg",
-"q": "Anne Frank House Achterhuis"
+"q": "Victorian kitchen servants basement",
+"f": ""
 },
 "a2-p1-50": {
 "f": "a2-p1-50.webp",
@@ -780,16 +772,8 @@ EI.imgIndex = {
 "q": "Roughs Tower Sealand fort"
 },
 "a2-p2-12": {
-"f": "a2-p2-12.webp",
-"v": "e789e3be",
-"w": 800,
-"h": 600,
-"t": "Rescue equipment in Tham Luang entrance chamber (cropped3).jpg",
-"by": "NBT",
-"lic": "CC BY 3.0",
-"lu": "https://creativecommons.org/licenses/by/3.0",
-"src": "https://commons.wikimedia.org/wiki/File:Rescue_equipment_in_Tham_Luang_entrance_chamber_(cropped3).jpg",
-"q": "Tham Luang"
+"q": "Quecreek mine rescue capsule",
+"f": ""
 },
 "a2-p2-13": {
 "f": "a2-p2-13.webp",

@@ -3283,6 +3283,30 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Inflatable_dummy_weapons_-_NARA_-_292565.jpg",
 "q": "inflatable dummy tank World War II"
 },
+"b2-p2-20": {
+"f": "b2-p2-20.webp",
+"v": "c28b4988",
+"w": 960,
+"h": 682,
+"t": "Patricia Lake, Jasper (7743170566).jpg",
+"by": "InSapphoWeTrust from Los Angeles, California, USA",
+"lic": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Patricia_Lake,_Jasper_(7743170566).jpg",
+"q": "Patricia Lake Jasper"
+},
+"b2-p2-21": {
+"f": "b2-p2-21.webp",
+"v": "001a0054",
+"w": 697,
+"h": 925,
+"t": "Shasta Dam, California in June 1942 construction detail, from- Central tower from which cable buckets carry materials 1a34232v (cropped).jpg",
+"by": "Russell Lee",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Shasta_Dam,_California_in_June_1942_construction_detail,_from-_Central_tower_from_which_cable_buckets_carry_materials_1a34232v_(cropped).jpg",
+"q": "Kodak color film 1950s"
+},
 "b2-p3-01": {
 "f": "b2-p3-01.webp",
 "v": "e3e35eec",

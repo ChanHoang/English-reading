@@ -1027,6 +1027,30 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Frankfurt_Kitchen,_Grete_Schutte-Lihotzky,_Vienna,_1928,_spruce,_linoleum,_aluminum,_ceramic_-_Germanisches_Nationalmuseum_-_Nuremberg,_Germany_-_DSC02409.jpg",
 "q": "Frankfurt kitchen Schütte-Lihotzky"
 },
+"a2-p2-34": {
+"f": "a2-p2-34.webp",
+"v": "16784fde",
+"w": 800,
+"h": 1246,
+"t": "Hôtel Savoy The Strand Londres - edited.jpg",
+"by": "Photo by CVB , edited and cropped by Cart",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Savoy_The_Strand_Londres_-_edited.jpg",
+"q": "Savoy Hotel London Strand entrance"
+},
+"a2-p2-35": {
+"f": "a2-p2-35.webp",
+"v": "206e2295",
+"w": 800,
+"h": 696,
+"t": "Shirley Temple star (Hollywood Walk of Fame stars).jpg",
+"by": "Alexis Doine",
+"lic": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"src": "https://commons.wikimedia.org/wiki/File:Shirley_Temple_star_(Hollywood_Walk_of_Fame_stars).jpg",
+"q": "Shirley Temple Hollywood Walk of Fame star"
+},
 "a2-p3-01": {
 "f": "a2-p3-01.webp",
 "v": "e4d71b28",

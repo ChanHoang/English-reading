@@ -710,3 +710,9 @@ Yêu cầu của chủ dự án và cách làm:
 - Mỗi bài có góc đo lường cho chủ dự án khi có thể: dung sai lắp bu lông (cầu Tay), hiệu chuẩn bằng giá trị đã biết (Atwater), định nghĩa mức bằng điều quan sát được (Beaufort), hỏi con số gồm những gì (bút không gian), báo cáo cả hai kết quả và sai số hệ thống (Méchain). Các so sánh này ghi là nhận định của người viết.
 - Không đổi mã ứng dụng (chỉ số phiên bản và bộ nhớ đệm, v0.17, `english-improve-v71`).
 
+## 51. Lộ trình bổ sung v0.18–v0.20 (2026-12-14)
+
+- Chủ dự án hỏi “bây giờ tất cả các từ vựng đã có 2 lần lặp lại phải không?”. Đếm ngày 2026-12-14 (số bài có đánh dấu từ, gồm lần gặp kèm): A2 812/843 ở ≥ 2 bài (31 còn một bài), B1 567/802 (235), B2 980/1.423 (443), Career 1/300 (299). Chủ dự án: “Tạo lộ trình bổ sung cho các phần A2, B1, B2.”
+- Thêm v0.18 (A2 · Pass 2 đợt 2, 2 bài), v0.19 (B1 · Pass 2 đợt 2, 12 bài), v0.20 (B2 · Pass 2 đợt 3, 22 bài). Quy định như các đợt Pass 2 trước và §49; chuyện dự kiến đã grep, phải kiểm lại khi viết. Kế hoạch chung ở `tasks/v0.18.md`.
+- Từ chức năng hoặc nghĩa phụ khó đặt làm mục tiêu (by~adv, that~adv, nor, ought, upon…) và từ nhạy cảm chỉ dùng khi câu tự nhiên; số không đặt được sẽ ghi lại khi kết thúc. Career không thuộc lộ trình này.
+

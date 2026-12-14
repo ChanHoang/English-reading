@@ -1003,6 +1003,30 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Panhard_%26_Levassor,_BL_539,_London_to_Brighton_veteran_car_run_2013_(Crawley_paddock_-_geograph.org.uk_-_3730794).jpg",
 "q": "London to Brighton Veteran Car Run"
 },
+"a2-p2-32": {
+"f": "a2-p2-32.webp",
+"v": "3d814117",
+"w": 960,
+"h": 717,
+"t": "Plante display Hockey Hall of Fame.jpg",
+"by": "Michael Pick from Brooklyn, United States",
+"lic": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Plante_display_Hockey_Hall_of_Fame.jpg",
+"q": "Jacques Plante goalie mask Hockey Hall of Fame"
+},
+"a2-p2-33": {
+"f": "a2-p2-33.webp",
+"v": "dfee0b2b",
+"w": 960,
+"h": 640,
+"t": "Frankfurt Kitchen, Grete Schutte-Lihotzky, Vienna, 1928, spruce, linoleum, aluminum, ceramic - Germanisches Nationalmuseum - Nuremberg, Germany - DSC02409.jpg",
+"by": "Daderot",
+"lic": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"src": "https://commons.wikimedia.org/wiki/File:Frankfurt_Kitchen,_Grete_Schutte-Lihotzky,_Vienna,_1928,_spruce,_linoleum,_aluminum,_ceramic_-_Germanisches_Nationalmuseum_-_Nuremberg,_Germany_-_DSC02409.jpg",
+"q": "Frankfurt kitchen Schütte-Lihotzky"
+},
 "a2-p3-01": {
 "f": "a2-p3-01.webp",
 "v": "e4d71b28",

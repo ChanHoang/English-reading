@@ -1067,6 +1067,22 @@ EI.imgIndex = {
 "q": "Horace Wells memorial Bushnell Park Hartford",
 "f": ""
 },
+"a2-p2-38": {
+"q": "Ramanujan Hardy plaque Colinette Road Putney 1729",
+"f": ""
+},
+"a2-p2-39": {
+"f": "a2-p2-39.webp",
+"v": "797fd1eb",
+"w": 960,
+"h": 640,
+"t": "Mumbai, lavatoi al mahalaxmi dhobi ghat 05.jpg",
+"by": "Sailko",
+"lic": "CC BY 3.0",
+"lu": "https://creativecommons.org/licenses/by/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Mumbai,_lavatoi_al_mahalaxmi_dhobi_ghat_05.jpg",
+"q": "Mahalaxmi Dhobi Ghat Mumbai"
+},
 "a2-p3-01": {
 "f": "a2-p3-01.webp",
 "v": "e4d71b28",

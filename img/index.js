@@ -1051,6 +1051,22 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Shirley_Temple_star_(Hollywood_Walk_of_Fame_stars).jpg",
 "q": "Shirley Temple Hollywood Walk of Fame star"
 },
+"a2-p2-36": {
+"f": "a2-p2-36.webp",
+"v": "30422a28",
+"w": 960,
+"h": 553,
+"t": "1959 Volvo PV544.jpg",
+"by": "TTTNIS",
+"lic": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"src": "https://commons.wikimedia.org/wiki/File:1959_Volvo_PV544.jpg",
+"q": "Volvo PV544 1959"
+},
+"a2-p2-37": {
+"q": "Horace Wells memorial Bushnell Park Hartford",
+"f": ""
+},
 "a2-p3-01": {
 "f": "a2-p3-01.webp",
 "v": "e4d71b28",

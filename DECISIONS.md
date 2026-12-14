@@ -716,3 +716,11 @@ Yêu cầu của chủ dự án và cách làm:
 - Thêm v0.18 (A2 · Pass 2 đợt 2, 2 bài), v0.19 (B1 · Pass 2 đợt 2, 12 bài), v0.20 (B2 · Pass 2 đợt 3, 22 bài). Quy định như các đợt Pass 2 trước và §49; chuyện dự kiến đã grep, phải kiểm lại khi viết. Kế hoạch chung ở `tasks/v0.18.md`.
 - Từ chức năng hoặc nghĩa phụ khó đặt làm mục tiêu (by~adv, that~adv, nor, ought, upon…) và từ nhạy cảm chỉ dùng khi câu tự nhiên; số không đặt được sẽ ghi lại khi kết thúc. Career không thuộc lộ trình này.
 
+## 52. v0.18: A2 · Pass 2, đợt 2 — mọi từ A2 gặp ít nhất hai lần (2026-12-14)
+
+- Chủ dự án: “tôi đã biết radium girl, và hệ màu pantone hãy thay bằng chuyện khác. đồng thời thực hiện A2. và career sẽ không ở trong lộ trình khi nào cần tôi sẽ nói”. Hai chuyện B2 dự kiến được thay (b2-p2-31: Sputnik và tín hiệu Doppler; b2-p2-45: USAir 427 và van bánh lái). Career không thuộc lộ trình; chỉ làm khi chủ dự án yêu cầu.
+- 10 bài a2-p2-30 … 39 (v0.17.1 … v0.17.4 và v0.18) cho 31 từ A2 còn mới gặp một lần: nhẫn trên củ cà rốt, Luật Cờ đỏ, mặt nạ thủ môn Jacques Plante, căn bếp Frankfurt, khách sạn Savoy, Shirley Temple, dây an toàn ba điểm Volvo, Horace Wells và khí gây cười, Ramanujan và taxi số 1729, Dhobi Ghat ở Mumbai. Kế hoạch ban đầu là 2 bài, nhưng 31 từ rời rạc (lorry, cooker, dentist, hockey, guy…) không ghép được vào ít chuyện thật, nên mỗi bài chỉ 1–6 từ mục tiêu. Kết quả: 843/843 mục từ A2 có ở ít nhất hai bài.
+- Mục từ Anh-Anh dạy theo chính tả Mỹ trong bài (jewelry, behavior, math) như quy định cũ; lorry, cooker giữ từ Anh trong chuyện ở Anh/Đức. `number` (động từ) không đặt làm mục tiêu ở bài Ramanujan vì bài có nhiều `number` danh từ trong câu trích dẫn (công cụ không phân biệt nghĩa với mục từ không có khóa nghĩa); chuyển sang bài Dhobi Ghat, nơi tránh dùng danh từ number.
+- Khi rà lại đã bỏ các câu không có nguồn (khán giả New York “không tin vào mắt mình”, “nhiều người cười Plante”, “huấn luyện viên ghét lối chơi”, “người dân Brighton ra xem xe”, “Lena không mua nhẫn mới”, “phòng nhìn ra sông được ưa chuộng nhất”), thay bằng chi tiết có nguồn. Chi tiết bạo lực, tự tử và sức khỏe nhạy cảm của nhân vật (cái chết của Woolf Joel, cuối đời Horace Wells) không đưa vào bài.
+- Không đổi mã ứng dụng (chỉ số phiên bản và bộ nhớ đệm, v0.18, `english-improve-v76`).
+

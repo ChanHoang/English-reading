@@ -27,7 +27,7 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 | v0.15 | B2 · Pass 3 | 15 bài đọc dài (1.600–2.000 từ), không thêm từ mới; 375 từ B2 ôn lại, lấy ngẫu nhiên trong toàn bộ từ B2 (`tasks/v0.11.md`) | Xong (2026-12-13) |
 | v0.16 | B2 · Pass 2 | Khoảng 15 chuyện mới (1.000–1.300 từ), không thêm từ mới; ôn các từ B2 chỉ gặp ở một bài Pass 1, giống A2 · Pass 2 và B1 · Pass 2 (`tasks/v0.16.md`) | Xong (2026-12-13) |
 | v0.17 | B2 · Pass 2, đợt 2 | 15 chuyện mới (b2-p2-16 … 30, 1.000–1.300 từ), không thêm từ mới; 300 từ B2 mới gặp một lần được ôn (`tasks/v0.17.md`) | Xong (2026-12-13) |
-| v0.18 | A2 · Pass 2, đợt 2 | 2 bài (600–800 từ) cho 31 từ A2 còn mới gặp ở một bài (`tasks/v0.18.md`) | Kế hoạch |
+| v0.18 | A2 · Pass 2, đợt 2 | 10 bài (a2-p2-30 … 39, 600–800 từ) cho 31 từ A2 còn mới gặp ở một bài: **mọi từ A2 có ở ít nhất hai bài** (`tasks/v0.18.md`) | Xong (2026-12-14) |
 | v0.19 | B1 · Pass 2, đợt 2 | 12 bài (800–1.000 từ), khoảng 200/235 từ B1 còn mới gặp ở một bài (`tasks/v0.18.md`) | Kế hoạch |
 | v0.20 | B2 · Pass 2, đợt 3 | 22 bài (1.000–1.300 từ, 20 từ/bài), khoảng 420/443 từ B2 còn mới gặp ở một bài (`tasks/v0.18.md`) | Kế hoạch |
 
@@ -106,3 +106,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.17.2** (2026-12-14): A2 · Pass 2, đợt 2: a2-p2-32 Jacques Plante và chiếc mặt nạ thủ môn khúc côn cầu (1959), a2-p2-33 căn bếp Frankfurt của Margarete Schütte-Lihotzky — bếp 1,9 × 3,4 m thiết kế theo cách nhà máy đếm bước chân (1926). Ôn 6 từ A2 mới gặp một lần.
 - **v0.17.3** (2026-12-14): A2 · Pass 2, đợt 2: a2-p2-34 khách sạn Savoy ở London (1889) — cung điện cũ, thang máy “phòng đi lên”, American Bar và mèo gỗ Kaspar; a2-p2-35 Shirley Temple — 56 lọn tóc xoăn, khóc theo yêu cầu, sau làm đại sứ. Ôn 10 từ A2 mới gặp một lần.
 - **v0.17.4** (2026-12-14): A2 · Pass 2, đợt 2: a2-p2-36 Nils Bohlin và dây an toàn ba điểm Volvo để bằng sáng chế mở (1959), a2-p2-37 nha sĩ Horace Wells thử khí gây cười để nhổ răng không đau (1844–1845). Ôn 3 từ A2 mới gặp một lần.
+- **v0.18** (2026-12-14): A2 · Pass 2, đợt 2 hoàn tất: a2-p2-38 Ramanujan, Hardy và chiếc taxi số 1729; a2-p2-39 Dhobi Ghat ở Mumbai, nơi mỗi món đồ giặt được đánh số. Cả đợt 10 bài (a2-p2-30 … 39), 31 từ A2: **mọi từ A2 có ở ít nhất hai bài**. Xem `DECISIONS.md` §52.

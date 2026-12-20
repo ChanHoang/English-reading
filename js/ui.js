@@ -7,6 +7,8 @@ let S, run = null, sh = null, viOpen = false, openVi = new Set(), toastT = 0, lp
 let vmOpen = new Set(), lastLv = null;   // word list: words whose Vietnamese meaning is open (this visit only); the level last shown
 /* one button that stays in the same place: the meaning opens beside it, the same button closes it */
 const viT = (open, vi, a, w) => '<div class="vit"><button class="btn small' + (open ? ' on' : '') + '" data-a="' + a + '"' + (w ? ' data-w="' + esc(w) + '"' : '') + ' aria-pressed="' + open + '">' + ic(open ? 'eyeoff' : 'eye') + (open ? 'Hide meaning' : 'Show meaning') + '</button>' + (open ? '<b class="vim">' + esc(vi) + '</b>' : '') + '</div>';
+// a word's example sentence with a listen button; its Vietnamese translation shows together with the word's meaning (Show meaning)
+const exQ = (e, open) => '<p class="exq">' + mark(e.exPlain, e.exSurf) + ' <button class="btn icon ghost" data-a="say" data-t="' + esc(e.exPlain) + '" aria-label="Hear the example">' + ic('phones') + '</button></p>' + (open && e.exVi ? '<p class="viline exvi">' + esc(e.exVi) + '</p>' : '');
 const P = { on: false, i: 0, seq: 0, rid: null };                 // reading player
 const rec = { mr: null, chunks: [], url: null, on: false, err: '' }; // speak-along recorder (memory only)
 const LV = ['A2', 'B1', 'B2', 'C1'];
@@ -384,7 +386,7 @@ function vWord(e) {
   const r = S.words[e.w], st = EI.status(e.w);
   let h = '<div class="ph"><p class="eyebrow">' + lvName(e.level) + ' · ' + esc(e.pos) + '</p><div class="word-h"><h1>' + esc(e.hw) + '</h1><span class="ipa">' + esc(e.ipa) + '</span>' +
     '<button class="btn icon" data-a="say" data-t="' + esc(e.hw) + '" aria-label="Hear the word">' + ic('phones') + '</button><span class="chip"><i class="st ' + st + '"></i>' + st + '</span><span class="small">' + cambA(e.w, 'Cambridge Dictionary') + '</span></div></div>';
-  h += '<p class="def">' + esc(e.def) + '</p>' + viT(viOpen, e.vi, 'showVi') + '<p class="exq">' + mark(e.exPlain, e.exSurf) + ' <button class="btn icon ghost" data-a="say" data-t="' + esc(e.exPlain) + '" aria-label="Hear the example">' + ic('phones') + '</button></p>';
+  h += '<p class="def">' + esc(e.def) + '</p>' + viT(viOpen, e.vi, 'showVi') + exQ(e, viOpen);
   if (e.col.length || e.fam) h += '<dl class="kv">' + (e.col.length ? '<dt>Often with</dt><dd>' + esc(e.col.join(' · ')) + '</dd>' : '') + (e.fam ? '<dt>Word family</dt><dd>' + esc(e.fam) + '</dd>' : '') + '</dl>';
   if (e.note) h += '<p class="note vi">' + esc(e.note) + '</p>';
   h += '<div class="rowg"><button class="btn" data-a="wReview" data-w="' + esc(e.w) + '">Review</button><button class="btn' + (st === 'Known' ? ' on' : '') + '" data-a="wKnown" data-w="' + esc(e.w) + '">' + (st === 'Known' ? 'Known ✓ (tap to undo)' : 'Known') + '</button></div>' +
@@ -526,7 +528,7 @@ function vLesson(r) {
       const e = EI.W[w]; if (!e) return '';
       if (EI.status(w) === 'Known') return '<div class="lw known"><div class="rowg"><b>' + esc(e.hw) + '</b><span class="chip">Known</span><button class="btn ghost" data-a="lKnown" data-w="' + esc(w) + '">undo</button></div></div>';
       return '<div class="lw"><div class="rowg"><b class="def">' + esc(e.hw) + '</b><span class="small muted">' + esc(e.pos) + '</span><span class="ipa">' + esc(e.ipa) + '</span><button class="btn icon ghost" data-a="say" data-t="' + esc(e.hw) + '" aria-label="Hear the word">' + ic('phones') + '</button><span class="small">' + cambA(w, 'Cambridge') + '</span><button class="btn ghost" style="margin-left:auto" data-a="lKnown" data-w="' + esc(w) + '">Known</button></div>' +
-        '<p>' + esc(e.def) + '</p>' + viT(openVi.has(w), e.vi, 'lVi', w) + '<p class="exq">' + mark(e.exPlain, e.exSurf) + '</p></div>'; }).join('') + '</section>' +
+        '<p>' + esc(e.def) + '</p>' + viT(openVi.has(w), e.vi, 'lVi', w) + exQ(e, openVi.has(w)) + '</div>'; }).join('') + '</section>' +
       (also.length ? '<details class="card also"><summary><b>Also in this story</b> <span class="small muted">· ' + also.length + ' words, met only</span></summary><p class="vi">Các từ này có trong bài nhưng không phải từ trọng tâm: không cần học trước và không bị hỏi trong Practice. Bấm vào từ trong bài để xem nghĩa; muốn ôn thì bấm “Add to my review”.</p><div class="alsol">' +
         also.map(w => { const e = EI.W[w]; return '<div><b>' + esc(e.hw) + '</b> <span class="small muted">' + esc(e.pos) + '</span> — <span class="vi">' + esc(e.vi) + '</span></div>'; }).join('') + '</div></details>' : '') +
       '<div class="rowg">' + (todo ? '<button class="btn primary" data-a="drillStart">Check yourself (' + todo + ' words)</button><button class="btn" data-a="stage" data-s="read">Skip to the story</button>' : '<button class="btn primary" data-a="stage" data-s="read">Start reading</button>') + '</div>';

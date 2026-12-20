@@ -49,6 +49,7 @@ Một cấp có thể có nhiều file từ (`data/words-a2.js` cho bài 1–8, 
 - Một từ một dòng, 10 trường cách nhau bằng `|` (không dùng `|` trong nội dung). Dòng bắt đầu bằng `#` là ghi chú.
 - **Định nghĩa** viết bằng từ dễ hơn chính từ đó, không dùng lại từ đó (công cụ cảnh báo cả hai).
 - **Ví dụ** tự nhiên, khác câu trong bài đọc, ưu tiên ngữ cảnh đời sống và nhà máy/đo lường; bọc từ bằng `{…}` (dạng biến đổi được: `{discovered}`).
+- **Dịch câu ví dụ (từ v0.18.1)**: mỗi mục từ phải có bản dịch tiếng Việt của câu ví dụ trong `data/ex-vi-<cấp>.js` (`a2`, `b1`, `b2`, `career`), một dòng `"khóa từ": "câu dịch"` (khóa nghĩa `board~v` giữ nguyên). Dịch sát nghĩa, tự nhiên, giữ số liệu và đơn vị như câu gốc. Thiếu bản dịch, hoặc có bản dịch cho từ không tồn tại, thì `check-content.js` báo lỗi. Câu dịch hiện cùng nghĩa của từ khi người học bấm “Show meaning”.
 - **Độ khó** (ước tính, không ghi là đã kiểm chứng): 1 = cụ thể, dễ đoán; 2 = trung bình; 3 = trừu tượng, nhiều nghĩa, dễ nhầm với người Việt. Độ khó quyết định khoảng cách ôn và lượng luyện tập.
 - **Ghi chú**: chỉ khi từ dễ nhầm (discover/invent, raise/rise), không đếm được (evidence, equipment, research), hoặc người Việt hay đọc sai (recipe, purpose, height).
 - `pos` nhiều loại viết `n, v`. Dạng bất quy tắc trong bài viết `{rose=rise}`, `{discoveries=discovery}`.

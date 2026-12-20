@@ -1,9 +1,9 @@
 /* English Improve — core: data registry, storage, spaced repetition, audio. No UI here. */
 (function () {
 'use strict';
-const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {} };
+const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.18';
+EI.VERSION = 'v0.18.1';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -21,6 +21,8 @@ EI.words = (level, table, meta) => {
   });
   if (meta) EI.meta[level] = meta;
 };
+// Vietnamese translation of each word's example sentence: data/ex-vi-*.js call EI.exVi({ 'word key': 'câu dịch', … }).
+EI.exVi = map => Object.assign(EI.XV, map);
 EI.reading = r => EI.R.push(r);
 EI.grammar = g => EI.G.push(g);
 EI.rById = id => EI.R.find(r => r.id === id);
@@ -62,6 +64,7 @@ EI.index = () => {
     e.exPlain = tk.map(t => t.t).join('');
     e.exSurf = (tk.find(t => t.tg) || { t: e.hw }).t;
     e.exCloze = clozeOf(tk);
+    e.exVi = EI.XV[e.w] || '';
   }
   for (const r of EI.R) {
     r.S = []; r.wc = 0;

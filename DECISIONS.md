@@ -724,3 +724,12 @@ Yêu cầu của chủ dự án và cách làm:
 - Khi rà lại đã bỏ các câu không có nguồn (khán giả New York “không tin vào mắt mình”, “nhiều người cười Plante”, “huấn luyện viên ghét lối chơi”, “người dân Brighton ra xem xe”, “Lena không mua nhẫn mới”, “phòng nhìn ra sông được ưa chuộng nhất”), thay bằng chi tiết có nguồn. Chi tiết bạo lực, tự tử và sức khỏe nhạy cảm của nhân vật (cái chết của Woolf Joel, cuối đời Horace Wells) không đưa vào bài.
 - Không đổi mã ứng dụng (chỉ số phiên bản và bộ nhớ đệm, v0.18, `english-improve-v76`).
 
+## 53. v0.18.1: câu ví dụ của từ có nút nghe và bản dịch tiếng Việt (2026-12-21)
+
+- Chủ dự án: “Các câu ví dụ ở phần từ vựng trước khi tôi học bài đọc đều không có tiếng để nghe. Và không có dịch hãy bổ sung phần này”.
+- Bước Learn words: câu ví dụ của mỗi từ có nút nghe (cùng nút như trang từ; cả 3.368 câu ví dụ đã có giọng AI ghi sẵn trong `audio/index.js`, không cần ghi thêm).
+- Bản dịch tiếng Việt cho cả 3.368 câu ví dụ (A2 843, B1 802, B2 1.423, Career 300), để trong file riêng `data/ex-vi-a2.js`, `-b1`, `-b2`, `-career` (lệnh `EI.exVi({...})`), không sửa các dòng từ trong file từ và file bài đọc đã merge. Bản dịch do Claude viết, dịch sát câu gốc.
+- Câu dịch hiện dưới câu ví dụ khi bấm “Show meaning” (ở Learn words và trang từ), không hiện sẵn: câu dịch để lộ nghĩa của từ, nên đi cùng nghĩa tiếng Việt để người học vẫn có lúc đoán nghĩa từ định nghĩa tiếng Anh trước.
+- `check-content.js` báo lỗi khi một từ chưa có bản dịch câu ví dụ hoặc có bản dịch cho từ không tồn tại; bài mới thêm từ phải thêm dòng vào file `ex-vi` của cấp đó (`CONTENT_GUIDE.md` mục 2). Kiểm thử giao diện thêm 3 mục (137/137).
+- Phiên bản v0.18.1, bộ nhớ đệm `english-improve-v77`.
+

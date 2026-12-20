@@ -44,10 +44,12 @@ const Wn = (w, m) => { warns++; console.log('  warn   ' + w + ': ' + m); };
 /* ---------- words ---------- */
 console.log('WORDS');
 const W = EI.W, wl = Object.values(W);
+Object.keys(EI.XV).filter(k => !W[k]).forEach(k => E(k, 'data/ex-vi-*.js has a translation for a word that does not exist'));
 for (const e of wl) {
   for (const k of ['pos', 'ipa', 'def', 'ex', 'vi']) if (!e[k]) E(e.w, 'missing field ' + k);
   if (!/^\/.+\/$/.test(e.ipa)) E(e.w, 'IPA must be written between slashes: ' + e.ipa);
   if (!/\{[^}]+\}/.test(e.ex)) E(e.w, 'example must mark the word with {…}');
+  if (!e.exVi) E(e.w, 'missing Vietnamese translation of the example: add it to data/ex-vi-' + e.level.toLowerCase() + '.js');
   if (new RegExp('\\b' + e.hw + '\\b', 'i').test(e.def)) Wn(e.w, 'definition uses the word itself');
   const ro = (IRR[e.hw] && REF[IRR[e.hw]] && !(REF[e.hw] || {})[e.pos.split(',')[0].trim()] ? REF[IRR[e.hw]] : REF[e.hw] || REF[IRR[e.hw]]), poss = e.pos.split(',').map(x => x.trim());
   if (e.level === 'CAREER') { /* job words: no CEFR level to compare */ }

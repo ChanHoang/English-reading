@@ -1,51 +1,67 @@
 /* Pictures for readings, made by tools/fetch-images.py from Wikimedia Commons. Do not edit by hand. */
 EI.imgIndex = {
 "a2-p1-01": {
-"q": "CorningWare Blue Cornflower dish",
-"f": ""
+"f": "a2-p1-01.webp",
+"v": "168754ec",
+"w": 960,
+"h": 480,
+"t": "Corningware casserole dishes.jpg",
+"by": "User:Splarka",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Corningware_casserole_dishes.jpg",
+"q": "CorningWare"
 },
 "a2-p1-02": {
-"q": "Bushnell Turtle submarine replica",
-"f": ""
+"f": "a2-p1-02.webp",
+"v": "661ab8af",
+"w": 843,
+"h": 875,
+"t": "Turtle sketch 1885.jpg",
+"by": "Lieutenant Commander F.M. Barber",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Turtle_sketch_1885.jpg",
+"q": "Turtle submarine 1776"
 },
 "a2-p1-03": {
-"q": "blue whale heart Royal Ontario Museum",
+"q": "blue whale skeleton museum",
 "f": ""
 },
 "a2-p1-04": {
-"q": "Streptomyces petri dish",
-"f": ""
+"f": "a2-p1-04.webp",
+"v": "639774dc",
+"w": 734,
+"h": 490,
+"t": "Streptomyces sp 01.png",
+"by": "",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Streptomyces_sp_01.png",
+"q": "Streptomyces"
 },
 "a2-p1-05": {
-"f": "a2-p1-05.webp",
-"v": "1681440d",
-"w": 960,
-"h": 640,
-"t": "Karaoke night at Cuna de Artistas, Loja.jpg",
-"by": "Martín Vasco",
-"lic": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Karaoke_night_at_Cuna_de_Artistas,_Loja.jpg",
-"q": "karaoke microphone stage"
+"q": "karaoke microphone",
+"f": ""
 },
 "a2-p1-06": {
-"q": "René Caillié Timbuktu drawing 1830",
+"q": "Timbuktu mosque",
 "f": ""
 },
 "a2-p1-07": {
-"q": "Apollo 14 lunar module Antares",
+"q": "Apollo 14 lunar module",
 "f": ""
 },
 "a2-p1-08": {
-"q": "spaghetti tomato sauce fork",
+"q": "spaghetti tomato sauce",
 "f": ""
 },
 "a2-p1-09": {
-"q": "John Hancock Tower Boston plywood windows 1973",
+"q": "John Hancock Tower Boston",
 "f": ""
 },
 "a2-p1-10": {
-"q": "electroencephalograph sleep laboratory 1950s",
+"q": "electroencephalogram",
 "f": ""
 },
 "a2-p1-11": {

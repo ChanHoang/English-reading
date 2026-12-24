@@ -114,3 +114,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.18.5** (2026-12-25): nhiệm vụ riêng cho đủ 54 bài A2 · Pass 1 (27 cuộc trò chuyện với một người bạn, 27 đoạn kể lại có chỗ sai; 26 bài có phần xếp thứ tự sự kiện).
 - **v0.18.6** (2026-12-25): nhiệm vụ riêng cho toàn bộ 113 bài A2 (Pass 1, 2, 3).
 - **v0.18.7** (2026-12-25): nhiệm vụ riêng cho toàn bộ 87 bài B1 (Pass 1, 2, 3); cả thảy 200/334 bài có nhiệm vụ riêng.
+- **v0.18.8** (2026-12-25): nhiệm vụ riêng cho 114 bài B2 và 20 bài Career; **cả 334 bài đã có nhiệm vụ riêng**. Công cụ kiểm tra báo lỗi khi bài thiếu nhiệm vụ. Xem `DECISIONS.md` §57.

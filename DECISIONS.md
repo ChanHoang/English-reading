@@ -764,3 +764,10 @@ Yêu cầu của chủ dự án và cách làm:
 - Today gợi ý thêm hai chuyện khác chủ đề; nút “Biết rồi” bỏ một chuyện khỏi gợi ý (đồng bộ giữa các máy, bấm lại để bỏ đánh dấu; mở bài và đoán thì tự bỏ đánh dấu). Từ của chuyện bị bỏ không được dạy qua bài đó; vẫn có trong Vocabulary và bài khác.
 - Âm thanh: xóa 1.718 file mp3 không còn dùng (69 MB) của các bài đã thay; file mới dùng 40 kbps thay vì 48. Lý do: trang đăng trên GitHub Pages có giới hạn khoảng 1 GB, riêng âm thanh đã 951 MB.
 - Phiên bản v0.18.4, bộ nhớ đệm `english-improve-v80`.
+
+## 57. v0.18.5–v0.18.8: nhiệm vụ riêng cho cả 334 bài (2026-12-25)
+
+- Claude viết nhiệm vụ riêng cho toàn bộ bài đọc theo thứ tự A2, B1, B2, Career (`data/missions-a2.js`, `-b1`, `-b2`, `-career`). Bài số lẻ: trả lời ba tin nhắn của một người bạn, thêm phần xếp thứ tự khi chuyện có trình tự thời gian không thể cãi. Bài số chẵn: đoạn kể lại có 3–5 chỗ sai.
+- Tin nhắn đặt vào tình huống đời thường hoặc ở xưởng (không hỏi lại nguyên văn bài), để người học dùng ý của chuyện cho việc khác. Ở Career, người học đóng vai người được phỏng vấn, người trả lời khách hàng, người trình bày FAI.
+- Chuyện có người chết: không xếp chi tiết đau thương vào phần đùa, không hỏi con số nạn nhân như câu đố.
+- `check-content.js` báo lỗi khi một bài thiếu nhiệm vụ. Bài mới phải có khối nhiệm vụ cùng PR.

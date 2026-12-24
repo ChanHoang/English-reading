@@ -58,6 +58,7 @@ Object.entries(EI.MS).forEach(([id, M]) => {
   if (M.chat) { if (M.chat.turns.length < 2 || !M.chat.end) E(id, 'chat needs 2+ turns and a last message (=)');
     M.chat.turns.forEach((t, i) => { if (t.o.length !== 3 || t.a == null || t.o.some(o => !o[0] || !o[1])) E(id, 'chat turn ' + (i + 1) + ' needs three replies, one with +, each with a reason'); }); }
 });
+EI.R.forEach(r => { if (!EI.MS[r.id]) E(r.id, 'no practice task: add a block to data/missions-<level>.js (CONTENT_GUIDE.md 4b)'); });
 Object.entries(EI.EM).forEach(([g, es]) => { if (!EI.gById(g)) E(g, 'data/emails.js: no such grammar lesson'); es.forEach((m, i) => { if (!m.who || !m.subj) E(g, 'email ' + (i + 1) + ' needs "@ sender | subject"'); segCheck(g + ' email ' + (i + 1), m.ps, 3); }); });
 console.log('TASKS  ' + Object.keys(EI.MS).length + ' of ' + EI.R.length + ' stories, emails for ' + Object.keys(EI.EM).length + ' of ' + EI.G.length + ' grammar points');
 

@@ -1,4 +1,4 @@
-// Nhiệm vụ riêng của từng bài đọc B1. Định dạng: CONTENT_GUIDE.md mục 4b.
+// Practice tasks for the B1 stories: see CONTENT_GUIDE.md section 4b for the format. Every detail comes from the story itself.
 EI.missions(`
 # b1-p1-01
 ev: Barker’s father ran the printing house. / The King James Bible appeared. / Barker and Lucas printed a Bible without the word “not.” / The court fined the printers. / Barker died in prison.

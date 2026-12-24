@@ -518,6 +518,8 @@ EI.files = [
   'data/pics.js',
   'data/missions-a2.js',
   'data/missions-b1.js',
+  'data/missions-b2.js',
+  'data/missions-career.js',
   'data/emails.js',
   'data/emails-b.js',
   'audio/index.js'

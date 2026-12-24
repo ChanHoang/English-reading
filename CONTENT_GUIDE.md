@@ -177,7 +177,8 @@ fix: Đoạn kể lại 60–100 từ, có 3–4 chỗ sai viết [chữ sai|ch�
 
 - Mọi chi tiết đúng phải lấy từ bài; ngoài các chỗ trong ngoặc vuông, đoạn kể **không được có lỗi nào khác**. Chỗ sai phải là chi tiết rõ ràng trong bài, không phải chuyện chữ nghĩa.
 - Các phương án khác cũng phải sai. Với email: đọc lại câu với từng phương án, không để phương án nào cũng đúng ngữ pháp.
-- `ev`: năm câu ngắn, thứ tự không thể cãi (theo thời gian thật, không theo thứ tự đoạn văn).
+- Mỗi bài đều phải có khối nhiệm vụ (từ v0.18.8, thiếu là lỗi).
+- `ev`: bốn hoặc năm câu ngắn, thứ tự không thể cãi (theo thời gian thật, không theo thứ tự đoạn văn).
 - Bạn trong `chat` nói chuyện đời thường, câu trả lời dùng từ dễ của cấp đó. Tên bạn là tên Việt hoặc tên thường gặp, không phải người thật.
 - `EI.emails`: `# <mã chủ điểm>`, dòng `@ người gửi | tiêu đề`, rồi nội dung. Mỗi chủ điểm có 3 email, các bài có cùng chủ điểm chính dùng lần lượt.
 

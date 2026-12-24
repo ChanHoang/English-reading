@@ -752,3 +752,15 @@ Yêu cầu của chủ dự án và cách làm:
 - Biểu tượng: Fluent Emoji Flat (MIT), Noto Emoji và Material Design Icons (Apache 2.0), Tabler Icons (MIT), game-icons.net (CC BY 3.0); ghi nguồn ở Info và `img/w/LICENSES.txt`. 1.133 file SVG, tổng 1,6 MB; mỗi trang chỉ tải hình đang xem, service worker giữ lại để xem ngoại tuyến.
 - Hạn chế: với từ chức năng và từ trừu tượng (thus, moreover, whereas…) hình chỉ là gợi ý. `check-content.js` báo lỗi khi từ thiếu hình hoặc thiếu file.
 - Phiên bản v0.18.3, bộ nhớ đệm `english-improve-v79`.
+
+## 56. v0.18.4: Practice là vài nhiệm vụ ngắn thay cho bài kiểm tra dài; chọn chuyện ở Today (2026-12-25)
+
+- Chủ dự án nói bài tập “rất chán”, và đêm 25/12 giao: “hãy dùng hết tất cả [usage] để làm bất kỳ điều gì bạn muốn với project này miễn là làm nó tốt hơn”. Đề xuất ở §54 được làm theo quyền này.
+- Vì sao chán (nhận định của Claude): bài nào cũng cùng một khuôn khoảng 20 câu, hỏi lại đúng thứ vừa đọc, gõ lại mọi từ dù vừa làm đúng ở Check yourself.
+- Practice mới có 3–4 phần, mỗi phần một việc khác nhau: “What happened?” (xếp thứ tự) hoặc “Listen and compare” (nghe câu, tìm từ bị đổi; tự tạo từ câu của bài và giọng đọc sẵn có, không thêm file âm thanh); “Answer …” (tin nhắn của một người bạn) hoặc “Find the mistakes” (đoạn kể lại có chi tiết sai); “Your words” (chỉ các từ sai hoặc chưa làm ở Check yourself; đúng hết thì bỏ); “Fix the email” (email công việc có 3 lỗi thuộc chủ điểm ngữ pháp chính). Vẫn chấm điểm và hiện cạnh tên bài.
+- 144 email cho đủ 48 chủ điểm ngữ pháp (`data/emails.js`, `data/emails-b.js`), người và công ty là bịa cho mục đích luyện tập. Nhiệm vụ riêng theo bài ở `data/missions-*.js`; bài chưa có thì dùng “Listen and compare” cộng 3 câu hỏi hiểu có sẵn.
+- Bài kiểm tra dài vẫn còn (nút “Long test”). Giải thích trong bài đọc ngắn lại: chỉ hiện lý do của đáp án đúng và phương án đã chọn; quy tắc ngữ pháp nằm trong mục bấm để mở. Bài ngữ pháp vẫn giải thích mọi phương án.
+- Phần viết có nút “Copy my text for correction”: chép bài viết kèm lời nhờ sửa để dán vào Claude. Trang không gửi gì đi đâu.
+- Today gợi ý thêm hai chuyện khác chủ đề; nút “Biết rồi” bỏ một chuyện khỏi gợi ý (đồng bộ giữa các máy, bấm lại để bỏ đánh dấu; mở bài và đoán thì tự bỏ đánh dấu). Từ của chuyện bị bỏ không được dạy qua bài đó; vẫn có trong Vocabulary và bài khác.
+- Âm thanh: xóa 1.718 file mp3 không còn dùng (69 MB) của các bài đã thay; file mới dùng 40 kbps thay vì 48. Lý do: trang đăng trên GitHub Pages có giới hạn khoảng 1 GB, riêng âm thanh đã 951 MB.
+- Phiên bản v0.18.4, bộ nhớ đệm `english-improve-v80`.

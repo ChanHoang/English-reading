@@ -154,6 +154,33 @@ Mục đích: người học đọc xong biết **vì sao** phương án đó sa
 - `node tools/check-content.js` báo lỗi khi một phương án thiếu giải thích, khi giải thích của đáp án không bắt đầu bằng “Đúng”, khi một phương án sai lại bắt đầu bằng “Đúng”, hoặc khi hai phương án trùng chữ. `node tools/mc-review.js` (status, dump, apply) giúp rà và sửa hàng loạt.
 - Câu ôn “Meaning in context” (ứng dụng tự tạo) lấy nghĩa sai từ những từ dễ nhầm — cùng từ loại, cùng bài đọc, cùng cấp — và mỗi phương án ghi rõ đó là nghĩa của từ nào.
 
+## 4b. Nhiệm vụ trong Practice — `data/missions-<cấp>.js`, `data/emails*.js` (từ v0.18.4)
+
+Bước Practice là 3–4 nhiệm vụ ngắn, không phải bài kiểm tra dài: (1) xếp năm sự kiện theo thứ tự, hoặc nghe câu rồi tìm từ bị đổi (tự tạo từ bài); (2) nhiệm vụ của bài: trả lời tin nhắn của một người bạn, hoặc tìm chỗ kể sai; (3) các từ sai ở Check yourself (đúng hết thì bỏ phần này); (4) sửa email công việc có lỗi thuộc chủ điểm ngữ pháp chính. Bài kiểm tra dài ở mục 4 còn ở nút “Long test”, nên vẫn phải viết `practice` và `extra`.
+
+Mỗi bài một khối trong `EI.missions(`…`)`, luân phiên hai kiểu để các bài liền nhau không giống nhau:
+
+```
+# a2-p1-01                      kiểu 1: ev + chat
+ev: việc 1 / việc 2 / việc 3 / việc 4 / việc 5
+chat: Minh
+> tin nhắn của bạn
++ câu trả lời đúng | vì sao đúng (tiếng Việt)
+- câu trả lời sai | vì sao sai
+- câu trả lời sai | vì sao sai
+> …                             2–3 lượt
+= tin nhắn cuối
+# a2-p1-02                      kiểu 2: fix
+fix: Đoạn kể lại 60–100 từ, có 3–4 chỗ sai viết [chữ sai|chữ đúng|phương án khác|phương án khác|vì sao].
+Đoạn thứ hai (nếu cần) viết ở dòng mới.
+```
+
+- Mọi chi tiết đúng phải lấy từ bài; ngoài các chỗ trong ngoặc vuông, đoạn kể **không được có lỗi nào khác**. Chỗ sai phải là chi tiết rõ ràng trong bài, không phải chuyện chữ nghĩa.
+- Các phương án khác cũng phải sai. Với email: đọc lại câu với từng phương án, không để phương án nào cũng đúng ngữ pháp.
+- `ev`: năm câu ngắn, thứ tự không thể cãi (theo thời gian thật, không theo thứ tự đoạn văn).
+- Bạn trong `chat` nói chuyện đời thường, câu trả lời dùng từ dễ của cấp đó. Tên bạn là tên Việt hoặc tên thường gặp, không phải người thật.
+- `EI.emails`: `# <mã chủ điểm>`, dòng `@ người gửi | tiêu đề`, rồi nội dung. Mỗi chủ điểm có 3 email, các bài có cùng chủ điểm chính dùng lần lượt.
+
 ## 5. File ngữ pháp — `data/grammar-<level>.js`
 
 ```js

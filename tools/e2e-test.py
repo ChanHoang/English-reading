@@ -34,6 +34,21 @@ def answer(p, right=True):
     elif t == 'cloze':
         for k, w in enumerate(it['czs']): p.fill(Q + f'[data-cz="{k}"]', 'zzzz' if (k == 0 and not right) else w)     # typed from memory; one wrong gap
         p.click(Q + '[data-a=check]')
+    elif t == 'fix':
+        n = p.evaluate("() => EIui.cur().it.bad.length")
+        for k in range(n):
+            p.click(Q + f'.fxw[data-m="{k}"] >> nth=0'); r = p.evaluate("k => { const x = EIui.cur().it.bad[k]; return [x.r, x.d[0]]; }", k)
+            p.click(Q + f'[data-a=fxPick][data-o="{r[0] if right or k else r[1]}"]')
+    elif t == 'chat':
+        n = p.evaluate("() => EIui.cur().it.turns.length")
+        for k in range(n):
+            a = p.evaluate("k => EIui.cur().it.turns[k].a", k)
+            if not right and k == 0: p.click(Q + f'[data-a=chatPick][data-j="{(a + 1) % 3}"]')
+            p.click(Q + f'[data-a=chatPick][data-j="{a}"]')
+    elif t == 'seq':
+        n = p.evaluate("() => EIui.cur().it.ev.length")
+        if not right: p.click(Q + f'[data-a=seqTap][data-i="{n - 1}"]')
+        for k in range(n - 1): p.click(Q + f'[data-a=seqTap][data-i="{k}"]')
     elif t == 'write':
         p.fill(Q + '[data-ans]', 'This is my own sentence.'); p.click(Q + '[data-a=showModel]'); p.click(Q + ('[data-a=self][data-r="ok"]' if right else '[data-a=self]:not([data-r="ok"])'))
     return it
@@ -125,7 +140,11 @@ with sync_playwright() as pw:
     p.click('.stages [data-s=read]'); back2 = p.locator('#reader').count() == 1
     p.click('.stages [data-s=practice]'); p.wait_for_selector('.qcard')
     ok('Step buttons move back and forward between Learn words, Read, Grammar and Practice', back1 and back2 and p.locator('.stages .on').inner_text() == 'Practice')
-    # ---- practice: scored test in three parts
+    # ---- practice: one short task per lesson
+    parts = p.inner_text('.parts')
+    ok('Practice opens as a short set of tasks, one at a time, with the long test as an option', 3 <= p.locator('.parts .chip').count() <= 4 and 'Fix the email' in parts and p.locator('.qcard').count() <= 3 and p.locator('[data-a=longTest]').count() == 1, parts)
+    p.click('[data-a=longTest]'); p.wait_for_selector('.qcard')
+    # ---- the long test: scored, in three parts
     nq = p.locator('.qcard').count()
     ok('Practice shows a whole part at once (several questions), with the parts listed', nq >= 3 and p.locator('.parts .chip').count() >= 2 and 'Understanding the story' in p.inner_text('.parts'), nq)
     p.locator('.qcard >> nth=0').scroll_into_view_if_needed(); p.locator('.qcard >> nth=-1').scroll_into_view_if_needed(); p.locator('.qcard >> nth=0').scroll_into_view_if_needed(); y0 = p.evaluate("() => document.querySelector('#main').scrollTop")
@@ -169,6 +188,24 @@ with sync_playwright() as pw:
     s = state(p); w_bad = key[2:]
     ok('Quick recall at the end of the lesson is short', 1 <= nrec <= 15, nrec)
     ok('A wrong review answer sends the word back to the 1-day step', s['words'][w_bad]['step'] == 1 and s['words'][w_bad]['due'] == p.evaluate("() => EI.today()") + 1, s['words'][w_bad])
+    # ---- the short practice: story in order, a chat, the missed words, an email; and the find-the-mistakes kind
+    def short(rid, right, drill=None):
+        p.evaluate("([id, dr]) => { delete EI.S.lessons[id]; EIui.go({v:'reading', level:'A2', rid:id}); const L = EI.S.lessons[id]; L.stage = 'gram'; if (dr) { const ws = EI.focus(EI.rById(id)); L.dr = { q: [], i: 0, first: Object.fromEntries(ws.map((w, i) => ['V|' + w, dr === 'all' || i > 1 ? 'ok' : 'bad'])), again: {} }; } EI.save(); EIui.go({v:'reading', level:'A2', rid:id}); }", [rid, drill])
+        p.click('.stages [data-s=practice]'); p.wait_for_selector('.qcard'); return finish_test(p, right)
+    keep_state = p.evaluate("() => JSON.stringify(EI.S)")
+    a1 = short('a2-p1-01', True, 'two'); kinds1 = [x['t'] for x in a1]; cz1 = [x['cz'] for x in a1 if x['cz']]
+    ok('Short practice: events in order, a friend’s message, the missed words only, then an email', kinds1 == ['seq', 'chat', 'cloze', 'fix'] and len(cz1[0]) == 2, (kinds1, cz1))
+    ok('Short practice: everything right gives 100%', state(p)['scores']['a2-p1-01']['last'] == 100, state(p)['scores']['a2-p1-01'])
+    p.fill('#wr', 'He drop the plate.'); p.evaluate("() => { navigator.clipboard.writeText = t => { window.__cp = t; return Promise.resolve(); }; }"); p.click('[data-a=wCopy]')
+    ok('My text can be copied with a request to correct it', 'He drop the plate.' in p.evaluate("() => window.__cp || ''") and 'giải thích' in p.evaluate("() => window.__cp"))
+    a2 = short('a2-p1-02', False, 'all'); kinds2 = [x['t'] for x in a2 if not x['fu']]
+    ok('Short practice: words that were all right in Check yourself are not asked again', 'cloze' not in kinds2 and kinds2 == ['error', 'error', 'error', 'fix', 'fix'], kinds2)
+    ok('Short practice: wrong answers lower the score', state(p)['scores']['a2-p1-02']['last'] < 80, state(p)['scores']['a2-p1-02'])
+    # ---- Today: choose a story, or say it is known already
+    p.evaluate("() => { ['a2-p1-01', 'a2-p1-02'].forEach(id => { delete EI.S.lessons[id]; delete EI.S.scores[id]; }); EI.save(); EIui.go({v:'today'}); }")
+    n3 = p.locator('.pick').count(); k0 = p.locator('.pick [data-a=known] >> nth=0').get_attribute('data-id'); p.click('.pick [data-a=known] >> nth=0')
+    ok('Today offers other stories; a known story leaves the list', n3 == 2 and p.evaluate("id => EI.skipped(id) && !EI.nextReadings().some(r => r.id === id)", k0) and p.locator('.pick [data-id="' + k0 + '"]').count() == 0)
+    p.evaluate("s => { const b = JSON.parse(s); Object.keys(b).forEach(k => { EI.S[k] = b[k]; }); EI.save(); EIui.go({v:'today'}); }", keep_state)
     # ---- retake the practice: all right -> 100%
     p.evaluate("id => EIui.go({v:'reading', level:'A2', rid:id})", rid); p.click('.stages [data-s=practice]'); p.click('[data-a=retake]'); p.wait_for_selector('.qcard'); finish_test(p)
     sc2 = state(p)['scores'][rid]

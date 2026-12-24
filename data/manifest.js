@@ -516,5 +516,8 @@ EI.files = [
   'data/ex-vi-b2.js',
   'data/ex-vi-career.js',
   'data/pics.js',
+  'data/missions-a2.js',
+  'data/emails.js',
+  'data/emails-b.js',
   'audio/index.js'
 ];

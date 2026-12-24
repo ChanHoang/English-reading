@@ -305,3 +305,21 @@ span.blank{cursor:default;font-weight:600;color:var(--ink)}
 .gm.g2{border-left:4px solid var(--good)}
 .gs{display:inline-block;width:.7rem;height:.7rem;border-radius:50%;background:var(--line)}
 .gs.g1{background:var(--warn)}.gs.g2{background:var(--good)}
+
+/* ---- practice tasks (v0.18.4) ---- */
+.mail{border:1px solid var(--line);border-radius:.6rem;padding:.9rem 1rem;background:var(--bg);display:flex;flex-direction:column;gap:.7rem}
+.mail>p{border-bottom:1px solid var(--line);padding-bottom:.6rem;margin:0}
+.fxt{font-family:var(--font-read);font-size:1.12em;line-height:1.85;display:flex;flex-direction:column;gap:.5rem}
+.fxt p{margin:0}
+.fxw{cursor:pointer;border-radius:.25rem;padding:.12rem .06rem}
+@media (hover:hover){.fxw:hover{background:var(--soft)}}
+.fxo{background:var(--mark);color:var(--mark-ink);border-radius:.25rem;padding:.1rem .25rem}
+.fxd s{color:var(--muted)} .fxd.ok b{color:var(--good)} .fxd.bad b,.fxd.sh b{color:var(--bad)}
+.fxq{border-left:3px solid var(--accent);padding-left:.8rem;display:flex;flex-direction:column;gap:.5rem} .fxq p{margin:0}
+.fxl{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:.5rem} .fxl .ok{color:var(--good)} .fxl .bad{color:var(--bad)}
+.chat{display:flex;flex-direction:column;gap:.5rem}
+.bub{align-self:flex-start;max-width:85%;background:var(--soft);border-radius:1rem 1rem 1rem .3rem;padding:.55rem .85rem;font-family:var(--font-read)}
+.bub.me{align-self:flex-end;background:var(--accent);color:var(--accent-ink);border-radius:1rem 1rem .3rem 1rem}
+.seq{margin:0;padding-left:1.4rem;display:flex;flex-direction:column;gap:.45rem;font-family:var(--font-read)} .seq:empty{display:none}
+.pick{display:flex;align-items:center;gap:.5rem;border-top:1px solid var(--line);padding:.35rem 0} .pick .li{flex:1;min-width:0}
+details.note summary{cursor:pointer;font-weight:600}

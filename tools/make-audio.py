@@ -26,8 +26,8 @@ PAUSE_MID = 0.55       # after ; : —
 PAUSE_STOP = 0.90      # after . ? ! (also at the end of a sentence)
 PAUSE_WORD = 0.25      # after a single word or a phrase without end punctuation
 LEAD = 0.05            # silence before the first sound
-BITRATE = '48k'
-CFG = f'v1.1|{SPEED}|{PAUSE_COMMA}|{PAUSE_MID}|{PAUSE_STOP}|{PAUSE_WORD}|{LEAD}|{BITRATE}'
+BITRATE = '40k'   # new files; the first 26,000 are 48k (the published site must stay under 1 GB)
+CFG = f'v1.1|{SPEED}|{PAUSE_COMMA}|{PAUSE_MID}|{PAUSE_STOP}|{PAUSE_WORD}|{LEAD}|48k'   # the last part stays as it was, so a new bitrate does not make every file again
 ABBR = r'(?:St|Dr|Mr|Mrs|Ms|Jr|Sr|vs|etc|e\.g|i\.e|a\.m|p\.m|U\.S|[A-Z])\.'
 
 def spoken(text, rules):

@@ -1,9 +1,9 @@
 /* English Improve — core: data registry, storage, spaced repetition, audio. No UI here. */
 (function () {
 'use strict';
-const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {} };
+const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.18.3';
+EI.VERSION = 'v0.18.4';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -25,6 +25,27 @@ EI.words = (level, table, meta) => {
 EI.exVi = map => Object.assign(EI.XV, map);
 // A small picture for every word: data/pics.js calls EI.pics(version, { 'word key': 'piece|piece' }); the pieces are files in img/w/.
 EI.pics = (v, map) => { EI.picV = v; Object.assign(EI.PIC, map); };
+/* Practice tasks, written as plain text (CONTENT_GUIDE.md section 4b).
+   EI.missions: one block per story, '# <reading id>', with  ev: a / b / c / d / e   (five events in order)
+     chat: Name, then '> message', '+ best reply | why', '- other reply | why', '= last message'
+     fix: a short retelling with mistakes written [wrong|right|other|other|why]
+   EI.emails: one block per email, '# <grammar id>', '@ sender | subject', then the text with the same [ … ] mistakes. */
+const segs = txt => txt.split(/(\[[^\]]+\])/).filter(Boolean).map(x => { if (x[0] !== '[') return x; const p = x.slice(1, -1).split('|').map(y => y.trim()); return { w: p[0], r: p[1], d: p.slice(2, -1), y: p[p.length - 1] }; });
+const blocks = txt => txt.split(/^# /m).slice(1).map(b => { const i = b.indexOf('\n'); return [b.slice(0, i).trim(), b.slice(i + 1).trim().split('\n').map(l => l.trim()).filter(Boolean)]; });
+EI.missions = txt => blocks(txt).forEach(([id, ls]) => {
+  const M = EI.MS[id] = {}; let T = null, fx = null;
+  ls.forEach(l => {
+    if (l.startsWith('ev:')) M.ev = l.slice(3).split(' / ').map(x => x.trim());
+    else if (l.startsWith('chat:')) M.chat = { who: l.slice(5).trim(), turns: [], end: '' };
+    else if (l.startsWith('fix:')) { fx = [l.slice(4).trim()]; M.fix = fx; }
+    else if (l[0] === '>') M.chat.turns.push(T = { m: l.slice(1).trim(), o: [] });
+    else if (l[0] === '+' || l[0] === '-') { const [t, y] = l.slice(1).split('|').map(x => x.trim()); if (l[0] === '+') T.a = T.o.length; T.o.push([t, y]); }
+    else if (l[0] === '=') M.chat.end = l.slice(1).trim();
+    else if (fx) fx.push(l);
+  });
+  if (M.fix) M.fix = M.fix.map(segs);
+});
+EI.emails = txt => blocks(txt).forEach(([id, ls]) => { const [who, subj] = ls[0].slice(1).split('|').map(x => x.trim()); (EI.EM[id] = EI.EM[id] || []).push({ who, subj, ps: ls.slice(1).map(segs) }); });
 EI.reading = r => EI.R.push(r);
 EI.grammar = g => EI.G.push(g);
 EI.rById = id => EI.R.find(r => r.id === id);
@@ -108,7 +129,7 @@ EI.blank = () => ({
   v: 1, created: EI.today(), lastExport: null, lastKind: null,
   settings: { theme: 'system', fs: 1, cap: 15, replayKey: 'Alt+R', keys: null, seek: 5, voice: '', vsrc: 'ai', rate: 1, hl: true,
     topics: { history: 2, science: 1, engineering: 1, nature: 1, body: 1, space: 1, life: 1, work: 1, travel: 1, food: 1, culture: 1, sport: 1, language: 1 } },
-  words: {}, gq: {}, lessons: {}, gram: {}, days: {}, errors: [], facts: [], sentences: [], scanned: {}, scores: {}, mine: {}, gstat: {},
+  words: {}, gq: {}, lessons: {}, gram: {}, days: {}, errors: [], facts: [], sentences: [], scanned: {}, scores: {}, mine: {}, gstat: {}, skip: {},
   cur: { v: 'today' }
 });
 EI.load = () => {
@@ -353,9 +374,59 @@ EI.practiceQueue = r => {
   }
   return [...C, ...dict.map(x => x[0]), ...EI.cloze(r).map((_, i) => 'z' + i), ...W, ...G];
 };
-EI.nextReading = () => {
-  const S = EI.S, left = EI.R.filter(r => r.level !== 'CAREER' && !EI.lessonDone(r.id));   // Career readings are opened from the Career menu, not from Today
-  if (!left.length) return null;
+/* ---------- practice (v0.18.4): one short task per lesson instead of a long test ----------
+   story:   S = put five events in order, or t<i> = hear a sentence and find the word that was changed
+   mission: m = answer a friend about the story, or find the mistakes in a retelling (p/x: written questions when a story has no mission yet)
+   words:   k = the words missed in Check yourself, in their story sentences (nothing when all were right)
+   email:   e|<grammar>|<i> = find and fix the grammar mistakes in a short work email (g|… when there is none)
+   The long test (EI.practiceQueue) is still there for anyone who wants more questions. */
+const FORM = s => /ing$/.test(s) ? 'g' : /ed$/.test(s) ? 'd' : /s$/.test(s) ? 's' : '0';
+EI.spots = r => {   // sentences with one target word replaced by another target word of the same kind and form
+  if (r._sp) return r._sp;
+  const occ = [];
+  r.S.forEach(o => o.tk.forEach((t, j) => { if (t.tg && j > 0 && /^[a-z]+$/.test(t.t) && EI.W[t.lem]) occ.push({ o, j, t }); }));
+  const good = occ.filter(x => { const n = x.o.plain.split(' ').length; return n >= 7 && n <= 17; }), out = [], usedP = new Set(), usedW = new Set();
+  good.sort((a, b) => EI.hash(r.id + a.o.i + a.j) - EI.hash(r.id + b.o.i + b.j)).forEach(x => {
+    if (out.length >= 3 || usedP.has(x.o.p) || usedW.has(x.t.lem)) return;
+    const low = x.o.plain.toLowerCase(), pos = EI.W[x.t.lem].pos.split(',')[0], vow = /^[aeiou]/.test(x.t.t);
+    if (low.split(/[^a-z]+/).filter(w => w === x.t.t).length !== 1) return;
+    const alt = occ.map(y => y.t).filter(y => y.lem !== x.t.lem && !usedW.has(y.lem) && EI.W[y.lem].pos.split(',')[0] === pos && FORM(y.t) === FORM(x.t.t) && /^[aeiou]/.test(y.t) === vow && !low.includes(y.t))
+      .sort((a, b) => EI.hash(a.t + x.o.i) - EI.hash(b.t + x.o.i))[0] ||
+      (FORM(x.t.t) === '0' && x.t.t === x.t.lem ? Object.values(EI.W).filter(e => e.level === r.level && e.diff < 3 && e.pos.split(',')[0] === pos && e.w !== x.t.lem && /^[a-z]+$/.test(e.w) && FORM(e.w) === '0' && /^[aeiou]/.test(e.w) === vow && !low.includes(e.w))
+        .sort((a, b) => EI.hash(a.w + r.id) - EI.hash(b.w + r.id)).map(e => ({ t: e.w, lem: e.w }))[0] : null);   // stories with few target words borrow a word of the same level
+    if (!alt) return;
+    usedP.add(x.o.p); usedW.add(x.t.lem); usedW.add(alt.lem);
+    out.push({ t: 'error', k: 'c:spot', head: 'Listen and compare', head2: 'One word in the text is not the word you hear. Tap it.', audio: x.o.plain, q: x.o.tk.map((t, j) => j === x.j ? alt.t : t.t).join(''), wrong: alt.t, fix: x.t.t, why: x.o.vi });
+  });
+  return (r._sp = out);
+};
+EI.emailNo = r => {   // the emails of a grammar point are used in turn by the stories that have it as their main point
+  if (!EI._en) { EI._en = {}; const n = {}; EI.R.forEach(x => { const g = EI.mainGram(x); if (g) { n[g] = n[g] || 0; EI._en[x.id] = n[g]++; } }); }
+  const E = EI.EM[EI.mainGram(r)]; return E && E.length ? EI._en[r.id] % E.length : -1;
+};
+EI.keepWords = (r, L) => {   // words for the words part: missed in Check yourself first; all right there = nothing to ask again
+  const D = L && L.dr, first = (D && D.first) || {}, keys = Object.keys(first), fo = EI.focus(r).filter(w => EI.status(w) !== 'Known');
+  const miss = [...new Set(keys.filter(k => first[k] !== 'ok').map(k => k.slice(2)))].filter(w => fo.includes(w));
+  const seen = new Set(keys.map(k => k.slice(2))), rest = fo.filter(w => !seen.has(w)).sort((a, b) => EI.W[b].diff - EI.W[a].diff || EI.hash(r.id + a) - EI.hash(r.id + b));
+  const have = new Set(); EI.cloze(r).forEach(c => c.blanks.forEach(b => have.add(b.lem)));
+  return [...miss, ...rest].filter(w => have.has(w)).slice(0, 6);
+};
+EI.missionQueue = (r, L, sound) => {
+  const M = EI.MS[r.id] || {}, q = [], old = EI.practiceQueue(r), sp = sound ? EI.spots(r) : [], mg = EI.mainGram(r), en = EI.emailNo(r);
+  if (M.ev) q.push('S'); else sp.forEach((_, i) => q.push('t' + i));
+  if (M.chat || M.fix) q.push('m');
+  else old.filter(x => (x[0] === 'p' || x[0] === 'x') && EI.sec(x[0] === 'p' ? r.practice[+x.slice(1)] : r.extra[+x.slice(1)]) === 'c').slice(0, 3).forEach(x => q.push(x));
+  L.kw = EI.keepWords(r, L); if (L.kw.length) q.push('k');
+  if (en >= 0) q.push('e|' + mg + '|' + en); else old.filter(x => x[0] === 'g').slice(0, 3).forEach(x => q.push(x));
+  return q;
+};
+// the list Today offers: the best next story first, then stories on other topics; stories marked "I know this one" are left out
+EI.skipped = id => !!((EI.S.skip || {})[id] || [])[0];
+EI.setSkip = (id, on) => { (EI.S.skip || (EI.S.skip = {}))[id] = [on ? 1 : 0, Date.now()]; };
+EI.nextReading = () => EI.nextReadings()[0] || null;
+EI.nextReadings = () => {
+  const S = EI.S, all = EI.R.filter(r => r.level !== 'CAREER' && !EI.lessonDone(r.id)), left = all.filter(r => !EI.skipped(r.id));   // Career readings are opened from the Career menu, not from Today
+  if (!left.length) return [];
   const first = left[0], pool = left.filter(r => r.level === first.level && r.pass === first.pass);
   const done = EI.R.filter(r => EI.lessonDone(r.id)), cnt = {}, W = S.settings.topics;
   done.forEach(r => { cnt[r.topic] = (cnt[r.topic] || 0) + 1; });
@@ -363,7 +434,7 @@ EI.nextReading = () => {
   const order = done.slice().sort((a, b) => S.lessons[a.id].doneDay - S.lessons[b.id].doneDay), last2 = order.slice(-2);
   const score = r => (W[r.topic] || 0) / sum - (cnt[r.topic] || 0) / Math.max(1, done.length)
     - (last2.length === 2 && last2.every(x => x.region === r.region) ? 1 : 0) - ((W[r.topic] || 0) === 0 ? 5 : 0);
-  return pool.slice().sort((a, b) => score(b) - score(a) || a.n - b.n)[0];
+  return pool.slice().sort((a, b) => score(b) - score(a) || a.n - b.n);
 };
 EI.nextGrammar = () => {
   const S = EI.S, left = EI.G.filter(g => !(S.gram[g.id] && S.gram[g.id].done));
@@ -423,6 +494,7 @@ EI.importState = (o, mode) => {
   S.errors = uniq([...S.errors, ...(inc.errors || [])], x => x.d + '|' + x.k + '|' + x.q).slice(-300);
   Object.assign(S.scanned, inc.scanned || {});
   S.mine = S.mine || {}; for (const k in inc.mine || {}) { const a = S.mine[k], b = inc.mine[k]; if (!a || b.h.length > a.h.length) S.mine[k] = b; }
+  S.skip = S.skip || {}; for (const k in inc.skip || {}) { const a = S.skip[k], b = inc.skip[k]; if (!a || b[1] > a[1]) S.skip[k] = b; }
   S.gstat = S.gstat || {}; for (const k in inc.gstat || {}) { const a = S.gstat[k], b = inc.gstat[k]; if (!a || b.n > a.n) S.gstat[k] = b; }
   S.created = Math.min(S.created, inc.created || S.created);
 };
@@ -434,7 +506,7 @@ EI.importState = (o, mode) => {
 EI.SYNC_URL = 'https://ei-sync.chanhoang226.workers.dev';   // the deployed Worker (empty = sync hidden)
 (function () {
   const Y = EI.sync = {}, CK = 'ei.sync', AL = '0123456789ABCDEFGHJKMNPQRSTVWXYZ';
-  const FIELDS = ['created', 'words', 'gq', 'lessons', 'scores', 'gram', 'days', 'facts', 'sentences', 'errors', 'scanned', 'mine', 'gstat'];
+  const FIELDS = ['created', 'words', 'gq', 'lessons', 'scores', 'gram', 'days', 'facts', 'sentences', 'errors', 'scanned', 'mine', 'gstat', 'skip'];
   const ls = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { /* storage blocked */ } return null; };
   Y.url = () => (ls('ei.syncUrl') || EI.SYNC_URL || '').replace(/\/+$/, '');   // ei.syncUrl: override for tests
   Y.available = () => !EI.inlined && !!Y.url() && typeof fetch === 'function' && !!(window.crypto && crypto.getRandomValues);

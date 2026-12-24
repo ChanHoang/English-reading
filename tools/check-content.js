@@ -41,6 +41,26 @@ let errors = 0, warns = 0;
 const E = (w, m) => { errors++; console.log('  ERROR  ' + w + ': ' + m); };
 const Wn = (w, m) => { warns++; console.log('  warn   ' + w + ': ' + m); };
 
+/* ---------- practice tasks: data/missions-*.js and data/emails.js ---------- */
+const segCheck = (id, ps, min) => {
+  const bad = ps.flat().filter(x => typeof x !== 'string');
+  if (bad.length < min) E(id, 'needs at least ' + min + ' mistakes in [ … ]');
+  bad.forEach(x => {
+    if (!x.w || !x.r || x.d.length !== 2 || !x.y) E(id, 'a mistake must be [wrong|right|other|other|why]: ' + JSON.stringify(x));
+    else if (new Set([x.w, x.r, ...x.d]).size !== 4) E(id, 'two choices are the same: ' + JSON.stringify(x));
+  });
+};
+Object.entries(EI.MS).forEach(([id, M]) => {
+  if (!EI.rById(id)) { E(id, 'data/missions-*.js has a task for a story that does not exist'); return; }
+  if (!M.fix && !M.chat) E(id, 'task without chat: or fix:');
+  if (M.ev && (M.ev.length < 4 || new Set(M.ev).size !== M.ev.length)) E(id, 'ev: needs 4–6 different events');
+  if (M.fix) segCheck(id, M.fix, 3);
+  if (M.chat) { if (M.chat.turns.length < 2 || !M.chat.end) E(id, 'chat needs 2+ turns and a last message (=)');
+    M.chat.turns.forEach((t, i) => { if (t.o.length !== 3 || t.a == null || t.o.some(o => !o[0] || !o[1])) E(id, 'chat turn ' + (i + 1) + ' needs three replies, one with +, each with a reason'); }); }
+});
+Object.entries(EI.EM).forEach(([g, es]) => { if (!EI.gById(g)) E(g, 'data/emails.js: no such grammar lesson'); es.forEach((m, i) => { if (!m.who || !m.subj) E(g, 'email ' + (i + 1) + ' needs "@ sender | subject"'); segCheck(g + ' email ' + (i + 1), m.ps, 3); }); });
+console.log('TASKS  ' + Object.keys(EI.MS).length + ' of ' + EI.R.length + ' stories, emails for ' + Object.keys(EI.EM).length + ' of ' + EI.G.length + ' grammar points');
+
 /* ---------- words ---------- */
 console.log('WORDS');
 const W = EI.W, wl = Object.values(W);

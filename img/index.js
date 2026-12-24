@@ -25,8 +25,16 @@ EI.imgIndex = {
 "q": "Turtle submarine 1776"
 },
 "a2-p1-03": {
-"q": "blue whale skeleton museum",
-"f": ""
+"f": "a2-p1-03.webp",
+"v": "a84d2021",
+"w": 960,
+"h": 540,
+"t": "Blow of a blue whale in the Arctic sea.jpg",
+"by": "AWeith",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Blow_of_a_blue_whale_in_the_Arctic_sea.jpg",
+"q": "blue whale"
 },
 "a2-p1-04": {
 "f": "a2-p1-04.webp",
@@ -41,28 +49,76 @@ EI.imgIndex = {
 "q": "Streptomyces"
 },
 "a2-p1-05": {
-"q": "karaoke microphone",
-"f": ""
+"f": "a2-p1-05.webp",
+"v": "91cea01b",
+"w": 960,
+"h": 1280,
+"t": "Blind Bulakeña beggar vocalist with Karaoke microphone in Santa Maria 05.jpg",
+"by": "FBenjr123",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Blind_Bulake%C3%B1a_beggar_vocalist_with_Karaoke_microphone_in_Santa_Maria_05.jpg",
+"q": "karaoke microphones"
 },
 "a2-p1-06": {
-"q": "Timbuktu mosque",
-"f": ""
+"f": "a2-p1-06.webp",
+"v": "3536c5c5",
+"w": 960,
+"h": 728,
+"t": "Turban seller at Festival au Desert near Timbuktu, Mali 2012 cropped.jpg",
+"by": "Turban_seller_at_Festival_au_Desert_near_Timbuktu,_Mali_2012.jpg : Alfred Weidinger from Vienna, Austria derivative work: Tomer T",
+"lic": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Turban_seller_at_Festival_au_Desert_near_Timbuktu,_Mali_2012_cropped.jpg",
+"q": "Timbuktu Mali"
 },
 "a2-p1-07": {
-"q": "Apollo 14 lunar module",
-"f": ""
+"f": "a2-p1-07.webp",
+"v": "c4e1513e",
+"w": 960,
+"h": 960,
+"t": "Apollo 14 Lunar Module (LM) on the moon.jpg",
+"by": "NASA",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Apollo_14_Lunar_Module_(LM)_on_the_moon.jpg",
+"q": "Apollo 14 Antares"
 },
 "a2-p1-08": {
-"q": "spaghetti tomato sauce",
-"f": ""
+"f": "a2-p1-08.webp",
+"v": "d18a1cc2",
+"w": 960,
+"h": 1280,
+"t": "Liat Portal for Foodie Disorder - Spaghetti with Tomato Sauce.jpg",
+"by": "HaJunkiyada",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Spaghetti_with_Tomato_Sauce.jpg",
+"q": "spaghetti with tomato sauce"
 },
 "a2-p1-09": {
-"q": "John Hancock Tower Boston",
-"f": ""
+"f": "a2-p1-09.webp",
+"v": "61538a85",
+"w": 960,
+"h": 1646,
+"t": "John Hancock Tower.jpg",
+"by": "Tomtheman5",
+"lic": "CC BY-SA 3.0",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/",
+"src": "https://commons.wikimedia.org/wiki/File:John_Hancock_Tower.jpg",
+"q": "Hancock Tower Boston"
 },
 "a2-p1-10": {
-"q": "electroencephalogram",
-"f": ""
+"f": "a2-p1-10.webp",
+"v": "6381b36e",
+"w": 960,
+"h": 640,
+"t": "EEG Recording Cap.jpg",
+"by": "Chris Hope",
+"lic": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:EEG_Recording_Cap.jpg",
+"q": "EEG recording"
 },
 "a2-p1-11": {
 "f": "a2-p1-11.webp",

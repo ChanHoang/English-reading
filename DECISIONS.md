@@ -771,3 +771,4 @@ Yêu cầu của chủ dự án và cách làm:
 - Tin nhắn đặt vào tình huống đời thường hoặc ở xưởng (không hỏi lại nguyên văn bài), để người học dùng ý của chuyện cho việc khác. Ở Career, người học đóng vai người được phỏng vấn, người trả lời khách hàng, người trình bày FAI.
 - Chuyện có người chết: không xếp chi tiết đau thương vào phần đùa, không hỏi con số nạn nhân như câu đố.
 - `check-content.js` báo lỗi khi một bài thiếu nhiệm vụ. Bài mới phải có khối nhiệm vụ cùng PR.
+- v0.18.9: rà lại phần chat thấy câu trả lời đúng là câu dài nhất ở 489/507 lượt, nên đoán được mà không cần đọc. Viết lại khoảng 360 câu sai cho dài và hợp lý hơn (thường là chi tiết của bài bị nói ngược); còn khoảng 55% lượt câu đúng dài nhất, và chỉ 1/5 dài hơn rõ rệt.

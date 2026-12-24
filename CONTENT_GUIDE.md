@@ -180,6 +180,7 @@ fix: Đoạn kể lại 60–100 từ, có 3–4 chỗ sai viết [chữ sai|ch�
 - Mỗi bài đều phải có khối nhiệm vụ (từ v0.18.8, thiếu là lỗi).
 - `ev`: bốn hoặc năm câu ngắn, thứ tự không thể cãi (theo thời gian thật, không theo thứ tự đoạn văn).
 - Bạn trong `chat` nói chuyện đời thường, câu trả lời dùng từ dễ của cấp đó. Tên bạn là tên Việt hoặc tên thường gặp, không phải người thật.
+- Câu trả lời đúng **không được luôn là câu dài nhất** (người học sẽ đoán theo độ dài). Trong ba lượt, ít nhất một lượt có câu sai dài bằng hoặc dài hơn câu đúng. Câu sai phải nghe hợp lý, thường lấy một chi tiết của bài rồi nói ngược; hạn chế câu vô lý.
 - `EI.emails`: `# <mã chủ điểm>`, dòng `@ người gửi | tiêu đề`, rồi nội dung. Mỗi chủ điểm có 3 email, các bài có cùng chủ điểm chính dùng lần lượt.
 
 ## 5. File ngữ pháp — `data/grammar-<level>.js`

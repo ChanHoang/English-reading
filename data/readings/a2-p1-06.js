@@ -1,7 +1,7 @@
 EI.reading({
   id: 'a2-p1-06', level: 'A2', pass: 1, n: 6, rev: 2,
   title: 'The Golden City Made of Mud',
-  image: { q: 'Timbuktu Mali', auto: true },
+  image: { q: 'Djinguereber Mosque Timbuktu', auto: true },
   topic: 'travel', era: '1827–1828', year: 1828, region: 'West Africa',
   predict: { q: 'Năm 1828, một người Pháp giả làm người Ai Cập để vào Timbuktu, nơi châu Âu gọi là thành phố vàng. Ông thấy gì?', o: ['Những cung điện lợp vàng', 'Một thị trấn nhỏ với nhà bằng đất', 'Một thành phố không có người'] },
   targets: ['gold', 'desert', 'gift', 'crowd', 'cross', 'continent', 'palace', 'traveler', 'route', 'region', 'power', 'symbol', 'offer', 'guest', 'silver', 'exactly', 'certain', 'report', 'image', 'count', 'increase', 'reduce', 'own', 'source'],

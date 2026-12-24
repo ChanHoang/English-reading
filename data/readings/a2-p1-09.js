@@ -1,7 +1,7 @@
 EI.reading({
   id: 'a2-p1-09', level: 'A2', pass: 1, n: 9, rev: 2,
   title: 'The Palace Made of Plywood',
-  image: { q: 'John Hancock Tower Boston', auto: true },
+  image: { q: 'Hancock Tower Boston', auto: true },
   topic: 'engineering', era: '1973', year: 1973, region: 'USA (Boston)',
   predict: { q: 'Năm 1973, tòa nhà kính cao nhất Boston sắp xây xong thì các cửa sổ bắt đầu rơi xuống đường. Lỗi nằm ở đâu?', o: ['Ở một dải kim loại rất nhỏ giữa hai lớp kính', 'Ở móng của tòa nhà', 'Có người cố tình phá'] },
   targets: ['wind', 'wood', 'side', 'top', 'officer', 'disaster', 'designer', 'heavy', 'wide', 'weak', 'whole', 'careful', 'unusual', 'necessary', 'nearly', 'slowly', 'finally', 'completely', 'allow', 'avoid', 'continue', 'prevent', 'arrange', 'hold'],

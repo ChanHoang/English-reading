@@ -1,7 +1,7 @@
 EI.reading({
   id: 'a2-p1-03', level: 'A2', pass: 1, n: 3, rev: 2,
   title: 'The Heart That Needed Its Own Plane Ticket',
-  image: { q: 'blue whale skeleton museum', auto: true },
+  image: { q: 'blue whale', auto: true },
   topic: 'nature', era: '2014–2017', year: 2014, region: 'Canada (Newfoundland)',
   predict: { q: 'Năm 2014, một nhà khoa học Canada được giao một việc chưa ai từng làm với một con cá voi xanh đã chết. Việc gì?', o: ['Lấy trái tim ra nguyên vẹn để giữ lại', 'Đưa nó trở lại biển', 'Đo xem nó thông minh cỡ nào'] },
   targets: ['brain', 'heart', 'blood', 'ocean', 'hole', 'intelligent', 'soft', 'bone', 'skin', 'clever', 'solve', 'manager', 'missing', 'track', 'shape', 'wild', 'recognize', 'human', 'behavior', 'reach', 'pull', 'push', 'size', 'gap', 'alone', 'narrow'],

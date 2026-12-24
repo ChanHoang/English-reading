@@ -1,7 +1,7 @@
 EI.reading({
   id: 'a2-p1-05', level: 'A2', pass: 1, n: 5, rev: 2,
   title: 'The Red Face You Cannot Hide',
-  image: { q: 'karaoke microphone', auto: true },
+  image: { q: 'karaoke microphones', auto: true },
   topic: 'body', era: 'today', year: null, region: 'the world',
   predict: { q: 'Các nhà khoa học bắt 40 người trẻ hát karaoke những bài rất khó, rồi mời họ trở lại. Họ muốn đo gì?', o: ['Vì sao mặt người ta đỏ lên khi ngượng', 'Ai hát hay nhất', 'Bài hát nào được yêu thích nhất'] },
   targets: ['fear', 'scared', 'thick', 'thin', 'neck', 'react', 'temperature', 'danger', 'purpose', 'explanation', 'connected', 'memory', 'suddenly', 'normal', 'physical', 'likely', 'perhaps', 'evidence', 'recent', 'cover', 'raise', 'appear', 'exist', 'mostly'],

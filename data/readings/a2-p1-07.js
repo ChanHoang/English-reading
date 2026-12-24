@@ -1,7 +1,7 @@
 EI.reading({
   id: 'a2-p1-07', level: 'A2', pass: 1, n: 7, rev: 2,
   title: 'The Button That Nobody Pressed',
-  image: { q: 'Apollo 14 lunar module', auto: true },
+  image: { q: 'Apollo 14 Antares', auto: true },
   topic: 'space', era: '1971', year: 1971, region: 'the Moon',
   predict: { q: 'Tháng 2/1971, máy tính trên tàu Apollo 14 báo rằng có người đã bấm nút hủy hạ cánh, nhưng không ai bấm. Họ xử lý thế nào?', o: ['Dạy máy tính bỏ qua cái nút đó', 'Thay cái nút mới', 'Bay về Trái Đất ngay'] },
   targets: ['moon', 'engine', 'broken', 'fix', 'finger', 'tool', 'sky', 'electrical', 'solution', 'pilot', 'land', 'ground', 'earth', 'step', 'lift', 'trouble', 'nervous', 'sleep', 'position', 'safe', 'repair', 'knock', 'thought'],

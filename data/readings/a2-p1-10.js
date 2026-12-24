@@ -1,7 +1,7 @@
 EI.reading({
   id: 'a2-p1-10', level: 'A2', pass: 1, n: 10, rev: 2,
   title: 'The Machine That Said the Boy Was Awake',
-  image: { q: 'electroencephalogram', auto: true },
+  image: { q: 'EEG recording', auto: true },
   topic: 'science', era: '1951–1953', year: 1951, region: 'USA (Chicago)',
   predict: { q: 'Đêm tháng 12/1951, máy ghi sóng não báo một cậu bé 8 tuổi đang nhìn quanh phòng, nhưng cậu nhắm mắt ngủ say. Vì sao?', o: ['Cậu đang ở giai đoạn ngủ mà mắt vẫn cử động và hay có giấc mơ', 'Máy bị hỏng', 'Cậu giả vờ ngủ'] },
   targets: ['asleep', 'rest', 'active', 'pattern', 'mind', 'dream', 'ability', 'behave', 'seem', 'instead', 'especially', 'actually', 'either', 'half', 'record', 'wave', 'attention', 'movement', 'condition', 'normally', 'flying', 'middle', 'outside', 'quietly'],

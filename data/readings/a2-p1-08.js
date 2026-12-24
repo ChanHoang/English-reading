@@ -1,7 +1,7 @@
 EI.reading({
   id: 'a2-p1-08', level: 'A2', pass: 1, n: 8, rev: 2,
   title: 'The Man on the Can Was Real',
-  image: { q: 'spaghetti tomato sauce', auto: true },
+  image: { q: 'spaghetti with tomato sauce', auto: true },
   topic: 'food', era: '1924–1946', year: 1928, region: 'USA (Cleveland)',
   predict: { q: 'Ở Mỹ có loại mì Ý đóng hộp in hình một đầu bếp. Người đó là ai?', o: ['Một đầu bếp Ý có thật', 'Một diễn viên', 'Hình vẽ do công ty nghĩ ra'] },
   targets: ['bowl', 'boil', 'recipe', 'taste', 'dry', 'fresh', 'sale', 'businessman', 'successful', 'habit', 'fork', 'goal', 'method', 'oil', 'hope', 'simple', 'factory', 'remove', 'process', 'billion', 'international', 'earn', 'serve', 'low'],

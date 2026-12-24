@@ -56,7 +56,13 @@ def get(url, tries=4):
 
 def api(**p):
     p.update(format='json', formatversion='2')
-    return json.loads(get(API + '?' + urllib.parse.urlencode(p)))
+    for i in range(5):   # Commons sometimes answers 200 with an error (rate limit, search busy): wait and ask again, never read it as "nothing found"
+        r = json.loads(get(API + '?' + urllib.parse.urlencode(p)))
+        if 'error' not in r and ('query' in r or i >= 2):
+            return r
+        print('  api', (r.get('error') or {}).get('code', 'no query'), str(r.get('warnings') or (r.get('error') or {}).get('info', ''))[:160])
+        time.sleep(6 * (i + 1))
+    raise RuntimeError('Commons API: ' + str((r.get('error') or {}).get('info', ''))[:160])
 
 
 def text(v):

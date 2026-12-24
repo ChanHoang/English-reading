@@ -511,4 +511,567 @@ chat: Tùng
 # a2-p1-54
 fix: Many words have one meaning at home and another one at work. A “paper jam” means that the paper cannot [burn|move|get wet|be red|Giấy bị kẹt, không chạy được trong máy in.] inside the printer. In a factory, a nut is a small piece of [food|metal|paper|wood|Trong nhà máy, nut là đai ốc bằng kim loại.] with a hole in the middle.
 If you “brush up on” your English, you make it [worse|better|shorter|louder|Ôn lại cho tốt lên sau một thời gian không dùng.] again. And “the old machine is gone for good” means that it [will come back soon|will not come back|is very good|is cheap|For good = mãi mãi.].
+# a2-p2-01
+ev: Abebe ran his first marathon. / His old running shoes fell apart. / He won in Rome with no shoes. / Doctors operated on his appendix. / He won in Tokyo.
+chat: Long
+> My new shoes hurt my feet, and the company race is on Sunday!
++ Abebe Bikila had the same problem in Rome in 1960. | Đúng: đôi giày mới làm chân ông phồng rộp.
+- Abebe Bikila never bought new shoes. | Sai: ông mua một đôi ở Rome.
+- Run faster and the pain will stop. | Lời khuyên không tốt.
+> What did he do?
+- He went home to Ethiopia. | Sai.
++ He ran 42 kilometers with no shoes, and he won. | Đúng: với kỷ lục thế giới mới.
+- He asked Rhadi for his shoes. | Bài không nói vậy.
+> Incredible! Did he win again after that?
+- No, that was his only marathon. | Sai: ông thắng 12 trong 13 cuộc đua đã hoàn thành.
+- Yes, in Rome, with no shoes again. | Sai: lần sau ở Tokyo, có đi giày.
++ Yes, in Tokyo, about 40 days after an operation. | Đúng: ông về trước người thứ hai hơn bốn phút.
+= My race is only 5 kilometers. I will wear my old shoes!
+# a2-p2-02
+fix: In 1004, a lady from Byzantium married the son of the ruler of Venice. She brought forks made of [wood|gold|glass|steel|Cô mang theo những chiếc nĩa bằng vàng.] with her. People at the court were surprised, because they ate with their [spoons only|hands|chopsticks|swords|Người trong triều ăn bằng tay.]. A man of the church wrote that he did not like her behavior.
+Italy was the first part of western Europe that used forks a lot, partly because of [rice|pasta|soup|bread|Pasta khó ăn bằng ngón tay.]. The English were slower: for many of them, a fork was a [useful|silly|cheap|holy|Nhiều người Anh cho đó là mốt ngớ ngẩn từ Ý.] thing from Italy.
+# a2-p2-03
+ev: Work on the line started. / The first train left Tokyo for Osaka. / The Tokyo Olympic Games opened. / The fastest service took only three hours. / Japan paid the loan back.
+chat: Hà
+> I am going from Tokyo to Osaka next month. Is the train fast?
++ Very fast. The fastest trains take about two and a half hours. | Đúng.
+- No, it takes about six and a half hours. | Sai: đó là trước khi có Shinkansen.
+- Take a car. It is faster. | Sai: tàu nhanh hơn ô tô nhiều.
+> I want to see Mount Fuji. Where should I sit?
+- On the left side. | Sai khi đi về hướng Osaka.
++ On the right side of the train. | Đúng: khi đi từ Tokyo về Osaka.
+- You cannot see it from the train. | Sai: ngày trời trong có thể thấy.
+> Can I buy lunch at the station?
+- No, eating is not allowed on the train. | Sai: nhiều người ăn trên tàu.
+- Yes, but the train will wait an hour for you. | Sai: tàu chỉ dừng vài phút.
++ Yes, most big stations have lunch boxes. | Đúng.
+= A window seat, a lunch box and Mount Fuji. Perfect!
+# a2-p2-04
+fix: In 1968, Spencer Silver tried to make a very strong glue, but his new glue was [too hot|weak|black|too expensive|Keo ông tạo ra lại rất yếu.]. For about five years, nobody at 3M knew what to do with it. Then his colleague Art Fry had an idea in [the office|church|a restaurant|a train|Ý tưởng đến khi ông ngồi trong nhà thờ.]: a bit of this glue could keep small papers in his song book.
+In 1977, 3M tried to sell the notes in a few cities, but people did not react well. The next year, the company [raised the price of|gave away free|stopped making|changed the color of|Công ty phát mẫu miễn phí ở Boise.] notes in Boise, and about 90 percent of people said they [would never|would|could not|did not want to|Khoảng 90 phần trăm nói sẽ mua.] buy them.
+# a2-p2-05
+ev: Florence asked to study mathematics. / She arrived at the hospital with 38 nurses. / Experts cleaned the pipes under the hospital. / The death rate fell quickly. / She opened a school for nurses.
+chat: Thảo
+> My report has ten pages of numbers, and my boss does not read it.
++ Make a drawing! Florence Nightingale did that. | Đúng: bà vẽ một hình giống bông hoa cho số liệu.
+- Write ten more pages. | Không giúp được.
+- Florence Nightingale hated numbers. | Sai: bà rất giỏi số.
+> The nurse with the lamp? What did she draw?
+- A picture of her lamp. | Sai.
++ The number of deaths each month, and why the soldiers died. | Đúng: kích thước mỗi phần cho biết số người chết.
+- A map of Russia. | Bài không nói vậy.
+> And what did it show?
+- Most soldiers died in battle. | Sai: phần lớn chết vì bệnh.
+- Hospitals do not need water. | Sai.
++ Most soldiers died of diseases, and clean hospitals could stop them. | Đúng: bà thuyết phục được chính phủ.
+= Great idea. One page, one picture!
+# a2-p2-06
+fix: Muhammad Yunus was a teacher of economics in Bangladesh. In the village of Jobra, he met a woman who borrowed money from a [bank|moneylender|friend|school|Bà vay của người cho vay nặng lãi.], and she could sell her work only to him. Yunus found 42 people with the same problem. Together they owed only 27 [thousand|US|million|hundred|Tổng nợ chỉ 27 đô la Mỹ.] dollars, and he paid it from his own pocket.
+Later he started a bank for poor people. Most of its loans went to [men|women|students|farm owners|97 phần trăm người vay là phụ nữ.]. In 2006, Yunus and the bank got the Nobel Peace Prize. But some people are unhappy, because the interest can be [low|high|free|secret|Có ước tính lãi khoảng 23 phần trăm một năm.].
+# a2-p2-07
+ev: Paris built the Eiffel Tower. / Burnham said no to the wheel. / Ferris paid for safety studies. / The wheel opened in Chicago. / Its owners destroyed it with dynamite.
+chat: Phong
+> I showed my idea to my boss, and he said no. Should I stop?
++ George Ferris got a “no” first, too. | Đúng: Burnham nói cấu trúc “quá mong manh”.
+- George Ferris got a “yes” in one day. | Sai.
+- Yes. After a “no,” nothing can change. | Trái với câu chuyện.
+> What did he do then?
+- He moved to Paris. | Bài không nói vậy.
+- He built the wheel at night. | Bài không nói vậy.
++ He paid for safety studies and found engineers to support him. | Đúng: 25.000 đô la tiền riêng.
+> And did people like the wheel?
++ Yes, more than 1.4 million people paid for a ride. | Đúng: trong 19 tuần.
+- No, it was empty every day. | Sai.
+- Yes, but only 60 people used it. | Sai: đó là số người mỗi toa.
+= I will do some numbers first and then ask again.
+# a2-p2-08
+fix: Spiders have no wings, but many of them can travel through the sky. A small spider climbs to a [dark|high|wet|warm|Nhện trèo lên một điểm cao.] point and lets out long threads of silk. For a long time, people thought that only the [sun|wind|rain|moon|Người ta nghĩ gió mang nhện đi như cánh diều.] carried them.
+In 2018, two scientists put small spiders in a box with no wind and turned on an electric field. The spiders went [down|up|to sleep|away from the silk|Bật điện trường thì nhện bay lên.]. The spiders feel the field with very small [eyes|hairs|teeth|ears|Những sợi lông nhỏ trên chân nhện chuyển động.] on their legs.
+# a2-p2-09
+ev: Sequoyah tried to make one sign for each word. / He finished his 86 signs. / Boudinot gave a speech in Philadelphia. / The first Native American newspaper started.
+chat: Ngân
+> English writing is so hard! Why do I write “knife” with a K?
++ In Cherokee, that problem does not exist. Each sign has one sound. | Đúng: mỗi ký hiệu chỉ có một âm.
+- In Cherokee, every sign has ten sounds. | Sai.
+- Cherokee uses the English alphabet. | Sai: chỉ có vài ký hiệu trông giống.
+> Who made the Cherokee signs? A famous professor?
+- Yes, Ellen Cushman made them. | Sai: bà là người nghiên cứu hệ chữ này.
++ No, a man named Sequoyah. He could not read or write any language. | Đúng: ông làm nghề bạc.
+- A printer from Philadelphia. | Sai.
+> How many signs must I learn?
+- One for each word. | Sai: ông đã bỏ cách này.
+- Only 26. | Sai: đó là số chữ cái tiếng Anh.
++ 86. Many Cherokee learned them in a short time. | Đúng.
+= Only 86? OK, but first I will finish English.
+# a2-p2-10
+fix: Ellen Church was a nurse, and she also had a pilot’s license. In 1930, she asked an airline for a job as a pilot, but the answer was [yes|no|maybe|later|Hãng chỉ nhận nam làm phi công.]. So she had another idea: nurses on planes could help passengers who were [hungry|nervous or sick|late|rich|Y tá giúp khách sợ hãi hoặc bị say.].
+The rules were strict. A stewardess had to be under 25 and [married|single|tall|a pilot|Phải còn độc thân.]. On May 15, 1930, she flew from Oakland to Chicago. The trip took about [four|20|50|two|Khoảng 20 giờ với 13 lần dừng.] hours, with 13 stops.
+# a2-p2-11
+ev: The British army built the tower. / Roy Bates took it from another radio group. / He said that it was a new country. / A helicopter arrived with German and Dutch men. / Michael became the new prince.
+chat: Quân
+> I want my own country! No boss, no rules.
++ Roy Bates did that in 1967, on a tower in the sea. | Đúng: ông gọi đó là Sealand.
+- Roy Bates bought an island in Austria. | Sai.
+- No person ever tried that. | Sai.
+> Ha! Did other countries say yes to it?
+- Yes, all of them. | Sai.
++ No, no real country has said yes yet. | Đúng: chưa nước nào công nhận.
+- Only the United Kingdom did. | Sai: phần lớn cho rằng tháp thuộc Anh.
+> Was life there quiet?
+- Yes, nothing happened there. | Sai.
+- Yes, it was a big hotel. | Sai: khách sạn chỉ là ý muốn của Achenbach.
++ Not always. In 1978, men came by helicopter and took his son prisoner. | Đúng: Michael sau đó giành lại tháp.
+= Hmm. Maybe I will keep my boss.
+# a2-p2-12
+fix: In 2002, a group of miners was working deep under a farm in Pennsylvania. Next to them was an old mine full of [gas|water|gold|snow|Mỏ cũ chứa đầy nước.], but their map was wrong. They cut through the wall, and nine men could not get out.
+The rescuers drilled a small hole. Then they heard [three|nine|twenty|eighteen|Chín tiếng gõ nghĩa là chín người còn sống.] taps on the pipe. They sent [cold|warm|dirty|wet|Khí ấm có lẽ đã cứu mạng họ.] air down to the men. After 77 hours, a narrow capsule lifted them out one by one, and [only one|all nine|five|none|Cả chín người đều về nhà.] of them came home.
+# a2-p2-13
+ev: The government offered a prize for a new way to keep food. / Appert tried one idea after another. / He won the prize. / Scientists understood why the method worked.
+chat: Trang
+> I made too much soup! How can I keep it for a long time?
++ Nicolas Appert closed food in bottles and boiled them in water. | Đúng: đó là phương pháp của ông.
+- Nicolas Appert put his soup in the sun. | Sai.
+- Put a lot of flowers in it. | Vô lý.
+> Interesting! Was he a scientist?
+- Yes, a famous professor. | Sai.
++ No, he was a chef, but he knew food very well. | Đúng: ông không học trường lâu.
+- No, he was a soldier. | Sai: quân đội cần thức ăn, ông là đầu bếp.
+> Did he know why it worked?
+- Yes, he saw the small living things. | Sai: điều đó được hiểu nhiều năm sau.
+- Yes, Peter Durand told him. | Sai: Durand làm hộp kim loại.
++ No. Scientists found the reason many years later. | Đúng: nhiệt giết những sinh vật rất nhỏ.
+= I have no bottles. Come and eat soup with me!
+# a2-p2-14
+fix: In Kenya, plastic bags were in the streets, the rivers and the sea. In the wet season, they [cleaned|blocked|opened|colored|Túi làm tắc cống ở Nairobi.] the drains in poor areas. So in 2017, a very strong law started. If you made, sold or used a plastic bag, you could pay a big fine or go to [school|prison|hospital|court for free|Có thể bị tù đến bốn năm.].
+Not everyone liked the law. Companies said that it would [make|destroy|find|pay for|Các công ty nói luật sẽ làm mất hơn 60.000 việc làm.] more than 60,000 jobs. Now many supermarkets give [glass|cloth|metal|bigger plastic|Siêu thị chuyển sang túi vải.] bags.
+# a2-p2-15
+ev: Cooper made a call on Sixth Avenue. / Motorola started to sell its first mobile phone. / The United States had about 340,000 mobile users. / There were billions of mobile subscriptions.
+chat: Khoa
+> My phone battery is dead after one day. Terrible phone!
++ The first mobile phone gave only about 35 minutes of talk. | Đúng: rồi phải sạc khoảng 10 giờ.
+- The first mobile phone worked for a month. | Sai.
+- The first mobile phone had no battery. | Sai.
+> Only that? Was it small, at least?
+- Yes, it was as small as a key. | Sai.
++ No, people called it “the brick.” It weighed about a kilogram. | Đúng.
+- Yes, but it had a big screen. | Sai: nó không có màn hình ảnh.
+> Who did Cooper call first?
+- His mother. | Sai.
+- The police, because he was lost. | Bài không nói vậy.
++ His rival at Bell Labs! | Đúng: Joel Engel, người của công ty đối thủ.
+= Ha, that is a good story. OK, where is my charger?
+# a2-p2-16
+fix: In April 1815, the volcano Tambora exploded on an island in what is now Indonesia. A thin cloud of gas went around the world, and the climate became [hotter|colder|drier|louder|Mây khí chặn bớt ánh nắng nên trời lạnh đi.]. The next year, snow fell in New York State in [January|June|December|March|Tuyết rơi vào tháng Sáu, giữa mùa hè.].
+That summer, some young English writers stayed in a house near Geneva. It [snowed|rained|burned|was so hot|Mưa nhiều đến mức họ phải ở trong nhà.] so much that they had to stay inside. Byron said that each person should write a horror story, and Mary, who was only 18, wrote Frankenstein. In her book, Frankenstein is the name of the [creature|scientist|castle|poet|Frankenstein là tên nhà khoa học; sinh vật không có tên.].
+# a2-p2-17
+ev: Women in the factory played football in their breaks. / They won 4–0 on Christmas Day. / About 53,000 fans watched them at Goodison Park. / The Football Association stopped women on its clubs’ grounds. / The FA said sorry.
+chat: Vy
+> The men at work say that football is not for women. I am so angry!
++ The Dick, Kerr Ladies had 53,000 fans at one match in 1920. | Đúng: tại sân Goodison Park.
+- The Dick, Kerr Ladies played only one match. | Sai: năm 1921 họ chơi hơn 60 trận.
+- They are right. | Trái với câu chuyện.
+> 53,000! So why do people not know them?
+- Because they never scored a goal. | Sai.
++ In 1921, the FA stopped women on its clubs’ grounds. | Đúng: các câu lạc bộ không được cho nữ dùng sân.
+- Because they all moved to America. | Sai: họ chỉ sang đó thi đấu năm 1922.
+> Did they stop playing?
+- Yes, the next day. | Sai.
+- Yes, all of them were hurt. | Sai.
++ No, they went to the United States and played against men. | Đúng: năm 1922.
+= I love them. I am going to make a team at work!
+# a2-p2-18
+fix: In 1990, the Hubble telescope sent its first pictures, and they were [sharp|blurry|black|too bright|Những ảnh đầu tiên bị mờ.]. The big mirror had the wrong shape near the edge, by only two microns. The reason was a measuring tool: one [star|lens|camera|worker|Một thấu kính trong dụng cụ đo đặt sai 1,3 mm.] in it was in the wrong position. The tool said that everything was right, so nobody saw the problem.
+Engineers could not change the big mirror, but they made something like [a hat|glasses|a coat|gloves|Họ thêm gương nhỏ, giống như kính đeo cho mắt.] for the telescope. In December 1993, astronauts put it in, and the new pictures were clear. Hubble was planned to work for 15 years, but it worked for [two|more than 30|only five|100|Hubble làm việc hơn 30 năm.] years.
+# a2-p2-19
+ev: Montessori finished her degree in medicine. / She led a school in Rome for children with problems with learning. / She opened the first Children’s House. / Many of the children started to write. / She wrote a book about her teaching.
+chat: Oanh
+> My son plays with one toy for an hour. Is that strange?
++ No. Montessori saw a girl do the same thing forty-four times. | Đúng: cô bé khoảng ba tuổi, chơi với các khối trụ gỗ.
+- Yes, take the toy away. | Trái với cách của Montessori.
+- Yes, small children cannot focus. | Sai: các em có thể tập trung lâu.
+> Forty-four! Did the girl stop when there was noise?
+- Yes, she cried and went home. | Sai.
++ No. The other children sang, and she worked on. | Đúng: cả khi ghế bị nhấc lên bàn.
+- There was no noise in the room. | Sai: các bạn khác hát.
+> So what should I do when he is busy?
+- Show him a better way every minute. | Sai: người lớn nên lùi lại.
+- Ask him to be faster. | Sai.
++ Let him work, and do not get in his way. | Đúng: đó là lời dặn của bà cho người trông trẻ.
+= Good. Then I have an hour for coffee!
+# a2-p2-20
+fix: Evelyn Glennie is a famous musician from Scotland. By the age of twelve, she was [blind|deaf|rich|a teacher|Đến 12 tuổi, cô bị điếc.], but she started to play percussion. Her teacher asked her to put her hands on the [window|wall|floor|piano|Cô đặt tay lên tường để cảm nhận tiếng trống.] while he played big drums. She felt low notes in her legs and feet, and high notes in her [shoes|face and neck|knees|back|Nốt cao cảm nhận ở mặt, cổ và ngực.].
+Today she often performs without [a drum|shoes|an audience|lights|Cô đi chân trần để cảm nhận âm nhạc qua sàn.], because she feels the music through the floor. In 2012, she led 1,000 drummers at the opening of the London Olympics.
+# a2-p2-21
+ev: Peary said that he had reached the North Pole. / Amundsen told his crew about the real plan. / The men put food in three stores. / They started too early and went back to the camp. / Five men reached the South Pole.
+chat: Sơn
+> We are going up a mountain, but the weather is terrible. My friends still want to go!
++ Amundsen turned back when it was too cold. | Đúng: tháng 9/1911 họ quay về trại.
+- Amundsen never turned back. | Sai: ông đã quay lại một lần.
+- Go! Bad weather is not a problem. | Nguy hiểm.
+> But then he lost time, right?
+- Yes, and he never reached the Pole. | Sai.
++ Yes, but he was still the first at the South Pole. | Đúng: ngày 14/12/1911.
+- Yes, and Scott arrived before him. | Sai: Scott đến sau khoảng một tháng.
+> What was his secret?
+- He carried no food. | Sai: khoảng 3.000 kg thức ăn được để sẵn.
+- He had very easy weather. | Sai: thời tiết không lý tưởng.
++ A clear plan: food on the way, dogs and skis. | Đúng.
+= OK. We will wait one day and pack more food.
+# a2-p2-22
+fix: In 1951, two scientists sent a survey to all the [teachers|doctors|smokers|farmers|Khảo sát gửi cho mọi bác sĩ ở Anh.] in Britain. They asked simple questions: Do you smoke? How much? Doll expected a study of five years, but it lasted [one|fifty|ten|a hundred|Nghiên cứu kéo dài năm mươi năm.] years.
+The results were clear. An average man who smoked all his life died about ten years [later|younger|richer|happier|Người hút thuốc cả đời mất sớm hơn khoảng mười năm.] than a man who never smoked. But there was good news too: a man who stopped at 30 gained about [one|ten|two|thirty|Bỏ ở tuổi 30 được thêm khoảng mười năm.] years of life.
+# a2-p2-23
+ev: Two men in police uniforms rang at a side door. / They tied up both guards. / They took thirteen works of art. / They took the tapes from the cameras. / The police came in the morning.
+chat: Bảo
+> I am in the Dutch Room at the Gardner museum. Why are the frames empty?
++ Thieves took the paintings in 1990. | Đúng: họ cắt tranh khỏi khung.
+- The paintings are in Paris now. | Sai: không ai biết tranh ở đâu.
+- The museum sold them. | Sai: tranh bị trộm.
+> So why does the museum keep the frames?
+- Because frames are cheap. | Sai.
++ It hopes that the art will come back. | Đúng: và để cho thấy đã mất gì.
+- Because the thieves asked for it. | Sai.
+> Can I get money if I know something?
+- No, the case is closed. | Sai: vụ án vẫn mở.
+- Yes, 50 dollars. | Sai.
++ Yes, 10 million dollars for the right information. | Đúng: cho thông tin dẫn đến các bức tranh.
+= Wow. I will look at my grandmother’s walls very carefully!
+# a2-p2-24
+fix: In 1901, Hubert Booth saw a machine that [sucked|blew|washed|burned|Máy của người Mỹ thổi bụi ra khỏi thảm.] the dust out of carpets, but a lot of it landed on them again. He asked the inventor: why not suck it out? The inventor thought that the idea was [great|crazy|old|expensive|Ông kia cho là điều đó không thể.].
+Booth’s first cleaner was so big that [cats|horses|children|trains|Ngựa kéo máy qua các con phố.] pulled it through the streets. His men put long pipes through the [doors of cars|windows|roof of a church|floor|Ống dài đưa qua cửa sổ vào phòng.] into the rooms. The machine was very noisy, and some people complained.
+# a2-p2-25
+ev: Jackie played four sports at the university. / He said no to a bus driver in the army. / Rickey signed him for the Dodgers. / He played his first game for Brooklyn. / Baseball retired his number.
+chat: Huy
+> I am watching baseball, and every player has number 42! Is it a mistake?
++ No! It is April 15, Jackie Robinson Day. | Đúng: ngày đó mọi cầu thủ mặc số 42.
+- Yes, they only had one shirt. | Sai.
+- Yes, 42 is the number of the team. | Sai: đó là số áo của Jackie Robinson.
+> What did he do?
+- He was the fastest man at the 1936 Olympics. | Sai: anh trai ông về nhì, sau Jesse Owens.
+- He started a team in Montreal. | Sai: ông chỉ chơi cho đội ở đó.
++ In 1947, he was the first Black player in the big teams in more than fifty years. | Đúng: khi đó các đội lớn chỉ có cầu thủ da trắng.
+> Was everybody nice to him?
++ No, some players threw the ball at his head. | Đúng: ông trả lời bằng lối chơi của mình.
+- Yes, he got only warm letters. | Sai: có người gửi thư giận dữ.
+- No, so he left after one game. | Sai: ông chơi mười năm.
+= A brave man. Now I understand the shirts.
+# a2-p2-26
+fix: On December 28, 1895, about thirty people sat in a dark [church|basement|train|factory|Buổi chiếu ở phòng dưới tầng hầm của Grand Café.] room in Paris. Each person paid one franc and saw ten short movies. The whole show took only about ten [hours|minutes|seconds|days|Cả buổi chỉ khoảng mười phút.]. One movie showed workers who were leaving a [school|factory|hospital|station|Công nhân rời nhà máy Lumière.].
+The movies had no [people|sound|pictures|dogs|Phim chưa có âm thanh.], but there was a lot of laughter. The first night, the brothers made only about 33 francs. A few weeks later, they took about 2,000 francs a day.
+# a2-p2-27
+ev: A very bad flu went around the world. / Andrewes got sick in London. / The ferrets got sick too. / The team wrote about its work in a journal. / The team made the first test vaccines.
+chat: Thu
+> I have the flu. Should I take antibiotics?
++ Antibiotics are for bacteria. They cannot stop a virus. | Đúng: cúm do vi-rút gây ra.
+- Yes, they kill every virus. | Sai.
+- Yes, take them with a ferret. | Vô lý.
+> How do they know that it is a virus?
+- They saw it with a microscope in 1918. | Sai: lúc đó chưa ai nhìn thấy vi-rút.
++ In 1933, it passed through a filter that stops bacteria. | Đúng: thí nghiệm với chồn sương ở London.
+- A dog told them. | Vô lý.
+> I had a vaccine last year. Why do I need a new one?
+- The old one was too cold. | Sai.
+- Vaccines work only on Mondays. | Vô lý.
++ The virus changes all the time. | Đúng: nên bác sĩ khuyên tiêm mỗi năm.
+= OK. Rest, water, and a vaccine next year.
+# a2-p2-28
+fix: In 1971, Alan Shepard played golf on the Moon. He hid the head of a golf club and two balls in his [hat|socks|camera|book|Ông giấu chúng trong tất.]. At first, the director of the space center said [yes|no|nothing|thank you|Ban đầu giám đốc không cho phép.], but Shepard promised to hit the balls only at the very end.
+His space suit was heavy and stiff, so he used only one [ball|hand|leg|eye|Bộ đồ cứng nên ông đánh bằng một tay.]. On TV, he said that the last ball went “miles and miles.” In fact, it went about 40 [miles|yards|kilometers|cities|Nghiên cứu năm 2021 cho thấy chỉ khoảng 40 thước Anh.].
+# a2-p2-29
+ev: The post office started parcel post. / A baby boy in Ohio went by mail to his grandmother. / May traveled 73 miles with the letters. / The post office told its workers not to take people. / The post office said no to two families.
+chat: Diệp
+> The train ticket for my daughter is so expensive!
++ In 1914, a family in Idaho mailed their daughter for 53 cents. | Đúng: May Pierstorff gần sáu tuổi.
+- In 1914, all children flew for free. | Sai.
+- Put her in a box. | Sai và nguy hiểm: May cũng không ở trong hộp.
+> What?! In a box?
+- Yes, with the small animals. | Sai.
++ No, she rode in the mail car, and a relative looked after her. | Đúng: ông Leonard Mochel làm nhân viên bưu điện.
+- No, she walked behind the train. | Sai.
+> Can I still do that today?
+- Yes, but only on Sundays. | Sai.
+- Yes, if she is under 50 pounds. | Sai: đó là quy định thời ấy.
++ No, the post office does not take people. | Đúng: quy định đổi sau chuyến đi của May.
+= Sorry, my girl. We will buy the ticket.
+# a2-p2-30
+fix: In December 1995, Lena took off her wedding ring in the kitchen because she wanted to [wash|bake|sleep|sell it|Cô đang chuẩn bị nướng bánh trước Giáng sinh.]. After that, nobody could find it. Sixteen years later, she pulled a small [potato|carrot|tree|flower|Chiếc nhẫn nằm quanh một củ cà rốt.] out of her garden, and the ring was around it!
+Almost the same thing happened in Canada. Mary lost her diamond ring in the garden, and she told her [husband|son|sister|doctor|Bà chỉ kể với con trai, không kể với chồng.], but nobody else. Thirteen years later, her son’s wife found it. The old ring still [broke|fit|was too big for|cut|Chiếc nhẫn vẫn vừa ngón tay bà.] her finger.
+# a2-p2-31
+ev: The government made a law about a red flag. / A new law stopped the red flag. / Arnold got a fine for his speed. / A group of drivers left London for Brighton.
+chat: Tuấn
+> I got a fine for driving too fast! 60 in a 50 zone.
++ The first driver in Britain with a fine went at about 8 miles per hour. | Đúng: Walter Arnold, năm 1896.
+- The first driver in Britain with a fine went at 100 miles per hour. | Sai.
+- In 1896, there was no limit. | Sai: trong làng chỉ 2 dặm một giờ.
+> 8 miles? That is so slow! Why a fine?
+- He had no red flag. | Sai: cờ đỏ đã bỏ từ 1878.
++ The limit in a village was only 2 miles per hour. | Đúng: ông đi nhanh gấp bốn lần.
+- His car was too old. | Sai.
+> Did he pay a lot?
+- He paid 1,000 pounds. | Sai.
+- No, the court agreed with him. | Sai: tòa không đồng ý.
++ Five shillings, and some more money too. | Đúng.
+= I want to pay five shillings too!
+# a2-p2-32
+fix: For many years, hockey goalies in the NHL played with nothing on their [hands|faces|legs|feet|Họ không đeo gì trên mặt.]. Jacques Plante wore a mask in practice, but his coach did not want it in real games. The coach thought that Plante would not [run|see|hear|catch|Ông sợ mặt nạ che tầm nhìn.] the puck well.
+On November 1, 1959, the puck hit Plante in the face, and he needed seven stitches. He said that he would only go back [without|with|for|under|Ông chỉ chơi tiếp nếu được đeo mặt nạ.] his mask. The team had no second goalie, so the coach said yes. Montreal [lost|won|stopped|forgot|Montreal thắng 3–1.] the game.
+# a2-p2-33
+ev: Margarete started to study architecture. / Ernst May asked her to join his team. / About 10,000 of her kitchens were built. / She died at the age of 102.
+chat: Yến
+> My new kitchen is only six square meters. It is so small!
++ The Frankfurt kitchen had the same size, and it was made that way for a reason. | Đúng: khoảng 1,9 m x 3,4 m.
+- The Frankfurt kitchen was as big as a factory. | Sai.
+- Then you cannot cook at home. | Sai.
+> What reason?
+- Small rooms are always warm. | Bài không nói vậy.
++ You can reach everything with only a few steps. | Đúng: bà áp dụng cách làm của nhà máy.
+- The architect did not like cooking. | Bài không nói vậy.
+> Any ideas for my flour and my cupboards?
+- Paint everything red for the flies. | Sai: màu xanh dương mới là màu ruồi không thích.
+- Put the flour in water. | Vô lý.
++ Oak boxes for the flour, and blue doors. | Đúng: côn trùng nhỏ không thích gỗ sồi, ruồi không thích màu xanh.
+= Blue doors! Now I like my small kitchen.
+# a2-p2-34
+fix: The Savoy Hotel opened in London in 1889. It was the first hotel in Britain with electric [cars|lights|beds|doors|Khách sạn đầu tiên có đèn điện trong cả tòa nhà.] in the whole building. Guests also loved the new lifts, but some were afraid of them. They could get a glass of [milk|brandy|water|tea|Khách sợ được mời một ly rượu mạnh.] before they went in.
+The hotel also has a black cat made of [stone|wood|gold|paper|Mèo Kaspar làm bằng gỗ.], called Kaspar. When there are only [two|thirteen|fourteen|ten|Có người cho rằng bàn 13 người là xui.] people at a table, he sits with them, and the waiters give him a full place.
+# a2-p2-35
+ev: Shirley started to work in films. / She got a special Academy Award. / She married John Agar. / She became the ambassador to Ghana. / She became the ambassador to Czechoslovakia.
+chat: My
+> My little girl wants curly hair for the school show. How many curls do I make?
++ Shirley Temple’s mother always made 56, people say. | Đúng: theo nhiều nguồn, kiểu tóc nào cũng đúng 56 lọn.
+- Shirley Temple’s hair was curly without help. | Sai: mẹ cô uốn bằng ghim.
+- Only two. | Không phải kiểu tóc này.
+> Why the same number every time?
+- Because 56 was her age. | Sai: lúc đó cô còn nhỏ.
+- Because she had only 56 pins. | Bài không nói vậy.
++ So that she looked the same in every film. | Đúng.
+> Did she act all her life?
++ No, later she worked for her country as an ambassador. | Đúng: ở Ghana và Tiệp Khắc.
+- Yes, she never had another job. | Sai.
+- No, she became a hairdresser. | Sai.
+= From curls to ambassador! I will tell my girl.
+# a2-p2-36
+fix: Before 1959, most car belts went across only [the legs|one part of the body|the head|the door|Đai hai điểm chỉ qua hông hoặc chỉ qua thân.], and they did not protect people well. Nils Bohlin, who worked on [ships|planes|trains|bicycles|Trước đó ông làm việc với máy bay.] before, found a better way. His belt went across the hips and the body, like the letter [O|V|X|T|Hai phần tạo thành hình chữ V.].
+Volvo could stop other companies from using the idea, but it did not. Any car maker could use it [for a high price|for free|for one year|in secret|Volvo cho các hãng dùng miễn phí.].
+# a2-p2-37
+ev: Wells and his wife went to a show. / Riggs took out Wells’s tooth. / The students in Boston laughed at Wells. / Morton used ether in the same hospital. / Colton started to use laughing gas again.
+chat: Hạnh
+> I must go to the dentist tomorrow, and I am so afraid!
++ Today you will feel very little pain. In 1840, there was nothing to stop it. | Đúng: thời đó người ta chỉ biết ngồi chịu.
+- In 1840, the dentist was better. | Sai.
+- Keep the bad tooth for years. | Lời khuyên tệ.
+> Who changed that?
+- A student at Harvard who hated teeth. | Sai.
++ Horace Wells. He saw a man at a show who did not feel pain. | Đúng: người đó bị thương ở chân sau khi hít khí cười.
+- A showman who was a famous doctor. | Sai: Colton chỉ học y một thời gian ngắn.
+> Did he try it on somebody else first?
+- Yes, on his wife. | Bài không nói vậy.
+- Yes, on a horse. | Bài không nói vậy.
++ No, on himself. He had a bad wisdom tooth. | Đúng: và ông rất vui khi tỉnh dậy.
+= Brave man. OK, I will go tomorrow.
+# a2-p2-38
+fix: In 1913, the professor G. H. Hardy got a long letter from [China|India|America|Egypt|Thư của Ramanujan gửi từ Ấn Độ.]. It was full of strange formulas. The writer, Ramanujan, worked in an office and did not go to [school|university|work|church|Ông không học đại học.]. Hardy first thought that the letter might be a [prize|joke|bill|song|Ban đầu Hardy nghĩ có thể là trò đùa.], but soon he was sure that the writer was a genius.
+Later, Ramanujan was ill in London, and Hardy came by taxi. Its number was 1729. Hardy said that the number was rather [beautiful|dull|lucky|short|Hardy thấy con số này tẻ nhạt.]. Ramanujan answered at once: “No, it is a very interesting number.”
+# a2-p2-39
+ev: The dhobis start work in the dark. / They stop for breakfast. / They put the washing on long lines. / They iron the clothes. / The clean clothes go back to their owners.
+chat: Loan
+> My washing machine is broken, and I have thirty shirts!
++ In Mumbai, one worker washed up to 1,000 pieces a day by hand. | Đúng: Prem Shankar Kanojia kể với phóng viên.
+- In Mumbai, nobody washes clothes. | Sai.
+- In Mumbai, a shirt costs 20 dollars to wash. | Sai: khoảng 20 xu.
+> By hand? How do they do it?
+- They put the clothes in the sea. | Sai: họ dùng bể bê tông.
++ They stand in water with soap and hit the clothes against a stone. | Đúng.
+- They use only big machines. | Sai: chỉ một số người mua máy.
+> With so many clothes, how do they find the right owner?
+- They ask the train station. | Vô lý.
+- They keep all the shirts. | Sai.
++ They write a small code on every piece. | Đúng: ở chỗ không ai nhìn thấy.
+= Clever! OK, where is my soap?
+# a2-p3-01
+ev: “Call and response” was written into a railway manual. / Workers started to point, too. / A research team counted mistakes in a test. / Subway workers in New York started to point and call.
+chat: Nam
+> The new man at work points at the machine and talks to it. Is he OK?
++ Yes! Japanese workers do that to stop mistakes. | Đúng: phương pháp này gọi là shisa kanko.
+- No, he is angry with the machine. | Sai.
+- He is singing an old song. | Sai.
+> Does it really help?
+- No, people make more mistakes. | Sai.
++ In a test, people made nearly 85 percent fewer mistakes. | Đúng: từ 2,38 xuống 0,38 lỗi trên 100 thao tác.
+- Only when nobody can hear you. | Sai: bạn cần nghe được giọng mình.
+> But why? He can just look.
+- Machines can hear. | Vô lý.
+- Looking is bad for your eyes. | Sai.
++ When you do a job many times, your eyes look, but your brain is somewhere else. | Đúng: chỉ và nói buộc bạn phải chú ý.
+= OK, tomorrow I will talk to my machine, too.
+# a2-p3-02
+fix: Hermann Ebbinghaus wanted to know how fast we forget. He learned lists of “words” like WID and ZOF. He chose them because they had no [letters|meaning|sound|end|Các âm tiết vô nghĩa để ý nghĩa không ảnh hưởng.]. He read each list again and again until he could say it without a mistake. After some time, he learned the same list again, and the second time was always [slower|faster|harder|longer|Lần sau nhanh hơn vì vẫn còn nhớ một phần.].
+His famous line shows that we forget most in the first [year|hour|month|week|Trí nhớ giảm nhanh nhất ngay trong giờ đầu.] after learning. In 2015, a student in Amsterdam did the experiment again, and his line looked very [different|similar|short|strange|Đường cong của Dros rất giống đường cũ.].
+# a2-p3-03
+ev: The Comet started to carry passengers. / A Comet broke up near Elba. / A second Comet broke up near Naples. / A Comet body broke open in the water tank. / The Comet came back with oval windows.
+chat: Hiền
+> I am on a plane! Why are the windows round? Square windows are nicer.
++ In a square corner, the force in the metal is too big. | Đúng: vết nứt bắt đầu ở góc nhọn.
+- Round windows are cheaper. | Bài không nói vậy.
+- Designers like eggs. | Sai: không phải vì thích hình mềm mại.
+> How did people learn that?
+- They asked the pilots. | Sai: phi công không thấy hay cảm nhận được.
++ They put a plane in a huge tank and filled it with water again and again. | Đúng: mỗi lần giống như một chuyến bay.
+- They flew a plane under the sea. | Sai.
+> Why water? Air is easier!
+- Water is warmer. | Bài không nói vậy.
+- They had no air at Farnborough. | Vô lý.
++ With water, a crack does not make a big explosion. | Đúng: rồi có thể sửa và thử tiếp.
+= Now I love my round window. Good night!
+# a2-p3-04
+fix: In 2011, three researchers asked people to build a simple box from IKEA. Other people got the same box, but it was already [broken|built|sold|empty|Nhóm kia nhận hộp đã lắp sẵn.]. The people who built their box were ready to pay about 63 percent [less|more|later|faster|Người tự lắp trả giá cao hơn.] for it.
+Then people folded paper frogs. The makers saw their own frogs as very [ugly|valuable|small|funny|Họ đánh giá tác phẩm của mình gần bằng của chuyên gia.], but other people saw only badly folded paper. There was one limit: when people could not [start|finish|see|pay for|Nếu không hoàn thành, tình cảm biến mất.] the work, the love went away.
+# a2-p3-05
+chat: Đạt
+> I live near a tunnel, and the train makes a loud boom. Why?
++ The train pushes the air in front of it, and the air comes out with a bang. | Đúng: kỹ sư gọi đó là tunnel boom.
+- The train hits a bird every time. | Sai.
+- The driver is angry. | Vô lý.
+> Can somebody fix that?
+- No, trains must go slowly. | Sai.
+- Yes, with a bigger engine. | Sai: tàu nhanh hơn thì tiếng nổ to hơn.
++ In Japan, an engineer copied the beak of a kingfisher. | Đúng: mũi tàu dài và nhọn khoảng 15 mét.
+> A bird? How did he get that idea?
++ He loved watching birds on weekends. | Đúng: ông là hội viên hội chim hoang dã.
+- He ate one for dinner. | Sai.
+- His boss had a bird at home. | Bài không nói vậy.
+= I am going to send this story to our train company!
+# a2-p3-06
+fix: In 2008, scientists in Japan put 22 cars on a road in the shape of a [line|circle|square|star|Đường thử là một vòng tròn dài 230 mét.]. The drivers had to go at 30 kilometers an hour. There were no lights and no [cars|corners|drivers|rules|Không có đèn, góc cua hay công trường.]. At first, everything went well. Then one driver slowed down a little, and the driver behind him slowed down a little [less|more|later|faster|Mỗi người phanh mạnh hơn một chút so với xe trước.].
+Soon some cars stopped completely. The jam moved [forwards|backwards|upwards|quietly|Khối kẹt xe di chuyển ngược chiều xe.], like a wave in the sea. What can you do? Leave a bigger gap in front of your car.
+# a2-p3-07
+chat: Ngọc
+> A bad part went to the customer. My boss says it is the last inspector’s mistake.
++ Maybe. But first ask how many holes there were. | Đúng: theo mô hình phô mai Thụy Sĩ, lỗi đi qua nhiều lớp.
+- Yes, only the last person can make a mistake. | Sai: có nhiều lớp phòng vệ.
+- Then tell the inspector to go home. | Không sửa được hệ thống.
+> Holes? What are you talking about?
+- The inspector eats too much cheese. | Vui, nhưng sai.
++ Each check is like a slice of Swiss cheese. No slice is perfect. | Đúng: tai nạn xảy ra khi các lỗ thẳng hàng.
+- The part has holes in it. | Sai: “lỗ” ở đây là điểm yếu của mỗi lớp kiểm tra.
+> So what should we do now?
+- Punish somebody quickly. | Sai: cái lỗ vẫn còn đó cho người sau.
+- Hide the report. | Sai: đó là điều tệ nhất.
++ Look at every check, find the holes and close them. | Đúng: ví dụ bản vẽ không rõ, dưỡng khó đọc.
+= OK. I will draw some cheese for my boss.
+# a2-p3-08
+fix: In 1932, about 20,000 emus walked into the farms of Western Australia and ate the [grass|wheat|rabbits|fences|Emu ăn lúa mì của nông dân.]. The farmers asked for machine guns, and the government sent three [farmers|soldiers|birds|cameras|Chỉ có một thiếu tá và hai người lính.] with two guns. But the emus were fast, and they ran away in [a line|all directions|the same way|the sea|Chim chạy tứ tán nên rất khó bắn.].
+After about a week, the soldiers had used 2,500 bullets, and they had killed very [many|few|big|old|Chỉ khoảng 50 đến 200 con, tùy báo cáo.] birds. The newspapers laughed and called it the “Emu War.” The tool did not fit the job.
+# a2-p3-09
+ev: Skinner had his idea on a train to Chicago. / He showed three pigeons to scientists at MIT. / The military stopped paying for the project. / The Navy brought the idea back with a new name. / Electronic systems did the job, and the project ended.
+chat: Hưng
+> I have a strange idea for work. People will laugh at me!
++ People laughed at Skinner, too. He put pigeons in a bomb nose. | Đúng: và thử nghiệm cho kết quả thật.
+- Nobody laughed at Skinner’s pigeons. | Sai: người ta cười ngay từ đầu.
+- Then never tell anybody. | Trái với bài học.
+> Pigeons?! What did they do there?
+- They drove a truck. | Sai.
+- They sang when they were hungry. | Sai.
++ They pecked at a target on a screen to keep the bomb on track. | Đúng.
+> Why did he need three birds?
++ The system followed two birds that pecked the same way. | Đúng: một con sai thì hai con kia vẫn giữ hướng.
+- One bird was always asleep. | Sai.
+- They were a family. | Vô lý.
+= OK. I will test my idea first and then show the numbers.
+# a2-p3-10
+fix: Before 1950, people in America and Europe ate a [smaller|different|blue|cheaper|Họ ăn giống Gros Michel, không phải Cavendish.] banana. It was called Gros Michel, and it was sweeter than ours. Every plant was a [child|copy|friend|fruit|Mỗi cây là bản sao của cây khác.] of the others, so when a disease came, none of them could fight it. The disease stayed in the [sky|soil|ships|shops|Nấm sống lâu năm trong đất.] for many years.
+Now we eat the Cavendish. But every Cavendish is also a copy, and a new [animal|disease|company|law|Chủng nấm TR4 giết cả Cavendish.] is killing it. A good plan does not depend on one thing only.
+# a2-p3-11
+chat: Tiến
+> I am on the plane. The food is so boring! They have a terrible cook.
++ Maybe not. In the dry air, your tongue tastes less salt and sugar. | Đúng: ít hơn khoảng 30 phần trăm.
+- Yes, plane cooks never go to school. | Bài không nói vậy.
+- Yes, they put too much sugar in it. | Sai: đường nếm ra yếu đi.
+> Really? So what should I drink?
+- Nothing. It is dangerous to drink on a plane. | Sai: nên uống nhiều nước.
++ Try tomato juice. It tastes better in the air. | Đúng: vị umami mạnh hơn khi ồn.
+- Hot milk with salt. | Bài không nói vậy.
+> And why is there so much sauce on my chicken?
+- The cook wants to hide the chicken. | Sai.
+- Sauce is lighter than air. | Vô lý.
++ The hot ovens make the meat dry, so the sauce helps. | Đúng.
+= Mmm, the tomato juice is great! Thank you.
+# a2-p3-12
+fix: Every working day in Mumbai, the dabbawalas bring lunch boxes from people’s [offices|homes|restaurants|schools|Bữa trưa nấu ở nhà rồi mang đến văn phòng.] to their desks. The boxes go across the city mostly by [car|train|bus|plane|Tàu là trái tim của hệ thống.], because the roads are full. On each box there is a short code with letters, numbers and [photos|colors|songs|prices|Mã có chữ, số và màu.].
+Many articles say that they make only one mistake in 16 million deliveries. But that number seems to come from [a careful survey|an estimate|a computer|a film|Con số là ước lượng của trưởng nhóm năm 1998.] by their leader. The system works very well, but nobody has counted every mistake.
+# a2-p3-13
+chat: Bích
+> My son tried to tickle himself, and nothing happened. Why?
++ His brain knows what his hand is going to do. | Đúng: não đoán trước nên cảm giác yếu đi.
+- His hands are too cold. | Sai.
+- He is too young to feel it. | Sai: ai cũng vậy.
+> So nobody can do it?
+- Only the Greeks could. | Sai: Aristotle chỉ thắc mắc về nó.
++ Scientists did it with robots that waited a little. | Đúng: chậm 100–300 phần nghìn giây.
+- You can if you laugh first. | Bài không nói vậy.
+> Funny! Is this useful for anything?
+- No, not at all. | Sai: bài có bài học cho công việc.
+- Yes, for sleeping. | Bài không nói vậy.
++ Yes. Your brain also misses errors in your own report. | Đúng: vì não đã biết nội dung “phải” là gì.
+= So a friend should read my report. Can you?
+# a2-p3-14
+fix: When you hear a recording of your voice, it sounds [lower|higher|older|louder|Giọng ghi âm nghe cao và mỏng hơn.] and thinner than you expect. Why? When you speak, the sound goes to your ears by two ways: through the air and through your [hair|bones|nose|hands|Xương đầu dẫn âm trầm tới tai trong.]. The second way carries the deep sounds, and a [friend|microphone|teacher|guitar|Micro chỉ thu được âm qua không khí.] cannot catch it.
+Many people do not like their recorded voice. But if you listen often, the strange feeling becomes [stronger|smaller|funnier|colder|Nghe nhiều thì quen dần.]. So record one minute of English every day.
+# a2-p3-15
+ev: Mpemba put his hot milk into the freezer. / Osborne came to visit the school. / The two men wrote a paper together. / A competition started to explain the effect.
+chat: Phúc
+> I need ice fast! Should I use hot water?
++ Maybe. Some tests say hot water can freeze first, but scientists do not agree. | Đúng: đến nay vẫn chưa rõ.
+- Yes, hot water always freezes first. | Sai: chỉ trong một số điều kiện.
+- No, hot water can never freeze. | Sai.
+> Who had this strange idea?
+- A chemist who sold ice cream in London. | Sai.
++ A student in Tanzania. His hot ice cream froze first. | Đúng: Erasto Mpemba, năm 1963.
+- Osborne found it in a book. | Sai: ông được Mpemba hỏi.
+> And his teacher was happy?
+- Yes, he gave him a prize. | Sai.
+- Yes, they wrote a book. | Sai: Mpemba viết bài báo với Osborne.
++ No, he said that Mpemba made a mistake, and the students laughed. | Đúng: nhưng Mpemba vẫn tiếp tục hỏi.
+= I will try both and write down the times!
+# a2-p3-16
+fix: The Citicorp tower in New York stands on four huge columns, but they are not at the [middle|corners|top|street|Bốn cột nằm giữa các cạnh, không ở góc.]. In 1978, the engineer William LeMessurier found a problem. The builders had used [welds|bolts|wood|glue|Người ta dùng bu lông thay mối hàn để tiết kiệm.] in the steel joints, and a strong wind at the corners could be dangerous.
+He told the owners. Welders repaired the joints at [lunch|night|weekends only|sea|Thợ hàn làm việc ban đêm khi văn phòng trống.], and most of the people in the offices did not know. The public only heard the story in [1978|1995|1980|2020|Đến năm 1995 một tạp chí mới kể lại.].
+# a2-p3-17
+ev: Sholes and his partners got a patent. / They showed a QWERTY-style machine to Remington. / Sholes asked for a patent for a different keyboard. / Big typewriter companies chose QWERTY as the standard. / Dvorak’s keyboard appeared.
+chat: Lam
+> Why is my keyboard Q, W, E, R, T, Y? Who made this crazy order?
++ A man called Sholes. The first users helped to change it. | Đúng: đó là các nhân viên điện báo.
+- A computer company in Japan. | Sai: nhà nghiên cứu ở Kyoto chỉ tìm hiểu lịch sử.
+- Nobody knows his name. | Sai.
+> I heard that it makes us type slowly, so the machine does not stop.
+- Yes, that is certain. | Sai: hai nhà nghiên cứu gọi đó là “vô nghĩa”.
++ It is a popular story, but it is probably wrong. | Đúng.
+- Yes, Sholes wrote that in a letter. | Bài không nói vậy.
+> Then why do we still use it?
+- Because no other keyboard exists. | Sai: có Dvorak chẳng hạn.
+- Because it is the fastest one in the world. | Bài không nói vậy.
++ Everybody learned it, and it is hard to change. | Đúng: gọi là path dependence.
+= I see. Like the old forms in my office!
+# a2-p3-18
+fix: In January 1943, a new ship broke almost in two while it was sitting in a [storm|harbor|factory|river of ice|Tàu gãy khi nằm yên ở bến.]. The weather was calm. Old ships were made with rivets, but this one was [painted|welded|wooden|small|Tàu hàn thành một khối thép liền.], so nothing could stop a crack.
+A scientist, Constance Tipper, found an important reason. Below a certain [price|temperature|speed|weight|Dưới một nhiệt độ nhất định, thép trở nên giòn.], steel does not bend; it breaks like [wood|glass|paper|bread|Thép giòn gãy đột ngột như thủy tinh.]. After that, engineers changed the design and chose better steel.
+# a2-p3-19
+ev: The train arrived at the station. / It left 20 seconds early. / The company said sorry on its website. / Newspapers around the world wrote about it.
+chat: Hoa
+> My bus was 25 minutes late today, and nobody said sorry!
++ In Japan, a train company said sorry for 20 seconds. | Đúng: tàu chạy sớm 20 giây.
+- In Japan, trains are never early. | Sai.
+- In Japan, nobody says sorry for a delay. | Sai: nhân viên thường xin lỗi cả khi chậm chút ít.
+> 20 seconds late?
+- Yes, and many people missed it. | Sai: theo công ty, không ai lỡ tàu.
++ No, 20 seconds early! | Đúng: 9:44:20 thay vì 9:44:40.
+- No, 20 minutes early. | Sai.
+> Why is that a problem?
+- The passengers were very angry. | Sai: không ai phàn nàn.
+- The next train came a day later. | Sai: chỉ bốn phút sau.
++ The crew did not follow all the safety steps. | Đúng: “điều quan trọng không phải là 20 giây”.
+= I want to live there. Oh, here is my bus!
+# a2-p3-20
+fix: The word OK is almost 200 years old, and it started as a [mistake|joke|song|law|OK bắt đầu là trò đùa trên báo.] in a Boston newspaper. In 1839, writers liked to make short forms with [correct|wrong|French|long|Họ cố tình viết sai chính tả.] spelling, and O.K. meant “oll korrect.”
+Most of these jokes disappeared, but an [accident|election|army|actor|Cuộc bầu cử năm 1840 giúp OK nổi tiếng.] helped this one. In 1840, Martin Van Buren had the nickname “Old Kinderhook,” so his supporters started O.K. Clubs. Van Buren [won|lost|left|forgot|Van Buren thua cuộc bầu cử.], but the word stayed.
 `);

@@ -1,117 +1,104 @@
 EI.reading({
-  id: 'a2-p1-08', level: 'A2', pass: 1, n: 8,
-  title: 'A Year in a Shed, and Dinner in Three Minutes',
-  image: { q: 'Momofuku Ando instant noodles museum', auto: true },
-  topic: 'history', era: '1958', year: 1958, region: 'Japan',
-  predict: { q: 'Mì ăn liền ra đời ở Nhật năm 1958. Theo bạn, người phát minh đã tìm ra cách làm khô sợi mì từ đâu?', o: ['Từ một cuốn sách khoa học', 'Từ việc nhìn vợ ông chiên đồ ăn', 'Từ một nhà máy ở Mỹ'] },
+  id: 'a2-p1-08', level: 'A2', pass: 1, n: 8, rev: 2,
+  title: 'The Man on the Can Was Real',
+  image: { q: 'spaghetti tomato sauce fork', auto: true },
+  topic: 'food', era: '1924–1946', year: 1928, region: 'USA (Cleveland)',
+  predict: { q: 'Ở Mỹ có loại mì Ý đóng hộp in hình một đầu bếp. Người đó là ai?', o: ['Một đầu bếp Ý có thật', 'Một diễn viên', 'Hình vẽ do công ty nghĩ ra'] },
   targets: ['bowl', 'boil', 'recipe', 'taste', 'dry', 'fresh', 'sale', 'businessman', 'successful', 'habit', 'fork', 'goal', 'method', 'oil', 'hope', 'simple', 'factory', 'remove', 'process', 'billion', 'international', 'earn', 'serve', 'low'],
   text: [
     [
-      ["Every year, people around the world eat many {billions=billion} of packs of instant noodles.", "Mỗi năm, người ta trên khắp thế giới ăn nhiều tỷ gói mì ăn liền."],
-      ["You open the pack, add {boiling=boil} water, wait three minutes, and eat.", "Bạn mở gói, đổ nước sôi vào, chờ ba phút, rồi ăn."],
-      ["It is so {simple} that it is hard to think of a world without it.", "Nó đơn giản đến mức khó mà hình dung một thế giới không có nó."],
-      ["But before 1958, instant noodles did not {exist}.", "Nhưng trước năm 1958, mì ăn liền chưa tồn tại."],
-      ["One man {invented} them in a small shed behind his house, when he was 48 years old and had almost no money.", "Một người đàn ông đã phát minh ra chúng trong một căn lán nhỏ sau nhà, khi ông 48 tuổi và gần như không còn tiền."]
+      ["There are more than eight {billion} people in the world.", "Trên thế giới có hơn tám tỷ người."],
+      ["Of those eight {billion}, very few have their face on a can of spaghetti.", "Trong tám tỷ người đó, rất ít người có khuôn mặt in trên hộp mì Ý."],
+      ["In American shops, there is a can with a smiling cook in a tall white hat.", "Trong cửa hàng ở Mỹ có loại hộp in hình một đầu bếp tươi cười đội mũ trắng cao."],
+      ["The name on it is Chef Boyardee.", "Tên trên đó là Chef Boyardee."],
+      ["Many people think that he is only a picture, like a man in a cartoon.", "Nhiều người nghĩ ông chỉ là hình vẽ, như nhân vật hoạt hình."],
+      ["But he was a real person, and his story began in a hotel in Italy.", "Nhưng ông là người thật, và câu chuyện của ông bắt đầu ở một khách sạn tại Ý."]
     ],
     [
-      ["His name was Momofuku Ando.", "Tên ông là Momofuku Ando."],
-      ["He was born in Taiwan in 1910 and later became a {businessman} in Japan.", "Ông sinh ở Đài Loan năm 1910 và về sau trở thành một doanh nhân ở Nhật Bản."],
-      ["After the Second World War, there was not enough food in Japan.", "Sau Chiến tranh thế giới thứ hai, Nhật Bản không có đủ lương thực."],
-      ["One cold day near the main train station in Osaka, Ando saw a long line of people.", "Một ngày lạnh gần ga tàu chính ở Osaka, Ando nhìn thấy một hàng người dài."],
-      ["They were all waiting for one hot {bowl} of noodles.", "Tất cả họ đều đang chờ một bát mì nóng."],
-      ["He never forgot that line.", "Ông không bao giờ quên hàng người ấy."]
+      ["Ettore Boiardi was born in 1897, and he was working in the hotel when he was only 11.", "Ettore Boiardi sinh năm 1897, và mới 11 tuổi đã làm việc trong khách sạn."],
+      ["At 16, he took a ship to New York with little money and a lot of {hope}.", "Năm 16 tuổi, ông lên tàu sang New York với ít tiền và nhiều hy vọng."],
+      ["He found work at the Plaza, a famous hotel, and soon he was the head cook there.", "Ông tìm được việc ở Plaza, một khách sạn nổi tiếng, và chẳng bao lâu làm bếp trưởng ở đó."],
+      ["But he had another {goal}: a place of his own.", "Nhưng ông có một mục tiêu khác: một nơi của riêng mình."],
+      ["In 1924, he and his wife Helen reached that {goal}, and they opened a restaurant in Cleveland.", "Năm 1924, ông và vợ là Helen đạt được mục tiêu đó và mở một nhà hàng ở Cleveland."]
     ],
     [
-      ["In 1957, Ando's life changed.", "Năm 1957, cuộc đời Ando thay đổi."],
-      ["A bank that he was the head of failed, and he lost almost everything that he had {earned}.", "Một ngân hàng do ông đứng đầu phá sản, và ông mất gần hết những gì mình đã kiếm được."],
-      ["He still had {hope}.", "Ông vẫn còn hy vọng."],
-      ["He remembered the people in the line, and he chose a new {goal}.", "Ông nhớ lại những người xếp hàng, và chọn một mục tiêu mới."],
-      ["His {goal} was {simple}: noodles that anyone could make at home in a few minutes, with only hot water.", "Mục tiêu của ông rất đơn giản: món mì mà ai cũng làm được ở nhà trong vài phút, chỉ cần nước nóng."]
+      ["In those days, Italian food was not yet a {habit} in American homes.", "Thời đó, món Ý chưa phải thói quen trong gia đình Mỹ."],
+      ["Boiardi {served=serve} spaghetti in the Italian way: he {boiled=boil} it only when a guest asked for it.", "Boiardi phục vụ mì theo kiểu Ý: ông chỉ luộc mì khi khách gọi."],
+      ["Then he covered it with a red sauce, and it {tasted=taste} wonderful.", "Rồi ông phủ lên một lớp nước sốt đỏ, và món ăn ngon tuyệt."],
+      ["People stood in line to wait for a table.", "Người ta xếp hàng chờ bàn."],
+      ["An empty {bowl} and a clean {fork} make a cook happy, but his guests wanted something more.", "Cái bát trống và chiếc nĩa sạch làm đầu bếp vui, nhưng khách của ông còn muốn hơn thế."],
+      ["Could they have the {recipe}?", "Họ xin công thức được không?"]
     ],
     [
-      ["He built a small shed behind his house and started to work.", "Ông dựng một căn lán nhỏ sau nhà và bắt đầu làm việc."],
-      ["The shed was only about ten square meters.", "Căn lán chỉ rộng khoảng mười mét vuông."],
-      ["For about a year, he worked there every day, with no days off, and slept only about four hours a night.", "Trong khoảng một năm, ngày nào ông cũng làm việc ở đó, không nghỉ ngày nào, và mỗi đêm chỉ ngủ khoảng bốn tiếng."],
-      ["The problem was the water inside the noodles.", "Vấn đề nằm ở phần nước bên trong sợi mì."],
-      ["{Fresh} noodles are {soft} and wet, so they go bad quickly.", "Mì tươi mềm và ướt, nên rất nhanh hỏng."],
-      ["Ando needed a {method} to {remove} the water and {dry} the noodles.", "Ando cần một phương pháp để loại bỏ nước và làm khô sợi mì."],
-      ["But {dry} noodles also had to become {soft} again in hot water, and they had to {taste} good.", "Nhưng mì khô cũng phải mềm trở lại trong nước nóng, và phải ngon."],
-      ["He tried one {method} after another, and he {failed=fail} many times.", "Ông thử hết phương pháp này đến phương pháp khác, và thất bại nhiều lần."]
+      ["Boiardi had a better idea than a {recipe}.", "Boiardi có một ý hay hơn là công thức."],
+      ["He washed old milk bottles and filled them with {fresh} sauce.", "Ông rửa sạch chai sữa cũ và đổ đầy nước sốt tươi."],
+      ["He put a bottle in a bag with some {dry} spaghetti, some cheese and a page of {simple} instructions.", "Ông bỏ một chai vào túi cùng ít mì khô, ít phô mai và một trang hướng dẫn đơn giản."],
+      ["{Boil=boil} the {dry} spaghetti, heat the sauce, put everything in a {bowl}, take a {fork} and eat.", "Luộc mì khô, hâm nước sốt, cho tất cả vào bát, lấy nĩa và ăn."],
+      ["The {method} was so {simple} that anyone could do it.", "Cách làm đơn giản đến mức ai cũng làm được."],
+      ["Now people could {serve} a restaurant dinner in their own kitchen.", "Giờ người ta có thể dọn một bữa tối nhà hàng trong bếp nhà mình."]
     ],
     [
-      ["The answer came from his own kitchen.", "Lời giải đến từ chính căn bếp nhà ông."],
-      ["One day he watched his wife, Masako, cook tempura in hot {oil}.", "Một hôm ông nhìn vợ mình, bà Masako, chiên tempura trong dầu nóng."],
-      ["He {noticed} that the hot {oil} {removed} the water from the food very fast.", "Ông để ý thấy dầu nóng làm phần nước trong thức ăn bay đi rất nhanh."],
-      ["So he put cooked noodles into hot {oil}.", "Thế là ông cho mì đã nấu chín vào dầu nóng."],
-      ["In a moment the noodles were {dry} and hard, and they stayed good for a long time.", "Trong chốc lát sợi mì khô và cứng lại, và giữ được rất lâu."],
-      ["When he added {boiling=boil} water, they became {soft} again in a few minutes.", "Khi ông đổ nước sôi vào, chúng mềm trở lại sau vài phút."],
-      ["The {process} worked.", "Quy trình đã thành công."],
-      ["For his {recipe}, Ando chose chicken.", "Với công thức của mình, Ando chọn vị gà."],
-      ["He wanted the noodles to {taste} like chicken soup, because it seemed rich and good for the body.", "Ông muốn mì có vị như súp gà, vì món ấy có vẻ đậm đà và bổ dưỡng."]
+      ["Two of his guests owned food shops, and they wanted the sauce for {sale} there.", "Hai vị khách của ông có cửa hàng thực phẩm, và họ muốn bán nước sốt ở đó."],
+      ["They helped him to find a {method} for putting the food into cans.", "Họ giúp ông tìm phương pháp đóng thức ăn vào hộp."],
+      ["This is a careful {process}.", "Đây là một quy trình cẩn thận."],
+      ["Workers have to {remove} the air, close the can, and heat it for the right time.", "Công nhân phải loại bỏ không khí, đóng hộp lại và gia nhiệt đủ thời gian."],
+      ["If they do not {remove} the air, the food can go bad.", "Nếu không loại bỏ không khí, thức ăn có thể hỏng."],
+      ["In 1928, the family opened a {factory}.", "Năm 1928, gia đình mở một nhà máy."],
+      ["There was only one problem: Americans could not say the name Boiardi.", "Chỉ có một vấn đề: người Mỹ không đọc được tên Boiardi."],
+      ["So the company wrote it as it sounds: Boy-ar-dee.", "Vì vậy công ty viết nó đúng như cách đọc: Boy-ar-dee."]
     ],
     [
-      ["In August 1958, his Chicken Ramen went on {sale}.", "Tháng 8 năm 1958, món Chicken Ramen của ông được bán ra."],
-      ["People called it magic ramen.", "Người ta gọi nó là “mì thần kỳ”."],
-      ["The price was not {low}: one pack cost six times more than a {bowl} of {fresh} noodles.", "Giá không hề thấp: một gói đắt gấp sáu lần một bát mì tươi."],
-      ["But it was {successful} anyway, and Ando's company grew fast.", "Nhưng dù vậy nó vẫn thành công, và công ty của Ando lớn nhanh."],
-      ["After five years, {sales=sale} were more than four {billion} yen a year.", "Sau năm năm, doanh thu đạt hơn bốn tỷ yên một năm."],
-      ["The man with no money was a {successful} {businessman} again.", "Người đàn ông không một xu dính túi lại trở thành một doanh nhân thành đạt."]
+      ["The company became very {successful}, and it grew fast.", "Công ty rất thành công và lớn lên nhanh chóng."],
+      ["It bought cheese and tons of olive {oil} from Italy, so it was already an {international} business.", "Công ty mua phô mai và hàng tấn dầu ô liu từ Ý, nên đã là một doanh nghiệp quốc tế."],
+      ["In 1938, the {factory} moved to a small town in Pennsylvania.", "Năm 1938, nhà máy chuyển đến một thị trấn nhỏ ở Pennsylvania."],
+      ["The town was poor, and {hope} was {low}, because many people had no work.", "Thị trấn nghèo, và hy vọng thấp, vì nhiều người không có việc."],
+      ["Farmers there grew {fresh} tomatoes for the sauce, and the company even grew mushrooms inside the building.", "Nông dân ở đó trồng cà chua tươi để làm nước sốt, và công ty còn trồng nấm ngay trong tòa nhà."],
+      ["In the war, the {process} never stopped: people worked 24 hours a day to make food for soldiers.", "Trong chiến tranh, quy trình không bao giờ dừng: người ta làm việc 24 giờ một ngày để làm thức ăn cho binh lính."]
     ],
     [
-      ["Ando had one more good idea, and it also came from watching people.", "Ando còn một ý tưởng hay nữa, và nó cũng đến từ việc quan sát người khác."],
-      ["In 1966, he traveled to the United States to sell his noodles.", "Năm 1966, ông sang Mỹ để bán mì."],
-      ["He saw that people there had a different {habit}.", "Ông thấy người ở đó có một thói quen khác."],
-      ["In Japan, cooks {serve} noodles in a {bowl}, and people eat them with chopsticks.", "Ở Nhật, người nấu dọn mì ra bát, và người ta ăn bằng đũa."],
-      ["In many other countries, people eat noodles with a {fork}.", "Ở nhiều nước khác, người ta ăn mì bằng nĩa."],
-      ["The Americans broke the {dry} noodles into a cup and added hot water.", "Người Mỹ thì bẻ mì khô cho vào cốc rồi đổ nước nóng vào."],
-      ["Ando did not try to change this {habit}; he changed his product.", "Ando không tìm cách thay đổi thói quen này; ông thay đổi sản phẩm của mình."],
-      ["In 1971, his company started to sell Cup Noodles: noodles that were {served=serve} in their own cup, with a small plastic {fork}.", "Năm 1971, công ty ông bắt đầu bán Cup Noodles: mì được đựng sẵn trong cốc riêng, kèm một chiếc nĩa nhựa nhỏ."]
+      ["When the war ended, the army did not need so many cans.", "Khi chiến tranh kết thúc, quân đội không cần nhiều hộp như vậy nữa."],
+      ["Orders were {low}, but Boiardi did not want to send the workers home.", "Đơn hàng ít đi, nhưng Boiardi không muốn cho công nhân nghỉ việc."],
+      ["So in 1946, he sold the company to a bigger one.", "Vì vậy năm 1946, ông bán công ty cho một công ty lớn hơn."],
+      ["He {earned=earn} millions of dollars from the {sale}, and the town kept its jobs.", "Ông kiếm được hàng triệu đô la từ vụ bán, và thị trấn giữ được việc làm."]
     ],
     [
-      ["Cup Noodles became an {international} product.", "Cup Noodles trở thành một sản phẩm quốc tế."],
-      ["In 1973, the company opened its first {factory} outside Japan, in the United States.", "Năm 1973, công ty mở nhà máy đầu tiên ở ngoài Nhật Bản, tại Mỹ."],
-      ["By 2021, {factories=factory} in about 80 countries made Cup Noodles, and the company had sold 50 {billion} cups.", "Đến năm 2021, các nhà máy ở khoảng 80 quốc gia sản xuất Cup Noodles, và công ty đã bán được 50 tỷ cốc."],
-      ["Ando died in 2007.", "Ando mất năm 2007."],
-      ["He did not {earn} his place in history with a difficult {recipe} or an expensive {process}.", "Ông không giành được chỗ đứng trong lịch sử bằng một công thức khó hay một quy trình đắt tiền."],
-      ["He watched hungry people in a line, his wife in the kitchen, and strangers with a cup.", "Ông quan sát những người đói xếp hàng, vợ mình trong bếp, và những người lạ với chiếc cốc."],
-      ["Then he worked for a year in a shed, with a {low} price in mind and a lot of {hope}.", "Rồi ông làm việc suốt một năm trong căn lán, với ý nghĩ về một mức giá thấp và thật nhiều hy vọng."],
-      ["Today his {international} idea still needs only three things: a pack, hot water, and three minutes.", "Ngày nay ý tưởng mang tầm quốc tế của ông vẫn chỉ cần ba thứ: một gói mì, nước nóng và ba phút."]
+      ["Boiardi was a good {businessman}, but he never stopped being a cook.", "Boiardi là một doanh nhân giỏi, nhưng ông không bao giờ thôi làm đầu bếp."],
+      ["He had the {habit} of trying new dishes until the end of his life, in 1985.", "Ông giữ thói quen thử món mới cho đến cuối đời, năm 1985."],
+      ["Today, some people say that food from a can does not {taste} like real Italian food, and they may be right.", "Ngày nay, có người nói đồ hộp không có vị như món Ý thật, và có thể họ đúng."],
+      ["But a boy of 11 became a {successful} {businessman} and {earned=earn} his place on the can.", "Nhưng một cậu bé 11 tuổi đã trở thành doanh nhân thành công và giành được chỗ của mình trên chiếc hộp."],
+      ["And in many homes, the first {international} dinner was spaghetti with a little {oil}, cheese and his red sauce.", "Và trong nhiều gia đình, bữa tối quốc tế đầu tiên là mì Ý với chút dầu, phô mai và nước sốt đỏ của ông."]
     ]
   ],
-  gloss: { failed: 'phá sản; thất bại', instant: 'ăn liền, tức thì', noodles: 'mì sợi', packs: 'gói', pack: 'gói', shed: 'lán, nhà kho nhỏ', taiwan: 'Đài Loan', japan: 'Nhật Bản', osaka: 'Osaka, thành phố ở Nhật', station: 'nhà ga', line: 'hàng (người xếp hàng)', bank: 'ngân hàng', head: 'người đứng đầu', square: 'vuông (mét vuông)', wet: 'ướt', tempura: 'tempura: món chiên giòn kiểu Nhật', ramen: 'ramen: mì nước kiểu Nhật', magic: 'thần kỳ, ma thuật', yen: 'yên (tiền Nhật)', chopsticks: 'đũa', cup: 'cái cốc', strangers: 'người lạ', partners: 'đối tác', product: 'sản phẩm', cooks: 'người nấu ăn; nấu', plastic: 'bằng nhựa', hungry: 'đói', august: 'tháng Tám' },
-  grammar: [['past-simple', 'did not exist'], ['past-simple', 'did not try'], ['past-simple', 'did not earn'], ['past-continuous', 'were all waiting'], ['relative-clauses', 'that he was the head of'], ['relative-clauses', 'that he had earned'], ['relative-clauses', 'that anyone could make'], ['relative-clauses', 'that were served'], ['modals-obligation', 'had to become'], ['modals-obligation', 'had to taste'], ['purpose-and-patterns', 'to remove the water'], ['purpose-and-patterns', 'to sell his noodles'], ['comparatives', 'six times more than'], ['passive', 'were served'], ['linking', 'so they go bad'], ['linking', 'because it seemed']],
-  practiceNote: '11 câu. Bài mô tả một quy trình (vấn đề → thử → giải pháp) nên có một câu sắp xếp trình tự. Từ dễ nhầm: method/process/recipe, taste (động từ nối), dry (vừa tính từ vừa động từ), earn/win, successful. Từ cụ thể (bowl, fork, oil, factory) gộp vào một câu nối. Ngữ pháp: “to + V” chỉ mục đích là điểm người Việt hay sai (dùng for + V) nên có hai câu.',
+  gloss: { 'spaghetti': 'mì Ý', 'can': 'hộp (đồ hộp)', 'cans': 'hộp (đồ hộp)', 'sauce': 'nước sốt', 'olive': 'ô liu', 'tons': 'tấn', 'mushrooms': 'nấm', 'tomatoes': 'cà chua', 'dollars': 'đô la', 'orders': 'đơn hàng', 'dishes': 'món ăn', 'smiling': 'tươi cười', 'millions': 'hàng triệu' },
+  grammar: [['linking', 'because many people had no work'], ['linking', 'so it was already an international business'], ['linking', 'So the company wrote it as it sounds'], ['past-continuous', 'he was working in the hotel'], ['past-simple', 'did not want to send the workers home'], ['past-simple', 'did not need so many cans'], ['modals-obligation', 'Workers have to remove the air'], ['modals-obligation', 'Could they have the recipe'], ['comparatives', 'a better idea than a recipe']],
+  practiceNote: '15 câu. Chuyện kinh doanh: từ nhà hàng đến túi mang về, đến nhà máy, đổi cách viết tên, rồi bán công ty để giữ việc làm. Ngữ pháp: because và so.',
   practice: [
-    { t: 'mc', k: 'c:seq', q: 'What was the main problem that Ando had to solve in the shed?', o: [['How to make noodles cheaper than rice.', 'Sai: giá không phải là vấn đề trong lán — gói mì đầu tiên còn đắt gấp sáu lần một bát mì tươi.'], ['How to remove the water so that the noodles stayed good, but became soft again in hot water.', 'Đúng: “Ando needed a method to remove the water and dry the noodles”, nhưng mì khô vẫn phải mềm lại trong nước nóng và phải ngon.'], ['How to sell noodles in the United States.', 'Sai: chuyến sang Mỹ là năm 1966, gần mười năm sau những ngày trong lán.']], a: 1, why: 'Mì tươi có nước nên mau hỏng; ông cần làm khô mà vẫn mềm lại được trong nước nóng và vẫn ngon.', ref: 'Ando needed a method to remove the water' },
-    { t: 'mc', k: 'c:detail', q: 'Where did the idea for the cup come from?', o: [['From his wife’s kitchen.', 'Sai: căn bếp của vợ cho ông ý tưởng chiên mì trong dầu nóng (1958), không phải ý tưởng cái cốc.'], ['From watching Americans break noodles into a cup and add hot water.', 'Đúng: năm 1966 ở Mỹ, “The Americans broke the dry noodles into a cup and added hot water.”'], ['From the long line of people in Osaka.', 'Sai: hàng người ở Osaka cho ông mục tiêu làm mì ăn liền, không phải ý tưởng cái cốc.']], a: 1, why: 'Bài có ba lần “quan sát”: hàng người (mục tiêu), bếp của vợ (cách làm khô), người Mỹ (cái cốc). Ghép đúng từng ý tưởng với nguồn của nó.', ref: 'The Americans broke the dry noodles into a cup' },
-    { t: 'mc', k: 'c:infer', q: 'What do Ando’s two big ideas have in common?', o: [['Both came from watching what ordinary people do.', 'Đúng: ý tưởng chiên mì đến từ việc nhìn vợ chiên tempura; ý tưởng cốc đến từ việc nhìn khách Mỹ ăn — “it also came from watching people”.'], ['Both came from science books.', 'Sai: bài không nhắc sách khoa học; cả hai ý tưởng đều đến từ việc quan sát người thật.'], ['Both were ideas from his company’s engineers.', 'Sai: ông làm một mình trong lán; bài không nói kỹ sư nào nghĩ ra hai ý tưởng này.']], a: 0, why: 'Ý tưởng chiên mì đến từ việc nhìn vợ chiên tempura; ý tưởng cốc đến từ việc nhìn khách Mỹ ăn.', ref: 'it also came from watching people' },
-    { t: 'match', k: 'w:set', q: 'Match each word with its meaning.', pairs: [['bowl', 'a deep round dish for soup or noodles'], ['fork', 'a tool with points that you eat with'], ['oil', 'a thick liquid that you cook food in'], ['factory', 'a building where people make things in large numbers']], why: 'Bốn danh từ cụ thể của bài.' },
-    { t: 'mc', k: 'w:method', q: 'Which word means “a list of foods and steps for cooking one dish”?', o: [['recipe', 'Đúng: recipe = công thức một món ăn: nguyên liệu và các bước nấu (ví dụ công thức vị gà của Ando).'], ['method', 'Sai: method = cách làm một việc nói chung (một cách làm khô mì), không phải danh sách nguyên liệu của một món.'], ['process', 'Sai: process = quy trình gồm nhiều bước nối tiếp (chiên – làm khô – làm mềm lại); không phải công thức của một món ăn.']], a: 0, why: 'recipe = công thức nấu một món. method = phương pháp, cách làm một việc. process = quy trình gồm nhiều bước nối tiếp. Chú ý phát âm recipe: /ˈresəpi/, ba âm tiết.', ref: 'For his recipe, Ando chose chicken' },
-    { t: 'gap', k: 'w:taste', q: 'The dry noodles had to become soft again, and they had to ______ good. (verb)', a: 'taste', why: 'taste + tính từ (taste good), không dùng trạng từ: không nói “taste well”. Các động từ cùng kiểu: look, smell, sound, feel.', ref: 'they had to taste good' },
-    { t: 'gap', k: 'w:dry', q: 'Hot oil removed the water. In a moment the noodles were ______ and hard. (adjective)', a: 'dry', why: 'dry vừa là tính từ (dry noodles) vừa là động từ (dry the noodles). Trái nghĩa: wet.', ref: 'the noodles were dry and hard' },
-    { t: 'mc', k: 'w:earn', q: 'Choose the correct sentence.', o: [['He lost almost everything that he had earned.', 'Đúng: earn = kiếm được nhờ làm việc; đó là tài sản ông làm ra trong nhiều năm kinh doanh.'], ['He lost almost everything that he had won.', 'Sai: win = thắng (win a game, win a prize). Tiền của ông có được nhờ làm việc, không phải nhờ thắng cuộc.']], a: 0, why: 'earn = kiếm được nhờ làm việc (earn money, earn a place). win = thắng (win a game, win a prize). Người Việt hay dùng win cho tiền lương — sai.', ref: 'everything that he had earned' },
-    { t: 'mc', k: 'g:purpose-and-patterns', q: 'In 1966, he traveled to the United States ______ his noodles.', o: [['to sell', 'Đúng: to + V chỉ mục đích: sang Mỹ để bán mì.'], ['for sell', 'Sai: không dùng for + động từ nguyên mẫu để chỉ mục đích; người Việt hay dịch “để” thành for. Dùng to sell.'], ['for to sell', 'Sai: không ghép for với to; chỉ cần to + V.']], a: 0, why: 'Mục đích: to + V (hoặc in order to + V).', ref: 'traveled to the United States to sell' },
-    { t: 'order', k: 'g:purpose-and-patterns', a: 'Ando needed a method to remove the water.', why: 'danh từ + to + V: một phương pháp để làm gì.', ref: 'a method to remove the water' },
-    { t: 'dict', k: 'c:listen', a: 'You open the pack, add boiling water, wait three minutes, and eat.', why: 'Câu liệt kê bốn động từ nguyên mẫu. Chú ý âm /θ/ trong three và âm cuối /ts/ trong minutes.' }
+    { t: 'mc', k: 'c:main', q: 'Who is the man on the can?', o: [['A real Italian cook who started a food company', 'Đúng: Ettore Boiardi.'], ['A cartoon from a film', 'Sai: nhiều người tưởng vậy, nhưng ông có thật.'], ['An American farmer', 'Sai: nông dân chỉ trồng cà chua cho công ty.']], a: 0, why: 'Ý chính.', ref: 'But he was a real person' },
+    { t: 'mc', k: 'c:detail', q: 'What was in the first bags for home?', o: [['Dry spaghetti, cheese, sauce and instructions', 'Đúng: đoạn 4.'], ['Fresh fish and oil', 'Sai: bài không nói vậy.'], ['A can of soup and a fork', 'Sai: lúc đó chưa có hộp.']], a: 0, why: 'Bộ nấu ăn mang về.', ref: 'with some dry spaghetti, some cheese and a page of simple instructions' },
+    { t: 'mc', k: 'c:why', q: 'Why did the company write the name as “Boy-ar-dee”?', o: [['To help Americans say it correctly', 'Đúng: đoạn 5.'], ['Because Boiardi did not like his family', 'Sai: bài không nói vậy.'], ['Because another cook had the same name', 'Sai: bài không nói vậy.']], a: 0, why: 'Viết theo cách đọc.', ref: 'Americans could not say the name Boiardi' },
+    { t: 'mc', k: 'c:infer', q: 'What does the sale in 1946 tell us about Boiardi?', o: [['He cared about the people who worked for him.', 'Đúng: ông không muốn cho công nhân nghỉ việc.'], ['He was tired of Italian food.', 'Sai: ông vẫn thử món mới đến cuối đời.'], ['He had lost all his money.', 'Sai: ông kiếm được hàng triệu đô la.']], a: 0, why: 'Suy từ đoạn 7.', ref: 'Boiardi did not want to send the workers home' },
+    { t: 'mc', k: 'c:order', q: 'What came first?', o: [['The restaurant in Cleveland', 'Đúng: năm 1924.'], ['The factory in Pennsylvania', 'Sai: năm 1938.'], ['The food for soldiers', 'Sai: trong Thế chiến II.']], a: 0, why: 'Trình tự: nhà hàng → nhà máy → chiến tranh.', ref: 'they opened a restaurant in Cleveland' },
+    { t: 'mc', k: 'c:tf1', q: 'True or false? “Boiardi opened his first factory in Italy.”', o: [['True', 'Sai: mọi nhà máy đều ở Mỹ.'], ['False', 'Đúng: bài nói đến Mỹ; ông rời Ý năm 16 tuổi.']], a: 1, why: 'Đoạn 5–6.' },
+    { t: 'mc', k: 'c:tf2', q: 'True or false? “During the war, the factory worked day and night.”', o: [['True', 'Đúng: “24 hours a day”.'], ['False', 'Sai: bài ghi 24 giờ một ngày.']], a: 0, why: 'Đoạn 6.' },
+    { t: 'dict', k: 'c:listen', a: 'The method was so simple that anyone could do it.', why: 'so + tính từ + that: đến mức mà.' },
+    { t: 'mc', k: 'w:serve', q: 'They could ______ a restaurant dinner in their own kitchen.', o: [['serve', 'Đúng: serve = dọn, phục vụ món ăn.'], ['save', 'Sai nghĩa: cứu, tiết kiệm.'], ['sale', 'Sai từ loại: danh từ.']], a: 0, why: 'serve + món ăn.', ref: 'serve a restaurant dinner' },
+    { t: 'gap', k: 'w:process', q: 'Putting food into cans is a careful ______. (= quy trình)', a: 'process', why: 'process (n) = quy trình.', ref: 'This is a careful process' },
+    { t: 'gap', k: 'w:earn', q: 'He ______ millions of dollars from the sale. (= kiếm được, quá khứ)', a: 'earned', why: 'earn – earned. earn money = kiếm tiền.', ref: 'He earned millions of dollars' },
+    { t: 'match', k: 'w:set', q: 'Match the words with their meanings.', pairs: [['recipe', 'the steps to cook something'], ['habit', 'something you do often without thinking'], ['goal', 'something that you want to reach'], ['factory', 'a building where people make things in large numbers']], why: 'recipe = công thức; habit = thói quen; goal = mục tiêu; factory = nhà máy.' }
   ],
   extra: [
-    { t: 'mc', k: 'c:tf1', q: 'True or false? “Ando was a young man when he invented instant noodles.”', o: [['True', 'Sai: bài nói ông phát minh ra mì ăn liền “when he was 48 years old”.'], ['False', 'Đúng: ông 48 tuổi và gần như không còn tiền.']], a: 1, why: 'Lúc đó ông 48 tuổi.', ref: 'when he was 48 years old and had almost no money' },
-    { t: 'mc', k: 'c:tf2', q: 'True or false? “Ando’s first instant noodles tasted like chicken soup.”', o: [['True', 'Đúng: “For his recipe, Ando chose chicken. He wanted the noodles to taste like chicken soup”.'], ['False', 'Sai: món đầu tiên tên là Chicken Ramen — ông chọn vị gà vì súp gà có vẻ bổ dưỡng.']], a: 0, why: 'Ông thấy dầu nóng làm nước trong thức ăn bay đi rất nhanh.', ref: 'He wanted the noodles to taste like chicken soup' },
-    { t: 'mc', k: 'c:tf3', q: 'True or false? “Chicken Ramen was cheaper than fresh noodles.”', o: [['True', 'Sai: “one pack cost six times more than a bowl of fresh noodles” — đắt hơn, không rẻ hơn.'], ['False', 'Đúng: dù đắt gấp sáu lần, mì vẫn bán chạy (“it was successful anyway”).']], a: 1, why: 'Một gói đắt gấp sáu lần một bát mì tươi.', ref: 'one pack cost six times more than a bowl of fresh noodles' },
-    { t: 'mc', k: 'c:detail', q: 'What did the Americans use for their noodles, and what do cooks in Japan use?', o: [['The Americans: a cup. In Japan: a bowl.', 'Đúng: “In Japan, cooks serve noodles in a bowl”; người Mỹ “broke the dry noodles into a cup”.'], ['The Americans: a bowl. In Japan: a cup.', 'Sai: đảo ngược — bát là thói quen ở Nhật, cốc là cách người Mỹ làm.'], ['Both used a plate.', 'Sai: bài không nhắc đĩa; ở Nhật dùng bát, người Mỹ dùng cốc.']], a: 0, why: 'Ở Nhật: dọn mì ra bát, ăn bằng đũa. Người Mỹ mà Ando gặp: bẻ mì vào cốc.', ref: 'people eat them with chopsticks' },
-    { t: 'mc', k: 'c:infer', q: 'Why did Ando remember the long line of people near the station?', o: [['It showed him that people wanted hot noodles very much.', 'Đúng: hàng người chờ một bát mì nóng cho ông thấy nhu cầu; năm 1957 ông nhớ lại và “chose a new goal”.'], ['He was angry because he had to wait in the line too.', 'Sai: bài không nói ông xếp hàng hay tức giận; ông chỉ nhìn thấy (saw) hàng người.'], ['He wanted to open a noodle shop near the station.', 'Sai: mục tiêu ông chọn là mì mà ai cũng tự làm ở nhà được bằng nước nóng, không phải mở quán.']], a: 0, why: 'Hàng người chờ một bát mì nóng cho ông thấy nhu cầu; từ đó ông chọn mục tiêu mới.', ref: 'He remembered the people in the line' },
-    { t: 'mc', k: 'g:purpose-and-patterns', q: 'He built a small shed ______ on his idea.', o: [['to work', 'Đúng: to + V chỉ mục đích: dựng lán để làm việc với ý tưởng.'], ['for work', 'Sai: for work on his idea không đúng; khi phía sau là một hành động (work on something), dùng to + V.'], ['for to work', 'Sai: không ghép for với to; chỉ cần to + V.']], a: 0, why: 'Mục đích: to + V.' },
-    { t: 'mc', k: 'c:seq', q: 'Put it in order. What happened FIRST?', o: [['Cup Noodles went on sale.', 'Sai: Cup Noodles ra đời năm 1971, gần cuối câu chuyện.'], ['Ando saw a long line of people waiting for noodles.', 'Đúng: hàng người ở Osaka là ngay sau Thế chiến II, trước khi ông mất tiền năm 1957 và trước mọi phát minh.'], ['Ando watched his wife cook tempura.', 'Sai: việc nhìn vợ chiên tempura diễn ra trong năm làm việc ở lán, sau khi ông đã chọn mục tiêu.']], a: 1, why: 'Trình tự: hàng người sau chiến tranh → mất tiền năm 1957 → một năm trong lán → tempura → Chicken Ramen 1958 → Mỹ 1966 → Cup Noodles 1971.' },
-    { t: 'mc', k: 'w:method', q: 'He tried one ______ after another to dry the noodles.', o: [['method', 'Đúng: method = một cách làm; ông thử hết cách làm khô này đến cách khác.'], ['recipe', 'Sai: recipe là công thức nấu một món (nguyên liệu, gia vị); làm khô mì là một cách làm, không phải một món ăn.']], a: 0, why: 'method = cách làm, phương pháp. recipe chỉ dùng cho công thức nấu một món cụ thể.', ref: 'He tried one method after another' },
-    { t: 'mc', k: 'w:earn', q: 'How much does a new engineer ______ in your country?', o: [['earn', 'Đúng: earn money / a salary = kiếm tiền, nhận lương nhờ làm việc.'], ['win', 'Sai: win = thắng (win a match, win the lottery). Lương không phải thứ mình thắng được.']], a: 0, why: 'earn money/a salary = kiếm tiền, nhận lương.' }
+    { t: 'mc', k: 'g:linking', q: 'Americans could not say the name, ______ the company changed the way to write it.', o: [['so', 'Đúng: vế sau là kết quả.'], ['because', 'Sai: because đứng trước nguyên nhân.'], ['but', 'Sai: hai ý không trái ngược.']], a: 0, why: 'nguyên nhân, so + kết quả.', ref: 'So the company wrote it as it sounds' },
+    { t: 'mc', k: 'g:linking', q: 'Hope was low ______ many people had no work.', o: [['because', 'Đúng: vế sau là nguyên nhân.'], ['so', 'Sai ngược: so đứng trước kết quả.'], ['although', 'Sai nghĩa: mặc dù.']], a: 0, why: 'because + nguyên nhân.', ref: 'because many people had no work' },
+    { t: 'order', k: 'g:linking', a: 'He sold the company because he wanted to keep the jobs.', why: 'kết quả + because + nguyên nhân.' }
   ],
-  write: { vi: 'Kể lại bằng 2–4 câu tiếng Anh: Ando đã làm khô sợi mì như thế nào? Cố dùng các từ dưới đây.', use: ['method', 'remove', 'oil', 'dry', 'boil'], model: 'Ando needed a method to remove the water from the noodles. He watched his wife cook in hot oil, and he tried it. The oil made the noodles dry. With boiling water, they became soft again.' },
-  fact: { card: 'Momofuku Ando phát minh mì ăn liền năm 1958, ở tuổi 48, sau khoảng một năm thử nghiệm trong căn lán sau nhà. Ý tưởng chiên mì để làm khô đến từ việc nhìn vợ ông chiên tempura; ý tưởng mì cốc (1971) đến từ việc nhìn người Mỹ bẻ mì vào cốc rồi đổ nước nóng.',
-    bonus: 'In Japan in 1971, eating while you walk was thought to be rude. Smithsonian Magazine writes that the company held a tasting event in the Ginza area of Tokyo that November, and more than 20,000 cups were sold in four hours.', bonusSrc: 'Smithsonian Magazine, “How Cup Noodles Became the Instant Ramen for Americans” (một nguồn).' },
+  write: { vi: 'Kể chuyện của Boiardi bằng 2–4 câu tiếng Anh. Cố dùng các từ dưới đây.', use: ['recipe', 'simple', 'factory', 'successful'], model: 'Guests at Boiardi’s restaurant wanted his recipe. He gave them a bag with a simple dinner. Later he opened a factory, and his company became very successful.' },
+  fact: { card: 'Chef Boyardee trên hộp mì Ý của Mỹ là người thật: Ettore (Hector) Boiardi, sinh năm 1897 ở Ý. Khách nhà hàng của ông ở Cleveland xin công thức nên ông bán nước sốt trong chai sữa cũ; năm 1928 gia đình mở nhà máy và viết tên theo cách đọc: Boy-ar-dee. Năm 1946 ông bán công ty để giữ việc làm cho công nhân.',
+    bonus: 'In 1915, when he was still a teenager, Boiardi directed the food for the wedding of President Woodrow Wilson.', bonusSrc: 'Smithsonian Magazine — Chef Boyardee Was a Real Person' },
   sources: [
-    { t: 'Nippon.com — Andō Momofuku: An inventor who used his noodle to change global food culture', u: 'https://www.nippon.com/en/views/b07206/ando-momofuku-an-inventor-who-used-his-noodle-to-change-global-food-culture.html' },
-    { t: 'Smithsonian Magazine — How Cup Noodles Became the Instant Ramen for Americans', u: 'https://www.smithsonianmag.com/innovation/how-cup-noodles-became-instant-ramen-for-americans-180979183/' }
+    { t: 'Smithsonian Magazine — Chef Boyardee Was a Real Person', u: 'https://www.smithsonianmag.com/smart-news/chef-boyardee-was-real-person-180962514/' },
+    { t: 'Wikipedia — Ettore Boiardi', u: 'https://en.wikipedia.org/wiki/Ettore_Boiardi' },
+    { t: 'Encyclopedia of Cleveland History — Boiardi, Hector', u: 'https://case.edu/ech/articles/b/boiardi-hector' }
   ],
-  note: 'Hai nguồn thống nhất về căn lán sau nhà, chuyện tempura và mốc 1958. Nippon.com viết ông mất hết tài sản “trừ một bất động sản cho thuê ở Ikeda” và gọi tổ chức phá sản là một hợp tác xã tín dụng (bài viết gọn là “bank”). Smithsonian không nói người Mỹ năm 1966 ăn bằng nĩa — chiếc nĩa nhựa chỉ xuất hiện cùng sản phẩm Cup Noodles năm 1971. Chi tiết hàng người chờ mì, việc mất tài sản năm 1957, một năm làm việc với bốn tiếng ngủ mỗi đêm và doanh thu 4,3 tỷ yên lấy từ Nippon.com; giá gấp sáu lần mì tươi, chuyến đi Mỹ 1966, chiếc nĩa nhựa, nhà máy năm 1973 và con số 50 tỷ cốc / 80 quốc gia (tính đến 2021) lấy từ Smithsonian. Smithsonian viết Cup Noodles “được sản xuất ở 80 quốc gia và vùng lãnh thổ”. Câu mở đầu “many billions of packs” mỗi năm là ước lượng quen thuộc của ngành, không lấy từ hai nguồn này.',
-  verified: '2026-11-12'
+  note: 'Bài thay thế (2026-12-24): chủ dự án đã đọc bài mì ăn liền. Smithsonian: làm ở khách sạn từ 11 tuổi, sang Mỹ năm 16 tuổi, bếp trưởng Plaza, mở nhà hàng 1924 với vợ Helen, mì nấu khi khách gọi, khách xếp hàng, bộ mang về có mì khô, phô mai và nước sốt trong chai sữa kèm hướng dẫn, công ty lập năm 1928 với hai anh em, tên viết theo cách đọc, trồng nấm trong nhà máy, năm 1942 chạy 24/7, bán công ty là cách duy nhất để giữ việc cho công nhân (theo người trong gia đình). Wikipedia: Maurice và Eva Weiner (chủ chuỗi cửa hàng) giúp quy trình đóng hộp và phân phối; nhập nhiều phô mai Parmesan và hàng tấn dầu ô liu; chuyển đến Milton năm 1938, nơi kinh tế suy sụp vì Đại suy thoái; bán năm 1946 với gần 6 triệu đô (quyền kiểm soát, ông và em trai cùng bán); thử sản phẩm mới đến khi mất năm 1985. Kiến thức phổ thông: đóng hộp cần đuổi không khí và gia nhiệt. Câu về vị đồ hộp và câu kết là nhận xét của bài viết.',
+  verified: '2026-12-24'
 });

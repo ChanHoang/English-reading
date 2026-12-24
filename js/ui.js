@@ -503,7 +503,7 @@ function scoreCard(r) {
     '<p class="small muted">' + (sc.n > 1 ? 'Attempt ' + sc.n + ' · best ' + sc.best + '%' : 'First attempt') + ' · a hint counts as half a point · extra practice items are not scored</p></section>';
 }
 function vLesson(r) {
-  const L = S.lessons[r.id] || (S.lessons[r.id] = { stage: 'predict', pi: 0, q: null, added: {}, miss: {}, start: EI.today() });
+  const L = S.lessons[r.id] || (S.lessons[r.id] = { stage: 'predict', pi: 0, q: null, added: {}, miss: {}, start: EI.today(), rev: r.rev });
   if (L.q && (!L.sc || !L.res || L.qv !== 2 || L.q.some(x => typeof x === 'number'))) { newTest(r, L); if (L.stage === 'practice') L.pi = 0; }   // older test formats (before v0.10.5) start again in the new, shorter form   // progress saved by an older version (one question per page)
   const sKey = { predict: 'learn', learn: 'learn', drill: 'learn', read: 'read', gram: 'gram', practice: 'practice', write: 'practice', done: 'practice' }[L.stage];
   let h = '<div class="ph"><p class="eyebrow">' + (r.level === CAR ? 'Career · ' + r.n : r.level + ' · Pass ' + r.pass) + ' · ' + EI.TOPICS[r.topic] + ' · ' + esc(r.era) + '</p><h1>' + esc(r.title) + '</h1>' +
@@ -1029,7 +1029,7 @@ setInterval(() => { if (document.visibilityState === 'visible' && S) { EI.log('t
 function loadScripts(files) { return Promise.all(files.map(f => new Promise((res, rej) => { const s = document.createElement('script'); s.src = f; s.async = false; s.onload = res; s.onerror = () => (f.startsWith('audio/') || f.startsWith('img/')) ? res() : rej(new Error('Could not load ' + f)); /* the voice list is optional */ document.head.appendChild(s); }))); }
 const AUDIO_LIST = 'audio/index.js', IMG_LIST = 'img/index.js', dataFiles = () => EI.bundle ? [EI.bundle] : (EI.files || []).filter(f => f !== AUDIO_LIST);
 function boot() {
-  EI.index(); EI.load(); S = EI.S; EI.audio.init();
+  EI.index(); EI.load(); S = EI.S; if (EI.dropOldLessons()) EI.save(); EI.audio.init();
   const c = S.cur || {}; // reopen exactly where the learner left off
   if ((c.v === 'reading' && c.rid && !EI.rById(c.rid)) || (c.v === 'grammar' && c.gid && !EI.gById(c.gid)) || (c.v === 'vocab' && c.w && !EI.W[c.w]) || !c.v) S.cur = { v: 'today' };
   render();

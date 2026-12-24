@@ -66,7 +66,7 @@ EI.reading({
       ["Newspapers all over the world put it on their front pages, and {reporters=reporter} wrote about it every day.", "Báo chí khắp thế giới đưa nó lên trang nhất, và phóng viên viết về nó mỗi ngày."],
       ["{Journalists=journalist} had many ideas about the {crime}: maybe a rich American took it, or maybe the Germans did.", "Các nhà báo có nhiều giả thuyết về vụ trộm: có thể một người Mỹ giàu có đã lấy nó, hoặc có thể là người Đức."],
       ["Some {journalists=journalist} even said that the {crime} was not real.", "Một số nhà báo thậm chí còn nói vụ trộm không có thật."],
-      ["A {reporter} at The New York Times wrote that ordinary people had become {detectives=detective} like Sherlock Holmes.", "Một phóng viên của tờ The New York Times viết rằng người dân bình thường đã trở thành những thám tử như Sherlock Holmes."],
+      ["A {reporter} at The New York Times wrote that {ordinary} people had become {detectives=detective} like Sherlock Holmes.", "Một phóng viên của tờ The New York Times viết rằng người dân bình thường đã trở thành những thám tử như Sherlock Holmes."],
       ["Police arrested the poet Guillaume Apollinaire and {questioned=question} his friend, the painter Pablo Picasso, about some small statues that somebody had stolen from the Louvre earlier.", "Cảnh sát bắt nhà thơ Guillaume Apollinaire và thẩm vấn bạn ông, họa sĩ Pablo Picasso, về vài bức tượng nhỏ mà ai đó đã lấy trộm khỏi bảo tàng Louvre trước đó."],
       ["In the end, neither of them had anything to do with the Mona Lisa.", "Cuối cùng, cả hai người đều không liên quan gì đến bức Mona Lisa."],
       ["When the museum opened again, the room was {crowded}.", "Khi bảo tàng mở cửa trở lại, căn phòng chật kín người."],

@@ -35,7 +35,7 @@ EI.reading({
       ["Elephants are very {social} animals, and they {communicate} a lot.", "Voi là loài sống theo bầy, và chúng giao tiếp rất nhiều."],
       ["They live in {social} groups of mothers, daughters and young elephants.", "Chúng sống thành bầy gồm voi mẹ, voi con gái và những con voi nhỏ."],
       ["One of their most common calls is the rumble, a very {deep} {noise}.", "Một trong những tiếng gọi phổ biến nhất của chúng là tiếng rền, một âm rất trầm."],
-      ["Part of this {noise} is so low that humans cannot hear it, and it can travel through the ground.", "Một phần âm thanh này thấp đến mức con người không nghe được, và nó có thể truyền qua mặt đất."],
+      ["Part of this {noise} is so low that {humans=human} cannot hear it, and it can travel through the ground.", "Một phần âm thanh này thấp đến mức con người không nghe được, và nó có thể truyền qua mặt đất."],
       ["The team of Mickey Pardo, a scientist at Colorado State University, studied rumbles from Kenya.", "Nhóm của Mickey Pardo, một nhà khoa học ở Đại học Bang Colorado, đã nghiên cứu những tiếng rền ghi được ở Kenya."],
       ["Some of the {recordings} came from Samburu National Reserve, between 2019 and 2022.", "Một số bản ghi đến từ Khu bảo tồn Quốc gia Samburu, trong khoảng 2019 đến 2022."],
       ["Others were older {recordings} from Amboseli National Park, from the 1980s to the 2000s.", "Số khác là những bản ghi cũ hơn ở Vườn quốc gia Amboseli, từ thập niên 1980 đến thập niên 2000."],

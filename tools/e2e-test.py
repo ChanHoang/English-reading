@@ -236,6 +236,16 @@ with sync_playwright() as pw:
     p.evaluate("() => { const w = Object.keys(EI.S.words)[0]; EI.S.words[w].h = []; EI.S.words[w].step = 0; EI.save(); }")
     p.evaluate("txt => { EI.importState(EI.parseBackup(txt), 'merge'); EI.save(); }", txt)
     ok('Merge keeps the copy with more history', state(p)['words'] == before['words'])
+    # ---- a story replaced under the same id (rev) starts again; words stay
+    rv = p.evaluate("""() => {
+      const r = EI.R.find(x => x.rev && !EI.S.lessons[x.id]), id = r.id, keep = JSON.stringify(EI.S), w0 = JSON.stringify(EI.S.words);
+      const old = () => ({ words: {}, lessons: { [id]: { stage: 'done', doneDay: 5 } }, scores: { [id]: { last: 90, best: 90, n: 1, parts: {}, d: 5 } }, facts: [id] });
+      EI.S.lessons[id] = old().lessons[id]; EI.S.scores[id] = old().scores[id]; EI.S.facts.push(id);
+      const n = EI.dropOldLessons(), a = !EI.S.lessons[id] && !EI.S.scores[id] && !EI.S.facts.includes(id) && JSON.stringify(EI.S.words) === w0;
+      EI.importState({ state: old() }, 'merge'); const b = !EI.S.lessons[id] && !EI.S.scores[id] && !EI.S.facts.includes(id);
+      const nu = old(); nu.lessons[id].rev = r.rev; EI.importState({ state: nu }, 'merge'); const c = EI.lessonDone(id) && !!EI.S.scores[id] && EI.dropOldLessons() === 0;
+      const back = JSON.parse(keep); Object.keys(back).forEach(k => { EI.S[k] = back[k]; }); return [n, a, b, c]; }""")
+    ok('A replaced story is not studied yet; a copy from another device cannot bring the old one back', rv == [1, True, True, True])
     p.evaluate("() => EIui.go({v:'progress'})"); p.wait_for_selector('#p-facts')
     ok('Progress shows scores, coverage, forecast, fact timeline and sentences', p.locator('#p-score tr').count() >= 2 and p.locator('#p-cover .meter').count() == 11 and p.locator('.bars div').count() == 7 and p.locator('.tl .fact').count() >= 1 and p.locator('.sent').count() >= 1)
     shot(p, '10-progress')
@@ -253,16 +263,16 @@ with sync_playwright() as pw:
     ok('Backup reminder appears when no export for a long time', 'Back up your progress' in p.inner_text('#main'))
     # ---- my words (any tapped word goes into review with its sentence) and voice retell
     p.evaluate("() => { EIui.go({v:'reading', level:'A2', rid:'a2-p1-03'}); }"); p.click('[data-a=stage][data-s=read]'); p.wait_for_selector('#reader')
-    tk = p.locator('#reader .tk:not(.tg)', has_text='aquarium').first; tk.click(); p.wait_for_selector('.sheet [data-a=shAdd]'); p.click('[data-a=shAdd]')
+    tk = p.locator('#reader .tk:not(.tg)', has_text='museum').first; tk.click(); p.wait_for_selector('.sheet [data-a=shAdd]'); p.click('[data-a=shAdd]')
     mine = state(p)['mine']
-    ok('Any word in a story can be added to the review plan', 'aquarium' in mine and p.locator('.sheet [data-a=shRm]').count() == 1, list(mine))
+    ok('Any word in a story can be added to the review plan', 'museum' in mine and p.locator('.sheet [data-a=shRm]').count() == 1, list(mine))
     p.click('[data-a=closeSheet]')
-    it = p.evaluate("() => { const i = EI.reviewItem('m|aquarium'); return {due: EI.due().includes('m|aquarium'), q: i.q, a: i.a, t: i.t, why: i.why} }")
-    ok('A picked word is reviewed inside its own story sentence', it['due'] and it['t'] == 'gap' and '_____' in it['q'] and len(it['q'].split(' ')) > 6 and it['a'] in (['Aquarium'], ['aquarium']), it)
-    p.evaluate("() => { EI.answer('m|aquarium', 'ok', 'A'); EI.save(); }")
-    m2 = state(p)['mine']['aquarium']
+    it = p.evaluate("() => { const i = EI.reviewItem('m|museum'); return {due: EI.due().includes('m|museum'), q: i.q, a: i.a, t: i.t, why: i.why} }")
+    ok('A picked word is reviewed inside its own story sentence', it['due'] and it['t'] == 'gap' and '_____' in it['q'] and len(it['q'].split(' ')) > 6 and it['a'] in (['Museum'], ['museum']), it)
+    p.evaluate("() => { EI.answer('m|museum', 'ok', 'A'); EI.save(); }")
+    m2 = state(p)['mine']['museum']
     ok('A picked word follows the spaced schedule', m2['step'] == 1 and m2['due'] == p.evaluate("() => EI.today()") + 1, m2)
-    p.evaluate("() => EIui.go({v:'progress'})"); ok('Progress lists My words', 'aquarium' in p.inner_text('#p-mine').lower())
+    p.evaluate("() => EIui.go({v:'progress'})"); ok('Progress lists My words', 'museum' in p.inner_text('#p-mine').lower())
     p.evaluate("() => { const L = EI.S.lessons['a2-p1-03']; L.stage = L.pst = 'write'; EI.save(); EIui.go({v:'reading', level:'A2', rid:'a2-p1-03'}); }"); p.wait_for_selector('#retell')
     ok('After practice: retell out loud (record, hear myself, hear the model), not graded', p.locator('#retell [data-a=recToggle]').count() == 1 and p.locator('#retell [data-a=rtModel]').count() == 1)
     p.click('#retell [data-a=rtModel]'); ok('Hear the model also shows the model text', p.locator('.fb blockquote').count() == 1)
@@ -393,7 +403,7 @@ with sync_playwright() as pw:
             cx = b.new_context(viewport={'width': 1280, 'height': 860}); cx.add_init_script("localStorage.setItem('ei.syncUrl', 'http://localhost:8787')")
             pg = cx.new_page(); er = []; pg.on('pageerror', lambda x, er=er: er.append(str(x))); pg.goto(URL); pg.wait_for_selector('.shell'); devs.append((cx, pg, er))
         (ca, A_, ea), (cb, B_, eb) = devs
-        w0, w1, f0 = A_.evaluate("() => [Object.keys(EI.W)[0], Object.keys(EI.W)[1], EI.R[0].id]")
+        w0, w1, f0 = A_.evaluate("() => [Object.keys(EI.W)[0], Object.keys(EI.W)[1], EI.R.find(r => !r.rev).id]")
         A_.evaluate("([w, f]) => { EI.setKnown(w, true); EI.S.facts.push(f); EI.save(); }", [w0, f0])
         B_.evaluate("w => { EI.setKnown(w, true); EI.save(); }", w1)
         A_.evaluate("() => EIui.go({ v: 'settings' })"); A_.wait_for_selector('#s-sync')

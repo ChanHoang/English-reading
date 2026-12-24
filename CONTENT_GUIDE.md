@@ -89,6 +89,8 @@ EI.reading({
 });
 ```
 
+**Thay chuyện của một bài đã đăng** (giữ mã bài và từ mục tiêu): thêm `rev: 2` (lần sau `3`…) ngay sau `id`. Ứng dụng coi bài đó là chưa học: xóa tiến độ, điểm và thẻ sự kiện của chuyện cũ, giữ nguyên từ, câu và lịch ôn. Không có `rev` thì người đã học chuyện cũ sẽ thấy chuyện mới là “đã xong”. Nhớ thay các câu ví dụ trong `data/grammar-*.js` gắn với mã bài đó.
+
 ### Ảnh của bài đọc (trường `image`, từ v0.10.1)
 
 - Mỗi bài tối đa một ảnh, lấy từ **Wikimedia Commons**, chỉ ảnh phạm vi công cộng, CC0, CC BY hoặc CC BY-SA (không NC, ND). Ưu tiên ảnh tài liệu thật của chính sự kiện (ảnh chụp thời đó, trang sách gốc) hơn ảnh minh họa. Không dùng ảnh do AI tạo cho chuyện có thật.

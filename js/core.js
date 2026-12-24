@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.18.1';
+EI.VERSION = 'v0.18.2';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -259,6 +259,13 @@ EI.hash = hash;
 
 /* ---------- what to study next ---------- */
 EI.lessonDone = id => !!(EI.S.lessons[id] || {}).doneDay;
+/* A story can be replaced under the same id (rev: 2, 3 … in the reading file). Progress on the old story does not belong to the new one:
+   the lesson and its score start again; the words, grammar and mistakes the learner has collected stay. */
+EI.dropOldLessons = () => {
+  const S = EI.S; let n = 0;
+  for (const r of EI.R) { const L = S.lessons[r.id]; if (r.rev && L && (L.rev || 1) < r.rev) { delete S.lessons[r.id]; delete S.scores[r.id]; S.facts = S.facts.filter(x => x !== r.id); n++; } }
+  return n;
+};
 
 /* ---------- practice: a scored test in three parts ---------- */
 // Vocabulary part = "the story with gaps": every target word is blanked once, spread over the paragraphs.
@@ -398,16 +405,18 @@ EI.exportText = () => JSON.stringify({ app: 'english-improve', v: 1, at: new Dat
 EI.parseBackup = txt => { const o = JSON.parse(txt); if (!o || o.app !== 'english-improve' || !o.state || !o.state.words) throw new Error('Not an English Improve backup file.'); return o; };
 EI.importState = (o, mode) => {
   const inc = o.state, S = EI.S;
-  if (mode === 'replace') { EI.S = Object.assign(EI.blank(), inc); EI.S.settings = Object.assign(EI.blank().settings, inc.settings || {}); EI.S.cur = { v: 'today' }; return; }
+  if (mode === 'replace') { EI.S = Object.assign(EI.blank(), inc); EI.S.settings = Object.assign(EI.blank().settings, inc.settings || {}); EI.S.cur = { v: 'today' }; EI.dropOldLessons(); return; }
+  EI.dropOldLessons();
+  const oldStory = id => { const r = EI.rById(id), b = (inc.lessons || {})[id]; return !!(r && r.rev && !(b && (b.rev || 1) >= r.rev)); };   // the other device has only studied the story that was replaced
   // merge: for every item keep the copy with more study history; nothing is deleted
   for (const w in inc.words) { const a = S.words[w], b = inc.words[w]; if (!a || (b.h || []).length > (a.h || []).length || (a.s !== 'known' && b.s === 'known' && !(a.h || []).length)) S.words[w] = b; }
   for (const k in inc.gq || {}) { const a = S.gq[k], b = inc.gq[k]; if (!a || b.h.length > a.h.length) S.gq[k] = b; }
-  for (const id in inc.lessons || {}) { const a = S.lessons[id], b = inc.lessons[id]; if (!a || (b.doneDay && !a.doneDay)) S.lessons[id] = b; }
-  for (const id in inc.scores || {}) { const a = S.scores[id], b = inc.scores[id]; if (!a || b.n > a.n) S.scores[id] = b; else a.best = Math.max(a.best, b.best); }
+  for (const id in inc.lessons || {}) { if (oldStory(id)) continue; const a = S.lessons[id], b = inc.lessons[id]; if (!a || (b.doneDay && !a.doneDay)) S.lessons[id] = b; }
+  for (const id in inc.scores || {}) { if (oldStory(id)) continue; const a = S.scores[id], b = inc.scores[id]; if (!a || b.n > a.n) S.scores[id] = b; else a.best = Math.max(a.best, b.best); }
   for (const id in inc.gram || {}) { const a = S.gram[id], b = inc.gram[id]; if (!a || (b.done && !a.done)) S.gram[id] = b; }
   for (const d in inc.days || {}) { const a = S.days[d], b = inc.days[d]; S.days[d] = a ? { t: Math.max(a.t, b.t), r: Math.max(a.r, b.r), l: Math.max(a.l, b.l), w: Math.max(a.w, b.w), a: Math.max(a.a, b.a) } : b; }
   const uniq = (xs, f) => { const seen = new Set(); return xs.filter(x => { const k = f(x); if (seen.has(k)) return false; seen.add(k); return true; }); };
-  S.facts = uniq([...S.facts, ...(inc.facts || [])], x => x);
+  S.facts = uniq([...S.facts, ...(inc.facts || []).filter(id => !oldStory(id))], x => x);
   S.sentences = uniq([...S.sentences, ...(inc.sentences || [])], x => x.en + '|' + x.kind);
   S.errors = uniq([...S.errors, ...(inc.errors || [])], x => x.d + '|' + x.k + '|' + x.q).slice(-300);
   Object.assign(S.scanned, inc.scanned || {});

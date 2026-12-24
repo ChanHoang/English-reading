@@ -2,7 +2,7 @@
    One word per line:  word | pos | IPA (US) | definition in easier English | example with the {word} marked | collocations; … | Vietnamese | difficulty 1–3 (estimate) | note (vi) | word family
    Do not use the character "|" inside a field. */
 EI.words('A2', `
-# ---- a2-p1-01 The Chocolate Bar That Changed Every Kitchen
+# ---- a2-p1-01 The Plate That Did Not Break
 engineer|n|/ˌendʒɪˈnɪr/|a person whose job is to plan, build or fix machines, roads or buildings|Our quality {engineer} checks every new part before it goes to the customer.|a quality engineer; work as an engineer|kỹ sư|1|Trọng âm ở âm tiết cuối: en-gi-NEER.|engineering (n)
 pocket|n|/ˈpɑːkɪt/|a small bag in your clothes where you keep things|She put the keys in her coat {pocket}.|in your pocket; a coat pocket|túi (áo, quần)|1||
 notice|v|/ˈnoʊtɪs/|to see, hear or feel something and know that it is there|Did you {notice} the small mark on this part?|notice a change; notice that…|nhận thấy, để ý thấy|2|notice = thấy bằng giác quan. realize = hiểu ra. Không dùng “notice” ở thì tiếp diễn.|notice (n)
@@ -27,7 +27,7 @@ produce|v|/prəˈduːs/|to make or grow something|This line {produces} two thous
 accident|n|/ˈæksɪdənt/|something bad that happens when nobody planned it; a thing that happens by chance|He hurt his hand in an {accident} at work.|by accident; a car accident|tai nạn; sự tình cờ|2|by accident = tình cờ (trái nghĩa: on purpose).|accidentally (adv)
 ordinary|adj|/ˈɔːrdneri/|normal; not special or different|It was an {ordinary} Monday, and nothing special happened.|ordinary people; an ordinary day|bình thường, thông thường|2||
 fridge|n|/frɪdʒ/|a machine in a kitchen that keeps food cold|Is there any milk in the {fridge}?|in the fridge; put it in the fridge|tủ lạnh|1|Dạng đầy đủ: refrigerator.|
-# ---- a2-p1-02 The Ships at the Bottom of the Bay
+# ---- a2-p1-02 One Man Inside a Wooden Egg
 army|n|/ˈɑːrmi/|a large group of soldiers who fight on land|He was in the {army} for two years.|join the army; in the army|quân đội, đội quân|1||
 attack|v, n|/əˈtæk/|to try to hurt or beat a person or a place|The dog did not {attack} anyone; it only barked.|attack a city; attack from behind|tấn công|2|Cũng là danh từ: an attack on the city.|attack (n), attacker (n)
 soldier|n|/ˈsoʊldʒər/|a person in an army|The young {soldier} wrote a letter to his mother.|a young soldier; soldiers fight|người lính, binh sĩ|2|Chữ d đọc thành /dʒ/: SOHL-jər.|
@@ -52,7 +52,7 @@ independent|adj|/ˌɪndɪˈpendənt/|not controlled by another country or person
 succeed|v|/səkˈsiːd/|to do what you wanted or tried to do|If you practice every day, you will {succeed}.|succeed in doing; a plan succeeds|thành công|3|succeed IN doing (không nói “succeed to do”). Động từ: succeed; danh từ: success; tính từ: successful.|success (n), successful (adj)
 bottom|n|/ˈbɑːtəm/|the lowest part of something|Write your name at the {bottom} of the page.|at the bottom of; the bottom of the sea|đáy, phần dưới cùng|1|Trái nghĩa: top.|
 metal|n|/ˈmetl/|a hard material like gold or silver; people make cars and tools from it|The gate is made of {metal}.|made of metal; a metal part|kim loại|1|metal /ˈmetl/ khác medal /ˈmedl/ (huy chương).|
-# ---- a2-p1-03 Inky Leaves Without Saying Goodbye
+# ---- a2-p1-03 The Heart That Needed Its Own Plane Ticket
 brain|n|/breɪn/|the part inside your head that thinks and controls your body|Sleep is good for your {brain}.|the human brain; use your brain|não, bộ não|1||
 heart|n|/hɑːrt/|the part inside your body that moves blood around it|My {heart} was beating fast after the run.|heart disease; my heart beats|tim, trái tim|1|heart /hɑːrt/ khác hurt /hɜːrt/.|
 blood|n|/blʌd/|the red thing that your heart moves around your body; you see it when you cut yourself|There was {blood} on his finger after he cut it.|blood test; give blood|máu|1|oo đọc là /ʌ/ như trong “cup”, không phải /uː/.|bleed (v)
@@ -79,7 +79,7 @@ size|n|/saɪz/|how big or small something is|What {size} are these shoes?|the si
 gap|n|/ɡæp/|a small open space between two things|There is a small {gap} between the door and the floor.|a gap between; fill a gap|khe hở, khoảng trống|2||
 alone|adj, adv|/əˈloʊn/|with no other people or things|I like to work {alone} in the morning.|live alone; all alone|một mình|2|alone = một mình (không buồn). lonely = cô đơn. Không đứng trước danh từ: không nói “an alone man”.|
 narrow|adj|/ˈnæroʊ/|not wide; with only a short distance from one side to the other|The street is too {narrow} for a truck.|a narrow street; a narrow gap|hẹp|2|Trái nghĩa: wide.|
-# ---- a2-p1-04 The Red Medicine
+# ---- a2-p1-04 The Student in the Basement
 disease|n|/dɪˈziːz/|a medical problem in the body that makes a person, an animal or a plant sick|Heart {disease} is common in older people.|heart disease; a serious disease|bệnh, bệnh tật|2|Hai chữ s đều đọc /z/: di-ZEEZ.|
 medicine|n|/ˈmedɪsn/|something that you take to make you better when you are ill|Take this {medicine} after dinner.|take medicine; study medicine|thuốc; y học|2|Dùng take medicine, không nói “drink medicine”. Đọc hai hoặc ba âm tiết: MED-sn.|medical (adj)
 drug|n|/drʌɡ/|a medicine, or a thing that people use to make a medicine|This new {drug} helps people with heart problems.|a new drug; take drugs|thuốc (dược phẩm); ma túy|2|drug còn có nghĩa ma túy; ngữ cảnh cho biết nghĩa nào.|
@@ -105,7 +105,7 @@ cause|n, v|/kɔːz/|a person or thing that makes something happen|The {cause} of
 effect|n|/ɪˈfekt/|a change that happens because of something|The new rule had a good {effect} on quality.|have an effect on; cause and effect|tác động, kết quả, hiệu quả|3|effect là danh từ; động từ là affect. have an effect ON.|effective (adj), affect (v)
 sadly|adv|/ˈsædli/|in a sad way; used when you say something that makes you sad|{Sadly}, the old shop closed last year.|sadly, …; smile sadly|đáng buồn là; một cách buồn bã|1||sad (adj), sadness (n)
 serious|adj|/ˈsɪriəs/|very bad or important, so that you need to think carefully about it|This is a {serious} quality problem.|a serious problem; a serious illness|nghiêm trọng; nghiêm túc|2|Hai nghĩa: nghiêm trọng (a serious mistake) và nghiêm túc (a serious person).|seriously (adv)
-# ---- a2-p1-05 Why Your Skin Remembers Fur
+# ---- a2-p1-05 The Red Face You Cannot Hide
 fear|n|/fɪr/|the bad feeling that you have when you think something dangerous may happen|She has a {fear} of high places.|fear of; feel fear|nỗi sợ|2|fear OF something.|fearful (adj)
 scared|adj|/skerd/|feeling afraid|My son is {scared} of the dark.|scared of; feel scared|sợ, sợ hãi|2|scared = người thấy sợ. scary = thứ đáng sợ. “I am scary” = tôi đáng sợ.|scare (v), scary (adj)
 thick|adj|/θɪk/|with a large distance between its two sides; with a lot of hairs or trees close together|This wall is 20 centimeters {thick}.|thick hair; 2 mm thick|dày; rậm|2|Âm đầu /θ/: lưỡi giữa hai hàm răng. Danh từ: thickness.|thickness (n)
@@ -130,7 +130,7 @@ raise|v|/reɪz/|to move something to a higher place or number|{Raise} your hand 
 appear|v|/əˈpɪr/|to start to be seen|A small crack {appeared} on the surface of the part.|appear on; suddenly appear|xuất hiện; có vẻ|2|Trái nghĩa: disappear.|appearance (n), disappear (v)
 exist|v|/ɪɡˈzɪst/|to be real; to be in the world|Does life {exist} on other planets?|still exist; exist in|tồn tại|2|x đọc /ɡz/: ig-ZIST. Không dùng thì tiếp diễn.|existence (n)
 mostly|adv|/ˈmoʊstli/|almost all; in most cases|Our customers are {mostly} from Japan and the US.|mostly from; mostly because|chủ yếu, phần lớn|2|mostly = chủ yếu. most = hầu hết/nhất. almost = gần như — ba từ khác nhau.|most (det)
-# ---- a2-p1-06 The Guest Who Gave Away Too Much Gold
+# ---- a2-p1-06 The Golden City Made of Mud
 gold|n|/ɡoʊld/|a yellow metal that costs a lot of money|Her ring is made of {gold}.|made of gold; a gold ring|vàng|1||golden (adj)
 desert|n|/ˈdezərt/|a large, very dry area of land with little rain|It almost never rains in the {desert}.|in the desert; the Sahara Desert|sa mạc|2|desert /ˈdezərt/ (sa mạc) khác dessert /dɪˈzɜːrt/ (món tráng miệng).|
 gift|n|/ɡɪft/|something that you give to a person; a present|I bought a small {gift} for my mother.|a gift for; a birthday gift|quà tặng|1|Cùng nghĩa với present.|
@@ -155,7 +155,7 @@ increase|v|/ɪnˈkriːs/|to become bigger in number or amount; to make something
 reduce|v|/rɪˈduːs/|to make something smaller or less|We want to {reduce} waste by ten percent.|reduce costs; reduce the number of|làm giảm, giảm bớt|3|reduce cần tân ngữ (reduce costs). Tự giảm: fall, decrease, go down.|reduction (n)
 own|v|/oʊn/|to have something that is yours|My uncle {owns} a small shop in the market.|own a house; own a company|sở hữu|2|Không dùng thì tiếp diễn (sai: “is owning”).|owner (n), own (adj)
 source|n|/sɔːrs/|a person, book or place that gives you information; the place where something comes from|What is the {source} of this data?|a source of; a reliable source|nguồn (tin, tài liệu, gốc)|3|source (nguồn) khác sauce /sɔːs/ (nước sốt): trong tiếng Anh Mỹ, source có âm /r/.|
-# ---- a2-p1-07 The Pen That Left the Moon
+# ---- a2-p1-07 The Button That Nobody Pressed
 moon|n|/muːn/|the large round thing that you see in the sky at night|The {moon} is very bright tonight.|a full moon; on the moon|mặt trăng|1||
 engine|n|/ˈendʒɪn/|the part of a car, plane or machine that makes it move|The car's {engine} would not start this morning.|start the engine; a car engine|động cơ|2|engine: động cơ dùng nhiên liệu. motor: thường là động cơ điện.|engineer (n)
 broken|adj|/ˈbroʊkən/|not working; in pieces|The {broken} gauge gave wrong numbers.|a broken machine; a broken leg|bị hỏng, bị gãy, bị vỡ|1|Là V3 của break (break – broke – broken).|break (v)
@@ -179,7 +179,7 @@ safe|adj|/seɪf/|not in danger; not dangerous|Is it {safe} to touch the mold now
 repair|v|/rɪˈper/|to make something that is broken good again|The team {repaired} the mold in two days.|repair a machine; repair a road|sửa chữa|2|Trang trọng hơn fix.|repair (n)
 knock|v|/nɑːk/|to hit something, often by accident|I {knocked} my cup off the desk.|knock on the door; knock something over|va phải; gõ|2|Chữ k đầu câm: /nɑːk/.|knock (n)
 thought|n|/θɔːt/|an idea that you have in your mind|I had a {thought}: why not ask the supplier?|a thought about; the thought of|ý nghĩ, suy nghĩ|3|Đọc /θɔːt/; gh câm. Cũng là V2/V3 của think.|think (v), thoughtful (adj)
-# ---- a2-p1-08 A Year in a Shed, and Dinner in Three Minutes
+# ---- a2-p1-08 The Man on the Can Was Real
 bowl|n|/boʊl/|a deep round dish for food like soup or rice|I eat a {bowl} of phở every Sunday morning.|a bowl of soup; a rice bowl|bát, tô|1||
 boil|v|/bɔɪl/|when water boils, it is so hot that it becomes gas; to cook food in very hot water|Water {boils} at 100 degrees.|boil water; boil an egg|sôi; đun sôi; luộc|2||boiling (adj), boiler (n)
 recipe|n|/ˈresəpi/|a list of foods and steps that tells you how to cook something|My mother gave me her {recipe} for spring rolls.|a recipe for; follow a recipe|công thức nấu ăn|2|Ba âm tiết: RES-ə-pi. Không đọc là “ri-xai-p”.|

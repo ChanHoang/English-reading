@@ -2,7 +2,7 @@
    Same format as words-a2.js:
    word | pos | IPA (US) | definition in easier English | example with the {word} marked | collocations; … | Vietnamese | difficulty 1–3 (estimate) | note (vi) | word family */
 EI.words('A2', `
-# ---- a2-p1-09 The Warship That Sank on Its First Day
+# ---- a2-p1-09 The Palace Made of Plywood
 wind|n|/wɪnd/|air that moves fast outside|A strong {wind} blew the papers off the table.|a strong wind; a cold wind; the wind blows|gió|1|Danh từ wind /wɪnd/ (gió) khác động từ wind /waɪnd/ (quấn, lên dây cót).|windy (adj)
 wood|n|/wʊd/|the hard material that trees are made of|This table is made of {wood}.|made of wood; a piece of wood|gỗ|1|wood (gỗ, không đếm được) khác woods (khu rừng nhỏ). Tính từ: wooden.|wooden (adj)
 side|n|/saɪd/|the left or right part of something; one of the flat outside parts of a thing|Write your name on the left {side} of the page.|on the left side; on both sides; side by side|bên, mặt, mạn|2|Nhiều nghĩa: bên trái/phải (the left side), mặt (a box has six sides), phe (on my side).|
@@ -27,7 +27,7 @@ continue|v|/kənˈtɪnjuː/|to keep doing something without stopping; to go on|W
 prevent|v|/prɪˈvent/|to stop something from happening|Clean the mold often to {prevent} problems.|prevent a problem; prevent somebody from doing|ngăn chặn, phòng ngừa|3|prevent something FROM happening. prevent (ngăn trước) khác protect (bảo vệ).|prevention (n)
 arrange|v|/əˈreɪndʒ/|to plan or organize something; to put things in order|Can you {arrange} a meeting with the supplier?|arrange a meeting; arrange for|sắp xếp, thu xếp|2|Hai nghĩa: thu xếp (arrange a meeting) và sắp xếp theo thứ tự (arrange the books).|arrangement (n)
 hold|v|/hoʊld/|to have something in your hand; to have space for an amount|This bottle {holds} one liter of water.|hold a cup; hold a meeting; can hold|cầm, giữ; chứa được; tổ chức|3|Bất quy tắc: hold – held – held. Ba nghĩa thường gặp: cầm (hold a pen), chứa (holds 50 people), tổ chức (hold a meeting).|holder (n)
-# ---- a2-p1-10 Half Asleep, Half Awake
+# ---- a2-p1-10 The Machine That Said the Boy Was Awake
 asleep|adj|/əˈsliːp/|sleeping|The baby is {asleep} in the next room.|fall asleep; fast asleep; half asleep|đang ngủ|1|Chỉ đứng sau động từ: The baby is asleep (không nói “an asleep baby”, nói “a sleeping baby”). fall asleep = ngủ thiếp đi.|sleep (v, n)
 rest|n|/rest/|a time when you relax or sleep after something makes you tired|After two hours of work, we took a short {rest}.|take a rest; get some rest; have a rest|sự nghỉ ngơi|2|Có nghĩa khác: the rest (of) = phần còn lại. Cũng là động từ: rest = nghỉ ngơi.|rest (v)
 active|adj|/ˈæktɪv/|doing a lot of things; moving or working|My grandmother is still very {active}; she walks every morning.|stay active; an active member|năng động, đang hoạt động|2|Trái nghĩa: inactive. Danh từ: activity.|activity (n)

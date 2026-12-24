@@ -1,103 +1,109 @@
 EI.reading({
-  id: 'a2-p1-01', level: 'A2', pass: 1, n: 1,
-  title: 'The Chocolate Bar That Changed Every Kitchen',
-  image: { q: 'microwave oven', auto: true },
-  topic: 'engineering', era: '1945', year: 1945, region: 'USA',
-  predict: { q: 'Một thanh sô-cô-la chảy ra trong túi áo một kỹ sư. Theo bạn, chuyện gì đã làm nó chảy?', o: ['Trời hôm đó quá nóng', 'Một cỗ máy ở gần đó', 'Ông ấy để quên nó cạnh bếp'] },
+  id: 'a2-p1-01', level: 'A2', pass: 1, n: 1, rev: 2,
+  title: 'The Plate That Did Not Break',
+  image: { q: 'CorningWare Blue Cornflower dish', auto: true },
+  topic: 'engineering', era: '1952', year: 1952, region: 'USA',
+  predict: { q: 'Năm 1952, một tấm kính bị nung quá nóng trong lò, rồi rơi xuống sàn. Chuyện gì xảy ra?', o: ['Nó vỡ thành trăm mảnh', 'Nó nảy lên và không vỡ', 'Nó làm cháy phòng thí nghiệm'] },
   targets: ['engineer', 'pocket', 'notice', 'strange', 'heat', 'realize', 'experiment', 'energy', 'equipment', 'discover', 'discovery', 'invent', 'invention', 'oven', 'enormous', 'weight', 'height', 'expert', 'immediately', 'surprised', 'produce', 'accident', 'ordinary', 'fridge'],
   text: [
     [
-      ["In the 1940s, an American {engineer} named Percy Spencer was at work with a chocolate bar in his {pocket}.", "Vào những năm 1940, một kỹ sư người Mỹ tên Percy Spencer đang làm việc với một thanh sô-cô-la trong túi."],
-      ["Then the chocolate became {soft}, but nobody had cooked it.", "Rồi thanh sô-cô-la mềm ra, dù không ai nấu nó cả."],
-      ["Nobody was trying to {invent} a new way to cook that day.", "Hôm đó không ai định phát minh ra một cách nấu ăn mới."],
-      ["But this small {accident} changed kitchens all over the world.", "Nhưng sự cố nhỏ này đã thay đổi căn bếp trên khắp thế giới."]
+      ["Take a cold glass dish from the {fridge} and put it in a hot {oven}.", "Lấy một chiếc đĩa thủy tinh lạnh từ tủ lạnh ra rồi cho vào lò nóng."],
+      ["If it is {ordinary} glass, it may break {immediately}.", "Nếu là thủy tinh thường, nó có thể vỡ ngay lập tức."],
+      ["You do not need to be an {expert} to know this.", "Bạn không cần là chuyên gia mới biết điều này."],
+      ["But in the 1950s, an American company began to sell white dishes that could do this every day.", "Nhưng vào những năm 1950, một công ty Mỹ bắt đầu bán những chiếc đĩa trắng có thể làm việc này mỗi ngày."],
+      ["They came from an {accident} in a lab, and the man in the lab was not trying to make a dish at all.", "Chúng ra đời từ một sự cố trong phòng thí nghiệm, và người đàn ông trong phòng thí nghiệm hoàn toàn không định làm đĩa."]
     ],
     [
-      ["Spencer was not an {ordinary} {engineer}.", "Spencer không phải là một kỹ sư bình thường."],
-      ["He left school when he was only twelve years old, because he needed to work.", "Ông nghỉ học khi mới mười hai tuổi vì cần đi làm."],
-      ["Later, when he was in the navy, he taught himself science from books.", "Về sau, khi ở trong hải quân, ông tự học khoa học qua sách."],
-      ["By the 1940s, he was an {expert} on radar {equipment} at a company called Raytheon.", "Đến những năm 1940, ông là chuyên gia về thiết bị ra-đa tại một công ty tên là Raytheon."],
-      ["Radar helped {ships} and planes to find things that were far away, so it was very important in the Second World War.", "Ra-đa giúp tàu và máy bay tìm thấy những thứ ở rất xa, nên nó rất quan trọng trong Chiến tranh thế giới thứ hai."]
+      ["His name was Donald Stookey, and he was a glass {expert} at a company called Corning.", "Tên ông là Donald Stookey, một chuyên gia về thủy tinh ở công ty Corning."],
+      ["His job was to learn what happens when you {heat} different kinds of glass.", "Công việc của ông là tìm hiểu chuyện gì xảy ra khi nung nóng các loại thủy tinh khác nhau."],
+      ["One day in 1952, he was doing an {experiment} with a new glass.", "Một ngày năm 1952, ông đang làm thí nghiệm với một loại thủy tinh mới."],
+      ["He put a plate of it into an {oven} in the lab.", "Ông cho một tấm vào lò trong phòng thí nghiệm."],
+      ["He wanted to {heat} the plate to 600 degrees.", "Ông muốn nung tấm đó lên 600 độ."]
     ],
     [
-      ["One day, Spencer was testing a magnetron, a part of a radar that {produce}s strong radio waves called microwaves.", "Một hôm, Spencer đang thử một magnetron, một bộ phận của ra-đa tạo ra sóng vô tuyến mạnh gọi là vi sóng."],
-      ["Nobody wrote down the exact day: some {sources} say it was 1945, and others say 1946.", "Không ai ghi lại chính xác ngày nào: có nguồn nói là năm 1945, nguồn khác nói là năm 1946."],
-      ["He was standing next to the {equipment} when he {notice}d something {strange}.", "Ông đang đứng cạnh thiết bị thì nhận thấy một điều lạ."],
-      ["The chocolate bar in his {pocket} was melting.", "Thanh sô-cô-la trong túi ông đang chảy ra."],
-      ["Another {expert} might just clean his clothes and forget about it.", "Một chuyên gia khác có lẽ chỉ lau sạch quần áo rồi quên chuyện đó đi."],
-      ["Anyone would be {surprised}, but Spencer also wanted to know why it happened.", "Ai cũng sẽ ngạc nhiên, nhưng Spencer còn muốn biết vì sao chuyện đó xảy ra."]
+      ["But the lab {equipment} had a problem.", "Nhưng thiết bị phòng thí nghiệm bị trục trặc."],
+      ["The {oven} did not stop at 600 degrees.", "Lò không dừng ở 600 độ."],
+      ["It became hotter and hotter, and it reached 900.", "Nó nóng dần lên và đạt tới 900."],
+      ["When Stookey came back and {noticed=notice} the number, he thought that his {experiment} was dead.", "Khi Stookey quay lại và nhận thấy con số đó, ông nghĩ thí nghiệm của mình đã hỏng."],
+      ["At 900 degrees, he expected to find only soft, hot glass on the {oven} floor.", "Ở 900 độ, ông nghĩ sẽ chỉ thấy thủy tinh mềm, nóng trên đáy lò."],
+      ["He opened the door, and he was {surprised}.", "Ông mở cửa lò và ngạc nhiên."],
+      ["The plate was still a plate.", "Tấm kính vẫn là một tấm kính."],
+      ["But it looked {strange}: it was not clear any more, it was white like milk.", "Nhưng trông nó lạ: nó không còn trong suốt nữa, mà trắng như sữa."]
     ],
     [
-      ["So he did an {experiment}.", "Vì vậy ông làm một thí nghiệm."],
-      ["He put some popcorn near the magnetron, and it began to pop.", "Ông đặt một ít hạt bắp gần magnetron, và bắp bắt đầu nổ."],
-      ["Popcorn was a good test, because there is a little water inside every piece.", "Bắp là một phép thử tốt, vì bên trong mỗi hạt đều có một ít nước."],
-      ["The {experiment} worked, and Spencer {realize}d what was happening.", "Thí nghiệm thành công, và Spencer nhận ra điều gì đang diễn ra."],
-      ["The microwaves carried {energy}, and this {energy} could {heat} food very quickly.", "Vi sóng mang năng lượng, và năng lượng này có thể làm nóng thức ăn rất nhanh."],
-      ["How does it work?", "Nó hoạt động thế nào?"],
-      ["Microwaves make the water inside food move very fast, and this movement {heat}s the food from the inside.", "Vi sóng làm cho nước bên trong thức ăn chuyển động rất nhanh, và chuyển động này làm nóng thức ăn từ bên trong."],
-      ["He did not plan this {discovery}; he {discover}ed it by {accident}.", "Ông không hề lên kế hoạch cho khám phá này; ông tình cờ khám phá ra nó."],
-      ["And he saw that it was useful.", "Và ông thấy rằng nó có ích."],
-      ["People sometimes say that Spencer {invent}ed microwaves.", "Đôi khi người ta nói rằng Spencer phát minh ra vi sóng."],
-      ["That is not right, because microwaves were already there, inside every radar.", "Điều đó không đúng, vì vi sóng vốn đã có sẵn, bên trong mọi chiếc ra-đa."],
-      ["He {discover}ed a new job for them, and then he {invent}ed a machine to do it.", "Ông khám phá ra một công dụng mới cho chúng, rồi phát minh ra một cỗ máy để làm việc đó."]
+      ["Then came the second {accident}.", "Rồi đến sự cố thứ hai."],
+      ["Stookey was taking the plate out of the {oven} with a long metal tool when it fell to the floor.", "Stookey đang lấy tấm kính ra khỏi lò bằng một dụng cụ kim loại dài thì nó rơi xuống sàn."],
+      ["Glass that falls from that {height} nearly always breaks.", "Thủy tinh rơi từ độ cao đó gần như luôn vỡ."],
+      ["This {strange} white plate jumped up again and made a sound like metal.", "Tấm trắng kỳ lạ này nảy lên và kêu như kim loại."],
+      ["It did not break.", "Nó không vỡ."],
+      ["Stookey {realized=realize} that this was not {ordinary} glass.", "Stookey nhận ra đây không phải thủy tinh thường."]
     ],
     [
-      ["Spencer and his company then built a new machine: a closed box that kept the microwaves inside and used their {energy} to {heat} food.", "Sau đó Spencer và công ty của ông chế tạo một cỗ máy mới: một chiếc hộp kín giữ vi sóng ở bên trong và dùng năng lượng của chúng để làm nóng thức ăn."],
-      ["In October 1945, the company asked for a patent for this {invention}.", "Tháng 10 năm 1945, công ty nộp đơn xin bằng sáng chế cho phát minh này."],
-      ["The first microwave {oven} went on {sale} in 1947, and it was called the Radarange.", "Chiếc lò vi sóng đầu tiên được bán ra năm 1947, và nó có tên là Radarange."],
-      ["You may be {surprised} by the first one, because it was not like the small {oven} in a kitchen today.", "Có thể bạn sẽ ngạc nhiên về chiếc đầu tiên, vì nó không giống chiếc lò nhỏ trong bếp ngày nay."],
-      ["It was {enormous}: almost two meters in {height}, taller than a {fridge}, and its {weight} was about 340 kilograms.", "Nó khổng lồ: cao gần hai mét, cao hơn một chiếc tủ lạnh, và nặng khoảng 340 ki-lô-gam."],
-      ["It also cost thousands of dollars, so it was sold to restaurants and other big kitchens, not to families.", "Nó còn có giá hàng nghìn đô-la, nên được bán cho nhà hàng và các bếp lớn khác chứ không bán cho gia đình."],
-      ["A machine of that {weight} and {height} was not for a family home.", "Một cỗ máy nặng và cao như thế không dành cho nhà ở của một gia đình."]
+      ["What was different?", "Có gì khác biệt?"],
+      ["In the very hot {oven}, millions of tiny crystals had grown inside the glass.", "Trong cái lò rất nóng, hàng triệu tinh thể nhỏ xíu đã lớn lên bên trong thủy tinh."],
+      ["The crystals made it white, and they made it very strong.", "Các tinh thể làm nó có màu trắng, và làm nó rất bền."],
+      ["Stookey had {discovered=discover} a new material, called glass-ceramic.", "Stookey đã phát hiện một vật liệu mới, gọi là gốm thủy tinh."],
+      ["He later called it “a lucky {accident}.”", "Sau này ông gọi đó là “một sự cố may mắn”."],
+      ["But a {discovery} is only a first step.", "Nhưng một phát hiện chỉ là bước đầu tiên."],
+      ["He needed years of work before the company could {produce} the material in large numbers.", "Ông cần nhiều năm làm việc trước khi công ty có thể sản xuất vật liệu này với số lượng lớn."]
     ],
     [
-      ["So the {invention} did not change family kitchens {immediately}: for about twenty years, {engineers} worked to make the {enormous} machine smaller and cheaper.", "Vì vậy phát minh này không thay đổi căn bếp gia đình ngay lập tức: trong khoảng hai mươi năm, các kỹ sư tìm cách làm cho cỗ máy khổng lồ nhỏ hơn và rẻ hơn."],
-      ["In 1967, a small model for the home finally arrived, and it cost 495 dollars.", "Năm 1967, một mẫu nhỏ dùng trong nhà cuối cùng cũng ra đời, với giá 495 đô-la."],
-      ["It was only about 40 centimeters high, so it could sit on a kitchen table.", "Nó chỉ cao khoảng 40 xăng-ti-mét nên có thể đặt trên bàn bếp."],
-      ["Now an {ordinary} family could {heat} a meal in a few minutes.", "Giờ đây một gia đình bình thường có thể hâm nóng một bữa ăn trong vài phút."]
+      ["The first people who wanted it were not cooks.", "Những người đầu tiên muốn có nó không phải là đầu bếp."],
+      ["They were rocket {engineers=engineer}.", "Họ là các kỹ sư tên lửa."],
+      ["A rocket pushes through the air so fast that the {energy} makes its nose very hot.", "Tên lửa lao qua không khí nhanh đến mức năng lượng làm mũi của nó rất nóng."],
+      ["That {energy} can make many metals soft.", "Năng lượng đó có thể làm nhiều kim loại mềm ra."],
+      ["The {weight} of the nose matters too, because a heavy rocket cannot reach a great {height}.", "Trọng lượng của phần mũi cũng quan trọng, vì tên lửa nặng không thể lên tới độ cao lớn."],
+      ["The new material was hard, and its {weight} was lower than the {weight} of aluminum.", "Vật liệu mới cứng, và trọng lượng của nó thấp hơn trọng lượng của nhôm."],
+      ["So {engineers=engineer} used it for the noses of some rockets.", "Vì vậy các kỹ sư dùng nó làm mũi cho một số tên lửa."],
+      ["Labs use it too, in {equipment} that gets very hot.", "Các phòng thí nghiệm cũng dùng nó, trong những thiết bị nóng lên rất nhiều."]
     ],
     [
-      ["Today, {factories} {produce} microwave {ovens} in many {sizes}, and one sits near the {fridge} in millions of homes.", "Ngày nay, các nhà máy sản xuất lò vi sóng với nhiều kích cỡ, và có một chiếc nằm gần tủ lạnh trong hàng triệu ngôi nhà."],
-      ["You put in cold food, close the door, and the {oven} starts {immediately}.", "Bạn cho thức ăn nguội vào, đóng cửa lại, và lò chạy ngay lập tức."],
-      ["It is such an {ordinary} thing that we do not {realize} how {clever} it is.", "Nó bình thường đến mức ta không nhận ra nó thông minh thế nào."],
-      ["But this {invention} started with one {engineer} who {notice}d something {strange} and asked a question.", "Nhưng phát minh này bắt đầu từ một kỹ sư đã nhận thấy một điều lạ và đặt ra một câu hỏi."],
-      ["Many great {discoveries=discovery} begin this way: with a person who is paying attention.", "Nhiều khám phá lớn bắt đầu như vậy: từ một người biết chú ý."],
-      ["So the next time something {strange} happens to your lunch, do not just clean it up.", "Vậy nên lần tới khi có điều gì lạ xảy ra với bữa trưa của bạn, đừng chỉ lau dọn cho xong."],
-      ["Maybe it is your turn to {discover} something.", "Biết đâu đến lượt bạn khám phá ra điều gì đó."]
+      ["A few years after the {discovery}, the company {realized=realize} that cooks could use the same material.", "Vài năm sau phát hiện đó, công ty nhận ra rằng người nấu ăn cũng có thể dùng vật liệu này."],
+      ["It began to {produce} white dishes with small blue flowers, and it called them CorningWare.", "Công ty bắt đầu sản xuất những chiếc đĩa trắng có hoa nhỏ màu xanh dương, và đặt tên là CorningWare."],
+      ["You could take a dish from the {fridge}, put it in the {oven} {immediately}, and then carry it to the table.", "Bạn có thể lấy đĩa từ tủ lạnh, cho vào lò ngay, rồi bưng ra bàn."],
+      ["It was an {enormous} success, and people bought millions of pieces.", "Đó là một thành công rất lớn, và người ta đã mua hàng triệu chiếc."],
+      ["The {invention} did not make Stookey rich, but he {invented=invent} many other things.", "Phát minh này không làm Stookey giàu, nhưng ông còn phát minh nhiều thứ khác."],
+      ["He had 60 patents, and he lived to the age of 99.", "Ông có 60 bằng sáng chế và sống đến 99 tuổi."]
+    ],
+    [
+      ["You may be {surprised}, but there may be a piece of this story in your {pocket} now.", "Có thể bạn sẽ ngạc nhiên, nhưng bây giờ trong túi bạn có thể đang có một mảnh của câu chuyện này."],
+      ["Some phones have a glass-ceramic screen from the same company, because phones fall out of a {pocket} every day.", "Một số điện thoại có màn hình gốm thủy tinh của chính công ty đó, vì điện thoại rơi khỏi túi mỗi ngày."],
+      ["You cannot plan to {invent} or {discover} something by {accident}.", "Bạn không thể lên kế hoạch phát minh hay khám phá thứ gì đó một cách tình cờ."],
+      ["But when an {experiment} goes wrong, you can look carefully and {notice} what is new before you throw it away.", "Nhưng khi một thí nghiệm hỏng, bạn có thể nhìn kỹ và nhận ra điều gì mới trước khi vứt nó đi."],
+      ["That small habit gave the world an {enormous} number of dishes, and one very good {invention}.", "Thói quen nhỏ đó đã cho thế giới một số lượng đĩa khổng lồ, và một phát minh rất hay."]
     ]
   ],
-  gloss: { navy: 'hải quân', radar: 'ra-đa', magnetron: 'magnetron: đèn điện tử tạo ra vi sóng', microwave: 'vi sóng; lò vi sóng', microwaves: 'vi sóng', melting: 'đang chảy ra (melt: tan chảy)', popcorn: 'bắp rang, hạt bắp để rang', pop: 'nổ lốp bốp', patent: 'bằng sáng chế', radarange: 'tên thương mại của lò vi sóng đầu tiên', raytheon: 'tên một công ty Mỹ', sources: 'nguồn tài liệu', model: 'mẫu (sản phẩm)', waves: 'sóng' },
-  grammar: [['past-continuous', 'was testing'], ['past-continuous', 'was standing'], ['past-continuous', 'was melting'], ['past-simple', 'did not plan'], ['past-simple', 'left school'], ['linking', 'because he needed to work'], ['comparatives', 'taller than'], ['comparatives', 'smaller and cheaper'], ['passive', 'was called'], ['passive', 'was sold']],
-  practiceNote: '11 câu. Từ mục tiêu phần lớn là từ cụ thể (oven, fridge, pocket) nên được gộp vào một câu nối; các cặp dễ nhầm discover/invent và notice/realize có câu riêng. Ngữ pháp: quá khứ tiếp diễn + when là cấu trúc mới nên có hai câu.',
+  gloss: { 'dish': 'cái đĩa, khay', 'dishes': 'đĩa, khay', 'degrees': 'độ', 'crystals': 'tinh thể', 'tiny': 'rất nhỏ', 'glass-ceramic': 'gốm thủy tinh', 'rocket': 'tên lửa', 'rockets': 'tên lửa', 'aluminum': 'nhôm', 'patents': 'bằng sáng chế', 'success': 'thành công', 'screen': 'màn hình', 'lucky': 'may mắn', 'millions': 'hàng triệu' },
+  grammar: [['past-continuous', 'was doing an experiment'], ['past-continuous', 'was taking the plate out'], ['past-simple', 'did not stop at 600 degrees'], ['past-simple', 'did not break'], ['linking', 'because a heavy rocket cannot'], ['linking', 'because phones fall out'], ['comparatives', 'hotter and hotter'], ['comparatives', 'lower than the weight of aluminum'], ['relative-clauses', 'Glass that falls from that height']],
+  practiceNote: '14 câu. Hai sự cố nối tiếp nhau (lò quá nóng, đánh rơi tấm kính), rồi hai cách dùng (mũi tên lửa, đồ bếp). Ngữ pháp: quá khứ đơn phủ định và quá khứ tiếp diễn làm nền.',
   practice: [
-    { t: 'mc', k: 'c:main', q: 'Why did Spencer do the popcorn experiment?', o: [['He wanted a snack while he was testing the radar.', 'Sai: bỏng ngô ở đây là vật để thử, không phải đồ ăn vặt. Bài nói bỏng ngô là phép thử tốt vì “there is a little water inside every piece” — ông muốn xem vi sóng có làm nóng nước trong thức ăn không.'], ['He wanted to find out why the chocolate in his pocket had melted.', 'Đúng: bài viết “Spencer also wanted to know why it happened”, rồi ngay sau đó “So he did an experiment” — chữ so nối lý do với thí nghiệm.'], ['His company had asked him to build a machine for cooking.', 'Sai: lúc đó chưa ai định làm máy nấu ăn — “Nobody was trying to invent a new way to cook that day”. Chiếc lò chỉ ra đời sau thí nghiệm.']], a: 1, why: 'Câu hỏi Why: tìm từ nối nguyên nhân – kết quả (so, because). Ở đây: ông muốn biết lý do sô-cô-la chảy → so he did an experiment.', ref: 'wanted to know why it happened' },
-    { t: 'mc', k: 'c:detail', q: 'Why did families not buy the first microwave oven?', o: [['It was made only for the army and the navy.', 'Sai: ra-đa được dùng trong chiến tranh, nhưng chiếc Radarange không bán cho quân đội — bài nói nó được bán cho nhà hàng và những bếp ăn lớn.'], ['It was too big, too heavy and too expensive.', 'Đúng: cao gần 2 m, nặng khoảng 340 kg, giá hàng nghìn đô-la — “so it was sold to restaurants and other big kitchens, not to families”.'], ['People thought that it was not safe in a home.', 'Sai: bài không nhắc đến chuyện an toàn. Lý do bài đưa ra chỉ là kích thước, cân nặng và giá tiền.']], a: 1, why: 'Các con số trong đoạn 5 (gần 2 m, 340 kg, hàng nghìn đô-la) là lý do; chữ so cho biết kết quả: chỉ nhà hàng và bếp lớn mua.', ref: 'It also cost thousands of dollars' },
-    { t: 'match', k: 'w:set1', q: 'Match each word with its meaning.', pairs: [['oven', 'a box that cooks food with heat'], ['fridge', 'a machine that keeps food cold'], ['pocket', 'a small bag in your clothes'], ['equipment', 'the machines and tools for a job']], why: 'Bốn danh từ chỉ đồ vật trong bài.' },
-    { t: 'mc', k: 'w:discover', q: 'Choose the correct sentence.', o: [['Spencer invented that microwaves can heat food.', 'Sai: invent đi với một vật được tạo ra (invent a machine), không đi với một sự thật kiểu “that…”. Việc vi sóng làm nóng thức ăn có sẵn trong tự nhiên; ông chỉ tìm ra nó.'], ['Spencer discovered that microwaves can heat food.', 'Đúng: discover (that…) = tìm ra một điều đã có sẵn. Bài viết: “He did not plan this discovery; he discovered it by accident.”'], ['Spencer produced that microwaves can heat food.', 'Sai: produce = làm ra, sản xuất (a magnetron produces microwaves; factories produce ovens). Không dùng produce + that để nói tìm ra một sự thật.']], a: 1, why: 'discover = tìm ra điều đã có; invent = tạo ra thứ chưa từng có. Vi sóng làm nóng thức ăn → discovery; cái lò → invention.', ref: 'he {discover}ed it by' },
-    { t: 'gap', k: 'w:invent', q: 'The company did not find the oven in nature. Its engineers ______ it. (past simple)', a: ['invented', 'invent'], why: 'invent: tạo ra một thứ mới chưa từng có.' },
-    { t: 'mc', k: 'w:realize', q: 'First he saw that the chocolate was soft. Then he understood the reason. Which pair is right?', o: [['He realized the chocolate, then noticed the reason.', 'Sai: realize là hiểu ra trong đầu (realize what/that…), không dùng với một vật nhìn thấy như the chocolate; còn notice là thấy bằng mắt, không dùng cho “lý do” — lý do thì phải hiểu ra.'], ['He noticed the chocolate, then realized the reason.', 'Đúng: trước tiên ông nhìn thấy (noticed) thanh sô-cô-la mềm ra; sau thí nghiệm ông mới hiểu ra (realized) chuyện gì đang xảy ra.']], a: 1, why: 'notice = nhận thấy bằng mắt/tai (thấy có gì đó); realize = hiểu ra, vỡ lẽ. Người Việt hay dịch cả hai là “nhận ra”.', ref: 'Spencer {realize}d what was happening' },
-    { t: 'gap', k: 'w:accident', q: 'He did not plan it. It happened by ______.', a: 'accident', why: 'by accident = tình cờ, không cố ý (trái nghĩa: on purpose).', ref: 'by {accident}' },
-    { t: 'gap', k: 'w:enormous', q: 'The first oven was almost two meters tall. It was not just big; it was ______.', a: 'enormous', why: 'enormous = cực kỳ lớn, mạnh hơn big/large.', ref: 'It was {enormous}' },
-    { t: 'mc', k: 'g:past-continuous', q: 'He ______ next to the equipment when he noticed something strange.', o: [['was standing', 'Đúng: việc đang diễn ra (was standing) thì một việc ngắn xen vào (noticed).'], ['stood', 'Sai: stood … when he noticed nghe như hai việc nối tiếp nhau (đứng dậy rồi mới nhận thấy), không phải “đang đứng thì nhận thấy”.'], ['is standing', 'Sai: is standing là hiện tại tiếp diễn, trong khi vế sau dùng noticed (quá khứ) và chuyện xảy ra năm 1945–1946; phải dùng was standing.']], a: 0, why: 'was/were + V-ing … when + quá khứ đơn.', ref: 'He was standing next to' },
-    { t: 'order', k: 'g:past-continuous', a: 'The chocolate bar in his pocket was melting.', why: 'Chủ ngữ dài (The chocolate bar in his pocket) + was + V-ing.', ref: 'was melting' },
-    { t: 'dict', k: 'c:listen', a: 'He put some popcorn near the magnetron, and it began to pop.', why: 'Chú ý: began /bɪˈɡæn/ là quá khứ của begin; “put” giữ nguyên dạng ở quá khứ.' }
+    { t: 'mc', k: 'c:main', q: 'What is this story mainly about?', o: [['A lab accident that gave the world a new material', 'Đúng: lò quá nóng tạo ra gốm thủy tinh, sau thành CorningWare.'], ['How to clean glass dishes', 'Sai: bài không nói về việc rửa đĩa.'], ['Why rockets are dangerous', 'Sai: tên lửa chỉ là một nơi dùng vật liệu mới.']], a: 0, why: 'Ý chính của cả bài.', ref: 'They came from an accident in a lab' },
+    { t: 'mc', k: 'c:detail', q: 'What went wrong with the oven?', o: [['It became much hotter than Stookey wanted.', 'Đúng: ông muốn 600 độ, lò lên 900.'], ['It stopped working and became cold.', 'Sai ngược: lò nóng quá mức.'], ['Stookey forgot to put the glass in.', 'Sai: tấm kính đã ở trong lò.']], a: 0, why: '600 → 900 độ.', ref: 'It became hotter and hotter, and it reached 900' },
+    { t: 'mc', k: 'c:infer', q: 'Why did the sound of the falling plate matter?', o: [['Glass normally breaks, but this plate sounded and acted like metal.', 'Đúng: nó cho thấy vật liệu đã thay đổi.'], ['It told other people to leave the lab.', 'Sai: bài không nói vậy.'], ['It showed that the floor was soft.', 'Sai: bài không nói sàn mềm.']], a: 0, why: 'Suy từ đoạn 4.', ref: 'made a sound like metal' },
+    { t: 'mc', k: 'c:order', q: 'Which happened first?', o: [['The oven became too hot.', 'Đúng: đây là sự cố đầu tiên.'], ['The plate fell to the floor.', 'Sai: đó là sự cố thứ hai.'], ['People bought the white dishes.', 'Sai: chuyện này vài năm sau.']], a: 0, why: 'Trình tự: quá nóng → rơi → sản xuất.', ref: 'The oven did not stop at 600 degrees' },
+    { t: 'mc', k: 'c:why', q: 'Why did rocket engineers like the new material?', o: [['It was hard, and it was lighter than aluminum.', 'Đúng: đoạn 6.'], ['It was white and pretty.', 'Sai: đó là lý do với đồ bếp hơn là tên lửa.'], ['It was very cheap.', 'Sai: bài không nói về giá.']], a: 0, why: 'Cứng và nhẹ.', ref: 'its weight was lower than the weight of aluminum' },
+    { t: 'mc', k: 'c:tf1', q: 'True or false? “Stookey was trying to make a better kitchen dish.”', o: [['True', 'Sai: “the man in the lab was not trying to make a dish at all”.'], ['False', 'Đúng: ông chỉ nghiên cứu thủy tinh.']], a: 1, why: 'Đoạn 1.' },
+    { t: 'mc', k: 'c:tf2', q: 'True or false? “The invention made Stookey very rich.”', o: [['True', 'Sai: bài nói phát minh này không làm ông giàu.'], ['False', 'Đúng: đoạn 7.']], a: 1, why: 'Đoạn 7.' },
+    { t: 'dict', k: 'c:listen', a: 'Stookey realized that this was not ordinary glass.', why: 'Chú ý đuôi -ed trong realized và cụm not ordinary.' },
+    { t: 'mc', k: 'w:notice', q: 'When Stookey ______ the number, he thought that his experiment was dead.', o: [['noticed', 'Đúng: notice = nhận thấy.'], ['invented', 'Sai nghĩa: phát minh.'], ['produced', 'Sai nghĩa: sản xuất.']], a: 0, why: 'notice + danh từ.', ref: 'noticed the number' },
+    { t: 'gap', k: 'w:height', q: 'Glass that falls from that ______ nearly always breaks. (= độ cao)', a: 'height', why: 'height (n) ← high (adj). Đọc là /haɪt/.', ref: 'Glass that falls from that height' },
+    { t: 'gap', k: 'w:weight', q: 'A heavy rocket has a lot of ______. (= trọng lượng)', a: 'weight', why: 'weight (n) ← weigh (v).', ref: 'The weight of the nose matters too' },
+    { t: 'match', k: 'w:set', q: 'Match the words with their meanings.', pairs: [['expert', 'a person who knows a lot about one thing'], ['fridge', 'a machine that keeps food cold'], ['equipment', 'the tools and machines for a job'], ['discovery', 'a new thing that someone finds']], why: 'expert = chuyên gia; fridge = tủ lạnh; equipment = thiết bị; discovery = phát hiện.' }
   ],
   extra: [
-    { t: 'mc', k: 'c:tf1', q: 'True or false? “Spencer finished university before he worked at Raytheon.”', o: [['True', 'Sai: Spencer nghỉ học năm mười hai tuổi để đi làm, rồi tự học khoa học từ sách khi ở hải quân; bài không nói ông học đại học.'], ['False', 'Đúng: “He left school when he was only twelve years old” và “he taught himself science from books”.']], a: 1, why: 'Đúng/sai: so từng phần của câu với bài. Ở đây “finished university” không khớp với “left school at twelve”.' },
-    { t: 'mc', k: 'c:tf2', q: 'True or false? “The company asked for a patent before the first oven went on sale.”', o: [['True', 'Đúng: công ty xin bằng sáng chế tháng 10 năm 1945; chiếc lò đầu tiên được bán năm 1947, tức hai năm sau.'], ['False', 'Sai: dễ nghĩ phải bán lò trước rồi mới xin bằng sáng chế, nhưng theo bài, bằng sáng chế (1945) có trước khi bán (1947).']], a: 0, why: 'Câu hỏi về thứ tự: đặt các mốc thời gian trong bài cạnh nhau (1945 xin bằng sáng chế → 1947 bán → 1967 mẫu cho gia đình).', ref: 'In October 1945, the company asked for a patent for this invention.' },
-    { t: 'mc', k: 'c:tf3', q: 'True or false? “Spencer invented microwaves.”', o: [['True', 'Sai: đây chính là nhầm lẫn mà bài nhắc tới — “People sometimes say that Spencer invented microwaves. That is not right”. Vi sóng đã có sẵn trong mọi máy ra-đa.'], ['False', 'Đúng: ông tìm ra (discovered) một công dụng mới của vi sóng, rồi phát minh (invented) ra cái lò.']], a: 1, why: 'Vi sóng đã có sẵn trong ra-đa; ông khám phá ra một công dụng mới và phát minh ra cái lò.', ref: 'People sometimes say that Spencer invented microwaves.' },
-    { t: 'mc', k: 'c:detail', q: 'When did a small, cheaper oven for the home arrive?', o: [['In 1947', 'Sai: năm 1947 là lúc chiếc Radarange đầu tiên được bán — chiếc lò khổng lồ cho nhà hàng, không phải lò nhỏ cho gia đình.'], ['In 1967', 'Đúng: “In 1967, a small model for the home finally arrived” — giá 495 đô-la, cao khoảng 40 cm.'], ['In 1945', 'Sai: tháng 10 năm 1945 là lúc công ty xin bằng sáng chế; khi đó chưa có chiếc lò nào được bán.']], a: 1, why: '1947 là chiếc Radarange khổng lồ cho nhà hàng; mẫu nhỏ cho gia đình đến năm 1967, giá 495 đô-la.', ref: 'In 1967, a small model for the home' },
-    { t: 'mc', k: 'g:past-continuous', q: 'Spencer ______ a magnetron when the chocolate melted.', o: [['was testing', 'Đúng: việc đang làm dở (was testing) thì việc khác xảy ra (the chocolate melted).'], ['tested', 'Sai: tested … when the chocolate melted không cho thấy việc thử đang diễn ra đúng lúc sô-cô-la chảy; nghe như thử xong rồi mới chảy.'], ['has tested', 'Sai: hiện tại hoàn thành không dùng cho một việc ở một lúc cụ thể trong quá khứ (khi sô-cô-la chảy).']], a: 0, why: 'Việc đang diễn ra trong quá khứ: was/were + V-ing.', ref: 'Spencer was testing a magnetron' },
-    { t: 'mc', k: 'w:discover', q: 'Which one is an invention, not a discovery?', o: [['the microwave oven', 'Đúng: cái lò là máy do Spencer và công ty tạo ra, trước đó chưa có — bài gọi nó là “this invention”.'], ['the fact that microwaves heat food', 'Sai: đây là một điều có sẵn trong tự nhiên mà Spencer tìm ra — một discovery, không phải invention.'], ['the energy that microwaves carry', 'Sai: năng lượng của vi sóng có sẵn từ trước; con người tìm ra và dùng nó chứ không tạo ra nó.']], a: 0, why: 'Cái lò là thứ con người tạo ra (invention). Việc vi sóng làm nóng thức ăn là điều được tìm ra (discovery).' },
-    { t: 'mc', k: 'c:main', q: 'What is the main idea of the story?', o: [['Radar was the most important machine of the Second World War.', 'Sai: bài có nói ra-đa rất quan trọng trong chiến tranh, nhưng đó chỉ là bối cảnh; cả bài xoay quanh việc chiếc lò vi sóng ra đời thế nào.'], ['A useful invention began when someone asked why a small strange thing happened.', 'Đúng: đoạn cuối nói đúng ý này — phát minh bắt đầu từ một kỹ sư “who noticed something strange and asked a question”.'], ['Spencer was the first person who made microwaves.', 'Sai: bài nói rõ vi sóng đã có sẵn bên trong ra-đa; Spencer tìm ra công dụng mới của chúng, không tạo ra chúng.']], a: 1, why: 'Ý chính thường được nói ở đoạn đầu và nhắc lại ở đoạn cuối; các chi tiết về ra-đa chỉ là bối cảnh.' }
+    { t: 'mc', k: 'g:past-simple', q: 'The plate ______ when it hit the floor.', o: [['did not break', 'Đúng: did not + động từ nguyên mẫu.'], ['did not broke', 'Sai: sau did not không dùng broke.'], ['not broke', 'Sai: thiếu did.']], a: 0, why: 'Phủ định quá khứ đơn.', ref: 'It did not break' },
+    { t: 'order', k: 'g:past-simple', a: 'The oven did not stop at 600 degrees.', why: 'did not + V nguyên mẫu.', ref: 'The oven did not stop at 600 degrees' },
+    { t: 'mc', k: 'g:past-continuous', q: 'He ______ the plate out of the oven when it fell.', o: [['was taking', 'Đúng: việc đang diễn ra khi việc khác xảy ra.'], ['took', 'Chưa đúng ở đây: cần hành động nền đang diễn ra.'], ['is taking', 'Sai thì: chuyện quá khứ.']], a: 0, why: 'was/were + V-ing … when + quá khứ đơn.', ref: 'was taking the plate out' }
   ],
-  write: { vi: 'Kể lại bằng 2–4 câu tiếng Anh: chuyện gì xảy ra với thanh sô-cô-la, và Spencer đã làm gì sau đó? Cố dùng các từ dưới đây.', use: ['notice', 'strange', 'experiment', 'discover', 'by accident'], model: 'Spencer noticed something strange: the chocolate in his pocket was melting. He did an experiment with popcorn. He discovered by accident that microwaves can heat food.' },
-  fact: { card: 'Lò vi sóng ra đời từ một sự tình cờ: kỹ sư Percy Spencer thấy thanh sô-cô-la trong túi chảy ra khi ông đứng cạnh thiết bị ra-đa. Chiếc lò đầu tiên (1947) cao gần 2 m và nặng khoảng 340 kg.',
-    bonus: 'Spencer left school at twelve to work in a factory. The Lemelson-MIT program writes that later, in the navy, he taught himself calculus and physics from textbooks.', bonusSrc: 'Lemelson-MIT, “Percy Spencer” (một nguồn).' },
+  write: { vi: 'Kể lại sự cố của Stookey bằng 2–4 câu tiếng Anh. Cố dùng các từ dưới đây.', use: ['experiment', 'oven', 'surprised', 'accident'], model: 'Stookey was doing an experiment with glass. The oven became too hot, and he was surprised to see a white plate. By accident, it fell to the floor, but it did not break.' },
+  fact: { card: 'Năm 1952, Donald Stookey ở Corning nung một tấm thủy tinh ở 600 °C nhưng lò hỏng và lên 900 °C. Tấm kính không chảy mà thành màu trắng sữa, rơi xuống sàn thì nảy lên chứ không vỡ. Đó là gốm thủy tinh đầu tiên, được dùng làm mũi tên lửa rồi thành đồ bếp CorningWare.',
+    bonus: 'Stookey’s first job at Corning, in 1940, paid 2,500 dollars a year.', bonusSrc: 'National Academy of Engineering — Memorial Tributes, S. Donald Stookey' },
   sources: [
-    { t: 'Lemelson-MIT Program — Percy Spencer', u: 'https://lemelson.mit.edu/resources/percy-spencer' },
-    { t: 'IEEE Spectrum — A History of the Microwave Oven', u: 'https://spectrum.ieee.org/the-institute/ieee-history/a-history-of-the-microwave-oven' }
+    { t: 'National Academy of Engineering — Memorial Tributes, Volume 20: S. Donald Stookey', u: 'https://www.nationalacademies.org/read/23394/chapter/52' },
+    { t: 'AZoM — Pyroceram: The Innovative Glass-Ceramic Material', u: 'https://www.azom.com/article.aspx?ArticleID=7891' },
+    { t: 'The Week — Glass ceramics pioneer behind CorningWare dies at 99', u: 'https://theweek.com/speedreads/442383/glass-ceramics-pioneer-behind-corningware-dies-99' },
+    { t: 'NPR — Scientist Who Invented CorningWare Glass Dies At 99', u: 'https://www.npr.org/sections/thetwo-way/2014/11/07/362226389/scientist-who-invented-corningware-glass-dies-at-99' }
   ],
-  note: 'Câu giải thích “vi sóng làm nước trong thức ăn chuyển động nhanh” và “trong hạt bắp có nước” là kiến thức vật lý phổ thông, không lấy từ hai nguồn dưới đây. Các nguồn không thống nhất ở ba điểm, và bài đã nói rõ hoặc tránh con số: (1) năm xảy ra chuyện và năm nộp đơn sáng chế — IEEE ghi cả hai là 1946, còn Lemelson-MIT ghi đơn nộp ngày 8/10/1945 (bài theo Lemelson-MIT và nói rõ năm xảy ra chuyện không thống nhất); IEEE mô tả kích thước 2 m / 340 kg là của bản mẫu thử, Lemelson-MIT ghi cho chiếc bán ra đầu tiên; (2) thứ bị chảy — “chocolate bar” hay “candy bar”, một số bài khác nói là kẹo đậu phộng; (3) giá chiếc Radarange đầu tiên — 3.000 hay 5.000 đô-la, nên bài chỉ viết “thousands of dollars”. Chi tiết quả trứng nổ hay được kể kèm không có trong hai nguồn này nên không đưa vào bài.',
-  verified: '2026-11-12'
+  note: 'Bài thay thế (2026-12-24): chủ dự án đã đọc bài lò vi sóng. NAE: lò đặt 600 °C, hỏng, lên 900 °C; ông chờ thấy một mớ thủy tinh chảy nhưng thấy đĩa trắng sữa; kẹp trượt, đĩa nảy lên, kêu “clanging like a piece of steel”; ông gọi là “a lucky accident” rồi mất nhiều năm nghiên cứu; 60 bằng sáng chế; mất năm 2014, 99 tuổi. AZoM: dùng làm mũi tên lửa phòng không, nhẹ hơn nhôm; đồ bếp ra mắt năm 1959 (Wikipedia: bán thử 1958) nên bài viết “vài năm sau”. The Week, NPR: bán hàng triệu chiếc, ông không giàu. Kiến thức phổ thông: tinh thể làm vật liệu trắng và bền; ma sát, nén không khí làm nóng mũi tên lửa; hoa văn Blue Cornflower; màn hình gốm thủy tinh của Corning trên một số điện thoại. Câu “nhìn kỹ trước khi vứt đi” là nhận xét của bài viết.',
+  verified: '2026-12-24'
 });

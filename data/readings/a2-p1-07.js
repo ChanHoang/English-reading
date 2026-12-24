@@ -1,108 +1,111 @@
 EI.reading({
-  id: 'a2-p1-07', level: 'A2', pass: 1, n: 7,
-  title: 'The Pen That Left the Moon',
-  image: { q: 'Apollo 11 lunar module Eagle', auto: true },
-  topic: 'space', era: '1969', year: 1969, region: 'Moon',
-  predict: { q: 'Năm 1969, một công tắc nhỏ trong tàu đổ bộ Mặt Trăng bị gãy. Theo bạn, phi hành gia đã dùng gì để xử lý?', o: ['Một dụng cụ sửa chữa đặc biệt', 'Một cây bút', 'Ngón tay'] },
+  id: 'a2-p1-07', level: 'A2', pass: 1, n: 7, rev: 2,
+  title: 'The Button That Nobody Pressed',
+  image: { q: 'Apollo 14 lunar module Antares', auto: true },
+  topic: 'space', era: '1971', year: 1971, region: 'the Moon',
+  predict: { q: 'Tháng 2/1971, máy tính trên tàu Apollo 14 báo rằng có người đã bấm nút hủy hạ cánh, nhưng không ai bấm. Họ xử lý thế nào?', o: ['Dạy máy tính bỏ qua cái nút đó', 'Thay cái nút mới', 'Bay về Trái Đất ngay'] },
   targets: ['moon', 'engine', 'broken', 'fix', 'finger', 'tool', 'sky', 'electrical', 'solution', 'pilot', 'land', 'ground', 'earth', 'step', 'lift', 'trouble', 'nervous', 'sleep', 'position', 'safe', 'repair', 'knock', 'thought'],
   text: [
     [
-      ["On July 20, 1969, two men {landed} on the {Moon} for the first time.", "Ngày 20 tháng 7 năm 1969, lần đầu tiên có hai người đáp xuống Mặt Trăng."],
-      ["Hundreds of millions of people on {Earth} watched Neil Armstrong take the first {step} on the gray {ground}.", "Hàng trăm triệu người trên Trái Đất đã xem Neil Armstrong đặt bước chân đầu tiên lên nền đất xám."],
-      ["Buzz Aldrin, the {pilot} of the small spacecraft, followed him a few minutes later.", "Buzz Aldrin, phi công của con tàu nhỏ, bước theo ông vài phút sau."],
-      ["Everybody knows this part of the story.", "Ai cũng biết phần này của câu chuyện."],
-      ["Not many people know that, a few hours later, the two men were in {trouble}.", "Không nhiều người biết rằng vài giờ sau đó, hai ông gặp rắc rối."],
-      ["The {solution} came from a pen.", "Giải pháp đến từ một cây bút."]
+      ["On February 5, 1971, two men were flying around the {Moon=moon} in a small spaceship called Antares.", "Ngày 5 tháng 2 năm 1971, hai người đang bay quanh Mặt Trăng trong một con tàu nhỏ tên là Antares."],
+      ["Alan Shepard and Edgar Mitchell wanted to {land} in about three hours.", "Alan Shepard và Edgar Mitchell muốn hạ cánh trong khoảng ba giờ nữa."],
+      ["They were about 380,000 kilometers from home, and in that black {sky} nobody could come to help them.", "Họ ở cách nhà khoảng 380.000 ki-lô-mét, và trong bầu trời đen đó không ai có thể đến giúp họ."],
+      ["In front of them was a big button with the word ABORT.", "Trước mặt họ là một cái nút to có chữ ABORT (HỦY)."],
+      ["It was there for a day when everything goes wrong.", "Nó ở đó cho ngày mọi thứ trục trặc."],
+      ["If a {pilot} presses it while the ship is going down, the {engine} {lifts=lift} the ship back into the {sky}.", "Nếu phi công bấm nó khi tàu đang đi xuống, động cơ sẽ nâng tàu trở lại bầu trời."],
+      ["A small {engine} can {lift} it, because everything weighs less there than on {Earth=earth}.", "Một động cơ nhỏ có thể nâng nó lên, vì ở đó mọi thứ nhẹ hơn trên Trái Đất."],
+      ["Then nobody walks on the {Moon=moon}.", "Khi đó không ai được đi trên Mặt Trăng."],
+      ["After that, there is no second try.", "Sau đó thì không có lần thử thứ hai."]
     ],
     [
-      ["The men walked on the {Moon} for about two and a half hours.", "Hai ông đi bộ trên Mặt Trăng khoảng hai tiếng rưỡi."],
-      ["Above them, the {sky} was black, and {Earth} was a small blue ball in it.", "Phía trên họ, bầu trời đen kịt, và Trái Đất là một quả cầu xanh nhỏ trong đó."],
-      ["Then they climbed back into their small spacecraft and closed the door.", "Rồi họ leo trở vào con tàu nhỏ và đóng cửa lại."],
-      ["It was a very small room, and the men were wearing big suits with large packs on their backs.", "Đó là một căn buồng rất chật, còn hai ông thì mặc bộ đồ to với ba lô lớn sau lưng."],
-      ["It was easy to {knock} something by {accident}.", "Rất dễ vô tình va vào thứ gì đó."]
+      ["Suddenly, people on {Earth=earth} saw something strange on their screens.", "Đột nhiên, những người ở Trái Đất thấy điều lạ trên màn hình."],
+      ["The computer said that somebody had pressed the button.", "Máy tính nói rằng có người đã bấm nút."],
+      ["But no {finger} had touched it.", "Nhưng không ngón tay nào chạm vào nó."],
+      ["“Is something {broken}?” was the first {thought} on the {ground}.", "“Có gì hỏng à?” là ý nghĩ đầu tiên ở dưới mặt đất."],
+      ["They asked Mitchell to {knock} on the wall next to the button.", "Họ bảo Mitchell gõ vào bảng bên cạnh cái nút."],
+      ["He {knocked=knock}, and the message went away.", "Anh gõ, và thông báo biến mất."],
+      ["Everyone was happy for a short time.", "Mọi người vui được một lúc ngắn."],
+      ["Then the message came back.", "Rồi thông báo quay lại."],
+      ["The two {pilots=pilot} could only fly around and wait.", "Hai phi công chỉ có thể bay vòng quanh và chờ."]
     ],
     [
-      ["Aldrin looked down and saw a small {broken} thing on the floor.", "Aldrin nhìn xuống và thấy một vật nhỏ bị gãy trên sàn."],
-      ["It was the end of a switch, about two and a half centimeters long.", "Đó là đầu của một chiếc công tắc, dài khoảng hai xăng-ti-mét rưỡi."],
-      ["One of the men had probably {knocked} it in the small room.", "Có lẽ một trong hai người đã va phải nó trong căn buồng chật."],
-      ["Aldrin looked at the wall of switches to find the empty place.", "Aldrin nhìn lên bảng công tắc để tìm chỗ bị trống."],
-      ["Then he understood, and it was a terrible {thought}.", "Rồi ông hiểu ra, và đó là một ý nghĩ khủng khiếp."],
-      ["This switch sent {electrical} {power} to the {engine}.", "Chiếc công tắc này cấp điện cho động cơ."],
-      ["It was the only {engine} that could {lift} them off the {Moon}.", "Đó là động cơ duy nhất có thể nâng họ rời khỏi Mặt Trăng."]
+      ["Now the engineers had a new {thought}.", "Lúc này các kỹ sư có một ý nghĩ mới."],
+      ["Maybe there was a tiny ball of metal inside the button.", "Có thể có một viên kim loại tí hon bên trong cái nút."],
+      ["In space, a loose thing does not fall to the {ground}; it moves around.", "Trong không gian, một vật rời không rơi xuống đất mà trôi lung tung."],
+      ["In one {position}, the ball did nothing.", "Ở vị trí này, viên bi không gây ra gì."],
+      ["In another {position}, it closed an {electrical} circuit, and the computer believed that a person was pressing the button.", "Ở vị trí khác, nó đóng một mạch điện, và máy tính tin rằng có người đang bấm nút."],
+      ["It was very small {trouble}, but it was in the worst place.", "Đó là một rắc rối rất nhỏ, nhưng ở đúng chỗ tệ nhất."],
+      ["If the ball moves while the ship is going down, the {engine} will carry the men away.", "Nếu viên bi di chuyển khi tàu đang đi xuống, động cơ sẽ đưa hai người đi mất."],
+      ["The engineers had good reasons to be {nervous}.", "Các kỹ sư có lý do chính đáng để lo lắng."]
     ],
     [
-      ["The switch had to be {pushed} in before the {engine} could start.", "Công tắc phải được ấn vào thì động cơ mới khởi động được."],
-      ["Now it was {broken}, and it was not in the right {position}.", "Giờ nó đã gãy, và không nằm ở đúng vị trí."],
-      ["With no {power}, the two men could not leave.", "Không có điện, hai ông không thể rời đi."],
-      ["A third man, Michael Collins, was waiting for them in another spacecraft high above the {Moon}.", "Người thứ ba, Michael Collins, đang chờ họ trong một con tàu khác ở tít trên cao phía trên Mặt Trăng."],
-      ["He was the {pilot} of that spacecraft, and he could not come down to help them.", "Ông là phi công của con tàu đó, và ông không thể xuống giúp họ."],
-      ["If the {engine} did not start, he had to fly back to {Earth} {alone}.", "Nếu động cơ không khởi động, ông sẽ phải bay về Trái Đất một mình."]
+      ["Could they {repair} the button?", "Họ có thể sửa cái nút không?"],
+      ["No, because it was deep inside the wall, and they had no {tool} for the job.", "Không, vì nó nằm sâu trong bảng điều khiển, và họ không có dụng cụ cho việc này."],
+      ["On {Earth=earth}, you can always get another {tool} from a shop.", "Ở Trái Đất, bạn luôn có thể mua thêm dụng cụ ở cửa hàng."],
+      ["They could not {fix} the {electrical} part, so they had to change the computer’s mind.", "Họ không thể sửa phần điện, nên phải làm máy tính đổi ý."],
+      ["That was the job of Don Eyles, a 27-year-old programmer near Boston.", "Đó là việc của Don Eyles, một lập trình viên 27 tuổi ở gần Boston."],
+      ["It was after one in the morning there, and most people were in a deep {sleep}.", "Ở đó đã quá một giờ sáng, và hầu hết mọi người đang ngủ say."],
+      ["Some people say that he was pulled from his {sleep} too, but that is probably only a story.", "Có người kể rằng anh cũng bị lôi dậy khỏi giấc ngủ, nhưng có lẽ đó chỉ là chuyện kể."],
+      ["Eyles had written the part of the program that watched the button.", "Chính Eyles đã viết phần chương trình theo dõi cái nút."],
+      ["Now he had to teach the same program not to look at it.", "Giờ anh phải dạy chính chương trình đó đừng nhìn vào nó nữa."]
     ],
     [
-      ["The men told the {engineers} on {Earth} about the problem.", "Hai ông báo cho các kỹ sư trên Trái Đất về sự cố."],
-      ["The {engineers} looked for a way to {repair} it.", "Các kỹ sư tìm cách sửa nó."],
-      ["The men tried to get some {sleep} in the spacecraft.", "Hai ông cố chợp mắt trong con tàu."],
-      ["Anyone would be {nervous} in that position, and it was not a good night's {sleep}.", "Ở vào hoàn cảnh ấy thì ai cũng lo, và đó không phải là một giấc ngủ ngon."],
-      ["In the morning, the {engineers} still had no {solution}.", "Đến sáng, các kỹ sư vẫn chưa có giải pháp."],
-      ["Nobody could come to {repair} anything, and there was no {tool} for this job.", "Không ai có thể đến sửa bất cứ thứ gì, và không có dụng cụ nào dành cho việc này."]
+      ["He found a {solution} that was almost funny.", "Anh tìm ra một giải pháp gần như buồn cười."],
+      ["The program had to believe that it was already going home.", "Chương trình phải tin rằng nó đã đang trên đường về."],
+      ["Then it would not care about the button any more.", "Khi đó nó sẽ không quan tâm đến cái nút nữa."],
+      ["But was the {solution} {safe}?", "Nhưng giải pháp đó có an toàn không?"],
+      ["Eyles and his team tested every {step} on a machine that worked like the real ship.", "Eyles và nhóm thử từng bước trên một cỗ máy hoạt động như con tàu thật."],
+      ["It worked, and there was very little time left.", "Nó chạy được, và thời gian còn lại rất ít."],
+      ["There was no time for a third or a fourth idea.", "Không có thời gian cho ý tưởng thứ ba hay thứ tư."]
     ],
     [
-      ["Aldrin had to {fix} it himself.", "Aldrin phải tự mình xử lý."],
-      ["The {hole} where the switch was before was very small.", "Cái lỗ ở chỗ chiếc công tắc trước đây rất nhỏ."],
-      ["He did not want to use his {finger}, and he did not want to use anything made of {metal}.", "Ông không muốn dùng ngón tay, và cũng không muốn dùng bất cứ thứ gì bằng kim loại."],
-      ["The switch was part of an {electrical} system, so {metal} or a {finger} was not {safe}.", "Công tắc là một phần của hệ thống điện, nên kim loại hay ngón tay đều không an toàn."],
-      ["Then he remembered the pen in the {pocket} on his shoulder.", "Rồi ông nhớ ra cây bút trong chiếc túi trên vai áo."],
-      ["It was an {ordinary} pen with a {soft} point, and the end was not {metal}.", "Đó là một cây bút bình thường có ngòi mềm, và phần đầu không phải kim loại."],
-      ["A pen is not a {tool} for a spacecraft, but it was the right {size}.", "Bút không phải là dụng cụ dành cho tàu vũ trụ, nhưng nó có kích cỡ vừa khít."]
+      ["People on the {ground} read the numbers to the ship, one {step} at a time.", "Người ở mặt đất đọc các con số cho con tàu, từng bước một."],
+      ["With one {finger}, Mitchell had to press 61 keys in the right order.", "Bằng một ngón tay, Mitchell phải bấm 61 phím theo đúng thứ tự."],
+      ["Most of us are {nervous} when we type a password.", "Đa số chúng ta hồi hộp khi gõ mật khẩu."],
+      ["He was doing it above the {Moon=moon}, and one mistake could mean new {trouble}.", "Anh làm việc đó phía trên Mặt Trăng, và một lỗi có thể mang đến rắc rối mới."],
+      ["But he made no mistake.", "Nhưng anh không mắc lỗi nào."],
+      ["The {engine} started, and the ship went down.", "Động cơ khởi động, và con tàu đi xuống."],
+      ["Antares {landed=land} softly, and the two men were {safe}.", "Antares hạ cánh nhẹ nhàng, và hai người an toàn."]
     ],
     [
-      ["Aldrin {pushed} the pen into the small {hole}.", "Aldrin ấn cây bút vào cái lỗ nhỏ."],
-      ["The switch moved into the right {position} and stayed there.", "Công tắc dịch vào đúng vị trí và nằm yên ở đó."],
-      ["The {power} was on.", "Điện đã có."],
-      ["Aldrin did this a little early, because he wanted more time if it did not work.", "Aldrin làm việc này sớm hơn một chút, vì ông muốn có thêm thời gian nếu nó không hiệu quả."],
-      ["It worked.", "Nó hiệu quả."],
-      ["A few hours later, the {engine} started, and it {lifted} the two men off the {ground} and into the black {sky}.", "Vài giờ sau, động cơ khởi động, và nó nâng hai ông rời khỏi mặt đất, bay vào bầu trời đen."],
-      ["They met Collins, and three days later all three men were {safe} on {Earth}.", "Họ gặp lại Collins, và ba ngày sau cả ba ông đã an toàn trên Trái Đất."]
-    ],
-    [
-      ["Aldrin kept the pen and the {broken} switch.", "Aldrin giữ lại cây bút và chiếc công tắc gãy."],
-      ["Thousands of people worked for years to make that journey {safe}, and they planned for almost every kind of {trouble}.", "Hàng nghìn người đã làm việc nhiều năm để chuyến đi ấy được an toàn, và họ đã lên kế hoạch cho gần như mọi loại sự cố."],
-      ["But nobody planned for this one.", "Nhưng không ai lường trước sự cố này."],
-      ["Most of us get {nervous} when one small thing breaks at work.", "Hầu hết chúng ta đều lo lắng khi một thứ nhỏ bị hỏng ở chỗ làm."],
-      ["On the {Moon}, one small {broken} thing could mean no way home.", "Trên Mặt Trăng, một thứ nhỏ bị hỏng có thể đồng nghĩa với việc không còn đường về."],
-      ["On the first day that people {landed} on another world, the last {step} of the plan was a pen.", "Trong ngày đầu tiên con người đáp xuống một thế giới khác, bước cuối cùng của kế hoạch lại là một cây bút."],
-      ["Aldrin did not {fix} the switch with a special machine; he used a {simple} {thought} and the thing in his {pocket}.", "Aldrin không sửa công tắc bằng một cỗ máy đặc biệt; ông dùng một ý nghĩ đơn giản và thứ có sẵn trong túi."]
+      ["Later, Shepard became the first person to play golf on the {Moon=moon}.", "Sau này, Shepard trở thành người đầu tiên chơi golf trên Mặt Trăng."],
+      ["Most people on {Earth=earth} remember that, and very few know about the button.", "Hầu hết mọi người trên Trái Đất nhớ chuyện đó, và rất ít người biết về cái nút."],
+      ["Nobody ever {repaired=repair} it.", "Không ai từng sửa nó."],
+      ["Sometimes you cannot {fix} the {broken} part.", "Đôi khi bạn không thể sửa phần bị hỏng."],
+      ["But you can find a way to work without it, and that is a {solution} too.", "Nhưng bạn có thể tìm cách làm việc mà không cần nó, và đó cũng là một giải pháp."]
     ]
   ],
-  gloss: { spacecraft: 'tàu vũ trụ', suits: 'bộ đồ (phi hành gia)', packs: 'ba lô', pack: 'ba lô', switch: 'công tắc', switches: 'các công tắc', terrible: 'khủng khiếp', probably: 'có lẽ', system: 'hệ thống', gray: 'màu xám', climbed: 'leo, trèo', pen: 'cây bút', july: 'tháng Bảy', point: 'đầu ngòi', journey: 'chuyến đi', world: 'thế giới' },
-  grammar: [['past-continuous', 'were wearing'], ['past-continuous', 'was waiting'], ['modals-obligation', 'had to be pushed'], ['modals-obligation', 'had to fly'], ['modals-obligation', 'had to fix'], ['past-simple', 'did not want'], ['past-simple', 'did not start'], ['past-simple', 'did not work'], ['passive', 'be pushed'], ['relative-clauses', 'that could lift'], ['relative-clauses', 'that people landed'], ['purpose-and-patterns', 'to find the empty place'], ['purpose-and-patterns', 'to repair it'], ['purpose-and-patterns', 'to make that journey safe']],
-  practiceNote: '9 câu — ít nhất trong lô này. Từ mục tiêu phần lớn cụ thể và dễ đoán từ ngữ cảnh (moon, finger, pilot, sky, ground), được gộp vào hai câu nối. Chỉ luyện riêng fix/repair, solution, trouble (không đếm được), position. Các cấu trúc ngữ pháp trong bài đều đã luyện ở những bài trước, chỉ thêm một câu về could/couldn’t và một câu về “had to”.',
+  gloss: { 'spaceship': 'tàu vũ trụ', 'abort': 'hủy (chuyến hạ cánh)', 'button': 'cái nút', 'circuit': 'mạch điện', 'programmer': 'lập trình viên', 'tiny': 'rất nhỏ', 'loose': 'lỏng, rời', 'password': 'mật khẩu', 'keys': 'phím', 'softly': 'nhẹ nhàng', 'type': 'gõ', 'screens': 'màn hình', 'weighs': 'nặng' },
+  grammar: [['past-continuous', 'were flying around the Moon'], ['past-continuous', 'He was doing it above the Moon'], ['purpose-and-patterns', 'asked Mitchell to knock'], ['purpose-and-patterns', 'had to teach the same program not to look'], ['purpose-and-patterns', 'the first person to play golf'], ['relative-clauses', 'a machine that worked like the real ship'], ['relative-clauses', 'a solution that was almost funny'], ['modals-obligation', 'he had to teach'], ['modals-obligation', 'They could not fix the electrical part'], ['first-conditional', 'If a pilot presses it'], ['past-simple', 'did nothing']],
+  practiceNote: '15 câu. Chuỗi xử lý sự cố: triệu chứng → gõ thử → giả thuyết viên kim loại → không sửa được phần cứng → đổi phần mềm. Ngữ pháp: động từ + (tân ngữ) + to + V.',
   practice: [
-    { t: 'mc', k: 'c:why', q: 'Why was the broken switch a serious problem?', o: [['It turned off the lights in the spacecraft.', 'Sai: bài không nói gì về đèn; công tắc này “sent electrical power to the engine”.'], ['It sent power to the only engine that could lift them off the Moon.', 'Đúng: “This switch sent electrical power to the engine. It was the only engine that could lift them off the Moon.”'], ['It opened the door of the spacecraft.', 'Sai: cửa đã đóng từ trước và không có vấn đề gì; công tắc hỏng là của động cơ cất cánh.']], a: 1, why: 'Công tắc cấp điện cho động cơ duy nhất có thể đưa họ rời Mặt Trăng.', ref: 'It was the only engine that could lift' },
-    { t: 'mc', k: 'c:why', q: 'Why did Aldrin use a pen and not his finger?', o: [['His finger was too big for the hole.', 'Sai: lỗ rất nhỏ, nhưng bài không nói ông không với tới; lý do bài đưa ra là an toàn điện.'], ['The switch was part of an electrical system, so a finger or metal was not safe.', 'Đúng: “The switch was part of an electrical system, so metal or a finger was not safe.” Đầu bút không bằng kim loại.'], ['The engineers on Earth told him to use a pen.', 'Sai: đến sáng các kỹ sư “still had no solution”; ý dùng bút là của chính Aldrin.']], a: 1, why: 'Vì là mạch điện: ngón tay hay vật kim loại đều không an toàn. Đầu bút không phải kim loại.', ref: 'so metal or a finger was not safe' },
-    { t: 'match', k: 'w:set1', q: 'Match each word with its meaning.', pairs: [['pilot', 'a person who flies a plane or spacecraft'], ['engine', 'the part of a machine that makes it move'], ['tool', 'a thing that you hold and use to do a job'], ['ground', 'the surface under your feet outside'], ['sky', 'the space above you when you look up outside']], why: 'Năm danh từ cụ thể của bài.' },
-    { t: 'mc', k: 'w:fix', q: 'Which sentence means the same as “Aldrin had to fix it himself”?', o: [['Aldrin had to repair it himself.', 'Đúng: fix = repair = sửa cho hoạt động lại; ở đây là đưa công tắc về đúng vị trí.'], ['Aldrin had to replace it himself.', 'Sai: replace = thay bằng cái mới; Aldrin không có công tắc mới, ông giữ nguyên công tắc và đẩy nó về đúng vị trí bằng cây bút.'], ['Aldrin had to find it himself.', 'Sai: ông đã thấy mảnh vỡ trên sàn ngay từ đầu; việc phải làm là sửa (fix), không phải tìm.']], a: 0, why: 'fix và repair đều là “sửa”. fix thông dụng, thân mật hơn; repair trang trọng hơn và hay dùng cho máy móc, công trình.', ref: 'Aldrin had to fix it himself' },
-    { t: 'gap', k: 'w:solution', q: 'In the morning, the engineers still had no ______ to the problem.', a: 'solution', why: 'a solution TO a problem (không dùng “of” hay “for” trong cách nói chuẩn). Động từ: solve — bạn đã gặp trong bài về Inky.', ref: 'the engineers still had no solution' },
-    { t: 'mc', k: 'w:trouble', q: 'Choose the correct sentence.', o: [['The two men were in trouble.', 'Đúng: be in trouble = gặp rắc rối; trong cụm này trouble không đếm được, không cần a.'], ['The two men were in a trouble.', 'Sai: trong cụm be in trouble, trouble không đếm được nên không dùng a.'], ['The two men had many troubles with the switch.', 'Sai: với nghĩa “gặp khó khăn với một thứ”, nói have trouble with something (không thêm -s); many troubles nghe như nhiều nỗi khổ khác nhau.']], a: 0, why: 'trouble thường không đếm được: be in trouble, have trouble with something. Không nói “a trouble”.', ref: 'the two men were in trouble' },
-    { t: 'gap', k: 'w:position', q: 'The switch moved into the right ______ and stayed there.', a: 'position', why: 'position = vị trí, tư thế; cũng có nghĩa “hoàn cảnh” như trong câu “Anyone would be nervous in that position”.', ref: 'moved into the right position' },
-    { t: 'mc', k: 'g:modals-obligation', q: 'Collins ______ come down to help them.', o: [['could not', 'Đúng: could not + V = đã không thể (quá khứ của cannot).'], ['cannot', 'Sai: cannot là hiện tại; vế trước dùng was (He was the pilot), nên câu kể quá khứ: could not.'], ['could not to', 'Sai: sau could (và các động từ khuyết thiếu như can, must, should) không có to.']], a: 0, why: 'Khả năng trong quá khứ: could / could not + động từ nguyên mẫu.', ref: 'he could not come down to help them' },
-    { t: 'order', k: 'g:modals-obligation', a: 'The switch had to be in the right position.', why: 'had to + V: đã phải. Ở đây V là be.', ref: 'not in the right position' }
+    { t: 'mc', k: 'c:main', q: 'How did they solve the problem?', o: [['They changed the program so that it did not look at the button.', 'Đúng: đoạn 5.'], ['They put in a new button.', 'Sai: không có dụng cụ để sửa nút.'], ['They went home without landing.', 'Sai: Antares đã hạ cánh.']], a: 0, why: 'Ý chính.', ref: 'teach the same program not to look at it' },
+    { t: 'mc', k: 'c:detail', q: 'What was probably inside the button?', o: [['A very small ball of metal', 'Đúng: đoạn 3.'], ['Water', 'Sai: bài không nói vậy.'], ['A piece of paper', 'Sai: bài không nói vậy.']], a: 0, why: 'Nguyên nhân nhiều khả năng nhất.', ref: 'a tiny ball of metal inside the button' },
+    { t: 'mc', k: 'c:infer', q: 'Why did the message go away when Mitchell knocked?', o: [['The loose ball moved to another place.', 'Đúng: suy từ đoạn 2 và 3.'], ['The computer was afraid of the noise.', 'Sai: máy tính không biết sợ.'], ['He pressed the button again.', 'Sai: anh chỉ gõ bên cạnh nút.']], a: 0, why: 'Nối hai đoạn lại.', ref: 'In one position, the ball did nothing' },
+    { t: 'mc', k: 'c:why', q: 'Why was the message so dangerous?', o: [['During the landing, the engine could take them away from the Moon.', 'Đúng: đoạn 1 và 3.'], ['It turned off all the lights.', 'Sai: bài không nói vậy.'], ['It made the men sleep.', 'Sai: bài không nói vậy.']], a: 0, why: 'Nút ABORT.', ref: 'the engine lifts the ship back into the sky' },
+    { t: 'mc', k: 'c:order', q: 'What did they do first?', o: [['Mitchell knocked on the wall next to the button.', 'Đúng: thử cách đơn giản nhất trước.'], ['Eyles wrote a new solution.', 'Sai: sau khi thông báo quay lại.'], ['Mitchell pressed 61 keys.', 'Sai: đó là bước cuối.']], a: 0, why: 'Trình tự.', ref: 'They asked Mitchell to knock' },
+    { t: 'mc', k: 'c:tf1', q: 'True or false? “Don Eyles was on the ship with the two men.”', o: [['True', 'Sai: anh ở gần Boston.'], ['False', 'Đúng: anh làm việc từ Trái Đất.']], a: 1, why: 'Đoạn 4.' },
+    { t: 'mc', k: 'c:tf2', q: 'True or false? “After the flight, somebody repaired the button.”', o: [['True', 'Sai: “Nobody ever repaired it”.'], ['False', 'Đúng: đoạn cuối.']], a: 1, why: 'Đoạn 7.' },
+    { t: 'dict', k: 'c:listen', a: 'They could not fix the electrical part.', why: 'Nghe rõ fix /fɪks/ và electrical.' },
+    { t: 'mc', k: 'w:solution', q: 'He found a ______ that was almost funny.', o: [['solution', 'Đúng: solution = giải pháp.'], ['position', 'Sai nghĩa: vị trí.'], ['trouble', 'Sai: trouble không đếm được, không đi với a.']], a: 0, why: 'find a solution.', ref: 'He found a solution that was almost funny' },
+    { t: 'gap', k: 'w:nervous', q: 'Most of us are ______ when we type a password. (= hồi hộp)', a: 'nervous', why: 'nervous about / when…', ref: 'Most of us are nervous' },
+    { t: 'gap', k: 'w:repair', q: 'Could they ______ the button? (= sửa chữa)', a: 'repair', why: 'repair = fix (repair trang trọng hơn).', ref: 'Could they repair the button' },
+    { t: 'match', k: 'w:set', q: 'Match the words with their meanings.', pairs: [['pilot', 'a person who flies a plane'], ['tool', 'a thing that you use in your hand to do a job'], ['ground', 'the land under your feet'], ['engine', 'the part of a machine that makes it move']], why: 'pilot = phi công; tool = dụng cụ; ground = mặt đất; engine = động cơ.' }
   ],
   extra: [
-    { t: 'mc', k: 'c:tf1', q: 'True or false? “Collins came down to the Moon to help them.”', o: [['True', 'Sai: Collins chờ trên một tàu khác ở trên cao, và “he could not come down to help them”.'], ['False', 'Đúng: ông không thể xuống; nếu động cơ không khởi động, ông phải bay về Trái Đất một mình.']], a: 1, why: 'Đó là động cơ duy nhất có thể đưa họ rời Mặt Trăng.', ref: 'he could not come down to help them' },
-    { t: 'mc', k: 'c:tf2', q: 'True or false? “The engineers on Earth found the solution.”', o: [['True', 'Sai: “In the morning, the engineers still had no solution.” Aldrin tự nghĩ ra cách dùng bút.'], ['False', 'Đúng: các kỹ sư tìm cách sửa nhưng không ra; giải pháp đến từ Aldrin và cây bút trong túi áo.']], a: 1, why: 'Đến sáng họ vẫn chưa có giải pháp; Aldrin tự xử lý.', ref: 'In the morning, the engineers still had no solution.' },
-    { t: 'mc', k: 'c:tf3', q: 'True or false? “The pen had a metal point.”', o: [['True', 'Sai: bài nói đó là “an ordinary pen with a soft point, and the end was not metal” — chính vì không phải kim loại nên dùng được với mạch điện.'], ['False', 'Đúng: đầu bút mềm và không bằng kim loại; Aldrin cố tránh mọi vật kim loại.']], a: 1, why: 'Ông dùng cây bút, vì ngón tay hay kim loại đều không an toàn với mạch điện.', ref: 'It was an ordinary pen with a soft point, and the end was not metal.' },
-    { t: 'mc', k: 'g:modals-obligation', q: 'There was no tool, so Aldrin ______ fix it himself.', o: [['had to', 'Đúng: had to + V = đã buộc phải (vì không có dụng cụ).'], ['must', 'Sai: must không có dạng quá khứ; khi kể chuyện đã qua dùng had to.'], ['has to', 'Sai: has to là hiện tại; câu bắt đầu bằng There was (quá khứ).']], a: 0, why: 'Bắt buộc trong quá khứ: had to.', ref: 'Aldrin had to fix it himself' },
-    { t: 'mc', k: 'c:why', q: 'Why did Aldrin push the switch in early?', o: [['He wanted more time if it did not work.', 'Đúng: “because he wanted more time if it did not work” — nếu không được thì còn thời gian thử cách khác.'], ['The engineers told him to do it at once.', 'Sai: đến sáng các kỹ sư vẫn chưa có giải pháp; quyết định làm sớm là của Aldrin.'], ['Collins asked him to hurry.', 'Sai: bài không nói Collins giục; Collins chỉ chờ ở tàu phía trên.']], a: 0, why: 'Ông làm sớm để còn thời gian xoay xở nếu cách này thất bại.', ref: 'he wanted more time if it did not work' },
-    { t: 'mc', k: 'w:trouble', q: 'Which one is correct?', o: [['They had trouble with a switch.', 'Đúng: have trouble with something — trouble không đếm được, không có a.'], ['They had a trouble with a switch.', 'Sai: không dùng a trước trouble trong cụm have trouble with.'], ['They had troubles with a switch.', 'Sai: không thêm -s; have trouble with something là cách nói cố định.']], a: 0, why: 'have trouble with something — không có “a”.' }
+    { t: 'mc', k: 'g:purpose-and-patterns', q: 'They asked Mitchell ______ on the wall.', o: [['to knock', 'Đúng: ask + người + to + V.'], ['knock', 'Sai: thiếu to.'], ['knocking', 'Sai: ask không đi với V-ing ở đây.']], a: 0, why: 'ask somebody to do something.', ref: 'asked Mitchell to knock' },
+    { t: 'order', k: 'g:purpose-and-patterns', a: 'They needed a tool to repair the button.', why: 'to + V chỉ mục đích.' },
+    { t: 'gap', k: 'g:purpose-and-patterns', q: 'Shepard was the first person ______ (play) golf on the Moon.', a: 'to play', why: 'the first person + to + V.', ref: 'the first person to play golf' }
   ],
-  write: { vi: 'Kể lại bằng 2–4 câu tiếng Anh: sự cố là gì và Aldrin giải quyết thế nào? Cố dùng các từ dưới đây.', use: ['broken', 'engine', 'solution', 'fix', 'safe'], model: 'A switch for the engine was broken, so the men could not leave the Moon. The engineers had no solution. Aldrin fixed it with a pen, because a finger or metal was not safe.' },
-  fact: { card: 'Sau chuyến đi bộ đầu tiên trên Mặt Trăng (20/7/1969), công tắc cấp điện cho động cơ cất cánh của tàu đổ bộ bị gãy. Buzz Aldrin đã ấn nó vào bằng một cây bút dạ, vì ngón tay hay vật kim loại đều không an toàn với mạch điện. Ông vẫn giữ cây bút và chiếc công tắc.',
-    bonus: 'Aldrin later wrote exactly where he saw the broken switch: it was lying in the dust on the floor, on the right side of the cabin. ', bonusSrc: 'HISTORY, “Buzz Aldrin’s moon landing accident” (một nguồn).' },
+  write: { vi: 'Kể lại sự cố của Apollo 14 bằng 2–4 câu tiếng Anh. Cố dùng các từ dưới đây.', use: ['button', 'broken', 'fix', 'solution'], model: 'The computer said that somebody had pressed the button, but it was broken. They could not fix it in space. Don Eyles found a solution, and the ship landed on the Moon.' },
+  fact: { card: 'Ngày 5/2/1971, vài giờ trước khi Apollo 14 hạ cánh, máy tính báo nút ABORT đã được bấm dù không ai chạm vào; nhiều khả năng một mẩu kim loại trôi trong nút làm chập mạch. Lập trình viên Don Eyles, 27 tuổi, tìm cách để chương trình bỏ qua nút đó. Phi hành gia bấm 61 phím để nhập, và tàu hạ cánh an toàn.',
+    bonus: 'The people on the ground first asked Mitchell to tap the panel, and one of them told him, “You sure tap nicely.”', bonusSrc: 'Astronomy — Hacking Apollo 14' },
   sources: [
-    { t: 'HISTORY — Buzz Aldrin’s moon landing accident (Lesley Kennedy)', u: 'https://www.history.com/news/buzz-aldrin-moon-landing-accident' },
-    { t: 'TIME — How Neil and Buzz Almost Were Stranded on the Moon in 1969', u: 'https://time.com/5630838/how-neil-and-buzz-almost-were-stranded-on-the-moon-in-1969' }
+    { t: 'We Hack the Moon (Draper) — In Their Own Words: Don Eyles on Apollo 14', u: 'https://wehackthemoon.com/people/don-eyles-apollo-14.html' },
+    { t: 'NASA — Apollo 14 Lunar Surface Journal: Landing at Fra Mauro', u: 'https://www.nasa.gov/history/alsj/a14/a14.landing.html' },
+    { t: 'The Planetary Society — Apollo 14', u: 'https://planetary.org/space-missions/apollo-14' },
+    { t: 'IEEE Spectrum — Don Eyles: Space Hacker', u: 'https://spectrum.ieee.org/video/aerospace/space-flight/don-eyles-space-hacker' }
   ],
-  note: 'Hai nguồn thống nhất về công tắc (engine arm circuit breaker), cây bút dạ và lý do không dùng ngón tay hay kim loại. Không ai biết chắc ai đã va vào công tắc và va bằng gì — HISTORY viết “ông hoặc Armstrong hẳn đã vô tình va phải trong khoang chật”, TIME viết một người “va thứ gì đó” vào bảng — nên bài viết “one of the men had probably knocked it”. Thời lượng đi bộ (hai tiếng rưỡi) lấy từ TIME; kích thước công tắc (1 inch) lấy từ HISTORY. Câu “Anyone would be nervous” là nhận xét của người viết, không phải lời thuật cảm xúc của phi hành gia. Bài không nói cây bút làm bằng chất liệu gì ngoài việc đầu bút không phải kim loại, vì các nguồn không nêu. Chi tiết “ba ngày sau về tới Trái Đất” và “hàng trăm triệu người xem” là thông tin phổ biến về Apollo 11, không nằm trong hai nguồn trên.',
-  verified: '2026-11-12'
+  note: 'Bài thay thế (2026-12-24): chủ dự án đã đọc bài cây bút của Aldrin (Apollo 11). Draper (lời Don Eyles): khoảng ba giờ trước khi hạ xuống, tín hiệu nút hủy xuất hiện; gõ vào bảng thì mất rồi trở lại; mẩu kim loại trôi trong công tắc; khoảng 1 giờ sáng Eyles được báo; anh viết đoạn mã theo dõi nút; cách xử lý: đặt cờ báo “đang hủy sẵn rồi”; thử trên máy mô phỏng; 61 lần bấm phím. Planetary Society: Eyles 27 tuổi, dưới hai giờ. NASA ALSJ: hội thoại về “solder ball”. Chuyện Shepard đánh golf có ở bài a2-p2-28 và là kiến thức phổ thông. Bài gọi bảng điều khiển là “wall” cho đơn giản. “Is something broken?” là cách diễn đạt của bài, không phải trích dẫn. Nguyên nhân viên kim loại là khả năng nhất, không ai mở nút ra kiểm tra.',
+  verified: '2026-12-24'
 });

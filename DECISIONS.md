@@ -733,3 +733,12 @@ Yêu cầu của chủ dự án và cách làm:
 - `check-content.js` báo lỗi khi một từ chưa có bản dịch câu ví dụ hoặc có bản dịch cho từ không tồn tại; bài mới thêm từ phải thêm dòng vào file `ex-vi` của cấp đó (`CONTENT_GUIDE.md` mục 2). Kiểm thử giao diện thêm 3 mục (137/137).
 - Phiên bản v0.18.1, bộ nhớ đệm `english-improve-v77`.
 
+## 54. v0.18.2: thay 10 chuyện đầu của A2 · Pass 1; bài được thay tính là chưa học (2026-12-24)
+
+- Chủ dự án: “10 câu chuyện đầu tiên của bài 1 tôi đã đọc bạn giúp tôi thay thế được không”. Mười chuyện cũ (lò vi sóng, hạm đội Mông Cổ, bạch tuộc Inky, Domagk, nổi da gà, Mansa Musa, cây bút của Aldrin, mì ăn liền, tàu Vasa, động vật ngủ nửa não) được thay hết.
+- Chuyện mới: Stookey và gốm thủy tinh; tàu ngầm Turtle 1776; trái tim cá voi xanh ở Toronto; Schatz và streptomycin; nghiên cứu đỏ mặt bằng karaoke 2024; René Caillié ở Timbuktu; nút ABORT của Apollo 14; Chef Boyardee; cửa sổ tháp Hancock; Aserinsky và giấc ngủ REM. Không chuyện nào trùng bài đã có (Apollo 14 xuất hiện ở a2-p2-28 với trọng tâm khác: chơi golf).
+- Giữ mã bài, cấp, Pass và toàn bộ từ mục tiêu; mỗi từ ở ít nhất hai câu; 600–705 từ. Mọi từ A2 vẫn ở ít nhất hai bài (843/843; đánh dấu thêm `human`, `ordinary` ở a2-p1-20, 29, 40).
+- Ví dụ trong `data/grammar-a2.js` gắn với mười bài cũ được thay bằng câu của bài mới. Câu hỏi luyện ngữ pháp còn nhắc nhân vật cũ (Aldrin, Ando…) tự đủ nghĩa nên giữ.
+- Thêm `rev` cho bài đọc: khi chuyện được thay dưới cùng mã bài, ứng dụng xóa tiến độ, điểm và thẻ sự kiện của chuyện cũ, giữ từ, câu đã lưu, lỗi và lịch ôn; nhập file hoặc đồng bộ từ máy khác không đưa chuyện cũ trở lại. Các bài đã thay ở v0.16.x không gắn `rev` (không đổi trạng thái học của chủ dự án khi chưa hỏi).
+- Chủ dự án nói phần bài tập “rất chán” và hỏi ý kiến. Đề xuất đã gửi, chờ trả lời, chưa làm: mỗi bài một nhiệm vụ 6–8 lượt, luân phiên năm dạng (tìm lỗi sai, sửa email, nghe và quyết định, trả lời bạn, xếp lại câu chuyện); từ đã đúng ở Check yourself không hỏi lại; giải thích 1–2 dòng.
+- Kiểm thử giao diện thêm một mục cho `rev`. Phiên bản v0.18.2, bộ nhớ đệm `english-improve-v78`.

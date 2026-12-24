@@ -73,7 +73,7 @@ EI.reading({
     [
       ["Nefertiti was never a {pet}.", "Nefertiti chưa bao giờ là một con thú cưng."],
       ["But some people keep jumping {spiders} as {pets=pet}, because they are small, clever and quite safe for people.", "Nhưng một số người nuôi nhện nhảy làm thú cưng, vì chúng nhỏ, khôn và khá an toàn với con người."],
-      ["Unlike the early dogs and {monkeys=monkey}, she was not in space to test the dangers for humans.", "Không giống những con chó và con khỉ thời đầu, nó không lên vũ trụ để thử nghiệm các nguy hiểm đối với con người."],
+      ["Unlike the early dogs and {monkeys=monkey}, she was not in space to test the dangers for {humans=human}.", "Không giống những con chó và con khỉ thời đầu, nó không lên vũ trụ để thử nghiệm các nguy hiểm đối với con người."],
       ["She was there because a student asked a good question about {biology}.", "Nó ở đó vì một học sinh đã đặt một câu hỏi hay về sinh học."],
       ["And that is the best part of the story: a {teenage} student’s idea went 400 kilometers above the Earth.", "Và đó là phần hay nhất của câu chuyện: ý tưởng của một học sinh tuổi teen đã bay lên độ cao 400 kilômét trên Trái Đất."],
       ["So a small {spider} taught scientists something new.", "Vậy là một con nhện nhỏ đã dạy các nhà khoa học một điều mới."]

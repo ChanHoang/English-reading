@@ -50,27 +50,27 @@ EI.imgIndex = {
 },
 "a2-p1-05": {
 "f": "a2-p1-05.webp",
-"v": "91cea01b",
+"v": "2fa285cb",
 "w": 960,
-"h": 1280,
-"t": "Blind Bulakeña beggar vocalist with Karaoke microphone in Santa Maria 05.jpg",
-"by": "FBenjr123",
+"h": 720,
+"t": "A dynamic (XLR) microphone - WEISRE DM-701.jpg",
+"by": "BRONSKIARCHIVE",
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Blind_Bulake%C3%B1a_beggar_vocalist_with_Karaoke_microphone_in_Santa_Maria_05.jpg",
-"q": "karaoke microphones"
+"src": "https://commons.wikimedia.org/wiki/File:A_dynamic_(XLR)_microphone_-_WEISRE_DM-701.jpg",
+"q": "dynamic microphone"
 },
 "a2-p1-06": {
 "f": "a2-p1-06.webp",
-"v": "3536c5c5",
-"w": 960,
-"h": 728,
-"t": "Turban seller at Festival au Desert near Timbuktu, Mali 2012 cropped.jpg",
-"by": "Turban_seller_at_Festival_au_Desert_near_Timbuktu,_Mali_2012.jpg : Alfred Weidinger from Vienna, Austria derivative work: Tomer T",
-"lic": "CC BY 2.0",
-"lu": "https://creativecommons.org/licenses/by/2.0",
-"src": "https://commons.wikimedia.org/wiki/File:Turban_seller_at_Festival_au_Desert_near_Timbuktu,_Mali_2012_cropped.jpg",
-"q": "Timbuktu Mali"
+"v": "91a08096",
+"w": 800,
+"h": 1326,
+"t": "Djinguereber Mosque, Timbuktu, Mali.jpg",
+"by": "Dr. Ondřej Havelka (cestovatel)",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Djinguereber_Mosque,_Timbuktu,_Mali.jpg",
+"q": "Djinguereber Mosque Timbuktu"
 },
 "a2-p1-07": {
 "f": "a2-p1-07.webp",

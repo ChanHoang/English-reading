@@ -1,123 +1,52 @@
 /* Pictures for readings, made by tools/fetch-images.py from Wikimedia Commons. Do not edit by hand. */
 EI.imgIndex = {
 "a2-p1-01": {
-"f": "a2-p1-01.webp",
-"v": "3fd34a5e",
-"w": 960,
-"h": 484,
-"t": "Microwave Oven.jpg",
-"by": "Srini297",
-"lic": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Microwave_Oven.jpg",
-"q": "microwave oven"
+"q": "CorningWare Blue Cornflower dish",
+"f": ""
 },
 "a2-p1-02": {
-"f": "a2-p1-02.webp",
-"v": "ab3086e4",
-"w": 960,
-"h": 720,
-"t": "Imari Bay and Takashima Island from train near Maehama Station 3.jpg",
-"by": "そらみみ",
-"lic": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Imari_Bay_and_Takashima_Island_from_train_near_Maehama_Station_3.jpg",
-"q": "Takashima Imari Bay Nagasaki"
+"q": "Bushnell Turtle submarine replica",
+"f": ""
 },
 "a2-p1-03": {
-"f": "a2-p1-03.webp",
-"v": "a288cd54",
-"w": 960,
-"h": 1067,
-"t": "Octopus vulgaris Merculiano.jpg",
-"by": "Comingio Merculiano (1845-1915) in Jatta Giuseppe (1860-1903)",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:Octopus_vulgaris_Merculiano.jpg",
-"q": "common octopus"
+"q": "blue whale heart Royal Ontario Museum",
+"f": ""
 },
 "a2-p1-04": {
-"f": "a2-p1-04.webp",
-"v": "87539154",
-"w": 960,
-"h": 547,
-"t": "Prontosil molecule ball.png",
-"by": "Jynto ( more from this user )",
-"lic": "CC0",
-"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-"src": "https://commons.wikimedia.org/wiki/File:Prontosil_molecule_ball.png",
-"q": "Prontosil"
+"q": "Streptomyces petri dish",
+"f": ""
 },
 "a2-p1-05": {
 "f": "a2-p1-05.webp",
-"v": "81fdac7b",
-"w": 960,
-"h": 720,
-"t": "Goose bumps.jpg",
-"by": "EverJean",
-"lic": "CC BY 2.0",
-"lu": "https://creativecommons.org/licenses/by/2.0",
-"src": "https://commons.wikimedia.org/wiki/File:Goose_bumps.jpg",
-"q": "piloerection"
-},
-"a2-p1-06": {
-"f": "a2-p1-06.webp",
-"v": "0a5733be",
-"w": 960,
-"h": 1096,
-"t": "Catalan Atlas BNF Sheet 6 Mansa Musa (cropped).jpg",
-"by": "attributed to Abraham Cresques",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:Catalan_Atlas_BNF_Sheet_6_Mansa_Musa_(cropped).jpg",
-"q": "Mansa Musa Catalan Atlas"
-},
-"a2-p1-07": {
-"f": "a2-p1-07.webp",
-"v": "3abb94ff",
-"w": 960,
-"h": 922,
-"t": "Earth, Moon and Lunar Module, AS11-44-6643.jpg",
-"by": "NASA / Apollo 11",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:Earth,_Moon_and_Lunar_Module,_AS11-44-6643.jpg",
-"q": "Apollo 11 lunar module Eagle"
-},
-"a2-p1-08": {
-"f": "a2-p1-08.webp",
-"v": "a9559a1d",
-"w": 960,
-"h": 1445,
-"t": "Momofuku Ando Instant Ramen Museum (11369666834).jpg",
-"by": "chee.hong",
-"lic": "CC BY 2.0",
-"lu": "https://creativecommons.org/licenses/by/2.0",
-"src": "https://commons.wikimedia.org/wiki/File:Momofuku_Ando_Instant_Ramen_Museum_(11369666834).jpg",
-"q": "Momofuku Ando instant noodles museum"
-},
-"a2-p1-09": {
-"f": "a2-p1-09.webp",
-"v": "9a2772f6",
-"w": 960,
-"h": 720,
-"t": "Vasa above bow1.jpg",
-"by": "Peter Isotalo",
-"lic": "CC BY-SA 3.0",
-"lu": "http://creativecommons.org/licenses/by-sa/3.0/",
-"src": "https://commons.wikimedia.org/wiki/File:Vasa_above_bow1.jpg"
-},
-"a2-p1-10": {
-"f": "a2-p1-10.webp",
-"v": "e349e052",
+"v": "1681440d",
 "w": 960,
 "h": 640,
-"t": "010 Atlantic bottlenose dolphin jumping at Pelican point Photo by Giles Laurent.jpg",
-"by": "Giles Laurent",
+"t": "Karaoke night at Cuna de Artistas, Loja.jpg",
+"by": "Martín Vasco",
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:010_Atlantic_bottlenose_dolphin_jumping_at_Pelican_point_Photo_by_Giles_Laurent.jpg",
-"q": "bottlenose dolphin"
+"src": "https://commons.wikimedia.org/wiki/File:Karaoke_night_at_Cuna_de_Artistas,_Loja.jpg",
+"q": "karaoke microphone stage"
+},
+"a2-p1-06": {
+"q": "René Caillié Timbuktu drawing 1830",
+"f": ""
+},
+"a2-p1-07": {
+"q": "Apollo 14 lunar module Antares",
+"f": ""
+},
+"a2-p1-08": {
+"q": "spaghetti tomato sauce fork",
+"f": ""
+},
+"a2-p1-09": {
+"q": "John Hancock Tower Boston plywood windows 1973",
+"f": ""
+},
+"a2-p1-10": {
+"q": "electroencephalograph sleep laboratory 1950s",
+"f": ""
 },
 "a2-p1-11": {
 "f": "a2-p1-11.webp",

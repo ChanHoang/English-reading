@@ -113,3 +113,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.18.4** (2026-12-25): Practice thành 3–4 nhiệm vụ ngắn, mỗi phần một kiểu (xếp thứ tự hoặc nghe tìm từ bị đổi; trả lời tin nhắn hoặc tìm chỗ kể sai; chỉ ôn từ đã sai ở Check yourself; sửa email công việc theo chủ điểm ngữ pháp, 144 email cho 48 chủ điểm). Bài kiểm tra dài còn ở nút Long test. Nút chép bài viết để nhờ sửa. Today gợi ý thêm hai chuyện và nút “Biết rồi”. Xóa 69 MB âm thanh không còn dùng. Xem `DECISIONS.md` §56.
 - **v0.18.5** (2026-12-25): nhiệm vụ riêng cho đủ 54 bài A2 · Pass 1 (27 cuộc trò chuyện với một người bạn, 27 đoạn kể lại có chỗ sai; 26 bài có phần xếp thứ tự sự kiện).
 - **v0.18.6** (2026-12-25): nhiệm vụ riêng cho toàn bộ 113 bài A2 (Pass 1, 2, 3).
+- **v0.18.7** (2026-12-25): nhiệm vụ riêng cho toàn bộ 87 bài B1 (Pass 1, 2, 3); cả thảy 200/334 bài có nhiệm vụ riêng.

@@ -1,7 +1,7 @@
 EI.reading({
   id: 'a2-p1-02', level: 'A2', pass: 1, n: 2, rev: 2,
   title: 'One Man Inside a Wooden Egg',
-  image: { q: 'Bushnell Turtle submarine replica', auto: true },
+  image: { q: 'Turtle submarine 1776', auto: true },
   topic: 'history', era: '1776', year: 1776, region: 'USA (New York)',
   predict: { q: 'Năm 1776, một người lính Mỹ ngồi một mình trong chiếc tàu ngầm gỗ hình quả trứng. Anh định làm gì?', o: ['Gắn một quả bom vào đáy tàu chiến Anh', 'Trốn sang châu Âu', 'Tìm kho báu dưới biển'] },
   targets: ['army', 'attack', 'soldier', 'war', 'leader', 'ship', 'wooden', 'deep', 'hide', 'destroy', 'king', 'rise', 'fight', 'coast', 'sail', 'control', 'huge', 'expect', 'disappear', 'protect', 'independent', 'succeed', 'bottom', 'metal'],

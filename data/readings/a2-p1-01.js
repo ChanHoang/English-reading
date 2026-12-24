@@ -1,7 +1,7 @@
 EI.reading({
   id: 'a2-p1-01', level: 'A2', pass: 1, n: 1, rev: 2,
   title: 'The Plate That Did Not Break',
-  image: { q: 'CorningWare Blue Cornflower dish', auto: true },
+  image: { q: 'CorningWare', auto: true },
   topic: 'engineering', era: '1952', year: 1952, region: 'USA',
   predict: { q: 'Năm 1952, một tấm kính bị nung quá nóng trong lò, rồi rơi xuống sàn. Chuyện gì xảy ra?', o: ['Nó vỡ thành trăm mảnh', 'Nó nảy lên và không vỡ', 'Nó làm cháy phòng thí nghiệm'] },
   targets: ['engineer', 'pocket', 'notice', 'strange', 'heat', 'realize', 'experiment', 'energy', 'equipment', 'discover', 'discovery', 'invent', 'invention', 'oven', 'enormous', 'weight', 'height', 'expert', 'immediately', 'surprised', 'produce', 'accident', 'ordinary', 'fridge'],

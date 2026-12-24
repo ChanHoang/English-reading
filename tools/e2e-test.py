@@ -87,6 +87,8 @@ with sync_playwright() as pw:
     p.click('.stages [data-s=learn]')
     ok('The guess can be changed later, without leaving Learn words', p.evaluate("() => EI.S.lessons[EI.S.cur.rid].guess") == 1 and p.locator('.lw').count() == len(R['targets']) and p.locator('details.prev[open] .opt.picked').count() == 1)
     ok('Vietnamese meaning is hidden until asked', p.locator('.lw .vim').count() == 0 and p.locator('.lw .exvi').count() == 0)
+    p.wait_for_timeout(300)
+    ok('Learn words: every word has a picture and the files load', p.locator('.lw .pic').count() == p.locator('.lw:not(.known)').count() > 0 and p.evaluate("() => { const im = [...document.querySelectorAll('.lw .pic img')].slice(0, 6); im.forEach(i => { i.loading = 'eager'; }); return Promise.all(im.map(i => i.decode().then(() => i.naturalWidth > 0, () => false))).then(x => x.every(Boolean)); }"))
     ok('Learn words: every example has a listen button', p.locator('.lw .exq [data-a=say]').count() == p.locator('.lw:not(.known) .exq').count() > 0)
     top = lambda: p.evaluate("() => document.querySelector('#main').scrollTop")
     p.locator('.lw [data-a=lVi] >> nth=-1').scroll_into_view_if_needed(); y0 = top(); bx0 = p.locator('.lw [data-a=lVi] >> nth=-1').bounding_box()

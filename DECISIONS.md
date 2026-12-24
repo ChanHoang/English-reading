@@ -742,3 +742,13 @@ Yêu cầu của chủ dự án và cách làm:
 - Thêm `rev` cho bài đọc: khi chuyện được thay dưới cùng mã bài, ứng dụng xóa tiến độ, điểm và thẻ sự kiện của chuyện cũ, giữ từ, câu đã lưu, lỗi và lịch ôn; nhập file hoặc đồng bộ từ máy khác không đưa chuyện cũ trở lại. Các bài đã thay ở v0.16.x không gắn `rev` (không đổi trạng thái học của chủ dự án khi chưa hỏi).
 - Chủ dự án nói phần bài tập “rất chán” và hỏi ý kiến. Đề xuất đã gửi, chờ trả lời, chưa làm: mỗi bài một nhiệm vụ 6–8 lượt, luân phiên năm dạng (tìm lỗi sai, sửa email, nghe và quyết định, trả lời bạn, xếp lại câu chuyện); từ đã đúng ở Check yourself không hỏi lại; giải thích 1–2 dòng.
 - Kiểm thử giao diện thêm một mục cho `rev`. Phiên bản v0.18.2, bộ nhớ đệm `english-improve-v78`.
+
+## 55. v0.18.3: mỗi từ có một hình minh họa (2026-12-25)
+
+- Chủ dự án: “thêm hình cho tất cả các từ vựng để dễ hiểu hơn”.
+- Cả 3.368 từ (A2 843, B1 802, B2 1.423, Career 300) có hình ở bước Learn words, trang từ và khung nghĩa khi bấm một từ trong bài. Hình hiện sẵn, không cần bấm Show meaning, vì hình không phải tiếng Việt. Không hiện trong Check yourself, Quick recall và Practice để không lộ đáp án. Khi từ trong câu mang nghĩa khác mục từ thì không hiện hình.
+- Không dùng ảnh tìm tự động: ảnh chụp hợp với đồ vật nhưng sai hoặc vô nghĩa với động từ, từ trừu tượng và từ nhiều nghĩa. Thay vào đó Claude ghép 1–5 biểu tượng thành một cảnh nhỏ theo đúng nghĩa đang dạy (ví dụ borrow, lend, enormous). Thuật ngữ đo lường, khuôn và SPC có khoảng 100 hình vẽ riêng (ký hiệu GD&T, đầu dò, thước cặp, panme, lòng khuôn, biểu đồ kiểm soát…).
+- Bộ hình ARASAAC (hình cho giao tiếp hỗ trợ) đã xem xét nhưng phiên làm việc không truy cập được trang đó; giấy phép cũng chỉ cho dùng phi thương mại.
+- Biểu tượng: Fluent Emoji Flat (MIT), Noto Emoji và Material Design Icons (Apache 2.0), Tabler Icons (MIT), game-icons.net (CC BY 3.0); ghi nguồn ở Info và `img/w/LICENSES.txt`. 1.133 file SVG, tổng 1,6 MB; mỗi trang chỉ tải hình đang xem, service worker giữ lại để xem ngoại tuyến.
+- Hạn chế: với từ chức năng và từ trừu tượng (thus, moreover, whereas…) hình chỉ là gợi ý. `check-content.js` báo lỗi khi từ thiếu hình hoặc thiếu file.
+- Phiên bản v0.18.3, bộ nhớ đệm `english-improve-v79`.

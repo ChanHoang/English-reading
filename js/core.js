@@ -1,9 +1,9 @@
 /* English Improve — core: data registry, storage, spaced repetition, audio. No UI here. */
 (function () {
 'use strict';
-const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {} };
+const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.18.2';
+EI.VERSION = 'v0.18.3';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -23,6 +23,8 @@ EI.words = (level, table, meta) => {
 };
 // Vietnamese translation of each word's example sentence: data/ex-vi-*.js call EI.exVi({ 'word key': 'câu dịch', … }).
 EI.exVi = map => Object.assign(EI.XV, map);
+// A small picture for every word: data/pics.js calls EI.pics(version, { 'word key': 'piece|piece' }); the pieces are files in img/w/.
+EI.pics = (v, map) => { EI.picV = v; Object.assign(EI.PIC, map); };
 EI.reading = r => EI.R.push(r);
 EI.grammar = g => EI.G.push(g);
 EI.rById = id => EI.R.find(r => r.id === id);

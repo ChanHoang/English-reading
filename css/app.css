@@ -121,6 +121,13 @@ label.f{display:flex;flex-direction:column;gap:.25rem;font-size:.9em;font-weight
 .word-h h1{font-family:var(--font-read)}
 .ipa{font-family:"Segoe UI","Noto Sans",Arial,sans-serif;color:var(--muted)}
 .def{font-family:var(--font-read);font-size:1.1em}
+.pic{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem .5rem;margin:0;padding:.45rem .7rem;width:fit-content;max-width:100%;min-height:3.9rem;background:#f4f6f8;color:#1f2937;border:1px solid var(--line);border-radius:.6rem}
+.pic img{width:2.6rem;height:2.6rem;flex:none}
+.pic img.big{width:3.6rem;height:3.6rem}
+.pic img.tech{width:5rem;height:5rem}
+.pic img.sm{width:1.5rem;height:1.5rem}
+.pic img.fade{opacity:.28}
+.pic b{font-size:1.05rem;white-space:pre}
 .exq{font-family:var(--font-read);border-left:3px solid var(--mark);padding-left:.7rem}
 .exq b{background:var(--mark);color:var(--mark-ink);font-weight:600;border-radius:.15rem;padding:0 .1rem}
 .vibox{background:var(--soft);border-radius:.5rem;padding:.6rem .8rem}

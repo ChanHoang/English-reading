@@ -1,8 +1,8 @@
 /* English Improve service worker: offline after the first load (stale-while-revalidate). */
-const CACHE = 'english-improve-v78', AUDIO = 'ei-audio-v1';   // recorded voice files live in their own cache, kept across app updates
+const CACHE = 'english-improve-v79', AUDIO = 'ei-audio-v1', PICS = 'ei-pics-v1';   // recorded voice files and word pictures live in their own caches, kept across app updates
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(
-  caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE && k !== AUDIO).map(k => caches.delete(k)))).then(() => self.clients.claim())
+  caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE && k !== AUDIO && k !== PICS).map(k => caches.delete(k)))).then(() => self.clients.claim())
 ));
 // The page sends the list of app and data files once it has started, so everything is stored for offline use.
 // Only files that are not stored yet are downloaded (earlier versions downloaded every file again on each visit).
@@ -22,6 +22,10 @@ self.addEventListener('fetch', e => {
   if (/\/v1\/s\//.test(req.url)) return;   // sync API: always live, never cached
   if (/\/audio\/[0-9a-z]+\.mp3/.test(req.url)) {   // cache-first: the file name and ?v= change when the audio changes
     e.respondWith(caches.open(AUDIO).then(async c => (await c.match(req)) || fetch(req).then(res => { if (res && res.ok && res.status === 200) c.put(req, res.clone()); return res; })));
+    return;
+  }
+  if (/\/img\/w\/[^/]+\.svg/.test(req.url)) {   // word pictures: cache-first, ?v= changes when a picture changes
+    e.respondWith(caches.open(PICS).then(async c => (await c.match(req)) || fetch(req).then(async res => { if (res && res.ok) { await c.delete(req, { ignoreSearch: true }); c.put(req, res.clone()); } return res; })));
     return;
   }
   if (BUNDLE.test(req.url.split('?')[0])) {   // the bundle's name changes with its content, so a stored copy never needs checking

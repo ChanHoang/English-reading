@@ -45,7 +45,11 @@ const Wn = (w, m) => { warns++; console.log('  warn   ' + w + ': ' + m); };
 console.log('WORDS');
 const W = EI.W, wl = Object.values(W);
 Object.keys(EI.XV).filter(k => !W[k]).forEach(k => E(k, 'data/ex-vi-*.js has a translation for a word that does not exist'));
+const picFiles = new Set(fs.readdirSync(path.join(__dirname, '../img/w')).filter(f => f.endsWith('.svg')).map(f => f.slice(0, -4))), picUsed = new Set();
+Object.keys(EI.PIC).filter(k => !W[k]).forEach(k => E(k, 'data/pics.js has a picture for a word that does not exist'));
 for (const e of wl) {
+  if (!EI.PIC[e.w]) E(e.w, 'missing picture: add it to data/pics.js');
+  else EI.PIC[e.w].split('|').forEach(t => { if (t[0] === '"') return; const f = t.replace(/^[+~-]/, ''); picUsed.add(f); if (!picFiles.has(f)) E(e.w, 'picture piece not found: img/w/' + f + '.svg'); });
   for (const k of ['pos', 'ipa', 'def', 'ex', 'vi']) if (!e[k]) E(e.w, 'missing field ' + k);
   if (!/^\/.+\/$/.test(e.ipa)) E(e.w, 'IPA must be written between slashes: ' + e.ipa);
   if (!/\{[^}]+\}/.test(e.ex)) E(e.w, 'example must mark the word with {…}');

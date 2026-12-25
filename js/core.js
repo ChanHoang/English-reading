@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.30';
+EI.VERSION = 'v0.31';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -73,6 +73,9 @@ EI.PH = []; EI.phrases = txt => blocks(txt).forEach(([hd, ls]) => { const [title
 EI.SO = []; EI.sounds = xs => { EI.SO = xs; };
 /* Mix-ups: data/mixups.js; Numbers: data/numbers.js */
 const cells = l => l.split('|').map(x => x.trim());
+EI.CL = []; EI.callsAdd = txt => blocks(txt).forEach(([hd, ls]) => { const [id, title, who, vi, k] = hd.split(' | '), c = { id, title, who, vi, k, ts: [], end: null };   // ts: turns { en, vi, ask, as: [[en, vi]] }
+  ls.forEach(l => { const [en, v] = l.slice(2).split(' | '); if (l[0] === '>') c.ts.push({ en, vi: v, ask: '', as: [] }); else if (l[0] === '?') c.ts[c.ts.length - 1].ask = l.slice(2); else if (l[0] === '+') c.ts[c.ts.length - 1].as.push([en, v]); });
+  c.end = c.ts.pop(); EI.CL.push(c); });
 EI.FA = []; EI.FV = {}; EI.families = (txt, vi) => {
   txt.trim().split('\n').forEach(l => { const [id, title, ft, end, how, x, y] = l.split(' | ').map(t => t.replace(/\s*\|?$/, '').trim()), [f, t] = (ft || '').split(' '); EI.FA.push({ id, title, from: f || '', to: t || '', re: end && end !== '-' ? new RegExp(end) : null, vi: how, x: x ? [x, y] : null }); });
   vi.split(/;(?! )/).forEach(l => { const i = l.indexOf('='); EI.FV[l.slice(0, i)] = l.slice(i + 1); });
@@ -224,7 +227,7 @@ EI.blank = () => ({
   v: 1, created: EI.today(), lastExport: null, lastKind: null,
   settings: { theme: 'system', fs: 1, cap: 15, replayKey: 'Alt+R', keys: null, seek: 5, voice: '', vsrc: 'ai', rate: 1, hl: true,
     topics: { history: 2, science: 1, engineering: 1, nature: 1, body: 1, space: 1, life: 1, work: 1, travel: 1, food: 1, culture: 1, sport: 1, language: 1 } },
-  words: {}, gq: {}, lessons: {}, gram: {}, days: {}, errors: [], facts: [], sentences: [], scanned: {}, scores: {}, mine: {}, gstat: {}, skip: {}, trail: {}, slips: {},
+  words: {}, gq: {}, lessons: {}, gram: {}, days: {}, errors: [], facts: [], sentences: [], scanned: {}, scores: {}, mine: {}, gstat: {}, skip: {}, trail: {}, calls: {}, slips: {},
   cur: { v: 'today' }
 });
 EI.load = () => {
@@ -666,7 +669,7 @@ let SENTS = null;
 EI.sentAll = () => {
   if (SENTS) return SENTS; const out = [], seen = new Set(), add = (en, vi, r, src) => { if (!en || !vi || seen.has(en)) return; seen.add(en); out.push({ en, vi, r, src, lo: low(en) }); };
   EI.R.forEach(r => { if (EI.has(r.id)) r.S.forEach(o => add(o.plain, o.vi, r, null)); });   // on the site the stories arrive in parts
-  Object.values(EI.W).forEach(e => add(e.exPlain, e.exVi, null, 'Example · ' + e.hw)); EI.PH.forEach(g => g.ls.forEach(l => add(l[0].replace(/[[\]]/g, ''), l[1].replace(/[[\]]/g, ''), null, 'Work email'))); EI.MS2.forEach(m => m.ps.forEach(p => p.forEach(l => { if (/[.?]$/.test(l[0])) add(l[0], l[1], null, 'Work email'); }))); EI.MX.forEach(g => g.items.forEach(x => add(x.ex, x.vi, null, 'Mix-ups')));
+  Object.values(EI.W).forEach(e => add(e.exPlain, e.exVi, null, 'Example · ' + e.hw)); EI.PH.forEach(g => g.ls.forEach(l => add(l[0].replace(/[[\]]/g, ''), l[1].replace(/[[\]]/g, ''), null, 'Work email'))); EI.MS2.forEach(m => m.ps.forEach(p => p.forEach(l => { if (/[.?]$/.test(l[0])) add(l[0], l[1], null, 'Work email'); }))); EI.MX.forEach(g => g.items.forEach(x => add(x.ex, x.vi, null, 'Mix-ups'))); EI.CL.forEach(c => [...c.ts, c.end].forEach(t => [[t.en, t.vi], ...t.as].forEach(l => add(l[0], l[1], null, 'Practice a call'))));
   EI.RP.forEach(b => b.ls.forEach(l => add(l[0].replace(/[[\]]/g, ''), l[1].replace(/[[\]]/g, ''), null, 'Work email'))); return (SENTS = EI.allIn ? out : null) || out;
 };
 const SWORD = /[\p{L}\p{N}]+(?:['’-][\p{L}\p{N}]+)*/gu;
@@ -757,6 +760,7 @@ EI.importState = (o, mode) => {
   S.mine = S.mine || {}; for (const k in inc.mine || {}) { const a = S.mine[k], b = inc.mine[k]; if (!a || b.h.length > a.h.length) S.mine[k] = b; }
   S.skip = S.skip || {}; for (const k in inc.skip || {}) { const a = S.skip[k], b = inc.skip[k]; if (!a || b[1] > a[1]) S.skip[k] = b; }
   S.gstat = S.gstat || {}; for (const k in inc.gstat || {}) { const a = S.gstat[k], b = inc.gstat[k]; if (!a || b.n > a.n) S.gstat[k] = b; }
+  S.calls = S.calls || {}; for (const k in inc.calls || {}) if (!S.calls[k] || inc.calls[k] > S.calls[k]) S.calls[k] = inc.calls[k];
   S.trail = S.trail || {}; for (const k in inc.trail || {}) { const a = S.trail[k], b = inc.trail[k]; if (!a || b.at > a.at) S.trail[k] = b; }   // answers to the big questions: the later text wins
   S.slips = S.slips || {}; for (const k in inc.slips || {}) { const a = S.slips[k], b = inc.slips[k]; if (!a || b[0] > a[0]) S.slips[k] = b; }   // how often each kind of mistake was found in the learner's own writing
   S.created = Math.min(S.created, inc.created || S.created);
@@ -769,7 +773,7 @@ EI.importState = (o, mode) => {
 EI.SYNC_URL = 'https://ei-sync.chanhoang226.workers.dev';   // the deployed Worker (empty = sync hidden)
 (function () {
   const Y = EI.sync = {}, CK = 'ei.sync', AL = '0123456789ABCDEFGHJKMNPQRSTVWXYZ';
-  const FIELDS = ['created', 'words', 'gq', 'lessons', 'scores', 'gram', 'days', 'facts', 'sentences', 'errors', 'scanned', 'mine', 'gstat', 'skip', 'trail', 'slips'];
+  const FIELDS = ['created', 'words', 'gq', 'lessons', 'scores', 'gram', 'days', 'facts', 'sentences', 'errors', 'scanned', 'mine', 'gstat', 'skip', 'trail', 'calls', 'slips'];
   const ls = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { /* storage blocked */ } return null; };
   Y.url = () => (ls('ei.syncUrl') || EI.SYNC_URL || '').replace(/\/+$/, '');   // ei.syncUrl: override for tests
   Y.available = () => !EI.inlined && !!Y.url() && typeof fetch === 'function' && !!(window.crypto && crypto.getRandomValues);

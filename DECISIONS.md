@@ -966,3 +966,10 @@ Yêu cầu của chủ dự án và cách làm:
 - **Vocabulary → Word families**: 11 kiểu đổi từ (decide → decision, approve → approval, danger → dangerous, short → shorten, work = work…), khoảng 1.100 cặp. Cặp lấy tự động từ ô “family” có sẵn của các bộ từ (`EI.famPairs`); `data/family.js` chỉ giữ kiểu, câu sai hay gặp, và nghĩa tiếng Việt của khoảng 460 từ hoặc dạng từ chưa có mục riêng (người viết soạn, không chép từ điển). Mỗi cặp có nút xem câu thật trong web cho từng dạng. Không có bài kiểm tra.
 - Trang chi tiết của từ có link sang kiểu đổi từ tương ứng.
 - **Check my text** dùng chính dữ liệu này: “your approve” → approval, “very danger” → dangerous. Danh sách động từ của máy kiểm tra thiếu khoảng 30 động từ thường gặp (compare, share, support…), đã bổ sung.
+
+## 87. v0.31: Practice a call (2026-12-25)
+
+- Tám cuộc nói chuyện ngắn (năm ở chỗ làm, ba ngoài đời), mỗi cuộc bốn lượt: nghe người kia nói (chữ ẩn), đọc việc cần nói bằng tiếng Việt, tự nói thành tiếng (thu giọng nếu muốn), rồi mới xem hai câu trả lời hay và chọn một câu để đi tiếp. Cuối cùng nghe lại cả cuộc gọi.
+- Không chấm điểm, không giới hạn giờ. Máy không nghe hay đánh giá giọng nói; bản thu không lưu.
+- Người, công ty và con số là tưởng tượng (`data/calls.js` ghi rõ, trang cũng ghi rõ). Cuộc nào đã xong được đánh dấu và đồng bộ.
+- Vocabulary trên điện thoại: hàng nút công cụ kéo ngang, để danh sách từ không bị đẩy xuống.

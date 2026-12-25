@@ -19,4 +19,5 @@ ctx.EI.MS2.forEach(m => m.ps.forEach(p => p.forEach(l => { if (/[.?!]$/.test(l[0
 ctx.EI.RP.forEach(b => b.ls.forEach(l => add(l[0].replace(/[[\]]/g, ''), 'h', 'email answer')));
 ctx.EI.NU.forEach(g => g.ls.forEach(l => add(l[1], 'h', 'number')));
 Object.values(ctx.EI.FA).forEach(f => ctx.EI.famPairs(f.id).forEach(q => [q.a, q.b].forEach(z => add(z.w, 'h', 'word family'))));
+ctx.EI.CL.forEach(c => { c.ts.forEach(t => { add(t.en, 'h', 'call'); t.as.forEach(a => add(a[0], 'h', 'call')); }); add(c.end.en, 'h', 'call'); });
 process.stdout.write(JSON.stringify(out));

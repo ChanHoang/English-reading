@@ -929,3 +929,8 @@ Yêu cầu của chủ dự án và cách làm:
 - Máy tìm theo dấu hiệu (please, could you, need, ngày giờ), không hiểu nội dung; trang nói rõ điều này.
 - **Nghĩa cho từ cơ bản** (`data/basic.js`, hơn 1.000 từ): trước đây bấm also, however, enough… trong bài đọc thì hiện “Chưa có mục cho từ này”. `EI.look(từ)` tìm lần lượt: bộ từ, từ cơ bản, chú giải của mọi bài; bỏ đuôi và dạng bất quy tắc khi cần.
 - Sửa lỗi cũ: bấm **asked** hiện nghĩa của *as*, **added** hiện *ad*, **painted** hiện *pain* (hơn 400 chỗ trong các bài). Nay chỉ bỏ phụ âm đôi khi đúng là phụ âm đôi (stopped → stop).
+
+## 80. v0.27.1: bốn chuyện mới, mạch Things You Never Notice (2026-12-25)
+
+- a2-p2-52 (truyền hình chậm ở Na Uy), a2-p2-53 (Repair Café), b1-p2-35 (mắt mèo trên đường, nói rõ ba phiên bản nguồn gốc ý tưởng), b1-p2-36 (cuộc bầu tên Boaty McBoatface). Từ mục tiêu là từ chưa xuất hiện trong Pass 2.
+- Mạch thứ 18: **Things You Never Notice** – điều gì làm nên một thiết kế hay (6 chuyện).

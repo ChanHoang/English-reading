@@ -1266,4 +1266,36 @@ chat: Hương
 - Only a few old farmers | Sai: học sinh đều học.
 - Only the police | Sai: bài không nói vậy.
 = My first lesson starts now. Where do I put my finger?
+# a2-p2-52
+ev: People at the TV station talk about a birthday over lunch. / They put cameras on a train on a sunny day. / More than a million people watch a train go to Oslo. / Cameras go on a ship for five and a half days.
+chat: Hà
+> My TV programs are too fast. I get a headache!
++ Try slow TV from Norway. One program shows a train for more than seven hours. | Đúng: chuyến tàu Bergen–Oslo.
+- Try the news. It changes the picture every few seconds. | Không giúp được gì: Hà đang mệt vì nhanh.
+- Try a program with a murder on a train in Norway. | Sai: chương trình này không có vụ án nào.
+> Seven hours! And what happens?
+- A famous actor gets on the train in the last hour. | Sai: không có diễn viên.
++ Nothing. You see mountains, lakes and small red houses. | Đúng: và đó chính là cái hay.
+- The train is late for two days because of the snow. | Sai: tàu chỉ dừng một lúc vì tín hiệu.
+> Did anybody watch that?
+- About two thousand people who love trains | Sai: đó là con số được đoán trước.
++ About 1.2 million people in one weekend | Đúng: ở nước chưa tới năm triệu dân.
+- Only the people who made it | Sai.
+= OK, I will watch it tonight. Good night!
+# a2-p2-53
+ev: A journalist writes about an art show with old things. / She holds the first Repair Café in a theater. / Repair Cafés open in other countries. / The movement is fifteen years old.
+chat: Dũng
+> My coffee machine is dead. I am going to buy a new one.
++ Wait! Perhaps it only needs cleaning. | Đúng: nhiều máy mang tới quán chỉ cần làm sạch.
+- Good idea. Nobody can repair a coffee machine. | Sai: đó là món được sửa nhiều nhất.
+- Put it in the trash and buy two. | Không nên.
+> I don't have any tools, and I am afraid to open it.
+- Then open it with a knife in the dark. | Nguy hiểm.
++ At a Repair Café, a helper sits next to you, and the tools are there. | Đúng: hai người cùng sửa.
+- At a Repair Café, you leave it there and get it back in a month. | Sai: bạn ở lại cùng sửa.
+> How much does it cost?
+- The same as a new machine | Sai: miễn phí.
+- You have to pay before they look at it | Sai: góp tiền tùy ý.
++ Nothing, but you can give a little money if you want to | Đúng.
+= Great, and I will bring a cake for the coffee.
 `);

@@ -6,7 +6,7 @@ Corning, New York | 42.14 | -77.05 | a2-p1-01
 New York | 40.71 | -74.01 | a2-p1-02 b1-p1-26 b1-p1-42 b1-p2-08 a2-p2-15 a2-p3-16 b1-p1-11 b1-p1-17 b1-p2-03 b1-p2-30 a2-p2-32 b2-p1-52 b2-p2-09 b2-p2-48
 Newfoundland, Canada | 49.5 | -57.8 | a2-p1-03 a2-p1-18
 New Jersey | 40.49 | -74.44 | a2-p1-04 b2-p1-35 b2-p1-54 b2-p2-32 b1-p2-23 b1-p3-08
-Amsterdam | 52.37 | 4.90 | a2-p1-05 b2-p1-07
+Amsterdam | 52.37 | 4.90 | a2-p1-05 b2-p1-07 a2-p2-53
 Timbuktu, Mali | 16.77 | -3.01 | a2-p1-06
 Cleveland | 41.50 | -81.69 | a2-p1-08
 Boston | 42.36 | -71.06 | a2-p1-09 a2-p2-23 b1-p1-16 b1-p2-20 b2-p1-46 b2-p1-63 b2-p2-15 b2-p3-07 b2-p3-10 a2-p3-20 a2-p3-04 b2-p2-14 b2-p1-22
@@ -24,7 +24,7 @@ Cambridge, England | 52.21 | 0.12 | a2-p1-22 b1-p2-13
 Springfield, Massachusetts | 42.10 | -72.59 | a2-p1-23
 Kankan, Guinea | 10.39 | -9.31 | a2-p1-25
 Connecticut | 41.76 | -72.68 | a2-p1-27 a2-p2-37 b2-p2-27
-London | 51.51 | -0.13 | a2-p1-30 a2-p1-31 a2-p1-36 a2-p1-38 a2-p1-43 a2-p1-49 a2-p1-50 a2-p2-22 a2-p2-24 a2-p2-27 a2-p2-31 a2-p2-34 a2-p3-13 b1-p1-01 b1-p1-03 b1-p1-04 b1-p1-12 b1-p2-06 b1-p2-07 b1-p2-19 b1-p2-26 b2-p1-04 b2-p1-19 b2-p1-24 b2-p1-25 b2-p1-29 b2-p1-41 b2-p1-57 b2-p1-66 b2-p2-01 b2-p2-02 b2-p2-20 b2-p2-43 b2-p2-49 b2-p2-26 a2-p1-28
+London | 51.51 | -0.13 | a2-p1-30 a2-p1-31 a2-p1-36 a2-p1-38 a2-p1-43 a2-p1-49 a2-p1-50 a2-p2-22 a2-p2-24 a2-p2-27 a2-p2-31 a2-p2-34 a2-p3-13 b1-p1-01 b1-p1-03 b1-p1-04 b1-p1-12 b1-p2-06 b1-p2-07 b1-p2-19 b1-p2-26 b2-p1-04 b2-p1-19 b2-p1-24 b2-p1-25 b2-p1-29 b2-p1-41 b2-p1-57 b2-p1-66 b2-p2-01 b2-p2-02 b2-p2-20 b2-p2-43 b2-p2-49 b2-p2-26 a2-p1-28 b1-p2-36
 Paris | 48.86 | 2.35 | a2-p1-29 a2-p2-13 a2-p2-26 b2-p1-13 b2-p1-60 b2-p1-67 b2-p2-33 b2-p2-39 b2-p2-47 b2-p2-51 b2-p3-01
 Mississippi | 32.9 | -90.9 | a2-p1-32
 Yokosuka, Japan | 35.28 | 139.67 | a2-p1-33
@@ -71,6 +71,8 @@ Samoa | -13.83 | -171.77 | a2-p2-48
 Gourga, Burkina Faso | 13.6 | -2.45 | a2-p2-49
 Sitka, Alaska | 57.05 | -135.33 | a2-p2-50
 La Gomera, Canary Islands | 28.1 | -17.22 | a2-p2-51
+Bergen, Norway | 60.39 | 5.32 | a2-p2-52
+Halifax, England | 53.73 | -1.86 | b1-p2-35
 Bogotá, Colombia | 4.71 | -74.07 | b1-p2-31
 Asunción, Paraguay | -25.31 | -57.64 | b1-p2-32
 Siem Reap, Cambodia | 13.36 | 103.86 | b1-p2-33

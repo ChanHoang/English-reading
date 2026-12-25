@@ -1028,4 +1028,36 @@ chat: Yến
 - Yes, thieves pay him. | Vô lý.
 + No, he volunteers his weekends. | Đúng: làm tình nguyện cuối tuần.
 = I have no donkey, but I have a motorbike. I’ll bring my brother some books on Saturday.
+# b1-p2-35
+ev: Shaw starts a small business that repairs roads. / He puts glass into a block of rubber. / Rainwater in the box begins to wash the glass. / Street lights are switched off because of the war. / The Queen gives him a medal.
+chat: Quân
+> Last night I drove home in thick fog. I could hardly see the road!
++ In England, small glass eyes in the road would have shown you the way. | Đúng: mắt mèo trả lại ánh đèn xe.
+- In England, a cat sits on every fence to help drivers. | Sai: con mèo chỉ là một phiên bản của câu chuyện.
+- In England, the roads have lamps with long wires. | Sai: mắt mèo không cần dây điện.
+> But trucks would break them in a week.
+- No, because trucks are not allowed on those roads. | Sai: bài không nói vậy.
++ No, the rubber goes down under the wheel, and then the glass comes up again. | Đúng: không gì cố khỏe hơn xe tải.
+- No, because the glass is stronger than a truck. | Sai: “nothing tries to be stronger than a truck”.
+> And who cleans them?
+- A man with a cloth, every morning | Sai: người lau là không cần thiết.
+- Nobody, so they shine for only one year | Sai: chúng tự sạch.
++ The traffic: every wheel shoots rainwater against the glass. | Đúng: nước mưa trong hộp rửa kính.
+= That is smart. I want that for my motorbike glasses!
+# b1-p2-36
+ev: A web page asks the public for names. / James Hand sends in a joke. / The page stops working because of the visitors. / The ship gets the name of a famous film maker. / A yellow submarine gets the funny name.
+chat: Lan
+> We are going to ask everybody in the company to name our new machine. Any advice?
++ Say first how you will decide, or you may get Boaty McBoatface. | Đúng: đó là bài học của câu chuyện.
+- Do not tell anybody that there is a vote. | Vô lý: vậy ai bỏ phiếu?
+- Take the name with the fewest votes. | Vô lý.
+> Boaty what?
+- It is the name of a Scottish captain. | Sai: “Mc” chỉ làm nó nghe giống họ người Scotland.
++ It was a joke that won a vote for the name of a research ship. | Đúng: 124.109 phiếu.
+- It is a ship that broke in the ice. | Sai: bài không nói vậy.
+> And did the ship really get that name?
+- Yes, the captain says it on the radio every day. | Sai: đó chỉ là tưởng tượng.
+- No, the vote was started again from the beginning. | Sai: không có lần bỏ phiếu thứ hai.
++ No, but its little submarine did. | Đúng: tàu mang tên Sir David Attenborough.
+= Perfect. Our machine will be Measury McMeasureface.
 `);

@@ -159,3 +159,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.26.1** (2026-12-25): Check my text: nút Real sentences cho xem câu thật dùng cụm đã sửa (`DECISIONS.md` §77).
 - **v0.26.2** (2026-12-25): Check my text: thêm khoảng 30 luật nữa (thì quá khứ có mốc thời gian, will be + động từ, these + số ít…) (`DECISIONS.md` §78).
 - **v0.27** (2026-12-25): **Read an email**: dán email nhận được để xem người ta nhờ gì, hạn chót khi nào, nghĩa từng từ và cụm từ; mở sẵn thư trả lời. Mọi từ cơ bản trong bài đọc nay bấm vào đều có nghĩa; sửa lỗi asked hiện nghĩa của as (`DECISIONS.md` §79).
+- **v0.27.1** (2026-12-25): bốn chuyện mới: chương trình truyền hình dài bảy tiếng, quán cà phê sửa đồ, mắt mèo trên đường, con tàu suýt mang tên Boaty McBoatface; mạch **Things You Never Notice** (`DECISIONS.md` §80).

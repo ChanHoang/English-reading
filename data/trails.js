@@ -210,6 +210,7 @@ a2-p2-36 | Một phát minh cứu người, và họ cho không.
 b1-p1-20 | Lần đầu tiên khách được tự lấy hàng trên kệ.
 b1-p1-38 | Hãng lốp xe phát sách miễn phí về… nơi ăn ngủ.
 b1-p2-24 | Bốn từ quảng cáo và một viên đá.
+b1-p2-36 | Họ hỏi ý công chúng, rồi lúng túng vì câu trả lời.
 b1-p3-17 | Thử nếm với gần hai trăm nghìn người, và vẫn đoán sai.
 b2-p2-07 | Chai trong suốt nói điều mà quảng cáo không nói được.
 b2-p2-49 | Ông biến mua sắm thành buổi diễn, và không biết dừng.
@@ -229,4 +230,15 @@ b1-p2-32 | Cây vĩ cầm từ hộp sơn cũ.
 b1-p2-34 | Bảy mươi quyển sách và một con lừa.
 ? They had no money, but they had … ; Instead of buying …, they used … ; In my town, we could …
 ! In Brazil, a mechanic used an old bottle and some water to bring sunlight into his workshop. In Lima, families catch water from the fog with a plastic net. In Zimbabwe, a doctor had no money for more experts, so he asked grandmothers to listen. All of them first looked at the things and people that were already there. I think that is the secret: do not only ask what is missing, ask what you have.
+
+# design | Things You Never Notice | What makes a design good? | Điều gì làm nên một thiết kế hay?
+= Đồ thiết kế hay thì ít ai để ý, vì nó chỉ lặng lẽ làm việc. Các chuyện này nhìn vào cái góc bo, hàng răng nhỏ, khối cao su, và cả những món không ai mở ra sửa được.
+a2-p2-33 | Đếm từng bước chân trong bếp.
+a2-p2-53 | Vì sao có những món đồ không thể mở ra để sửa?
+a2-p3-03 | Một cái góc vuông, và một bài học rất đắt.
+b1-p2-23 | Khoảng ba mươi năm thất bại trước khi cái khóa thôi tự bung.
+b1-p2-35 | Càng bị xe cán, nó càng sạch.
+b2-p3-05 | Đọc được từ mọi góc, kể cả khi bị bẩn.
+? A good design … ; When it works well, people … ; The designer understood that …
+! A good design is often one that nobody notices. The round corner of a plane window looks simple, but it was learned from a terrible mistake. Percy Shaw put glass eyes in the road, and the wheels of the cars keep them clean. He did not fight the rain; he used it. But a good design should also be easy to repair. If a machine is closed with glue, somebody forgot the person who will own it in five years.
 `);

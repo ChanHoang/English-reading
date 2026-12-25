@@ -1047,3 +1047,10 @@ Yêu cầu của chủ dự án và cách làm:
 - Thêm nghĩa thường gặp cho khoảng 90 từ và 110 dạng từ (`EI.basic`, `EI.basicForms` trong `data/basic.js`).
 - Tra từ nhanh hơn: bảng nghĩa không còn dựng lại mỗi lần bấm trong lúc nội dung đang tải.
 - v0.38.1: thêm nghĩa cho 139 tên nước, quốc tịch, thành phố, hành tinh hay gặp (American có trong 126 bài nhưng trước đây chỉ hiện “có thể là tên riêng”), và nghĩa thứ hai cho 22 từ (heat = nhiệt; làm nóng…). Lấy mẫu lại 130 từ ngẫu nhiên: chỉ tên riêng là không có nghĩa.
+
+## 100. v0.39: Check my text cho lời giới thiệu công ty và tin nhắn cho bạn (2026-12-25)
+
+- Hai đoạn mới nữa (giới thiệu công ty, tin nhắn kể chuyện cuối tuần và Tết): lần đo đầu chỉ 14/50 câu có lỗi. Cộng cả mười đoạn trong buổi tối: **122/278 (44%)**. Câu trong Info vẫn nói đúng mức này; không ghi con số cao hơn.
+- Thêm khoảng 35 luật: danh từ số ít + động từ sau Sometimes, So, But…; câu thiếu be (the dimension out of tolerance); in charge of; from … to; everyone + động từ -s; one week before Tet; come to Vietnam…
+- Sửa một chỗ báo sai: “before use” là đúng, không đổi thành “before using”. Tên món ăn Việt Nam (banh chung, pho…) không bị coi là sai chính tả.
+- 0 báo nhầm trên 250 câu đúng viết riêng; bộ kiểm tra có 1.186 câu.

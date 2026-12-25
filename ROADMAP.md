@@ -48,6 +48,7 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 | v0.36 | Máy đọc kỹ hơn, đợt bốn; bản dịch | Check my text đọc thêm tám đoạn mới; đối chiếu bản dịch của mọi bài (`DECISIONS.md` §97) | Xong (2026-12-25) |
 | v0.37 | Nói, và dễ dùng hơn | Practice a call có 18 cuộc; kiểm tra khả năng tiếp cận trên 21 màn hình (`DECISIONS.md` §98) | Xong (2026-12-25) |
 | v0.38 | Nghĩa của từ | Bấm một từ thấy nghĩa thường gặp trước; sửa khoảng 530 dạng từ (`DECISIONS.md` §99) | Xong (2026-12-25) |
+| v0.39 | Máy đọc kỹ hơn, đợt năm | Check my text cho lời giới thiệu công ty và tin nhắn (`DECISIONS.md` §100) | Xong (2026-12-25) |
 
 **Pass 3** (chủ dự án, 2026-11-29): giữ nguyên số từ của mỗi bài Pass 1; thay vì giảm từ, thêm một lượt chuyện mới chỉ dùng từ đã học, chọn chuyện lạ và có ích để đọc thấy hứng thú. Quy định ở `tasks/v0.11.md`.
 
@@ -191,3 +192,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.37** (2026-12-25): Practice a call có 18 cuộc (thêm: lỗ ngoài dung sai, đánh giá phòng đo, sửa máy CMM, đón khách, phòng khám, trễ chuyến bay); sửa các lỗi tiếp cận (`DECISIONS.md` §98).
 - **v0.38** (2026-12-25): sửa nghĩa hiện ra khi bấm một từ: khoảng 530 dạng từ trước đây hiện nghĩa hiếm hoặc nghĩa của bài khác (`DECISIONS.md` §99).
 - **v0.38.1** (2026-12-25): thêm nghĩa cho 139 tên nước, quốc tịch, thành phố hay gặp, và nghĩa thứ hai cho 22 từ (`DECISIONS.md` §99).
+- **v0.39** (2026-12-25): Check my text thêm khoảng 35 luật cho lời giới thiệu công ty và tin nhắn; mười đoạn mới trong buổi tối, lần đo đầu 44% (`DECISIONS.md` §100).

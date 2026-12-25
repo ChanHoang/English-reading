@@ -1104,7 +1104,100 @@ Please attach the photos to the email.|
 The attached file is too large.|
 I hurt my leg when I fell down the stairs.|
 I felt tired after the trip.|
-The road was covered with snow.|`.split('\n').map(l => l.split('|')); let miss = 0;
+The road was covered with snow.|
+Our company was established since 2005.|Our company was established in 2005.
+We have about 500 employee and three factories.|We have about 500 employees and three factories.
+The main product of us is plastic case for power tools.|Our main product is plastic case for power tools.
+I am in charge the measuring room.|I am in charge of the measuring room.
+Every day we receive many sample from production.|Every day we receive many samples from production.
+First, we must check the temperature of room.|First, we must check the temperature of the room.
+It should be from 21 until 25 degrees.|It should be from 21 to 25 degrees.
+Then the samples are put on the table for cooling down.|Then the samples are put on the table to cool down.
+If the dimension out of tolerance, we inform the leader.|If the dimension is out of tolerance, we inform the leader.
+He will decide to stop the machine or no.|He will decide to stop the machine or not.
+Sometimes the problem come from the material.|Sometimes the problem comes from the material.
+Other problem is short shot.|Another problem is short shot.
+But if the pressure is too much high, the part will have flash.|But if the pressure is too high, the part will have flash.
+We also check the color by our eyes.|We also check the color by eye.
+The color must be same with the standard sample.|The color must be the same as the standard sample.
+All of data is saved in the computer.|All the data is saved in the computer.
+At the end of each month, we make a report for show the trend.|At the end of each month, we make a report to show the trend.
+The manager will review the report and gives his comment.|The manager will review the report and give his comment.
+Last year we reduced the scrap rate from 5% down 2%.|Last year we reduced the scrap rate from 5% down to 2%.
+This is a good result that make everyone happy.|This is a good result that makes everyone happy.
+In the future, we want to use more robot.|In the future, we want to use more robots.
+I hope that my English will be better for talk with customers.|I hope that my English will be better for talking with customers.
+My boss often encourage me to join the meeting.|My boss often encourages me to join the meeting.
+I am still nervous when speak in front of many people.|I am still nervous when speaking in front of many people.
+What do you do in last weekend?|What did you do last weekend?
+They feel boring because they don't know anyone here.|They feel bored because they don't know anyone here.
+He said it was cheap than he thought.|He said it was cheaper than he thought.
+My mother is scared of snake so she waited outside.|My mother is scared of snakes so she waited outside.
+In Sunday morning they went back home by train.|On Sunday morning they went back home by train.
+I felt a little sad when they left away.|I felt a little sad when they left.
+On this day everyone come back home and eat together.|On this day everyone comes back home and eat together.
+We usually clean the house before Tet one week.|We usually clean the house one week before Tet.
+My mother makes many kind of traditional cakes.|My mother makes many kinds of traditional cakes.
+If you come Vietnam in Tet, you can try it.|If you come to Vietnam in Tet, you can try it.
+The traffic is also less crowded than usually.|The traffic is also less crowded than usual.
+Let me know if you want visit my hometown.|Let me know if you want to visit my hometown.
+It is about 100 kilometers far from Hanoi.|It is about 100 kilometers from Hanoi.
+The road is good so it only takes two hours by driving.|The road is good so it only takes two hours by car.
+I will show you around and introduce you with my family.|I will show you around and introduce you to my family.
+They would be very happy to meeting you.|They would be very happy to meet you.
+See you soon and take care yourself!|See you soon and take care of yourself!
+The bus stops near my house every hour.|
+My boss often travels for work.|
+The wet material makes bubbles.|
+The rescue work took three days.|
+The camera cost ninety dollars.|
+Our customer in Germany uses this part.|
+The product of this process is a clear liquid.|
+We are in charge of the measuring room.|
+We are open from 8 until 5.|
+Keep the temperature from 21 to 25 degrees.|
+Is it red or not?|
+The answer was a simple yes or no.|
+Which machine makes this part?|
+Does the machine make a noise?|
+I heard the machine make a strange noise.|
+The operators often make small mistakes.|
+The team often works late.|
+This color is the same as the sample.|
+All of the data is saved here.|
+Most people like it.|
+Some of us stayed late.|
+She will check the report and give her comment.|
+The part that needs repair is on the table.|
+The machines that make these parts are old.|
+I need more time.|
+We need more parts for the test.|
+What did you do last weekend?|
+What do you do on weekends?|
+I am not used to living in the city.|
+I didn't use to like coffee.|
+Many of these photos are old.|
+Much of this is true.|
+We have a plan to visit them.|
+We plan to visit them at Tet.|
+On this day, everyone comes home.|
+Everyone wants to come.|
+We cleaned the house one week before Tet.|
+She makes many kinds of cakes.|
+This is a different kind of problem.|
+He came to Vietnam last year.|
+She lives far from the office.|
+The office is ten kilometers from here.|
+I will introduce you to my boss.|
+They are happy to meet you.|
+I am used to working at night.|
+He is good at speaking in public.|
+My English is better for reading than for speaking.|
+The glass broke when it fell.|
+The process takes two hours.|
+This class starts at seven.|
+Dry the material for four hours before use.|
+Clean the gauge before use.|`.split('\n').map(l => l.split('|')); let miss = 0;
 PAIRS.forEach(([w, r]) => { const x = EI.check(w).filter(q => q.n), got = x.length ? EI.checkFix(w, x[0]) : ''; if (got !== r) { miss++; console.log('PAIR ' + w + ' -> ' + (got || '(no remark)') + ' ; expected ' + (r || '(no remark)')); } });
 console.log(PAIRS.length - miss + ' of ' + PAIRS.length + ' typical sentences');
 console.log('false alarms ' + bad + ' in ' + n + ' correct sentences (' + (bad / n * 100).toFixed(2) + '%), hits ' + hit + ' of ' + all + ' wrong sentences');

@@ -1209,6 +1209,57 @@ EI.imgIndex = {
 "q": "Mahalaxmi Dhobi Ghat Mumbai",
 "tv": "797fd1eb"
 },
+"a2-p2-40": {
+"q": "Liter of Light bottle roof",
+"f": ""
+},
+"a2-p2-41": {
+"f": "a2-p2-41.webp",
+"v": "8288ae1a",
+"w": 960,
+"h": 640,
+"t": "Tuvalu Funafuti Atoll.JPG",
+"by": "Gabriella Jacobi",
+"lic": "CC BY-SA 3.0",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Tuvalu_Funafuti_Atoll.JPG",
+"q": "Funafuti atoll aerial",
+"tv": "8288ae1a"
+},
+"a2-p2-42": {
+"f": "a2-p2-42.webp",
+"v": "038fd8da",
+"w": 960,
+"h": 540,
+"t": "Havana residential houses.jpg",
+"by": "Jan Pešula",
+"lic": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"src": "https://commons.wikimedia.org/wiki/File:Havana_residential_houses.jpg",
+"q": "Havana street residential buildings",
+"tv": "038fd8da"
+},
+"a2-p2-43": {
+"f": "a2-p2-43.webp",
+"v": "2a446cee",
+"w": 960,
+"h": 891,
+"t": "Marshall Islands stick chart, Rebbelib type. LOC 2010586182.jpg",
+"by": "Unknown author",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Marshall_Islands_stick_chart,_Rebbelib_type._LOC_2010586182.jpg",
+"q": "Marshall Islands stick chart",
+"tv": "2a446cee"
+},
+"a2-p2-44": {
+"q": "atrapanieblas fog collection net Peru",
+"f": ""
+},
+"a2-p2-45": {
+"q": "Harare Zimbabwe wooden bench",
+"f": ""
+},
 "a2-p3-01": {
 "f": "a2-p3-01.webp",
 "v": "e4d71b28",

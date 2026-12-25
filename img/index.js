@@ -1210,8 +1210,17 @@ EI.imgIndex = {
 "tv": "797fd1eb"
 },
 "a2-p2-40": {
-"q": "Liter of Light bottle roof",
-"f": ""
+"f": "a2-p2-40.webp",
+"v": "101fb3ff",
+"w": 716,
+"h": 960,
+"t": "Moserlamp.jpg",
+"by": "Leems330",
+"lic": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Moserlamp.jpg",
+"q": "Liter of Light",
+"tv": "101fb3ff"
 },
 "a2-p2-41": {
 "f": "a2-p2-41.webp",
@@ -1253,12 +1262,30 @@ EI.imgIndex = {
 "tv": "2a446cee"
 },
 "a2-p2-44": {
-"q": "atrapanieblas fog collection net Peru",
-"f": ""
+"f": "a2-p2-44.webp",
+"v": "321282a3",
+"w": 960,
+"h": 661,
+"t": "Fog in the cabin of an AirAsia Airbus A320.jpg",
+"by": "Xu Zheng",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Fog_in_the_cabin_of_an_AirAsia_Airbus_A320.jpg",
+"q": "fog collection net",
+"tv": "321282a3"
 },
 "a2-p2-45": {
-"q": "Harare Zimbabwe wooden bench",
-"f": ""
+"f": "a2-p2-45.webp",
+"v": "de9d372e",
+"w": 960,
+"h": 685,
+"t": "Harare - Harare3492.jpg",
+"by": "lumoplank",
+"lic": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"src": "https://commons.wikimedia.org/wiki/File:Harare_-_Harare3492.jpg",
+"q": "Harare street",
+"tv": "de9d372e"
 },
 "a2-p3-01": {
 "f": "a2-p3-01.webp",

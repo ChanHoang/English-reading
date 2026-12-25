@@ -518,15 +518,15 @@ EI.imgIndex = {
 },
 "a2-p1-44": {
 "f": "a2-p1-44.webp",
-"v": "11cd4685",
+"v": "87937c58",
 "w": 960,
-"h": 720,
-"t": "August 2007 capsule hotel in Osaka.jpg",
-"by": "Syced",
-"lic": "CC0",
-"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-"src": "https://commons.wikimedia.org/wiki/File:August_2007_capsule_hotel_in_Osaka.jpg",
-"q": "capsule hotel Japan | capsule hotel"
+"h": 540,
+"t": "Capsule hotel.jpg",
+"by": "Trueshow111",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Capsule_hotel.jpg",
+"q": "capsule hotel Tokyo | capsule inn"
 },
 "a2-p1-45": {
 "f": "a2-p1-45.webp",
@@ -1334,15 +1334,15 @@ EI.imgIndex = {
 },
 "a2-p3-19": {
 "f": "a2-p3-19.webp",
-"v": "e9e73b91",
+"v": "4966d9df",
 "w": 960,
-"h": 611,
-"t": "Tsukuba Express station.jpg",
-"by": "Polimerek",
-"lic": "CC BY-SA 3.0",
-"lu": "https://creativecommons.org/licenses/by-sa/3.0",
-"src": "https://commons.wikimedia.org/wiki/File:Tsukuba_Express_station.jpg",
-"q": "Tsukuba Express train | Tsukuba Express"
+"h": 640,
+"t": "TX Series-2000-2669 Route-map.jpg",
+"by": "MaedaAkihiko",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:TX_Series-2000-2669_Route-map.jpg",
+"q": "TX-2000 series train | Tsukuba Express TX"
 },
 "a2-p3-20": {
 "f": "a2-p3-20.webp",
@@ -2318,15 +2318,15 @@ EI.imgIndex = {
 },
 "b1-p2-29": {
 "f": "b1-p2-29.webp",
-"v": "1b9a63ad",
-"w": 640,
-"h": 480,
-"t": "The Beehive Flash - geograph.org.uk - 714340.jpg",
-"by": "Christine Westerback",
-"lic": "CC BY-SA 2.0",
-"lu": "https://creativecommons.org/licenses/by-sa/2.0",
-"src": "https://commons.wikimedia.org/wiki/File:The_Beehive_Flash_-_geograph.org.uk_-_714340.jpg",
-"q": "beehive fence | African bush elephant Tsavo"
+"v": "3bac5224",
+"w": 960,
+"h": 640,
+"t": "079 Herd of African bush elephants drinking in Etosha National Park Photo by Giles Laurent.jpg",
+"by": "Giles Laurent",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:079_Herd_of_African_bush_elephants_drinking_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
+"q": "African elephant herd | African elephant"
 },
 "b1-p2-30": {
 "f": "b1-p2-30.webp",
@@ -2390,15 +2390,15 @@ EI.imgIndex = {
 },
 "b1-p3-05": {
 "f": "b1-p3-05.webp",
-"v": "1d4c4605",
+"v": "7a0463f9",
 "w": 960,
-"h": 720,
-"t": "Chocolate Coated Marshmallows @ Melba’s Chocolate Factory 7Aug23.jpg",
-"by": "RegionVisitor90",
-"lic": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Chocolate_Coated_Marshmallows_@_Melba%E2%80%99s_Chocolate_Factory_7Aug23.jpg",
-"q": "marshmallows"
+"h": 1052,
+"t": "Roasted-Marshmallow.jpg",
+"by": "Evan-Amos",
+"lic": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"src": "https://commons.wikimedia.org/wiki/File:Roasted-Marshmallow.jpg",
+"q": "roasted marshmallow | marshmallow campfire"
 },
 "b1-p3-06": {
 "f": "b1-p3-06.webp",
@@ -3291,15 +3291,15 @@ EI.imgIndex = {
 },
 "b2-p1-61": {
 "f": "b2-p1-61.webp",
-"v": "551c74cd",
+"v": "1c5c7f53",
 "w": 960,
-"h": 360,
-"t": "Billiard balls in art AE149N515 0017.jpg",
-"by": "Fondo Antiguo de la Biblioteca de la Universidad de Sevilla",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:Billiard_balls_in_art_AE149N515_0017.jpg",
-"q": "billiard balls"
+"h": 638,
+"t": "Château de Malmaison - Salle de billard 001.jpg",
+"by": "Moonik",
+"lic": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Malmaison_-_Salle_de_billard_001.jpg",
+"q": "billiard table | pool balls"
 },
 "b2-p1-62": {
 "f": "b2-p1-62.webp",
@@ -3950,15 +3950,15 @@ EI.imgIndex = {
 },
 "b2-p3-05": {
 "f": "b2-p3-05.webp",
-"v": "89ca25cb",
-"w": 960,
-"h": 960,
-"t": "Qr Code Free.png",
-"by": "Superplural",
-"lic": "CC BY 4.0",
-"lu": "https://creativecommons.org/licenses/by/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Qr_Code_Free.png",
-"q": "QR code"
+"v": "76c6f305",
+"w": 864,
+"h": 1184,
+"t": "QR code guestbook sign at a wedding.png",
+"by": "Flrngrds",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:QR_code_guestbook_sign_at_a_wedding.png",
+"q": "QR code sign | QR code phone"
 },
 "b2-p3-06": {
 "f": "b2-p3-06.webp",
@@ -4178,15 +4178,15 @@ EI.imgIndex = {
 },
 "car-09": {
 "f": "car-09.webp",
-"v": "135546c3",
+"v": "3a383780",
 "w": 960,
-"h": 992,
-"t": "Interviewees queueing for social worker interview at Xibeiwang Town (20220914080525).jpg",
-"by": "N509FZ",
-"lic": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Interviewees_queueing_for_social_worker_interview_at_Xibeiwang_Town_(20220914080525).jpg",
-"q": "job interview"
+"h": 654,
+"t": "Jimmy Carter at his desk in the Oval Office - NARA - 176976.tif",
+"by": "Unknown author Unknown author or not provided",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Jimmy_Carter_at_his_desk_in_the_Oval_Office_-_NARA_-_176976.tif",
+"q": "interview office desk | office handshake"
 },
 "car-10": {
 "f": "car-10.webp",
@@ -4214,15 +4214,15 @@ EI.imgIndex = {
 },
 "car-12": {
 "f": "car-12.webp",
-"v": "a9b764a7",
-"w": 600,
-"h": 473,
-"t": "Rex Shoe Factory, New Orleans 1917 - Workers in Sample Room.jpg",
-"by": "Mr. Covert",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:Rex_Shoe_Factory,_New_Orleans_1917_-_Workers_in_Sample_Room.jpg",
-"q": "factory floor workers | factory floor"
+"v": "354edfb5",
+"w": 960,
+"h": 720,
+"t": "Meeting room in the Institution of Civil Engineers 2025-10-03.jpg",
+"by": "Matt From London",
+"lic": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Meeting_room_in_the_Institution_of_Civil_Engineers_2025-10-03.jpg",
+"q": "engineers meeting | team meeting office"
 },
 "car-13": {
 "f": "car-13.webp",
@@ -4310,14 +4310,14 @@ EI.imgIndex = {
 },
 "car-20": {
 "f": "car-20.webp",
-"v": "03d332bc",
+"v": "7b10ca0f",
 "w": 960,
-"h": 720,
-"t": "Ishikawa Diagram.png",
-"by": "Prabhachatterji , Originally by K. Ishikawa",
-"lic": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Ishikawa_Diagram.png",
-"q": "Ishikawa diagram | fishbone diagram"
+"h": 552,
+"t": "Fishbone-root-cause-analysis.png",
+"by": "Arpitadey30",
+"lic": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"src": "https://commons.wikimedia.org/wiki/File:Fishbone-root-cause-analysis.png",
+"q": "fishbone diagram | cause and effect diagram"
 }
 };

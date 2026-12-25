@@ -1263,16 +1263,16 @@ EI.imgIndex = {
 },
 "a2-p2-44": {
 "f": "a2-p2-44.webp",
-"v": "321282a3",
+"v": "4cea2d2a",
 "w": 960,
-"h": 661,
-"t": "Fog in the cabin of an AirAsia Airbus A320.jpg",
-"by": "Xu Zheng",
-"lic": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Fog_in_the_cabin_of_an_AirAsia_Airbus_A320.jpg",
-"q": "fog collection net",
-"tv": "321282a3"
+"h": 640,
+"t": "Atrapanieblas en Alto Patache.jpg",
+"by": "Pontificia Universidad Católica de Chile",
+"lic": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Atrapanieblas_en_Alto_Patache.jpg",
+"q": "Atrapanieblas",
+"tv": "4cea2d2a"
 },
 "a2-p2-45": {
 "f": "a2-p2-45.webp",
@@ -1286,6 +1286,45 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Harare_-_Harare3492.jpg",
 "q": "Harare street",
 "tv": "de9d372e"
+},
+"a2-p2-46": {
+"f": "a2-p2-46.webp",
+"v": "159319a0",
+"w": 640,
+"h": 480,
+"t": "Arbre-du-tenere-1961.jpg",
+"by": "Michel Mazeau",
+"lic": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Arbre-du-tenere-1961.jpg",
+"q": "Arbre du Ténéré",
+"tv": "159319a0"
+},
+"a2-p2-48": {
+"f": "a2-p2-48.webp",
+"v": "7bbee663",
+"w": 960,
+"h": 720,
+"t": "Apia clock tower, Samoa - August 2016.jpg",
+"by": "Rickard Törnblad",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Apia_clock_tower,_Samoa_-_August_2016.jpg",
+"q": "Apia clock tower",
+"tv": "7bbee663"
+},
+"a2-p2-49": {
+"f": "a2-p2-49.webp",
+"v": "a6f1b09f",
+"w": 960,
+"h": 720,
+"t": "TermitiereBurkinaFaso.JPG",
+"by": "Bsm15",
+"lic": "CC BY-SA 3.0",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/",
+"src": "https://commons.wikimedia.org/wiki/File:TermitiereBurkinaFaso.JPG",
+"q": "termite mound Burkina Faso",
+"tv": "a6f1b09f"
 },
 "a2-p3-01": {
 "f": "a2-p3-01.webp",

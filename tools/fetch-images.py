@@ -23,6 +23,7 @@ INDEX = os.path.join(IMG, 'index.js')
 API = 'https://commons.wikimedia.org/w/api.php'
 UA = 'EnglishImproveBot/1.0 (https://github.com/ChanHoang/English-reading; static learning site)'
 WIDTH = 960
+START, BUDGET = time.time(), 20 * 60   # stop after 20 minutes and keep what was fetched (the job is cancelled at 30); the next run continues
 
 
 def items():
@@ -217,12 +218,18 @@ def main():
         del ix[k]
         print('removed', k)
     for it in todo_fetch:
+        if time.time() - START > BUDGET:
+            print('time budget used, the rest waits for the next run')
+            break
         try:
             fetch(it, ix)
         except Exception as e:  # noqa: BLE001 - one bad file must not stop the others
             print('FAILED', it['id'], it['file'], e)
         time.sleep(1)
     for i, it in enumerate(todo_auto):
+        if time.time() - START > BUDGET:
+            print('time budget used, the rest waits for the next run')
+            break
         try:
             auto(it, ix)
         except Exception as e:  # noqa: BLE001

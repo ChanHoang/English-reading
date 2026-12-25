@@ -1163,4 +1163,23 @@ chat: Thảo
 # b2-p2-38
 fix: Earl Tupper’s plastic bowls were excellent, but they did not sell well in [homes|stores|schools|hotels|Chúng nằm trên kệ cửa hàng.]. The problem was the lid: you had to let a little [water|air|soup|light|Phải cho một chút không khí thoát ra.] out before it worked. Brownie Wise showed people how to do this at parties in their own homes.
 In 1951, Tupper took the bowls out of the shops and made her [his secretary|vice president|his driver|a model|Bà thành phó chủ tịch.]. She was the first woman on the cover of Business Week. But in 1958 she [left happily|was dismissed|bought the company|retired early|Bà bị sa thải.]. She had no contract, and she owned [half|no part|all|most|Bà không có cổ phần nào.] of the company.
+# b2-p2-39
+ev: Blanc begins to check the quality of guns for the army. / He builds locks from mixed parts in front of visitors. / An angry crowd destroys his workshop. / Whitney shows specially prepared guns to the president. / John Hall produces guns whose parts can all be exchanged.
+chat: Trung
+> Our new supplier says: “Don’t worry, each cover fits its box. We rub every pair by hand until it’s perfect!” Sounds great, no?
+- Great! If every pair is made by hand, the customer can change any cover for any other. | Sai: làm theo cặp thì không lắp lẫn được.
+- It’s perfect. Hand work is the only way to make parts that can be exchanged. | Sai ngược: đó là cách cũ trước Blanc.
++ Careful. If one cover breaks, a new one won’t fit. The parts should fit a gauge, not a partner. | Đúng: ý chính của Blanc.
+> Oh. How can I test that when I visit them?
++ Take ten boxes apart, mix the covers, and put them together again at random. | Đúng: cách trình diễn năm 1785.
+- Ask them to show you one finished box and look at it carefully from all sides. | Sai: không chứng minh được lắp lẫn.
+- Let them choose the ten best pairs before you come, so nobody is embarrassed. | Sai: giống màn trình diễn của Whitney.
+> They offered to prepare a demonstration for me with special samples. Should I accept?
+- Yes, prepared samples are the most honest ones, as Eli Whitney showed. | Sai: súng của Whitney được chuẩn bị sẵn.
++ Better choose the parts yourself. Whitney’s famous show worked because the guns were prepared. | Đúng: đoạn về Whitney.
+- Yes, but only if the president of the company is watching. | Sai: người xem không làm mẫu trung thực hơn.
+= OK. I’m bringing my own box, and I’m going to shake it.
+# b2-p2-40
+fix: In 1844, two railroads met at Gloucester. Their rails did not have the same [color|distance|length|weight|Khoảng cách giữa hai ray khác nhau.] between them, so all goods had to be moved from one train to the other. Brunel’s rails were [narrower|wider|older|cheaper|Khổ của Brunel rộng hơn.] than the others.
+In 1845, experts arranged a test, and Brunel’s engine [lost|won|exploded|stopped|Đầu máy Ixion thắng.]. But the law of 1846 chose the other size, because there was already much [less|more|newer|better|Đường hẹp nhiều hơn hẳn.] of it. In May 1892, more than four thousand men changed the last wide lines in one [year|weekend|month|hour|Chỉ trong một kỳ cuối tuần.].
 `);

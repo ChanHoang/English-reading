@@ -1,0 +1,27 @@
+name: Check the source links
+
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: 'Only these links (separated by spaces); empty = every link in the stories'
+        required: false
+  schedule:
+    - cron: '17 3 2 * *'
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            tools
+            data/readings
+      - run: python3 tools/check-links.py $URLS
+        env:
+          URLS: ${{ inputs.urls }}

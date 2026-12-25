@@ -1,0 +1,48 @@
+"""Do the source links of the stories still open?  Runs on GitHub Actions (Check the source links), by hand or once a month.
+
+  python3 tools/check-links.py                 every link in data/readings
+  python3 tools/check-links.py https://…  …    only these links (used before a new story is merged)
+
+A page that answers 401, 403, 405, 406, 429 or 999 exists but does not let programs in: listed as "closed to programs", not as broken.
+Prints the title of each page that was asked for by hand, so that a wrong address with a right status can be seen, too."""
+import concurrent.futures as cf, glob, html, re, sys, urllib.error, urllib.request
+
+UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36'
+CLOSED = {401, 402, 403, 405, 406, 418, 429, 451, 503, 999}
+
+def links():
+    out = {}
+    for f in sorted(glob.glob('data/readings/*.js')):
+        s = open(f, encoding='utf-8').read()
+        for u in re.findall(r"\bu: '([^']+)'", s): out.setdefault(u, []).append(f[14:-3])
+    return out
+
+def look(u):
+    err = ''
+    for _ in range(2):
+        try:
+            r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': UA, 'Accept': 'text/html,*/*', 'Accept-Language': 'en'}), timeout=25)
+            b = r.read(200_000).decode('utf-8', 'replace')
+            t = re.search(r'<title[^>]*>(.*?)</title>', b, re.S | re.I)
+            return u, r.status, html.unescape(re.sub(r'\s+', ' ', t.group(1)).strip())[:110] if t else '', r.url
+        except urllib.error.HTTPError as e: return u, e.code, '', ''
+        except Exception as e: err = type(e).__name__ + ' ' + str(e)[:80]
+    return u, 0, err, ''
+
+def main():
+    asked = [a for a in sys.argv[1:] if a.startswith('http')]
+    by = {} if asked else links()
+    todo = asked or list(by)
+    with cf.ThreadPoolExecutor(16) as ex: res = list(ex.map(look, todo))
+    gone = [r for r in res if r[1] in (404, 410) or r[1] == 0 or (500 <= r[1] and r[1] not in CLOSED)]
+    shut = [r for r in res if r[1] in CLOSED]
+    if asked:
+        for u, st, t, end in res: print(st, '|', t, '|', u, '' if not end or end == u else '-> ' + end)
+        return
+    print(f'{len(todo)} links: {len(res) - len(gone) - len(shut)} open, {len(shut)} closed to programs, {len(gone)} broken')
+    for u, st, t, _ in sorted(gone, key=lambda r: by[r[0]][0]): print('BROKEN', st or t, ' '.join(by[u]), u)
+    # an address that now leads to the front page of the site has usually lost its article
+    for u, st, t, end in res:
+        if st == 200 and re.fullmatch(r'https?://[^/]+/?', end or '') and not re.fullmatch(r'https?://[^/]+/?', u): print('FRONT PAGE', ' '.join(by[u]), u)
+
+main()

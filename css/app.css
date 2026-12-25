@@ -445,3 +445,6 @@ details.note summary{cursor:pointer;font-weight:600}
 @media (prefers-color-scheme:dark){ :root:not([data-theme=light]):not([data-theme=sepia]) .cue .pic{background:#f4f6f8} }
 @media (max-width:560px){ .stages{gap:.2rem} .stages button{padding:.3rem .55rem} .cue .pic img{width:1.5rem;height:1.5rem} }
 .pin{outline:none} .pin:focus-visible circle{stroke:var(--ink);fill:var(--mark)}
+/* v0.22: speaking */
+.spk{display:flex;flex-direction:column;gap:.6rem} .rhy{display:grid;grid-template-columns:3.4rem minmax(0,1fr);gap:.2rem .6rem;align-items:center;font-size:.82em;color:var(--muted)}
+.wave{display:block;width:100%;height:2.4rem} .wave path{stroke-width:1.1;stroke-linecap:round;fill:none;stroke:var(--accent)} .wave.y path{stroke:var(--gram)}

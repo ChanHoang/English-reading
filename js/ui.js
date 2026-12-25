@@ -98,6 +98,8 @@ function render() {
   const detail = !((v === 'vocab' && !c.w) || (v === 'grammar' && !c.gid) || (v === 'reading' && !c.rid));
   const focus = v === 'reading' && c.rid && c.focus;
   const canBack = (v === 'vocab' && c.w) || (v === 'grammar' && c.gid) || (v === 'reading' && (c.rid || c.tid)) || v === 'listen' || v === 'scan' || v === 'settings' || v === 'info';
+  let wait = null; const soft = f => { try { return f(); } catch (e) { if (e !== EI.WAIT) throw e; wait = EI.waitId; return '<div class="page">' + (partErr ? '<p class="vi">Không tải được nội dung chuyện này. Kiểm tra mạng rồi thử lại.</p><div><button class="btn primary" data-a="again">Try again</button></div>' : '<p class="vi">Loading the story…</p>') + '</div>'; } };
+  const listH = noList ? '' : soft(listHTML), mainH = soft(mainHTML);
   $('#app').innerHTML =
     '<div class="shell s-' + sec + (noList ? ' no-list' : '') + (detail ? ' detail' : '') + (focus ? ' focus' : '') + '">' +
     '<header class="topbar">' + (canBack ? '<button class="btn ghost small" data-a="back" aria-label="Up to the list">List</button>' : '') +
@@ -109,15 +111,17 @@ function render() {
       '<div class="grow"></div>' +
       '<button class="nav' + (v === 'settings' ? ' on' : '') + '" data-a="go" data-v="settings">' + ic('gear') + 'Settings</button>' +
       '<button class="nav' + (v === 'info' ? ' on' : '') + '" data-a="go" data-v="info">' + ic('info') + 'Info<span class="ver">' + EI.VERSION + '</span></button></nav>' +
-    '<aside class="list" aria-label="List">' + (noList ? '' : '<div class="lbar desk-only">' + navHTML() + '</div>' + listHTML()) + '</aside>' +
-    '<main class="main" id="main">' + (noList ? '<div class="lbar mbar desk-only">' + navHTML() + '</div>' : '') + mainHTML() + '</main>' +
+    '<aside class="list" aria-label="List">' + (noList ? '' : '<div class="lbar desk-only">' + navHTML() + '</div>' + listH) + '</aside>' +
+    '<main class="main" id="main">' + (noList ? '<div class="lbar mbar desk-only">' + navHTML() + '</div>' : '') + mainH + '</main>' +
     '<nav class="tabs" aria-label="Main menu">' + NAV.map(([k, t]) => '<button class="tab' + (sec === k ? ' on' : '') + '" data-a="go" data-v="' + k + '">' + ic(k) + t + '</button>').join('') + '</nav></div>';
-  const L = v === 'reading' && c.rid && S.lessons[c.rid];
+  if (wait) { if (!partErr) partOf(wait).then(() => { if (S.cur === c) keep(); }, () => { partErr = true; if (S.cur === c) keep(); }); return; }
+  partErr = false; const L = v === 'reading' && c.rid && S.lessons[c.rid];
   if (v === 'reading' && !c.rid && c.level !== CAR) afterLib();
   if (L && L.stage === 'read') { const m = $('#main'); if (L.scroll) m.scrollTop = L.scroll; m.onscroll = () => { L.scroll = m.scrollTop; paintRead(); }; paintRead(); paintPlayer(); if (sh) drawSheet(); }
   if (v === 'listen') paintListen();
   const inp = $('#ans'); if (inp && !inp.disabled && !matchMedia('(max-width:820px)').matches) inp.focus();
 }
+A.again = () => { partErr = false; render(); };
 function listHTML() {
   const v = S.cur.v;
   if (v === 'vocab') return lVocab();
@@ -515,12 +519,20 @@ function lGrammar() {
   return h;
 }
 A.gram = d => go({ v: 'grammar', gid: d.id });
+// one sentence with this grammar from each of the last stories the learner finished
+function gramMet(gid) {
+  const out = [], rs = EI.R.filter(r => EI.lessonDone(r.id) && r.gs.includes(gid)).sort((a, b) => S.lessons[b.id].doneDay - S.lessons[a.id].doneDay).slice(0, 5);
+  rs.forEach(r => { for (const [id, ph] of r.grammar) if (id === gid) { const o = r.S.find(o => o.plain.toLowerCase().includes(ph.toLowerCase())); if (o) { const i = o.plain.toLowerCase().indexOf(ph.toLowerCase()); out.push({ r, o, ph: o.plain.slice(i, i + ph.length) }); break; } } });
+  return out;
+}
 function vGram(g) {
   const st = S.gram[g.id] || { i: 0 };
   let h = '<div class="ph"><p class="eyebrow">Grammar · ' + g.level + '</p><h1>' + esc(g.title) + '</h1><p class="muted">' + esc(g.vi) + '</p></div>';
   h += '<section class="plain"><h2>When to use it</h2><ul class="steps">' + g.use.map(u => '<li class="vi">' + esc(u) + '</li>').join('') + '</ul></section>';
   h += '<section class="plain"><h2>Form</h2><div class="scrollx"><table class="gtable">' + g.forms.map(f => '<tr><th>' + esc(f[0]) + '</th><td><span class="formula">' + esc(f[1]) + '</span><br>' + esc(f[2]) + '<br><span class="vi">' + esc(f[3]) + '</span></td></tr>').join('') + '</table></div></section>';
   h += '<section class="plain"><h2>Examples</h2><ul class="exl">' + g.ex.map(x => '<li>' + esc(x[0]) + '<span>' + esc(x[1]) + (x[2] && EI.rById(x[2]) ? ' · from “' + esc(EI.rById(x[2]).title) + '”' : '') + '</span></li>').join('') + '</ul></section>';
+  const met = gramMet(g.id);
+  if (met.length) h += '<section class="plain" id="gmet"><h2>In stories you have read</h2>' + met.map(x => '<div class="met"><p class="exq">' + mark(x.o.plain, x.ph) + ' <button class="btn icon ghost" data-a="say" data-t="' + esc(x.o.plain) + '" aria-label="Hear the sentence">' + ic('phones') + '</button></p><p class="vi small">' + esc(x.o.vi) + '</p><a href="#" class="small" data-a="openR" data-id="' + x.r.id + '">' + esc(x.r.title) + '</a></div>').join('') + '</section>';
   h += '<section class="plain"><h2>Common mistakes</h2><p class="vi">Lỗi người Việt hay mắc:</p>' + g.errors.map(e => '<div class="err"><s>' + esc(e[0]) + '</s><b>' + esc(e[1]) + '</b><span class="vi">' + esc(e[2]) + '</span></div>').join('') + '</section>';
   h += '<section class="plain" id="gprac"><h2>Practice</h2>';
   /* every question is on the page at once; an answered one stays where it is, with its feedback, so it can be read again later */
@@ -732,7 +744,7 @@ function newTest(r, L, long) { L.long = long ? 1 : 0; L.q = long ? EI.practiceQu
    a follow-up item ('F…') belongs to the part it was added to */
 // the short practice is grouped by task (story, mission, words, email), the long test by section
 const secOf = (r, ref) => { const L = S.lessons[r.id]; if (L.long) return EI.sec(resolveQ(r, ref)); const c = ref[0]; return c === 'S' || c === 't' ? 'story' : c === 'm' || c === 'p' || c === 'x' ? 'mission' : c === 'k' || c === 'w' ? 'words' : 'email'; };
-const partName = (r, s) => { const M = EI.MS[r.id] || {}; return SEC[s] || { story: M.ev ? 'What happened?' : 'Listen and compare', mission: M.chat ? 'Answer ' + M.chat.who : M.fix ? 'Find the mistakes' : 'About the story', words: 'Your words', email: 'Fix the email' }[s]; };
+const partName = (r, s) => { const M = EI.ms(r); return SEC[s] || { story: M.ev ? 'What happened?' : 'Listen and compare', mission: M.chat ? 'Answer ' + M.chat.who : M.fix ? 'Find the mistakes' : 'About the story', words: 'Your words', email: 'Fix the email' }[s]; };
 function partEnd(r, L) { const s0 = secOf(r, L.q[L.pi]); let j = L.pi + 1; while (j < L.q.length && (L.q[j][0] === 'F' || secOf(r, L.q[j]) === s0)) j++; return j; }
 function partsOf(r, L) { const out = []; L.q.forEach((ref, i) => { if (ref[0] === 'F') return; const s = secOf(r, ref); if (!out.length || out[out.length - 1].s !== s) out.push({ s, at: i }); }); return out; }
 const markCI = (plain, ph) => { const i = plain.toLowerCase().indexOf(ph.toLowerCase()); return i < 0 ? esc(plain) : esc(plain.slice(0, i)) + '<b>' + esc(plain.slice(i, i + ph.length)) + '</b>' + esc(plain.slice(i + ph.length)); };
@@ -755,7 +767,7 @@ function vLesson(r) {
     L.stage = 'learn'; h += predictRev(r, L, !!L.prevOpen) + learnHTML(r, L);
   } else if (L.stage === 'read') {
     const c = S.cur;
-    h += '<div class="tools"><button class="chip' + (S.settings.hl ? ' on' : '') + '" data-a="tHl">Target words</button><button class="chip' + (c.gr ? ' on' : '') + '" data-a="tGr">Grammar</button><button class="chip' + (c.veil ? ' on' : '') + '" data-a="tVeil">' + ic('phones') + ' first, text after</button><button class="chip' + (c.focus ? ' on' : '') + '" data-a="tFocus">Focus</button><button class="chip" data-a="tType" aria-label="Text size and paper">Aa</button></div>' +
+    h += '<div class="tools"><button class="chip' + (S.settings.hl ? ' on' : '') + '" data-a="tHl">Target words</button><button class="chip' + (c.gr ? ' on' : '') + '" data-a="tGr">Grammar</button><button class="chip' + (c.veil ? ' on' : '') + '" data-a="tVeil">' + ic('phones') + ' first, text after</button><button class="chip' + (c.focus ? ' on' : '') + '" data-a="tFocus">Focus</button><button class="chip" data-a="tType" aria-label="Text size and paper">Aa</button><button class="chip" data-a="spk">' + ic('mic') + ' Say six lines</button></div>' +
       '<p class="vi">Bấm vào một từ để xem nghĩa và nghe; bấm vào một câu để nghe và xem bản dịch. Khi đang phát, bấm vào câu nào thì đọc ngay từ câu đó. Bấm giữ một câu để hiện bản dịch ngay dưới câu.</p>' +
       heroHTML(r) + '<article class="reader' + (S.settings.hl ? ' hl' : '') + (c.gr ? ' gr' : '') + (c.veil ? ' veil' : '') + '" id="reader">' + readerHTML(r) + '</article>' + predictRev(r, L, L.prevOpen !== false) +
       '<div class="rowg"><button class="btn primary" data-a="stage" data-s="gram">Next: grammar in this story</button><button class="btn" data-a="stage" data-s="practice">Go to practice</button></div>';
@@ -799,13 +811,13 @@ function vLesson(r) {
     h += '<div class="parts">' + parts.map((x, k) => '<span class="chip' + (k === cur ? ' on' : '') + '">' + (k < cur ? ic('check') : '') + (k + 1) + '. ' + esc(partName(r, x.s)) + '</span>').join('') + '</div>' +
       (L.long ? '<p class="eyebrow">Part ' + (cur + 1) + ' of ' + parts.length + ' · ' + SEC[sec] + ' · ' + (end - L.pi) + ' questions</p>' : '') +
       (end - L.pi < 2 ? '' : '<div class="meter"><i style="width:' + Math.round((end - L.pi - open) / (end - L.pi) * 100) + '%"></i></div>') +
-      '<p class="vi">' + (L.long ? 'Trả lời hết các câu trong phần này, theo thứ tự nào cũng được, rồi sang phần sau.' : PARTVI[sec === 'mission' ? ((EI.MS[r.id] || {}).chat ? 'chat' : (EI.MS[r.id] || {}).fix ? 'fix' : 'ask') : sec === 'story' && (EI.MS[r.id] || {}).ev ? 'seq' : sec]) + '</p>' + items +
+      '<p class="vi">' + (L.long ? 'Trả lời hết các câu trong phần này, theo thứ tự nào cũng được, rồi sang phần sau.' : PARTVI[sec === 'mission' ? ((EI.ms(r)).chat ? 'chat' : (EI.ms(r)).fix ? 'fix' : 'ask') : sec === 'story' && (EI.ms(r)).ev ? 'seq' : sec]) + '</p>' + items +
       '<div class="rowg partnext">' + (open ? (end - L.pi < 2 ? '' : '<span class="small muted">' + open + ' question' + (open > 1 ? 's' : '') + ' left in this part</span>') : '<button class="btn primary" data-a="nextPart">' + (end >= L.q.length ? 'See my score' : 'Next: ' + esc(partName(r, secOf(r, L.q[end])))) + '</button>') + '</div>' +
       (!L.long && L.pi === 0 && !Object.keys(L.res).length ? '<p class="small muted">Prefer a test? <button class="btn small ghost" data-a="longTest">Take the long test (about 20 questions)</button></p>' : '');
   } else if (L.stage === 'write') {
     h += scoreCard(r) + '<section class="card"><h2>Tell it in your own words</h2><p class="vi">' + esc(r.write.vi) + ' Phần này không chấm điểm.</p>' + cueHTML(r, L) + '<div class="rowg">' + r.write.use.map(w => '<span class="chip">' + esc(w) + '</span>').join('') + '</div>' +
       '<textarea id="wr" placeholder="Write 2–4 sentences in English">' + esc(L.text || '') + '</textarea>' +
-      '<div class="note" id="retell"><b>Or tell it out loud</b><p class="vi">Kể lại câu chuyện bằng lời của bạn trong 30–60 giây, rồi nghe lại chính mình và so với bài mẫu. Bản thu chỉ nằm trong bộ nhớ của trang, không lưu và không gửi đi đâu. Không chấm điểm.</p>' + (rec.err && !sh ? '<p class="small" style="color:var(--bad)">' + esc(rec.err) + '</p>' : '') +
+      '<div class="note" id="retell"><b>Or tell it out loud</b><p class="small"><a href="#" data-a="spk" data-go="1">Say six lines of the story first</a></p><p class="vi">Kể lại câu chuyện bằng lời của bạn trong 30–60 giây, rồi nghe lại chính mình và so với bài mẫu. Bản thu chỉ nằm trong bộ nhớ của trang, không lưu và không gửi đi đâu. Không chấm điểm.</p>' + (rec.err && !sh ? '<p class="small" style="color:var(--bad)">' + esc(rec.err) + '</p>' : '') +
       '<div class="rowg"><button class="btn" data-a="recToggle">' + ic('mic') + (rec.on ? 'Stop recording' : rec.url && rec.owner === 'retell' ? 'Record again' : 'Record') + '</button>' + (rec.on ? '<span class="small muted">Recording… speak for 30–60 seconds, then stop.</span>' : '') + (rec.url && rec.owner === 'retell' && !rec.on ? '<button class="btn" data-a="rtPlay">' + ic('play') + 'Hear myself</button>' : '') + '<button class="btn" data-a="rtModel">' + ic('phones') + 'Hear the model</button></div></div>' +
       (L.shown ? '<div class="fb"><p class="small muted">A model answer, to compare with yours (not graded)</p><blockquote>' + esc(r.write.model) + '</blockquote></div><div class="rowg"><button class="btn primary" data-a="finishLesson">Finish the lesson</button></div>'
         : '<div class="rowg"><button class="btn primary" data-a="wShow">Compare with a model</button></div>') + '<div class="note"><b>Muốn được sửa từng lỗi?</b><p class="vi">Nút này chép bài viết của bạn kèm lời nhờ sửa. Dán vào Claude để nhận bản sửa có giải thích.</p><div><button class="btn" data-a="wCopy">Copy my text for correction</button></div></div></section>';
@@ -832,7 +844,7 @@ function recallQ(r) {   // hardest new words of this story first, then words of 
 }
 function resolveQ(r, ref) {
   if (ref[0] === 'F') return Object.assign({}, resolveQ(r, ref.slice(1)), { fu: 1 });   // follow-up after a mistake: practice only
-  const M = EI.MS[r.id] || {};
+  const M = EI.ms(r);
   if (ref === 'S') return { t: 'seq', k: 'c:seq', ev: M.ev, head: 'What happened first?' };
   if (ref[0] === 't') return EI.spots(r)[+ref.slice(1)];
   if (ref === 'm') return M.chat ? Object.assign({ t: 'chat', k: 'c:chat', head: 'A message from ' + M.chat.who }, M.chat) : { t: 'fix', k: 'c:fix', ps: M.fix, bad: M.fix.flat().filter(x => typeof x !== 'string'), head: 'Find the mistakes' };
@@ -1036,7 +1048,7 @@ A.keyClear = d => { delete S.settings.keys[d.k]; keyCap = null; EI.save(); keep(
 function openSheet(si, j) {
   const r = EI.rById(S.cur.rid), o = r.S[si];
   sh = { r, o, j, t: j == null ? null : o.tk[j], vi: !!(sh && sh.vi), viW: false, shadow: false };
-  if (rec.owner !== 'sheet') { rec.url = null; rec.owner = 'sheet'; }
+  rec.url = null; rec.rhy = null; rec.owner = 'sheet';
   rec.err = '';
   const jump = P.on && (P.rid !== r.id || P.i !== si);   // playing: go straight to the sentence that was tapped
   P.i = si; P.rid = r.id; P.touched = true; P.start = 0;
@@ -1052,6 +1064,43 @@ function metSheet(e, r) {
   const m = ms[(sh.mi || 0) % ms.length];
   return '<div class="met"><p class="small muted">You met it in “' + esc(m.r.title) + '”' + (ms.length > 1 ? ' <button class="btn small ghost" data-a="shMet">another (' + ms.length + ')</button>' : '') + '</p>' + metQ(m, sh.viW) + '</div>';
 }
+/* ----- the rhythm of a sentence: loudness of the model and of the learner on one time line, measured in the browser ----- */
+function envelope(buf) {   // loudness every 20 ms, silence at both ends removed; pauses = quiet stretches of 0.2 s or more
+  const d = buf.getChannelData(0), n = Math.round(buf.sampleRate * 0.02), e = [];
+  for (let i = 0; i + n <= d.length; i += n) { let q = 0; for (let k = i; k < i + n; k++) q += d[k] * d[k]; e.push(Math.sqrt(q / n)); }
+  const top = e.slice().sort((a, b) => b - a)[Math.floor(e.length * 0.03)] || 0; if (top < 0.004) return null;
+  const lim = top * 0.1, on = e.map(x => x > lim); let a = on.indexOf(true), b = on.lastIndexOf(true); const v = e.slice(a, b + 1).map(x => Math.min(1, x / top));
+  let p = 0, run0 = 0; on.slice(a, b + 1).forEach(x => { if (x) { if (run0 >= 10) p++; run0 = 0; } else run0++; });
+  return { v, s: v.length * 0.02, p };
+}
+async function rhythm(text, blob) {
+  const C = window.AudioContext || window.webkitAudioContext; if (!C) return null; const cx = new C();
+  try {
+    const f = EI.audio.fileFor(text), dec = b => new Promise((res, rej) => { const q = cx.decodeAudioData(b, res, rej); if (q && q.catch) q.catch(rej); });
+    const me = envelope(await dec(await blob.arrayBuffer())), m = f ? envelope(await dec(await (await fetch(f.url)).arrayBuffer())) : null;
+    return me ? { me, m } : { quiet: 1 };
+  } catch (e) { return null; } finally { cx.close(); }
+}
+function rhyHTML(x) {
+  if (x.quiet) return '<p class="vi">Gần như không nghe thấy tiếng. Kiểm tra micro rồi thu lại.</p>';
+  const T = Math.max(x.me.s, x.m ? x.m.s : 0), W = 300, H = 34, sec = n => n.toFixed(1).replace('.', ',') + ' giây', cut = n => n ? 'ngắt ' + n + ' lần' : 'không ngắt';
+  const wave = (e, c) => { const k = 0.02 / T * W, st = Math.max(1, Math.round(1.6 / k)); let d = ''; for (let i = 0; i < e.v.length; i += st) { const h = Math.max(0.6, Math.max(...e.v.slice(i, i + st)) * H / 2 * 0.95); d += 'M' + (i * k + 0.8).toFixed(1) + ' ' + (H / 2 - h).toFixed(1) + 'v' + (2 * h).toFixed(1); } return '<svg viewBox="0 0 ' + W + ' ' + H + '" class="wave ' + c + '" preserveAspectRatio="none" aria-hidden="true"><path d="' + d + '"/></svg>'; };
+  const q = x.m ? x.me.s / x.m.s : 1;
+  return '<div class="rhy">' + (x.m ? '<span>Model</span>' + wave(x.m, 'm') : '') + '<span>You</span>' + wave(x.me, 'y') + '</div><p class="vi">' + (x.m ? 'Mẫu ' + sec(x.m.s) + ', ' + cut(x.m.p) + '. ' : '') + 'Bạn ' + sec(x.me.s) + ', ' + cut(x.me.p) + '.' +
+    (x.m && x.me.p > x.m.p ? ' Thử nói liền các từ trong một cụm, chỉ ngắt ở chỗ mẫu ngắt.' : x.m && q > 1.35 ? ' Bạn nói chậm hơn mẫu ' + q.toFixed(1).replace('.', ',') + ' lần; các từ nhỏ (a, the, of, to) có thể nói lướt nhanh hơn.' : x.m && q < 0.75 ? ' Bạn nói nhanh hơn mẫu khá nhiều; thử giữ đủ các âm cuối.' : x.m ? ' Độ dài gần với mẫu.' : '') + '</p>';
+}
+// six lines worth saying: short sentences with a target word, spread over the story
+function sayLines(r) {
+  const xs = r.S.filter(o => { const n = o.plain.split(' ').length; return n >= 5 && n <= 13 && o.tk.some(t => t.tg); }), out = [];
+  for (let k = 0; k < 6; k++) { const mid = (k + 0.5) / 6 * r.S.length, c = xs.filter(o => !out.includes(o)).sort((a, b) => Math.abs(a.i - mid) - Math.abs(b.i - mid))[0]; if (c) out.push(c); }
+  return (out.length ? out : r.S.slice(0, 6)).map(o => o.i).sort((a, b) => a - b);
+}
+function spkLine(lines, li) {
+  const on = document.querySelector('.sn[data-si="' + lines[li] + '"]'); if (on) on.scrollIntoView({ block: 'center' });
+  P.on = false; if (rec.on && rec.mr) rec.mr.stop(); rec.url = null; rec.rhy = null; openSheet(lines[li], null); sh.shadow = true; sh.vi = true; sh.lines = lines; sh.li = li; drawSheet();
+}
+A.spk = d => { const r = EI.rById(S.cur.rid); if (d.go) { const w = $('#wr'); if (w) S.lessons[r.id].text = w.value; A.stage({ s: 'read' }); } spkLine(sayLines(r), 0); A.shSay(); };
+A.spkGo = d => { spkLine(sh.lines, Math.max(0, Math.min(sh.lines.length - 1, sh.li + +d.d))); A.shSay(); };
 function drawSheet() {
   if (!sh) return;
   const { r, o, t } = sh; let h = '';
@@ -1073,11 +1122,12 @@ function drawSheet() {
   const cut = h.length;
   h += '<p class="exq">' + esc(o.plain) + '</p>' + (sh.vi ? '<p class="viline">' + esc(o.vi) + '</p>' : '');
   const saved = S.sentences.some(x => x.kind === 'saved' && x.en === o.plain);
-  h += '<div class="rowg"><button class="btn icon" data-a="shSay" aria-label="Hear this sentence">' + ic('phones') + '</button><button class="btn' + (sh.vi ? ' on' : '') + '" data-a="shVi">Tiếng Việt</button>' +
-    '<button class="btn' + (saved ? ' on' : '') + '" data-a="shSave">' + ic('star') + (saved ? 'Saved' : 'Save') + '</button><button class="btn' + (sh.shadow ? ' on' : '') + '" data-a="shShadow">' + ic('mic') + 'Speak along</button></div>';
-  if (sh.shadow) h += '<div class="note"><p class="vi">Nghe câu, tự thu giọng mình, rồi nghe hai bản liền nhau để so. Bản thu chỉ nằm trong bộ nhớ của trang này, không lưu và không gửi đi đâu. Không chấm điểm.</p>' +
+  h += '<div class="rowg"><button class="btn icon" data-a="shSay" aria-label="Hear this sentence">' + ic('phones') + '</button><button class="btn' + (sh.vi ? ' on' : '') + '" data-a="shVi">Tiếng Việt</button>' + (sh.lines ? '' :
+    '<button class="btn' + (saved ? ' on' : '') + '" data-a="shSave">' + ic('star') + (saved ? 'Saved' : 'Save') + '</button><button class="btn' + (sh.shadow ? ' on' : '') + '" data-a="shShadow">' + ic('mic') + 'Speak along</button>') + '</div>';
+  if (sh.shadow) h += '<div class="note spk">' + (sh.lines ? '<div class="rowg"><b>Line ' + (sh.li + 1) + ' of ' + sh.lines.length + '</b><span style="flex:1"></span><button class="btn icon" data-a="spkGo" data-d="-1"' + (sh.li ? '' : ' disabled') + ' aria-label="Previous line">' + ic('back') + '</button><button class="btn icon" data-a="spkGo" data-d="1"' + (sh.li + 1 < sh.lines.length ? '' : ' disabled') + ' aria-label="Next line">' + ic('fwd') + '</button></div>' : '') +
     (rec.err ? '<p class="small" style="color:var(--bad)">' + esc(rec.err) + '</p>' : '') +
-    '<div class="rowg"><button class="btn" data-a="recToggle">' + ic('mic') + (rec.on ? 'Stop recording' : rec.url ? 'Record again' : 'Record') + '</button>' + (rec.url && !rec.on ? '<button class="btn primary" data-a="recCompare">' + ic('play') + 'Model, then me</button>' : '') + '</div></div>';
+    '<div class="rowg"><button class="btn' + (rec.on || !rec.url ? ' primary' : '') + '" data-a="recToggle">' + ic('mic') + (rec.on ? 'Stop recording' : rec.url ? 'Record again' : 'Record') + '</button>' + (rec.url && !rec.on ? '<button class="btn primary" data-a="recCompare">' + ic('play') + 'Model, then me</button>' : '') + '</div>' +
+    (rec.rhy && !rec.on ? rhyHTML(rec.rhy) : '<p class="vi">Nghe câu, thu giọng mình, rồi nghe hai bản liền nhau. Hình nhịp nói sẽ hiện ở đây để so độ dài và chỗ ngắt. Bản thu chỉ nằm trong bộ nhớ của trang, không lưu, không gửi đi đâu, không chấm điểm.</p>') + '</div>';
   const side = $('#side'), s = $('#sheet');
   if (side && side.offsetParent) {   // wide screen: the empty space beside the story holds it (word on top, sentence below)
     side.innerHTML = (cut ? '<section class="card sidecard">' + close + h.slice(0, cut) + '</section><section class="card sidecard">' : '<section class="card sidecard">' + close) + h.slice(cut) + '</section>';
@@ -1124,7 +1174,7 @@ A.recToggle = async () => {
     const st = await navigator.mediaDevices.getUserMedia({ audio: true });
     rec.chunks = []; rec.mr = new MediaRecorder(st); rec.err = '';
     rec.mr.ondataavailable = e => rec.chunks.push(e.data);
-    rec.mr.onstop = () => { st.getTracks().forEach(x => x.stop()); if (rec.url) URL.revokeObjectURL(rec.url); rec.url = URL.createObjectURL(new Blob(rec.chunks, { type: rec.mr.mimeType })); rec.on = false; if (rec.owner === 'retell' && S.lessons[S.cur.rid]) { S.lessons[S.cur.rid].spoke = 1; EI.save(); } recRedraw(); };
+    rec.mr.onstop = () => { st.getTracks().forEach(x => x.stop()); if (rec.url) URL.revokeObjectURL(rec.url); const bl = new Blob(rec.chunks, { type: rec.mr.mimeType }); rec.url = URL.createObjectURL(bl); rec.on = false; rec.rhy = null; if (rec.owner === 'sheet' && sh) { const o = sh.o; rhythm(o.plain, bl).then(x => { if (sh && sh.o === o && x) { rec.rhy = x; drawSheet(); } }); } if (rec.owner === 'retell' && S.lessons[S.cur.rid]) { S.lessons[S.cur.rid].spoke = 1; EI.save(); } recRedraw(); };
     rec.mr.start(); rec.on = true; recRedraw();
   } catch (e) { rec.err = 'Không dùng được micro ở đây (trình duyệt chặn hoặc trang chưa chạy qua https). Bạn vẫn có thể nghe và nói theo.'; recRedraw(); }
 };
@@ -1265,17 +1315,21 @@ A.resetDo = () => { try { localStorage.removeItem('ei.v1'); } catch (e) { /* ign
 function vInfo() {
   const lv = Object.keys(EI.meta);
   let h = '<div class="ph"><h1>Info</h1></div>';
-  h += '<section class="plain" id="i-how"><h2>How to use</h2><ul class="steps vi"><li><b>Today</b>: bấm Start để vào chuyện của hôm nay, hoặc chọn chuyện khác. Thoát giữa chừng vẫn được lưu đúng bước.</li><li>Một bài gồm bốn bước: <b>Learn words → Read &amp; listen → Grammar → Practice</b>. Learn words chia thành nhóm năm, sáu từ: nhìn, nghe rồi viết; từ sai quay lại ở nhóm sau.</li><li><b>Reading</b>: Stories (tìm và lọc theo cấp, chủ đề, đã đọc hay chưa), Trails (' + EI.T.length + ' mạch chuyện, mỗi mạch quanh một câu hỏi; đọc ba chuyện thì câu hỏi mở ra để bạn viết câu trả lời) và Map (chuyện xảy ra ở đâu, thời nào).</li><li><b>Search</b> (kính lúp, hoặc Ctrl K): tìm chuyện, từ và ngữ pháp bằng tiếng Anh hoặc tiếng Việt không dấu.</li><li>Khi đọc: bấm một từ để xem nghĩa và câu bạn đã gặp từ đó trong chuyện cũ; bấm một câu để nghe và xem bản dịch; nút <b>Aa</b> đổi cỡ chữ, giãn dòng và màu giấy; bấm vào ảnh để phóng to.</li><li><b>Practice có chấm điểm</b>; dùng gợi ý được nửa điểm. Sau đó kể lại chuyện theo sáu hình, bằng chữ hoặc bằng giọng nói, không chấm.</li><li><b>Progress</b>: Collection giữ sự thật chính của mỗi chuyện đã học, xếp theo thời gian.</li></ul></section>';
+  h += '<section class="plain" id="i-how"><h2>How to use</h2><ul class="steps vi"><li><b>Today</b>: bấm Start để vào chuyện của hôm nay, hoặc chọn chuyện khác. Thoát giữa chừng vẫn được lưu đúng bước.</li><li>Một bài gồm bốn bước: <b>Learn words → Read &amp; listen → Grammar → Practice</b>. Learn words chia thành nhóm năm, sáu từ: nhìn, nghe rồi viết; từ sai quay lại ở nhóm sau.</li><li><b>Reading</b>: Stories (tìm và lọc theo cấp, chủ đề, đã đọc hay chưa), Trails (' + EI.T.length + ' mạch chuyện, mỗi mạch quanh một câu hỏi; đọc ba chuyện thì câu hỏi mở ra để bạn viết câu trả lời) và Map (chuyện xảy ra ở đâu, thời nào).</li><li><b>Search</b> (kính lúp, hoặc Ctrl K): tìm chuyện, từ và ngữ pháp bằng tiếng Anh hoặc tiếng Việt không dấu.</li><li>Khi đọc: bấm một từ để xem nghĩa và câu bạn đã gặp từ đó trong chuyện cũ; bấm một câu để nghe và xem bản dịch; nút <b>Say six lines</b> cho bạn nói sáu câu ngắn của chuyện, thu giọng và so nhịp nói với mẫu; nút <b>Aa</b> đổi cỡ chữ, giãn dòng và màu giấy; bấm vào ảnh để phóng to.</li><li><b>Practice có chấm điểm</b>; dùng gợi ý được nửa điểm. Sau đó kể lại chuyện theo sáu hình, bằng chữ hoặc bằng giọng nói, không chấm.</li><li><b>Progress</b>: Collection giữ sự thật chính của mỗi chuyện đã học, xếp theo thời gian.</li></ul></section>';
   h += '<section class="plain" id="i-srs"><h2>How review works</h2><p class="vi">Lịch ôn dựa trên năm kết quả nghiên cứu về trí nhớ:</p><ul class="steps vi"><li><b>Đường cong quên lãng</b> (Ebbinghaus, 1885): ta quên nhanh nhất trong khoảng một ngày đầu, nên lần ôn đầu đến ngay cuối buổi học và lần hai sau 1 ngày.</li><li><b>Hiệu ứng giãn cách</b> (Cepeda và cộng sự, 2006): ôn rải ra nhiều ngày nhớ lâu hơn ôn dồn một lúc.</li><li><b>Luyện truy xuất</b> (Roediger &amp; Karpicke, 2006): tự nhớ lại rồi mới xem đáp án hiệu quả hơn đọc lại, nên mọi lần ôn đều bắt bạn tự điền/tự viết trước.</li><li><b>Khó vừa phải</b> (Bjork, “desirable difficulties”): ôn đúng lúc sắp quên; dạng ôn khó dần.</li><li><b>Gặp lại trong nhiều ngữ cảnh</b> (nghiên cứu từ vựng của Nation, Webb): một từ cần được gặp nhiều lần ở các câu khác nhau, nên mỗi lần ôn dùng một câu khác.</li></ul>' +
     '<p class="vi"><b>Lịch:</b> cuối buổi học → 1 → 3 → 7 → 14 → 30 → 60 → 120 ngày. Nhớ đúng, không cần gợi ý: sang mốc kế. Đúng nhưng cần gợi ý: lặp lại mốc. Sai: về mốc 1 ngày và lần sau dùng câu khác. Khoảng cách được nhân hệ số riêng cho từng từ (từ khó ngắn hơn, từ dễ dài hơn và bỏ bớt hai mốc; mỗi lần sai rút ngắn 15%).</p>' +
     '<p class="vi"><b>Dạng ôn, khó dần:</b> câu gốc trong bài với từ bị che → câu mới, gõ từ còn thiếu → nghe câu, gõ từ → chọn đúng nghĩa của từ trong câu → tự viết một câu. Không lặp một dạng hai lần liên tiếp cho cùng một từ. Từ sai từ 3 lần trở lên được đánh dấu <b>từ khó</b> và đổi cách hỏi, kèm cụm từ đi kèm và ghi chú.</p>' +
     '<p class="vi"><b>Năm trạng thái:</b> New → Learning (mốc 0–1 ngày) → Familiar (3–7 ngày) → Strong (14–30 ngày) → Mastered (60–120 ngày). Gặp lại một từ đúng nghĩa trong bài đọc khác được ghi là một lần gặp lại nhẹ.</p></section>';
   h += '<section class="plain" id="i-data"><h2>Data sources</h2>' + lv.map(l => '<p class="vi"><b>' + l + ':</b> ' + esc(EI.meta[l].note) + '</p>').join('') + '<p class="vi">Định nghĩa, ví dụ, cụm từ, nghĩa tiếng Việt, ghi chú và mức độ khó do Claude (AI của Anthropic) soạn mới cho ứng dụng này; không sao chép từ từ điển nào. <b>Mức độ khó là ước tính, chưa được kiểm chứng.</b> Bản dịch tiếng Việt của các câu trong bài đọc cũng do AI soạn và chưa qua người hiệu đính.</p><p class="vi"><b>Ảnh của bài đọc:</b> lấy từ Wikimedia Commons, chỉ dùng ảnh phạm vi công cộng hoặc giấy phép CC0, CC BY, CC BY-SA. Dưới mỗi ảnh có tên tác giả (nếu Commons ghi), giấy phép và liên kết tới trang của ảnh. Ảnh được thu nhỏ và đổi sang định dạng WebP, ngoài ra không sửa.</p><p class="vi"><b>Hình của từ:</b> do Claude ghép từ các biểu tượng Fluent Emoji (Microsoft, MIT), Noto Emoji (Google, Apache 2.0), Material Design Icons (Pictogrammers, Apache 2.0), Tabler Icons (MIT) và game-icons.net (CC BY 3.0); hình kỹ thuật được vẽ riêng cho trang này. Với từ trừu tượng, hình chỉ là gợi ý: nghĩa đúng nằm ở định nghĩa. <a href="img/w/LICENSES.txt" target="_blank" rel="noopener">Giấy phép đầy đủ</a></p></section>';
-  h += '<section class="plain" id="i-src"><h2>Sources for each story</h2><p class="vi">Bài 1–26: chi tiết chính được đối chiếu với ít nhất hai nguồn. Từ bài 27: mỗi bài dựa trên ít nhất một nguồn đã đọc hoặc kiến thức phổ thông; phần ghi chú của từng bài nói rõ chi tiết nào lấy từ đâu. Bài có dòng “sources not opened yet” được viết khi chưa mở được nguồn và cần kiểm tra lại. Mọi bài đều được viết lại bằng lời mới.</p>' + EI.R.map(r => '<details class="card"><summary><b>' + esc(r.title) + '</b> · ' + (r.unchecked ? 'written ' + esc(r.verified) + ' · sources not opened yet' : 'checked ' + esc(r.verified)) + '</summary>' + r.sources.map(s => '<p class="small"><a href="' + esc(s.u) + '" target="_blank" rel="noopener">' + esc(s.t) + '</a></p>').join('') + (r.note ? '<p class="vi">' + esc(r.note) + '</p>' : '') + (r.fact.bonusSrc ? '<p class="vi">Chi tiết thêm sau bài: ' + esc(r.fact.bonusSrc) + '</p>' : '') + (r.practiceNote ? '<p class="vi">Lượng luyện tập: ' + esc(r.practiceNote) + '</p>' : '') + '</details>').join('') + '</section>';
+  h += '<section class="plain" id="i-src"><h2>Sources for each story</h2><p class="vi">Bài 1–26: chi tiết chính được đối chiếu với ít nhất hai nguồn. Từ bài 27: mỗi bài dựa trên ít nhất một nguồn đã đọc hoặc kiến thức phổ thông; phần ghi chú của từng bài nói rõ chi tiết nào lấy từ đâu. Bài có dòng “sources not opened yet” được viết khi chưa mở được nguồn và cần kiểm tra lại. Mọi bài đều được viết lại bằng lời mới.</p>' + EI.R.map(r => '<details class="card" data-src="' + r.id + '"><summary><b>' + esc(r.title) + '</b> <span class="small muted">' + lvName(r.level) + '</span></summary></details>').join('') + '</section>';
   h += '<section class="plain" id="i-ver"><h2>Version ' + EI.VERSION + '</h2><p class="vi">' + ['A2', 'B1', 'B2'].map(l => l + ': ' + Object.values(EI.W).filter(w => w.level === l).length + ' từ, ' + EI.R.filter(r => r.level === l).length + ' chuyện').join(' · ') + ' · Career: ' + EI.R.filter(r => r.level === CAR).length + ' bài · ' + EI.G.length + ' bài ngữ pháp.</p></section>';
   h += '<section class="plain" id="i-audio"><h2>Audio</h2><p class="vi">Nguồn âm thanh đang dùng trên máy này: <b>' + esc(EI.audio.label()) + '</b>.</p><ul class="steps vi"><li><b>Bài đọc và từ vựng:</b> giọng AI tạo sẵn bằng Kokoro-82M (giấy phép Apache-2.0), hai giọng Mỹ Heart và Bella, mỗi bài và mỗi từ một giọng cố định. Đây là giọng máy, không phải người thật. Ngắt dài hơn ở dấu phẩy và cuối câu để dễ nghe. Đổi sang giọng trình duyệt trong Settings → Audio.</li><li><b>Phát âm người thật:</b> âm thanh của Cambridge Dictionary có bản quyền và điều khoản không cho lưu bản sao, nên ứng dụng chỉ kèm liên kết mở đúng mục từ trên Cambridge.</li><li><b>Câu bạn tự viết, câu không có file:</b> dùng giọng máy en-US của trình duyệt; chất lượng phụ thuộc thiết bị.</li><li><b>Speak along:</b> bản thu giọng bạn chỉ nằm trong bộ nhớ của trang, mất khi đóng bảng; cần trình duyệt cho phép micro (trang chạy qua https hoặc localhost).</li></ul></section>';
   return page(h);
 }
+
+// the sources of a story are written into the page when its line is opened
+const srcHTML = r => '<p class="small muted">' + (r.unchecked ? 'written ' + esc(r.verified) + ' · sources not opened yet' : 'checked ' + esc(r.verified)) + '</p>' + r.sources.map(s => '<p class="small"><a href="' + esc(s.u) + '" target="_blank" rel="noopener">' + esc(s.t) + '</a></p>').join('') + (r.note ? '<p class="vi">' + esc(r.note) + '</p>' : '') + (r.fact.bonusSrc ? '<p class="vi">Chi tiết thêm sau bài: ' + esc(r.fact.bonusSrc) + '</p>' : '') + (r.practiceNote ? '<p class="vi">Lượng luyện tập: ' + esc(r.practiceNote) + '</p>' : '');
+document.addEventListener('toggle', e => { const d = e.target; if (d.dataset && d.dataset.src && d.open && d.children.length === 1) act(() => d.insertAdjacentHTML('beforeend', srcHTML(EI.rById(d.dataset.src)))); }, true);
 
 /* ================= search: stories, words and grammar in one box ================= */
 A.search = () => { modal('<label class="fq">' + ic('search') + '<input type="search" id="sq" placeholder="Search: cầu, bridge, 1911, present perfect…" autocomplete="off" aria-label="Search everything"></label><div id="sres"><p class="vi">Tìm chuyện, từ và ngữ pháp, bằng tiếng Anh hoặc tiếng Việt (không cần dấu).</p></div>'); $('#modal').firstElementChild.classList.add('find'); $('#sq').focus(); };
@@ -1303,7 +1357,7 @@ document.addEventListener('click', e => {
     if (el.tagName === 'A') e.preventDefault(); const f = A[el.dataset.a]; if (!f) return;
     const mr = runOf(el);
     if (mr) { run = mr; const y = $('#main') ? $('#main').scrollTop : 0; f(el.dataset, el); run = null; if ($('#main')) $('#main').scrollTop = y; return; }   // an item among several: stay where you are
-    f(el.dataset, el); return;
+    act(() => f(el.dataset, el)); return;
   }
   const tk = e.target.closest('.tk'), sn = e.target.closest('.sn');
   if (sn && sn.closest('#reader')) openSheet(+sn.dataset.si, tk ? +tk.dataset.j : null);
@@ -1390,11 +1444,17 @@ setInterval(() => { if (document.visibilityState === 'visible' && S) { EI.log('t
 // On the published site, EI.bundle (added by tools/bundle.js) replaces the long file list with one file.
 function loadScripts(files) { return Promise.all(files.map(f => new Promise((res, rej) => { const s = document.createElement('script'); s.src = f; s.async = false; s.onload = res; s.onerror = () => (f.startsWith('audio/') || f.startsWith('img/')) ? res() : rej(new Error('Could not load ' + f)); /* the voice list is optional */ document.head.appendChild(s); }))); }
 const AUDIO_LIST = 'audio/index.js', IMG_LIST = 'img/index.js', dataFiles = () => EI.bundle ? [EI.bundle] : (EI.files || []).filter(f => f !== AUDIO_LIST);
+/* The text of the stories comes in part files (EI.parts, see tools/bundle.js). The part of the open story is loaded first, the others quietly after the first page is on screen. */
+const partP = new Map(); let partErr = false;
+const loadPart = x => { if (!partP.has(x.f)) { const q = loadScripts([x.f]); partP.set(x.f, q); q.catch(() => partP.delete(x.f)); } return partP.get(x.f); };
+function partOf(id) { const x = (EI.parts || []).find(x => x.ids.includes(id)); return !x || EI.has(id) ? Promise.resolve() : loadPart(x).then(() => { if (!EI.has(id)) throw new Error('story missing'); }); }
+const act = f => { try { f(); } catch (e) { if (e !== EI.WAIT) throw e; toast('Đang tải nội dung…'); partOf(EI.waitId).then(() => act(f), () => toast('Không tải được. Kiểm tra mạng rồi thử lại.')); } };
+const loadRest = async () => { for (const x of EI.parts || []) await loadPart(x).catch(() => {}); EI.allIn = true; };
 function boot() {
   EI.index(); EI.load(); S = EI.S; if (EI.dropOldLessons()) EI.save(); EI.audio.init();
   const c = S.cur || {}; // reopen exactly where the learner left off
   if ((c.v === 'reading' && c.rid && !EI.rById(c.rid)) || (c.v === 'grammar' && c.gid && !EI.gById(c.gid)) || (c.v === 'vocab' && c.w && !EI.W[c.w]) || (c.v === 'listen' && !EI.tById(c.tr)) || !c.v) S.cur = { v: 'today' };
-  render();
+  render(); loadRest();
   try { const hs = history.state; if (hs && hs.ei) { NAVI = hs.i || 0; NAVMAX = NAVI; history.replaceState({ ei: snap(), i: NAVI }, ''); } else history.replaceState({ ei: snap(), i: 0 }, ''); } catch (e) {}
   paintNav();
   EI.sync.start(r => { if (r.ok && r.changed && ['today', 'progress'].includes(S.cur.v)) keep(); else if (S.cur.v === 'settings') keep(); },
@@ -1404,11 +1464,13 @@ function boot() {
   if (!EI.inlined) loadScripts([IMG_LIST]).then(() => { if (EI.imgIndex && S.cur.v === 'reading' && !$('figure.hero')) keep(); });   // pictures for readings (Wikimedia Commons); optional   // the list of recorded voice files (about 240 KB) is not needed to show the first page
   if (!EI.inlined && 'serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
     navigator.serviceWorker.register('sw.js').then(() => navigator.serviceWorker.ready).then(reg => {
-      const urls = ['./', 'index.html', 'css/app.css', 'js/core.js', 'js/ui.js', 'data/manifest.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', ...dataFiles(), AUDIO_LIST, IMG_LIST];
+      const urls = ['./', 'index.html', 'css/app.css', 'js/core.js', 'js/ui.js', 'data/manifest.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', ...dataFiles(), ...(EI.parts || []).map(x => x.f), AUDIO_LIST, IMG_LIST];
       if (reg.active) reg.active.postMessage({ cache: urls });
     }).catch(() => {});
   }
 }
-(EI.inlined ? Promise.resolve() : loadScripts(dataFiles())).then(boot).catch(e => { $('#app').innerHTML = '<p class="boot">' + esc(e.message) + '. Reload the page while online.</p>'; });
+const first = () => { try { const c = JSON.parse(localStorage.getItem('ei.v1')).cur; if (c.v === 'reading' && c.rid) partOf2(c.rid); } catch (e) { /* nothing saved yet */ } };
+const partOf2 = id => { const x = (EI.parts || []).find(x => x.ids.includes(id)); if (x) loadPart(x).catch(() => {}); };
+(EI.inlined ? Promise.resolve() : (() => { const q = loadScripts(dataFiles()); first(); return q; })()).then(boot).catch(e => { $('#app').innerHTML = '<p class="boot">' + esc(e.message) + '. Reload the page while online.</p>'; });
 window.EIui = { go, render, A, cur: () => run || [...runs.values()].find(x => !x.done) || null };
 })();

@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.21.1';
+EI.VERSION = 'v0.21.2';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -11,13 +11,31 @@ EI.VERSION = 'v0.21.1';
 // A second sense of a word that already has an entry (or of an A1 word) uses a sense key: “award~v”, “that~adv”.
 // The key is used for marking ({awarded=award~v}), progress and targets; the headword shown to the learner is the part before “~”.
 EI.hw = w => String(w).split('~')[0];
+// What is worked out from the rest is only worked out when it is asked for (v0.22): the example sentence in pieces, and the stories the word is in.
+const once = (o, k, v) => { Object.defineProperty(o, k, { value: v, writable: true, enumerable: true, configurable: true }); return v; };
+const lazy = (proto, k, f) => Object.defineProperty(proto, k, { configurable: true, get() { return once(this, k, f(this)); } });
+const WORD = {};
+lazy(WORD, 'exTk', e => EI.toks(e.ex || ''));
+lazy(WORD, 'exPlain', e => e.exTk.map(t => t.t).join(''));
+lazy(WORD, 'exSurf', e => (e.exTk.find(t => t.tg) || { t: e.hw }).t);
+lazy(WORD, 'exCloze', e => clozeOf(e.exTk));
+lazy(WORD, 'exVi', e => EI.XV[e.w] || '');
+lazy(WORD, 'sents', e => (links(), EI._sx[e.w] || []));
+lazy(WORD, 'rids', e => [...new Set(e.sents.map(x => x.rid))]);
+let linked = false;
+const links = () => {   // word -> the sentences it is a target word in, in story order
+  if (linked) return; linked = true; EI._sx = {};
+  const put = (w, x) => (EI._sx[w] = EI._sx[w] || []).push(x);
+  for (const r of EI.R) if (r.sx) r.sx.split(';').forEach(t => { if (t) { const [w, si, surf] = t.split(':'); if (EI.W[w]) put(w, { rid: r.id, si: +si, surf }); } });
+    else r.S.forEach(o => o.tk.forEach(t => { if (t.tg && t.lem && EI.W[t.lem]) put(t.lem, { rid: r.id, si: o.i, surf: t.t }); }));
+};
 EI.words = (level, table, meta) => {
   table.split('\n').forEach(line => {
     line = line.trim();
     if (!line || line[0] === '#') return;
     const [w, pos, ipa, def, ex, col, vi, diff, note, fam] = line.split('|').map(x => x.trim());
-    EI.W[w] = { w, hw: EI.hw(w), pos, ipa, def, ex, vi, level, diff: +diff || 2, note: note || '', fam: fam || '',
-      col: col ? col.split(';').map(x => x.trim()).filter(Boolean) : [], sents: [], rids: [] };
+    EI.W[w] = Object.assign(Object.create(WORD), { w, hw: EI.hw(w), pos, ipa, def, ex, vi, level, diff: +diff || 2, note: note || '', fam: fam || '',
+      col: col ? col.split(';').map(x => x.trim()).filter(Boolean) : [] });
   });
   if (meta) EI.meta[level] = meta;
 };
@@ -74,6 +92,25 @@ EI.missions = txt => blocks(txt).forEach(([id, ls]) => {
 });
 EI.emails = txt => blocks(txt).forEach(([id, ls]) => { const [who, subj] = ls[0].slice(1).split('|').map(x => x.trim()); (EI.EM[id] = EI.EM[id] || []).push({ who, subj, ps: ls.slice(1).map(segs) }); });
 EI.reading = r => EI.R.push(r);
+/* ---------- stories on the published site (v0.22) ----------
+   tools/bundle.js writes a short record of every story (title, question, place in the course, which words are where) into the first file,
+   and the text, questions and sources into part files of about 20 stories. The page starts with the short records; a story is opened
+   (EI.open) the first time something asks for its text. If its part has not arrived yet, EI.WAIT is thrown and the page tries again
+   when it is there. Without the bundle, all stories are complete from the start and none of this happens. */
+EI.LIGHT = ['id', 'level', 'pass', 'n', 'rev', 'title', 'topic', 'era', 'year', 'region', 'predict', 'targets', 'fact', 'image', 'wc', 'est', 'gs', 'sx'];
+EI.HEAVY = ['text', 'gloss', 'grammar', 'practice', 'extra', 'write', 'sources', 'note', 'verified', 'unchecked', 'practiceNote', 'S'];
+EI.WAIT = { wait: true }; EI.BODY = {};
+const STORY = {};
+EI.HEAVY.forEach(k => Object.defineProperty(STORY, k, { configurable: true, get() { EI.open(this); return this[k]; } }));
+EI.story = o => EI.R.push(Object.assign(Object.create(STORY), o));
+EI.body = (id, f) => { EI.BODY[id] = f; };
+EI.has = id => { const r = EI.rById(id); return !!r && (Object.prototype.hasOwnProperty.call(r, 'S') || !!EI.BODY[id]); };
+EI.open = r => {
+  const f = EI.BODY[r.id]; if (!f) { EI.waitId = r.id; throw EI.WAIT; }
+  const b = f(); EI.HEAVY.forEach(k => once(r, k, b[k])); delete EI.BODY[r.id];
+  if (b.ms) EI.missions(b.ms); EI.prep(r); return r;
+};
+EI.ms = r => (r.S, EI.MS[r.id] || {});
 EI.grammar = g => EI.G.push(g);
 EI.rById = id => EI.R.find(r => r.id === id);
 EI.gById = id => EI.G.find(g => g.id === id);
@@ -106,39 +143,30 @@ EI.toks = raw => {
 EI.unbrace = s => String(s).replace(/\{([^}=]+)(?:=[^}]+)?\}/g, '$1');
 const clozeOf = (tk, w) => { let done = false; return tk.map(t => (!done && t.tg && (!w || t.lem === w)) ? (done = true, '_____') : t.t).join(''); };
 
+// sentences and marked words of one story
+EI.prep = r => {
+  r.S = []; let wc = 0;
+  r.text.forEach((para, p) => para.forEach(([en, vi], s) => {
+    const tk = EI.toks(en), o = { i: r.S.length, p, s, vi, tk, plain: tk.map(t => t.t).join('') };
+    r.S.push(o); wc += tk.reduce((n, t) => n + (t.w || t.n ? 1 : 0), 0);
+  }));
+  (r.grammar || []).forEach(([gid, phrase]) => {   // grammar phrases -> mark tokens
+    const want = phrase.toLowerCase().split(' ');
+    r.S.forEach(o => {
+      const ws = o.tk.filter(t => t.w);
+      for (let i = 0; i + want.length <= ws.length; i++)
+        if (want.every((x, j) => ws[i + j].t.toLowerCase() === x)) want.forEach((x, j) => { ws[i + j].g = gid; });
+    });
+  });
+  [...(r.practice || []), ...(r.extra || [])].forEach(it => { if (it.ref) it.ref = EI.unbrace(it.ref); });
+  return wc;
+};
 EI.index = () => {
   EI.R.sort((a, b) => a.level.localeCompare(b.level) || a.pass - b.pass || a.n - b.n);
   EI.G.sort((a, b) => a.level.localeCompare(b.level) || a.n - b.n);
-  for (const e of Object.values(EI.W)) {
-    const tk = EI.toks(e.ex || '');
-    e.exPlain = tk.map(t => t.t).join('');
-    e.exSurf = (tk.find(t => t.tg) || { t: e.hw }).t;
-    e.exCloze = clozeOf(tk);
-    e.exVi = EI.XV[e.w] || '';
-  }
+  if (EI.R.length && EI.R[0].sx != null) return;   // published form: worked out when the site was published
   for (const r of EI.R) {
-    r.S = []; r.wc = 0;
-    r.text.forEach((para, p) => para.forEach(([en, vi], s) => {
-      const tk = EI.toks(en), o = { i: r.S.length, p, s, vi, tk, plain: tk.map(t => t.t).join('') };
-      r.S.push(o);
-      r.wc += tk.reduce((n, t) => n + (t.w || t.n ? 1 : 0), 0);
-      tk.forEach(t => {
-        const e = t.tg && t.lem && EI.W[t.lem];
-        if (!e) return;
-        e.sents.push({ rid: r.id, si: o.i, surf: t.t });
-        if (!e.rids.includes(r.id)) e.rids.push(r.id);
-      });
-    }));
-    // grammar phrases -> mark tokens
-    (r.grammar || []).forEach(([gid, phrase]) => {
-      const want = phrase.toLowerCase().split(' ');
-      r.S.forEach(o => {
-        const ws = o.tk.filter(t => t.w);
-        for (let i = 0; i + want.length <= ws.length; i++)
-          if (want.every((x, j) => ws[i + j].t.toLowerCase() === x)) want.forEach((x, j) => { ws[i + j].g = gid; });
-      });
-    });
-    [...(r.practice || []), ...(r.extra || [])].forEach(it => { if (it.ref) it.ref = EI.unbrace(it.ref); });
+    r.wc = EI.prep(r); r.gs = [...new Set((r.grammar || []).map(x => x[0]))];
     const q = EI.practiceQueue(r), nz = q.filter(x => x[0] === 'z').length;
     r.est = Math.round((r.targets.length * 8 + r.wc / 85 * 60 + 60 + nz * 50 + (q.length - nz) * 28 + 120) / 60);
   }
@@ -235,7 +263,7 @@ EI.due = () => {
   const pri = r => (t - r.due + 1) / (EI.IV[r.step] || 0.5) * (1 + 0.15 * r.lap);
   for (const w in S.words) { const r = S.words[w]; if (r.s === 'srs' && r.due <= t && EI.W[w]) out.push({ k: 'w|' + w, p: pri(r) }); }
   for (const k in S.gq) { const r = S.gq[k]; if (r.due <= t && EI.gItem(k)) out.push({ k, p: pri(r) }); }
-  for (const k in S.mine) { const r = S.mine[k]; if (r.due <= t && EI.mineSent(r)) out.push({ k: 'm|' + k, p: pri(r) }); }
+  for (const k in S.mine) { const r = S.mine[k]; if (r.due <= t && (EI.has(r.rid) ? EI.mineSent(r) : EI.rById(r.rid))) out.push({ k: 'm|' + k, p: pri(r) }); }
   return out.sort((a, b) => b.p - a.p).map(x => x.k);
 };
 EI.forecast = () => {
@@ -432,7 +460,7 @@ EI.keepWords = (r, L) => {   // words for the words part: missed in Check yourse
   return [...miss, ...rest].filter(w => have.has(w)).slice(0, 6);
 };
 EI.missionQueue = (r, L, sound) => {
-  const M = EI.MS[r.id] || {}, q = [], old = EI.practiceQueue(r), sp = sound ? EI.spots(r) : [], mg = EI.mainGram(r), en = EI.emailNo(r);
+  const M = EI.ms(r), q = [], old = EI.practiceQueue(r), sp = sound ? EI.spots(r) : [], mg = EI.mainGram(r), en = EI.emailNo(r);
   if (M.ev) q.push('S'); else sp.forEach((_, i) => q.push('t' + i));
   if (M.chat || M.fix) q.push('m');
   else old.filter(x => (x[0] === 'p' || x[0] === 'x') && EI.sec(x[0] === 'p' ? r.practice[+x.slice(1)] : r.extra[+x.slice(1)]) === 'c').slice(0, 3).forEach(x => q.push(x));
@@ -483,7 +511,7 @@ EI.nextGrammar = () => {
   const S = EI.S, left = EI.G.filter(g => !(S.gram[g.id] && S.gram[g.id].done));
   if (!left.length) return null;
   const seen = new Set();
-  EI.R.filter(r => EI.lessonDone(r.id)).forEach(r => (r.grammar || []).forEach(([gid]) => seen.add(gid)));
+  EI.R.filter(r => EI.lessonDone(r.id)).forEach(r => r.gs.forEach(g => seen.add(g)));
   return left.find(g => seen.has(g.id)) || left[0];
 };
 EI.plan = () => {

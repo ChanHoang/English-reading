@@ -52,6 +52,8 @@ def answer(p, right=True):
     elif t == 'write':
         p.fill(Q + '[data-ans]', 'This is my own sentence.'); p.click(Q + '[data-a=showModel]'); p.click(Q + ('[data-a=self][data-r="ok"]' if right else '[data-a=self]:not([data-r="ok"])'))
     return it
+def up(p):   # the page is on screen and the text of every story has arrived (on the published site it comes in parts after the first page)
+    p.wait_for_selector('.shell'); p.wait_for_function('() => EI.allIn')
 def nxt(p):   # single-question views have Continue; story practice shows a whole part and a Next part button when it is done
     if p.locator('[data-a=next]').count(): p.click('[data-a=next]')
     elif p.locator('[data-a=nextPart]').count(): p.click('[data-a=nextPart]')
@@ -74,7 +76,7 @@ with sync_playwright() as pw:
     ctx = b.new_context(viewport={'width': 1280, 'height': 860}); p = ctx.new_page()
     errs = []; p.on('console', lambda m: errs.append(m.text) if m.type == 'error' and 'Failed to load resource' not in m.text else None)  # web-font fetch may be blocked offline
     p.on('pageerror', lambda e: errs.append(str(e)))
-    p.clock.install(time=T0); p.goto(URL); p.wait_for_selector('.shell')
+    p.clock.install(time=T0); p.goto(URL); up(p)
     # ---- Today: Start goes straight into a story
     ok('Today shows the story of the day, without a time estimate', 'min' not in p.inner_text('.card h2') and p.locator('[data-a=start]').count() == 1)
     dt = p.evaluate("() => new Date().toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' })")
@@ -230,7 +232,7 @@ with sync_playwright() as pw:
     sc2 = state(p)['scores'][rid]
     ok('Practice can be taken again; last and best score are kept', sc2['last'] == 100 and sc2['best'] == 100 and sc2['n'] == 2 and state(p)['lessons'][rid].get('doneDay'), sc2)
     # ---- next day
-    p.clock.set_fixed_time(T0 + datetime.timedelta(days=1)); p.goto(URL); p.wait_for_selector('.shell'); p.evaluate("() => EIui.go({v:'today'})")
+    p.clock.set_fixed_time(T0 + datetime.timedelta(days=1)); p.goto(URL); up(p); p.evaluate("() => EIui.go({v:'today'})")
     due1 = p.evaluate("() => EI.due()")
     ok('Next day: the words due after 1 day appear in Today', ('w|' + w_bad) in due1 and 'Review now' in p.inner_text('#main'), len(due1))
     shot(p, '08-today-next-day')
@@ -242,7 +244,7 @@ with sync_playwright() as pw:
     ok('Words answered right on day 1 move on to the 3-day step or later', any(v['step'] >= 2 and v['due'] >= t1 + 3 for v in state(p)['words'].values()))
     p.evaluate("() => EIui.go({v:'today'})"); p.click('[data-a=start]'); p.wait_for_selector('[data-a=guess]')
     ok('Today’s Start opens the next story, not the finished one', p.evaluate("() => EI.S.cur.rid") != rid)
-    p.clock.set_fixed_time(T0 + datetime.timedelta(days=2)); p.goto(URL); p.wait_for_selector('.shell')
+    p.clock.set_fixed_time(T0 + datetime.timedelta(days=2)); p.goto(URL); up(p)
     hist = [[h[1] for h in v['h'] if h[1] != 'seen'] for v in state(p)['words'].values()]
     ok('No review type is used twice in a row for the same word', all(all(a != c for a, c in zip(h, h[1:])) for h in hist))
     # ---- grammar lesson
@@ -311,13 +313,14 @@ with sync_playwright() as pw:
     ok('Progress, in five tabs: scores and levels, collection, grammar and mistakes, words, my writing', all([pv, pv2, pv3, pv4, pv5]), (pv, pv2, pv3, pv4, pv5))
     shot(p, '10-progress')
     p.evaluate("() => EIui.go({v:'info'})"); p.wait_for_selector('#i-src')
-    ok('Info lists sources for every story', p.locator('#i-src details').count() == p.evaluate("() => EI.R.length") and p.locator('#i-src details a').count() >= 2 * p.evaluate("() => EI.R.length"))
+    ok('Info lists sources for every story', p.locator('#i-src details').count() == p.evaluate("() => EI.R.length") and p.evaluate("() => EI.R.every(r => r.sources.length > 0)"))
+    p.click('#i-src details >> nth=0'); p.wait_for_selector('#i-src details a'); ok('Info: opening a story shows its sources and what was checked', 'checked' in p.inner_text('#i-src details >> nth=0'))
     ok('Nothing is labelled verified that is not', 'CHƯA đối chiếu' in p.inner_text('#i-data') and 'không phải người thật' in p.inner_text('#i-audio'))
     src = ' '.join(p.evaluate("u => fetch(u).then(r => r.text())", f) for f in ['js/ui.js', 'js/core.js']).lower()
     ok('No flashcards, leaderboard or countdown in the app', not any(x in src for x in ['flashcard', 'leaderboard', 'countdown']))
     ok('No "Listen (US)", "Replay" or A–B loop labels', not any(x in src for x in ['listen (us)', '>replay<', 'a–b loop', 'a-b loop']))
     # ---- long break
-    p.clock.set_fixed_time(T0 + datetime.timedelta(days=40)); p.goto(URL); p.wait_for_selector('.shell'); p.evaluate("() => EIui.go({v:'today'})")
+    p.clock.set_fixed_time(T0 + datetime.timedelta(days=40)); p.goto(URL); up(p); p.evaluate("() => EIui.go({v:'today'})")
     pl = p.evaluate("() => EI.plan()")
     ok('After a long break the review is capped and spread over several days', len(pl['rev']) <= p.evaluate("() => EI.S.settings.cap") and pl['dueAll'] >= len(pl['rev']), pl)
     ok('Streak is shown and nothing is taken away after a break', 'stories finished' in p.inner_text('.tline') and p.evaluate("() => Object.keys(EI.S.words).length") == len(before['words']))
@@ -343,7 +346,7 @@ with sync_playwright() as pw:
 
     # ---- phone + offline
     ph = b.new_context(**pw.devices['Pixel 7']); m = ph.new_page(); merr = []; m.on('pageerror', lambda e: merr.append(str(e)))
-    m.goto(URL); m.wait_for_selector('.shell')
+    m.goto(URL); up(m)
     ok('Phone: bottom tab bar with the six sections', m.locator('.tabs .tab').count() == 6 and m.locator('.tabs').is_visible() and not m.locator('.rail').is_visible())
     shot(m, '11-phone-today')
     ok('Phone: page does not scroll sideways', m.evaluate("() => document.documentElement.scrollWidth <= window.innerWidth + 1"))
@@ -366,11 +369,38 @@ with sync_playwright() as pw:
     ok('Offline: the app reopens on the same story after the first load', off and m.evaluate("() => EI.R.length") >= 8)
     ok('No JavaScript errors on phone', not merr, merr[:3])
     ph.close()
+    # ---- speaking: six lines, with the rhythm of the model and of the learner (a test tone stands in for the microphone)
+    b2 = pw.chromium.launch(args=['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream', '--autoplay-policy=no-user-gesture-required'])
+    cx = b2.new_context(viewport={'width': 1280, 'height': 860}, permissions=['microphone']); sp = cx.new_page(); perr = []; sp.on('pageerror', lambda x: perr.append(str(x)))
+    sp.goto(URL); up(sp); sp.wait_for_function("() => !!EI.audioIndex"); sp.evaluate("() => { const t = EI.today(); ['a2-p1-01', 'a2-p1-02'].forEach(id => { EI.S.lessons[id] = { stage: 'done', pst: 'done', doneDay: t, added: {}, miss: {}, rev: EI.rById(id).rev }; }); EIui.go({v:'reading', level:'A2', rid:'a2-p1-02'}); }")
+    sp.click('.stages [data-s=read]'); sp.click('.tools [data-a=spk]')
+    ok('Say six lines: opens the first of six short sentences', 'Line 1 of 6' in sp.inner_text('.spk') and sp.locator('.sheet .viline').count() == 1)
+    sp.click('.spk [data-a=recToggle]'); sp.wait_for_timeout(1500); sp.click('.spk [data-a=recToggle]'); sp.wait_for_selector('.rhy', timeout=8000)
+    ok('Say six lines: after recording, the rhythm of the model and mine are drawn one above the other', sp.locator('.rhy svg').count() == 2 and 'Mẫu' in sp.inner_text('.spk') and sp.locator('[data-a=recCompare]').count() == 1)
+    sp.click('[data-a=spkGo][data-d="1"]'); ok('Say six lines: the next line starts without the old recording', 'Line 2 of 6' in sp.inner_text('.spk') and sp.locator('.rhy').count() == 0)
+    sp.evaluate("() => EIui.go({v:'grammar', gid:'past-simple'})"); ok('Grammar lesson: sentences with this grammar from finished stories', sp.locator('#gmet .met').count() == 2)
+    ok('No JavaScript errors when speaking', not perr, perr[:3]); cx.close(); b2.close()
+    # ---- a slow connection: the page works before the text of the stories has arrived (published form only)
+    cx = b.new_context(viewport={'width': 1280, 'height': 860}, service_workers='block'); sl = cx.new_page(); serr = []; sl.on('pageerror', lambda x: serr.append(str(x))); held = []
+    sl.route(re.compile(r'/data/s\d+\.'), lambda rt: held.append(rt)); sl.goto(URL, wait_until='commit'); sl.wait_for_selector('.shell')
+    if sl.evaluate("() => !!EI.parts"):
+        sl.click('[data-a=start]'); sl.wait_for_selector('[data-a=guess]'); sl.click('[data-a=guess] >> nth=0'); ok('Slow connection: Today and Learn words work before the story text arrives', sl.locator('.lw').count() > 0)
+        sl.click('.stages [data-s=read]'); ok('Slow connection: the story says it is loading', 'Loading' in sl.inner_text('#main'))
+        def let():
+            while held: held.pop(0).continue_()
+        for _ in range(40):
+            let(); sl.wait_for_timeout(50)
+            if sl.locator('#reader').count() and sl.evaluate("() => !!EI.allIn"): break
+        ok('Slow connection: the story opens by itself when its text is there', sl.locator('#reader .sn').count() > 10)
+        sl.route(re.compile(r'/data/s\d+\.'), lambda rt: rt.abort()); sl.evaluate("() => { const c = EI.S.cur; c.rid = 'b2-p1-30'; c.level = 'B2'; EI.S.lessons['b2-p1-30'] = { stage: 'read', guess: 0, added: {}, miss: {} }; EI.save(); }"); sl.reload(); sl.wait_for_selector('[data-a=again]')
+        sl.unroute(re.compile(r'/data/s\d+\.')); sl.click('[data-a=again]'); sl.wait_for_selector('#reader'); ok('No connection: a clear message and Try again', True)
+        ok('No JavaScript errors on a slow connection', not serr, serr[:3])
+    cx.close()
 
     # ---- recorded AI voice (audio/index.js + audio/<key>.mp3)
     cx = b.new_context(viewport={'width': 1280, 'height': 860}); au = cx.new_page(); aerr = []; au.on('pageerror', lambda x: aerr.append(str(x)))
     reqs = []; au.on('request', lambda r: reqs.append(r.url) if '.mp3' in r.url else None)
-    au.goto(URL); au.wait_for_selector('.shell')
+    au.goto(URL); up(au)
     n_idx = au.evaluate("() => Object.keys(EI.audioIndex || {}).length")
     ok('Audio: the list of recorded sentences is loaded', n_idx > 0, n_idx)
     txt = au.evaluate("() => { for (const r of EI.R) for (const o of r.S) if (EI.audio.fileFor(o.plain)) return o.plain; return null; }")
@@ -393,7 +423,7 @@ with sync_playwright() as pw:
     cx.close()
 
     # ---- Pass 3: long readings, no new words
-    p3 = b.new_page(viewport={'width': 1280, 'height': 860}); p3.goto(URL); p3.wait_for_selector('.shell')
+    p3 = b.new_page(viewport={'width': 1280, 'height': 860}); p3.goto(URL); up(p3)
     p3.wait_for_function("() => !!EI.imgIndex"); p3.evaluate("() => EIui.go({v:'reading'})"); p3.wait_for_selector('.covs .cov')
     # ---- library, map, search (v0.21)
     N = p3.evaluate("() => EI.R.filter(r => r.level !== 'CAREER').length")
@@ -424,7 +454,7 @@ with sync_playwright() as pw:
     p3.close()
     # ---- picture for a reading (img/index.js, made by tools/fetch-images.py)
     cx = b.new_context(viewport={'width': 1920, 'height': 1000}); pi = cx.new_page(); perr = []; pi.on('pageerror', lambda x: perr.append(str(x)))
-    pi.goto(URL); pi.wait_for_selector('.shell'); pi.wait_for_function("() => !!window.EI && !!EI.imgIndex", timeout=5000)
+    pi.goto(URL); up(pi); pi.wait_for_function("() => !!window.EI && !!EI.imgIndex", timeout=5000)
     rid = pi.evaluate("() => Object.keys(EI.imgIndex).find(k => EI.imgIndex[k].f) || ''")
     if rid:
         pi.evaluate("id => EIui.go({v:'reading', level: EI.rById(id).level, rid: id})", rid); pi.wait_for_selector('figure.hero img')
@@ -439,7 +469,7 @@ with sync_playwright() as pw:
 
     # ---- wide screen: word and sentence beside the story, back / forward arrows
     cx = b.new_context(viewport={'width': 1920, 'height': 1000}); wd = cx.new_page(); werr = []; wd.on('pageerror', lambda x: werr.append(str(x)))
-    wd.goto(URL); wd.wait_for_selector('.shell')
+    wd.goto(URL); up(wd)
     wd.evaluate("() => EIui.go({v:'reading', level:'A2', rid:'a2-p1-01'})"); wd.wait_for_selector('.stages'); wd.click('.stages [data-s=read]'); wd.wait_for_selector('#reader')
     ok('Wide screen: a panel beside the story is ready', wd.locator('#side').is_visible())
     wd.click('#reader .tk.tg >> nth=0'); wd.wait_for_timeout(200)
@@ -478,7 +508,7 @@ with sync_playwright() as pw:
     # ---- sync between two devices (local copy of sync/worker.js on port 8787)
     import subprocess, os, time, urllib.request, urllib.error
     # ---- story trails (v0.20.2)
-    cx = b.new_context(viewport={'width': 1280, 'height': 860}); q = cx.new_page(); er2 = []; q.on('pageerror', lambda x: er2.append(str(x))); q.goto(URL); q.wait_for_selector('.shell'); q.wait_for_function("() => !!EI.audioIndex")
+    cx = b.new_context(viewport={'width': 1280, 'height': 860}); q = cx.new_page(); er2 = []; q.on('pageerror', lambda x: er2.append(str(x))); q.goto(URL); up(q); q.wait_for_function("() => !!EI.audioIndex")
     fin = """ids => { const t = EI.today(); ids.forEach((id, i) => { const r = EI.rById(id); EI.S.lessons[id] = { stage: 'done', pst: 'done', doneDay: t - 3 * i - 1, added: {}, miss: {}, rev: r.rev, tr: EI.T[0].id }; }); EI.save(); EIui.render(); }"""
     ok('Trails: Today is quiet until the learner follows a trail', q.locator('.page [data-a=trail]').count() == 0)
     q.evaluate("() => { const id = EI.T[1].S[0][0]; EI.S.lessons[id] = { stage: 'done', doneDay: EI.today(), added: {}, miss: {}, rev: EI.rById(id).rev }; EI.save(); EIui.render(); }")
@@ -525,7 +555,7 @@ with sync_playwright() as pw:
         devs = []
         for _ in range(2):
             cx = b.new_context(viewport={'width': 1280, 'height': 860}); cx.add_init_script("localStorage.setItem('ei.syncUrl', 'http://localhost:8787')")
-            pg = cx.new_page(); er = []; pg.on('pageerror', lambda x, er=er: er.append(str(x))); pg.goto(URL); pg.wait_for_selector('.shell'); devs.append((cx, pg, er))
+            pg = cx.new_page(); er = []; pg.on('pageerror', lambda x, er=er: er.append(str(x))); pg.goto(URL); up(pg); devs.append((cx, pg, er))
         (ca, A_, ea), (cb, B_, eb) = devs
         w0, w1, f0 = A_.evaluate("() => [Object.keys(EI.W)[0], Object.keys(EI.W)[1], EI.R.find(r => !r.rev).id]")
         A_.evaluate("([w, f]) => { EI.setKnown(w, true); EI.S.facts.push(f); EI.save(); }", [w0, f0])

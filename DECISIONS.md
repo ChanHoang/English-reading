@@ -823,3 +823,13 @@ Yêu cầu của chủ dự án và cách làm:
 - **Progress** chia năm tab; Collection thay dòng thời gian chữ bằng thẻ có ảnh. **Today** có ảnh lớn của chuyện hôm nay và hai chuyện khác để chọn. Trang Grammar và Vocabulary mở ra bản đồ ngữ pháp và tình hình từ thay cho trang trống. Info viết lại, bỏ phần “Not available yet” đã cũ.
 - Ảnh nhỏ 400 × 250 (`img/t/`, 5 MB) tạo từ ảnh sẵn có; `fetch-images.py` tự tạo cho ảnh mới.
 - Chưa thử trên điện thoại thật; chỉ thử bằng Chromium ở cỡ màn hình điện thoại.
+
+## 64. v0.21.2: mở nhanh, nói sáu câu, ngữ pháp trong chuyện đã đọc (2026-12-25)
+
+- **Lỗi của v0.21** (đã vá ở v0.21.1): `EI.storyParts` lưu tạm vào `r._sp`, trùng tên với chỗ lưu của `EI.spots`, nên tìm chuyện xong thì câu “Listen and compare” hỏng. Trước khi thêm chỗ lưu tạm `r._x` phải tìm xem tên đã dùng chưa.
+- **Mở nhanh.** Trước đây trang tải một file 12,7 MB (nén còn 4,0 MB) và phân tích cả 371 bài trước khi hiện gì, mỗi lần mở. Nay `tools/bundle.js` tạo một file chung (từ, ngữ pháp, thông tin ngắn của mọi bài; nén còn 0,87 MB) và 19 file phần, mỗi file khoảng 20 bài, tải sau khi trang đầu đã hiện. Bài chỉ được phân tích khi mở. Đo trên Chromium giảm tốc CPU 4 lần: thời gian tới khi thấy trang từ khoảng 2,2 giây còn khoảng 0,4 giây; bộ nhớ từ 148 MB còn khoảng 31 MB. Chưa đo trên điện thoại thật. Sửa một bài chỉ làm người học tải lại một file phần.
+- Mã: `EI.LIGHT` và `EI.HEAVY` trong `js/core.js` là danh sách trường của bài; thêm trường mới vào bài thì phải thêm vào một trong hai (bundle.js báo lỗi nếu quên). Đọc trường nặng khi phần chưa tải thì `EI.WAIT` được ném ra và trang tự hiện lại khi tải xong. Danh sách hoặc trang chung không được đọc trường nặng của mọi bài.
+- Đã so toàn bộ dữ liệu của hai dạng (nguồn và bản đăng): giống nhau ở mọi bài và mọi từ. CI chạy kiểm thử giao diện trên cả hai dạng.
+- **Say six lines** (khi đọc, hoặc trước khi kể lại): sáu câu ngắn của chuyện, nghe rồi thu giọng; hình nhịp nói của mẫu và của mình đặt cạnh nhau, kèm độ dài và số lần ngắt đo được. Không chấm điểm, bản thu không rời khỏi máy. Lý do: web chưa có chỗ luyện nói từng câu, phần “Speak along” cũ chỉ cho nghe lại.
+- **Bài ngữ pháp** hiện tối đa năm câu có chủ điểm đó trong các chuyện đã đọc xong.
+- Info: nguồn của từng bài chỉ được viết ra khi bấm mở.

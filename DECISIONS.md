@@ -1033,3 +1033,9 @@ Yêu cầu của chủ dự án và cách làm:
 - Báo nhầm: 1 trên 27.517 câu đúng của trang, 0 trên 200 câu đúng viết riêng (một báo nhầm đã sửa). `tools/test-check.js` có thêm hơn 380 câu.
 - Đối chiếu tự động 23.674 câu với bản dịch: con số, tên tháng, hướng, màu, phủ định, độ dài. Tìm ra 9 câu dịch thiếu hoặc lệch một chi tiết và một dấu ngoặc nhọn còn sót; đã sửa. `check-content.js` nay báo lỗi khi bản dịch còn ký hiệu đánh dấu và nhắc khi bản dịch thiếu một con số.
 - 1.514 câu trích trong phần giải thích Practice đều có thật trong bài hoặc trong câu hỏi.
+
+## 98. v0.37: sáu cuộc gọi mới; kiểm tra khả năng tiếp cận (2026-12-25)
+
+- Practice a call có 18 cuộc: thêm lỗ ngoài dung sai (nói với khách), câu hỏi khi đánh giá phòng đo, gọi dịch vụ sửa máy CMM, đón khách ở nhà máy, đặt lịch phòng khám, trễ chuyến bay. Vẫn là tình huống tưởng tượng.
+- Chạy axe-core trên 21 màn hình, nền sáng và tối: không có lỗi tương phản. Đã sửa: nút Back đọc đúng chữ hiển thị, màn hình danh sách Vocabulary và Grammar có tiêu đề và vùng chính, ô chọn ở MSOP và FAI giữ con trỏ bàn phím sau khi chọn. Mục Word families, Practice a call, MSOP, FAI nay sáng đúng tab.
+- Đo lần mở đầu tiên trên bản đăng (mạng 8 Mbps, CPU chậm 4 lần): khoảng 1,9 giây; chuyển màn hình dưới 70 ms.

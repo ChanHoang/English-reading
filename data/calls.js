@@ -232,4 +232,126 @@ EI.callsAdd(`
 + Always! That's why I'm so fit. If you need anything, just knock on my door. | Lúc nào cũng vậy! Nên tôi mới khỏe thế này. Cần gì chị cứ gõ cửa nhé.
 + Yes, but you meet your neighbors this way. Ask me if you need any help. | Vâng, nhưng nhờ vậy mới gặp được hàng xóm. Cần giúp gì chị cứ hỏi tôi.
 > Ha ha, thank you, Nam. See you around! | Ha ha, cảm ơn Nam. Hẹn gặp lại!
+
+# oot | The hole is too big | Ms. Park, a customer | Bốn trong năm mẫu của cavity 2 vượt giới hạn trên. Ms. Park hỏi chi tiết. | work
+> Hello, I just opened your FAI report. Cavity two is red. What happened? | Xin chào, tôi vừa mở báo cáo FAI. Cavity hai màu đỏ. Có chuyện gì vậy?
+? Nói vấn đề: kích thước nào, bao nhiêu mẫu, vượt bao nhiêu.
++ The hole in cavity two is too big. Four of the five samples are over the limit, by up to 0.02 millimeters. | Lỗ ở cavity hai bị to. Bốn trên năm mẫu vượt giới hạn, nhiều nhất 0,02 mm.
++ It's dimension twelve, the hole diameter. The other cavities are fine, but cavity two is 0.02 over the upper limit. | Đó là kích thước 12, đường kính lỗ. Các cavity khác tốt, nhưng cavity hai vượt giới hạn trên 0,02.
+> Are you sure that it is the part, and not the measurement? | Bạn có chắc là do chi tiết, không phải do phép đo không?
+? Nói bạn đã kiểm tra lại thế nào.
++ Yes. We measured the same parts again this morning and got the same values. | Vâng. Sáng nay chúng tôi đo lại đúng các chi tiết đó và được giá trị như cũ.
++ I think so. We used a second method, a pin gauge, and it gave the same answer. | Tôi nghĩ vậy. Chúng tôi dùng cách thứ hai, pin gauge, và kết quả giống nhau.
+> OK. So what do you need from us? | Được. Vậy các bạn cần gì từ chúng tôi?
+? Đưa ra hai lựa chọn cho khách quyết định.
++ We can correct the mold before T2, or you can check if the part works as it is. Which do you prefer? | Chúng tôi có thể sửa khuôn trước T2, hoặc chị kiểm tra xem chi tiết như hiện tại có dùng được không. Chị muốn cách nào?
++ Could you tell us if this hole is important for the assembly? If it is, we will fix the mold. | Chị cho biết lỗ này có quan trọng khi lắp ráp không? Nếu có, chúng tôi sẽ sửa khuôn.
+> It is important. A pin goes into it. Please correct the mold. | Quan trọng. Có một chốt lắp vào đó. Xin hãy sửa khuôn.
+? Xác nhận việc sẽ làm và thời hạn báo lại.
++ Understood. We will correct cavity two and send you new results after T2. | Tôi hiểu. Chúng tôi sẽ sửa cavity hai và gửi kết quả mới sau T2.
++ All right. I'll talk to the mold shop today and send you the date tomorrow. | Được. Hôm nay tôi nói với xưởng khuôn và ngày mai gửi chị ngày cụ thể.
+> Thank you. That's clear. | Cảm ơn. Rõ rồi.
+
+# audit | A question in an audit | Mr. Weber, an auditor | Ông Weber đánh giá phòng đo. Ông hỏi, bạn trả lời ngắn và đưa bằng chứng. | work
+> How do you know that this caliper is correct? | Làm sao bạn biết thước cặp này đo đúng?
+? Nói về hiệu chuẩn và nhãn trên thước.
++ It is calibrated every year. You can see the date on this label. | Nó được hiệu chuẩn mỗi năm. Ông thấy ngày trên nhãn này.
++ We calibrate it once a year, and we check the zero every morning. | Chúng tôi hiệu chuẩn mỗi năm một lần, và mỗi sáng kiểm tra điểm 0.
+> And where is the record? | Hồ sơ ở đâu?
+? Đề nghị cho xem hồ sơ.
++ It's in our system. Let me show you. | Có trong hệ thống. Để tôi cho ông xem.
++ We keep the certificates in this folder. Here is the one for this caliper. | Chúng tôi giữ giấy chứng nhận trong cặp này. Đây là giấy của thước này.
+> Good. What do you do if someone drops it on the floor? | Tốt. Nếu ai đó làm rơi nó xuống sàn thì bạn làm gì?
+? Nói các bước: ngừng dùng, kiểm tra, ghi lại.
++ We stop using it, put a red tag on it and check it with gauge blocks. | Chúng tôi ngừng dùng, gắn thẻ đỏ và kiểm tra bằng căn mẫu.
++ It goes back to the measuring room. We don't use it until somebody has checked it. | Nó được đưa về phòng đo. Chúng tôi không dùng tới khi có người kiểm tra.
+> And the parts that you measured with it before? | Còn các chi tiết đã đo bằng nó trước đó?
+? Câu này bạn chưa chắc. Nói thật và hứa tìm câu trả lời.
++ That's a good question. I'm not sure. Let me ask my manager and come back to you today. | Câu hỏi hay. Tôi không chắc. Để tôi hỏi quản lý và trả lời ông trong hôm nay.
++ I don't want to guess. Can I check the procedure first? | Tôi không muốn đoán. Tôi xem quy trình trước được không?
+> Of course. I prefer an honest answer to a fast one. | Tất nhiên. Tôi thích câu trả lời thật hơn câu trả lời nhanh.
+
+# service | The CMM needs a repair | Julia, a service center | Máy CMM báo lỗi. Bạn gọi trung tâm dịch vụ để đặt lịch. | work
+> Service center, Julia speaking. How can I help you? | Trung tâm dịch vụ, Julia nghe. Tôi giúp gì được cho bạn?
+? Nói máy gì và lỗi gì.
++ Hello. Our CMM shows an error and doesn't move. | Xin chào. Máy CMM của chúng tôi báo lỗi và không di chuyển.
++ Hi. I'm calling about our measuring machine. It stops in the middle of a program. | Chào chị. Tôi gọi về máy đo. Nó dừng giữa chương trình.
+> I'm sorry to hear that. Is there a number on the screen? | Rất tiếc khi nghe vậy. Trên màn hình có số nào không?
+? Đọc mã lỗi. Đọc từng số một.
++ Yes. It says error four zero seven. | Có. Nó ghi lỗi bốn không bảy.
++ Just a second. It's four, zero, seven. | Chờ chút. Bốn, không, bảy.
+> Thank you. Have you turned the machine off and on again? | Cảm ơn. Bạn đã tắt máy rồi bật lại chưa?
+? Nói bạn đã thử, và kết quả ra sao.
++ Yes, twice. The error comes back after a few minutes. | Rồi, hai lần. Vài phút sau lỗi lại hiện.
++ We tried that, but it didn't help. | Chúng tôi đã thử, nhưng không được.
+> Then we should send somebody. Is Wednesday morning OK? | Vậy chúng tôi nên cử người tới. Sáng thứ Tư được không?
+? Hỏi có sớm hơn được không, vì có một khách đang chờ.
++ Is there anything earlier? A customer is waiting for the results. | Có lịch nào sớm hơn không? Một khách hàng đang chờ kết quả.
++ Wednesday is a little late for us. Could somebody come tomorrow? | Thứ Tư hơi muộn với chúng tôi. Ngày mai có người tới được không?
+> Let me see. Yes, tomorrow at two o'clock is free. | Để tôi xem. Có, ngày mai hai giờ còn trống.
+? Đồng ý và cảm ơn.
++ Two o'clock tomorrow is perfect. Thank you very much. | Hai giờ ngày mai thì tuyệt. Cảm ơn chị rất nhiều.
++ Great, we'll take that. Do you need anything from us before the visit? | Tốt quá, chúng tôi nhận lịch đó. Chị cần gì từ chúng tôi trước buổi tới không?
+> Just keep the machine on, please. See you tomorrow. | Chỉ cần để máy bật. Hẹn gặp ngày mai.
+
+# visitor | A visitor at the factory | Emma, a visitor | Bạn đón Emma ở cổng, trong lúc chờ sếp. Nói chuyện nhẹ nhàng vài phút. | work
+> Hello, I'm Emma. I have a meeting with Mr. Long at ten. | Xin chào, tôi là Emma. Tôi có hẹn với ông Long lúc mười giờ.
+? Chào, giới thiệu mình và mời ngồi.
++ Welcome, Emma. I'm Nam, from the quality team. Please have a seat. Mr. Long will be here soon. | Chào mừng chị Emma. Tôi là Nam, nhóm chất lượng. Mời chị ngồi. Ông Long sắp tới.
++ Nice to meet you, Emma. I'm Nam. Mr. Long is on his way. Please sit down. | Rất vui được gặp chị Emma. Tôi là Nam. Ông Long đang tới. Mời chị ngồi.
+> Thank you. It's very hot today! | Cảm ơn. Hôm nay nóng quá!
+? Đáp lại và mời nước.
++ It is! Would you like some cold water, or a coffee? | Đúng vậy! Chị dùng nước lạnh hay cà phê?
++ Yes, summer is long here. Can I get you something to drink? | Vâng, mùa hè ở đây dài. Tôi lấy gì cho chị uống nhé?
+> Water would be lovely, thanks. Have you worked here long? | Cho tôi nước nhé, cảm ơn. Bạn làm ở đây lâu chưa?
+? Trả lời, rồi hỏi lại một câu.
++ For about three years. Is this your first time in Vietnam? | Khoảng ba năm. Đây là lần đầu chị tới Việt Nam ạ?
++ Three years. I like it here. How was your trip? | Ba năm. Tôi thích ở đây. Chuyến đi của chị thế nào?
+> It's my first time. I arrived last night, and I already love the food. | Lần đầu. Tôi tới tối qua, và đã mê đồ ăn rồi.
+? Hỏi tiếp, hoặc gợi ý một món.
++ What did you eat? You should try bun cha, too. | Chị đã ăn gì? Chị nên thử cả bún chả.
++ That's great! There's a good noodle place near the hotel, if you like. | Tuyệt quá! Gần khách sạn có một quán bún phở ngon, nếu chị thích.
+> Oh, thank you! I will try it tonight. Is that Mr. Long? | Ồ, cảm ơn! Tối nay tôi sẽ thử. Kia có phải ông Long không?
+
+# clinic | An appointment at a clinic | A receptionist | Bạn đau lưng mấy ngày nay. Gọi phòng khám đặt lịch. | life
+> Good morning, City Clinic. | Chào buổi sáng, phòng khám City đây.
+? Nói bạn muốn đặt lịch khám.
++ Good morning. I'd like to make an appointment with a doctor, please. | Chào buổi sáng. Tôi muốn đặt lịch gặp bác sĩ.
++ Hello. Can I see a doctor this week? | Xin chào. Tuần này tôi gặp bác sĩ được không?
+> Of course. What is the problem? | Tất nhiên. Anh bị sao?
+? Nói bị đau ở đâu và từ khi nào.
++ My back hurts. It started three days ago. | Tôi đau lưng. Bắt đầu từ ba ngày trước.
++ I've had pain in my back since Monday. | Tôi bị đau lưng từ thứ Hai.
+> I'm sorry to hear that. Have you been here before? | Rất tiếc khi nghe vậy. Anh đã khám ở đây chưa?
+? Trả lời: chưa, đây là lần đầu.
++ No, this is my first time. | Chưa, đây là lần đầu.
++ No, I haven't. Do I need to bring anything? | Chưa. Tôi có cần mang gì theo không?
+> OK. Please bring your ID. Can you come on Thursday at half past four? | Được. Anh mang theo giấy tờ tùy thân nhé. Thứ Năm lúc bốn rưỡi anh tới được không?
+? Bạn làm tới năm giờ. Hỏi giờ muộn hơn.
++ I work until five. Do you have anything after that? | Tôi làm tới năm giờ. Sau đó có giờ nào không?
++ That's a bit early for me. Is half past five possible? | Hơi sớm với tôi. Năm rưỡi được không?
+> Yes, five thirty is free. What's your name, please? | Có, năm rưỡi còn trống. Anh tên gì ạ?
+? Nói tên và đánh vần.
++ It's Nam. N, A, M. | Tôi tên Nam. N, A, M.
++ My name is Nam Tran. Tran is T, R, A, N. | Tôi tên Nam Trần. Trần là T, R, A, N.
+> Thank you. See you on Thursday at five thirty. If it gets worse, please call us sooner. | Cảm ơn anh. Hẹn gặp thứ Năm lúc năm rưỡi. Nếu đau hơn, xin gọi sớm hơn.
+
+# airport | The flight is late | An airline agent | Chuyến bay của bạn trễ ba giờ, và bạn có chuyến nối. Hỏi ở quầy. | life
+> Next, please. How can I help you? | Mời người tiếp theo. Tôi giúp gì được cho anh?
+? Nói vấn đề: chuyến bay trễ, bạn sợ lỡ chuyến nối.
++ My flight is three hours late, and I'm afraid I'll miss my next one. | Chuyến của tôi trễ ba giờ, và tôi sợ lỡ chuyến kế tiếp.
++ Hi. Because of the delay, I can't catch my second flight. What should I do? | Xin chào. Vì trễ chuyến nên tôi không kịp chuyến thứ hai. Tôi nên làm gì?
+> Let me have a look. Where are you flying to? | Để tôi xem. Anh bay đi đâu?
+? Trả lời và đưa hộ chiếu.
++ To Frankfurt, through Singapore. Here is my passport. | Đi Frankfurt, qua Singapore. Hộ chiếu của tôi đây.
++ Frankfurt. I change planes in Singapore. | Frankfurt. Tôi đổi máy bay ở Singapore.
+> I see. There is another flight to Frankfurt at eleven tonight, or one tomorrow morning at nine. | Tôi hiểu. Có một chuyến khác đi Frankfurt lúc mười một giờ tối nay, hoặc một chuyến chín giờ sáng mai.
+? Chọn chuyến tối nay và hỏi có mất thêm tiền không.
++ I'd like the one tonight, please. Do I have to pay anything? | Cho tôi chuyến tối nay. Tôi có phải trả thêm gì không?
++ Tonight is better for me. Is it free of charge? | Tối nay tốt hơn với tôi. Có miễn phí không ạ?
+> No, there is no charge. Would you like a window seat or an aisle seat? | Không, không mất phí. Anh muốn ghế cửa sổ hay ghế lối đi?
+? Chọn ghế, và hỏi về hành lý ký gửi.
++ An aisle seat, please. And what happens to my suitcase? | Cho tôi ghế lối đi. Còn va li của tôi thì sao?
++ A window seat, please. Will my suitcase be on the same flight? | Cho tôi ghế cửa sổ. Va li của tôi có đi cùng chuyến không?
+> Your suitcase will go on the new flight, too. Here is your boarding pass. | Va li của anh cũng sẽ đi chuyến mới. Thẻ lên máy bay của anh đây.
 `);

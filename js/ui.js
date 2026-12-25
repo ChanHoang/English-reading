@@ -93,7 +93,7 @@ function render() {
   document.querySelectorAll('.qcard[data-q] [data-cz]').forEach(x => { const r = runs.get(x.closest('.qcard').dataset.q); if (r && !r.done) r.fill[+x.dataset.cz] = x.value; });
   const c = S.cur, v = c.v;
   applyTheme();
-  const sec = v === 'reading' && c.level === CAR ? 'career' : { review: 'today', scan: 'vocab', listen: 'reading', desk: 'progress', back: 'progress', themes: 'vocab', sounds: 'vocab', mix: 'vocab', nums: 'vocab', sents: 'vocab', mail: 'career' }[v] || v;
+  const sec = v === 'reading' && c.level === CAR ? 'career' : { review: 'today', scan: 'vocab', listen: 'reading', desk: 'progress', back: 'progress', themes: 'vocab', sounds: 'vocab', mix: 'vocab', nums: 'vocab', sents: 'vocab', fam: 'vocab', mail: 'career', calls: 'career', msop: 'career', fai: 'career' }[v] || v;
   const noList = ['review', 'scan', 'listen', 'progress', 'desk', 'back', 'themes', 'sounds', 'mix', 'fam', 'nums', 'sents', 'mail', 'calls', 'msop', 'fai'].includes(v) || (v === 'reading' && !c.rid);
   const detail = !((v === 'vocab' && !c.w) || (v === 'grammar' && !c.gid) || (v === 'reading' && !c.rid));
   const focus = v === 'reading' && c.rid && c.focus;
@@ -102,7 +102,7 @@ function render() {
   const listH = noList ? '' : soft(listHTML), mainH = soft(mainHTML);
   $('#app').innerHTML =
     '<div class="shell s-' + sec + (noList ? ' no-list' : '') + (detail ? ' detail' : '') + (focus ? ' focus' : '') + '">' +
-    '<header class="topbar">' + (canBack ? '<button class="btn ghost small" data-a="back" aria-label="Back">' + (['desk', 'back', 'themes', 'sounds', 'mix', 'fam', 'nums', 'sents', 'mail', 'calls', 'msop', 'fai'].includes(v) ? 'Back' : 'List') + '</button>' : '') +
+    '<header class="topbar">' + (canBack ? '<button class="btn ghost small" data-a="back">' + (['reading', 'vocab', 'grammar'].includes(v) ? 'List' : 'Back') + '</button>' : '') +
       '<div class="brand">English <span>Improve</span></div>' + navHTML() +
       '<button class="btn icon ghost" data-a="search" aria-label="Search">' + ic('search') + '</button><button class="btn icon ghost" data-a="go" data-v="settings" aria-label="Settings">' + ic('gear') + '</button>' +
       '<button class="btn icon ghost" data-a="go" data-v="info" aria-label="Info">' + ic('info') + '</button><span class="ver" title="Version of the app">' + EI.VERSION + '</span></header>' +
@@ -111,7 +111,7 @@ function render() {
       '<div class="grow"></div>' +
       '<button class="nav' + (v === 'settings' ? ' on' : '') + '" data-a="go" data-v="settings">' + ic('gear') + 'Settings</button>' +
       '<button class="nav' + (v === 'info' ? ' on' : '') + '" data-a="go" data-v="info">' + ic('info') + 'Info<span class="ver">' + EI.VERSION + '</span></button></nav>' +
-    '<aside class="list" aria-label="List">' + (noList ? '' : '<div class="lbar desk-only">' + navHTML() + '</div>' + listH) + '</aside>' +
+    '<div class="list"' + (!detail && !noList && matchMedia('(max-width:820px)').matches ? ' role="main"' : ' role="complementary"') + ' aria-label="List">' + (noList ? '' : (detail ? '' : '<h1 class="vh">' + (v === 'vocab' ? 'Vocabulary' : 'Grammar') + '</h1>') + '<div class="lbar desk-only">' + navHTML() + '</div>' + listH) + '</div>' +
     '<main class="main" id="main">' + (noList ? '<div class="lbar mbar desk-only">' + navHTML() + '</div>' : '') + mainH + '</main>' +
     '<nav class="tabs" aria-label="Main menu">' + NAV.map(([k, t]) => '<button class="tab' + (sec === k ? ' on' : '') + '" data-a="go" data-v="' + k + '">' + ic(k) + t + '</button>').join('') + '</nav></div>';
   if (wait) { if (!partErr) partOf(wait).then(() => { if (S.cur === c) keep(); }, () => { partErr = true; if (S.cur === c) keep(); }); return; }
@@ -1562,12 +1562,12 @@ const fiOut = f => {
 A.fai = () => go({ v: 'fai', from: S.cur.v === 'desk' ? 'desk' : 'career' });
 A.fiCopy = () => copyT(EI.fai(fiF()).lines.map(l => l[0]).join(' '));
 A.fiDesk = () => { deskT = EI.fai(fiF()).lines.map(l => l[0]).join(' '); CK = null; go({ v: 'desk', from: 'fai' }); };
-const fiSet = el => { fiD[el.dataset.fi] = el.value; if (el.tagName === 'SELECT') keep(); else { const b = $('#fiout'); if (b) b.innerHTML = fiOut(fiF()); } };
+const fiSet = el => { fiD[el.dataset.fi] = el.value; if (el.tagName === 'SELECT') { const k = el.dataset.fi; keep(); const x = $('[data-fi=' + k + ']'); if (x) x.focus(); } else { const b = $('#fiout'); if (b) b.innerHTML = fiOut(fiF()); } };
 const msSet = el => {
   const k = el.dataset.ms, f = S.msop || (S.msop = {}); f[k] = el.value;
   if (k === 'feat') { const ok = EI.MS_OK[f.feat].split(' '); if (!ok.includes(msF().eq)) f.eq = ok[0]; }
   const g = msF(); if (g.eq === 'vmm' && g.dat === 'ab') f.dat = 'abc'; if (/^(pos|pro|par|per)$/.test(g.feat) && g.dat === 'no') f.dat = 'abc'; if (/^(cal|mic|dg|hg)$/.test(g.eq) && +g.pts > 8) f.pts = '4';
-  EI.save(); if (el.tagName === 'SELECT') keep(); else { const b = $('#msout'); if (b) b.innerHTML = msOut(msF()); }
+  EI.save(); if (el.tagName === 'SELECT') { keep(); const x = $('[data-ms=' + k + ']'); if (x) x.focus(); } else { const b = $('#msout'); if (b) b.innerHTML = msOut(msF()); }
 };
 
 /* ================= practice a call: hear the other person, say your answer, then see good answers ================= */

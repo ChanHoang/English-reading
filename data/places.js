@@ -59,6 +59,12 @@ Hollywood | 34.10 | -118.33 | a2-p2-35 b1-p2-16
 Kristianstad, Sweden | 56.03 | 14.16 | a2-p2-36
 Chennai, India | 13.08 | 80.27 | a2-p2-38
 Mumbai, India | 19.08 | 72.88 | a2-p2-39 a2-p3-12
+Uberaba, Brazil | -19.75 | -47.93 | a2-p2-40
+Tuvalu | -8.52 | 179.2 | a2-p2-41
+Havana, Cuba | 23.11 | -82.37 | a2-p2-42
+Marshall Islands | 7.1 | 171.2 | a2-p2-43
+Lima, Peru | -12.05 | -77.04 | a2-p2-44
+Harare, Zimbabwe | -17.83 | 31.05 | a2-p2-45
 Berlin | 52.52 | 13.40 | a2-p3-02 b1-p1-22 b1-p2-02 b1-p2-10 b2-p1-45 b2-p2-34
 Farnborough, England | 51.29 | -0.75 | a2-p3-03
 Nagoya, Japan | 35.18 | 136.91 | a2-p3-06 b2-p2-06 b2-p3-05

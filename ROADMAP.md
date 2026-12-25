@@ -140,3 +140,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.21.3** (2026-12-25): Review theo trang, mỗi trang tối đa năm câu; từ khó thì chọn hình đúng nghĩa; cuối lượt có danh sách từ quay lại ngày mai. Sửa lỗi “Fix the email” dán ba email thành một (`DECISIONS.md` §65).
 - **v0.22** (2026-12-25): **Check my text** ở mọi chỗ viết: tìm lỗi người Việt hay mắc và lỗi chính tả ngay trên máy. **Writing desk** để dán email công việc. **Write it back**: dịch ngược một đoạn đã học rồi so với câu gốc. **Picture dictionary**: 2.250 từ xếp theo 32 chủ đề, có hình (`DECISIONS.md` §66).
 - **v0.22.1** (2026-12-25): **Sounds**: 18 điểm phát âm người Việt hay sai, có cặp từ để nghe và thu giọng. 45 câu mẫu cho email công việc trong Writing desk. Career mở bằng thẻ có ảnh (`DECISIONS.md` §67).
+- **v0.23** (2026-12-25): sáu chuyện A2 từ châu Phi, Nam Mỹ, Caribe và Thái Bình Dương (a2-p2-40 … 45), không từ mới; mạch **A Lot From Very Little** (`DECISIONS.md` §68).

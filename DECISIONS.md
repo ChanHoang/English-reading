@@ -857,3 +857,11 @@ Yêu cầu của chủ dự án và cách làm:
 - **Lines for work emails** (Writing desk): 45 câu mẫu theo mục đích (gửi báo cáo, báo vấn đề, hỏi về bản vẽ, thống nhất phương pháp đo, báo trễ, trả lời khiếu nại…). Đây là công cụ viết, không phải bài Career mới. Câu mẫu có giọng đọc.
 - Career mở ra bằng thẻ có ảnh như Reading.
 - Rà bằng `js/check.js` toàn bộ 30.656 câu tiếng Anh ngoài bài đọc (nhiệm vụ, câu hỏi, email, định nghĩa): không thấy lỗi thật nào ngoài các phương án cố ý sai; sửa một chữ “kilometres” trong a2-p3-08.
+
+## 68. v0.23: sáu chuyện A2 từ những nơi còn trống trên bản đồ (2026-12-25)
+
+- Story map cho thấy hơn một nửa số chuyện ở Anh, Tây Âu và miền đông nước Mỹ. Đợt nhỏ này lấy chuyện từ châu Phi, Nam Mỹ, Caribe và Thái Bình Dương: a2-p2-40 chai nước thắp sáng (Uberaba), 41 đuôi web .tv (Tuvalu), 42 El Paquete Semanal (Havana), 43 hải đồ que (quần đảo Marshall), 44 lưới bắt sương (Lima), 45 Friendship Bench (Harare).
+- Không từ mới. 26 từ A2 trước nay chỉ là mục tiêu ở Pass 1 (electricity, government, ocean, source, care…) nay là mục tiêu lần hai.
+- a2-p2-45 nói về sức khỏe tâm thần: chỉ kể cách làm và kết quả nghiên cứu; lý do trực tiếp khiến bác sĩ bắt đầu (một bệnh nhân qua đời) để trong `note`, không đưa vào bài.
+- Mạch mới **A Lot From Very Little** (6 chuyện).
+- Trang đã đăng khoảng 960 MB, giới hạn của GitHub Pages khoảng 1 GB: mỗi chuyện thêm khoảng 2 MB âm thanh, nên không thêm đợt lớn khi chưa giảm dung lượng âm thanh.

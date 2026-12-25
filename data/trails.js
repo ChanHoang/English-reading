@@ -212,4 +212,15 @@ b2-p2-07 | Chai trong suốt nói điều mà quảng cáo không nói được.
 b2-p2-49 | Ông biến mua sắm thành buổi diễn, và không biết dừng.
 ? People wanted it because … ; It was honest / not honest because … ; The last time I bought something like that, …
 ! Volvo had a very good seat belt, and it let other car makers use the idea for free. That was honest, and people still trust the name. The first self-service store let people take things from the shelves. They could look, compare and choose, so they felt free. I think people want something when they can trust it and choose it themselves. An advertisement can start this feeling, but it cannot keep it.
+
+# little | A Lot From Very Little | How do people solve a big problem with almost no money? | Người ta giải một vấn đề lớn khi gần như không có tiền bằng cách nào?
+= Không quỹ lớn, không phòng thí nghiệm. Mỗi chuyện chỉ có một vật rẻ tiền, hoặc những người vốn đã ở ngay đó.
+a2-p2-40 | Mất điện, một cái chai cũ, và một cái lỗ trên mái.
+a2-p2-44 | Thành phố không có mưa, nhưng không khí đầy nước.
+a2-p2-45 | Cả nước có hai bác sĩ. Ông nhìn quanh xem còn ai.
+a2-p2-42 | Không có internet ở nhà? Internet tự đi bộ tới cửa.
+a2-p2-41 | Một nước rất nhỏ nhìn ra mình đang có gì trong tay.
+a2-p2-06 | 42 người, và món nợ chung chỉ 27 đô.
+? They had no money, but they had … ; Instead of buying …, they used … ; In my town, we could …
+! In Brazil, a mechanic used an old bottle and some water to bring sunlight into his workshop. In Lima, families catch water from the fog with a plastic net. In Zimbabwe, a doctor had no money for more experts, so he asked grandmothers to listen. All of them first looked at the things and people that were already there. I think that is the secret: do not only ask what is missing, ask what you have.
 `);

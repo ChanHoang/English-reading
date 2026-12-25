@@ -888,6 +888,102 @@ chat: Loan
 - They ask every family to come and look for its shirts. | Sai.
 + They write a small code on every piece. | Đúng: ở chỗ không ai nhìn thấy.
 = Clever! OK, where is my soap?
+# a2-p2-40
+ev: Moser hears that sunlight can go through a bottle of water. / His workshop is dark because there is no power. / He sees sunlight on a kitchen wall. / He pushes a bottle into his roof. / A group brings the bottles to the Philippines.
+chat: Minh
+> The power is out again, and my storeroom is dark at noon!
++ Try the idea of a mechanic in Brazil: put a bottle of water into the roof. | Đúng: chai nước hắt ánh nắng ra khắp phòng.
+- Try the idea of a mechanic in Brazil: burn some dry grass in the room. | Nguy hiểm! Cỏ khô chỉ là chuyện của sếp cũ.
+- Try the idea of a mechanic in Brazil: wait for the factory to call. | Sai.
+> A bottle? But the water will turn green!
+- That is good. Green water gives more light. | Sai: nước phải trong.
++ Add two caps of bleach, and it stays clear. | Đúng: đó là cách Moser làm.
+- Change the water every hour. | Sai: không cần thế.
+> And at night?
++ Then it gives no light. It needs the sun. | Đúng.
+- It gives 60 watts all night. | Sai: chai không tạo ra điện.
+- Then you put it into the kitchen wall. | Vô lý.
+= OK, I am looking for an empty bottle now!
+# a2-p2-41
+ev: Tuvalu gets the letters .tv. / The government makes its first agreement. / Twitch opens on the internet. / Tuvalu chooses a new company.
+chat: Vy
+> Why does this video site end with .tv? Does it mean television?
+- Yes, it is an old word for a film. | Sai.
++ No, .tv belongs to Tuvalu, a small country in the Pacific. | Đúng: hai chữ lấy từ tên nước.
+- No, it means “too many videos.” | Vô lý.
+> Really? Did they sell the letters?
++ No, they rent them, like land. | Đúng: vẫn giữ, và người khác trả tiền để dùng.
+- Yes, they sold them for one dollar. | Sai.
+- Yes, and now they have no internet. | Sai.
+> Do they get much money?
+- No, only enough for one new boat. | Sai.
++ Yes, millions of dollars a year, for only about 12,000 people. | Đúng: khoảng 5 triệu, có thể tới 10 triệu.
+- Yes, more than any other country in the world. | Sai: bài không nói vậy.
+= I want two lucky letters, too!
+# a2-p2-42
+ev: Companies in Havana collect new files. / Other people buy a copy and make more copies. / The man with the red bag brings the drive. / The customer copies some films. / The man comes back for his drive.
+chat: Quân
+> The internet is down, and I wanted to watch a film tonight. My life is over!
++ In Cuba, people got their films on a hard drive once a week. | Đúng: El Paquete Semanal.
+- In Cuba, people watched only one film a year. | Sai.
+- In Cuba, everybody had fast internet at home. | Sai: chỉ ít người có.
+> On a hard drive? Who brought it?
+- The government sent it by plane. | Sai.
++ A man walked from house to house with a bag. | Đúng.
+- It came in a box with the milk. | Sai.
+> Could they keep it?
+- Yes, for the whole year. | Sai.
+- No, they could only look at it in the street. | Sai.
++ Only for a day, so they copied what they liked. | Đúng: hôm sau anh ấy quay lại lấy.
+= Nice! But I still want my internet back.
+# a2-p2-43
+ev: A young student lies in a boat and feels the waves. / He studies a chart of sticks and shells on land. / He leaves the chart at home. / He finds an island by the waves.
+chat: Hà
+> My phone died, and I got lost on the way home. I need a map!
+- Sailors in the Marshall Islands had a better phone. | Vô lý.
++ Sailors in the Marshall Islands had maps, but they left them at home. | Đúng: họ học thuộc trên đất liền.
+- Sailors in the Marshall Islands never got a lesson. | Sai: họ học nhiều năm.
+> At home? How did they find the islands, then?
++ They felt how the waves changed near an island. | Đúng.
+- They followed the shells in the water. | Sai: vỏ ốc nằm trên hải đồ.
+- They asked other boats. | Sai: bài không nói vậy.
+> Is anybody still able to do that?
+- No, it disappeared in 1862. | Sai: đó là năm có người viết về hải đồ.
+- Yes, every child in the world. | Sai.
++ Yes, Korent Joel learned it from old people and taught it again. | Đúng.
+= OK, but I will still buy a new battery.
+# a2-p2-44
+ev: Thick fog moves over the hill. / The wind pushes it through the net. / Small drops become heavy. / The water runs into a tank. / A woman waters her vegetables.
+chat: Bảo
+> It is so gray and wet outside, but there is no rain for my garden!
++ In Lima, people catch water from air like that. | Đúng: bằng lưới bắt sương.
+- In Lima, it rains every day. | Sai: gần như không bao giờ mưa.
+- In Lima, nobody has a garden. | Sai: Mercedes trồng rau trên đồi.
+> How can you catch water from the air?
+- With a big engine and a lot of electricity. | Sai: không cần điện.
++ With a big net. Small drops stay on it and run into a tank. | Đúng.
+- With an empty bucket on your head. | Vô lý.
+> Can I drink it, too?
+- Yes, it is cleaner than water from a bottle. | Sai.
++ Not like that. But it is good for washing and for plants. | Đúng: nếu đun sôi thì nấu ăn được.
+- No, and plants die from it. | Sai.
+= Then my tomatoes will be happy!
+# a2-p2-45
+ev: The visitor tells her story. / The grandmother listens and asks questions. / They choose one problem. / They make a small plan. / The visitor comes back and tells what worked.
+chat: Thảo
+> I have ten problems, and I can’t stop thinking!
+- Then sleep all day and forget them. | Không ổn, và bài không nói vậy.
+- Grandmothers in Zimbabwe would tell you exactly what to do. | Sai: họ không ra lệnh.
++ In Zimbabwe, there is a word for that: “thinking too much.” | Đúng: kufungisisa.
+> What do people there do about it?
++ They sit on a bench with a grandmother, and she listens. | Đúng: Friendship Bench.
+- They sit on a bench alone until it is dark. | Sai.
+- They write a letter to the hospital. | Sai.
+> And then all ten problems are gone?
+- Yes, after one hour. | Sai.
++ No, but they choose one and make a small plan for it. | Đúng: mỗi lần một vấn đề.
+- No, she sends them to New York. | Vô lý.
+= One problem, one plan. I can do that. Do you have time to listen?
 # a2-p3-01
 ev: “Call and response” was written into a railway manual. / Workers started to point, too. / A research team counted mistakes in a test. / Subway workers in New York started to point and call.
 chat: Nam

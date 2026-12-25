@@ -65,7 +65,7 @@ b2-p2-32 | Thử làm giấy dán tường, rồi thử cách nhiệt nhà kính
 a2-p3-02 | Muốn đo sự quên, ông phải học những thứ vô nghĩa.
 b1-p2-02 | Trước khi bay, ông đo gió bằng một cánh tay quay.
 b1-p2-38 | Đo sự im lặng, và một con số “45 phút” không ai đo.
-b2-p2-12 | Một cây gậy, một cái bóng, và chu vi Trái Đất.
+b1-p2-43 | Hũ bơ đậu phộng 761 đô la, và không ai được ăn.
 b2-p2-37 | Dụng cụ đo là năm cái lưỡi.
 b2-p2-41 | Số 10 cứng hơn số 9 bao nhiêu? Thang đo không nói.
 b2-p2-47 | Sai số không nằm ở máy, mà ở con mắt.
@@ -79,7 +79,7 @@ b2-p3-01 | Nếu chính vật chuẩn thay đổi, thì cái gì mới đúng?
 a2-p1-14 | Có một năm, tháng Hai ở một nước có 30 ngày.
 a2-p2-47 | Chiếc đồng hồ quay ngược mà vẫn đúng giờ.
 b1-p1-46 | Vài vạch đen trên gói kẹo cao su.
-b1-p3-14 | Vì sao phi công nói “Charlie” mà không nói “C”?
+b1-p2-44 | Hai nửa cây cầu, hai mặt biển, một cái dấu.
 b2-p1-54 | Chiếc hộp nhàm chán làm giá xếp hàng giảm hơn ba mươi lần.
 b2-p2-01 | Trước ông, con ốc nào chỉ vừa đai ốc nấy.
 b2-p2-16 | Lính cứu hỏa tới nơi, và vòi của họ không lắp vừa.
@@ -250,4 +250,29 @@ b2-p3-05 | Đọc được từ mọi góc, kể cả khi bị bẩn.
 b2-p2-53 | Vì sao khuôn cũ bị chôn dưới sàn nhà?
 ? A good design … ; When it works well, people … ; The designer understood that …
 ! A good design is often one that nobody notices. The round corner of a plane window looks simple, but it was learned from a terrible mistake. Percy Shaw put glass eyes in the road, and the wheels of the cars keep them clean. He did not fight the rain; he used it. But a good design should also be easy to repair. If a machine is closed with glue, somebody forgot the person who will own it in five years.
+
+# silly | Too Silly to Fail | When is a silly idea a good idea? | Khi nào thì một ý tưởng ngớ ngẩn lại là ý hay?
+= Bảy giờ tàu chạy trên TV, một con dê rơm, một cái cọc tiêu trên đầu công tước. Ai cũng cười, rồi ai cũng muốn giữ.
+a2-p2-52 | Hơn một triệu người ngồi xem một chuyến tàu chạy, từ đầu tới cuối.
+a2-p2-57 | Mỗi tháng 12, cả thành phố hỏi: năm nay nó có sống không?
+a2-p2-61 | Kế hoạch 65.000 bảng để chống lại một cái mũ.
+b1-p2-18 | Một buổi chiều đùa nghịch, và một nhà thơ lớn ra đời.
+b1-p2-27 | Bỏ đồng xu vào máy giặt cũ, và cả góc phố nhảy.
+b1-p2-31 | Thị trưởng thuê diễn viên kịch câm để dạy người ta đi đường.
+b1-p2-42 | Sáu trang giấy nghiêm túc về một tách trà.
+? At first, people laughed because … ; The idea was silly, but … ; In my town, we could try …
+! In Christchurch, somebody put music into an old washing machine, and people danced on an empty corner. In Glasgow, a cone on a serious duke became the picture of the whole city. These ideas cost almost nothing, so nobody was afraid to try them. A silly idea is good when it hurts nobody and gives people a reason to meet. I think that a serious plan often forgets that.
+
+# left | What Is Left Behind | What stays when everybody has gone? | Khi mọi người đã đi hết, còn lại gì?
+= Không phải lúc nào cũng là vàng. Có khi chỉ là dấu chân mèo, một cái búa, hay giấy tờ của một đám cưới.
+a2-p1-11 | Ông đi tìm cái búa, và tìm thấy thứ khác.
+a2-p2-59 | Dấu chân ai trên trang sách năm 1445?
+a2-p2-60 | Tác phẩm của Michelangelo mà không ai còn thấy được.
+b1-p1-07 | Những quân cờ mặt mũi rầu rĩ nằm trong cát.
+b1-p1-14 | Một cục đồng gỉ dưới đáy biển có bánh răng bên trong.
+b1-p2-05 | Bốn cậu bé, một cái lỗ, và bầy thú trên tường đá.
+b2-p1-09 | Con tàu đã mục hết, nhưng cát còn nhớ hình của nó.
+b2-p2-55 | Tin cuối cùng từ Greenland là một đám cưới.
+? The people were gone, but … was still there ; Nobody wrote it down, so … ; In a thousand years, people will find …
+! A cat walked across a book in 1445, and we can still see its feet. Michelangelo made a snowman in 1494, and nothing is left of it but a few words. The Norse people of Greenland disappeared, and their last news is about a wedding. It is strange: we do not choose what stays. Perhaps in a thousand years, somebody will find my measuring reports and wonder who I was.
 `);

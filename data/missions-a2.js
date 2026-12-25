@@ -1378,4 +1378,52 @@ chat: Tâm
 - The small radio on its back | Sai: máy chỉ cho biết nó ở đâu.
 + Nobody. Scientists still don't know how it does that. | Đúng.
 = OK, I will take a big breakfast and stop crying.
+# a2-p2-59
+ev: A cat walks across a book in Dubrovnik. / A cat ruins a page in Deventer. / Filipović finds the marks and takes a photo. / He sends the photo to another historian. / People all over the world look at the photo.
+chat: Lan
+> My cat walked on my keyboard and sent an email to my boss!
++ That is an old problem. A cat walked over a book in 1445. | Đúng: dấu chân trong sổ ở Dubrovnik.
+- That is a new problem. Old books had no cats. | Sai: có ít nhất hai cuốn.
+- A cat wrote a book in 1445. | Vô lý.
+> Really? Was the writer angry?
+- Yes, he put the cat in prison. | Sai: bài không nói vậy.
++ We don't know. But a man in Deventer wrote rude words about his cat. | Đúng: khoảng năm 1420.
+- No, he laughed and took a photo. | Sai: người chụp ảnh là Filipović, năm 2011.
+> So why did they keep cats near the books?
+- To keep the writers warm | Sai: bài không nói vậy.
++ To protect the books from mice | Đúng.
+- To sell them to visitors | Sai: bài không nói vậy.
+= Good. I will tell my boss that my cat is protecting our emails.
+# a2-p2-60
+ev: Lorenzo gives Michelangelo a room in the palace. / Lorenzo dies, and Michelangelo goes home. / It snows in Florence for twenty-four hours. / Michelangelo makes a figure of snow. / The Medici family has to run away.
+chat: Minh
+> I worked all day on a cake, and my friends ate it in five minutes.
++ Michelangelo made a snowman for a rich man, and it was gone after a few warm days. | Đúng.
+- Michelangelo made a cake for a rich man. | Sai: ông làm hình bằng tuyết.
+- Michelangelo ate a snowman. | Vô lý.
+> The Michelangelo? How old was he?
+- He was fifty and very famous. | Sai: ông mới mười tám.
++ He was eighteen, and nobody knew him yet. | Đúng.
+- He was a child of eight. | Sai: ông mười tám tuổi.
+> What did his snowman look like?
+- It was a big white lion. | Sai: không ai biết.
+- It looked like David. | Sai: David là mười năm sau.
++ Nobody knows. There is no drawing of it. | Đúng.
+= Then I am lucky. I have eleven photos of my cake.
+# a2-p2-61
+ev: The Duke of Wellington wins at Waterloo. / Glasgow puts the Duke and his horse in the center. / Somebody puts the first cone on his head. / The city wants to make the stone higher. / A big Duke with a cone is in a show for the whole world.
+chat: Hà
+> I'm in Glasgow! Why is there a cone on that man's head?
+- It keeps the birds away. | Sai: bài không nói vậy.
++ It is an old joke. People have put cones there for about forty years. | Đúng.
+- He was a road worker. | Sai: ông là người lính và thủ tướng.
+> Ha! Can I climb up and take a photo with it?
+- Yes, everybody does it. | Sai: nguy hiểm và phạm luật.
++ No, that is against the law, and it is dangerous. | Đúng: cảnh sát đã nói.
+- Yes, but only at night. | Sai: lúc nào cũng phạm luật.
+> OK. Why doesn't the city just stop it?
++ It tried in 2013, but the people said no in one day. | Đúng: gần 11.000 chữ ký.
+- It has no money for a new cone. | Sai: thành phố đâu mua cọc tiêu.
+- Nobody at the city has seen it. | Sai: thành phố vẫn gỡ nó xuống.
+= Then I will take my photo from down here, with both feet on the ground.
 `);

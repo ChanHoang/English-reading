@@ -1312,4 +1312,36 @@ chat: Hưng
 - They still put all of them under new buildings. | Sai: cách đó dừng khoảng năm 1980.
 + They destroy them, but first they keep the parts that are still good. | Đúng.
 = Then please keep the good parts of me, too, when I am too old for this shift.
+# b2-p2-54
+ev: Mandel wins with a few friends in Romania. / His groups win twelve times in Australia. / Printers in Melbourne run for three months. / A chain of shops stops selling tickets to the group. / Virginia changes its rules.
+chat: Khoa
+> My cousin says he has a system for the lottery. He only needs 500 dollars from me.
++ The only man whose system worked had to buy almost every ticket. | Đúng: Mandel mua mấy triệu vé.
+- Give him the money. Systems like that always work. | Sai: bài nói ngược lại.
+- A man in Romania won with one lucky ticket. | Sai: ông dùng toán, không dựa vào may.
+> Every ticket? And did he become very rich?
+- Yes, everybody in his group became a millionaire. | Sai: mỗi người khoảng 1.400 đô la.
++ Not really. The investors got about 1,400 dollars each, and he was bankrupt three years later. | Đúng.
+- No, the police took all the money. | Sai: tiền vẫn được trả.
+> Could somebody do it again today?
+- Yes, every state still allows it. | Sai: nhiều bang đã sửa luật.
+- Yes, but only in February. | Vô lý.
++ No, the rules were changed so that nobody can buy tickets like that. | Đúng.
+= Then I will tell my cousin that my 500 dollars have a system, too: they stay at home.
+# b2-p2-55
+ev: Erik the Red leads fourteen ships to Greenland. / Walrus ivory is worth more than the wool of thousands of farms. / A couple from Iceland marries in a stone church. / The last letter about the wedding is written. / Hans Egede arrives and finds only old walls.
+chat: Vy
+> Why do I need a certificate for my wedding? Everybody was there and saw it!
++ A couple in 1408 needed papers, too, and those papers are now famous. | Đúng: đó là dòng cuối cùng về người Bắc Âu ở Greenland.
+- In 1408, nobody needed any papers. | Sai: họ cần bằng chứng.
+- A certificate costs less than a ship. | Vô lý.
+> Famous? Why?
+- They describe a war in Greenland. | Sai: không ai nhắc tới chiến tranh.
++ They are the last thing that anybody wrote about the Norse there. | Đúng.
+- They were written by a king. | Sai: là lời người dự cưới.
+> And then what happened to those people? Did they all starve?
+- Yes, everybody is sure about that. | Sai: các học giả còn tranh luận.
+- No, they all moved to America. | Sai: bài không nói vậy.
++ Nobody knows. Perhaps many of them simply left, a few on every ship. | Đúng: một trong các giả thuyết.
+= OK, I will get the certificate. In six hundred years, a historian may thank me.
 `);

@@ -660,6 +660,27 @@ n: B6 · eat · six weeks · before · trip = B6 ate for six weeks before the tr
 n: bird · fly · eleven days · without · stop = The bird flew for eleven days without a stop.
 n: it · come down · on · beach · Tasmania = It came down on a beach in Tasmania.
 num: 5 = the weight of the radio in grams | 11 = the days without a stop | 6 = the weeks of eating before the trip | 3 = the birds with a radio | 100,000 = the birds of this kind in Alaska
+# a2-p2-59
+note: You are at the archive in Dubrovnik. Write to a friend who loves cats.
+n: cat · walk · across · book · 1445 = A cat walked across a book in 1445.
+n: you · can · see · its feet · page = You can see its feet on the page.
+n: professor · take · photo · for · his students = A professor took a photo for his students.
+ask: Emir Filipović's friend at the archive
+q: When did he find the book? | In July 2011, on a hot day. | was
+q: Why did he take a photo? | He wanted to make his students laugh. | because
+q: How old was the book? | It was more than 560 years old. | much
+# a2-p2-60
+note: You work at the palace in Florence. Tell the visitors about the snowman.
+n: it · snow · twenty-four hours · January 1494 = It snowed for twenty-four hours in January 1494.
+n: Michelangelo · make · snowman · in · palace = Michelangelo made a snowman in the palace.
+n: nobody · draw · it · so · we · not know · how · look = Nobody drew it, so we do not know how it looked.
+num: 24 = the hours of snow | 18 = Michelangelo's age | 22 = Piero's age | 60 = the years that the family had ruled the city | 5 = the height of David in meters
+# a2-p2-61
+ask: A man who sells postcards in Glasgow
+q: How long has he had a cone? | For about forty years. | much
+q: Who put it there first? | Nobody knows. | did
+q: Why did the city stop its plan? | Almost 11,000 people signed a letter in one day. | what
+num: 1844 = the year when the Duke came to the square | 65,000 = the pounds for the city's plan | 30,000 = the people who clicked in six hours | 100 = the pounds for each cone in the report
 `);
 EI.missions(`
 # a2-p3-01

@@ -1140,4 +1140,52 @@ chat: Dũng
 - Nobody knows. | Sai: mọi người đều thoát.
 + No, all the miners and the men on the platform got out. | Đúng.
 = Good. Then I will tell my boss that our hole was a cheap one.
+# b1-p2-42
+ev: British experts write rules for making tea. / The rules become an international standard. / The document wins a funny prize. / People throw dry tea bags at a man from Britain. / Experts change the document a little and publish it again.
+chat: Quân
+> Look, there is an official way to make tea: six minutes! That must be the best tea.
+- Yes, the document explains how to make the best tea. | Sai: tài liệu không nói về trà ngon.
++ No, it is for comparing teas. The cups must all be made in the same way. | Đúng.
+- No, it is only for coffee. | Sai: nó nói về trà.
+> But why is the pot so important?
++ If the pots are different, you don't know where the difference comes from. | Đúng: mọi thứ khác phải giống nhau.
+- White pots keep the tea hot for longer. | Sai: bài không nói vậy.
+- The pot gives the tea its taste. | Sai: bài không nói vậy.
+> Did all the countries like it?
+- Yes, every country said yes. | Sai: Ireland nói không.
+- No, Britain voted against it. | Sai: quy tắc đến từ nước Anh.
++ Ireland said no, for a technical reason. | Đúng.
+= OK. At six minutes I would say no, too. Give me my three-minute tea.
+# b1-p2-43
+ev: Steel companies ask the government for help. / The institute sells a bottle of stone powder. / A law says that food labels must show what is inside. / A photo of an expensive jar goes around the internet. / A jar is put behind glass near the front door.
+chat: Phúc
+> 761 dollars for peanut butter? Who buys that?
+- Very rich people who love peanuts | Sai: không ai được ăn.
++ Laboratories. They use it to check their own machines. | Đúng.
+- Schools, for their lunches | Sai: không ai được ăn.
+> How can peanut butter check a machine?
++ Its values are already known. If the machine gives another number, the machine is wrong. | Đúng: so với giấy chứng nhận.
+- It cleans the inside of the machine. | Vô lý.
+- It makes the machine run faster. | Vô lý.
+> And what if the two numbers are different?
+- You send the jar back. | Sai: bơ đậu phộng không có lỗi.
+- You eat it and buy a new one. | Sai: không ai được ăn.
++ You look for the problem in your own room. | Đúng.
+= I see. My bathroom scale needs a jar like that. It is surely wrong.
+# b1-p2-44
+ev: Napoleon draws a new map, and the town is divided. / The two countries plan a new bridge together. / Somebody uses the wrong sign for 27 centimeters. / People see that the two halves do not meet. / The German side is lowered, and the bridge opens.
+chat: Sơn
+> My shelf is wrong by four centimeters. I corrected it by two, and now it is worse!
++ Perhaps you moved it the wrong way. That happened to a bridge on the Rhine. | Đúng: sai dấu làm sai lệch gấp đôi.
+- Perhaps your wall is in Switzerland. | Vô lý.
+- Perhaps you need a bigger shelf. | Sai: không liên quan.
+> A bridge? What was wrong with it?
+- The two halves were 27 meters apart. | Sai: 54 xăng-ti-mét.
++ One half was 54 centimeters higher than the other. | Đúng.
+- It was too short for the river. | Sai: lệch độ cao, không phải chiều dài.
+> Didn't they know that the countries count from different seas?
+- No, nobody knew. | Sai: họ biết từ đầu.
+- Yes, but they did not tell anybody. | Sai: con số có trong bản vẽ.
++ Yes, but they added the number when they should have taken it away. | Đúng: hoặc ngược lại, dấu bị sai.
+= OK. So I will move my shelf back, and then two centimeters the other way.
 `);

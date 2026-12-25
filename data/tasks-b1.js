@@ -557,6 +557,27 @@ q: How did everybody get out? | An electrician saw the water and called the alar
 q: How wide was the hole at first? | Only 35 centimeters, like a dinner plate. | much
 q: Where did the water go? | Into the salt mine, and the hole became bigger. | went
 num: 12 = the men on the platform | 35 = the width of the first hole in centimeters | 5 million = the dollars that the platform had cost | 3.5 = the depth of the lake in meters | 9 = the boats that came up again
+# b1-p2-42
+note: A new worker makes the tea for a test. Write three rules on a card.
+n: weigh · two grams · tea · for · every 100 milliliters · water = Weigh two grams of tea for every 100 milliliters of water.
+n: put · lid · on · wait · six minutes = Put the lid on and wait six minutes.
+n: everything · except · tea · must · be · same = Everything except the tea must be the same.
+num: 3103 = the number of the document | 6 = the minutes that the tea waits | 310 = the milliliters in the big pot | 11 = the rules on George Orwell's list | 1999 = the year of the funny prize
+# b1-p2-43
+ask: A guide in the front hall of the institute
+q: Why can't I eat it? | It is for testing machines, not for eating. | don't
+q: How many jars do you get for 761 dollars? | You get three small jars. | much
+q: Where do you keep them? | In a freezer, so that nothing changes. | when
+note: Your boss thinks the peanut butter is a joke. Explain it in three sentences.
+n: laboratory · compare · its · number · with · value · certificate = The laboratory compares its number with the value on the certificate.
+n: if · numbers · be · different · machine · be · wrong = If the numbers are different, the machine is wrong.
+n: price · be · what · it · cost · to make · it = The price is what it costs to make it.
+# b1-p2-44
+note: Your team starts to measure from two different points. Warn them with this story.
+n: Germany · count · from · North Sea = Germany counts from the North Sea.
+n: one · wrong sign · make · 27 centimeters · into · 54 = One wrong sign made 27 centimeters into 54.
+n: they · have to · lower · German side = They had to lower the German side.
+num: 27 = the real difference in centimeters | 54 = the mistake in centimeters | 2003 = the year when people noticed it | 2004 = the year when the bridge opened
 # b1-p3-01
 note: Your report has one big average. Warn your boss with this story.
 n: 44 percent · of · men · be · accepted = 44 percent of the men were accepted.

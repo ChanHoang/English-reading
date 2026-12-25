@@ -24,7 +24,7 @@ Cambridge, England | 52.21 | 0.12 | a2-p1-22 b1-p2-13
 Springfield, Massachusetts | 42.10 | -72.59 | a2-p1-23
 Kankan, Guinea | 10.39 | -9.31 | a2-p1-25
 Connecticut | 41.76 | -72.68 | a2-p1-27 a2-p2-37 b2-p2-27
-London | 51.51 | -0.13 | a2-p1-30 a2-p1-31 a2-p1-36 a2-p1-38 a2-p1-43 a2-p1-49 a2-p1-50 a2-p2-22 a2-p2-24 a2-p2-27 a2-p2-31 a2-p2-34 a2-p3-13 b1-p1-01 b1-p1-03 b1-p1-04 b1-p1-12 b1-p2-06 b1-p2-07 b1-p2-19 b1-p2-26 b2-p1-04 b2-p1-19 b2-p1-24 b2-p1-25 b2-p1-29 b2-p1-41 b2-p1-57 b2-p1-66 b2-p2-01 b2-p2-02 b2-p2-20 b2-p2-43 b2-p2-49 b2-p2-26 a2-p1-28 b1-p2-36
+London | 51.51 | -0.13 | a2-p1-30 a2-p1-31 a2-p1-36 a2-p1-38 a2-p1-43 a2-p1-49 a2-p1-50 a2-p2-22 a2-p2-24 a2-p2-27 a2-p2-31 a2-p2-34 a2-p3-13 b1-p1-01 b1-p1-03 b1-p1-04 b1-p1-12 b1-p2-06 b1-p2-07 b1-p2-19 b1-p2-26 b2-p1-04 b2-p1-19 b2-p1-24 b2-p1-25 b2-p1-29 b2-p1-41 b2-p1-57 b2-p1-66 b2-p2-01 b2-p2-02 b2-p2-20 b2-p2-43 b2-p2-49 b2-p2-26 a2-p1-28 b1-p2-36 b1-p2-42
 Paris | 48.86 | 2.35 | a2-p1-29 a2-p2-13 a2-p2-26 b2-p1-13 b2-p1-60 b2-p1-67 b2-p2-33 b2-p2-39 b2-p2-47 b2-p2-51 b2-p3-01
 Mississippi | 32.9 | -90.9 | a2-p1-32
 Yokosuka, Japan | 35.28 | 139.67 | a2-p1-33
@@ -76,6 +76,13 @@ Monowi, Nebraska | 42.83 | -98.33 | a2-p2-54
 Stockholm, Sweden (H-Day) | 59.33 | 18.07 | a2-p2-56
 Gävle, Sweden | 60.67 | 17.14 | a2-p2-57
 Ansons Bay, Tasmania | -41.05 | 148.27 | a2-p2-58
+Dubrovnik, Croatia | 42.64 | 18.11 | a2-p2-59
+Florence, Italy | 43.77 | 11.26 | a2-p2-60
+Glasgow, Scotland | 55.86 | -4.25 | a2-p2-61
+Gaithersburg, Maryland | 39.14 | -77.22 | b1-p2-43
+Laufenburg, on the Rhine | 47.56 | 8.06 | b1-p2-44
+Virginia, USA | 37.54 | -77.44 | b2-p2-54
+Hvalsey, Greenland | 60.83 | -45.78 | b2-p2-55
 Budapest, Hungary | 47.50 | 19.04 | b1-p2-39
 Livermore, California | 37.68 | -121.74 | b1-p2-40
 Lake Peigneur, Louisiana | 29.98 | -91.98 | b1-p2-41

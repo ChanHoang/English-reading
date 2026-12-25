@@ -31,7 +31,7 @@ EI.reading({
     [
       ["They began to talk about their situation in a new way.", "Họ bắt đầu nói về hoàn cảnh của mình theo một cách mới."],
       ["Until then, a {disabled} person was usually seen as a patient or as somebody to feel sorry for.", "Cho tới khi đó, người khuyết tật thường bị xem là bệnh nhân hoặc người đáng thương."],
-      ["Every charity show on television repeated that picture.", "Chương trình từ thiện nào trên truyền hình cũng lặp lại hình ảnh ấy."],
+      ["Charity shows on television repeated that picture.", "Chương trình từ thiện nào trên truyền hình cũng lặp lại hình ảnh ấy."],
       ["But was the problem really in their legs?", "Nhưng vấn đề có thật sự nằm ở đôi chân của họ không?"],
       ["With a good chair, a person could travel for miles.", "Với một chiếc xe tốt, một người có thể đi hàng dặm."],
       ["What stopped them was a piece of concrete, fifteen centimeters high, at the end of every block.", "Thứ chặn họ lại là một gờ bê tông cao mười lăm xăng-ti-mét ở cuối mỗi dãy phố."],

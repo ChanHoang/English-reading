@@ -1170,3 +1170,10 @@ Yêu cầu của chủ dự án và cách làm:
 - b2-p2-59 (tảng đá ở Aneyoshi), b2-p2-60 (tấm lưới cầu Golden Gate), b2-p2-61 (vỉa hè vát ở Berkeley). Chuyện có thảm họa chỉ nói tới lời cảnh báo, nguyên nhân và bài học; không kể nạn nhân cụ thể.
 - Chỗ nào là huyền thoại (sinh viên đập vỉa hè ban đêm) thì bài nói rõ là huyền thoại.
 - Bài Pass 2 mới được phép ngắn hơn: B1 từ 650 từ, B2 từ 700 từ.
+
+## 118. v0.46.5: thêm năm bài A2 · Pass 1 được viết lại thành chuyện (2026-12-26)
+
+- Các bài liệt kê còn lại ở đầu lộ trình (27 từ Anh – Mỹ, 28 tuần bốn ngày, 36 lịch sử thư và tin nhắn, 50 gốc từ, 52 thảm đỏ) được thay bằng chuyện có người và có diễn biến, giữ nguyên mã bài và từ mục tiêu (`rev: 2`): cuốn sách nhỏ của lính Mỹ ở Anh 1942, ngày làm sáu tiếng của nhà máy Kellogg, con tem máy bay in ngược 1918, cây đàn tồi ở Cologne 1975, màu xanh lá năm 1934.
+- Bài về màu xanh lá là chuyện quảng cáo thuốc lá: bài nói rõ mặt trái và việc Bernays về sau chống hút thuốc.
+- Chỗ các nguồn không khớp (300 hay 400 việc làm mới, 1984 hay 1985; 17 hay 18 tuổi) ghi trong `note` của bài, bài đọc dùng cách nói không cần con số chính xác.
+- Bỏ các báo sai của phần kiểm tra bài viết: “arrived to repair”, “peryton”.

@@ -3,7 +3,7 @@
    Checked by tools/check-content.js: every story except Career is on the map exactly once. */
 EI.places(`
 Corning, New York | 42.14 | -77.05 | a2-p1-01
-New York | 40.71 | -74.01 | a2-p1-02 b2-p2-58 b1-p1-26 b1-p1-42 b1-p2-08 a2-p2-15 a2-p3-16 b1-p1-11 b1-p1-17 b1-p2-03 b1-p2-30 a2-p2-32 b2-p1-52 b2-p2-09 b2-p2-48
+New York | 40.71 | -74.01 | a2-p1-02 b2-p2-58 b1-p1-26 b1-p1-42 b1-p2-08 a2-p2-15 a2-p3-16 b1-p1-11 b1-p1-17 b1-p2-03 b1-p2-30 a2-p2-32 b2-p1-52 b2-p2-09 b2-p2-48 a2-p1-52
 Newfoundland, Canada | 49.5 | -57.8 | a2-p1-03 a2-p1-18
 New Jersey | 40.49 | -74.44 | a2-p1-04 b2-p1-35 b2-p1-54 b2-p2-32 b1-p2-23 b1-p3-08
 Amsterdam | 52.37 | 4.90 | a2-p1-05 b2-p1-07 a2-p2-53
@@ -23,8 +23,8 @@ Bayeux, France | 49.28 | -0.70 | a2-p1-21
 Cambridge, England | 52.21 | 0.12 | a2-p1-22 b1-p2-13
 Springfield, Massachusetts | 42.10 | -72.59 | a2-p1-23
 Kankan, Guinea | 10.39 | -9.31 | a2-p1-25
-Connecticut | 41.76 | -72.68 | a2-p1-27 a2-p2-37 b2-p2-27
-London | 51.51 | -0.13 | a2-p1-30 a2-p1-31 a2-p1-36 a2-p1-38 a2-p1-43 a2-p1-49 a2-p1-50 a2-p2-22 a2-p2-24 a2-p2-27 a2-p2-31 a2-p2-34 a2-p3-13 b1-p1-01 b1-p1-03 b1-p1-04 b1-p1-12 b1-p2-06 b1-p2-07 b1-p2-19 b1-p2-26 b2-p1-04 b2-p1-19 b2-p1-24 b2-p1-25 b2-p1-29 b2-p1-41 b2-p1-57 b2-p1-66 b2-p2-01 b2-p2-02 b2-p2-20 b2-p2-43 b2-p2-49 b2-p2-26 a2-p1-28 b1-p2-36 b1-p2-42
+Connecticut | 41.76 | -72.68 | a2-p2-37 b2-p2-27
+London | 51.51 | -0.13 | a2-p1-30 a2-p1-31 a2-p1-38 a2-p1-43 a2-p1-49 a2-p2-22 a2-p2-24 a2-p2-27 a2-p2-31 a2-p2-34 a2-p3-13 b1-p1-01 b1-p1-03 b1-p1-04 b1-p1-12 b1-p2-06 b1-p2-07 b1-p2-19 b1-p2-26 b2-p1-04 b2-p1-19 b2-p1-24 b2-p1-25 b2-p1-29 b2-p1-41 b2-p1-57 b2-p1-66 b2-p2-01 b2-p2-02 b2-p2-20 b2-p2-43 b2-p2-49 b2-p2-26 b1-p2-36 b1-p2-42
 Paris | 48.86 | 2.35 | a2-p1-29 a2-p2-13 a2-p2-26 b2-p1-13 b2-p1-60 b2-p1-67 b2-p2-33 b2-p2-39 b2-p2-47 b2-p2-51 b2-p3-01
 Mississippi | 32.9 | -90.9 | a2-p1-32
 Yokosuka, Japan | 35.28 | 139.67 | a2-p1-33
@@ -37,7 +37,7 @@ Kamikatsu, Japan | 33.89 | 134.40 | a2-p1-42
 Osaka, Japan | 34.69 | 135.50 | a2-p1-44 b2-p1-28 a2-p3-05
 Chamonix, France | 45.92 | 6.87 | a2-p1-47
 St. Petersburg, Florida | 27.77 | -82.64 | a2-p1-51 b2-p2-38
-Mycenae, Greece | 37.73 | 22.76 | a2-p1-52 b1-p2-04
+Mycenae, Greece | 37.73 | 22.76 | b1-p2-04
 Stuttgart, Germany | 48.78 | 9.18 | a2-p1-53
 Venice | 45.44 | 12.33 | a2-p2-02 b2-p1-21 b2-p3-13 b2-p1-56
 Tokyo | 35.68 | 139.69 | a2-p2-03 a2-p3-01 a2-p3-19 b1-p1-45 b2-p1-20 b2-p3-12
@@ -187,7 +187,7 @@ Tunguska, Siberia | 60.9 | 101.9 | b2-p1-18
 Toronto, Canada | 43.65 | -79.38 | b2-p1-23
 Panama | 9.1 | -79.7 | b2-p1-26
 Sopron, Hungary | 47.68 | 16.59 | b2-p1-27
-Washington, D.C. | 38.91 | -77.04 | b2-p1-30 b2-p1-36 b2-p1-42 b2-p2-31
+Washington, D.C. | 38.91 | -77.04 | b2-p1-30 b2-p1-36 b2-p1-42 b2-p2-31 a2-p1-36
 Galápagos Islands | -0.6 | -90.6 | b2-p1-31
 Dayton, Ohio | 39.76 | -84.19 | b2-p1-33
 Eyam, England | 53.28 | -1.67 | b2-p1-34
@@ -202,7 +202,7 @@ Easter Island | -27.12 | -109.35 | b2-p1-51
 Agincourt, France | 50.46 | 2.14 | b2-p1-59
 Albany, New York | 42.65 | -73.75 | b2-p1-61
 Michigan | 42.28 | -83.74 | b2-p1-62 b2-p1-64
-Liverpool, England | 53.41 | -2.98 | b2-p1-65
+Liverpool, England | 53.41 | -2.98 | b2-p1-65 a2-p1-27
 Brussels, Belgium | 50.85 | 4.35 | b2-p1-68
 Angkor, Cambodia | 13.41 | 103.87 | b2-p1-69
 Guntur, India | 16.31 | 80.44 | b2-p2-03
@@ -231,6 +231,8 @@ Kansas City | 39.10 | -94.58 | b2-p3-02
 Statue of Liberty, New York | 40.55 | -74.12 | b2-p3-06
 New Mexico | 33.68 | -106.48 | b2-p3-11
 Leipzig, Germany | 51.34 | 12.37 | b2-p3-15
+Cologne, Germany | 50.94 | 6.95 | a2-p1-50
+Battle Creek, Michigan | 42.32 | -85.18 | a2-p1-28
 space | | | a2-p1-07 a2-p1-24 a2-p1-26 a2-p1-40 a2-p2-18 a2-p2-28 b1-p1-10 b1-p2-01 b2-p1-01 b2-p2-29
 everywhere | | | a2-p3-14 b1-p1-52 b1-p3-03 b1-p3-18 b1-p3-19 b2-p1-58 b2-p3-14
 `);

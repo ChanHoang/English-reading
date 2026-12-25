@@ -213,3 +213,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.46.2** (2026-12-26): ví dụ và câu hỏi ngữ pháp A2 lấy từ các chuyện hiện có (trước đây vẫn nói về mười chuyện đã thay); xem lại 410 ảnh, đổi 12 ảnh sai chủ đề, thẻ chuyện không còn cắt mất đầu người.
 - **v0.46.3** (2026-12-26): bốn chuyện mới: người bơi chậm nhất Thế vận hội, bộ phim biến mất, tín hiệu từ nhà bếp, hai triệu câu trả lời sai.
 - **v0.46.4** (2026-12-26): ba chuyện B2 mới: tảng đá dặn đừng xây nhà bên dưới, câu lạc bộ của những người rơi khỏi cầu, mười lăm góc phố ở Berkeley.
+- **v0.46.5** (2026-12-26): năm bài A2 dạng liệt kê nữa được viết lại thành chuyện: con tem máy bay in ngược, cây đàn tồi ở Cologne, ngày làm sáu tiếng ở nhà máy Kellogg, cuốn sách nhỏ của lính Mỹ ở Anh, năm mà ai cũng mặc màu xanh lá.

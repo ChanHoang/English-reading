@@ -1,5 +1,5 @@
 EI.words('A2', `
-# ---- a2-p1-27 Is It a Lorry or a Truck?
+# ---- a2-p1-27 The Little Book in Every Soldier’s Pocket
 lorry|n|/ˈlɔːri/|(British English) a big vehicle for carrying heavy things by road; in American English it is a truck|The {lorry} brought the new molds to our factory.|a lorry driver; a heavy lorry|xe tải (Anh-Anh)|2|Anh-Anh: lorry. Anh-Mỹ: truck. Khách hàng ở Anh hoặc châu Âu hay viết lorry trong email giao hàng.|truck (AmE)
 truck|n|/trʌk/|a big vehicle for carrying heavy things by road|A {truck} takes our parts to the customer every morning.|a truck driver; a pickup truck|xe tải|1|Anh-Mỹ: truck = Anh-Anh: lorry. a pickup truck = xe bán tải.|lorry (BrE)
 petrol|n|/ˈpetrəl/|(British English) what you put in a car to make it go; in American English it is gas|The car needs {petrol}.|a petrol station; the price of petrol|xăng (Anh-Anh)|2|Anh-Anh: petrol, petrol station. Anh-Mỹ: gas, gas station.|gas (AmE)
@@ -31,111 +31,117 @@ fall|n|/fɔːl/|(American English) the time of the year between summer and winte
 `);
 
 EI.reading({
-  id: 'a2-p1-27', level: 'A2', pass: 1, n: 27,
-  title: 'Is It a Lorry or a Truck?',
-  image: { q: 'lorry truck British road', auto: true },
-  topic: 'language', era: '1783 · nay', year: 1828, region: 'Britain & USA',
-  predict: { q: 'Người Anh gọi xe tải là “lorry”, người Mỹ gọi là “truck”. Bạn đoán: một người đã làm cho chính tả Anh và Mỹ khác nhau là ai?', o: ['Một thầy giáo viết sách và từ điển', 'Một vị vua nước Anh', 'Một công ty máy tính'] },
+  id: 'a2-p1-27', level: 'A2', pass: 1, n: 27, rev: 2,
+  title: 'The Little Book in Every Soldier’s Pocket',
+  image: { q: 'American soldiers in Britain 1944 | American soldiers England 1942 | GMC CCKW truck', auto: true },
+  topic: 'language', era: '1942', year: 1942, region: 'Britain',
+  predict: { q: 'Năm 1942, quân đội Mỹ phát cho lính sang Anh một cuốn sách nhỏ. Sách nói về gì?', o: ['Cách cư xử và nói chuyện với người Anh', 'Cách dùng súng', 'Bản đồ các thành phố'] },
   targets: ['lorry', 'truck', 'petrol', 'gas', 'rubbish', 'bin', 'biscuit', 'cooker', 'cupboard', 'pub', 'bar', 'maths', 'mathematics', 'chip', 'mobile', 'sweet', 'railway', 'parking', 'behaviour', 'traveller', 'jewellery', 'differently', 'expression', 'informal', 'formal', 'refer', 'general', 'fall'],
   text: [
     [
-      ["Imagine a {traveler=traveller} from London on her first day in New York.", "Hãy tưởng tượng một du khách từ London trong ngày đầu tiên ở New York."],
-      ["She wants to buy {petrol} for her car and some {biscuits} and {sweets=sweet} for the road.", "Cô ấy muốn mua xăng cho xe và ít bánh quy, kẹo để ăn dọc đường."],
-      ["She also wants to call home, but her {mobile} is not working.", "Cô ấy cũng muốn gọi về nhà, nhưng điện thoại di động của cô ấy không hoạt động."],
-      ["In the United States, she has to ask for {gas}, cookies, candy and a cell phone.", "Ở Mỹ, cô ấy phải hỏi mua “gas”, “cookies”, “candy” và một chiếc “cell phone”."],
-      ["It is the same language, but in America she has to use some words {differently}.", "Vẫn là cùng một ngôn ngữ, nhưng ở Mỹ cô ấy phải dùng một số từ theo cách khác."]
+      ["In 1942, the first American soldiers got off their ships in Britain.", "Năm 1942, những người lính Mỹ đầu tiên xuống tàu ở Anh."],
+      ["There was a war in Europe, and more than a million and a half of them came to help.", "Ở châu Âu đang có chiến tranh, và hơn một triệu rưỡi người đã tới giúp."],
+      ["Many of these young men had never been a {traveller} before.", "Nhiều chàng trai trong số đó chưa từng đi xa bao giờ."],
+      ["So the army gave them a very small book.", "Vì vậy quân đội phát cho họ một cuốn sách rất nhỏ."],
+      ["It was not about guns.", "Sách không nói về súng."],
+      ["It was about good {behaviour} in another person’s country.", "Sách nói về cách cư xử đúng mực ở đất nước của người khác."]
     ],
     [
-      ["There are many pairs of words like these, and most of them are about {everyday} life.", "Có rất nhiều cặp từ như thế, và phần lớn là về đời sống hằng ngày."],
-      ["The fuel for a car is {petrol} in Britain and {gas} in America.", "Nhiên liệu cho ô tô là “petrol” ở Anh và “gas” ở Mỹ."],
-      ["A big vehicle for heavy things is a {lorry} in Britain and a {truck} in America.", "Một chiếc xe lớn chở hàng nặng là “lorry” ở Anh và “truck” ở Mỹ."],
-      ["In America, a {truck} can also be quite small, for example a pickup {truck}.", "Ở Mỹ, “truck” cũng có thể khá nhỏ, chẳng hạn xe bán tải (pickup truck)."],
-      ["A British {biscuit} is an American cookie, and an American {biscuit} is a kind of soft bread.", "“Biscuit” của người Anh là “cookie” của người Mỹ, còn “biscuit” của người Mỹ là một loại bánh mì mềm."],
-      ["In a British kitchen, people cook on a {cooker}, and they keep plates and cups in a {cupboard}.", "Trong căn bếp kiểu Anh, người ta nấu ăn trên “cooker”, và để đĩa, cốc trong “cupboard”."],
-      ["British people put their {rubbish} in a {bin}, and Americans put their garbage or trash in a trash can.", "Người Anh bỏ “rubbish” vào “bin”, còn người Mỹ bỏ “garbage” hay “trash” vào “trash can”."],
-      ["British {chips} are American fries, and American {chips} are British crisps.", "“Chips” của người Anh là “fries” của người Mỹ, còn “chips” của người Mỹ là “crisps” của người Anh."],
-      ["So the famous British meal “fish and {chips}” comes with long, hot pieces of potato.", "Vì vậy món ăn nổi tiếng của Anh “fish and chips” (cá và khoai tây chiên) đi kèm những miếng khoai dài, nóng."],
-      ["You leave your car in a car park in Britain and in a {parking} lot in America.", "Ở Anh, bạn để xe trong “car park”, còn ở Mỹ là “parking lot”."],
-      ["Britain opened the world’s first public {railway} for steam trains in 1825.", "Nước Anh mở tuyến đường sắt công cộng đầu tiên trên thế giới cho tàu hơi nước vào năm 1825."],
-      ["Trains run on a {railway} in Britain and on a railroad in America.", "Tàu hỏa chạy trên “railway” ở Anh và trên “railroad” ở Mỹ."],
-      ["A {mobile} in Britain is a cell phone in America, and British {sweets=sweet} are American candy.", "“Mobile” ở Anh là “cell phone” ở Mỹ, và “sweets” của người Anh là “candy” của người Mỹ."]
+      ["You are a guest, said the book.", "Bạn là khách, cuốn sách viết."],
+      ["You get more money than a British soldier, so do not show it.", "Bạn được trả nhiều tiền hơn lính Anh, nên đừng khoe ra."],
+      ["On the {railway}, nobody will talk to you, but people are only shy.", "Trên tàu hỏa, sẽ không ai nói chuyện với bạn, nhưng họ chỉ ngại thôi."],
+      ["If a family invites you to dinner, do not eat too much, because it may be their food for a week.", "Nếu một gia đình mời bạn ăn tối, đừng ăn quá nhiều, vì đó có thể là thức ăn cả tuần của họ."],
+      ["The British cannot make good coffee, it said, and you cannot make good tea.", "Người Anh không biết pha cà phê ngon, sách viết, còn bạn không biết pha trà ngon."]
     ],
     [
-      ["A sign that says “No {parking}” means the same thing in London and in New York.", "Biển ghi “No parking” (Cấm đỗ xe) có nghĩa như nhau ở London và ở New York."],
-      ["A {bar} is a place where people buy and drink beer and other drinks.", "“Bar” là nơi người ta mua và uống bia và các thứ đồ uống khác."],
-      ["But a {pub} is very British: it is a kind of {bar}, and people often go there to eat and meet friends.", "Nhưng “pub” thì rất Anh: đó là một kiểu quán bar, và người ta thường đến đó để ăn và gặp bạn bè."],
-      ["At school, British students study {maths}, and American students study {math=maths}.", "Ở trường, học sinh Anh học “maths”, còn học sinh Mỹ học “math”."],
-      ["Both {maths} and {math=maths} are {informal} short forms of the full word, {mathematics}.", "Cả “maths” và “math” đều là dạng ngắn, thân mật của từ đầy đủ “mathematics”."],
-      ["In {formal} writing, both countries use “{mathematics}.”", "Trong văn viết trang trọng, cả hai nước đều dùng “mathematics”."],
-      ["The word “{rubbish}” is also {informal} British English for something bad or not true, and “That’s {rubbish}!” is a common {expression}.", "Từ “rubbish” còn là tiếng Anh-Anh thân mật để chỉ thứ gì đó tệ hoặc không đúng, và “That’s rubbish!” (Vớ vẩn!) là một cách nói phổ biến."]
+      ["Then there was the language.", "Rồi tới chuyện ngôn ngữ."],
+      ["In {general}, both countries speak English, but they say many things {differently}.", "Nhìn chung, cả hai nước đều nói tiếng Anh, nhưng nhiều thứ họ nói khác nhau."],
+      ["An American drives a {truck}, and in Britain it is a {lorry}.", "Người Mỹ lái “truck”, còn ở Anh nó là “lorry”."],
+      ["He puts {gas} in it, but there he must ask for {petrol}.", "Anh ta đổ “gas” vào xe, nhưng ở đó phải hỏi mua “petrol”."],
+      ["A railroad is a {railway}.", "“Railroad” là “railway”."],
+      ["The season after summer is the {fall} in America, but in Britain the leaves come down in the autumn.", "Mùa sau mùa hè ở Mỹ là “fall”, còn ở Anh lá rụng vào “autumn”."],
+      ["At home, he had a beer in a {bar}.", "Ở nhà, anh uống bia trong quán “bar”."],
+      ["Here, everybody went to the {pub}, and it was more than a {bar}: it was a warm room for the whole street.", "Ở đây ai cũng tới “pub”, và nó còn hơn một quán bar: đó là căn phòng ấm áp của cả con phố."]
     ],
     [
-      ["Why are there two kinds of English?", "Tại sao lại có hai kiểu tiếng Anh?"],
-      ["In the 1600s, people from Britain went to live in North America, and they took their language with them.", "Vào những năm 1600, người từ nước Anh sang sống ở Bắc Mỹ, và họ mang theo ngôn ngữ của mình."],
-      ["Over the next two hundred years, the language changed in both places, and people began to use some words {differently}.", "Trong hai trăm năm sau đó, ngôn ngữ thay đổi ở cả hai nơi, và người ta bắt đầu dùng một số từ theo cách khác nhau."],
-      ["New words and {expressions} came into American English, and some old ones stayed there.", "Những từ và cách diễn đạt mới đi vào tiếng Anh-Mỹ, và một số từ cũ thì ở lại đó."],
-      ["For example, “{fall}” for the time of the year after summer was once a normal word in England too.", "Ví dụ, “fall” để chỉ khoảng thời gian trong năm sau mùa hè từng là một từ bình thường ở cả nước Anh."],
-      ["Today, the British usually say “autumn,” but Americans still say “{fall}.”", "Ngày nay người Anh thường nói “autumn”, nhưng người Mỹ vẫn nói “fall”."],
-      ["Some of the changes came from one man, Noah Webster.", "Một số thay đổi đến từ một người: Noah Webster."]
+      ["Inside a British house, there was even more to learn.", "Trong một ngôi nhà Anh, còn nhiều thứ phải học hơn nữa."],
+      ["An American {biscuit} is soft and warm, like bread.", "“Biscuit” của Mỹ thì mềm và ấm, giống bánh mì."],
+      ["A British {biscuit} is hard and {sweet}, and it lives in a box in the {cupboard}.", "“Biscuit” của Anh thì cứng và ngọt, và nằm trong một cái hộp ở tủ bếp."],
+      ["The {cupboard} is next to the {cooker}, which an American calls a stove.", "Cái tủ ở cạnh “cooker”, thứ mà người Mỹ gọi là “stove”."],
+      ["You cook {chips=chip} on that {cooker}, and they are hot, thick and good with fish.", "Trên cái bếp đó người ta làm “chips”, và chúng nóng, dày, ăn rất hợp với cá."],
+      ["An American {chip} is thin and cold and comes in a bag.", "“Chip” của Mỹ thì mỏng, nguội và đựng trong túi."],
+      ["Old food is {rubbish}, not garbage, and it goes into the {bin}.", "Thức ăn bỏ đi là “rubbish”, không phải “garbage”, và vào thùng “bin”."],
+      ["The children wanted candy from the soldiers, but they called it {sweets=sweet}.", "Bọn trẻ xin kẹo của lính Mỹ, nhưng chúng gọi là “sweets”."],
+      ["At school they learned {maths}, and an American learned math.", "Ở trường chúng học “maths”, còn người Mỹ học “math”."],
+      ["The long word, {mathematics}, was the same in both countries.", "Từ dài, “mathematics”, thì ở hai nước giống nhau."],
+      ["Happily, the answers in {mathematics} were the same, too.", "May thay, các đáp số toán học cũng giống nhau."]
     ],
     [
-      ["Webster was born in Connecticut in 1758, and after Yale College, he became a teacher.", "Webster sinh năm 1758 ở Connecticut, và sau khi học xong ở Đại học Yale, ông trở thành giáo viên."],
-      ["Webster wanted Americans to learn from American books, so between 1783 and 1785, he wrote his own.", "Webster muốn người Mỹ học từ sách của Mỹ, nên từ năm 1783 đến 1785, ông tự viết sách."],
-      ["People called his first book the “Blue-Back Speller” because of its blue cover.", "Người ta gọi cuốn sách đầu tiên của ông là “Sách đánh vần bìa xanh” vì bìa màu xanh của nó."],
-      ["By the early 1900s, it had sold about 100 million copies.", "Đến đầu những năm 1900, sách đã bán được khoảng 100 triệu bản."],
-      ["He also wanted spelling to be simpler and closer to the way people speak.", "Ông cũng muốn chính tả đơn giản hơn và gần với cách người ta nói hơn."],
-      ["So in his books, he wrote “color” for “colour” and “center” for “centre.”", "Vì vậy trong sách, ông viết “color” thay cho “colour” và “center” thay cho “centre”."],
-      ["He liked one “l” in “{traveler=traveller},” but the British still write “{traveller}” with two.", "Ông thích một chữ “l” trong “traveler”, nhưng người Anh vẫn viết “traveller” với hai chữ."],
-      ["Today, the British write “{behaviour}” with a “u.”", "Ngày nay, người Anh viết “behaviour” có chữ “u”."],
-      ["Americans write “{behavior=behaviour}.”", "Người Mỹ viết “behavior”."],
-      ["The British also write “{jewellery}” with two letters “l” and an “e.”", "Người Anh cũng viết “jewellery” với hai chữ “l” và một chữ “e”."],
-      ["Americans write the shorter “{jewelry=jewellery}.”", "Người Mỹ viết dạng ngắn hơn: “jewelry”."],
-      ["In 1828, when he was 70, Webster published An American Dictionary of the English Language, with about 70,000 words.", "Năm 1828, khi đã 70 tuổi, Webster xuất bản cuốn Từ điển tiếng Anh của Mỹ, với khoảng 70.000 từ."],
-      ["He worked on it for about 20 years, and he even learned 26 languages to find out where words came from.", "Ông làm cuốn từ điển ấy khoảng 20 năm, và thậm chí còn học 26 ngôn ngữ để tìm hiểu nguồn gốc của các từ."],
-      ["Not all of his ideas worked: he wanted “ake” for “ache” and “wimmen” for “women,” but people never used them.", "Không phải ý tưởng nào của ông cũng thành công: ông muốn viết “ake” thay cho “ache” (đau) và “wimmen” thay cho “women” (phụ nữ), nhưng người ta không bao giờ dùng."]
+      ["Some mistakes were dangerous.", "Vài lỗi thì nguy hiểm."],
+      ["In America, the word “bum” {refers=refer} to a poor man in old clothes.", "Ở Mỹ, từ “bum” chỉ một người nghèo mặc đồ cũ."],
+      ["In Britain, it {refers=refer} to the part of your body that you sit on.", "Ở Anh, nó chỉ phần cơ thể mà bạn dùng để ngồi."],
+      ["So the book told the soldiers not to say “I look like a bum” in a {pub}.", "Vì vậy sách dặn lính đừng nói “tôi trông như một bum” trong quán."],
+      ["The same {expression} can be {informal} and friendly in one country and terrible in another.", "Cùng một cách nói có thể thân mật ở nước này và rất tệ ở nước khác."],
+      ["When you are new, it is safer to be a little more {formal} and to listen first.", "Khi còn mới, an toàn hơn là trang trọng một chút và nghe trước đã."]
     ],
     [
-      ["Many dictionaries put “UK” or “US” next to a word, and these letters {refer} to the country where people use it.", "Nhiều từ điển ghi “UK” hoặc “US” bên cạnh một từ, và những chữ này chỉ đất nước nơi người ta dùng từ đó."],
-      ["The word list in this app also {refers} to some British words, for example {lorry} and {cooker}.", "Danh sách từ trong ứng dụng này cũng nhắc đến một số từ Anh-Anh, chẳng hạn “lorry” và “cooker”."],
-      ["But the stories are written in American spelling.", "Nhưng các bài đọc được viết theo chính tả Mỹ."],
-      ["As a {general} rule, choose one kind of spelling and use it every time in your work.", "Theo nguyên tắc chung, hãy chọn một kiểu chính tả và dùng nó mọi lúc trong công việc."],
-      ["In {general}, a mix is not a big problem in an {informal} message to a friend.", "Nói chung, trộn lẫn không phải là vấn đề lớn trong tin nhắn thân mật với bạn bè."],
-      ["But in a {formal} report, it is better to keep to one kind.", "Nhưng trong một báo cáo trang trọng, tốt hơn hết là giữ một kiểu."],
-      ["And if you are ever a {traveler=traveller} in London, look for a {bin}, not a trash can, and go to a {pub} for lunch.", "Và nếu có lần bạn là du khách ở London, hãy tìm “bin” chứ không phải “trash can”, và đến một quán pub để ăn trưa."],
-      ["If somebody there asks you to put a plate back in the {cupboard}, now you know what they mean.", "Nếu ai đó ở đó nhờ bạn cất đĩa lại vào “cupboard”, giờ bạn đã biết họ muốn nói gì."]
+      ["British people read the little book, too, and it became famous.", "Người Anh cũng đọc cuốn sách nhỏ, và nó trở nên nổi tiếng."],
+      ["It is not every day that you can read about your own {behaviour} in a foreigner’s words.", "Không phải ngày nào bạn cũng được đọc về cách cư xử của chính mình qua lời người nước ngoài."],
+      ["The war ended in 1945, and the soldiers went home.", "Chiến tranh kết thúc năm 1945, và những người lính về nước."],
+      ["About 70,000 British women married them and went to America.", "Khoảng 70.000 phụ nữ Anh cưới họ và sang Mỹ."],
+      ["Now it was their turn to look for a {bin}, a {lorry} and some {petrol}, and nobody understood them.", "Giờ tới lượt họ hỏi “bin”, “lorry” và “petrol”, và không ai hiểu họ."]
+    ],
+    [
+      ["Today, a British {traveller} in New York still has the same problem.", "Ngày nay, một du khách Anh ở New York vẫn gặp đúng rắc rối đó."],
+      ["His {mobile} is a cell phone there, and a car park is a {parking} lot.", "“Mobile” của anh ở đó là “cell phone”, còn “car park” là “parking lot”."],
+      ["If he loses his {mobile} near the {parking} lot, he should learn both words quickly.", "Nếu mất điện thoại gần bãi đỗ xe, anh nên học nhanh cả hai từ."],
+      ["A shop for {jewellery} has a shorter word on its door: jewelry.", "Tiệm nữ trang có một từ ngắn hơn trên cửa: jewelry."],
+      ["At home, he also writes colour and {jewellery}, with more letters.", "Ở nhà, anh cũng viết “colour” và “jewellery”, nhiều chữ cái hơn."],
+      ["In {general}, nobody will be angry.", "Nhìn chung, sẽ không ai giận đâu."]
+    ],
+    [
+      ["So which English is right?", "Vậy tiếng Anh nào mới đúng?"],
+      ["Is it {maths} or math?", "Là “maths” hay “math”?"],
+      ["Both are, but do not mix them in one {formal} report.", "Cả hai, nhưng đừng trộn chúng trong một báo cáo trang trọng."],
+      ["With friends, be {informal}, try a new {expression}, and laugh when it goes wrong.", "Với bạn bè, hãy thoải mái, thử một cách nói mới, và cười khi nó sai."],
+      ["People in other countries do not live wrongly; they only do things {differently}.", "Người ở nước khác không sống sai; họ chỉ làm mọi thứ theo cách khác."],
+      ["You can still buy the little book in a museum shop in Britain.", "Bạn vẫn có thể mua cuốn sách nhỏ ở tiệm của một bảo tàng bên Anh."],
+      ["It says {truck} and {gas}, of course, and it was written in the {fall} of an old world.", "Tất nhiên sách viết “truck” và “gas”, và nó ra đời vào mùa thu của một thế giới cũ."],
+      ["But its first line of advice is still the best one for every guest.", "Nhưng lời khuyên đầu tiên của nó vẫn là lời hay nhất cho mọi vị khách."],
+      ["You put your {rubbish} in their {bin}, so be nice.", "Bạn bỏ rác vào thùng của người ta, nên hãy lịch sự."]
     ]
   ],
-  gloss: { fuel: 'nhiên liệu', cookies: 'bánh quy (Anh-Mỹ)', cookie: 'bánh quy (Anh-Mỹ)', steam: 'hơi nước', mix: 'sự trộn lẫn', candy: 'kẹo (Anh-Mỹ)', cell: 'cell phone = điện thoại di động (Anh-Mỹ)', pickup: 'pickup truck = xe bán tải', stove: 'bếp nấu (Anh-Mỹ)', cabinet: 'tủ (bếp)', garbage: 'rác (Anh-Mỹ)', trash: 'rác (Anh-Mỹ)', fries: 'khoai tây chiên que (Anh-Mỹ)', crisps: 'khoai tây chiên lát (Anh-Anh)', lot: 'bãi (đất)', railroad: 'đường sắt (Anh-Mỹ)', schoolbooks: 'sách giáo khoa', speller: 'sách dạy đánh vần', cover: 'bìa sách', ake: 'cách viết Webster đề xuất cho “ache”', ache: 'cơn đau', wimmen: 'cách viết Webster đề xuất cho “women”', autumn: 'mùa thu (Anh-Anh)' },
-  grammar: [['modals-obligation', 'she has to ask for'], ['present-simple-vs-continuous', 'her mobile is not working'], ['relative-clauses', 'a place where people buy and drink beer'], ['relative-clauses', 'A sign that says'], ['comparatives', 'simpler and closer to the way people speak'], ['passive', 'the stories are written in American spelling'], ['purpose-and-patterns', 'to find out where words came from'], ['quantifiers', 'most of them are about'], ['linking', 'so between 1783 and 1785']],
-  practiceNote: 'Bài có nhiều từ mục tiêu (28) nhưng phần lớn là các cặp từ Anh–Mỹ dễ đoán khi đọc, nên phần hiểu bài có một câu ghép cặp Anh–Mỹ, câu về Webster và một câu tình huống công việc (email từ khách hàng Anh). Câu từ vựng tập trung vào chỗ hay nhầm: cooker không phải người nấu, refer TO, free parking không đếm được, in general. Ngữ pháp: has to, relative clause với where/that, so sánh hơn, bị động.',
+  gloss: { 'soldiers': 'lính', 'soldier': 'lính', 'guns': 'súng', 'guest': 'khách', 'invites': 'mời', 'shy': 'nhút nhát', 'stove': 'bếp nấu (Anh-Mỹ)', 'garbage': 'rác (Anh-Mỹ)', 'candy': 'kẹo (Anh-Mỹ)', 'bum': '(Mỹ) kẻ lang thang; (Anh) mông', 'safer': 'an toàn hơn', 'foreigner': 'người nước ngoài', 'autumn': 'mùa thu', 'season': 'mùa', 'leaves': 'lá cây', 'wrongly': 'sai', 'thick': 'dày', 'advice': 'lời khuyên', 'jewelry': 'nữ trang (chính tả Mỹ)', 'lot': '(parking lot) bãi đỗ xe', 'army': 'quân đội', 'railroad': 'đường sắt (Anh-Mỹ)' },
+  grammar: [['modals-obligation', 'he must ask for'], ['relative-clauses', 'the part of your body that you sit on'], ['first-conditional', 'If a family invites you to dinner'], ['present-perfect', 'Many of these young men had never been'], ['comparatives', 'it was more than a'], ['first-conditional', 'If he loses his mobile near the parking lot'], ['modals-obligation', 'he should learn both words quickly']],
+  practiceNote: 'Chuyện thật về cuốn “Instructions for American Servicemen in Britain” (1942). Hai loại tiếng Anh: Anh và Mỹ. Từ Anh-Anh trong bài được giữ nguyên cách viết của người Anh.',
   practice: [
-    { t: 'mc', k: 'c:main', q: 'What is the story mainly about?', o: [['Why British and American English use some different words and spellings', 'Đúng: bài đưa ra các cặp từ Anh–Mỹ, rồi hỏi “Why are there two kinds of English?” và trả lời bằng lịch sử và Noah Webster.'], ['Noah Webster’s life, his family and the many years of work on his dictionary', 'Sai vì chỉ đúng một phần: Webster chiếm một đoạn, nhưng ông chỉ là một phần của câu trả lời cho câu hỏi lớn.'], ['The best food in British pubs', 'Sai: pub chỉ là một từ trong danh sách; bài không nói món nào ngon nhất.']], a: 0, why: 'Bài nói về các cặp từ Anh–Mỹ và về Noah Webster, người làm chính tả Mỹ khác chính tả Anh.', ref: 'Why are there two kinds of English?' },
-    { t: 'match', k: 'c:pairs', q: 'Match each British word with the American word.', pairs: [['lorry', 'truck'], ['petrol', 'gas'], ['biscuit', 'cookie'], ['rubbish', 'garbage'], ['mobile', 'cell phone']], why: 'Các cặp từ trong đoạn 2.' },
-    { t: 'mc', k: 'c:who', q: 'Who was Noah Webster?', o: [['An American teacher who wrote schoolbooks and a dictionary', 'Đúng: sinh ở Connecticut, làm giáo viên, viết sách đánh vần (1783–1785) và từ điển (1828).'], ['A British writer who changed British spelling', 'Sai: ông là người Mỹ, và người Anh vẫn viết colour, traveller như cũ.'], ['A British king', 'Sai: bài nói ông sinh ở Connecticut, học Yale và làm giáo viên.']], a: 0, why: 'Ông là giáo viên, viết sách đánh vần (1783–1785) và từ điển (1828).', ref: 'he became a teacher' },
-    { t: 'mc', k: 'c:why', q: 'Why did Webster write his own schoolbooks?', o: [['He wanted Americans to learn from American books.', 'Đúng: “Webster wanted Americans to learn from American books, so… he wrote his own.”'], ['British books were too expensive for the farmers.', 'Sai: bài không nói gì về giá sách.'], ['He wanted to learn 26 languages.', 'Sai: ông học 26 ngôn ngữ sau này, để làm từ điển (tìm nguồn gốc của từ).']], a: 0, why: 'Thời đó trẻ em Mỹ học bằng sách của Anh; Webster muốn họ học bằng sách Mỹ.', ref: 'Webster wanted Americans to learn from American books' },
-    { t: 'mc', k: 'c:detail', q: 'Which of Webster’s spellings did people NOT accept?', o: [['“wimmen” for “women”', 'Đúng: “he wanted ‘ake’ for ‘ache’ and ‘wimmen’ for ‘women,’ but people never used them.”'], ['“color” for “colour”', 'Sai: cách viết này được chấp nhận — người Mỹ ngày nay vẫn viết color.'], ['“center” for “centre”', 'Sai: cách viết này được chấp nhận — center là chính tả Mỹ hiện nay.']], a: 0, why: 'Người ta không bao giờ dùng “ake” và “wimmen”.', ref: 'but people never used them' },
-    { t: 'mc', k: 'c:tf', q: 'True or false? “Webster published his dictionary when he was a young teacher.”', o: [['True', 'Sai: ông làm giáo viên khi còn trẻ, nhưng từ điển ra năm 1828, “when he was 70”.'], ['False', 'Đúng: ông làm từ điển khoảng 20 năm và xuất bản năm 70 tuổi.']], a: 1, why: 'Biscuit của Anh là cookie của Mỹ; biscuit của Mỹ là một loại bánh mì mềm.', ref: 'In 1828, when he was 70, Webster published An American Dictionary of the English Language' },
-    { t: 'mc', k: 'c:infer', q: 'A customer in London writes: “The lorry with your parts is late.” What is late?', o: [['A truck with the parts', 'Đúng: lorry (Anh-Anh) = truck (Anh-Mỹ) = xe tải chở hàng nặng.'], ['A train with the parts', 'Sai: tàu hỏa chạy trên railway; lorry là xe tải chạy trên đường bộ.'], ['A pickup truck with the parts', 'Sai: lorry là xe tải lớn chở hàng nặng; pickup truck là xe tải nhỏ mà bài lấy làm ví dụ cho từ truck của Mỹ.']], a: 0, why: 'lorry (Anh-Anh) = truck (Anh-Mỹ) = xe tải.', ref: 'a lorry in Britain and a truck in America' },
-    { t: 'mc', k: 'c:old', q: 'Why do Americans say “fall” for autumn?', o: [['It is an old English word that stayed in American English.', 'Đúng: “fall” “was once a normal word in England too”; người Anh đổi sang autumn, người Mỹ giữ fall.'], ['Webster made the word himself for his dictionary.', 'Sai: Webster đổi chính tả (color, center), không tạo ra từ fall; fall là từ cũ.'], ['It came from French.', 'Sai: bài không nói vậy; nó từng là từ thông dụng ở Anh.']], a: 0, why: '“fall” từng là từ bình thường ở Anh; người Mỹ vẫn giữ nó.', ref: 'was once a normal word in England too' },
-    { t: 'dict', k: 'c:listen', a: 'Trains run on a railway in Britain and on a railroad in America.', why: 'railway /ˈreɪlweɪ/ và railroad /ˈreɪlroʊd/; run on a nối âm: /rʌn‿ɒn‿ə/.' },
-    { t: 'mc', k: 'w:cooker', q: 'In British English, a cooker is ______.', o: [['a machine for cooking food in the kitchen', 'Đúng: cooker = bếp nấu (thiết bị), Anh-Mỹ gọi là stove.'], ['a person who cooks', 'Sai: người nấu ăn là a cook; cooker là cái máy — lỗi rất hay gặp.'], ['a cupboard for plates', 'Sai: tủ đựng bát đĩa là cupboard.']], a: 0, why: 'cooker = bếp nấu (máy). Người nấu ăn là cook.', ref: 'people cook on a cooker' },
-    { t: 'mc', k: 'w:refer', q: 'These letters refer ______ the country where people use the word.', o: [['to', 'Đúng: refer TO something = chỉ, nói đến cái gì.'], ['at', 'Sai: at dùng cho chỗ hoặc hướng nhắm (point at); “chỉ, nói đến” là refer to.'], ['for', 'Sai: không nói refer for; refer luôn đi với to.']], a: 0, why: 'refer TO something = chỉ, nói về cái gì.', ref: 'these letters refer to the country' },
-    { t: 'mc', k: 'w:parking', q: 'Which sentence is correct?', o: [['There is free parking for workers.', 'Đúng: parking không đếm được — không a, không -s.'], ['There is a free parking for workers.', 'Sai: parking không đếm được nên không dùng a. Muốn đếm thì nói a parking space.'], ['There are free parkings for workers.', 'Sai: parking không đếm được nên không thêm -s.']], a: 0, why: 'parking không đếm được: free parking, không có “a” và không thêm -s.', ref: 'No parking' },
-    { t: 'mc', k: 'w:general', q: '______ general, British people and Americans understand each other very well.', o: [['In', 'Đúng: in general = nói chung.'], ['On', 'Sai: cụm cố định là in general; on có trong các cụm khác (on average, on the whole).'], ['At', 'Sai: cụm cố định là in general; at có trong các cụm khác (at all, at first, at last).']], a: 0, why: 'in general = nói chung.', ref: 'In general' },
-    { t: 'mc', k: 'g:modals-obligation', q: 'In the United States, she ______ ask for gas, not petrol.', o: [['has to', 'Đúng: chủ ngữ she số ít → has to + V = phải làm.'], ['have to', 'Sai: chủ ngữ she cần has to.'], ['has', 'Sai: thiếu to; “she has ask” không có nghĩa “phải”.']], a: 0, why: 'has to / have to + V nguyên mẫu = phải làm.', ref: 'she has to ask for' },
-    { t: 'mc', k: 'g:relative-clauses', q: 'A bar is a place ______ people buy and drink beer.', o: [['where', 'Đúng: where thay cho a place; sau nó là mệnh đề đầy đủ (people buy and drink beer).'], ['who', 'Sai: who chỉ dùng cho người.'], ['what', 'Sai: what không đứng sau danh từ để mở mệnh đề quan hệ (lỗi “a place what…”).']], a: 0, why: 'a place WHERE + mệnh đề.', ref: 'a place where people buy and drink beer' },
-    { t: 'mc', k: 'g:comparatives', q: 'Webster wanted spelling to be ______.', o: [['simpler', 'Đúng: simple → simpler (so sánh hơn; người nghe hiểu là “đơn giản hơn chính tả cũ”).'], ['more simple than', 'Sai: simple thường dùng simpler, và câu không có vế so sánh phía sau nên không có than.'], ['simplest', 'Sai: simplest là so sánh nhất và cần the; Webster chỉ muốn chính tả đơn giản hơn trước.']], a: 0, why: 'simple → simpler (so sánh hơn).', ref: 'He also wanted spelling to be simpler' },
-    { t: 'mc', k: 'g:passive', q: 'The stories in this app ______ in American spelling.', o: [['are written', 'Đúng: các bài đọc ĐƯỢC viết → bị động hiện tại are + V3.'], ['write', 'Sai: chủ động — các bài đọc tự viết.'], ['are writing', 'Sai: thì tiếp diễn chủ động — các bài đọc đang viết (cái gì đó).']], a: 0, why: 'am/is/are + V3 = bị động thì hiện tại đơn.', ref: 'the stories are written in American spelling' }
+    { t: 'mc', k: 'c:main', q: 'What was the little book about?', o: [['How to behave and speak in Britain', 'Đúng: cách cư xử và ngôn ngữ.'], ['How to repair a truck in the rain', 'Sai: bài không nói vậy.'], ['How to cook British food at home', 'Sai: bài không nói vậy.']], a: 0, why: 'Ý chính.', ref: 'It was not about guns' },
+    { t: 'mc', k: 'c:detail', q: 'Why should a guest not eat too much?', o: [['It may be the family’s food for a week.', 'Đúng: thời chiến thiếu thức ăn.'], ['British food makes Americans ill.', 'Sai: bài không nói vậy.'], ['The family may ask for money.', 'Sai: bài không nói vậy.']], a: 0, why: 'Đoạn 2.', ref: 'because it may be their food for a week' },
+    { t: 'mc', k: 'c:why', q: 'Why is “I look like a bum” a bad sentence in a British pub?', o: [['The word means a part of the body there.', 'Đúng: phần cơ thể dùng để ngồi.'], ['The word is too long for the British.', 'Sai: bài không nói vậy.'], ['British people do not wear old clothes.', 'Sai: bài không nói vậy.']], a: 0, why: 'Đoạn 5.', ref: 'the part of your body that you sit on' },
+    { t: 'mc', k: 'c:infer', q: 'What happened to the British wives in America?', o: [['They had the same problem with words.', 'Đúng: không ai hiểu bin, lorry, petrol.'], ['They wrote a new book for soldiers.', 'Sai: bài không nói vậy.'], ['They all came home after one year.', 'Sai: bài không nói vậy.']], a: 0, why: 'Đoạn 6.', ref: 'nobody understood them' },
+    { t: 'mc', k: 'c:tf1', q: 'True or false? “In Britain, a truck is called a lorry.”', o: [['True', 'Đúng: đoạn 3.'], ['False', 'Sai: xem lại đoạn 3.']], a: 0, why: 'Đoạn 3.' },
+    { t: 'mc', k: 'c:tf2', q: 'True or false? “A British biscuit is soft like bread.”', o: [['True', 'Sai: đó là biscuit của Mỹ.'], ['False', 'Đúng: của Anh thì cứng và ngọt.']], a: 1, why: 'Đoạn 4.' },
+    { t: 'mc', k: 'c:tf3', q: 'True or false? “British people never saw the book.”', o: [['True', 'Sai: họ cũng đọc và nó nổi tiếng.'], ['False', 'Đúng: đoạn 6.']], a: 1, why: 'Đoạn 6.' },
+    { t: 'dict', k: 'c:listen', a: 'You are a guest, said the book.', why: 'guest đọc là /gest/, chữ u câm.' },
+    { t: 'mc', k: 'w:petrol', q: 'The car stopped because it had no ______. (= xăng, Anh-Anh)', o: [['petrol', 'Đúng: người Mỹ nói gas.'], ['rubbish', 'Sai nghĩa: rubbish = rác.'], ['jewellery', 'Sai nghĩa: jewellery = nữ trang.']], a: 0, why: 'petrol (Anh) = gas (Mỹ).', ref: 'he must ask for petrol' },
+    { t: 'gap', k: 'w:bin', q: 'Please put the empty bottle in the ______. (= thùng rác)', a: 'bin', why: 'bin (Anh) = trash can (Mỹ).', ref: 'it goes into the bin' },
+    { t: 'gap', k: 'w:cupboard', q: 'The cups are in the ______ over the table. (= tủ)', a: 'cupboard', why: 'Đọc là /ˈkʌbəd/, chữ p câm.', ref: 'a box in the cupboard' },
+    { t: 'gap', k: 'w:differently', q: 'My boss and I see this problem ______. (= theo cách khác)', a: 'differently', why: 'different (tính từ) → differently (trạng từ).', ref: 'they say many things differently' }
   ],
-  extra: [],
-  write: { vi: 'Bạn nhận email từ một khách hàng ở Anh. Viết 2–4 câu tiếng Anh giải thích cho đồng nghiệp người Mỹ (hoặc người Việt) một từ Anh-Anh trong email, cố dùng các từ dưới đây.', use: ['lorry', 'refer', 'formal', 'differently'], model: 'The customer wrote “the lorry is late”. In British English, “lorry” refers to a truck. British and American people use some words differently. In a formal reply, I will write “truck” and explain the new time.' },
-  fact: { card: 'Noah Webster (1758–1843), một thầy giáo ở Connecticut, viết bộ sách “Blue-Back Speller” (1783–1785, khoảng 100 triệu bản) và cuốn An American Dictionary of the English Language (1828, khoảng 70.000 từ). Ông viết color, center, traveler thay cho colour, centre, traveller. Năm 1825, Anh mở tuyến đường sắt công cộng đầu tiên cho tàu hơi nước. Nhiều cặp từ Anh–Mỹ: lorry/truck, petrol/gas, biscuit/cookie, rubbish/garbage, mobile/cell phone.',
-    bonus: 'Before Webster, the most famous English dictionary was Samuel Johnson’s, from 1755. It had about 40,000 words and old spellings like “publick.”', bonusSrc: 'Babbel Magazine — British English vs. American English: Inside the Spelling Wars' },
+  extra: [
+    { t: 'match', k: 'w:set', q: 'Match the words with their meanings.', pairs: [['lorry', 'a truck in British English'], ['biscuit', 'a cookie in British English'], ['informal', 'relaxed and friendly, not serious'], ['refer', 'to be about somebody or something']], why: 'lorry = xe tải; biscuit = bánh quy; informal = thân mật; refer = nói tới, chỉ.' },
+    { t: 'mc', k: 'g:modals-obligation', q: 'In Britain, a driver ______ ask for petrol, not gas.', o: [['must', 'Đúng: must + V nguyên mẫu.'], ['must to', 'Sai: sau must không có to.'], ['musts', 'Sai: must không thêm s.']], a: 0, why: 'must + V.', ref: 'he must ask for petrol' },
+    { t: 'order', k: 'g:modals-obligation', a: 'You should learn both words quickly.', why: 'should + V nguyên mẫu.', ref: 'he should learn both words quickly' },
+    { t: 'error', k: 'g:modals-obligation', q: 'A new guest should listens first.', wrong: 'listens', fix: 'listen', why: 'should + V nguyên mẫu, không thêm s.' }
+  ],
+  write: { vi: 'Bạn đã từng hiểu nhầm một từ tiếng Anh, hoặc một từ của vùng khác ở Việt Nam chưa? Viết 3–4 câu tiếng Anh. Cố dùng các từ dưới đây.', use: ['differently', 'expression', 'general', 'formal'], model: 'People in the north and the south of my country say some things differently. My friend asked me for a “chén,” and I gave him a small cup, but he wanted a bowl. In general, it is not a big problem. In a formal email, I use the common word.' },
+  fact: { card: 'Năm 1942, quân đội Mỹ phát cho lính sang Anh một cuốn sách nhỏ về cách cư xử và từ ngữ: truck là lorry, gas là petrol, và đừng nói mình trông như một “bum”.',
+    bonus: 'The book also told the soldiers that a British woman officer can give orders to men, and that nobody finds it strange.', bonusSrc: 'Imperial War Museums' },
   sources: [
-    { t: 'History.com — How Noah Webster Created the First American Dictionary', u: 'https://www.history.com/articles/first-american-dictionary-noah-webster' },
-    { t: 'Babbel Magazine — British English vs. American English: Inside the Spelling Wars', u: 'https://www.babbel.com/en/magazine/spelling-wars-and-differences-british-vs-american-english' },
-    { t: 'Berlitz — British English vs. American English: spelling, pronunciation and words', u: 'https://www.berlitz.com/blog/british-english-vs-american-english-spelling-pronunciation-words' }
+    { t: 'Imperial War Museums — Tips for American Servicemen in Britain', u: 'https://www.iwm.org.uk/history/second-world-war/usa/tips-for-americans-in-britain' },
+    { t: 'Don Moore’s War Tales — The little book that gave American GIs their first taste of England', u: 'https://donmooreswartales.com/2011/03/25/the-little-book/' },
+    { t: 'Fourmilab — Instructions for American Servicemen in Britain', u: 'https://fourmilab.ch/documents/reading_list/indices/book_674.html' }
   ],
-  note: 'Webster: sinh 1758 ở Connecticut, học Yale, làm giáo viên; sách Blue-Back Speller 1783–1785, khoảng 100 triệu bản đến đầu những năm 1900; từ điển 1828, khoảng 70.000 từ, làm khoảng 20 năm, học 26 ngôn ngữ; color, theater được chấp nhận, “ake” và “wimmen” thất bại (History.com). Năm 1828 ông 70 tuổi; trong sách đánh vần có center, color, traveler; từ điển của Johnson năm 1755 có khoảng 40.000 từ (Babbel). Các cặp lorry/truck, petrol/gas(oline), biscuit/cookie, rubbish/garbage, dustbin/garbage can, crisps/chips, mobile/cell phone, jewellery/jewelry, behaviour/behavior (Berlitz). Kiến thức phổ thông, không lấy từ các nguồn trên: chips/fries, cooker/stove, cupboard/cabinet, car park/parking lot, railway/railroad, maths/math, sweets/candy, pub; biscuit ở Mỹ là bánh mì mềm; “fall” từng dùng ở Anh; đường sắt công cộng đầu tiên cho tàu hơi nước (Stockton–Darlington, 1825); người Anh sang Bắc Mỹ từ những năm 1600; trẻ em Mỹ thời đó học sách Anh. Câu khuyên “chọn một kiểu chính tả” là lời khuyên chung, không phải sự kiện.',
-  verified: '2026-11-13'
+  note: 'IWM (đọc): hơn 1,5 triệu lính, nhiều người chưa từng ra nước ngoài, im lặng trên tàu, đừng ăn hết khẩu phần, quán pub, bán ở cửa hàng bảo tàng. Don Moore (đọc): là khách, đừng khoe tiền, lorry, petrol, railways. University of Chicago Press (trích đoạn): cà phê và trà. Fourmilab (trích đoạn): “I look like a bum”. Military Times (trích đoạn): cuốn sách được chú ý ở Anh. Khoảng 70.000 cô dâu Anh và các cặp từ còn lại (biscuit, cooker, chips, bin, sweets, maths, mobile, parking lot): kiến thức phổ thông.',
+  verified: '2026-12-26'
 });

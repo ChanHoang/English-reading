@@ -202,8 +202,7 @@ b1-p2-29 | Con vật to nhất sợ con vật nhỏ xíu.
 
 # words | Words With a Past | Who owns a language? | Ngôn ngữ thuộc về ai?
 = Nhà vua? Thầy giáo? Hay người gõ sai chính tả cho vui? Mỗi chuyện là một câu trả lời khác nhau.
-a2-p1-27 | Vì sao người Mỹ viết “color” còn người Anh viết “colour”?
-a2-p1-50 | Trong chữ “goodbye” có giấu một câu dài hơn.
+a2-p1-27 | Hơn một triệu lính Mỹ tới Anh và phải học lại… tiếng Anh.
 a2-p3-20 | Từ mà cả thế giới dùng bắt đầu là một trò đùa.
 a2-p2-09 | Ông không biết đọc, và ông làm ra cả một bộ chữ.
 a2-p2-51 | Một ngôn ngữ không cần nói, mà học sinh nào trên đảo cũng phải học.
@@ -212,14 +211,14 @@ b2-p1-11 | Một ngôn ngữ mới để người ta thôi coi nhau là kẻ th�
 b2-p1-25 | Hơn mười nghìn mẩu giấy gửi từ một căn phòng khóa.
 b2-p1-58 | Có những từ hôm nay phải dùng rất cẩn thận.
 ? The word … comes from … ; One person changed the language when … ; I think a language belongs to …
-! “OK” began as a joke in a newspaper in Boston in 1839. The writers spelled “all correct” in the wrong way for fun, and today the whole world says it. Noah Webster was more serious. He wanted Americans to have their own spelling, so he wrote “color” and “center.” A teacher can write a rule, but people decide which words they use. So I think a language belongs to everybody who speaks it, and to learners, too.
+! “OK” began as a joke in a newspaper in Boston in 1839. The writers spelled “all correct” in the wrong way for fun, and today the whole world says it. In 1942, American soldiers in Britain had to learn that a truck is a lorry and gas is petrol. Nobody was wrong; people only said things differently. A teacher can write a rule, but people decide which words they use. So I think a language belongs to everybody who speaks it, and to learners, too.
 
 # want | How to Make People Want It | What makes people want something? | Điều gì khiến người ta muốn một thứ?
 = Bán hàng có cách thật thà và cách khôn khéo. Mạch này có cả hai, và để bạn tự phân biệt.
 a2-p1-54 | Cô giấu cái lọ đi, và cả văn phòng đều muốn có một lọ.
+a2-p1-52 | Không đổi được cái hộp, ông đổi màu váy của cả nước.
 a2-p2-36 | Một phát minh cứu người, và họ cho không.
 b1-p1-20 | Lần đầu tiên khách được tự lấy hàng trên kệ.
-b1-p1-38 | Hãng lốp xe phát sách miễn phí về… nơi ăn ngủ.
 b1-p2-24 | Bốn từ quảng cáo và một viên đá.
 b1-p2-36 | Họ hỏi ý công chúng, rồi lúng túng vì câu trả lời.
 b1-p3-17 | Thử nếm với gần hai trăm nghìn người, và vẫn đoán sai.

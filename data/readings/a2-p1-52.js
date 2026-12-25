@@ -1,5 +1,5 @@
 EI.words('A2', `
-# ---- a2-p1-52 The Red Carpet
+# ---- a2-p1-52 The Year Everybody Wore Green
 carpet|n|/ˈkɑːrpɪt/|a thick, soft cover for the floor of a room|We have a new {carpet} in the meeting room.|a red carpet; a soft carpet; on the carpet|thảm (trải sàn)|1|carpet thường phủ kín sàn; tấm nhỏ là rug. Thành ngữ: roll out the red carpet = đón tiếp long trọng.|rug (n)
 advertise|v|/ˈædvərtaɪz/|to tell people about a product, a job or an event, for example on TV, online or in a newspaper, so that they buy it or come to it|The company {advertised=advertise} the new job online.|advertise a product; advertise a job; advertise on TV|quảng cáo; đăng tin (tuyển dụng)|2|Đăng tin tuyển dụng: advertise a job / a position.|advertising (n), advertisement (n)
 advertising|n|/ˈædvərtaɪzɪŋ/|the work of telling people about products so that they buy them; the pictures, films and words that do this|They spend a lot of money on {advertising}.|TV advertising; an advertising company|ngành quảng cáo; việc quảng cáo|2|Không đếm được: advertising (không nói an advertising). Một mẩu quảng cáo: an advertisement / an ad.|advertise (v)
@@ -8,102 +8,111 @@ present|v|/prɪˈzent/|to give something to somebody at a special event; to show
 `);
 
 EI.reading({
-  id: 'a2-p1-52', level: 'A2', pass: 1, n: 52,
-  title: 'The Red Carpet',
-  image: { q: 'red carpet', auto: true },
-  topic: 'culture', era: '458 BC · nay', year: 1902, region: 'Greece & USA',
-  predict: { q: 'Tấm thảm đỏ cổ nhất mà ta biết xuất hiện ở đâu?', o: ['Trong một vở kịch Hy Lạp năm 458 TCN', 'Ở lễ trao giải Oscar đầu tiên', 'Ở một nhà ga tại New York'] },
+  id: 'a2-p1-52', level: 'A2', pass: 1, n: 52, rev: 2,
+  title: 'The Year Everybody Wore Green',
+  image: { q: 'green evening dress 1930s | green silk dress 1930s | green dress museum', auto: true },
+  topic: 'life', era: '1934', year: 1934, region: 'New York',
+  predict: { q: 'Năm 1934, phụ nữ không mua một loại thuốc lá vì cái hộp màu xanh không hợp với váy của họ. Công ty làm gì?', o: ['Làm cho cả nước mặc màu xanh lá', 'Đổi màu cái hộp', 'Bán hộp rẻ hơn'] },
   targets: ['carpet', 'advertise', 'advertising', 'fashion', 'present'],
   text: [
     [
-      ["When famous actors go to a big film night, they often walk on a long red {carpet}.", "Khi các diễn viên nổi tiếng đến một đêm công chiếu phim lớn, họ thường bước trên một tấm thảm đỏ dài."],
-      ["Cameras take pictures, and people around the world look at their clothes.", "Máy ảnh chụp hình, và người khắp thế giới ngắm quần áo của họ."],
-      ["But where does this red {carpet} come from?", "Nhưng tấm thảm đỏ này từ đâu ra?"],
-      ["Its story is almost 2,500 years old.", "Câu chuyện của nó đã gần 2.500 năm tuổi."]
+      ["In 1934, a rich man in New York had a problem with a color.", "Năm 1934, một người giàu ở New York gặp rắc rối với một màu sắc."],
+      ["His company sold cigarettes in a small dark green box.", "Công ty của ông bán thuốc lá trong một chiếc hộp nhỏ màu xanh lá đậm."],
+      ["He wanted women to buy them, but many women said no.", "Ông muốn phụ nữ mua, nhưng nhiều phụ nữ từ chối."],
+      ["The company asked them why, and the answer was a surprise.", "Công ty hỏi vì sao, và câu trả lời thật bất ngờ."],
+      ["The green box did not look good with their clothes.", "Cái hộp xanh trông không hợp với quần áo của họ."]
     ],
     [
-      ["The first red {carpet} that we know about is in a play from Greece.", "Tấm thảm đỏ đầu tiên mà ta biết nằm trong một vở kịch Hy Lạp."],
-      ["The writer Aeschylus wrote the play “Agamemnon” in 458 BC.", "Nhà soạn kịch Aeschylus viết vở “Agamemnon” năm 458 TCN."],
-      ["In the play, the king Agamemnon comes home from the war at Troy, and a red path waits for him on the ground.", "Trong vở kịch, vua Agamemnon trở về nhà sau cuộc chiến thành Troy, và một con đường màu đỏ chờ ông trên mặt đất."],
-      ["But at first, he does not want to walk on it, because red was a color for the gods only.", "Nhưng lúc đầu, ông không muốn bước lên, vì màu đỏ là màu chỉ dành cho các vị thần."],
-      ["People who study old Greece say that the Greeks probably did not have this tradition in real life.", "Những người nghiên cứu Hy Lạp cổ nói rằng ngoài đời thật, có lẽ người Hy Lạp không có tục lệ này."],
-      ["Some of them even think that the path in the play was purple, not red.", "Một số người còn cho rằng con đường trong vở kịch có màu tím, không phải đỏ."]
+      ["The man went to Edward Bernays, who was famous for changing people’s minds.", "Ông tìm tới Edward Bernays, người nổi tiếng về việc thay đổi suy nghĩ của người khác."],
+      ["Bernays had a simple idea: change the color of the box.", "Bernays có một ý đơn giản: đổi màu cái hộp."],
+      ["“No!” said the man.", "“Không!” ông kia nói."],
+      ["The company had {advertised=advertise} that green box for years, and it had cost millions of dollars.", "Công ty đã quảng cáo chiếc hộp xanh đó nhiều năm, tốn hàng triệu đô la."],
+      ["“Then we must change the color of {fashion},” said Bernays.", "“Vậy thì ta phải đổi màu của thời trang,” Bernays nói."],
+      ["It sounded like a joke, but he was serious.", "Nghe như chuyện đùa, nhưng ông nói nghiêm túc."],
+      ["He had six months.", "Ông có sáu tháng."]
     ],
     [
-      ["Why red?", "Tại sao lại là màu đỏ?"],
-      ["For a long time, red material for clothes was very expensive.", "Trong một thời gian dài, vải đỏ để may quần áo rất đắt."],
-      ["A strong red color came from small insects called cochineal, and it cost a lot of money.", "Một màu đỏ đậm được lấy từ những con côn trùng nhỏ tên là rệp son, và nó tốn rất nhiều tiền."],
-      ["So in many places, for example in Europe and in the Aztec and Inca worlds, red was a color for kings and rich people.", "Vì vậy ở nhiều nơi, ví dụ châu Âu và thế giới của người Aztec và Inca, màu đỏ là màu của vua chúa và người giàu."],
-      ["In the late 1200s, the Pope made red the color of the cardinals, the most important men in the Church after him.", "Cuối thế kỷ 13, Giáo hoàng chọn màu đỏ làm màu của các hồng y, những người quan trọng nhất trong Giáo hội sau ông."],
-      ["Later, in the 1500s, Spain sold a lot of cochineal from America, and the price went down.", "Về sau, vào những năm 1500, Tây Ban Nha bán rất nhiều cochineal từ châu Mỹ, và giá giảm xuống."],
-      ["By the middle of the 1800s, red material was much cheaper, and many more people could buy it.", "Đến giữa thế kỷ 19, vải đỏ rẻ hơn nhiều, và nhiều người hơn có thể mua được."],
-      ["People say that in 1821, a town in South Carolina put a red path on the ground for the American President James Monroe.", "Người ta kể rằng năm 1821, một thị trấn ở Nam Carolina trải một con đường đỏ trên mặt đất để đón Tổng thống Mỹ James Monroe."]
+      ["Bernays did not {advertise} anything.", "Bernays không quảng cáo gì cả."],
+      ["He knew that people do not listen to a man who wants to sell them something.", "Ông biết người ta không nghe một người muốn bán gì đó cho mình."],
+      ["They listen to their friends, to famous people and to teachers.", "Họ nghe bạn bè, người nổi tiếng và thầy cô."],
+      ["So he planned a big party for the richest women in the city, and he called it the Green Ball.", "Thế là ông lên kế hoạch một bữa tiệc lớn cho những phụ nữ giàu nhất thành phố, và gọi nó là Dạ hội Xanh."],
+      ["The money from the party would help a hospital.", "Tiền từ bữa tiệc sẽ giúp một bệnh viện."],
+      ["A well-known lady who helped the hospital sent the letters to the guests.", "Một quý bà nổi tiếng, người giúp đỡ bệnh viện, gửi thư mời tới khách."],
+      ["Bernays paid for everything with the company’s money, but he did not {advertise} that.", "Bernays trả mọi thứ bằng tiền của công ty, nhưng ông không hề quảng cáo điều đó."],
+      ["There was only one rule: every woman had to wear a green dress.", "Chỉ có một quy định: phụ nữ nào cũng phải mặc váy xanh lá."]
     ],
     [
-      ["The red {carpet} came back in a new way in 1902.", "Thảm đỏ trở lại theo một cách mới vào năm 1902."],
-      ["An American railway company, the New York Central, had a fast train called the Twentieth Century Limited.", "Một công ty đường sắt Mỹ, New York Central, có một đoàn tàu nhanh tên là Twentieth Century Limited (20th Century Limited)."],
-      ["It ran between New York and Chicago.", "Nó chạy giữa New York và Chicago."],
-      ["The company {advertised=advertise} it as a fast train for rich people.", "Công ty quảng cáo nó là một đoàn tàu nhanh dành cho người giàu."],
-      ["At the station in New York, passengers walked to the train on a red {carpet}.", "Ở nhà ga tại New York, hành khách đi ra tàu trên một tấm thảm đỏ."],
-      ["This {advertising} made the words “red-carpet treatment” popular, and they still mean “very special service” today.", "Chính việc quảng cáo này làm cụm từ “red-carpet treatment” trở nên phổ biến, và đến nay nó vẫn có nghĩa là “sự đối xử rất đặc biệt”."],
-      ["The train ran until 1967.", "Đoàn tàu chạy đến năm 1967."]
+      ["Then he talked to the companies that made cloth.", "Rồi ông nói chuyện với các công ty làm vải."],
+      ["Green is going to be the color of the year, he told them, and they started to make green silk.", "Xanh lá sẽ là màu của năm, ông bảo họ, và họ bắt đầu làm lụa xanh."],
+      ["The companies believed him, because he spoke like a man who already knew the future.", "Các công ty tin ông, vì ông nói như một người đã biết trước tương lai."],
+      ["He invited the people who wrote about {fashion} to a lunch, and all the food was green, even the dessert.", "Ông mời những người viết về thời trang tới một bữa trưa, và mọi món ăn đều màu xanh, kể cả món tráng miệng."],
+      ["A teacher of art {presented=present} a talk about green in the pictures of great painters.", "Một thầy dạy hội họa trình bày một bài nói về màu xanh lá trong tranh của các họa sĩ lớn."],
+      ["Another expert explained how the color makes people feel.", "Một chuyên gia khác giải thích màu này làm người ta cảm thấy thế nào."],
+      ["Letters about green went to shops and to people who designed rooms.", "Thư nói về màu xanh được gửi tới các cửa hàng và những người thiết kế nội thất."],
+      ["Why not a green {carpet} this year, or green gloves, or a green hat?", "Sao năm nay không dùng thảm xanh, găng tay xanh hay mũ xanh?"]
     ],
     [
-      ["In 1922, the red {carpet} came to Hollywood.", "Năm 1922, thảm đỏ đến Hollywood."],
-      ["A cinema owner called Sid Grauman put one in front of the Egyptian Theatre for a new film, “Robin Hood.”", "Một chủ rạp chiếu phim tên Sid Grauman đặt một tấm thảm đỏ trước rạp Egyptian Theatre cho một bộ phim mới, “Robin Hood”."],
-      ["One of the first stars who walked on it was the actor Douglas Fairbanks.", "Một trong những ngôi sao đầu tiên bước trên đó là nam diễn viên Douglas Fairbanks."],
-      ["The Oscars started in 1929, and the Academy has {presented=present} them every year since then.", "Giải Oscar bắt đầu năm 1929, và Viện Hàn lâm đã trao giải hằng năm kể từ đó."],
-      ["On the night, famous actors usually {present} the prizes to the winners.", "Vào đêm trao giải, các diễn viên nổi tiếng thường là người trao giải cho người thắng."],
-      ["But the Oscars only started to use a red {carpet} in 1961.", "Nhưng phải đến năm 1961, lễ trao giải Oscar mới bắt đầu dùng thảm đỏ."],
-      ["Since the early 2000s, its color has been a darker red, and it has a special name: “Academy Red.”", "Từ đầu những năm 2000, màu của nó là một màu đỏ sẫm hơn, và có tên riêng: “Academy Red”."]
+      ["Nobody asked who was paying for all this.", "Không ai hỏi ai đang trả tiền cho tất cả chuyện này."],
+      ["The guests thought that some rich friend was behind the party, but they did not know his name.", "Khách mời nghĩ có một người bạn giàu có nào đó đứng sau bữa tiệc, nhưng không biết tên."],
+      ["Newspapers wrote about the new color, and shops put green dresses in their windows.", "Báo chí viết về màu mới, và các cửa hàng bày váy xanh trong tủ kính."],
+      ["In September, there was a woman in a green dress on the front of Vogue, the most famous {fashion} magazine in the country.", "Tháng 9, một phụ nữ mặc váy xanh có mặt trên bìa Vogue, tạp chí thời trang nổi tiếng nhất nước."],
+      ["It looked like news, not like {advertising}.", "Trông nó như tin tức, không giống quảng cáo."]
     ],
     [
-      ["In the 1970s, stars started to show their own {fashion} style on the red {carpet}.", "Vào những năm 1970, các ngôi sao bắt đầu thể hiện phong cách thời trang riêng trên thảm đỏ."],
-      ["Then, in 1994, at the Golden Globes, Joan Rivers from TV asked the stars, “Who are you wearing?”", "Rồi năm 1994, ở lễ trao giải Quả cầu vàng, Joan Rivers của truyền hình hỏi các ngôi sao: “Bạn đang mặc đồ của ai?”"],
-      ["She wanted to know the name of the designer of their clothes.", "Bà muốn biết tên nhà thiết kế bộ đồ họ mặc."],
-      ["After that, the red {carpet} became almost like a {fashion} show.", "Từ đó, thảm đỏ gần như trở thành một buổi trình diễn thời trang."],
-      ["Today, it is also a kind of {advertising}: every photo of a star in a beautiful dress {advertises=advertise} the designer’s work around the world.", "Ngày nay, nó còn là một kiểu quảng cáo: mỗi tấm ảnh một ngôi sao mặc chiếc váy đẹp đều quảng cáo tác phẩm của nhà thiết kế ra khắp thế giới."]
+      ["On October 25, more than a thousand people came to the Green Ball in one of the best hotels in New York.", "Ngày 25 tháng 10, hơn một nghìn người tới Dạ hội Xanh ở một trong những khách sạn tốt nhất New York."],
+      ["The newspapers wrote about that, too.", "Báo chí cũng viết về chuyện đó."],
+      ["Green was the color of 1934.", "Xanh lá là màu của năm 1934."],
+      ["Women wore green dresses in rooms with a green {carpet}.", "Phụ nữ mặc váy xanh trong những căn phòng trải thảm xanh."],
+      ["The little green box in their bags did not look wrong any more.", "Chiếc hộp nhỏ màu xanh trong túi họ không còn trông lạc lõng nữa."],
+      ["The company did not have to change anything.", "Công ty không phải thay đổi gì cả."],
+      ["The rest of the country had changed.", "Phần còn lại của đất nước đã thay đổi."]
     ],
     [
-      ["Red {carpets=carpet} are not only for films.", "Thảm đỏ không chỉ dành cho phim ảnh."],
-      ["When a president visits another country, there is often a red {carpet} at the airport.", "Khi một tổng thống thăm nước khác, ở sân bay thường có thảm đỏ."],
-      ["In English, “to roll out the red {carpet}” means “to welcome somebody in a very special way.”", "Trong tiếng Anh, “to roll out the red carpet” có nghĩa là “đón tiếp ai đó một cách rất đặc biệt”."],
-      ["For example: “We rolled out the red {carpet} for the customer’s visit to our factory.”", "Ví dụ: “We rolled out the red carpet for the customer’s visit to our factory.” (Chúng tôi đón tiếp long trọng chuyến thăm nhà máy của khách hàng.)"],
-      ["From a Greek play to the Oscars, a red {carpet} has always said the same thing: “You are important.”", "Từ một vở kịch Hy Lạp đến lễ trao giải Oscar, thảm đỏ luôn nói cùng một điều: “Bạn là người quan trọng.”"]
+      ["Is this a funny story?", "Đây có phải một chuyện vui không?"],
+      ["Yes, but it has a dark side.", "Có, nhưng nó có mặt tối."],
+      ["Today, we know that cigarettes make people very ill, and many countries do not allow this kind of {advertising}.", "Ngày nay, ta biết thuốc lá làm người ta bệnh nặng, và nhiều nước không cho phép kiểu quảng cáo này."],
+      ["When he was old, Bernays himself worked against smoking.", "Khi về già, chính Bernays đã hoạt động chống hút thuốc."]
+    ],
+    [
+      ["But the trick is still alive.", "Nhưng mánh khóe đó vẫn còn sống."],
+      ["Look at the shops, the magazines and your phone this evening.", "Tối nay hãy nhìn các cửa hàng, tạp chí và điện thoại của bạn."],
+      ["There are many kinds of green boxes, and somebody chose the color of each of them.", "Có nhiều kiểu hộp xanh, và có người đã chọn màu cho từng cái."],
+      ["Next month, everybody will want a new color, a new drink or a new phone.", "Tháng tới, ai cũng sẽ muốn một màu mới, một món nước mới hay một chiếc điện thoại mới."],
+      ["Somebody will {present} it to you with a big smile, and you will think that it was your own idea.", "Ai đó sẽ giới thiệu nó với bạn bằng một nụ cười tươi, và bạn sẽ nghĩ đó là ý của chính mình."],
+      ["Before you buy it, ask one small question.", "Trước khi mua, hãy hỏi một câu nhỏ."],
+      ["Who is paying for the party?", "Ai đang trả tiền cho bữa tiệc?"]
     ]
   ],
-  gloss: { path: 'lối đi, con đường nhỏ', pope: 'Giáo hoàng', cardinals: 'các hồng y (giáo sĩ cấp cao)', church: 'Giáo hội', cochineal: 'rệp son (côn trùng cho màu đỏ)', treatment: 'sự đối xử', roll: 'trải ra (lăn ra)', rolled: 'đã trải ra', darker: 'sẫm hơn', aeschylus: 'Aeschylus (nhà soạn kịch Hy Lạp)' },
-  grammar: [['present-perfect', 'the Academy has presented them every year since then'], ['present-perfect', 'its color has been a darker red'], ['past-simple', 'The writer Aeschylus wrote the play'], ['relative-clauses', 'One of the first stars who walked on it'], ['relative-clauses', 'The first red carpet that we know about'], ['passive', 'small insects called cochineal'], ['linking', 'because red was a color for the gods only'], ['comparatives', 'a darker red']],
-  practiceNote: 'Bài văn hóa có nhiều mốc thời gian (458 TCN, 1821, 1902, 1922, 1929, 1961, 1994), nên phần hiểu bài có một câu ghép năm với sự kiện, và các câu hỏi vì sao (vì sao màu đỏ, vì sao Agamemnon không muốn bước lên). Từ vựng: carpet, advertise/advertising (phân biệt động từ và danh từ không đếm được), fashion, present (động từ, nhấn âm 2 — dùng trong công việc: present the results). Ngữ pháp: hiện tại hoàn thành has presented … since then, mệnh đề quan hệ who/that, so sánh darker.',
+  gloss: { 'cigarettes': 'thuốc lá', 'cigarette': 'thuốc lá', 'silk': 'lụa', 'cloth': 'vải', 'dessert': 'món tráng miệng', 'gloves': 'găng tay', 'guests': 'khách mời', 'ball': 'dạ hội', 'trick': 'mánh khóe', 'painters': 'họa sĩ', 'smoking': 'hút thuốc', 'designed': 'thiết kế', 'minds': 'suy nghĩ', 'serious': 'nghiêm túc', 'expert': 'chuyên gia', 'future': 'tương lai' },
+  grammar: [['relative-clauses', 'the people who wrote about fashion'], ['relative-clauses', 'a man who wants to sell them something'], ['modals-obligation', 'every woman had to wear a green dress'], ['past-perfect', 'The company had advertised that green box for years'], ['will-vs-going-to', 'Green is going to be the color of the year'], ['past-continuous', 'Nobody asked who was paying for all this'], ['comparatives', 'the richest women in the city'], ['purpose-and-patterns', 'they started to make green silk']],
+  practiceNote: 'Chuyện thật về chiến dịch “màu xanh” năm 1934 của Edward Bernays. Bài nói rõ mặt trái: đây là quảng cáo thuốc lá. Ngữ pháp chính: mệnh đề quan hệ với who.',
   practice: [
-    { t: 'mc', k: 'c:main', q: 'What is the story mainly about?', o: [['The history of the red carpet, from a Greek play to the Oscars', 'Đúng: “From a Greek play to the Oscars, a red carpet has always said the same thing”.'], ['How to make a carpet at home', 'Sai: bài không hướng dẫn làm thảm.'], ['The life of the actor Douglas Fairbanks and his first big film in Hollywood', 'Sai: ông chỉ là một trong những ngôi sao đầu tiên đi trên thảm đỏ ở Hollywood.']], a: 0, why: 'Bài kể lịch sử thảm đỏ qua nhiều thời kỳ.', ref: 'From a Greek play to the Oscars' },
-    { t: 'mc', k: 'c:agamemnon', q: 'Why does Agamemnon not want to walk on the red path at first?', o: [['Red was a color for the gods only.', 'Đúng: “because red was a color for the gods only.”'], ['The path was too long for a tired man.', 'Sai: bài không nói gì về độ dài.'], ['He did not like his home.', 'Sai: ông vừa về nhà sau chiến tranh; lý do là màu đỏ.']], a: 0, why: 'Màu đỏ là màu chỉ dành cho các vị thần.', ref: 'because red was a color for the gods only' },
-    { t: 'mc', k: 'c:red', q: 'Why was red a color for kings and rich people?', o: [['Red material was very expensive.', 'Đúng: màu đỏ đậm lấy từ côn trùng cochineal “and it cost a lot of money”.'], ['Red was easy to make.', 'Sai: ngược lại — làm màu đỏ đậm rất tốn kém.'], ['Kings did not like other colors.', 'Sai: bài không nói vậy; lý do là giá.']], a: 0, why: 'Vải đỏ rất đắt: màu đỏ đậm lấy từ côn trùng cochineal, rất tốn tiền.', ref: 'red material for clothes was very expensive' },
-    { t: 'match', k: 'c:years', q: 'Match each year with what happened.', pairs: [['458 BC', 'a red path in a Greek play'], ['1902', 'a red carpet for a fast train'], ['1922', 'the first red carpet in Hollywood'], ['1961', 'the first red carpet at the Oscars']], why: 'Đoạn 2, 4 và 5.' },
-    { t: 'mc', k: 'c:train', q: 'What did the railway company do with the red carpet?', o: [['It used it in its advertising for a fast train.', 'Đúng: hãng quảng cáo tàu nhanh cho người giàu, và khách đi trên thảm đỏ ra tàu.'], ['It sold tickets only to film stars.', 'Sai: tàu được quảng cáo cho “rich people”; ngôi sao và thảm đỏ là chuyện các lễ trao giải về sau.'], ['It put a carpet on every seat.', 'Sai: thảm trải ở nhà ga, dẫn khách ra tàu.']], a: 0, why: 'Công ty quảng cáo tàu nhanh cho người giàu, và hành khách đi trên thảm đỏ ra tàu.', ref: 'This advertising made the words “red-carpet treatment” popular' },
-    { t: 'mc', k: 'c:rivers', q: 'Why did Joan Rivers ask, “Who are you wearing?”', o: [['She wanted to know the name of the designer of their clothes.', 'Đúng: “Who are you wearing?” hỏi tên nhà thiết kế, không hỏi tên ngôi sao.'], ['She did not know the names of the stars.', 'Sai: “who” ở đây chỉ nhà thiết kế bộ đồ, không phải người mặc.'], ['She wanted to start a fashion show of her own on television.', 'Sai: sau câu hỏi đó thảm đỏ “became almost like a fashion show”, nhưng đó là kết quả, không phải mục đích; bà chỉ muốn biết tên nhà thiết kế.']], a: 0, why: 'Bà muốn biết tên nhà thiết kế.', ref: 'She wanted to know the name of the designer of their clothes.' },
-    { t: 'mc', k: 'c:tf', q: 'True or false? “The Oscars used a red carpet from the first year, 1929.”', o: [['True', 'Sai: Oscar bắt đầu năm 1929 nhưng “only started to use a red carpet in 1961.”'], ['False', 'Đúng: hơn 30 năm sau mới có thảm đỏ ở lễ trao giải.']], a: 1, why: 'Oscar bắt đầu năm 1929, nhưng đến năm 1961 mới dùng thảm đỏ.', ref: 'the Oscars only started to use a red carpet in 1961' },
-    { t: 'mc', k: 'c:infer', q: 'Your boss says: “Let’s roll out the red carpet for the customer.” What does he want?', o: [['To welcome the customer in a very special way', 'Đúng: roll out the red carpet = đón tiếp rất đặc biệt.'], ['To buy a new carpet for the office', 'Sai: hiểu từng chữ; đây là một thành ngữ.'], ['To clean the floor', 'Sai: thành ngữ này không liên quan đến dọn dẹp.']], a: 0, why: 'roll out the red carpet = đón tiếp rất đặc biệt.', ref: 'to welcome somebody in a very special way' },
-    { t: 'mc', k: 'c:price', q: 'What happened to the price of red material?', o: [['It went down: by the middle of the 1800s, it was much cheaper.', 'Đúng: Tây Ban Nha bán nhiều cochineal từ châu Mỹ, giá giảm; giữa thế kỷ 19 vải đỏ rẻ hơn nhiều.'], ['It went up every year, so today only very rich people can buy it.', 'Sai: ngược lại — giá giảm.'], ['It did not change for 2,500 years.', 'Sai: bài kể rõ giá đã giảm từ thế kỷ 16.']], a: 0, why: 'Tây Ban Nha bán nhiều cochineal từ thế kỷ 16; giữa thế kỷ 19 vải đỏ rẻ hơn nhiều.', ref: 'red material was much cheaper' },
-    { t: 'dict', k: 'c:listen', a: 'The train ran until 1967.', why: 'ran /ræn/; 1967 đọc là nineteen sixty-seven.' },
-    { t: 'mc', k: 'w:carpet', q: 'The floor of the meeting room is soft because there is a ______ on it.', o: [['carpet', 'Đúng: carpet = thảm trải sàn — làm sàn êm.'], ['carpenter', 'Sai: carpenter = thợ mộc; viết gần giống carpet.'], ['path', 'Sai: path = lối đi; thứ phủ trên sàn là thảm.']], a: 0, why: 'carpet = thảm trải sàn.', ref: 'walk on a long red carpet' },
-    { t: 'mc', k: 'w:advertise', q: 'Our company wants a new QC engineer, so we will ______ the job online.', o: [['advertise', 'Đúng: sau will cần V nguyên mẫu — advertise a job = đăng tin tuyển dụng.'], ['advertising', 'Sai: sau will không dùng V-ing.'], ['present', 'Sai nghĩa: present = trình bày, trao (giải); đăng tin tuyển người là advertise.']], a: 0, why: 'Sau will cần động từ: advertise (đăng tin tuyển dụng).', ref: 'The company advertised it as a fast train for rich people.' },
-    { t: 'mc', k: 'w:advertising', q: 'The company spends a lot of money on TV ______.', o: [['advertising', 'Đúng: sau on cần danh từ — advertising = việc quảng cáo (không đếm được).'], ['advertise', 'Sai từ loại: advertise là động từ.'], ['advertiser', 'Sai: advertiser = người, công ty làm quảng cáo.']], a: 0, why: 'Sau on cần danh từ: advertising (không đếm được).', ref: 'it is also a kind of advertising' },
-    { t: 'mc', k: 'w:fashion', q: 'Clothes that are popular now are “in ______.”', o: [['fashion', 'Đúng: in fashion = đang thịnh hành.'], ['fashionable', 'Sai từ loại: fashionable là tính từ; sau in cần danh từ.'], ['fashions', 'Sai: cụm cố định là in fashion, không có -s.']], a: 0, why: 'in fashion = đang thịnh hành.', ref: 'their own fashion style' },
-    { t: 'mc', k: 'w:present', q: 'Tomorrow I will ______ the FAI results to the customer.', o: [['present', 'Đúng: present the results = trình bày kết quả (động từ nhấn âm sau: preSENT).'], ['presentation', 'Sai từ loại: presentation là danh từ; sau will cần động từ.'], ['advertise', 'Sai nghĩa: advertise = quảng cáo; kết quả FAI thì trình bày.']], a: 0, why: 'present the results = trình bày kết quả (nhấn âm 2: preSENT).', ref: 'famous actors usually present the prizes to the winners' },
-    { t: 'mc', k: 'g:present-perfect', q: 'The Academy ______ the Oscars every year since 1929.', o: [['has presented', 'Đúng: từ 1929 đến nay vẫn tiếp tục → has + V3 + since.'], ['presented', 'Sai: có since then và việc vẫn còn tiếp diễn, nên không dùng quá khứ đơn.'], ['is presenting', 'Sai: hiện tại tiếp diễn không đi với since để nói việc lặp lại từ một mốc.']], a: 0, why: 'has + V3 + since.', ref: 'the Academy has presented them every year since then' },
-    { t: 'mc', k: 'g:relative-clauses', q: 'One of the first stars ______ walked on it was Douglas Fairbanks.', o: [['who', 'Đúng: who thay cho stars và làm chủ ngữ của walked.'], ['which', 'Sai: which dùng cho vật.'], ['where', 'Sai: where dùng cho nơi chốn.']], a: 0, why: 'stars WHO …', ref: 'One of the first stars who walked on it' },
-    { t: 'mc', k: 'g:linking', q: 'He does not want to walk on it, ______ red was a color for the gods only.', o: [['because', 'Đúng: because + lý do (đỏ là màu của thần).'], ['so', 'Sai: so đứng trước kết quả; vế sau là lý do.'], ['but', 'Sai: hai vế không trái nhau.']], a: 0, why: 'because = vì.', ref: 'because red was a color for the gods only' },
-    { t: 'mc', k: 'g:comparatives', q: 'Since the early 2000s, the Oscars carpet has been a ______ red.', o: [['darker', 'Đúng: dark một âm tiết → darker (đậm hơn màu đỏ trước đây).'], ['more dark', 'Sai: dark một âm tiết nên dùng -er.'], ['darkest', 'Sai: so sánh nhất cần the; câu chỉ so với màu cũ.']], a: 0, why: 'dark → darker.', ref: 'its color has been a darker red' }
+    { t: 'mc', k: 'c:main', q: 'What did Edward Bernays do?', o: [['He made a color popular to sell a product.', 'Đúng: xanh lá thành mốt nên cái hộp hợp với váy.'], ['He made a new box for a kind of tea.', 'Sai: hộp thuốc lá không hề đổi.'], ['He opened a shop for green dresses.', 'Sai: bài không nói vậy.']], a: 0, why: 'Ý chính.', ref: 'change the color of fashion' },
+    { t: 'mc', k: 'c:detail', q: 'What was the only rule for the Green Ball?', o: [['Women had to wear green.', 'Đúng: phụ nữ nào cũng mặc váy xanh.'], ['Women had to buy cigarettes.', 'Sai: không ai nói tới thuốc lá.'], ['Women had to dance alone.', 'Sai: bài không nói vậy.']], a: 0, why: 'Đoạn 3.', ref: 'had to wear a green dress' },
+    { t: 'mc', k: 'c:why', q: 'Why did the company not change the box?', o: [['It had spent a lot of money on the green one.', 'Đúng: hàng triệu đô la quảng cáo.'], ['The women liked the green one very much.', 'Sai: họ không thích.'], ['Green paint was cheaper than red paint.', 'Sai: bài không nói vậy.']], a: 0, why: 'Đoạn 2.', ref: 'it had cost millions of dollars' },
+    { t: 'mc', k: 'c:infer', q: 'What does the last question mean?', o: [['Find out who wants you to buy the thing.', 'Đúng: có người trả tiền để bạn thích nó.'], ['Always pay for your own food at parties.', 'Sai: đây là cách nói bóng.'], ['Never go to a party without a present.', 'Sai: bài không nói vậy.']], a: 0, why: 'Đoạn cuối.', ref: 'you will think that it was your own idea' },
+    { t: 'mc', k: 'c:tf1', q: 'True or false? “The guests at the ball knew who was paying for everything.”', o: [['True', 'Sai: họ không biết tên người đó.'], ['False', 'Đúng: chỉ biết có một người bạn giàu có.']], a: 1, why: 'Đoạn 5.' },
+    { t: 'mc', k: 'c:tf2', q: 'True or false? “A famous magazine showed a woman in green that year.”', o: [['True', 'Đúng: trên bìa Vogue.'], ['False', 'Sai: xem lại đoạn 5.']], a: 0, why: 'Đoạn 5.' },
+    { t: 'mc', k: 'c:tf3', q: 'True or false? “Later in life, Bernays worked against smoking.”', o: [['True', 'Đúng: đoạn 7.'], ['False', 'Sai: xem lại đoạn 7.']], a: 0, why: 'Đoạn 7.' },
+    { t: 'dict', k: 'c:listen', a: 'Green was the color of 1934.', why: '1934: nineteen thirty-four.' },
+    { t: 'mc', k: 'w:carpet', q: 'We have a new ______ on the floor of the meeting room. (= tấm thảm)', o: [['carpet', 'Đúng: carpet trải trên sàn.'], ['curtain', 'Sai nghĩa: curtain = rèm cửa.'], ['cloth', 'Sai nghĩa: cloth = vải.']], a: 0, why: 'carpet = thảm trải sàn.', ref: 'rooms with a green carpet' },
+    { t: 'gap', k: 'w:advertise', q: 'They will ______ the new job on the website. (= đăng quảng cáo)', a: 'advertise', why: 'advertise (động từ) – advertising (danh từ).', ref: 'Bernays did not advertise anything' },
+    { t: 'gap', k: 'w:fashion', q: 'She works in ______, and her clothes are always beautiful. (= thời trang)', a: 'fashion', why: 'in fashion = đang là mốt.', ref: 'who wrote about fashion' },
+    { t: 'match', k: 'w:set', q: 'Match the words with their meanings.', pairs: [['advertising', 'the work of telling people about things to buy'], ['present', 'to show something to a group of people'], ['carpet', 'a thick cover for the floor'], ['fashion', 'the kind of clothes that is popular now']], why: 'advertising = việc quảng cáo; present = trình bày; carpet = thảm; fashion = thời trang.' }
   ],
-  extra: [],
-  write: { vi: 'Công ty bạn đón khách hàng đến audit hoặc duyệt mẫu như thế nào? Viết 2–4 câu tiếng Anh, cố dùng các từ dưới đây.', use: ['present', 'carpet', 'advertise', 'fashion'], model: 'When a customer visits our factory, we present the FAI report in the meeting room. There is no red carpet, but we clean everything. Our company does not advertise on TV.' },
-  fact: { card: 'Tấm thảm đỏ cổ nhất được biết đến nằm trong vở kịch “Agamemnon” của Aeschylus (458 TCN). Năm 1902, tàu 20th Century Limited (New York – Chicago) dùng thảm đỏ trong quảng cáo, làm phổ biến cụm “red-carpet treatment”. Hollywood có thảm đỏ đầu tiên năm 1922 (phim “Robin Hood”); giải Oscar dùng thảm đỏ từ năm 1961.',
-    bonus: 'In 1994, at the Golden Globes, Joan Rivers asked the stars, “Who are you wearing?” After that, the red carpet became almost like a fashion show.', bonusSrc: 'HISTORY — The Red Carpet’s Origins' },
+  extra: [
+    { t: 'mc', k: 'g:relative-clauses', q: 'People do not listen to a man ______ wants to sell them something.', o: [['who', 'Đúng: who dùng cho người.'], ['which', 'Sai: which dùng cho vật.'], ['he', 'Sai: không nối được hai vế.']], a: 0, why: 'người + who + động từ.', ref: 'a man who wants to sell them something' },
+    { t: 'order', k: 'g:relative-clauses', a: 'He invited the people who wrote about fashion.', why: 'người + who + động từ.', ref: 'He invited the people who wrote about fashion' },
+    { t: 'error', k: 'g:relative-clauses', q: 'He met a man which was famous in New York.', wrong: 'which', fix: 'who', why: 'Người dùng who, không dùng which.' }
+  ],
+  write: { vi: 'Bạn đã từng mua một thứ chỉ vì ai cũng mua (quần áo, đồ uống, điện thoại…) chưa? Viết 3–4 câu tiếng Anh. Cố dùng các từ dưới đây.', use: ['fashion', 'advertising', 'who', 'present'], model: 'Two years ago, everybody in my office had the same big water bottle. I bought one too, because it was in fashion. Later I read that the company had presented free bottles to famous people. It was very good advertising. Now the bottle is in my kitchen, and nobody uses it.' },
+  fact: { card: 'Năm 1934, để bán thuốc lá trong hộp xanh lá, Edward Bernays làm cho màu xanh lá thành mốt: dạ hội, bữa trưa toàn món xanh, bài giảng hội họa. Khách dự không biết ai trả tiền.',
+    bonus: 'At the green lunch, there were green beans with the meat and a green dessert of pistachio nuts.', bonusSrc: 'Cultural Currents Institute' },
   sources: [
-    { t: 'TIME — The Surprisingly Long History of the Red Carpet', u: 'https://time.com/5533549/history-red-carpet-hollywood' },
-    { t: 'HISTORY — Where Did the Red Carpet Come From?', u: 'https://www.history.com/articles/red-carpet-origins-royalty-meaning' }
+    { t: 'Cultural Currents Institute — How Lucky Strike Became an Icon', u: 'https://www.culturalcurrents.institute/post/edward-bernays' },
+    { t: 'SAGE Encyclopedia of Public Relations — Lucky Strike Green Campaign', u: 'https://sk.sagepub.com/ency/edvol/embed/publicrelations/chpt/lucky-strike-green-campaign' },
+    { t: 'Stanford — Research into the Impact of Tobacco Advertising', u: 'https://tobacco.stanford.edu/ad_tags/rich/' }
   ],
-  note: 'Cả TIME và HISTORY: Agamemnon của Aeschylus (458 TCN) là ghi chép sớm nhất; Agamemnon do dự vì màu đỏ chỉ dành cho thần; có lẽ người Hy Lạp không có tục này ngoài đời (TIME: ý tưởng có thể đến từ Cận Đông); màu đỏ đắt (HISTORY: thuốc nhuộm từ côn trùng cochineal; TIME: màu của vua chúa ở châu Âu, Aztec, Inca; cuối thế kỷ 13 Giáo hoàng dành màu đỏ cho các hồng y; thế kỷ 16 việc Tây Ban Nha buôn thuốc nhuộm cochineal làm giá giảm; giữa thế kỷ 19 vải đỏ đã rẻ với nhiều người); năm 1821 đón Tổng thống James Monroe ở Georgetown, Nam Carolina (TIME ghi “allegedly”, nên bài viết “people say”); năm 1902 tàu 20th Century Limited của New York Central (TIME: chạy New York – Chicago 1902–1967; quảng cáo gắn tốc độ với đẳng cấp; thảm đỏ ở Grand Central; quảng cáo này làm phổ biến cụm “red-carpet treatment”); năm 1922 Sid Grauman, Egyptian Theatre, phim Robin Hood (TIME: Douglas Fairbanks là một trong những ngôi sao đầu tiên bước lên); Oscar có thảm đỏ từ 1961. Chỉ HISTORY: có người cho rằng thảm trong vở kịch màu tím; Oscar bắt đầu năm 1929; từ đầu những năm 2000 dùng màu “Academy Red”; thập niên 1970 các ngôi sao thể hiện phong cách riêng; năm 1994 Joan Rivers hỏi “Who are you wearing?” ở Golden Globes, biến thảm đỏ thành sàn diễn. Hai nguồn khác nhau về năm truyền hình màu, nên bài không nhắc. Kiến thức phổ thông: diễn viên nổi tiếng thường trao giải; ảnh ngôi sao trên thảm đỏ là quảng cáo cho nhà thiết kế; thảm đỏ đón tổng thống ở sân bay; nghĩa của “roll out the red carpet”. Trong vở kịch, người trải con đường đỏ là vợ vua (Clytemnestra) — bài không nêu để khỏi thêm chi tiết.',
-  verified: '2026-11-13'
+  note: 'Cultural Currents (đọc): 25.000 đô la, Green Ball ngày 25/10/1934 hơn 1.000 người, tiền giúp một bệnh viện, bữa trưa toàn món xanh, bài nói về hội họa, bìa Vogue 15/9/1934. SAGE (đọc phần mở đầu và trích đoạn): khảo sát phụ nữ, Hill không chịu đổi hộp, “change the color of fashion”, sáu tháng. Cultural Currents (trích đoạn): các nhà sản xuất vải, bữa trưa toàn món xanh của Onondaga Silk, bài nói của trưởng khoa hội họa Hunter College. Stanford (trích đoạn): Green Ball ở Waldorf-Astoria, khách tưởng có một nhà hảo tâm bí ẩn. Wikipedia (trích đoạn): thư gửi nhà thiết kế nội thất, xanh lá thành màu của năm 1934. Wikipedia (trích đoạn): về sau Bernays ủng hộ nhóm chống thuốc lá ASH.',
+  verified: '2026-12-26'
 });

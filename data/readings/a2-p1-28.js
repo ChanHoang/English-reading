@@ -1,5 +1,5 @@
 EI.words('A2', `
-# ---- a2-p1-28 Four Days of Work, Five Days of Pay
+# ---- a2-p1-28 The Funeral of the Six-Hour Day
 employee|n|/ɪmˈplɔɪiː/|a person who works for a company or for another person and gets money for it|Our company has 300 {employees}.|a new employee; full-time employees|nhân viên, người lao động|1|employ (thuê) → employer (bên thuê) → employee (người được thuê). Nhấn âm cuối: em-ploy-EE.|employ (v), employer (n)
 employer|n|/ɪmˈplɔɪər/|a person or a company that pays people to work for them|My {employer} pays for my English classes.|a good employer; a large employer|người sử dụng lao động, chủ (công ty)|2|-er = bên thuê; -ee = bên được thuê.|employ (v), employee (n)
 employ|v|/ɪmˈplɔɪ/|to pay somebody to work for you|The factory {employs} about 800 people.|employ more people; be employed by|thuê, tuyển dụng (lao động)|2|be employed by a company = làm việc cho một công ty. Danh từ: employment.|employee, employer (n)
@@ -31,110 +31,118 @@ organize|v|/ˈɔːrɡənaɪz/|to plan something and get it ready|Who will {organ
 `);
 
 EI.reading({
-  id: 'a2-p1-28', level: 'A2', pass: 1, n: 28,
-  title: 'Four Days of Work, Five Days of Pay',
-  image: { q: 'empty office desks | empty office', auto: true },
-  topic: 'work', era: '2022–2024', year: 2022, region: 'Britain',
-  predict: { q: 'Năm 2022, 61 công ty ở Anh cho nhân viên làm 4 ngày một tuần mà vẫn giữ nguyên lương. Sau 6 tháng, bao nhiêu công ty muốn làm tiếp?', o: ['56 trên 61', 'Khoảng một nửa', 'Không công ty nào'] },
+  id: 'a2-p1-28', level: 'A2', pass: 1, n: 28, rev: 2,
+  title: 'The Funeral of the Six-Hour Day',
+  image: { q: 'Kellogg factory Battle Creek | Kellogg company Battle Creek Michigan | corn flakes factory 1930s', auto: true },
+  topic: 'work', era: '1930–1985', year: 1930, region: 'Battle Creek, Michigan',
+  predict: { q: 'Giữa những năm 1980, một nhóm công nhân làm đám tang trong quán rượu. Trong chiếc quan tài có gì?', o: ['Ngày làm việc sáu tiếng của họ', 'Ông chủ cũ', 'Chiếc máy đầu tiên của nhà máy'] },
   targets: ['employee', 'employer', 'employ', 'salary', 'pay', 'boss', 'schedule', 'task', 'organization', 'survey', 'per cent', 'benefit', 'advantage', 'working', 'lifestyle', 'option', 'choice', 'depend', 'affect', 'factor', 'achieve', 'involve', 'less', 'care', 'service', 'suggestion', 'experience', 'organize'],
   text: [
     [
-      ["What would you do with one more free day every week?", "Bạn sẽ làm gì với thêm một ngày rảnh mỗi tuần?"],
-      ["In 2022, about 2,900 workers in Britain found out.", "Năm 2022, khoảng 2.900 người lao động ở Anh đã được biết câu trả lời."],
-      ["For six months, their companies gave them a four-day {working} week, with no cut in {pay}.", "Trong sáu tháng, công ty của họ cho họ một tuần làm việc bốn ngày, không cắt lương."],
-      ["They still got their full {salary}, but they worked about 80 {percent=per cent} of their usual {working} hours.", "Họ vẫn nhận đủ lương, nhưng chỉ làm khoảng 80 phần trăm số giờ làm việc thường ngày."],
-      ["It was the biggest test of its kind in the world at that time.", "Đó là cuộc thử nghiệm lớn nhất thuộc loại này trên thế giới vào lúc ấy."]
+      ["In 1930, millions of Americans lost their jobs.", "Năm 1930, hàng triệu người Mỹ mất việc."],
+      ["In Battle Creek, a small city in Michigan, the biggest {employer} was a factory that made breakfast cereal.", "Ở Battle Creek, một thành phố nhỏ bang Michigan, chủ lao động lớn nhất là một nhà máy làm ngũ cốc ăn sáng."],
+      ["Its owner, W. K. Kellogg, had once worked for his own brother, and that brother was a very hard {boss}.", "Chủ nhà máy, W. K. Kellogg, từng làm cho chính anh trai mình, và người anh là một ông sếp rất khắc nghiệt."],
+      ["Now he was the {boss}, and he wanted to help.", "Giờ ông là sếp, và ông muốn giúp."],
+      ["He could not {employ} more people, because there was not enough work.", "Ông không thể thuê thêm người, vì không đủ việc."],
+      ["Or could he?", "Hay là có thể?"]
     ],
     [
-      ["The test ran from June to December 2022.", "Cuộc thử nghiệm diễn ra từ tháng 6 đến tháng 12 năm 2022."],
-      ["It {involved=involve} 61 {organizations=organization}, from companies in financial {services=service} and online shopping to a small fish-and-{chip} shop.", "Nó có sự tham gia của 61 tổ chức, từ các công ty dịch vụ tài chính và bán hàng trực tuyến đến một tiệm cá và khoai tây chiên nhỏ."],
-      ["An {organization} called 4 Day Week Global {organized=organize} it, and researchers from the University of Cambridge and Boston College studied the results.", "Một tổ chức tên là 4 Day Week Global tổ chức cuộc thử nghiệm, và các nhà nghiên cứu của Đại học Cambridge và Boston College nghiên cứu kết quả."],
-      ["The idea was simple: 100 {percent=per cent} of the {pay} for 80 {percent=per cent} of the time, and 100 {percent=per cent} of the work.", "Ý tưởng rất đơn giản: 100 phần trăm tiền lương cho 80 phần trăm thời gian, và vẫn 100 phần trăm khối lượng công việc."],
-      ["Each {employer} made its own {choice} about how to do it.", "Mỗi bên sử dụng lao động tự chọn cách làm của mình."]
+      ["The factory never slept.", "Nhà máy không bao giờ ngủ."],
+      ["Three groups of {employees=employee} worked eight hours each.", "Ba nhóm nhân viên, mỗi nhóm làm tám tiếng."],
+      ["Then somebody made a {suggestion}: change the {schedule}.", "Rồi có người đề xuất: đổi lịch làm việc."],
+      ["Four groups could work six hours each.", "Bốn nhóm có thể làm mỗi nhóm sáu tiếng."],
+      ["The new {schedule} started on December 1, 1930, and the factory could {employ} about three hundred more people.", "Lịch mới bắt đầu ngày 1 tháng 12 năm 1930, và nhà máy thuê được thêm khoảng ba trăm người."],
+      ["At first, the {pay} for a day was a little smaller.", "Lúc đầu, tiền công một ngày ít hơn một chút."],
+      ["But a person who is {less} tired works better, and every worker {achieved=achieve} more in an hour.", "Nhưng người ít mệt hơn thì làm tốt hơn, và mỗi công nhân làm được nhiều hơn trong một giờ."],
+      ["Two years later, they got the same {pay} for six hours as they had once got for eight.", "Hai năm sau, họ nhận cho sáu tiếng số tiền trước kia nhận cho tám tiếng."],
+      ["There was one more {advantage}: in five years, the number of accidents fell by 41 {per cent}.", "Còn một lợi thế nữa: trong năm năm, số tai nạn giảm 41 phần trăm."]
     ],
     [
-      ["So how can you do the same work in {less} time?", "Vậy làm sao để làm cùng một lượng việc trong ít thời gian hơn?"],
-      ["Waterwise, a small {organization} in London that {employs=employ} 10 people, gave everybody Fridays off.", "Waterwise, một tổ chức nhỏ ở London có 10 nhân viên, cho mọi người nghỉ thứ Sáu."],
-      ["Its {boss}, Nicci Russell, said that this “absolutely doesn’t happen by magic.”", "Sếp của họ, bà Nicci Russell, nói rằng điều này “hoàn toàn không tự nhiên mà có”."],
-      ["In her {experience}, the first weeks were not easy, but then the team found better ways to work.", "Theo trải nghiệm của bà, những tuần đầu không dễ dàng, nhưng sau đó cả nhóm tìm ra cách làm việc tốt hơn."],
-      ["Meetings there last 30 minutes or {less}, and they start on time.", "Các cuộc họp ở đó kéo dài 30 phút hoặc ít hơn, và bắt đầu đúng giờ."],
-      ["Email is checked only at set times of the day.", "Email chỉ được kiểm tra vào những giờ cố định trong ngày."],
-      ["Merthyr Valleys Homes in Wales is bigger: it {employs=employ} 240 people, and its work {involves} repairs to people’s homes.", "Merthyr Valleys Homes ở xứ Wales lớn hơn: công ty có 240 người, và công việc của họ bao gồm sửa chữa nhà cho người dân."],
-      ["There, Fridays off were not an {option}, because people need a repair {service} every day.", "Ở đó, nghỉ thứ Sáu không phải là một lựa chọn, vì người dân cần dịch vụ sửa chữa mỗi ngày."],
-      ["So the {employees=employee} have different {schedules=schedule}.", "Vì vậy nhân viên có những lịch làm việc khác nhau."],
-      ["There are several {options=option}: some have a {schedule} with the same day off every week, and some work two half days.", "Có vài phương án: một số người có lịch nghỉ cùng một ngày mỗi tuần, và một số làm hai buổi nửa ngày."],
-      ["Others work five shorter days so they can pick up their children from school.", "Những người khác làm năm ngày ngắn hơn để có thể đón con ở trường."],
-      ["Repair workers planned their {tasks=task} better, so they made fewer trips to buy building materials.", "Thợ sửa chữa lên kế hoạch cho công việc tốt hơn, nên họ ít phải đi mua vật liệu xây dựng hơn."],
-      ["Other teams did small {tasks=task} by phone and did not visit.", "Các nhóm khác làm những việc nhỏ qua điện thoại và không phải đến tận nơi."],
-      ["The best plan {depends} on the kind of work.", "Kế hoạch tốt nhất phụ thuộc vào loại công việc."]
+      ["But the best {benefit} was outside the factory.", "Nhưng lợi ích lớn nhất nằm ngoài nhà máy."],
+      ["The {working} day was over, and there were still hours of sun.", "Ngày làm việc đã xong mà trời vẫn còn nắng hàng giờ."],
+      ["People repaired their houses, grew vegetables and helped in the town.", "Người ta sửa nhà, trồng rau và giúp việc trong thị trấn."],
+      ["Parents had more time to take {care} of their children.", "Cha mẹ có thêm thời gian chăm con."],
+      ["It was a new {lifestyle}, and they loved it.", "Đó là một lối sống mới, và họ rất thích."],
+      ["In 1937, the workers had a {choice} between six hours and eight.", "Năm 1937, công nhân được chọn giữa sáu tiếng và tám tiếng."],
+      ["75 {per cent} of the men chose six.", "75 phần trăm đàn ông chọn sáu."]
     ],
     [
-      ["In {surveys=survey} at the end, the workers reported many {benefits=benefit}.", "Trong các cuộc khảo sát lúc kết thúc, người lao động cho biết nhiều lợi ích."],
-      ["Seventy-one {percent=per cent} said they felt {less} burned out, and 39 {percent=per cent} said they felt {less} stressed.", "71 phần trăm nói họ bớt kiệt sức hơn, và 39 phần trăm nói họ bớt căng thẳng hơn."],
-      ["There were {advantages=advantage} for the companies too.", "Các công ty cũng có những lợi thế."],
-      ["Sick days fell by 65 {percent=per cent}, and the number of people who left their jobs fell by 57 {percent=per cent}.", "Số ngày nghỉ ốm giảm 65 phần trăm, và số người nghỉ việc giảm 57 phần trăm."],
-      ["For {employers=employer}, this was a big {advantage}, because finding and training new people costs time and money.", "Với bên sử dụng lao động, đây là một lợi thế lớn, vì tìm và đào tạo người mới tốn thời gian và tiền bạc."],
-      ["The extra day also changed people’s {lifestyle}, and for many of them, this was the biggest {benefit}.", "Ngày nghỉ thêm cũng thay đổi lối sống của mọi người, và với nhiều người, đây là lợi ích lớn nhất."],
-      ["Sixty percent said it was easier to {care} for children or older family members.", "60 phần trăm nói việc chăm sóc con cái hay người thân lớn tuổi dễ hơn."],
-      ["And 62 percent said it was easier to fit work into their social life.", "Và 62 phần trăm nói việc sắp xếp công việc với đời sống xã hội dễ hơn."],
-      ["Many workers {care} for somebody at home, and a free day helps them a lot.", "Nhiều người lao động phải chăm sóc ai đó ở nhà, và một ngày rảnh giúp họ rất nhiều."],
-      ["In the {survey}, 15 {percent=per cent} of the {employees=employee} said that no rise in their {salary} could make them go back to five days.", "Trong cuộc khảo sát, 15 phần trăm nhân viên nói rằng không mức tăng lương nào có thể khiến họ quay lại làm năm ngày."]
+      ["Then the war came, and the country needed every hour of work.", "Rồi chiến tranh tới, và đất nước cần từng giờ lao động."],
+      ["In 1943, the factory went back to eight hours.", "Năm 1943, nhà máy trở lại tám tiếng."],
+      ["After the war, the workers could choose again, but many {factors=factor} had changed.", "Sau chiến tranh, công nhân lại được chọn, nhưng nhiều yếu tố đã thay đổi."],
+      ["There were new cars and new televisions to buy, and a bigger {salary} was nice.", "Có xe mới và ti vi mới để mua, và lương cao hơn thì thích thật."],
+      ["Many men said that they had no {option}, because a family {depended=depend} on them.", "Nhiều người đàn ông nói họ không còn lựa chọn nào, vì cả gia đình phụ thuộc vào họ."],
+      ["They laughed at the men who still worked six hours.", "Họ cười những người đàn ông vẫn làm sáu tiếng."],
+      ["Money was a {factor} for the company, too.", "Tiền cũng là một yếu tố với công ty."],
+      ["A short day {involves=involve} more people, and every person costs something: a place, lessons, and a doctor’s {services=service}.", "Ngày làm ngắn thì cần nhiều người hơn, và mỗi người đều tốn kém: chỗ làm, đào tạo, và dịch vụ bác sĩ."],
+      ["So the {employer} now liked the long day better.", "Vì vậy giờ đây chủ lao động thích ngày dài hơn."]
     ],
     [
-      ["But did the shorter week {affect} the business?", "Nhưng tuần làm việc ngắn hơn có ảnh hưởng đến việc kinh doanh không?"],
-      ["In the 23 companies that gave numbers, the money that came in rose by 1.4 percent on average.", "Ở 23 công ty cung cấp số liệu, tiền thu vào tăng trung bình 1,4 phần trăm."],
-      ["So the change did not {affect} them badly.", "Vậy sự thay đổi không ảnh hưởng xấu đến họ."],
-      ["The {bosses=boss} gave the {experience} 8.5 out of 10.", "Các vị sếp chấm trải nghiệm này 8,5 trên 10 điểm."],
-      ["But there may be another {factor} in the good business numbers.", "Nhưng có thể còn một yếu tố khác trong những con số kinh doanh tốt."],
-      ["At that time, the COVID rules in Britain ended, said Juliet Schor, one of the researchers.", "Juliet Schor, một trong các nhà nghiên cứu, nói rằng lúc đó nước Anh dỡ bỏ các quy định thời COVID."],
-      ["There were problems as well.", "Cũng có những vấn đề."],
-      ["At one small company, the workers were happier, but it was hard to give customers what they wanted.", "Ở một công ty nhỏ, nhân viên vui hơn, nhưng khó đáp ứng những gì khách hàng muốn."],
-      ["The researchers said that one {factor} was poor communication with customers, and their {suggestion} was to talk to customers more.", "Các nhà nghiên cứu nói rằng một yếu tố là giao tiếp kém với khách hàng, và gợi ý của họ là nói chuyện với khách hàng nhiều hơn."],
-      ["Schor also had a {suggestion} for busy places like hospitals: {employ} one more person to work on the fifth day.", "Bà Schor cũng có một gợi ý cho những nơi bận rộn như bệnh viện: thuê thêm một người làm vào ngày thứ năm."]
+      ["By the end of the 1950s, only one {employee} in four still worked six hours.", "Tới cuối những năm 1950, chỉ còn một phần tư nhân viên làm sáu tiếng."],
+      ["Most of them were women.", "Đa số là phụ nữ."],
+      ["They did not have a bigger {salary}, but they had time, and they did not want to sell it.", "Họ không có lương cao hơn, nhưng có thời gian, và không muốn bán nó đi."],
+      ["They kept their short day for almost thirty years.", "Họ giữ ngày làm ngắn của mình gần ba mươi năm."],
+      ["Then, in the 1980s, the company gave them one last {option}: eight hours, or the factory would leave the city.", "Rồi vào những năm 1980, công ty đưa ra lựa chọn cuối: tám tiếng, hoặc nhà máy rời khỏi thành phố."],
+      ["What do you do when you lose something that you love?", "Bạn làm gì khi mất thứ mình yêu quý?"],
+      ["You {organize} a funeral.", "Bạn tổ chức một đám tang."],
+      ["In a bar in Battle Creek, they stood around a black box with a paper skeleton in it.", "Trong một quán rượu ở Battle Creek, họ đứng quanh một chiếc hộp đen có bộ xương giấy bên trong."],
+      ["Ina Sides, who had worked at the factory for most of her life, wrote the words of goodbye.", "Ina Sides, người đã làm ở nhà máy gần như cả đời, viết lời từ biệt."]
     ],
     [
-      ["After the test, 56 of the 61 companies made the {choice} to continue.", "Sau cuộc thử nghiệm, 56 trên 61 công ty chọn làm tiếp."],
-      ["A year later, 54 still had a four-day week, and just over half had made it permanent.", "Một năm sau, 54 công ty vẫn làm bốn ngày một tuần, và hơn một nửa đã biến nó thành quy định lâu dài."],
-      ["For many of these workers, a four-day week has become a normal part of their {lifestyle}.", "Với nhiều người lao động ở đây, tuần làm bốn ngày đã trở thành một phần bình thường trong lối sống của họ."],
-      ["So can every company {achieve} this?", "Vậy công ty nào cũng làm được điều này sao?"],
-      ["The test was not a perfect experiment, and the results may {depend} on the company.", "Cuộc thử nghiệm không phải là một thí nghiệm hoàn hảo, và kết quả có thể phụ thuộc vào từng công ty."],
-      ["But it showed that many {organizations=organization} can {achieve} the same work in four days.", "Nhưng nó cho thấy nhiều tổ chức có thể đạt được cùng một khối lượng công việc trong bốn ngày."],
-      ["Perhaps your {boss} will ask for {suggestions=suggestion} on how to {organize} the week one day.", "Có thể một ngày nào đó sếp của bạn sẽ xin gợi ý về cách sắp xếp tuần làm việc."],
-      ["Now you have some ideas: shorter meetings and set times for email.", "Giờ bạn đã có vài ý: họp ngắn hơn và giờ cố định để đọc email."]
+      ["Later, a professor sent a {survey} to the old workers, and 241 of them answered.", "Sau này, một giáo sư gửi bảng khảo sát tới các công nhân cũ, và 241 người trả lời."],
+      ["He also visited them and asked about their {experience}.", "Ông cũng tới gặp và hỏi về trải nghiệm của họ."],
+      ["One man still remembered the feeling: you came home, and you were not tired.", "Một người đàn ông vẫn nhớ cảm giác đó: bạn về nhà mà không mệt."],
+      ["It had {affected=affect} everything, from his kitchen to his children’s school.", "Nó đã ảnh hưởng tới mọi thứ, từ căn bếp tới trường học của các con."]
+    ],
+    [
+      ["Now the idea is coming back.", "Giờ ý tưởng đó đang trở lại."],
+      ["In 2022, 61 {organizations=organization} in Britain tried a {working} week of four days, for the same money.", "Năm 2022, 61 tổ chức ở Anh thử tuần làm việc bốn ngày với cùng mức lương."],
+      ["People stopped doing {tasks=task} that nobody needed, and meetings became shorter.", "Người ta bỏ những việc không ai cần, và các cuộc họp ngắn lại."],
+      ["At the end, they answered a {survey}: they felt {less} stress, and most of the {organizations=organization} did not go back.", "Cuối cùng, họ trả lời một khảo sát: họ bớt căng thẳng, và đa số tổ chức không quay lại như cũ."],
+      ["Of course, it {depends=depend} on the job, and a hospital must {organize} its {services=service} differently from an office.", "Dĩ nhiên, điều đó tùy công việc, và bệnh viện phải tổ chức dịch vụ khác với văn phòng."]
+    ],
+    [
+      ["Here is a small {suggestion}, and it does not {involve} your {boss}.", "Đây là một gợi ý nhỏ, và nó không cần tới sếp của bạn."],
+      ["Write down every {task} that you did last week.", "Hãy ghi lại mọi việc bạn đã làm tuần trước."],
+      ["How many of them did you need to {achieve} something real?", "Bao nhiêu việc trong đó thật sự cần để đạt được điều gì?"],
+      ["More money is a {benefit}, and more time is a {benefit}, too.", "Thêm tiền là một lợi ích, và thêm thời gian cũng vậy."],
+      ["The {choice} will {affect} your {lifestyle} more than any new phone.", "Lựa chọn đó sẽ ảnh hưởng tới lối sống của bạn nhiều hơn bất kỳ chiếc điện thoại mới nào."],
+      ["In Battle Creek, people had the {experience} of both, and the funeral was for the hours, not for the money.", "Ở Battle Creek, người ta đã trải qua cả hai, và đám tang là dành cho những giờ đồng hồ, không phải cho tiền."],
+      ["So take {care} of your time, because its biggest {advantage} is that nobody can print more of it.", "Vậy hãy giữ gìn thời gian của bạn, vì điều quý nhất của nó là không ai in thêm được."]
     ]
   ],
-  gloss: { 'doesn’t': 'does not', absolutely: 'hoàn toàn', set: 'cố định (set times = giờ cố định)', magic: 'phép màu (by magic = như có phép)', materials: 'vật liệu', repairs: 'việc sửa chữa', repair: 'sửa chữa', burned: 'burned out = kiệt sức', stressed: 'căng thẳng', communication: 'sự giao tiếp, trao đổi thông tin', permanent: 'lâu dài, cố định', covid: 'COVID (dịch bệnh)', researchers: 'nhà nghiên cứu', financial: 'tài chính', online: 'trực tuyến' },
-  grammar: [['present-perfect', 'has become a normal part'], ['comparatives', 'Merthyr Valleys Homes in Wales is bigger'], ['quantifiers', 'they made fewer trips'], ['relative-clauses', 'a small organization in London that employs 10 people'], ['relative-clauses', 'the number of people who left their jobs'], ['passive', 'Email is checked only at set times'], ['purpose-and-patterns', 'so they can pick up their children'], ['linking', 'But did the shorter week affect the business?'], ['past-simple', 'The test ran from June to December 2022']],
-  practiceNote: 'Bài về công việc, rất gần với người đi làm, nên phần hiểu bài hỏi cả con số (65 phần trăm ngày nghỉ ốm), lý do (vì sao Merthyr không nghỉ thứ Sáu) và một câu suy luận về lợi ích cho công ty. Từ vựng: cặp employer/employee, depend ON, affect (động từ) khác effect, care FOR, less và fewer. Ngữ pháp: so sánh hơn, less/fewer, mệnh đề quan hệ, bị động, hiện tại hoàn thành.',
+  gloss: { 'funeral': 'đám tang', 'cereal': 'ngũ cốc ăn sáng', 'owner': 'chủ sở hữu', 'skeleton': 'bộ xương', 'vegetables': 'rau', 'professor': 'giáo sư', 'stress': 'căng thẳng', 'feeling': 'cảm giác', 'accidents': 'tai nạn', 'grew': 'trồng (V2 của grow)', 'laughed': 'cười', 'goodbye': 'lời từ biệt', 'differently': 'khác', 'lessons': 'buổi đào tạo' },
+  grammar: [['relative-clauses', 'a person who is less tired works better'], ['relative-clauses', 'something that you love'], ['past-perfect', 'had once worked for his own brother'], ['comparatives', 'a bigger salary was nice'], ['quantifiers', 'there was not enough work'], ['past-perfect', 'who had worked at the factory for most of her life']],
+  practiceNote: 'Chuyện thật về ngày làm sáu tiếng ở nhà máy Kellogg (1930 tới giữa thập niên 1980). Các nguồn ghi 300 hoặc 400 việc làm mới, và năm kết thúc là 1984 hoặc 1985.',
   practice: [
-    { t: 'mc', k: 'c:main', q: 'What is the story mainly about?', o: [['A test in Britain where workers worked four days a week for the same pay', 'Đúng: 61 tổ chức, khoảng 2.900 người, sáu tháng, “a four-day working week, with no cut in pay”.'], ['A company that closed on Fridays because of money problems', 'Sai: Waterwise nghỉ thứ Sáu vì tham gia cuộc thử, không phải vì khó khăn tiền bạc; doanh thu trung bình còn tăng 1,4%.'], ['A survey about the best salary in Britain', 'Sai: khảo sát chỉ là cách đo kết quả của cuộc thử; lương giữ nguyên.']], a: 0, why: '61 tổ chức thử tuần làm bốn ngày, không cắt lương, trong 6 tháng.', ref: 'with no cut in pay' },
-    { t: 'mc', k: 'c:detail', q: 'How many organizations were in the test?', o: [['61', 'Đúng: “It involved 61 organizations”.'], ['2,900', 'Sai: 2.900 là số người lao động, không phải số tổ chức.'], ['23', 'Sai: 23 là số công ty cung cấp số liệu doanh thu.']], a: 0, why: '61 tổ chức; khoảng 2.900 người lao động; 23 công ty cung cấp số liệu doanh thu.', ref: 'It involved 61 organizations' },
-    { t: 'mc', k: 'c:why', q: 'Why did Merthyr Valleys Homes not give everybody Fridays off?', o: [['People need a repair service every day.', 'Đúng: “Fridays off were not an option, because people need a repair service every day.”'], ['The workers did not want a free day.', 'Sai: nhân viên vẫn có thời gian nghỉ, chỉ không cùng nghỉ thứ Sáu — mỗi người một lịch.'], ['The company was too small.', 'Sai: ngược lại — Merthyr Valleys Homes lớn hơn Waterwise (240 người so với 10).']], a: 0, why: 'Người dân cần dịch vụ sửa chữa mỗi ngày, nên công ty dùng lịch khác nhau.', ref: 'because people need a repair service every day' },
-    { t: 'match', k: 'c:numbers', q: 'Match each number with what it shows.', pairs: [['65 percent', 'fewer sick days'], ['57 percent', 'fewer people left their jobs'], ['39 percent', 'felt less stressed'], ['56 of 61', 'companies that continued']], why: 'Các con số trong đoạn 4–6.' },
-    { t: 'mc', k: 'c:how', q: 'Which idea helped Waterwise do the same work in four days?', o: [['Meetings of 30 minutes or less', 'Đúng: “Meetings there last 30 minutes or less, and they start on time.”'], ['Employing one more person for Fridays', 'Sai: đó là gợi ý của Schor cho những nơi bận rộn như bệnh viện; Waterwise cho mọi người nghỉ thứ Sáu.'], ['Checking email all day', 'Sai: ngược lại — “Email is checked only at set times of the day.”']], a: 0, why: 'Họp không quá 30 phút, bắt đầu đúng giờ, và đọc email vào giờ cố định.', ref: 'Meetings there last 30 minutes or less' },
-    { t: 'mc', k: 'c:tf', q: 'True or false? “In the test, the workers did all of their usual work in less time.”', o: [['True', 'Đúng: làm đủ 100 phần trăm công việc trong 80 phần trăm thời gian, với đủ lương.'], ['False', 'Sai: câu này đúng với bài. Làm đủ 100 phần trăm công việc trong 80 phần trăm thời gian, với đủ lương.']], a: 0, why: 'Làm đủ 100 phần trăm công việc trong 80 phần trăm thời gian, với đủ lương.', ref: '100 percent of the pay for 80 percent of the time, and 100 percent of the work.' },
-    { t: 'mc', k: 'c:infer', q: 'Why is it good for an employer when fewer people leave their jobs?', o: [['Finding and training new people costs time and money.', 'Đúng: “finding and training new people costs time and money.”'], ['The company can then pay everybody a lower salary.', 'Sai: lương giữ nguyên trong cuộc thử; bài không nói gì về trả lương thấp hơn.'], ['The boss can take more days off.', 'Sai: bài không nối việc ít người nghỉ việc với ngày nghỉ của sếp.']], a: 0, why: 'Bài nói: tìm và đào tạo người mới tốn thời gian và tiền.', ref: 'finding and training new people costs time and money' },
-    { t: 'dict', k: 'c:listen', a: 'The best plan depends on the kind of work.', why: 'depends on nối âm: /dɪˈpendz‿ɑːn/; kind of đọc nhanh: /ˈkaɪnd‿əv/.' },
-    { t: 'mc', k: 'w:employee', q: 'A company pays you to work. You are its ______.', o: [['employee', 'Đúng: employee = người được thuê (nhân viên).'], ['employer', 'Sai: employer là bên THUÊ (công ty, người chủ). Mẹo: -er là bên thuê, -ee là bên được thuê.'], ['boss', 'Sai: boss là sếp, người quản lý; bạn là nhân viên của công ty.']], a: 0, why: 'employee = người được thuê; employer = bên thuê.', ref: 'So the employees have different schedules' },
-    { t: 'mc', k: 'w:depend', q: 'The best plan depends ______ the kind of work.', o: [['on', 'Đúng: depend ON something = phụ thuộc vào.'], ['of', 'Sai: không nói depend of (có thể lẫn với independent of — không phụ thuộc).'], ['from', 'Sai: from chỉ nguồn gốc (come from); “phụ thuộc vào” luôn là depend on.']], a: 0, why: 'depend ON something.', ref: 'depends on the kind of work' },
-    { t: 'mc', k: 'w:affect', q: 'Did the shorter week ______ the business?', o: [['affect', 'Đúng: affect là động từ, đi thẳng với tân ngữ (affect the business).'], ['effect', 'Sai từ loại: effect là danh từ (an effect on the business); sau did cần động từ.'], ['affect to', 'Sai: lỗi dịch “ảnh hưởng ĐẾN”; affect không có to.']], a: 0, why: 'affect là động từ, không cần giới từ; effect là danh từ.', ref: 'did the shorter week affect the business' },
-    { t: 'mc', k: 'w:care', q: 'It was easier to care ______ children or older family members.', o: [['for', 'Đúng: care FOR somebody = chăm sóc ai.'], ['at', 'Sai: at chỉ nơi chốn hoặc thời gian; “chăm sóc ai” là care for somebody.'], ['with', 'Sai: không nói care with. (care ABOUT somebody = quan tâm đến ai — nghĩa khác.)']], a: 0, why: 'care FOR somebody = chăm sóc ai.', ref: 'easier to care for children' },
-    { t: 'mc', k: 'w:option', q: 'There, Fridays off were not an ______, because people need a repair service every day.', o: [['option', 'Đúng: option = lựa chọn, phương án có thể làm.'], ['opinion', 'Sai: opinion = ý kiến; đọc gần giống option nên dễ nhầm.'], ['operation', 'Sai: operation = hoạt động, ca phẫu thuật; không có nghĩa lựa chọn.']], a: 0, why: 'option = lựa chọn, phương án.', ref: 'Fridays off were not an option' },
-    { t: 'mc', k: 'g:quantifiers', q: 'Repair workers made ______ trips to buy building materials.', o: [['fewer', 'Đúng: fewer + danh từ đếm được số nhiều (fewer trips).'], ['less', 'Sai: less đi với danh từ không đếm được (less time); trips đếm được.'], ['little', 'Sai: little đi với danh từ không đếm được và không mang nghĩa so sánh “ít hơn”.']], a: 0, why: 'fewer trips, less time.', ref: 'they made fewer trips' },
-    { t: 'mc', k: 'g:comparatives', q: 'Merthyr Valleys Homes is ______ than Waterwise.', o: [['bigger', 'Đúng: big → bigger (một nguyên âm + một phụ âm cuối thì gấp đôi phụ âm).'], ['more big', 'Sai: big một âm tiết nên dùng -er.'], ['biggest', 'Sai: có than nên dùng so sánh hơn, không dùng so sánh nhất.']], a: 0, why: 'Tính từ một âm tiết: thêm -er; big → bigger.', ref: 'is bigger' },
-    { t: 'mc', k: 'g:relative-clauses', q: 'The number of people ______ left their jobs fell by 57 percent.', o: [['who', 'Đúng: who thay cho people và làm chủ ngữ của left.'], ['which', 'Sai: which dùng cho vật; people là người.'], ['where', 'Sai: where dùng cho nơi chốn.']], a: 0, why: 'people WHO …', ref: 'the number of people who left their jobs' },
-    { t: 'mc', k: 'g:passive', q: 'At Waterwise, email ______ only at set times of the day.', o: [['is checked', 'Đúng: email ĐƯỢC đọc (bởi nhân viên) → bị động hiện tại is + V3.'], ['checks', 'Sai: chủ động — email tự kiểm tra.'], ['is checking', 'Sai: thì tiếp diễn chủ động — email đang kiểm tra (cái gì đó).']], a: 0, why: 'am/is/are + V3.', ref: 'Email is checked only at set times' },
-    { t: 'mc', k: 'g:present-perfect', q: 'For many of these workers, a four-day week ______ a normal part of their lifestyle.', o: [['has become', 'Đúng: thay đổi bắt đầu từ cuộc thử và còn đến nay → has + V3 (become – became – become).'], ['becomes', 'Chưa đúng ở đây: hiện tại đơn không cho thấy đây là sự thay đổi đã xảy ra và còn kéo dài đến nay.'], ['has became', 'Sai: became là V2; sau has phải là V3 — become.']], a: 0, why: 'have/has + V3; become – became – become.', ref: 'has become a normal part' }
+    { t: 'mc', k: 'c:main', q: 'What is this story about?', o: [['Workers who had a short day and lost it', 'Đúng: sáu tiếng, rồi trở lại tám tiếng.'], ['A factory that closed because of accidents', 'Sai: tai nạn giảm, nhà máy không đóng.'], ['A boss who never paid his workers', 'Sai: tiền công ban đầu chỉ giảm một chút.']], a: 0, why: 'Ý chính.', ref: 'the best benefit was outside the factory' },
+    { t: 'mc', k: 'c:detail', q: 'How did the factory make about 300 new jobs?', o: [['Four groups worked six hours each.', 'Đúng: thay cho ba nhóm tám tiếng.'], ['It built a second factory in the city.', 'Sai: bài không nói vậy.'], ['It stopped working at night.', 'Sai: nhà máy không bao giờ ngủ.']], a: 0, why: 'Đoạn 2.', ref: 'Four groups could work six hours each' },
+    { t: 'mc', k: 'c:why', q: 'Why did many men choose eight hours after the war?', o: [['They wanted or needed more money.', 'Đúng: xe, ti vi, và gia đình phụ thuộc vào họ.'], ['They were bored at home.', 'Sai: bài không nói vậy.'], ['The shorter day was more dangerous.', 'Sai: tai nạn đã giảm.']], a: 0, why: 'Đoạn 4.', ref: 'a family depended on them' },
+    { t: 'mc', k: 'c:infer', q: 'What was in the black box, really?', o: [['The short day that they had lost', 'Đúng: đám tang của ngày sáu tiếng.'], ['An old worker from the factory', 'Sai: chỉ có bộ xương giấy.'], ['The money of the company', 'Sai: bài không nói vậy.']], a: 0, why: 'Đoạn 5.', ref: 'when you lose something that you love' },
+    { t: 'mc', k: 'c:tf1', q: 'True or false? “The number of accidents fell after the change.”', o: [['True', 'Đúng: giảm 41 phần trăm trong năm năm.'], ['False', 'Sai: xem lại đoạn 2.']], a: 0, why: 'Đoạn 2.' },
+    { t: 'mc', k: 'c:tf2', q: 'True or false? “In the end, most of the six-hour workers were men.”', o: [['True', 'Sai: đa số là phụ nữ.'], ['False', 'Đúng: đoạn 5.']], a: 1, why: 'Đoạn 5.' },
+    { t: 'mc', k: 'c:tf3', q: 'True or false? “Most of the British organizations kept the four-day week.”', o: [['True', 'Đúng: đa số không quay lại.'], ['False', 'Sai: xem lại đoạn 7.']], a: 0, why: 'Đoạn 7.' },
+    { t: 'dict', k: 'c:listen', a: 'The factory never slept.', why: 'slept là quá khứ của sleep.' },
+    { t: 'mc', k: 'w:salary', q: 'She got a new job with a higher ______. (= lương)', o: [['salary', 'Đúng: salary = lương tháng.'], ['schedule', 'Sai nghĩa: schedule = lịch làm việc.'], ['survey', 'Sai nghĩa: survey = khảo sát.']], a: 0, why: 'a high / low salary.', ref: 'a bigger salary was nice' },
+    { t: 'gap', k: 'w:schedule', q: 'The new ______ starts on Monday, and I begin at six. (= lịch làm việc)', a: 'schedule', why: 'schedule = lịch làm việc.', ref: 'The new schedule started on December 1' },
+    { t: 'gap', k: 'w:depend', q: 'It will ______ on the weather. (= phụ thuộc)', a: 'depend', why: 'depend on, không phải depend in / of.', ref: 'Of course, it depends on the job' },
+    { t: 'gap', k: 'w:organize', q: 'We want to ______ a small party for her. (= tổ chức)', a: 'organize', why: 'organize → organization.', ref: 'You organize a funeral' }
   ],
-  extra: [],
-  write: { vi: 'Nếu công ty bạn thử tuần làm bốn ngày, bạn muốn làm thế nào? Viết 2–4 câu tiếng Anh, cố dùng các từ dưới đây.', use: ['schedule', 'option', 'depend', 'task'], model: 'In my job, the best schedule depends on the molds. One option is to take a different day off each week. I could do small tasks, like reports, in the morning, and measure parts in the afternoon.' },
-  fact: { card: 'Từ tháng 6 đến tháng 12/2022, 61 tổ chức ở Anh (khoảng 2.900 người) làm 4 ngày một tuần, giữ nguyên lương. Kết quả: ngày nghỉ ốm giảm 65%, số người nghỉ việc giảm 57%, 71% bớt kiệt sức; 56 công ty làm tiếp. Một năm sau, 54 công ty vẫn giữ tuần 4 ngày.',
-    bonus: 'Companies in the test gave their business results 7.5 out of 10, and the money that came in was about 35 percent higher than in the same months of 2021.', bonusSrc: 'BNN Bloomberg — World’s largest four-day workweek trial: the results are in' },
+  extra: [
+    { t: 'match', k: 'w:set', q: 'Match the words with their meanings.', pairs: [['employer', 'a person or company that pays workers'], ['employee', 'a person who works for a company'], ['benefit', 'a good thing that you get from something'], ['option', 'one of the things that you can choose']], why: 'employer = chủ lao động; employee = nhân viên; benefit = lợi ích; option = lựa chọn.' },
+    { t: 'mc', k: 'g:relative-clauses', q: 'A person ______ is less tired works better.', o: [['who', 'Đúng: who dùng cho người.'], ['which', 'Sai: which dùng cho vật.'], ['what', 'Sai: what không nối mệnh đề quan hệ.']], a: 0, why: 'người + who + động từ.', ref: 'a person who is less tired works better' },
+    { t: 'order', k: 'g:relative-clauses', a: 'They laughed at the men who worked six hours.', why: 'người + who + động từ.', ref: 'They laughed at the men who still worked six hours' },
+    { t: 'error', k: 'g:relative-clauses', q: 'He asked the women which worked six hours.', wrong: 'which', fix: 'who', why: 'Người dùng who.' }
+  ],
+  write: { vi: 'Bạn muốn làm ít giờ hơn hay nhận lương cao hơn? Vì sao? Viết 3–4 câu tiếng Anh. Cố dùng các từ dưới đây.', use: ['salary', 'schedule', 'choice', 'benefit'], model: 'If I had a choice, I would like a shorter schedule. I work ten hours a day, and I see my family only at night. A higher salary is a benefit, but I am often too tired to enjoy the money. With one more free day, I could study English and take care of my parents.' },
+  fact: { card: 'Năm 1930, nhà máy Kellogg đổi ba ca tám tiếng thành bốn ca sáu tiếng để thêm việc làm. Giữa những năm 1980, những công nhân cuối cùng làm đám tang cho ngày sáu tiếng.',
+    bonus: 'One worker, Chuck Blanchard, said that the short day gave him time to cook, clean and help at his children’s school.', bonusSrc: 'AlterNet' },
   sources: [
-    { t: 'University of Cambridge, Department of Sociology — New results from world’s largest trial of four-day working week', u: 'https://www.sociology.cam.ac.uk/news/new-results-worlds-largest-trial-four-day-working-week' },
-    { t: 'BNN Bloomberg — World’s largest four-day workweek trial: the results are in', u: 'https://www.bnnbloomberg.ca/world-s-largest-four-day-workweek-trial-the-results-are-in-1.1886367' },
-    { t: 'NPR (via KAXE) — These companies tried a 4-day workweek. More than a year in, they still love it', u: 'https://www.kaxe.org/news/2024-02-27/these-companies-tried-a-4-day-workweek-more-than-a-year-in-they-still-love-it' }
+    { t: 'Kadavy — Kellogg’s 6-Hour Day (book summary)', u: 'https://directory.libsyn.com/episode/index/show/kadavy/id/26099886' },
+    { t: 'AlterNet — When America Came This Close to a 30-Hour Workweek', u: 'https://www.alternet.org/amp/when-america-came-close-establishing-30-hour-workweek-2647241980' },
+    { t: 'InformationWeek — Six-Hour Shifts Satisfied Kellogg’s Appetite for Productivity', u: 'https://www.informationweek.com/it-leadership/six-hour-shifts-satisfied-kellogg-s-appetite-for-productivity' },
+    { t: 'University of Cambridge — New results from world’s largest trial of four-day working week', u: 'https://www.sociology.cam.ac.uk/news/new-results-worlds-largest-trial-four-day-working-week' }
   ],
-  note: 'Thử nghiệm tháng 6–12/2022, 61 tổ chức, khoảng 2.900 người, giảm 20% giờ làm không giảm lương; từ cửa hàng online, dịch vụ tài chính đến một tiệm cá và khoai tây chiên; Cambridge, Boston College và Autonomy nghiên cứu; 71% bớt kiệt sức, 39% bớt căng thẳng, ngày nghỉ ốm giảm 65%, người nghỉ việc giảm 57%, 60% dễ chăm sóc người thân hơn, 62% dễ cân bằng với đời sống xã hội; 56/61 làm tiếp; 23 công ty có số liệu, doanh thu tăng 1,4% (Cambridge). 100% lương cho 80% giờ; 15% nói không mức tăng lương nào khiến họ quay lại 5 ngày; công ty chấm trải nghiệm 8,5/10; Schor cho rằng việc mở cửa lại nền kinh tế có lẽ góp phần; gợi ý thuê thêm người cho bệnh viện (BNN Bloomberg). Waterwise (10 người, nghỉ thứ Sáu, họp tối đa 30 phút, email giờ cố định, câu nói của Nicci Russell); Merthyr Valleys Homes (240 người, lịch khác nhau, ít đi mua vật liệu hơn, việc nhỏ xử lý qua điện thoại); một năm sau 54/61 vẫn làm, hơn một nửa làm lâu dài; công ty tư vấn nhỏ gặp khó với kỳ vọng của khách hàng (NPR qua KAXE). Câu “nhiều người phải chăm sóc ai đó ở nhà” và “tìm và đào tạo người mới tốn thời gian và tiền” là diễn giải chung, không phải số liệu. Bài viết “4 Day Week Global tổ chức”: nguồn Cambridge ghi 4 Day Week Global cùng chiến dịch 4 Day Week Campaign của Anh.',
-  verified: '2026-11-13'
+  note: 'Kadavy, tóm tắt sách của Hunnicutt (đọc): 1/12/1930, ba ca thành bốn ca, tai nạn giảm 41% sau năm năm, 1937 ba phần tư đàn ông chọn sáu tiếng, 1943 trở lại tám tiếng, một phần tư nhân viên từ 1957, 241 phiếu khảo sát, quan tài bìa đen. AlterNet (đọc): lương lúc đầu bằng bảy giờ, hai năm sau bằng tám giờ, đám tang ở quán Stan’s Place, Ina Sides, “you weren’t all wore out”. InformationWeek (trích đoạn): 300 việc làm. Monthly Review Online (trích đoạn): W. K. từng làm cho anh trai rất khắc nghiệt. Thử nghiệm bốn ngày năm 2022: nguồn của bản bài cũ (4 Day Week Global).',
+  verified: '2026-12-26'
 });

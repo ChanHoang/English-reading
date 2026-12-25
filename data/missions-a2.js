@@ -248,24 +248,24 @@ chat: Nga
 fix: In 1977, NASA sent two spacecraft to study the big planets. Each one carries a gold [ring|record|book|coin|Đó là một chiếc đĩa hát mạ vàng.] with pictures, music and sounds of the Earth. There are also greetings in 55 languages, and one of them is in [Thai|Vietnamese|Swahili|Lao|Lời chào số 53 là tiếng Việt; tiếng Swahili thì không có.].
 Today, Voyager 1 is farther from Earth than any other object that people have made. A radio message from it needs almost a [minute|day|month|year|Tín hiệu mất gần một ngày để về tới Trái Đất.] to reach us.
 # a2-p1-27
-ev: People from Britain went to live in North America. / The language changed in both places. / Webster wrote a school book for Americans. / He learned many languages for his dictionary. / He published his big American dictionary.
+ev: The first American soldiers got off their ships in Britain. / The soldiers read a small book about good behavior. / British people read the little book, too. / The war ended and the soldiers went home. / British wives in America had to learn new words.
 chat: Emma
 > I am from London. In New York I asked for biscuits, and I got soft bread!
-+ In America you should ask for cookies. | Đúng: biscuit của Mỹ là một loại bánh mì mềm.
++ In America you should ask for cookies. | Đúng: biscuit của Mỹ mềm như bánh mì.
 - In America you should ask for chips. | Sai: chips ở Mỹ là khoai tây lát mỏng.
 - In America nobody eats sweet things. | Sai: họ gọi là cookies và candy.
 > And I looked for a bin in the street for ten minutes.
 - Americans keep a bin in the cupboard. | Bài không nói vậy.
 + Ask for a trash can. | Đúng: bin (Anh) = trash can (Mỹ).
 - Ask for a lorry. | Sai: lorry là xe tải.
-> Which spelling should I use in my report for work?
-- Use both kinds in one report, so everybody is happy. | Sai: báo cáo trang trọng nên giữ một kiểu.
-- Use “ake” for “ache.” | Sai: đó là kiểu viết của Webster mà không ai dùng.
-+ Choose one kind and use it every time. | Đúng: lời khuyên của bài.
+> Now my car has no petrol. What do I ask for?
+- Ask for a stove. | Sai: stove là bếp nấu.
+- Ask for a parking lot. | Sai: đó là bãi đỗ xe.
++ Ask for gas. | Đúng: petrol (Anh) = gas (Mỹ).
 = Thanks! Now I will go and find a pub.
 # a2-p1-28
-fix: In 2022, 61 organizations in Britain tried a four-day working week for six months. The workers got [half|all|none|80 percent|Họ vẫn nhận đủ lương.] of their usual pay. To do the same work in less time, many teams made their meetings [longer|shorter|louder|bigger|Họp 30 phút hoặc ít hơn.].
-At the end, the workers were less stressed, and the number of sick days [rose|fell|stayed the same|doubled|Số ngày nghỉ ốm giảm 65 phần trăm.]. After the test, most of the companies [stopped|continued|closed|moved|56 trong 61 công ty chọn tiếp tục.].
+fix: In 1930, a cereal factory changed its schedule from three groups of eight hours to four groups of [six|ten|four|seven|Bốn nhóm, mỗi nhóm sáu tiếng.] hours. So it could employ about three hundred more [doctors|people|machines|children|Mục đích là có thêm việc làm.]. In five years, the number of accidents [rose|fell|stayed the same|doubled|Giảm 41 phần trăm.] by 41 percent.
+After the war, many men chose eight hours because they wanted more [time|money|friends|sleep|Có xe mới, ti vi mới để mua.]. Most of the people who kept the short day were [women|bosses|teachers|soldiers|Tới những năm 1980.]. When they lost it, they organized a funeral in a [church|bar|school|hospital|Quanh một chiếc hộp đen có bộ xương giấy.].
 # a2-p1-29
 ev: Peruggia hid in a small room for the night. / He took the painting off the wall. / A plumber helped him with a locked door. / The painting stayed in a wooden box. / He wrote to an art dealer in Florence.
 chat: Khoa
@@ -340,8 +340,8 @@ chat: Dũng
 + No, somebody shot him with an arrow. | Đúng: mũi tên ở vai trái.
 = A crime in the mountains! That is a real detective story.
 # a2-p1-36
-fix: Before 1840, the person who [wrote|got|carried|read|Trước 1840, người nhận thường trả tiền thư.] a letter usually paid for it. Rowland Hill had a better idea: the sender pays first, and the price is the same for every distance. So the first stamp, the Penny Black, had a picture of the young [king|queen|teacher|sailor|Hình Nữ hoàng Victoria.] on it.
-In 1992, an engineer sent the first text message from his [phone|computer|car|tablet|Ông gửi từ máy tính tới điện thoại của một quản lý.]. It had only two words: “Merry Christmas.” The manager [answered at once|could not answer|did not like it|sold it|Điện thoại thời đó không gửi được tin nhắn.].
+fix: In 1918, William Robey bought a full sheet of one hundred stamps at the [bank|post office|station|airport|Anh rút tiền ở ngân hàng, rồi mua tem ở bưu điện.]. On every stamp, the plane was flying [upside down|at night|over the sea|very slowly|Tờ giấy bị xoay ngược khi in màu thứ hai.]. A week later, he sold the sheet for 15,000 dollars.
+In 1955, four of the stamps were stolen from a [show|plane|ship|church|Bị lấy cắp ở một cuộc triển lãm tem.]. Sixty years later, a young man found one in a box from his [teacher|grandfather|boss|neighbor|Hộp có đĩa hát cũ và một chiếc đồng hồ.], and he gave it back.
 # a2-p1-37
 ev: George came late to the lecture. / He copied two problems from the blackboard. / He threw his paper on the professor’s desk. / The professor banged on his front door. / George learned that the problems were famous.
 chat: Linh
@@ -485,8 +485,8 @@ chat: Uyên
 + She still lived in the kitchen and worked as a servant. | Đúng: đám cưới được giữ bí mật.
 = Strange story! I will write about my six hours tonight.
 # a2-p1-50
-fix: Many everyday words have old stories inside them. “Goodbye” comes from “[Good night to you|God be with you|Go by the sea|Give me the book|Người ta viết tắt câu này thành goodbye.].” The word “guy” comes from Guy Fawkes, a man who tried to blow up the [church|Houses of Parliament|train station|school|Năm 1605, dưới tòa Nghị viện có 36 thùng thuốc súng.] in London.
-“Muscle” comes from a Latin word for “little [fish|mouse|bird|stone|Có người thấy cơ bắp giống con chuột nhỏ.].” And long ago, “nice” was [a very good|not a good|a French|a new|Từ gốc chỉ người không biết gì.] word at all.
+fix: In January 1975, a jazz pianist came to an opera house in Germany. The concert was the idea of a [secretary|student|driver|teacher|Vera Brandes là sinh viên, mới mười tám tuổi.] who was only eighteen. The right piano was in the building, but in the wrong [city|color|place|box|Cây đàn đúng để ở chỗ khác trong tòa nhà.].
+The small piano was bad, and he did not want to play. She ran after him in the [snow|rain|dark theater|park|Cô đứng dưới mưa cạnh cửa xe.]. He played after all, and the record of that night sold about four [hundred|thousand|million|billion|Khoảng bốn triệu bản.] copies.
 # a2-p1-51
 ev: Fansler had an idea for an airline. / Benoist built the airboats. / A man paid $400 for the first ticket. / They landed on the water to fix a chain. / The airline stopped in the spring.
 chat: Hùng
@@ -504,8 +504,8 @@ chat: Hùng
 - No, it cost $10,000 every time, so only rich people flew. | Sai: đó là giá trị ngày nay của 400 đô la.
 = OK, two hours late is not so bad.
 # a2-p1-52
-fix: In an old Greek play, a king comes home from war, and a red path waits for him. At first he does not want to walk on it, because red is a color for the [soldiers|gods|children|cooks|Màu đỏ chỉ dành cho các vị thần.]. For a long time, red material was very [cheap|expensive|ugly|heavy|Màu đỏ đậm lấy từ côn trùng nhỏ nên rất đắt.], so kings and rich people wore it.
-In 1902, a [film|railway|clothes|plane|Công ty đường sắt New York Central trải thảm đỏ ở nhà ga.] company put a red carpet at a station in New York for its passengers. The Oscars started in 1929, but the red carpet came there only in [1940|1961|1994|2006|Đến năm 1961 lễ trao giải mới dùng thảm đỏ.].
+fix: In 1934, many women did not buy a cigarette because its box was [too big|green|expensive|old|Hộp xanh không hợp với quần áo của họ.]. The company did not want to change the box, so Edward Bernays changed the color of [the shops|fashion|the newspapers|money|Ông làm cho màu xanh lá thành mốt.].
+He planned a big party, and every woman had to wear a green [hat|dress|coat|ring|Quy định duy nhất của Dạ hội Xanh.]. At a lunch for people who wrote about fashion, all the [chairs|food|cars|windows|Kể cả món tráng miệng.] was green. The guests did not know who was paying.
 # a2-p1-53
 ev: Paul Daimler rode a machine with two wheels. / Bertha left a note for her husband. / She bought fuel at a pharmacy. / She sent a telegram from Pforzheim. / Karl added another gear to the car.
 chat: Tùng

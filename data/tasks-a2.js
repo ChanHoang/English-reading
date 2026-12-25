@@ -155,17 +155,16 @@ n: each · spacecraft · carry · record · with · music · and · greetings = 
 n: Vietnamese greeting · be · number 53 = The Vietnamese greeting is number 53.
 num: 55 = the languages of the greetings | 53 = the number of the Vietnamese greeting | 115 = the pictures on the record | 90 = the minutes of music | 1977 = the year the two Voyagers left
 # a2-p1-27
-ask: A teacher of English
-q: Why are there two kinds of English? | The language changed in both places over two hundred years. | is
-q: Who wrote the first big American dictionary? | Noah Webster. He worked on it for about 20 years. | did
-q: Which spelling should I use? | Either one, but use the same one in the whole text. | do
-num: 1828 = the year of the big dictionary | 70,000 = the words in it | 26 = the languages that Webster learned | 70 = his age when it came out | 100 million = the copies of his school book
+ask: A guide in a war museum in Britain
+q: Who got the little book? | American soldiers who came to Britain in 1942. | did
+q: Why did the book say “Do not eat too much”? | The food on the table was for the whole week. | was
+q: What is the British word for gas? | Petrol. And they call a truck a lorry. | does
 # a2-p1-28
-note: Your boss asks about the four-day week. Give three facts from your notes.
-n: workers · get · full salary · for · 80 percent · of · hours = The workers got their full salary for 80 percent of the hours.
-n: test · run · for · six months = The test ran for six months.
-n: sick days · fall · by · 65 percent = Sick days fell by 65 percent.
-num: 2,900 = the workers in the test | 61 = the organizations in the test | 80 = the percent of the usual hours | 65 = the percent by which sick days fell | 30 = the longest meeting at Waterwise, in minutes
+note: Your friend wants a shorter working day. Tell the story of the factory.
+n: 1930 · factory · change · schedule = In 1930, the factory changed its schedule.
+n: four groups · work · six hours · each = Four groups worked six hours each.
+n: last workers · organize · funeral · for · short day = The last workers organized a funeral for the short day.
+num: 1930 = the year of the new schedule | 300 = the new jobs, or a few more | 41 = the percent by which accidents fell | 241 = the old workers who answered the survey | 61 = the organizations that tried a four-day week
 # a2-p1-29
 ask: A guide at the Louvre
 q: How did he get into the museum? | He knew it well, because he had worked there. | got
@@ -191,11 +190,11 @@ q: How did he die? | Somebody shot him in the left shoulder with an arrow. | die
 q: Why were his lungs black? | People cooked and kept warm with open fires. | was
 num: 5,300 = the years since his death | 3,210 = the meters above the sea | 61 = his tattoos | 1.60 = his height in meters | 1991 = the year two hikers found him
 # a2-p1-36
-note: A child asks what a stamp is. Explain with your notes.
-n: before · 1840 · person · who · get · mail · pay · for it = Before 1840, the person who got the mail paid for it.
-n: first stamp · be · black · and · cost · one penny = The first stamp was black and cost one penny.
-n: 1992 · engineer · send · first · text message = In 1992, an engineer sent the first text message.
-num: 1840 = the year of the first stamp | 240 = the stamps on one sheet | 15 = the age of Victoria in the picture | 1992 = the year of the first text message | 2 = the weight of the phone in kilograms
+note: You are in a museum with a friend. Tell the story of the stamp.
+n: Robey · buy · sheet · 100 stamps · post office = Robey bought a sheet of 100 stamps at the post office.
+n: plane · every stamp · be · upside down = The plane on every stamp was upside down.
+n: 1955 · four stamps · steal · from a show = In 1955, four stamps were stolen from a show.
+num: 24 = the price of the sheet in dollars | 15,000 = the money that Robey got for it | 8 = the other wrong sheets that were destroyed | 1955 = the year when four stamps were stolen | 50,000 = the thank-you money for the young man
 # a2-p1-37
 ask: A teacher who loves this story
 q: Why did he think it was homework? | He came late and saw two problems on the blackboard. | thought
@@ -274,11 +273,11 @@ q: How much did the first ticket cost? | $400. That is about $10,000 in today’
 q: How many passengers could it carry? | Only one, next to the pilot. | carried
 num: 1914 = the year of the first flight | 3,000 = the people who came to watch | 400 = the dollars for the first ticket | 15 = the meters above the water | 20 = the hours by car around the bay
 # a2-p1-52
-note: You watch the Oscars with a friend. Tell the story of the carpet.
-n: 458 BC · Greek writer · put · red path · play = In 458 BC, a Greek writer put a red path in a play.
-n: 1800s · red material · become · cheaper = In the 1800s, red material became cheaper.
-n: Oscars · start · use · red carpet · 1961 = The Oscars started to use a red carpet in 1961.
-num: 458 BC = the year of the old play | 1821 = the year of the path for President Monroe | 1922 = the year the red carpet came to Hollywood | 1929 = the year the Oscars started | 1961 = the first year of a red carpet at the Oscars
+note: Your friend wants to buy something because everybody has it. Tell this story.
+n: women · not like · green box = Women did not like the green box.
+n: Bernays · plan · big party · green dresses = Bernays planned a big party with green dresses.
+n: guests · not know · who · pay = The guests did not know who was paying.
+num: 1934 = the year of the Green Ball | 6 = the months that Bernays had for his plan | 1,000 = the guests at the party, or a few more | 25 = the day of the ball in October
 # a2-p1-53
 ask: A guide at the car museum
 q: Why didn’t Karl know about the trip? | She did not tell him. She only left a note. | knew
@@ -309,10 +308,10 @@ q: How many people were in her team? | Only one. Babe Didrikson did everything a
 q: How many points did she get? | Thirty. The second team had twenty-two people and twenty-two points. | was
 q: Which sport did she love most? | Golf. In 1947, she won the biggest prize for women in Britain. | is
 # a2-p1-50
-ask: A teacher who loves old words
-q: What did “goodbye” mean at first? | It was “God be with you”. | does
-q: What does a disaster have to do with stars? | The old words mean “bad star”. | did
-q: Which word means “little mouse”? | “Muscle”. Some people thought muscles looked like mice. | does
+ask: A guide at the opera house in Cologne
+q: Who had the idea for the concert? | Vera Brandes, a student of eighteen. | did
+q: What was wrong with the small piano? | Some keys did not come up again, and a pedal did not work. | is
+q: Why did they not bring another piano? | It was raining too hard. | do
 # a2-p1-54
 ask: A colleague at the museum of office things
 q: What did she put in the first bottles? | White paint. She changed the color until it was the same as the paper. | was

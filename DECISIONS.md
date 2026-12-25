@@ -900,3 +900,8 @@ Yêu cầu của chủ dự án và cách làm:
 - Tìm trong toàn bộ khoảng 26.000 câu có bản dịch của web (bài đọc, ví dụ của từ, câu mẫu email, Mix-ups). Gõ tiếng Anh: khớp mọi dạng của từ (depend → depends, depended), kèm các từ hay đứng ngay trước và ngay sau, bấm vào để thu hẹp. Gõ tiếng Việt: tìm trong bản dịch để thấy câu tiếng Anh tương ứng. Câu của chuyện đã học đứng trước.
 - Vào từ: ô tìm kiếm chung, Writing desk, trang của từng từ (More sentences). Không thêm mục trên thanh chính.
 - Lý do: khi viết, người học A2 thường biết từ nhưng không biết từ đó đi với từ nào. Đây là công cụ tra khi viết, không có câu hỏi hay điểm.
+
+## 75. v0.25.1: hai bài A2 mới (2026-12-25)
+
+- a2-p2-50 (đồ chơi nhựa trôi khắp Thái Bình Dương) và a2-p2-51 (Silbo, ngôn ngữ huýt sáo ở La Gomera). Từ mục tiêu là từ A2 chưa xuất hiện trong Pass 2. Hai nguồn nói khác nhau về việc vịt có tới châu Âu hay chưa: bài ghi rõ là khó biết chính xác.
+- Đổi từ khóa ảnh cho b1-p2-31 và b1-p2-33 vì lần đầu không tìm được ảnh.

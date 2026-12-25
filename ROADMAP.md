@@ -152,3 +152,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.24.1** (2026-12-25): bốn chuyện B1: nghệ sĩ kịch câm ở Bogotá, dàn nhạc từ rác ở Paraguay, chuột tìm mìn ở Campuchia, thư viện trên lưng lừa ở Colombia (`DECISIONS.md` §72).
 - **v0.24.2** (2026-12-25): các bước học gọn hơn trên điện thoại; sửa thứ tự câu ở bài Magawa (`DECISIONS.md` §73).
 - **v0.25** (2026-12-25): **How do people say it?**: tìm trong 26.000 câu của web bằng tiếng Anh hoặc tiếng Việt, kèm các từ hay đứng trước và sau (`DECISIONS.md` §74).
+- **v0.25.1** (2026-12-25): hai bài A2 mới: đàn vịt nhựa ngoài đại dương, và hòn đảo nói chuyện bằng tiếng huýt sáo (`DECISIONS.md` §75).

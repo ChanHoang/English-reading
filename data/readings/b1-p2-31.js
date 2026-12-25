@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b1-p2-31', level: 'B1', pass: 2, n: 31,
   title: 'The Mayor Who Hired Mimes',
-  image: { q: 'Bogotá street traffic crosswalk', auto: true },
+  image: { q: 'Carrera Séptima Bogotá', auto: true },
   topic: 'culture', era: '1995–2003', year: 1995, region: 'Bogotá, Colombia',
   predict: { q: 'Giao thông ở Bogotá hỗn loạn. Ông thị trưởng thuê ai để dạy người ta tôn trọng luật?', o: ['Các nghệ sĩ kịch câm', 'Quân đội', 'Các tài xế đua xe'] },
   targets: ['volunteer', 'silent', 'embarrassed', 'effective', 'tax', 'obviously', 'responsible'],

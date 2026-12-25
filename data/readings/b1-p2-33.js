@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b1-p2-33', level: 'B1', pass: 2, n: 33,
   title: 'The Rat with a Gold Medal',
-  image: { q: 'APOPO HeroRAT African giant pouched rat', auto: true },
+  image: { q: 'Cricetomys', auto: true },
   topic: 'nature', era: '2014–2022', year: 2020, region: 'Siem Reap, Cambodia',
   predict: { q: 'Năm 2020, một con chuột nhận huy chương vàng ở Anh. Nó đã làm việc gì?', o: ['Tìm mìn dưới lòng đất', 'Chạy nhanh nhất thế giới', 'Cứu người đuối nước'] },
   targets: ['chemical', 'reliable', 'nail', 'retire', 'perfectly', 'hardly'],

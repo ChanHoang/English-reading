@@ -49,6 +49,7 @@ b2-p2-46 | Nó nằm trong dung sai và qua mọi bài thử.
 a2-p1-01 | Cái lò nóng quá mức, và tấm kính không chảy.
 a2-p1-16 | Ai cũng bực mình vì quả gai dính áo. Một người mang nó tới kính hiển vi.
 a2-p2-04 | Loại keo “thất bại” phải chờ năm năm mới có việc làm.
+a2-p2-50 | Gần 29.000 món đồ chơi rơi xuống biển, và hai người vui mừng.
 b2-p1-35 | Họ dọn cả tổ bồ câu mà tiếng ồn vẫn còn.
 b2-p2-13 | Dung dịch đục mà ai cũng muốn đổ bỏ.
 b2-p2-14 | Người tìm ra bí quyết của cao su lại chết trong nợ nần.
@@ -195,6 +196,7 @@ a2-p1-27 | Vì sao người Mỹ viết “color” còn người Anh viết “
 a2-p1-50 | Trong chữ “goodbye” có giấu một câu dài hơn.
 a2-p3-20 | Từ mà cả thế giới dùng bắt đầu là một trò đùa.
 a2-p2-09 | Ông không biết đọc, và ông làm ra cả một bộ chữ.
+a2-p2-51 | Một ngôn ngữ không cần nói, mà học sinh nào trên đảo cũng phải học.
 b1-p2-04 | Một kiến trúc sư đọc được thứ mà nhiều chuyên gia chịu thua.
 b2-p1-11 | Một ngôn ngữ mới để người ta thôi coi nhau là kẻ thù.
 b2-p1-25 | Hơn mười nghìn mẩu giấy gửi từ một căn phòng khóa.

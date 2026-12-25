@@ -1234,4 +1234,36 @@ chat: Hoa
 # a2-p3-20
 fix: The word OK is almost 200 years old, and it started as a [mistake|joke|song|law|OK bắt đầu là trò đùa trên báo.] in a Boston newspaper. In 1839, writers liked to make short forms with [correct|wrong|French|long|Họ cố tình viết sai chính tả.] spelling, and O.K. meant “oll korrect.”
 Most of these jokes disappeared, but an [accident|election|army|actor|Cuộc bầu cử năm 1840 giúp OK nổi tiếng.] helped this one. In 1840, Martin Van Buren had the nickname “Old Kinderhook,” so his supporters started O.K. Clubs. Van Buren [won|lost|left|forgot|Van Buren thua cuộc bầu cử.], but the word stayed.
+# a2-p2-50
+ev: A storm breaks open a container. / The paper boxes fall to pieces in the water. / Somebody finds ten plastic animals near Sitka. / Two scientists follow the ducks for years. / The last frog is reported.
+chat: Minh
+> My son lost his plastic duck in the sea. He is crying!
++ Tell him it can travel for years. In 1992, almost 29,000 toys did. | Đúng: 28.800 món đồ chơi.
+- Tell him plastic disappears in a week. | Sai: nhựa ở lại trong biển rất lâu.
+- Tell him the paper box will keep it safe. | Sai: hộp giấy rã ra rất nhanh.
+> Really? Did anybody find them again?
+- No, nobody ever saw them again. | Sai: khoảng 400 con chỉ riêng ở vùng Alaska.
++ Yes, people found the first ones in Alaska ten months later. | Đúng: tháng 11 năm 1992, gần Sitka.
+- Yes, they were all in Hong Kong. | Sai: đó là nơi tàu xuất phát.
+> And who was interested in old bath toys?
+- A bus company | Vô lý: xe buýt chỉ là cách ví.
++ Two scientists who studied how the ocean moves | Đúng: Ebbesmeyer và Ingraham.
+- The captain, who wanted them back | Sai: bài không nói vậy.
+= Good! Then his duck is not lost. It is working for science.
+# a2-p2-51
+ev: People on the island whistle about danger from the sea. / Many whistlers move away to find work. / Silbo becomes a school subject. / UNESCO puts Silbo on its list.
+chat: Hương
+> The machines are so loud here. Nobody hears me when I shout!
++ On La Gomera, people whistle, and you can hear them three kilometers away. | Đúng: xa hơn hẳn tiếng hét.
+- On La Gomera, people shout louder. | Sai: tiếng hét yếu và không rõ.
+- On La Gomera, there is no work. | Sai, và không liên quan.
+> Whistle? Like for a dog?
+- Yes, it only means “come here.” | Sai: Silbo nói được mọi thứ.
++ No, they whistle whole sentences in Spanish. | Đúng: mỗi âm thành một tiếng huýt.
+- No, they whistle songs for tourists only. | Sai: đó là ngôn ngữ thật.
+> That must be difficult. Who can do it?
++ More than 20,000 people. Children learn it at school. | Đúng: bắt buộc từ năm 1999.
+- Only a few old farmers | Sai: học sinh đều học.
+- Only the police | Sai: bài không nói vậy.
+= My first lesson starts now. Where do I put my finger?
 `);

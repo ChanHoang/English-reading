@@ -69,6 +69,8 @@ Ténéré, Niger | 17.75 | 10.07 | a2-p2-46
 La Paz, Bolivia | -16.5 | -68.13 | a2-p2-47
 Samoa | -13.83 | -171.77 | a2-p2-48
 Gourga, Burkina Faso | 13.6 | -2.45 | a2-p2-49
+Sitka, Alaska | 57.05 | -135.33 | a2-p2-50
+La Gomera, Canary Islands | 28.1 | -17.22 | a2-p2-51
 Bogotá, Colombia | 4.71 | -74.07 | b1-p2-31
 Asunción, Paraguay | -25.31 | -57.64 | b1-p2-32
 Siem Reap, Cambodia | 13.36 | 103.86 | b1-p2-33

@@ -894,3 +894,9 @@ Yêu cầu của chủ dự án và cách làm:
 ## 73. v0.24.2: gọn lại trên điện thoại (2026-12-25)
 
 - Đi hết một bài như người mới, chỉ bằng thao tác chạm, trên màn hình 390 px. Sửa: thẻ “Before you read” sau khi đã đoán chuyển xuống cuối bước Learn words; hàng tên từ, phiên âm và Known nằm trên một dòng, liên kết Cambridge xuống cạnh Show meaning; câu Listen and compare có nút nghe ở bên trái và không lặp tiêu đề từng thẻ; lời hướng dẫn chạm ở bước đọc thu lại thành một dòng sau ba chuyện đầu.
+
+## 74. v0.25: tìm câu (“How do people say it?”) (2026-12-25)
+
+- Tìm trong toàn bộ khoảng 26.000 câu có bản dịch của web (bài đọc, ví dụ của từ, câu mẫu email, Mix-ups). Gõ tiếng Anh: khớp mọi dạng của từ (depend → depends, depended), kèm các từ hay đứng ngay trước và ngay sau, bấm vào để thu hẹp. Gõ tiếng Việt: tìm trong bản dịch để thấy câu tiếng Anh tương ứng. Câu của chuyện đã học đứng trước.
+- Vào từ: ô tìm kiếm chung, Writing desk, trang của từng từ (More sentences). Không thêm mục trên thanh chính.
+- Lý do: khi viết, người học A2 thường biết từ nhưng không biết từ đó đi với từ nào. Đây là công cụ tra khi viết, không có câu hỏi hay điểm.

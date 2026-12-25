@@ -475,3 +475,5 @@ details.note summary{cursor:pointer;font-weight:600}
 @media (max-width:560px){ .lw>.rowg:first-child{flex-wrap:nowrap;gap:.5rem} .lw>.rowg:first-child .ipa{min-width:0;overflow:hidden;text-overflow:ellipsis} .lw>.rowg:first-child .btn.ghost:last-child{padding-inline:.4rem} }
 .spotr{display:grid;grid-template-columns:auto 1fr;gap:.8rem;align-items:start} .taps summary{cursor:pointer}
 .qcard:has(.spotr)~.qcard:has(.spotr)>.eyebrow{display:none}
+/* sentence search */
+.ssr{display:grid;gap:1.1rem;margin-top:.6rem} .ssr p{margin:0} .ssr .vi{margin-top:.2rem}

@@ -93,16 +93,16 @@ function render() {
   document.querySelectorAll('.qcard[data-q] [data-cz]').forEach(x => { const r = runs.get(x.closest('.qcard').dataset.q); if (r && !r.done) r.fill[+x.dataset.cz] = x.value; });
   const c = S.cur, v = c.v;
   applyTheme();
-  const sec = v === 'reading' && c.level === CAR ? 'career' : { review: 'today', scan: 'vocab', listen: 'reading', desk: 'progress', back: 'progress', themes: 'vocab', sounds: 'vocab', mix: 'vocab', nums: 'vocab' }[v] || v;
-  const noList = ['review', 'scan', 'listen', 'progress', 'desk', 'back', 'themes', 'sounds', 'mix', 'nums'].includes(v) || (v === 'reading' && !c.rid);
+  const sec = v === 'reading' && c.level === CAR ? 'career' : { review: 'today', scan: 'vocab', listen: 'reading', desk: 'progress', back: 'progress', themes: 'vocab', sounds: 'vocab', mix: 'vocab', nums: 'vocab', sents: 'vocab' }[v] || v;
+  const noList = ['review', 'scan', 'listen', 'progress', 'desk', 'back', 'themes', 'sounds', 'mix', 'nums', 'sents'].includes(v) || (v === 'reading' && !c.rid);
   const detail = !((v === 'vocab' && !c.w) || (v === 'grammar' && !c.gid) || (v === 'reading' && !c.rid));
   const focus = v === 'reading' && c.rid && c.focus;
-  const canBack = (v === 'vocab' && c.w) || (v === 'grammar' && c.gid) || (v === 'reading' && (c.rid || c.tid)) || v === 'listen' || v === 'scan' || v === 'desk' || v === 'back' || v === 'themes' || v === 'sounds' || v === 'mix' || v === 'nums' || v === 'settings' || v === 'info';
+  const canBack = (v === 'vocab' && c.w) || (v === 'grammar' && c.gid) || (v === 'reading' && (c.rid || c.tid)) || v === 'listen' || v === 'scan' || v === 'desk' || v === 'back' || v === 'themes' || v === 'sounds' || v === 'mix' || v === 'nums' || v === 'sents' || v === 'settings' || v === 'info';
   let wait = null; const soft = f => { try { return f(); } catch (e) { if (e !== EI.WAIT) throw e; wait = EI.waitId; return '<div class="page">' + (partErr ? '<p class="vi">Không tải được nội dung chuyện này. Kiểm tra mạng rồi thử lại.</p><div><button class="btn primary" data-a="again">Try again</button></div>' : '<p class="vi">Loading the story…</p>') + '</div>'; } };
   const listH = noList ? '' : soft(listHTML), mainH = soft(mainHTML);
   $('#app').innerHTML =
     '<div class="shell s-' + sec + (noList ? ' no-list' : '') + (detail ? ' detail' : '') + (focus ? ' focus' : '') + '">' +
-    '<header class="topbar">' + (canBack ? '<button class="btn ghost small" data-a="back" aria-label="Back">' + (['desk', 'back', 'themes', 'sounds', 'mix', 'nums'].includes(v) ? 'Back' : 'List') + '</button>' : '') +
+    '<header class="topbar">' + (canBack ? '<button class="btn ghost small" data-a="back" aria-label="Back">' + (['desk', 'back', 'themes', 'sounds', 'mix', 'nums', 'sents'].includes(v) ? 'Back' : 'List') + '</button>' : '') +
       '<div class="brand">English <span>Improve</span></div>' + navHTML() +
       '<button class="btn icon ghost" data-a="search" aria-label="Search">' + ic('search') + '</button><button class="btn icon ghost" data-a="go" data-v="settings" aria-label="Settings">' + ic('gear') + '</button>' +
       '<button class="btn icon ghost" data-a="go" data-v="info" aria-label="Info">' + ic('info') + '</button><span class="ver" title="Version of the app">' + EI.VERSION + '</span></header>' +
@@ -146,6 +146,7 @@ function mainHTML() {
     case 'sounds': return vSounds();
     case 'mix': return vMix();
     case 'nums': return vNums();
+    case 'sents': return vSents();
     case 'back': return EI.rById(c.rid) ? vBack() : vDesk();
     case 'vocab': return c.w && EI.W[c.w] ? vWord(EI.W[c.w]) : page('<div class="ph"><h1>Vocabulary</h1></div><p class="vi">Chọn một từ ở cột bên trái để xem chi tiết.</p>' + wordsHTML());
     case 'scan': return vScan();
@@ -579,7 +580,7 @@ function vWord(e) {
   const sos = ['th', 'dh', 'start-cluster', 'end-cluster', 'dark-l', 'voiced', 'sh', 'ch', 'ae', 'ee', 'final-s', 'rl'].map(EI.soundOf).filter(x => x && x.re.test(e.ipa)).slice(0, 3);
   const mx = EI.mixFor(e.hw); if (mx.length) h += '<div class="rowg"><span class="small muted">Easy to mix up:</span>' + mx.map(g => '<button class="chip" data-a="mix" data-g="' + g.id + '">' + esc(g.title) + '</button>').join('') + '</div>';
   if (sos.length) h += '<div class="rowg"><span class="small muted">Watch these sounds:</span>' + sos.map(x => '<button class="chip" data-a="sound" data-s="' + x.id + '">' + esc(x.vi) + '</button>').join('') + '</div>';
-  h += '<div class="rowg"><button class="btn" data-a="wReview" data-w="' + esc(e.w) + '">Review</button><button class="btn' + (st === 'Known' ? ' on' : '') + '" data-a="wKnown" data-w="' + esc(e.w) + '">' + (st === 'Known' ? 'Known ✓ (tap to undo)' : 'Known') + '</button></div>' +
+  h += '<div class="rowg"><button class="btn" data-a="wReview" data-w="' + esc(e.w) + '">Review</button><button class="btn" data-a="ssq" data-q="' + esc(e.hw) + '">More sentences</button><button class="btn' + (st === 'Known' ? ' on' : '') + '" data-a="wKnown" data-w="' + esc(e.w) + '">' + (st === 'Known' ? 'Known ✓ (tap to undo)' : 'Known') + '</button></div>' +
     '<p class="vi">Review: đưa từ vào hàng ôn ngay hôm nay. Known: bỏ từ khỏi hàng ôn.</p>';
   const met = metIn(e), rest = e.rids.filter(id => !EI.lessonDone(id));
   h += '<section class="card"><h3>In stories</h3>' + (met.length ? '<p class="vi">Bạn đã gặp từ này trong ' + met.length + ' chuyện:</p>' + met.slice(0, 6).map(m => '<div class="met"><a href="#" class="small" data-a="openR" data-id="' + m.r.id + '">' + esc(m.r.title) + '</a>' + metQ(m, viOpen) + '</div>').join('') : e.rids.length ? '' : '<p class="vi">Chưa có bài đọc nào dùng từ này.</p>') +
@@ -1363,6 +1364,22 @@ function vNums() {
 A.nub = d => { numOpen.add(d.id); keep(); };
 A.nuall = () => { if (numOpen.size) numOpen = new Set(); else for (let i = 0; i < 8; i++) for (let k = 0; k < 4; k++) numOpen.add(i + '-' + k); keep(); };
 
+/* ================= sentence search: how do people really say it? ================= */
+let sentN = 20, ssT = 0;
+function sentRows() {
+  const q = S.cur.q || '', x = EI.sentFind(q); if (!x) return '<p class="vi">Ví dụ: <a href="#" data-a="ssq" data-q="depend on">depend on</a>, <a href="#" data-a="ssq" data-q="make a decision">make a decision</a>, <a href="#" data-a="ssq" data-q="interested">interested</a>, <a href="#" data-a="ssq" data-q="chờ">chờ</a>, <a href="#" data-a="ssq" data-q="càng">càng</a></p>';
+  if (!x.hits.length) return '<p class="vi">Không có câu nào. Thử ít từ hơn, hoặc gõ nghĩa tiếng Việt.' + (EI.allIn ? '' : ' Một số chuyện còn đang tải.') + '</p>';
+  const chips = (t, xs, f) => xs.length ? '<div class="rowg"><span class="small muted">' + t + '</span>' + xs.map(([w, n]) => '<button class="chip" data-a="ssq" data-q="' + esc(f(w)) + '">' + esc(w) + ' <span class="num muted">' + n + '</span></button>').join('') + '</div>' : '', nq = q.trim(), hl = (t, h) => esc(t.slice(0, h.i)) + '<b>' + esc(t.slice(h.i, h.i + h.n)) + '</b>' + esc(t.slice(h.i + h.n));
+  return '<p class="small muted num">' + x.hits.length.toLocaleString('en-US') + (x.hits.length > 1 ? ' sentences' : ' sentence') + (x.vi ? ' · tìm trong bản dịch' : '') + '</p>' + chips('Words before:', x.bef, w => w + ' ' + nq) + chips('Words after:', x.aft, w => nq + ' ' + w) +
+    '<div class="ssr">' + x.hits.slice(0, sentN).map(h => '<div><p class="exq">' + (x.vi ? esc(h.s.en) : hl(h.s.en, h)) + ' ' + hearB(h.s.en) + '</p><p class="vi">' + (x.vi && h.s.vi.length === h.s.vi.normalize('NFC').length ? hl(h.s.vi, h) : esc(h.s.vi)) + '</p><p class="small muted">' + (h.s.r ? '<a href="#" data-a="openR" data-id="' + h.s.r.id + '">' + esc(h.s.r.title) + '</a> · ' + lvName(h.s.r.level) + (EI.lessonDone(h.s.r.id) ? ' · read ✓' : '') : esc(h.s.src)) + '</p></div>').join('') + '</div>' + (x.hits.length > sentN ? '<div class="rowg"><button class="btn" data-a="ssMore">Show more</button></div>' : '');
+}
+function vSents() {
+  return page('<div class="ph"><h1>How do people say it?</h1></div><p class="vi">Tìm trong mọi câu của web: gõ một từ hoặc cụm từ tiếng Anh để xem người ta dùng nó với từ nào, hoặc gõ tiếng Việt để xem câu tiếng Anh tương ứng.</p><label class="fq">' + ic('search') + '<input type="search" id="ssq" placeholder="depend on, chờ, …" autocomplete="off" autocapitalize="off" aria-label="Find sentences" value="' + esc(S.cur.q || '') + '"></label><div id="ssrows">' + sentRows() + '</div>');
+}
+const ssPaint = () => { const b = $('#ssrows'); if (b) b.innerHTML = sentRows(); };
+A.ssq = d => { const from = S.cur.v === 'sents' ? S.cur.from : d.from === 'desk' ? { v: 'desk' } : null; A.closeModal(); sentN = 20; go(Object.assign({ v: 'sents', q: d.q || '' }, from ? { from } : {})); if (!d.q) { const x = $('#ssq'); if (x) x.focus(); } };
+A.ssMore = () => { sentN += 30; ssPaint(); };
+
 /* ================= writing: check my text, writing desk, write it back ================= */
 // The checker (js/check.js and its word list, about 90 KB) is only loaded when it is used for the first time.
 let CK = null, ckP = null;   // the last check: { id, text, xs }
@@ -1396,7 +1413,7 @@ function vCareer() {
 }
 function vDesk() {
   return page('<div class="ph"><h1>Writing desk</h1></div><p class="vi">Dán hoặc viết một email, một đoạn báo cáo. Máy tìm các lỗi người Việt hay mắc và lỗi chính tả ngay trên thiết bị này: không gửi đi đâu, không lưu lại, không chấm điểm.</p><textarea id="deskt" rows="10" aria-label="Your text" placeholder="Dear Ms. Lee, …">' + esc(deskT) + '</textarea>' + ckBtn('deskt') +
-    '<div class="rowg"><button class="btn" data-a="deskCopy">Copy the text</button><button class="btn ghost" data-a="deskClear">Clear</button></div>' +
+    '<div class="rowg"><button class="btn" data-a="deskCopy">Copy the text</button><button class="btn ghost" data-a="deskClear">Clear</button><button class="btn ghost" data-a="ssq" data-from="desk">' + ic('search') + 'How do people say it?</button></div>' +
     '<section class="plain"><h2>Lines for work emails</h2><p class="vi">Bấm một câu để đưa vào chỗ con trỏ trong bài; phần trong [ngoặc vuông] thay bằng số liệu của bạn.</p>' + EI.PH.map((g, i) => '<details class="card phr"' + (deskO.has(i) ? ' open' : '') + ' data-phr="' + i + '"><summary><b>' + esc(g.title) + '</b> <span class="vi">' + esc(g.vi) + '</span></summary>' + g.ls.map(l => '<div class="phl"><button data-a="deskAdd" data-t="' + esc(l[0]) + '"><b>' + esc(l[0]) + '</b><span class="vi">' + esc(l[1]) + '</span></button><button class="btn icon ghost wsay" data-a="say" data-t="' + esc(l[0].replace(/[[\]]/g, '')) + '" aria-label="Hear the sentence">' + ic('phones') + '</button></div>').join('') + '</details>').join('') + '</section>' + backShelf());
 }
 A.deskCopy = () => { const t = $('#deskt').value; if (navigator.clipboard) navigator.clipboard.writeText(t).then(() => toast('Copied.'), () => toast('Copy was blocked. Select the text and copy it yourself.')); };
@@ -1592,13 +1609,14 @@ function paintSearch(q) {
   b.innerHTML = (sec('Stories', x.st, r => '<button class="sr" data-a="sGo" data-k="r" data-id="' + r.id + '">' + thumb(r) + '<span><b>' + esc(r.title) + '</b><small>' + lvName(r.level) + ' · ' + esc(r.era) + (EI.lessonDone(r.id) ? ' · read ✓' : '') + '</small></span></button>', 8) +
     sec('Words', x.ws, e => '<button class="sr" data-a="sGo" data-k="w" data-id="' + esc(e.w) + '"><span><b>' + esc(e.hw) + '</b> <span class="vi">' + esc(e.vi) + '</span><small>' + lvName(e.level) + ' · ' + esc(e.pos) + '</small></span></button>', 8) +
     sec('Grammar', x.gs, g => '<button class="sr" data-a="sGo" data-k="g" data-id="' + g.id + '"><span><b>' + esc(g.title) + '</b><small>' + g.level + ' · ' + esc(g.vi) + '</small></span></button>', 6)) || '<p class="vi">Không tìm thấy gì.</p>';
+  b.innerHTML += '<div class="rowg"><button class="btn small" data-a="ssq" data-q="' + esc(q.trim()) + '">Sentences with “' + esc(q.trim()) + '”</button></div>';
 }
 A.sGo = d => { A.closeModal(); if (d.k === 'r') A.openR({ id: d.id }); else if (d.k === 'w') go({ v: 'vocab', lv: EI.W[d.id].level, per: 20, pg: 1, w: d.id }); else go({ v: 'grammar', gid: d.id }); };
 
 /* ================= events ================= */
 const vLv = () => ((S.cur.v === 'vocab' || S.cur.v === 'scan') && S.cur.lv) || lastLv || 'A2';
 A.go = d => go(d.v === 'vocab' ? { v: 'vocab', lv: vLv(), per: 20, pg: 1 } : d.v === 'scan' ? { v: 'scan', lv: vLv() } : d.v === 'career' ? { v: 'reading', level: CAR } : d.v === 'reading' ? { v: 'reading' } : { v: d.v });
-A.back = () => { const c = S.cur; if (c.v === 'vocab') go(Object.assign({}, c, { w: null })); else if (c.v === 'grammar') go({ v: 'grammar' }); else if (c.v === 'reading') c.level === CAR ? go({ v: 'reading', level: CAR }) : c.tr && c.rid ? A.trail({ id: c.tr }) : c.tid ? A.libTab({ t: 'trails' }) : (go({ v: 'reading', tab: c.from || 'stories' }), ($('#main').scrollTop = libPos[c.from || 'stories'] || 0)); else if (c.v === 'listen' && c.tr) A.trail({ id: c.tr }); else if (c.v === 'sounds') go(c.s ? { v: 'sounds' } : { v: 'vocab', lv: vLv(), per: 20, pg: 1 }); else if (c.v === 'nums') go({ v: 'vocab', lv: vLv(), per: 20, pg: 1 }); else if (c.v === 'mix') go(c.g ? { v: 'mix' } : { v: 'vocab', lv: vLv(), per: 20, pg: 1 }); else if (c.v === 'themes') go(c.t ? { v: 'themes' } : { v: 'vocab', lv: vLv(), per: 20, pg: 1 }); else if (c.v === 'desk') go({ v: 'progress', tab: 'writing' }); else if (c.v === 'back') go(c.from === 'reading' ? { v: 'reading', level: EI.rById(c.rid).level, rid: c.rid } : c.from === 'desk' ? { v: 'desk' } : { v: 'progress', tab: 'writing' }); else if (c.v === 'scan') go({ v: 'vocab', lv: vLv(), per: 20, pg: 1 }); else go({ v: 'today' }); };
+A.back = () => { const c = S.cur; if (c.v === 'vocab') go(Object.assign({}, c, { w: null })); else if (c.v === 'grammar') go({ v: 'grammar' }); else if (c.v === 'reading') c.level === CAR ? go({ v: 'reading', level: CAR }) : c.tr && c.rid ? A.trail({ id: c.tr }) : c.tid ? A.libTab({ t: 'trails' }) : (go({ v: 'reading', tab: c.from || 'stories' }), ($('#main').scrollTop = libPos[c.from || 'stories'] || 0)); else if (c.v === 'listen' && c.tr) A.trail({ id: c.tr }); else if (c.v === 'sounds') go(c.s ? { v: 'sounds' } : { v: 'vocab', lv: vLv(), per: 20, pg: 1 }); else if (c.v === 'sents' && c.from) go(c.from); else if (c.v === 'nums' || c.v === 'sents') go({ v: 'vocab', lv: vLv(), per: 20, pg: 1 }); else if (c.v === 'mix') go(c.g ? { v: 'mix' } : { v: 'vocab', lv: vLv(), per: 20, pg: 1 }); else if (c.v === 'themes') go(c.t ? { v: 'themes' } : { v: 'vocab', lv: vLv(), per: 20, pg: 1 }); else if (c.v === 'desk') go({ v: 'progress', tab: 'writing' }); else if (c.v === 'back') go(c.from === 'reading' ? { v: 'reading', level: EI.rById(c.rid).level, rid: c.rid } : c.from === 'desk' ? { v: 'desk' } : { v: 'progress', tab: 'writing' }); else if (c.v === 'scan') go({ v: 'vocab', lv: vLv(), per: 20, pg: 1 }); else go({ v: 'today' }); };
 const runOf = el => { const qc = el.closest && el.closest('.qcard[data-q]'); return qc ? runs.get(qc.dataset.q) || null : null; };
 document.addEventListener('click', e => {
   if (lp.fired) { lp.fired = false; e.preventDefault(); return; }
@@ -1625,6 +1643,7 @@ document.addEventListener('input', e => {
   else if (t.id === 'deskt') deskT = t.value;
   else if (t.dataset.bk != null) bkRead();
   else if (t.id === 'sq') paintSearch(t.value);
+  else if (t.id === 'ssq') { S.cur.q = t.value; sentN = 20; clearTimeout(ssT); ssT = setTimeout(ssPaint, 220); }
   else if (t.dataset.rv != null) { if (rvm) rvm.val[t.dataset.rv] = t.value; }
   else if (t.dataset.ws != null) { const W = wsOf(); if (W) (W.val || (W.val = {}))[t.dataset.ws] = t.value; }
   else if (t.id === 'vq') { S.cur.q = t.value; S.cur.pg = 1; $('#vrows').innerHTML = vRows(); }
@@ -1704,7 +1723,7 @@ const partP = new Map(); let partErr = false;
 const loadPart = x => { if (!partP.has(x.f)) { const q = loadScripts([x.f]); partP.set(x.f, q); q.catch(() => partP.delete(x.f)); } return partP.get(x.f); };
 function partOf(id) { const x = (EI.parts || []).find(x => x.ids.includes(id)); return !x || EI.has(id) ? Promise.resolve() : loadPart(x).then(() => { if (!EI.has(id)) throw new Error('story missing'); }); }
 const act = f => { try { f(); } catch (e) { if (e !== EI.WAIT) throw e; toast('Đang tải nội dung…'); partOf(EI.waitId).then(() => act(f), () => toast('Không tải được. Kiểm tra mạng rồi thử lại.')); } };
-const loadRest = async () => { for (const x of EI.parts || []) await loadPart(x).catch(() => {}); EI.allIn = true; };
+const loadRest = async () => { for (const x of EI.parts || []) await loadPart(x).catch(() => {}); EI.allIn = true; if (S.cur.v === 'sents') ssPaint(); };
 function boot() {
   EI.index(); EI.load(); S = EI.S; if (EI.dropOldLessons()) EI.save(); EI.audio.init();
   const c = S.cur || {}; // reopen exactly where the learner left off

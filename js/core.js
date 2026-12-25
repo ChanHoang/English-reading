@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.24.2';
+EI.VERSION = 'v0.25';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -528,6 +528,46 @@ EI.search = q => {
   const en = wr.filter(x => x[1] === 2 || x[1] === 3).map(x => flat(x[0].hw));   // a Vietnamese word also finds the stories with its English word in the title
   return { ws, st: by(EI.R.map(r => { const k = F.story(r); return [r, k !== 1 && en.some(h => (' ' + EI.storyParts(r)[0][1].replace(/[^a-z0-9' ]/g, ' ') + ' ').includes(' ' + h + ' ')) ? 1.5 : k]; })),
     gs: EI.G.filter(g => { const x = n(g.title + ' ' + g.vi); return F.ts.every(t => has(x, t)); }) };
+};
+/* ---------- sentence search: how do people really say it? ----------
+   All sentences of the stories, the word examples, the email lines and the mix-ups, with their translations. English words match in every form
+   (decide = decided); a Vietnamese phrase is looked up in the translations. Also counts which words stand just before and after. */
+const IRV = {}; ('be am is are was were been|have has had|do does did done|go goes went gone|say said|tell told|speak spoke spoken|see saw seen|take took taken|give gave given|get got gotten|make made|know knew known|think thought|come came|find found|leave left|feel felt|put|bring brought|begin began begun|keep kept|hold held|write wrote written|stand stood|hear heard|let|mean meant|set|meet met|run ran|pay paid|sit sat|lead led|grow grew grown|lose lost|fall fell fallen|send sent|build built|draw drew drawn|break broke broken|spend spent|cut|rise rose risen|drive drove driven|buy bought|wear wore worn|choose chose chosen|eat ate eaten|win won|teach taught|catch caught|fight fought|throw threw thrown|sell sold|fly flew flown|show showed shown|understand understood|become became|sleep slept|steal stole stolen|hide hid hidden|forget forgot forgotten|ring rang rung|sing sang sung|swim swam swum|drink drank drunk|bite bit bitten|shake shook shaken|wake woke woken|ride rode ridden|lend lent|deal dealt|dig dug|hang hung|bend bent|burn burned burnt|learn learned learnt|this these|that those|man men|woman women|child children|foot feet|tooth teeth|mouse mice|person people|good better best|bad worse worst|a an').split('|').forEach(l => { const ws = l.split(' '); ws.forEach(w => { IRV[w] = ws[0]; }); });
+const lemC = new Map(), lem = w => { let x = lemC.get(w); if (x === undefined) { x = IRV[w] || EI.lemma(w) || w.replace(/(ies|ied)$/, 'y').replace(/(?<=[a-z]{3})(es|ed|ing|s)$/, ''); lemC.set(w, x); } return x; };
+let SENTS = null;
+EI.sentAll = () => {
+  if (SENTS) return SENTS; const out = [], seen = new Set(), add = (en, vi, r, src) => { if (!en || !vi || seen.has(en)) return; seen.add(en); out.push({ en, vi, r, src, lo: low(en) }); };
+  EI.R.forEach(r => { if (EI.has(r.id)) r.S.forEach(o => add(o.plain, o.vi, r, null)); });   // on the site the stories arrive in parts
+  Object.values(EI.W).forEach(e => add(e.exPlain, e.exVi, null, 'Example · ' + e.hw)); EI.PH.forEach(g => g.ls.forEach(l => add(l[0].replace(/[[\]]/g, ''), l[1].replace(/[[\]]/g, ''), null, 'Work email'))); EI.MX.forEach(g => g.items.forEach(x => add(x.ex, x.vi, null, 'Mix-ups')));
+  return (SENTS = EI.allIn ? out : null) || out;
+};
+const SWORD = /[\p{L}\p{N}]+(?:['’-][\p{L}\p{N}]+)*/gu;
+EI.sentFind = q => {
+  const t = low(q).replace(/[.?!…]+$/, ''); if (t.length < 2) return null;
+  const all = EI.sentAll(), qs = (t.match(SWORD) || []), ql = qs.map(lem), hits = [], bef = {}, aft = {};
+  if (!qs.length) return null;
+  const ascii = flat(q) === t, stem = ql.map((l, i) => { let k = 0; while (k < l.length && k < qs[i].length && l[k] === qs[i][k]) k++; return IRV[qs[i]] || k < 2 ? '' : l.slice(0, Math.min(k, 5)); });
+  if (ascii) for (const s of all) {
+    if (!stem.every(x => s.lo.includes(x))) continue;
+    const W = [...s.lo.matchAll(SWORD)]; let at = -1;
+    for (let i = 0; i + ql.length <= W.length && at < 0; i++) if (ql.every((l, k) => W[i + k][0] === qs[k] || lem(W[i + k][0]) === l)) at = i;
+    if (at < 0) continue;
+    const a = W[at], z = W[at + ql.length - 1], end = z.index + z[0].length; hits.push({ s, i: a.index, n: end - a.index, x: s.lo.slice(a.index, end) === t, w: [W[at - 1], W[at + ql.length], a.index, end] });
+  }
+  // “interested” is not “interesting”: when a word in -ed or -ing has enough sentences of its own, only these are shown
+  if (/(ed|ing)$/.test(qs[qs.length - 1]) && hits.filter(h => h.x).length > 4) hits.splice(0, hits.length, ...hits.filter(h => h.x));
+  for (const h of hits) {
+    const s = h.s, [P, N, a0, end] = h.w;
+    const p = P, n = N;
+    if (p && /^\s+$/.test(s.lo.slice(p.index + p[0].length, a0))) bef[p[0]] = (bef[p[0]] || 0) + 1;
+    if (n && /^\s+$/.test(s.lo.slice(end, n.index))) aft[n[0]] = (aft[n[0]] || 0) + 1;
+  }
+  let vi = false;
+  if (!hits.length) { vi = true; const f = ascii ? flat : low, w = f(q), re = new RegExp('(^|[^\\p{L}])' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?=$|[^\\p{L}])', 'u'); for (const s of all) { const v = f(s.vi); if (!v.includes(w)) continue; const m = v.match(re); if (m) { const i = m.index + m[1].length; hits.push({ s, i, n: w.length, x: low(s.vi).slice(i, i + w.length) === t }); } } }
+  const LV3 = { A2: 0, B1: 1, B2: 2, CAREER: 1 }, S = EI.S, rank = h => (h.x ? 0 : 30) + (h.s.r ? (S.lessons[h.s.r.id] && EI.lessonDone(h.s.r.id) ? 0 : 1 + LV3[h.s.r.level]) : 1) * 40 + Math.abs(h.s.en.length - 60) / 2;
+  hits.forEach(h => { h.k = rank(h); }); hits.sort((a, b) => a.k - b.k);
+  const top = o => Object.entries(o).filter(x => x[1] > 1).sort((a, b) => b[1] - a[1]).slice(0, 8);
+  return { vi, hits, bef: top(bef), aft: top(aft) };
 };
 EI.nextGrammar = () => {
   const S = EI.S, left = EI.G.filter(g => !(S.gram[g.id] && S.gram[g.id].done));

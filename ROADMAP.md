@@ -44,6 +44,7 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 | v0.32 | Máy đọc kỹ hơn, đợt ba | Check my text cho bài viết ngắn về chuyện đã đọc (`DECISIONS.md` §88, §90) | Xong (2026-12-25) |
 | v0.33 | Bảy chuyện mới | Có file ghi chép nguồn cho từng dữ kiện (`DECISIONS.md` §94) | Xong (2026-12-25) |
 | v0.34 | Công cụ cho công việc | Build an MSOP step; Words you looked up (`DECISIONS.md` §95) | Xong (2026-12-25) |
+| v0.35 | Viết báo cáo | Write up FAI results; bảng MSOP nhiều kích thước (`DECISIONS.md` §96) | Xong (2026-12-25) |
 
 **Pass 3** (chủ dự án, 2026-11-29): giữ nguyên số từ của mỗi bài Pass 1; thay vì giảm từ, thêm một lượt chuyện mới chỉ dùng từ đã học, chọn chuyện lạ và có ích để đọc thấy hứng thú. Quy định ở `tasks/v0.11.md`.
 
@@ -182,3 +183,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.32.5** (2026-12-25): sửa bốn chuyện mới: bỏ các chi tiết không đối chiếu được với nguồn (`DECISIONS.md` §93).
 - **v0.33** (2026-12-25): bảy chuyện mới: cả nước Thụy Điển đổi bên đường trong một đêm, con dê rơm Gävle, chim B6 bay 11 ngày không nghỉ, Rubik không giải được khối của mình, bóng đèn sáng từ 1901, cái hồ chui xuống mỏ muối, khuôn LEGO trong móng nhà (`DECISIONS.md` §94).
 - **v0.34** (2026-12-25): Build an MSOP step (chọn kích thước, thiết bị, cách đo; máy viết từng bước bằng tiếng Anh và tiếng Việt); Words you looked up ở cuối bài đọc (`DECISIONS.md` §95).
+- **v0.35** (2026-12-25): Write up FAI results (dán số đo, máy viết nhận xét bằng tiếng Anh); bảng MSOP nhiều kích thước chép được sang Excel (`DECISIONS.md` §96).

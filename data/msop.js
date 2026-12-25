@@ -8,12 +8,12 @@ EI.MS_OK = { dia: 'cmm vmm cal pin', shaft: 'cmm vmm cal mic', len: 'cmm vmm cal
 EI.MS_DEF = { no: '1', feat: 'dia', eq: 'cmm', nom: '', up: '', lo: '', side: 'logo', hold: 'fix', soak: '2', dat: 'abc', b: 'line', c: 'point', pts: '8', lev: '2', edge: '1', rep: 'max', dec: '3', n: '5' };
 EI.msop = f0 => {
   const f = Object.assign({}, EI.MS_DEF, f0); if (f.dat === 'no' && /^(pos|pro)$/.test(f.feat)) f.dat = 'abc'; if (/^(par|per)$/.test(f.feat) && f.dat === 'no') f.dat = 'a'; if (/^(cal|dg|pin)$/.test(f.eq)) f.dec = '2';   // these tools read 0.01 mm
-  const F = Object.fromEntries(EI.MS_F[0][2].map(x => [x[0], x])), Q = Object.fromEntries(EI.MS_F[1][2].map(x => [x[0], x])), o = [], add = (en, vi) => o.push([en, vi]);
+  const F = Object.fromEntries(EI.MS_F[0][2].map(x => [x[0], x])), Q = Object.fromEntries(EI.MS_F[1][2].map(x => [x[0], x])), o = [], add = (en, vi, c) => o.push(c ? [en, vi, c] : [en, vi]);   // c: 'before' or 'after' = the same for every dimension of a sheet
   const k = f.feat, e = f.eq, fe = F[k][1], fv = F[k][2], pts = +f.pts || 8, lev = +f.lev || 2, W = n => ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'][n] || String(n), s = (n, w) => W(n) + ' ' + w + (n === 1 ? '' : 's');
   const machine = e === 'cmm' || e === 'vmm', geo = /^(pos|par|per|pro|run)$/.test(k), needD = geo || (machine && f.dat !== 'no'), side = { logo: ['the logo side', 'mặt có logo'], a: ['surface A', 'mặt A'], flat: ['the flat side', 'mặt phẳng'], inner: ['the inner side', 'mặt trong'] }[f.side] || ['the logo side', 'mặt có logo'];
   add('Dimension ' + (f.no || '1') + ': ' + fe + '. Use ' + Q[e][1] + ' with a valid calibration label.', 'Kích thước ' + (f.no || '1') + ': ' + fv + '. Dùng ' + Q[e][2] + ' còn hạn hiệu chuẩn.');
-  if (f.soak !== '0') add('Leave the parts in the measuring room for at least ' + s(+f.soak, 'hour') + ' before you measure them.', 'Để chi tiết trong phòng đo ít nhất ' + f.soak + ' giờ trước khi đo.');
-  add('Clean the part and check that there is no flash or dust on the measured area.', 'Lau sạch chi tiết và kiểm tra vùng đo không có ba via hay bụi.');
+  if (f.soak !== '0') add('Leave the parts in the measuring room for at least ' + s(+f.soak, 'hour') + ' before you measure them.', 'Để chi tiết trong phòng đo ít nhất ' + f.soak + ' giờ trước khi đo.', 'before');
+  add('Clean the part and check that there is no flash or dust on the measured area.', 'Lau sạch chi tiết và kiểm tra vùng đo không có ba via hay bụi.', 'before');
   if (e === 'cmm' || e === 'cg') { add('Place the part on the ' + (e === 'cg' ? 'gauge' : 'fixture') + ' with ' + side[0] + ' facing up. Make sure that it sits flat.', 'Đặt chi tiết lên ' + (e === 'cg' ? 'gauge' : 'đồ gá') + ', ' + side[1] + ' hướng lên. Bảo đảm chi tiết nằm sát.'); if (f.hold === 'clamp') add('Clamp the part lightly, so that it does not move or bend.', 'Kẹp nhẹ để chi tiết không xê dịch và không bị cong.'); else add('Do not clamp the part. Measure it in the free state.', 'Không kẹp chi tiết. Đo ở trạng thái tự do.'); }
   if (e === 'vmm') { add('Place the part on the glass stage with ' + side[0] + ' facing up.', 'Đặt chi tiết lên bàn kính, ' + side[1] + ' hướng lên.'); add('Adjust the light and the focus until the edge is sharp.', 'Chỉnh đèn và lấy nét tới khi cạnh hiện rõ.'); }
   if (e === 'cal') add('Close the jaws and check that the caliper shows zero.', 'Đóng hai mỏ đo và kiểm tra thước cặp chỉ 0.');
@@ -49,8 +49,14 @@ EI.msop = f0 => {
     const one = e === 'pin' || (machine && /^(pos|fla|par|per|pro|ang|rad)$/.test(k)) || (e === 'hg' && /^(fla|par)$/.test(k)); add('Report ' + (one ? 'the result' : R[0]) + ' in ' + (k === 'ang' ? 'degrees' : 'millimeters') + ', with ' + (+f.dec === 2 ? 'two' : 'three') + ' decimal places.', 'Ghi ' + (one ? 'kết quả' : R[1]) + ' theo ' + (k === 'ang' ? 'độ' : 'milimét') + ', lấy ' + f.dec + ' chữ số thập phân.'); }
   const num = x => { const v = parseFloat(String(x).replace(',', '.')); return isFinite(v) ? v : null; }, N = num(f.nom), U = num(f.up), Lo = num(f.lo), dp = Math.max(...[f.nom, f.up, f.lo].map(x => (String(x).replace(',', '.').split('.')[1] || '').length), 0), u = k === 'ang' ? ' degrees' : ' mm', uv = k === 'ang' ? ' độ' : ' mm', dv = x => x.toFixed(dp).replace('.', ',');
   if (e !== 'cg') { if (/^(pos|fla|par|per|pro|run|rou)$/.test(k)) { if (U !== null) add('The result must not be larger than ' + U.toFixed(dp) + ' mm.', 'Kết quả không được lớn hơn ' + dv(U) + ' mm.'); }
-    else if (N !== null && U !== null && Lo !== null) { const a = N - Math.abs(Lo), b = N + Math.abs(U); add('The result must be between ' + a.toFixed(dp) + ' and ' + b.toFixed(dp) + u + '.', 'Kết quả phải nằm trong khoảng ' + dv(a) + ' tới ' + dv(b) + uv + '.'); } }
-  add('Measure ' + s(+f.n || 5, 'part') + ' from each cavity and fill in the FAI report.', 'Đo ' + (f.n || 5) + ' chi tiết của mỗi cavity và điền vào báo cáo FAI.');
-  add('If a result is out of tolerance, measure the part again. If it is still out, keep the part and inform the quality engineer.', 'Nếu kết quả ngoài dung sai, đo lại chi tiết. Nếu vẫn ngoài, giữ chi tiết lại và báo kỹ sư chất lượng.');
+    else if (N !== null && U !== null && Lo !== null) { const a = /^\s*\+/.test(f.lo) ? N + Lo : N - Math.abs(Lo), b = N + Math.abs(U); add('The result must be between ' + a.toFixed(dp) + ' and ' + b.toFixed(dp) + u + '.', 'Kết quả phải nằm trong khoảng ' + dv(a) + ' tới ' + dv(b) + uv + '.'); } }
+  add('Measure ' + s(+f.n || 5, 'part') + ' from each cavity and fill in the FAI report.', 'Đo ' + (f.n || 5) + ' chi tiết của mỗi cavity và điền vào báo cáo FAI.', 'after');
+  add('If a result is out of tolerance, measure the part again. If it is still out, keep the part and inform the quality engineer.', 'Nếu kết quả ngoài dung sai, đo lại chi tiết. Nếu vẫn ngoài, giữ chi tiết lại và báo kỹ sư chất lượng.', 'after');
   return o;
+};
+/* a whole sheet: the common steps once, then the steps of each dimension. Rows: [dimension, equipment, step, English, Vietnamese] */
+EI.msopSheet = fs => {
+  if (!fs.length) return []; const all = fs.map(f => EI.msop(f)), uniq = c => { const seen = new Set(), o = []; all.forEach(xs => xs.forEach(x => { if (x[2] === c && !seen.has(x[0])) { seen.add(x[0]); o.push(x); } })); return o; }, rows = [];
+  const lab = (i, f) => { const F = Object.assign({}, EI.MS_DEF, f); return [F.no, EI.MS_F[1][2].find(x => x[0] === F.eq)[1].replace(/^a /, '')]; };
+  uniq('before').forEach((x, i) => rows.push(['General', '', i + 1, x[0], x[1]])); fs.forEach((f, i) => all[i].filter(x => !x[2]).forEach((x, j) => rows.push([...lab(i, f), j + 1, x[0], x[1]]))); uniq('after').forEach((x, i) => rows.push(['After measuring', '', i + 1, x[0], x[1]])); return rows;
 };

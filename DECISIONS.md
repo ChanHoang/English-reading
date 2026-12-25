@@ -1018,3 +1018,10 @@ Yêu cầu của chủ dự án và cách làm:
 - **Words you looked up**: từ bấm trong lúc đọc được nhớ theo bài (`tp`) và liệt kê ở cuối bài, kèm câu có từ đó; thêm vào sổ từ bằng một lần bấm. Không phải bài tập, không chấm.
 - Nhãn số phiên bản trên thanh đầu có thể co lại, để thanh này không tràn ở màn hình hẹp.
 - Hình của b1-p2-41 là sơ đồ tiếng Ý và lộ trước diễn biến, nên đổi từ khóa tìm; b1-p2-40 chưa có hình, cũng đổi từ khóa.
+
+## 96. v0.35: Write up FAI results, bảng MSOP nhiều kích thước (2026-12-25)
+
+- **Write up FAI results** (`data/fai.js`): dán số đo, mỗi dòng một cavity (chép thẳng từ Excel được, nhận cả dấu phẩy thập phân và tên “Cav 2:”). Máy tính min, max, trung bình, số mẫu ngoài dung sai và viết nhận xét tiếng Anh kèm tiếng Việt. Số đo **không được lưu, không đồng bộ**, vì đó là dữ liệu công ty.
+- Máy chỉ làm phép tính và câu chữ. Câu “đã đo lại” chỉ xuất hiện khi người dùng chọn “rồi”. Không tính Cpk từ vài mẫu. Câu “cần nhỏ hơn khoảng …” nói về kích thước chi tiết, không nói sửa thép thế nào.
+- Phép tính được so với một cách tính độc lập trên 20.000 bộ số ngẫu nhiên: không lệch lần nào.
+- **Bảng MSOP**: thêm nhiều kích thước vào một bảng; bước chung viết một lần ở đầu và cuối; chép sang Excel thành năm cột.

@@ -1354,16 +1354,16 @@ EI.imgIndex = {
 },
 "a2-p2-51": {
 "f": "a2-p2-51.webp",
-"v": "4bf15e9a",
+"v": "2c72eed7",
 "w": 960,
-"h": 640,
-"t": "Volcanic Landscapes of La Gomera 11.jpg",
-"by": "Axel Brocke (abrocke on Flickr) https://www.flickr.com/people/abrocke/",
-"lic": "CC BY-SA 2.0",
-"lu": "https://creativecommons.org/licenses/by-sa/2.0",
-"src": "https://commons.wikimedia.org/wiki/File:Volcanic_Landscapes_of_La_Gomera_11.jpg",
-"q": "La Gomera barranco landscape",
-"tv": "4bf15e9a"
+"h": 382,
+"t": "Valle Gran Rey - La Gomera 01.jpg",
+"by": "Llez",
+"lic": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Valle_Gran_Rey_-_La_Gomera_01.jpg",
+"q": "Valle Gran Rey La Gomera",
+"tv": "2c72eed7"
 },
 "a2-p3-01": {
 "f": "a2-p3-01.webp",

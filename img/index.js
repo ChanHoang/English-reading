@@ -1339,6 +1339,32 @@ EI.imgIndex = {
 "q": "termite mound Burkina Faso",
 "tv": "a6f1b09f"
 },
+"a2-p2-50": {
+"f": "a2-p2-50.webp",
+"v": "0c7e6df2",
+"w": 850,
+"h": 523,
+"t": "Friendly Floatees.png",
+"by": "NordNordWest",
+"lic": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Friendly_Floatees.png",
+"q": "Friendly Floatees",
+"tv": "0c7e6df2"
+},
+"a2-p2-51": {
+"f": "a2-p2-51.webp",
+"v": "4bf15e9a",
+"w": 960,
+"h": 640,
+"t": "Volcanic Landscapes of La Gomera 11.jpg",
+"by": "Axel Brocke (abrocke on Flickr) https://www.flickr.com/people/abrocke/",
+"lic": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Volcanic_Landscapes_of_La_Gomera_11.jpg",
+"q": "La Gomera barranco landscape",
+"tv": "4bf15e9a"
+},
 "a2-p3-01": {
 "f": "a2-p3-01.webp",
 "v": "e4d71b28",
@@ -2666,8 +2692,17 @@ EI.imgIndex = {
 "tv": "527120f5"
 },
 "b1-p2-31": {
-"q": "Bogotá street traffic crosswalk",
-"f": ""
+"f": "b1-p2-31.webp",
+"v": "8c6b2c6d",
+"w": 960,
+"h": 720,
+"t": "Carrera Séptima BOGOTÁ - COLOMBIA.jpg",
+"by": "I.D. R.J.",
+"lic": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Carrera_S%C3%A9ptima_BOGOT%C3%81_-_COLOMBIA.jpg",
+"q": "Carrera Séptima Bogotá",
+"tv": "8c6b2c6d"
 },
 "b1-p2-32": {
 "f": "b1-p2-32.webp",
@@ -2683,8 +2718,17 @@ EI.imgIndex = {
 "tv": "14230ddb"
 },
 "b1-p2-33": {
-"q": "APOPO HeroRAT African giant pouched rat",
-"f": ""
+"f": "b1-p2-33.webp",
+"v": "4683c50e",
+"w": 960,
+"h": 715,
+"t": "Cricetomys gambianus as a captive pet.jpg",
+"by": "Louisvarley",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Cricetomys_gambianus_as_a_captive_pet.jpg",
+"q": "Cricetomys",
+"tv": "4683c50e"
 },
 "b1-p2-34": {
 "f": "b1-p2-34.webp",

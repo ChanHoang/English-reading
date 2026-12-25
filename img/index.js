@@ -1406,16 +1406,16 @@ EI.imgIndex = {
 },
 "a2-p2-55": {
 "f": "a2-p2-55.webp",
-"v": "c139f4fc",
+"v": "338bce53",
 "w": 960,
-"h": 1280,
-"t": "Spaghetti in Spicy Tomato Sauce with Smoked Fish ready to eat.jpg",
-"by": "NiferO",
-"lic": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Spaghetti_in_Spicy_Tomato_Sauce_with_Smoked_Fish_ready_to_eat.jpg",
-"q": "plate of spaghetti tomato sauce | spaghetti on a plate",
-"tv": "c139f4fc"
+"h": 1060,
+"t": "Drying spaghetti, photo from The Encyclopedia of Food by Artemas Ward.jpg",
+"by": "Artemas Ward",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Drying_spaghetti,_photo_from_The_Encyclopedia_of_Food_by_Artemas_Ward.jpg",
+"q": "drying spaghetti Naples | macaroni drying Naples | pasta drying Italy 19th century | drying macaroni",
+"tv": "338bce53"
 },
 "a2-p3-01": {
 "f": "a2-p3-01.webp",

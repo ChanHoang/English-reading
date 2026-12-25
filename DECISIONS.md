@@ -850,3 +850,10 @@ Yêu cầu của chủ dự án và cách làm:
 - **Write it back** (dịch ngược): đọc bản dịch từng câu của một đoạn đã học, tự viết tiếng Anh, so với câu gốc. Không chấm điểm. Bài viết lưu ở `lessons[id].back`.
 - **Picture dictionary** (`data/themes.js`): 31 chủ đề, 1.950 từ, thêm một chủ đề là 300 từ Career. Từ trừu tượng không rõ chủ đề thì để ngoài. Đây là từ điển để xem, không phải flashcard: nghĩa luôn hiện sẵn, không có lượt hỏi.
 - Bài kiểm tra dài: bỏ dòng tiêu đề lặp và dòng “Answer:” lặp lại phương án đã tô xanh.
+
+## 67. v0.22.1: âm người Việt hay sai, câu mẫu cho email, Career có ảnh (2026-12-25)
+
+- **Sounds** (Vocabulary): 18 điểm phát âm, xếp theo mức gây hiểu nhầm (bỏ âm cuối đứng đầu). Mỗi điểm: cách đặt lưỡi và môi, cặp từ chỉ khác một âm, câu nhiều âm đó, từ trong lộ trình (tìm bằng phiên âm). Dùng giọng đọc sẵn có. Không có lượt đố, không chấm điểm. Trang từ chỉ ra các âm cần để ý của từ đó. Lời giải thích do Claude viết theo hiểu biết chung về ngữ âm Anh-Mỹ, chưa đối chiếu sách.
+- **Lines for work emails** (Writing desk): 45 câu mẫu theo mục đích (gửi báo cáo, báo vấn đề, hỏi về bản vẽ, thống nhất phương pháp đo, báo trễ, trả lời khiếu nại…). Đây là công cụ viết, không phải bài Career mới. Câu mẫu có giọng đọc.
+- Career mở ra bằng thẻ có ảnh như Reading.
+- Rà bằng `js/check.js` toàn bộ 30.656 câu tiếng Anh ngoài bài đọc (nhiệm vụ, câu hỏi, email, định nghĩa): không thấy lỗi thật nào ngoài các phương án cố ý sai; sửa một chữ “kilometres” trong a2-p3-08.

@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.22';
+EI.VERSION = 'v0.22.1';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -67,6 +67,15 @@ EI.PL = [];
 EI.places = txt => txt.trim().split('\n').forEach(l => { const [name, la, lo, ids] = l.split('|').map(x => x.trim()); EI.PL.push({ name, la: la === '' ? null : +la, lo: lo === '' ? null : +lo, ids: ids.split(/\s+/) }); });
 EI.map = m => { EI.MAP = m; };
 /* Picture dictionary: data/themes.js. The CAREER words are one more theme. */
+/* Lines for work emails: data/phrases.js */
+EI.PH = []; EI.phrases = txt => blocks(txt).forEach(([hd, ls]) => { const [title, vi] = hd.split('|').map(x => x.trim()); EI.PH.push({ title, vi, ls: ls.map(l => l.split('|').map(x => x.trim())) }); });
+/* Sounds: data/sounds.js */
+EI.SO = []; EI.sounds = xs => { EI.SO = xs; };
+EI.byHw = h => EI.W[h] || Object.values(EI.W).find(e => e.hw === EI.hw(h));   // a word by its headword, whatever its sense key
+EI.soundOf = id => EI.SO.find(x => x.id === id);
+EI.ipaOf = w => { const e = EI.W[w] || EI.W[EI.lemma(w)]; return e ? e.ipa : ''; };
+// syllables and stressed syllable of a phonetic spelling: /ɪnˈspekʃn/ -> [3, 1]
+EI.syll = ipa => { const s = ipa.replace(/\(.*?\)/g, ''), V = /(aɪ|aʊ|eɪ|oʊ|ɔɪ|[iɪeæʌɑɔʊuəɜ])ː?|(?<=[tdsʃzʒfkpbnvɡ])[ln](?=[^iɪeæʌɑɔʊuəɜaoː]|$)/g; const n = (s.replace(/[/ˈˌ]/g, '').match(V) || []).length, k = s.indexOf('ˈ'); return [n, k < 0 ? 0 : (s.slice(0, k).replace(/[/ˈˌ]/g, '').match(V) || []).length]; };
 EI.TH = [];
 EI.themes = txt => { txt.trim().split('\n').forEach(l => { const [id, title, vi, ws] = l.split(' | '); EI.TH.push({ id, title, vi, ws: ws.trim().split(/\s+/) }); }); };
 EI.theme = id => id === 'career' ? { id, title: 'Measuring parts', vi: 'nghề đo lường', ws: Object.values(EI.W).filter(e => e.level === 'CAREER').map(e => e.w) } : EI.TH.find(t => t.id === id);

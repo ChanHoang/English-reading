@@ -565,5 +565,7 @@ EI.files = [
   'data/places.js',
   'data/map.js',
   'data/themes.js',
+  'data/sounds.js',
+  'data/phrases.js',
   'audio/index.js'
 ];

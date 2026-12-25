@@ -22,7 +22,7 @@ EI.reading({
       ["An adult emu can be taller than many people.", "Một con emu trưởng thành có thể cao hơn nhiều người."],
       ["In 1932, a long dry period pushed a huge number of them out of their usual areas.", "Năm 1932, một đợt khô hạn kéo dài đẩy một số lượng rất lớn emu rời khỏi vùng sống quen thuộc."],
       ["About 20,000 emus moved west, {towards} the coast, where it was cooler and there was more food and water.", "Khoảng 20.000 con emu di chuyển về phía tây, hướng ra bờ biển, nơi mát hơn và có nhiều thức ăn, nước uống hơn."],
-      ["On the way, they walked into the wheat farms around Campion, a district about 270 kilometres east of the city of Perth.", "Trên đường đi, chúng tràn vào các trang trại lúa mì quanh Campion, một vùng cách thành phố Perth khoảng 270 km về phía đông."],
+      ["On the way, they walked into the wheat farms around Campion, a district about 270 kilometers east of the city of Perth.", "Trên đường đi, chúng tràn vào các trang trại lúa mì quanh Campion, một vùng cách thành phố Perth khoảng 270 km về phía đông."],
       ["They ate the wheat, and they broke holes in the fences, so rabbits could get in too.", "Chúng ăn lúa mì và làm thủng hàng rào, nên thỏ cũng chui vào được."]
     ],
     [

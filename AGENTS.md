@@ -17,6 +17,7 @@ data/missions-<level>.js, data/emails*.js         nhiệm vụ của bước Pra
 data/trails.js                                    mạch chuyện: nhóm bài theo một câu hỏi (CONTENT_GUIDE.md mục 4c)
 data/places.js, data/map.js                      bản đồ chuyện: nơi xảy ra của từng bài (mục 4d), đường viền đất liền
 data/themes.js                                    từ điển hình: từ xếp theo chủ đề
+data/sounds.js, data/phrases.js                    âm người Việt hay sai; câu mẫu cho email công việc
 js/check.js, data/forms.js                        Check my text: quy tắc tìm lỗi và danh sách từ (DECISIONS.md §66)
 tools/test-check.js, tools/make-forms.js          đo chất lượng của js/check.js; tạo lại data/forms.js
 tools/make-map.mjs                                tạo lại data/map.js khi cần

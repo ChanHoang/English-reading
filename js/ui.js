@@ -230,7 +230,7 @@ function itemHTML() {
       '<div class="chips">' + run.pool.filter(i => !run.sel.includes(i)).map(i => '<button class="wchip" data-a="sel" data-i="' + i + '">' + esc(run.words[i]) + '</button>').join('') + '</div>' +
       (run.done ? '' : '<div class="rowg"><button class="btn primary" data-a="check">Check</button></div>');
   } else if (it.t === 'error') {
-    h += (it.audio ? listen : '') + '<p>' + esc(it.head2 || 'One word in this sentence is wrong. Tap it.') + '</p><p>' + it.q.split(' ').map((w, i) => {
+    h += (it.audio ? listen : '') + '<p class="once">' + esc(it.head2 || 'One word in this sentence is wrong. Tap it.') + '</p><p>' + it.q.split(' ').map((w, i) => {
       const hit = norm(w) === norm(it.wrong); return '<button class="etok' + (run.done ? (hit ? ' right' : i === run.pick ? ' wrong' : '') : '') + '" data-a="tapErr" data-i="' + i + '">' + esc(w) + '</button>'; }).join(' ') + '</p>';
   } else if (it.t === 'match') {
     h += '<p>' + esc(it.q || 'Match each word with its meaning.') + '</p>' + it.pairs.map((p, i) => '<div class="mrow"><b>' + esc(p[0]) + '</b><select data-m="' + i + '"' + dis + '><option value="">choose…</option>' +
@@ -363,7 +363,7 @@ function finish(res) {
     if (st.i >= ctx.g.q.length && !st.done) { st.done = EI.today(); S.lastKind = 'grammar'; EI.log('l', 1); }
     if (res) EI.gNote(ctx.g.id, res);
     if (res === 'bad') { logErr('grammar', ctx.g.id); if (!S.gq[key]) S.gq[key] = { step: 1, due: t + 1, m: 1, lap: 1, h: [[t, 'G', 'bad']] }; }
-  } else if (ctx.kind === 'review' && it.rv) { EI.answer(it.rv.key, res || 'hint', it.rv.ty, it.rv.si); if (it.rv.key[0] === 'g') EI.gNote(it.rv.key.split('|')[1], res || 'hint'); }
+  } else if (ctx.kind === 'review' && it.rv) { rvLog(it.rv.key, res || 'hint', it); if (it.rv.key[0] === 'g') EI.gNote(it.rv.key.split('|')[1], res || 'hint'); }
   EI.save(); render();
 }
 A.pick = d => { if (run.done) return; run.pick = +d.i; const ok = run.pick === run.it.a; const o = run.it.o[run.it.a]; if (!ok) run.ansText = 'Answer: ' + (Array.isArray(o) ? o[0] : o); finish(ok ? 'ok' : 'bad'); };
@@ -422,24 +422,75 @@ A.next = () => {
       L.stage = L.pst = L.doneDay ? 'done' : 'write';
     }
   }
-  else if (ctx.kind === 'review') S.cur.i++;
+  else if (ctx.kind === 'review') { S.cur.i++; rvm = null; }
   EI.save(); render(); const m = $('#main'); if (m) m.scrollTop = 0;
 };
 const dots = (n, i) => '<div class="dots" aria-label="Question ' + (i + 1) + ' of ' + n + '">' + Array.from({ length: n }, (_, k) => '<i class="' + (k < i ? 'd' : k === i ? 'c' : '') + '"></i>').join('') + '</div>';
 
 /* ================= Review ================= */
+/* Words that are due come a few at a time on one page (v0.21.3): sentences to complete, and words to match with their pictures.
+   What a word is asked (a story sentence, listening, from Vietnamese …) still follows its place in the memory plan (EI.reviewItem);
+   grammar questions and "write your own sentence" keep a page of their own. */
+let rvm = null;   // the page on screen: { i, k: 'gap' | 'pair' | 'one', xs: [{ key, it }], val, gr, tip, … }
+function rvPages(keys) {
+  const gap = [], pair = [], one = [], cut = (xs, n) => { const k = Math.ceil(xs.length / n), out = []; for (let i = 0, a = 0; i < k; i++) { const m = Math.ceil((xs.length - a) / (k - i)); out.push(xs.slice(a, a + m)); a += m; } return out; };
+  keys.forEach(k => { const it = EI.reviewItem(k); if (!it) return; if (it.t === 'gap' && it.rv.ty !== 'G' && /_____/.test(it.q)) gap.push(k); else if (it.rv.ty === 'D') pair.push(k); else one.push(k); });
+  // at most five sentences on a page, and never two where one sentence shows the answer to the other
+  const G = []; gap.forEach(k => { const it = EI.reviewItem(k), a = [].concat(it.a).map(norm), q = ' ' + norm(it.q) + ' ', leak = (x, y) => x.a.some(w => y.q.includes(' ' + w + ' ')); const me = { k, a, q }, g = G.find(g => g.length < 5 && !g.some(o => leak(me, o) || leak(o, me))); if (g) g.push(me); else G.push([me]); });
+  const A1 = G.map(g => ['gap', g.map(x => x.k)]), B1 = cut(pair, 5).map(x => ['pair', x]), C1 = one.map(k => ['one', [k]]), out = [];
+  while (A1.length || B1.length || C1.length) { if (A1.length) out.push(A1.shift()); if (B1.length) out.push(B1.shift()); if (C1.length) out.push(C1.shift()); }
+  return out;
+}
+const rvLog = (key, res, it) => { const c = S.cur; EI.answer(key, res, it.rv.ty, it.rv.si); (c.log || (c.log = {}))[key] = res; };
 function vReview() {
-  const c = S.cur; let it = null;
-  while (c.i < c.q.length && !(it = EI.reviewItem(c.q[c.i]))) c.i++;
-  const title = c.tag === 'end' ? 'Quick recall' : 'Review';
-  if (!it) {
-    const then = c.then;
-    return page('<div class="ph"><p class="eyebrow">' + title + '</p><h1>Review complete</h1></div><p class="vi">Mỗi từ đã được xếp lịch ôn kế tiếp theo kết quả vừa rồi. Xem lịch từng từ trong Vocabulary.</p><div class="rowg">' +
-      (then ? '<button class="btn primary" data-a="thenLesson">' + (then.kind === 'reading' ? 'Go on to the story' : then.kind === 'grammar' ? 'Go on to grammar' : 'Back to the lesson') + '</button>' : '') + '<button class="btn" data-a="go" data-v="today">Back to Today</button></div>');
+  const c = S.cur, title = c.tag === 'end' ? 'Quick recall' : 'Review';
+  if (!c.pages) { c.pages = rvPages(c.q.slice(c.i || 0)); c.i = 0; c.log = {}; c.n = c.pages.reduce((n, x) => n + x[1].length, 0); EI.save(); }
+  if (!rvm || rvm.i !== c.i || rvm.c !== c.pages) {
+    rvm = null;   // words already answered are left out, so a page that was checked before closing the app is not asked again
+    while (c.i < c.pages.length) { const [k, ks] = c.pages[c.i], xs = ks.filter(x => !(x in c.log)).map(key => ({ key, it: EI.reviewItem(key) })).filter(x => x.it); if (xs.length) { rvm = { i: c.i, c: c.pages, k, xs, val: {}, tip: {}, gr: null }; break; } c.i++; }
   }
-  const sig = 'rv|' + c.q[c.i] + '|' + c.i;
-  if (!run || run.sig !== sig) startItem(it, { kind: 'review' }, sig);
-  return page('<div class="ph"><p class="eyebrow">' + title + '</p>' + dots(c.q.length, c.i) + '</div>' + itemHTML() + '<div class="rowg"><button class="btn ghost" data-a="go" data-v="today">Stop for now</button></div>');
+  if (!rvm) return page(rvEnd(c, title));
+  const done = c.pages.slice(0, c.i).reduce((n, x) => n + x[1].length, 0), head = '<div class="ph"><p class="eyebrow">' + title + ' · ' + done + ' of ' + c.n + '</p><div class="meter"><i style="width:' + Math.round(done / c.n * 100) + '%"></i></div></div>', stop = '<button class="btn ghost" data-a="go" data-v="today">Stop for now</button>';
+  if (rvm.k === 'one') { const x = rvm.xs[0], sig = 'rv|' + x.key + '|' + c.i; if (!run || run.sig !== sig) startItem(x.it, { kind: 'review' }, sig); return page(head + itemHTML() + '<div class="rowg">' + stop + '</div>'); }
+  run = null; return page(head + (rvm.k === 'pair' ? rvPair() : rvGap()) + (rvm.gr || rvm.fin ? '' : '<div class="rowg">' + stop + '</div>'));
+}
+const rvW = x => x.key[0] === 'w' ? EI.W[x.key.slice(2)] : null;
+const rvVi = x => { const e = rvW(x); return e ? e.vi : (S.mine[x.key.slice(2)] || {}).vi || ''; };
+function rvGap() {
+  const g = rvm.gr;
+  return '<section class="card wrt"><p class="vi">Gõ từ còn thiếu. Hint cho biết nghĩa và chữ cái đầu của từ.</p>' + rvm.xs.map((x, i) => {
+    const [a, b] = x.it.q.split('_____'), ty = x.it.rv.ty, surf = [].concat(x.it.a)[0], e = rvW(x), res = g && g[x.key], v = rvm.val[x.key] || '', full = a + surf + (b || '');
+    return '<div class="wq' + (res ? ' ' + res : '') + '"><p class="qtext">' + (ty === 'C' ? '<button class="btn icon ghost" data-a="say" data-t="' + esc(x.it.audio || full) + '" aria-label="Hear the sentence">' + ic('phones') + '</button> ' : '') + esc(a) +
+      (g ? '<b class="blank ' + { ok: 'right', hint: 'half', bad: 'wrong' }[res] + '">' + esc(surf) + '</b>' + (norm(v) !== norm(surf) ? ' <s class="small">' + esc(v || '—') + '</s>' : '') : '<input class="czin" data-rv="' + esc(x.key) + '" size="' + Math.max(7, surf.length + 1) + '" value="' + esc(v) + '"' + (rvm.tip[x.key] ? ' placeholder="' + esc(surf[0]) + '…"' : '') + ' autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Missing word ' + (i + 1) + '">') + esc(b || '') + '</p>' +
+      (g ? '<p class="vi">' + (e ? '<b>' + esc(e.hw) + '</b> = ' : '') + esc(rvVi(x)) + (ty === 'C' ? '' : ' <button class="btn icon ghost wsay" data-a="say" data-t="' + esc(full) + '" aria-label="Hear the sentence">' + ic('phones') + '</button>') + '</p>' + (res === 'bad' && e ? picH(e) + '<p class="vi small">' + esc(e.note || e.def) + '</p>' : '')
+        : (x.it.sv ? '<p class="vi">' + esc(x.it.sv) + '</p>' : '') + (ty === 'V' || rvm.tip[x.key] ? '<p class="vi"><b>' + esc(rvVi(x)) + '</b>' + (e ? ' <span class="small">(' + esc(e.pos) + ')</span>' : '') + '</p>' : '') + (rvm.tip[x.key] ? '' : '<p><button class="btn ghost small" data-a="rvTip" data-k="' + esc(x.key) + '">Hint</button></p>')) + '</div>'; }).join('') + '</section><div class="rowg">' +
+    (g ? '<span class="small muted">' + rvm.xs.filter(x => g[x.key] === 'ok').length + ' / ' + rvm.xs.length + ' right</span><button class="btn primary" data-a="rvNext">Continue</button>' : '<button class="btn primary" data-a="rvCheck">Check</button>') + '</div>';
+}
+// words that were hard before: see the word in a sentence, tap its meaning; every tile carries the picture
+function rvPair() {
+  if (!rvm.til) {
+    const ws = rvm.xs.map(x => x.key.slice(2)), all = Object.keys(S.words).filter(w => EI.W[w] && EI.PIC[w] && !ws.some(y => EI.hw(y) === EI.hw(w) || EI.W[y].vi === EI.W[w].vi));
+    rvm.til = shuffle(ws.concat(shuffle(all).slice(0, Math.max(0, 4 - ws.length)))); rvm.j = 0; rvm.miss = {};
+  }
+  const x = rvm.xs[rvm.j]; rvm.fin = !x;
+  return '<section class="card hear"><p>' + (x ? 'What does the marked word mean here?' : '<b>All found.</b>') + '</p>' + (x ? '<p class="qtext">' + mark(x.it.q, x.it.mark) + ' <button class="btn icon ghost" data-a="say" data-t="' + esc(x.it.q) + '" aria-label="Hear the sentence">' + ic('phones') + '</button></p>' : '') +
+    '<div class="tiles">' + rvm.til.map(w => { const e = EI.W[w], k = rvm.xs.findIndex(y => y.key === 'w|' + w), got = k >= 0 && k < rvm.j; return '<button class="tile' + (got ? ' got' : '') + (rvm.no === w ? ' no' : '') + '" data-a="' + (got ? 'say' : 'rvPick') + '" data-w="' + esc(w) + '" data-t="' + esc(e.hw) + '">' + picH(e) + '<span>' + esc(e.vi) + '</span>' + (got ? '<b>' + esc(e.hw) + '</b>' : '') + '</button>'; }).join('') + '</div></section>' + (x ? '' : '<div class="rowg"><button class="btn primary" data-a="rvNext">Continue</button></div>');
+}
+A.rvPick = d => { const x = rvm.xs[rvm.j]; if (!x) return; if (x.key === 'w|' + d.w) { rvLog(x.key, rvm.miss[x.key] ? 'bad' : 'ok', x.it); rvm.j++; rvm.no = null; } else { rvm.miss[x.key] = 1; rvm.no = d.w; } EI.save(); keep(); };
+const rvRead = () => document.querySelectorAll('[data-rv]').forEach(x => { rvm.val[x.dataset.rv] = x.value; });
+A.rvTip = d => { rvRead(); rvm.tip[d.k] = 1; keep(); const x = document.querySelector('[data-rv="' + CSS.escape(d.k) + '"]'); if (x) x.focus(); };
+A.rvCheck = () => {
+  if (!rvm || rvm.gr) return; rvRead(); if (!Object.values(rvm.val).some(v => v.trim())) { toast('Type at least one word first.'); return; }
+  rvm.gr = {}; rvm.xs.forEach(x => { const v = norm(rvm.val[x.key] || ''), as = [].concat(x.it.a).map(norm), g = !v ? 'bad' : as.includes(v) ? (rvm.tip[x.key] ? 'hint' : 'ok') : as.some(a => a.length >= 5 && lev(a, v) === 1) ? 'hint' : 'bad'; rvm.gr[x.key] = g; rvLog(x.key, g, x.it); });
+  EI.save(); keep();
+};
+A.rvNext = () => { S.cur.i++; rvm = null; EI.save(); render(); const m = $('#main'); if (m) m.scrollTop = 0; };
+function rvEnd(c, title) {
+  const log = c.log || {}, ks = Object.keys(log), miss = ks.filter(k => log[k] === 'bad' && k[0] === 'w' && EI.W[k.slice(2)]).map(k => EI.W[k.slice(2)]), good = ks.filter(k => log[k] === 'ok').length, then = c.then, fc = EI.forecast();
+  return '<div class="ph"><p class="eyebrow">' + title + '</p><h1>Review complete</h1></div>' + (ks.length ? '<p class="def">' + good + ' of ' + ks.length + ' remembered without help.</p>' : '') +
+    (miss.length ? '<section class="card"><h2>Coming back tomorrow</h2>' + miss.map(e => '<div class="lw"><div class="rowg"><b class="def">' + esc(e.hw) + '</b><span class="ipa">' + esc(e.ipa) + '</span><button class="btn icon ghost" data-a="say" data-t="' + esc(e.hw) + '" aria-label="Hear the word">' + ic('phones') + '</button><span class="vi">' + esc(e.vi) + '</span></div>' + picH(e) + exQ(e, false) + '</div>').join('') + '</section>' : '') +
+    '<p class="vi">' + (fc[1] ? 'Ngày mai có ' + fc[1] + ' từ đến hạn. ' : '') + 'Từ nhớ được sẽ quay lại thưa dần; từ sai quay lại vào ngày mai.</p><div class="rowg">' +
+    (then ? '<button class="btn primary" data-a="thenLesson">' + (then.kind === 'reading' ? 'Go on to the story' : then.kind === 'grammar' ? 'Go on to grammar' : 'Back to the lesson') + '</button>' : '') + '<button class="btn" data-a="go" data-v="today">Back to Today</button></div>';
 }
 A.thenLesson = () => { const t = S.cur.then; if (t.kind === 'done') go({ v: 'reading', level: EI.rById(t.id).level, rid: t.id }); else openLesson(t); };
 
@@ -1318,7 +1369,7 @@ function vInfo() {
   h += '<section class="plain" id="i-how"><h2>How to use</h2><ul class="steps vi"><li><b>Today</b>: bấm Start để vào chuyện của hôm nay, hoặc chọn chuyện khác. Thoát giữa chừng vẫn được lưu đúng bước.</li><li>Một bài gồm bốn bước: <b>Learn words → Read &amp; listen → Grammar → Practice</b>. Learn words chia thành nhóm năm, sáu từ: nhìn, nghe rồi viết; từ sai quay lại ở nhóm sau.</li><li><b>Reading</b>: Stories (tìm và lọc theo cấp, chủ đề, đã đọc hay chưa), Trails (' + EI.T.length + ' mạch chuyện, mỗi mạch quanh một câu hỏi; đọc ba chuyện thì câu hỏi mở ra để bạn viết câu trả lời) và Map (chuyện xảy ra ở đâu, thời nào).</li><li><b>Search</b> (kính lúp, hoặc Ctrl K): tìm chuyện, từ và ngữ pháp bằng tiếng Anh hoặc tiếng Việt không dấu.</li><li>Khi đọc: bấm một từ để xem nghĩa và câu bạn đã gặp từ đó trong chuyện cũ; bấm một câu để nghe và xem bản dịch; nút <b>Say six lines</b> cho bạn nói sáu câu ngắn của chuyện, thu giọng và so nhịp nói với mẫu; nút <b>Aa</b> đổi cỡ chữ, giãn dòng và màu giấy; bấm vào ảnh để phóng to.</li><li><b>Practice có chấm điểm</b>; dùng gợi ý được nửa điểm. Sau đó kể lại chuyện theo sáu hình, bằng chữ hoặc bằng giọng nói, không chấm.</li><li><b>Progress</b>: Collection giữ sự thật chính của mỗi chuyện đã học, xếp theo thời gian.</li></ul></section>';
   h += '<section class="plain" id="i-srs"><h2>How review works</h2><p class="vi">Lịch ôn dựa trên năm kết quả nghiên cứu về trí nhớ:</p><ul class="steps vi"><li><b>Đường cong quên lãng</b> (Ebbinghaus, 1885): ta quên nhanh nhất trong khoảng một ngày đầu, nên lần ôn đầu đến ngay cuối buổi học và lần hai sau 1 ngày.</li><li><b>Hiệu ứng giãn cách</b> (Cepeda và cộng sự, 2006): ôn rải ra nhiều ngày nhớ lâu hơn ôn dồn một lúc.</li><li><b>Luyện truy xuất</b> (Roediger &amp; Karpicke, 2006): tự nhớ lại rồi mới xem đáp án hiệu quả hơn đọc lại, nên mọi lần ôn đều bắt bạn tự điền/tự viết trước.</li><li><b>Khó vừa phải</b> (Bjork, “desirable difficulties”): ôn đúng lúc sắp quên; dạng ôn khó dần.</li><li><b>Gặp lại trong nhiều ngữ cảnh</b> (nghiên cứu từ vựng của Nation, Webb): một từ cần được gặp nhiều lần ở các câu khác nhau, nên mỗi lần ôn dùng một câu khác.</li></ul>' +
     '<p class="vi"><b>Lịch:</b> cuối buổi học → 1 → 3 → 7 → 14 → 30 → 60 → 120 ngày. Nhớ đúng, không cần gợi ý: sang mốc kế. Đúng nhưng cần gợi ý: lặp lại mốc. Sai: về mốc 1 ngày và lần sau dùng câu khác. Khoảng cách được nhân hệ số riêng cho từng từ (từ khó ngắn hơn, từ dễ dài hơn và bỏ bớt hai mốc; mỗi lần sai rút ngắn 15%).</p>' +
-    '<p class="vi"><b>Dạng ôn, khó dần:</b> câu gốc trong bài với từ bị che → câu mới, gõ từ còn thiếu → nghe câu, gõ từ → chọn đúng nghĩa của từ trong câu → tự viết một câu. Không lặp một dạng hai lần liên tiếp cho cùng một từ. Từ sai từ 3 lần trở lên được đánh dấu <b>từ khó</b> và đổi cách hỏi, kèm cụm từ đi kèm và ghi chú.</p>' +
+    '<p class="vi">Các từ đến hạn được hỏi theo trang, mỗi trang tối đa năm câu. <b>Dạng ôn, khó dần:</b> câu gốc trong bài với từ bị che → câu mới, gõ từ còn thiếu → nghe câu, gõ từ → chọn đúng nghĩa của từ trong câu → tự viết một câu. Không lặp một dạng hai lần liên tiếp cho cùng một từ. Từ sai từ 3 lần trở lên được đánh dấu <b>từ khó</b> và đổi cách hỏi, kèm cụm từ đi kèm và ghi chú.</p>' +
     '<p class="vi"><b>Năm trạng thái:</b> New → Learning (mốc 0–1 ngày) → Familiar (3–7 ngày) → Strong (14–30 ngày) → Mastered (60–120 ngày). Gặp lại một từ đúng nghĩa trong bài đọc khác được ghi là một lần gặp lại nhẹ.</p></section>';
   h += '<section class="plain" id="i-data"><h2>Data sources</h2>' + lv.map(l => '<p class="vi"><b>' + l + ':</b> ' + esc(EI.meta[l].note) + '</p>').join('') + '<p class="vi">Định nghĩa, ví dụ, cụm từ, nghĩa tiếng Việt, ghi chú và mức độ khó do Claude (AI của Anthropic) soạn mới cho ứng dụng này; không sao chép từ từ điển nào. <b>Mức độ khó là ước tính, chưa được kiểm chứng.</b> Bản dịch tiếng Việt của các câu trong bài đọc cũng do AI soạn và chưa qua người hiệu đính.</p><p class="vi"><b>Ảnh của bài đọc:</b> lấy từ Wikimedia Commons, chỉ dùng ảnh phạm vi công cộng hoặc giấy phép CC0, CC BY, CC BY-SA. Dưới mỗi ảnh có tên tác giả (nếu Commons ghi), giấy phép và liên kết tới trang của ảnh. Ảnh được thu nhỏ và đổi sang định dạng WebP, ngoài ra không sửa.</p><p class="vi"><b>Hình của từ:</b> do Claude ghép từ các biểu tượng Fluent Emoji (Microsoft, MIT), Noto Emoji (Google, Apache 2.0), Material Design Icons (Pictogrammers, Apache 2.0), Tabler Icons (MIT) và game-icons.net (CC BY 3.0); hình kỹ thuật được vẽ riêng cho trang này. Với từ trừu tượng, hình chỉ là gợi ý: nghĩa đúng nằm ở định nghĩa. <a href="img/w/LICENSES.txt" target="_blank" rel="noopener">Giấy phép đầy đủ</a></p></section>';
   h += '<section class="plain" id="i-src"><h2>Sources for each story</h2><p class="vi">Bài 1–26: chi tiết chính được đối chiếu với ít nhất hai nguồn. Từ bài 27: mỗi bài dựa trên ít nhất một nguồn đã đọc hoặc kiến thức phổ thông; phần ghi chú của từng bài nói rõ chi tiết nào lấy từ đâu. Bài có dòng “sources not opened yet” được viết khi chưa mở được nguồn và cần kiểm tra lại. Mọi bài đều được viết lại bằng lời mới.</p>' + EI.R.map(r => '<details class="card" data-src="' + r.id + '"><summary><b>' + esc(r.title) + '</b> <span class="small muted">' + lvName(r.level) + '</span></summary></details>').join('') + '</section>';
@@ -1371,6 +1422,7 @@ document.addEventListener('input', e => {
   const t = e.target;
   if (t.id === 'lq') { lib().q = t.value; libN = LIBN; $('#libg').innerHTML = libGrid(); EI.save(); }
   else if (t.id === 'sq') paintSearch(t.value);
+  else if (t.dataset.rv != null) { if (rvm) rvm.val[t.dataset.rv] = t.value; }
   else if (t.dataset.ws != null) { const W = wsOf(); if (W) (W.val || (W.val = {}))[t.dataset.ws] = t.value; }
   else if (t.id === 'vq') { S.cur.q = t.value; S.cur.pg = 1; $('#vrows').innerHTML = vRows(); }
   else if (t.id === 'wr') { const L = S.lessons[S.cur.rid]; if (L) { L.text = t.value; EI.save(); } }
@@ -1418,7 +1470,7 @@ document.addEventListener('keydown', e => {
   if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); A.search(); return; }
   if ((e.key === 'Enter' || e.key === ' ') && e.target.classList && e.target.classList.contains('pin')) { e.preventDefault(); const b = e.target.getBoundingClientRect(); e.target.dispatchEvent(new MouseEvent('click', { bubbles: true, clientX: b.x + b.width / 2, clientY: b.y + b.height / 2 })); return; }
   if (e.key === 'Enter' && e.target.id === 'sq') { const x = $('#sres .sr'); if (x) x.click(); return; }
-  if (e.key === 'Enter' && e.target.dataset && e.target.dataset.ws != null) { e.preventDefault(); const xs = [...document.querySelectorAll('[data-ws]')], i = xs.indexOf(e.target); if (i < xs.length - 1) xs[i + 1].focus(); else A.wsCheck(); return; }
+  if (e.key === 'Enter' && e.target.matches && e.target.matches('[data-ws],[data-rv]')) { e.preventDefault(); const xs = [...document.querySelectorAll('[data-ws],[data-rv]')], i = xs.indexOf(e.target); if (i < xs.length - 1) xs[i + 1].focus(); else if (e.target.dataset.rv != null) A.rvCheck(); else A.wsCheck(); return; }
   const tag = (e.target.tagName || '').toLowerCase(), typing = tag === 'input' || tag === 'textarea' || tag === 'select';
   if (e.key === 'Enter' && tag === 'input' && e.target.hasAttribute('data-cz')) {
     e.preventDefault(); const ins = [...e.target.closest('.qcard').querySelectorAll('[data-cz]')], i = ins.indexOf(e.target);
@@ -1472,5 +1524,5 @@ function boot() {
 const first = () => { try { const c = JSON.parse(localStorage.getItem('ei.v1')).cur; if (c.v === 'reading' && c.rid) partOf2(c.rid); } catch (e) { /* nothing saved yet */ } };
 const partOf2 = id => { const x = (EI.parts || []).find(x => x.ids.includes(id)); if (x) loadPart(x).catch(() => {}); };
 (EI.inlined ? Promise.resolve() : (() => { const q = loadScripts(dataFiles()); first(); return q; })()).then(boot).catch(e => { $('#app').innerHTML = '<p class="boot">' + esc(e.message) + '. Reload the page while online.</p>'; });
-window.EIui = { go, render, A, cur: () => run || [...runs.values()].find(x => !x.done) || null };
+window.EIui = { go, render, A, rv: () => rvm, cur: () => run || [...runs.values()].find(x => !x.done) || null };
 })();

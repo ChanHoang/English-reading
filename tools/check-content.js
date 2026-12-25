@@ -84,7 +84,7 @@ EI.R.forEach(r => { if (!EI.MS[r.id]) E(r.id, 'no practice task: add a block to 
     const l = ['A2', 'B1', 'B2'].indexOf(r.level); if (l < last) E(w, id + ': stories go from easier to harder levels'); last = l;
   });
 }); }
-Object.entries(EI.EM).forEach(([g, es]) => { if (!EI.gById(g)) E(g, 'data/emails.js: no such grammar lesson'); es.forEach((m, i) => { if (!m.who || !m.subj) E(g, 'email ' + (i + 1) + ' needs "@ sender | subject"'); segCheck(g + ' email ' + (i + 1), m.ps, 3); }); });
+Object.entries(EI.EM).forEach(([g, es]) => { if (es.length < 3) E(g, 'fewer than three emails in data/emails*.js'); es.forEach((m, i) => { const n = m.ps.flat().filter(x => x.w).length; if (n < 2 || n > 5) E(g, 'email ' + (i + 1) + ' has ' + n + ' mistakes (2–5)'); }); if (!EI.gById(g)) E(g, 'data/emails.js: no such grammar lesson'); es.forEach((m, i) => { if (!m.who || !m.subj) E(g, 'email ' + (i + 1) + ' needs "@ sender | subject"'); segCheck(g + ' email ' + (i + 1), m.ps, 3); }); });
 console.log('TASKS  ' + Object.keys(EI.MS).length + ' of ' + EI.R.length + ' stories, emails for ' + Object.keys(EI.EM).length + ' of ' + EI.G.length + ' grammar points');
 
 /* ---------- words ---------- */

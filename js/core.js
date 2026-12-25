@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.21.2';
+EI.VERSION = 'v0.21.3';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -90,7 +90,10 @@ EI.missions = txt => blocks(txt).forEach(([id, ls]) => {
   });
   if (M.fix) M.fix = M.fix.map(segs);
 });
-EI.emails = txt => blocks(txt).forEach(([id, ls]) => { const [who, subj] = ls[0].slice(1).split('|').map(x => x.trim()); (EI.EM[id] = EI.EM[id] || []).push({ who, subj, ps: ls.slice(1).map(segs) }); });
+EI.emails = txt => blocks(txt).forEach(([id, ls]) => {   // several emails under one grammar point; each starts with its '@' line
+  const E = EI.EM[id] = EI.EM[id] || [];
+  ls.forEach(l => { if (l[0] === '@') { const [who, subj] = l.slice(1).split('|').map(x => x.trim()); E.push({ who, subj, ps: [] }); } else E[E.length - 1].ps.push(segs(l)); });
+});
 EI.reading = r => EI.R.push(r);
 /* ---------- stories on the published site (v0.22) ----------
    tools/bundle.js writes a short record of every story (title, question, place in the course, which words are where) into the first file,
@@ -278,8 +281,8 @@ EI.gItem = key => { const [, gid, i] = key.split('|'), g = EI.gById(gid); return
 
 EI.sentsOf = w => {
   const e = EI.W[w];
-  const out = e.sents.map(s => { const r = EI.rById(s.rid), o = r.S[s.si]; return { kind: 'r', rid: s.rid, si: s.si, surf: s.surf, plain: o.plain, cloze: clozeOf(o.tk, w), title: r.title }; });
-  if (e.ex) out.push({ kind: 'x', surf: e.exSurf, plain: e.exPlain, cloze: e.exCloze });
+  const out = e.sents.map(s => { const r = EI.rById(s.rid), o = r.S[s.si]; return { kind: 'r', rid: s.rid, si: s.si, surf: s.surf, plain: o.plain, cloze: clozeOf(o.tk, w), title: r.title, vi: o.vi }; });
+  if (e.ex) out.push({ kind: 'x', surf: e.exSurf, plain: e.exPlain, cloze: e.exCloze, vi: e.exVi });
   return out;
 };
 // Build one review item. Types get harder: A story sentence · B new sentence · C listening · D meaning in context · E write.
@@ -296,7 +299,7 @@ EI.mineItem = key => {
   const cloze = x.o.tk.map((t, i) => i === m.j ? '_____' : t.t).join(''), rv = { key, ty };
   const why = (m.vi ? m.surf + ': ' + m.vi + '. ' : '') + 'Cả câu: ' + x.o.vi;
   if (ty === 'E') return { t: 'write', q: 'Write your own sentence with “' + m.surf.toLowerCase() + '”.', model: x.o.plain, why, self: true, rv, head: 'Your word · use it' };
-  return { t: 'gap', q: cloze, a: [m.surf], why, rv, audio: ty === 'C' ? x.o.plain : null, head: ty === 'A' ? 'Your word · from “' + x.r.title + '” · type the missing word' : 'Your word · listen, then type the missing word' };
+  return { t: 'gap', q: cloze, sv: ty === 'C' ? '' : x.o.vi, a: [m.surf], why, rv, audio: ty === 'C' ? x.o.plain : null, head: ty === 'A' ? 'Your word · from “' + x.r.title + '” · type the missing word' : 'Your word · listen, then type the missing word' };
 };
 EI.reviewItem = key => {
   if (key[0] === 'm') return EI.mineItem(key);
@@ -316,7 +319,7 @@ EI.reviewItem = key => {
   if (ty === 'V')   // production: the Vietnamese meaning is given, the learner recalls the English word
     return { t: 'gap', vi: 'Tiếng Việt: ' + e.vi + ' (' + e.pos + ')', q: s.cloze, a: [s.surf, e.hw], why: e.hw + ' — ' + e.def, rv, hard, head: 'Vietnamese → English · type the word' };
   if (ty === 'A' || ty === 'B' || ty === 'C')
-    return { t: 'gap', q: s.cloze, a: [s.surf, e.hw], why: e.hw + ' — ' + e.def, rv, hard, audio: ty === 'C' ? s.plain : null,
+    return { t: 'gap', q: s.cloze, sv: ty === 'C' ? '' : s.vi, a: [s.surf, e.hw], why: e.hw + ' — ' + e.def, rv, hard, audio: ty === 'C' ? s.plain : null,
       head: ty === 'A' ? 'From “' + s.title + '” · type the missing word' : ty === 'B' ? 'A new sentence · type the missing word' : 'Listen, then type the missing word' };
   if (ty === 'D') {
     // Wrong options are the meanings of words that could be confused with this one: same part of speech first,

@@ -57,6 +57,29 @@ def up(p):   # the page is on screen and the text of every story has arrived (on
 def nxt(p):   # single-question views have Continue; story practice shows a whole part and a Next part button when it is done
     if p.locator('[data-a=next]').count(): p.click('[data-a=next]')
     elif p.locator('[data-a=nextPart]').count(): p.click('[data-a=nextPart]')
+def review(p, bad=False, seen=None):   # go through a review: pages of sentences to complete, words to match, single questions. bad: the first word is answered wrong; returns its key
+    miss = None
+    for _ in range(80):
+        if p.locator('[data-rv]').count():
+            xs = p.evaluate("() => EIui.rv().xs.map(x => [x.key, [].concat(x.it.a)[0], x.it.q])")
+            for k, a, q in xs:
+                w = bad and miss is None
+                if w: miss = k
+                p.fill(f'[data-rv="{k}"]', 'zzzz' if w else a)
+                if seen is not None: seen.append(q)
+            p.click('[data-a=rvCheck]'); p.click('[data-a=rvNext]')
+        elif p.locator('.tiles').count():
+            xs = p.evaluate("() => EIui.rv().xs.map(x => [x.key, x.it.q])")
+            for k, q in xs:
+                if bad and miss is None: miss = k; p.click(f'.tile:not([data-w="{k[2:]}"]) >> nth=0')
+                p.click(f'.tile[data-w="{k[2:]}"]')
+                if seen is not None: seen.append(q)
+            p.click('[data-a=rvNext]')
+        elif p.locator('.qcard').count():
+            if seen is not None: seen.append(cur(p)['q'])
+            answer(p); nxt(p)
+        else: break
+    return miss
 def state(p): return p.evaluate("() => JSON.parse(localStorage.getItem('ei.v1'))")
 def shot(p, name):
     if SHOTS: p.screenshot(path=f'{SHOTS}/{name}.png')
@@ -203,12 +226,13 @@ with sync_playwright() as pw:
     ok('The score is shown next to the story title in the Reading list', p.locator('.li.on .chip.score').inner_text() == f"{sc['last']}%")
     shot(p, '07-lesson-done')
     # ---- end-of-lesson recall
-    p.click('[data-a=recall]'); p.wait_for_selector('.qcard'); nrec = len(state(p)['cur']['q'])
-    key = state(p)['cur']['q'][0]; answer(p, right=False); nxt(p)
-    while p.locator('.qcard').count(): answer(p); nxt(p)
-    s = state(p); w_bad = key[2:]
+    p.click('[data-a=recall]'); p.wait_for_selector('.ph .meter'); nrec = state(p)['cur']['n']; pg0 = state(p)['cur']['pages'][0][1]
+    ok('Review: up to five or so sentences on one page, not one page for every word', 2 <= len(pg0) <= 6 and p.locator('[data-rv], .tile').count() >= len(pg0), pg0)
+    key = review(p, bad=True); s = state(p); w_bad = key[2:]
+    ok('Review ends with what was remembered and which words come back tomorrow', 'remembered without help' in p.inner_text('#main') and p.locator('.lw').count() == 1 and f'{nrec - 1} of {nrec}' in p.inner_text('#main'))
     ok('Quick recall at the end of the lesson is short', 1 <= nrec <= 15, nrec)
     ok('A wrong review answer sends the word back to the 1-day step', s['words'][w_bad]['step'] == 1 and s['words'][w_bad]['due'] == p.evaluate("() => EI.today()") + 1, s['words'][w_bad])
+    ok('Fix the email: every grammar point has three separate emails, no raw lines', p.evaluate("() => Object.values(EI.EM).every(E => E.length === 3 && E.every(m => m.who && m.subj && m.ps.flat().length > 1 && !m.ps.flat().some(x => typeof x === 'string' && x.includes('@'))))"))
     # ---- the short practice: story in order, a chat, the missed words, an email; and the find-the-mistakes kind
     def short(rid, right, drill=None):
         p.evaluate("([id, dr]) => { delete EI.S.lessons[id]; EIui.go({v:'reading', level:'A2', rid:id}); const L = EI.S.lessons[id]; L.stage = 'gram'; if (dr) { const ws = EI.focus(EI.rById(id)); L.dr = { q: [], i: 0, first: Object.fromEntries(ws.map((w, i) => ['V|' + w, dr === 'all' || i > 1 ? 'ok' : 'bad'])), again: {} }; } EI.save(); EIui.go({v:'reading', level:'A2', rid:id}); }", [rid, drill])
@@ -236,10 +260,11 @@ with sync_playwright() as pw:
     due1 = p.evaluate("() => EI.due()")
     ok('Next day: the words due after 1 day appear in Today', ('w|' + w_bad) in due1 and 'Review now' in p.inner_text('#main'), len(due1))
     shot(p, '08-today-next-day')
-    p.click('[data-a=review]'); p.wait_for_selector('.qcard'); n = 0; insent = []
-    while p.locator('.qcard').count() and n < 60:
-        insent.append(len(p.evaluate("() => EIui.cur().it.q").split(' ')) >= 4); answer(p); nxt(p); n += 1
-    ok('Review items are always a word inside a sentence (no bare word–meaning card)', all(insent) and n > 0, n)
+    p.click('[data-a=review]'); p.wait_for_selector('.ph .meter'); qs = []
+    if p.locator('[data-a=rvTip]').count():
+        p.click('[data-a=rvTip] >> nth=0'); ok('Review: Hint shows the meaning and the first letter', p.locator('.wq .vi b').count() >= 1 and p.locator('[data-rv][placeholder]').count() == 1)
+    review(p, seen=qs)
+    ok('Review items are always a word inside a sentence (no bare word–meaning card)', qs and all(len(q.split(' ')) >= 4 for q in qs), qs)
     t1 = p.evaluate("() => EI.today()")
     ok('Words answered right on day 1 move on to the 3-day step or later', any(v['step'] >= 2 and v['due'] >= t1 + 3 for v in state(p)['words'].values()))
     p.evaluate("() => EIui.go({v:'today'})"); p.click('[data-a=start]'); p.wait_for_selector('[data-a=guess]')

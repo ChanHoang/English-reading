@@ -833,3 +833,10 @@ Yêu cầu của chủ dự án và cách làm:
 - **Say six lines** (khi đọc, hoặc trước khi kể lại): sáu câu ngắn của chuyện, nghe rồi thu giọng; hình nhịp nói của mẫu và của mình đặt cạnh nhau, kèm độ dài và số lần ngắt đo được. Không chấm điểm, bản thu không rời khỏi máy. Lý do: web chưa có chỗ luyện nói từng câu, phần “Speak along” cũ chỉ cho nghe lại.
 - **Bài ngữ pháp** hiện tối đa năm câu có chủ điểm đó trong các chuyện đã đọc xong.
 - Info: nguồn của từng bài chỉ được viết ra khi bấm mở.
+
+## 65. v0.21.3: ôn từ theo trang; sửa “Fix the email” (2026-12-25)
+
+- **Lỗi từ v0.18.4:** mỗi chủ điểm ngữ pháp có ba email, nhưng app dán cả ba thành một và hiện cả dòng `@ người gửi | chủ đề`. Kiểm thử chỉ xem số câu đúng nên không thấy. Nay mỗi bài một email, 2–4 lỗi; `check-content.js` và kiểm thử giao diện đều kiểm tra. Bài học: sau khi thêm dạng bài mới phải nhìn ảnh chụp màn hình của dạng đó.
+- **Review**: 15 từ không còn là 15 trang. Câu điền từ gom tối đa năm câu một trang, kiểm tra một lần; từ từng sai nhiều lần thì chọn hình đúng nghĩa trong câu. Không đặt hai câu cạnh nhau nếu câu này lộ đáp án câu kia. Lịch ôn và dạng hỏi của từng từ giữ nguyên.
+- Câu lấy từ chuyện có kèm bản dịch cả câu. Lý do: “So ___ used it” có nhiều từ điền đúng, chấm sai là oan.
+- Cuối lượt ôn: số từ nhớ được không cần gợi ý và các từ quay lại ngày mai (hình, nghĩa, câu ví dụ).

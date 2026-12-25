@@ -1177,3 +1177,9 @@ Yêu cầu của chủ dự án và cách làm:
 - Bài về màu xanh lá là chuyện quảng cáo thuốc lá: bài nói rõ mặt trái và việc Bernays về sau chống hút thuốc.
 - Chỗ các nguồn không khớp (300 hay 400 việc làm mới, 1984 hay 1985; 17 hay 18 tuổi) ghi trong `note` của bài, bài đọc dùng cách nói không cần con số chính xác.
 - Bỏ các báo sai của phần kiểm tra bài viết: “arrived to repair”, “peryton”.
+
+## 119. v0.46.6: hai bài A2 nữa được viết lại (2026-12-26)
+
+- a2-p1-42 (thị trấn 45 loại rác) thành chuyện Afroz Shah dọn bãi biển Versova; a2-p1-44 (khách sạn con nhộng) thành chuyện Nikola Tesla ở khách sạn New Yorker. Cùng mã bài và từ mục tiêu.
+- Chuyện mười tám chiếc khăn của Tesla chỉ có trong các bài kể lại, nên bài viết “People also say …” và ghi rõ trong phần chú thích.
+- Đến đây 12 bài A2 · Pass 1 từng là bài liệt kê đã có nhân vật và diễn biến.

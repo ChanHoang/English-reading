@@ -1,5 +1,5 @@
 EI.words('A2', `
-# ---- a2-p1-44 A Hotel Room the Size of a Bed
+# ---- a2-p1-44 The Guest Who Asked for Eighteen Towels
 reception|n|/rɪˈsepʃn/|the place in a hotel or an office where people go when they arrive|Please leave your key at {reception}.|at reception; the reception desk; hotel reception|quầy lễ tân|2|at reception (không cần the). Nghĩa khác: tiệc chiêu đãi (a wedding reception).|receptionist (n)
 towel|n|/ˈtaʊəl/|a piece of soft material that you use to make your body dry|Can I have a clean {towel}, please?|a bath towel; a hand towel; a paper towel|khăn tắm, khăn lau|1||
 lamp|n|/læmp/|a thing that gives light, often on a table or next to a bed|Turn off the {lamp} before you sleep.|a desk lamp; a reading lamp; turn on the lamp|đèn (bàn, ngủ)|1||
@@ -12,92 +12,109 @@ number|v|/ˈnʌmbər/|to give 1, 2, 3 and so on to the things in a group|We {num
 `);
 
 EI.reading({
-  id: 'a2-p1-44', level: 'A2', pass: 1, n: 44,
-  title: 'A Hotel Room the Size of a Bed',
-  image: { q: 'capsule hotel Tokyo | capsule inn', auto: true },
-  topic: 'travel', era: '1979 · nay', year: 1979, region: 'Japan',
-  predict: { q: 'Khách sạn con nhộng đầu tiên trên thế giới mở ở đâu?', o: ['Osaka, Nhật Bản', 'New York, Mỹ', 'London, Anh'] },
+  id: 'a2-p1-44', level: 'A2', pass: 1, n: 44, rev: 2,
+  title: 'The Guest Who Asked for Eighteen Towels',
+  image: { q: 'New Yorker Hotel Manhattan | Hotel New Yorker building | Wyndham New Yorker Hotel', auto: true },
+  topic: 'life', era: '1933–1943', year: 1933, region: 'New York',
+  predict: { q: 'Một vị khách nợ tiền khách sạn và để lại một cái hộp, dặn rằng nó sẽ nổ nếu mở sai. Nhiều năm sau người ta mở ra. Trong đó có gì?', o: ['Một dụng cụ đo điện cũ, bình thường', 'Một quả bom', 'Rất nhiều tiền'] },
   targets: ['reception', 'towel', 'lamp', 'included', 'pack', 'shut', 'need', 'tidy', 'number'],
   text: [
     [
-      ["Imagine that you work late in a big city and you miss the last train home.", "Hãy tưởng tượng bạn làm việc muộn ở một thành phố lớn và lỡ chuyến tàu cuối về nhà."],
-      ["A normal hotel is expensive, and you only want to sleep for a few hours.", "Khách sạn bình thường thì đắt, mà bạn chỉ muốn ngủ vài tiếng."],
-      ["In Japan, there is an answer to this {need}: the capsule hotel.", "Ở Nhật, có một lời giải cho nhu cầu này: khách sạn con nhộng."]
+      ["The people at {reception} in the big New York hotel all knew the old man from the thirty-third floor.", "Những người ở quầy lễ tân của khách sạn lớn ở New York đều biết ông cụ ở tầng ba mươi ba."],
+      ["He was tall and very thin.", "Ông cao và rất gầy."],
+      ["A long time ago, he had been one of the most famous people in the world.", "Ngày xưa, ông từng là một trong những người nổi tiếng nhất thế giới."],
+      ["Every time you turn on a {lamp}, you use his work.", "Mỗi lần bật một cái đèn, bạn đang dùng công trình của ông."],
+      ["His name was Nikola Tesla, and his ideas helped to bring electric power into every home.", "Tên ông là Nikola Tesla, và các ý tưởng của ông giúp đưa điện vào mọi nhà."],
+      ["Now he was old and poor, and he lived in a hotel.", "Giờ ông đã già và nghèo, và sống trong khách sạn."]
     ],
     [
-      ["The first capsule hotel opened on February 1, 1979, in Osaka.", "Khách sạn con nhộng đầu tiên mở cửa ngày 1 tháng 2 năm 1979 ở Osaka."],
-      ["Its name was Capsule Inn Osaka, and it is still open today.", "Tên của nó là Capsule Inn Osaka, và đến nay vẫn còn hoạt động."],
-      ["The idea came from Yukio Nakano, a man who had a sauna in Osaka.", "Ý tưởng đến từ Yukio Nakano, một người có tiệm xông hơi ở Osaka."],
-      ["He saw a real {need}: businessmen who had missed the last train had to find a real place to sleep.", "Ông nhận ra một nhu cầu có thật: những doanh nhân lỡ chuyến tàu cuối phải tìm một chỗ ngủ đàng hoàng."],
-      ["The {architect} Kisho Kurokawa made the plans for the capsules, and a {furniture} company made them.", "Kiến trúc sư Kisho Kurokawa thiết kế các con nhộng, và một công ty đồ nội thất sản xuất chúng."],
-      ["In 1979, one night cost 1,600 yen, and the hotel called itself “the business hotel of 2100.”", "Năm 1979, một đêm giá 1.600 yên, và khách sạn tự gọi mình là “khách sạn doanh nhân của năm 2100”."]
+      ["He was not an easy guest.", "Ông không phải vị khách dễ chiều."],
+      ["He loved the number three.", "Ông thích số ba."],
+      ["When a hotel {numbers=number} its rooms, it does not think about people like that.", "Khi khách sạn đánh số phòng, họ không nghĩ tới những người như vậy."],
+      ["But Tesla wanted a room that you could divide by three, and in this hotel he got room 3327.", "Nhưng Tesla muốn một căn phòng có số chia hết cho ba, và ở khách sạn này ông được phòng 3327."],
+      ["People also say that he asked for eighteen clean {towels=towel} every day.", "Người ta còn kể rằng ngày nào ông cũng xin mười tám chiếc khăn sạch."],
+      ["Two or three are {included} in the price of a room, but not eighteen.", "Hai ba chiếc thì có sẵn trong giá phòng, nhưng mười tám thì không."],
+      ["When somebody asked why he needed so many, he did not answer.", "Khi có người hỏi vì sao cần nhiều vậy, ông không trả lời."]
     ],
     [
-      ["So what is a capsule?", "Vậy con nhộng là gì?"],
-      ["It is a small sleeping box, and a normal one is only about 190 centimeters long, 90 centimeters wide and 75 centimeters high.", "Đó là một chiếc hộp ngủ nhỏ, và loại thường chỉ dài khoảng 190 cm, rộng 90 cm và cao 75 cm."],
-      ["You cannot stand up in it, but you can sit and lie down.", "Bạn không thể đứng thẳng trong đó, nhưng có thể ngồi và nằm."],
-      ["The capsules are in long lines, one on top of another, and the hotel {numbers=number} each one.", "Các con nhộng xếp thành hàng, cái này chồng lên cái kia, và khách sạn đánh số từng cái."],
-      ["Inside, there is a small TV, a clock that wakes you up, a place for your phone and a {lamp} for reading.", "Bên trong có một chiếc TV nhỏ, đồng hồ báo thức, chỗ sạc điện thoại và một chiếc đèn để đọc sách."],
-      ["The {lamp} is the only light, so when you turn it off, it is very dark.", "Chiếc đèn là nguồn sáng duy nhất, nên khi bạn tắt nó, trong đó rất tối."],
-      ["There is no door that you can {shut}: you pull down a blind or a curtain.", "Không có cánh cửa nào để đóng: bạn kéo rèm hoặc tấm che xuống."],
-      ["You cannot {shut} out the noise of other people, so most capsule hotels ask guests to be quiet.", "Bạn không thể ngăn được tiếng ồn của người khác, nên hầu hết khách sạn con nhộng yêu cầu khách giữ yên lặng."]
+      ["And then there were the birds.", "Rồi còn chuyện mấy con chim."],
+      ["Tesla never {shut} his window, because his friends came in through it.", "Tesla không bao giờ đóng cửa sổ, vì bạn bè của ông bay vào lối đó."],
+      ["They were pigeons from the streets of the city.", "Đó là bồ câu từ những con phố của thành phố."],
+      ["He had baskets for them in his room, and he mixed their food himself.", "Trong phòng ông có những cái giỏ cho chúng, và ông tự trộn thức ăn."],
+      ["A room full of birds is not a {tidy} room.", "Một căn phòng đầy chim thì không phải là phòng gọn gàng."],
+      ["Other hotels had asked him to leave, because of the birds and because he did not pay.", "Các khách sạn khác từng yêu cầu ông rời đi, vì mấy con chim và vì ông không trả tiền."],
+      ["Each time, he {packed=pack} his papers and moved to the next one.", "Mỗi lần như vậy, ông gói giấy tờ và chuyển sang nơi kế tiếp."]
     ],
     [
-      ["A {stay} usually starts at the front door: you take off your shoes and put them in a small locker.", "Một lần lưu trú thường bắt đầu từ cửa trước: bạn cởi giày và cất vào một tủ nhỏ."],
-      ["Then you go to {reception}, pay, and get a key.", "Sau đó bạn đến quầy lễ tân, trả tiền và nhận chìa khóa."],
-      ["At {reception}, they give you the {number} of your capsule and of a bigger locker for your bag, and the lockers are {numbered=number} too.", "Ở quầy lễ tân, họ cho bạn số con nhộng và số của một tủ lớn hơn để cất túi, và các tủ cũng được đánh số."],
-      ["Because your shoes and bags are in lockers, the sleeping area stays {tidy}.", "Vì giày và túi đều ở trong tủ, khu vực ngủ luôn gọn gàng."],
-      ["The bathrooms are for everybody, and most hotels ask you to keep them {tidy} too.", "Phòng tắm là dùng chung, và hầu hết khách sạn yêu cầu bạn cũng giữ chúng gọn gàng."]
+      ["One day in February 1935, a lost bird flew into an empty room of the hotel.", "Một ngày tháng 2 năm 1935, một con chim lạc bay vào một phòng trống của khách sạn."],
+      ["It was tired, and nobody knew where it had come from.", "Nó mệt lả, và không ai biết nó từ đâu tới."],
+      ["What should a hotel do with a bird?", "Khách sạn nên làm gì với một con chim?"],
+      ["The staff thought about it, and then somebody had an idea.", "Nhân viên suy nghĩ, rồi có người nảy ra ý."],
+      ["A woman who cleaned the rooms went up to the thirty-third floor.", "Một người phụ nữ dọn phòng đi lên tầng ba mươi ba."],
+      ["Tesla stopped his work at once.", "Tesla lập tức ngừng công việc."],
+      ["He put {towels=towel} by the window, so that the bird had a soft place, and gave it a small cup of food.", "Ông trải khăn bên cửa sổ để con chim có chỗ êm, và cho nó một cốc thức ăn nhỏ."],
+      ["Newspapers wrote about it: the man who said that he had a terrible new weapon was looking after a bird.", "Báo chí viết về chuyện đó: người đàn ông nói mình có một thứ vũ khí mới khủng khiếp đang chăm một con chim."]
     ],
     [
-      ["You do not have to {pack} much, because many things are {included}.", "Bạn không phải mang theo nhiều đồ, vì nhiều thứ đã có sẵn."],
-      ["At Capsule Inn Osaka, {towels=towel}, a toothbrush, soap and shampoo are {included}.", "Ở Capsule Inn Osaka, khăn tắm, bàn chải đánh răng, xà phòng và dầu gội đều được cung cấp miễn phí."],
-      ["A big bath and a sauna are {included} in the price too, and you can take your {towel} there.", "Bồn tắm lớn và phòng xông hơi cũng đã tính trong giá, và bạn có thể mang khăn tắm đến đó."],
-      ["The businessmen who missed the last train did not {pack} anything, so this was perfect for them.", "Những doanh nhân lỡ chuyến tàu cuối không mang theo gì, nên điều này thật hoàn hảo cho họ."],
-      ["Kurokawa had the idea before 1979.", "Kurokawa đã có ý tưởng này từ trước năm 1979."],
-      ["At the World Expo in Osaka in 1970, he showed a “Residential Capsule,” a small home in a box.", "Tại Triển lãm Thế giới ở Osaka năm 1970, ông giới thiệu “Con nhộng để ở”, một ngôi nhà nhỏ trong một chiếc hộp."],
-      ["In 1972, he also built the Nakagin Capsule Tower in Tokyo, a building with 140 small capsule rooms.", "Năm 1972, ông còn xây Tòa tháp Con nhộng Nakagin ở Tokyo, một tòa nhà gồm 140 phòng con nhộng nhỏ."],
-      ["Each room was like a box on the side of the {tower}, with a round window.", "Mỗi phòng giống một chiếc hộp gắn bên hông tòa tháp, có một ô cửa sổ tròn."],
-      ["The {tower} became famous, but it got old, and people took it down in 2022.", "Tòa tháp trở nên nổi tiếng, nhưng nó cũ dần, và người ta tháo dỡ nó năm 2022."],
-      ["Capsule Inn Osaka has changed too: today it has 392 capsules and rooms.", "Capsule Inn Osaka cũng đã thay đổi: ngày nay nó có 392 con nhộng và phòng."],
-      ["Some new capsules are bigger, with a desk and a chair.", "Một số con nhộng mới lớn hơn, có bàn và ghế."],
-      ["On the fourth floor, there is a room with photographs from 1979 and an old TV.", "Ở tầng bốn có một căn phòng trưng bày ảnh từ năm 1979 và một chiếc TV cũ."],
-      ["In 2014, the city of Osaka chose the building as an example of its living {architecture}.", "Năm 2014, thành phố Osaka chọn tòa nhà làm một ví dụ cho kiến trúc sống động của mình."],
-      ["Today, there are capsule hotels in many cities in Japan, and many of them also have floors for women.", "Ngày nay có khách sạn con nhộng ở nhiều thành phố Nhật, và nhiều nơi còn có tầng dành cho phụ nữ."],
-      ["Tourists love them too: for them, sleeping in a capsule is a fun part of the trip.", "Khách du lịch cũng thích chúng: với họ, ngủ trong con nhộng là một phần thú vị của chuyến đi."],
-      ["Is it {comfortable}? For one or two nights, many people say yes.", "Có thoải mái không? Ở một hai đêm thì nhiều người nói có."],
-      ["And there is no {need} to think about the size: you only want room for one person and a dream.", "Và không cần lo về chỗ: bạn chỉ cần đủ chỗ cho một người và một giấc mơ."]
+      ["The weapon was another strange story.", "Thứ vũ khí đó là một chuyện lạ khác."],
+      ["In an earlier hotel, Tesla could not pay his bill.", "Ở một khách sạn trước đó, Tesla không trả nổi tiền phòng."],
+      ["So he gave the people at {reception} a box in brown paper.", "Vì vậy ông đưa cho quầy lễ tân một cái hộp gói giấy nâu."],
+      ["It was worth ten thousand dollars, he wrote.", "Nó đáng giá mười nghìn đô la, ông viết."],
+      ["It was a part of his new weapon, and if the wrong person opened it, it would explode.", "Đó là một phần vũ khí mới của ông, và nếu người không biết cách mở ra, nó sẽ nổ."],
+      ["The hotel put it in a safe place, {shut} the door and did not touch it for years.", "Khách sạn cất nó vào chỗ an toàn, đóng cửa lại và không đụng tới suốt nhiều năm."]
+    ],
+    [
+      ["Tesla died in his room in January 1943, when he was eighty-six.", "Tesla qua đời trong phòng mình tháng 1 năm 1943, khi ông tám mươi sáu tuổi."],
+      ["America was at war, and the government wanted to know what was in his papers.", "Nước Mỹ đang có chiến tranh, và chính phủ muốn biết trong giấy tờ của ông có gì."],
+      ["Men came to {pack} all his things and take them away.", "Người ta tới gói hết đồ đạc của ông và mang đi."],
+      ["An expert read them for two days and found only ideas, not a weapon.", "Một chuyên gia đọc chúng trong hai ngày và chỉ thấy ý tưởng, không thấy vũ khí nào."],
+      ["Then he went to the other hotel to open the box.", "Rồi ông tới khách sạn kia để mở cái hộp."],
+      ["The staff left the room quickly.", "Nhân viên nhanh chóng rời khỏi phòng."],
+      ["He waited a moment, and he opened it.", "Ông chờ một lát, rồi mở ra."],
+      ["Inside was an old tool for measuring electricity, the kind that you could find in any school.", "Bên trong là một dụng cụ đo điện cũ, loại mà trường học nào cũng có."]
+    ],
+    [
+      ["Was it a joke, or did he believe it?", "Đó là chuyện đùa, hay ông tin thật?"],
+      ["Nobody knows.", "Không ai biết."],
+      ["But perhaps the {need} was simple: an old man had no money, and he had to sleep somewhere.", "Nhưng có lẽ nhu cầu rất đơn giản: một ông già không có tiền, và phải có chỗ ngủ."],
+      ["Today, room 3327 is clean and {tidy}.", "Ngày nay, phòng 3327 sạch sẽ và gọn gàng."],
+      ["Every room in the hotel is {numbered=number}, but only a few people in history have their name on a hotel door.", "Phòng nào trong khách sạn cũng được đánh số, nhưng trong lịch sử chỉ vài người có tên mình trên cửa phòng khách sạn."],
+      ["People from all over the world ask for it at {reception}.", "Người từ khắp thế giới tới quầy lễ tân hỏi thuê phòng này."],
+      ["There is a bed, a {lamp} and a few {towels=towel}, but the birds are not {included}.", "Có một chiếc giường, một cái đèn và vài chiếc khăn, nhưng không kèm theo chim."],
+      ["There is no {need} for food by the window, so you can {shut} it and sleep.", "Không cần để thức ăn bên cửa sổ, nên bạn có thể đóng nó lại và ngủ."]
     ]
   ],
-  gloss: { capsule: 'con nhộng (khách sạn con nhộng)', capsules: 'con nhộng', sauna: 'phòng xông hơi', businessmen: 'doanh nhân', yen: 'yên (tiền Nhật)', blind: 'tấm che, rèm cuốn', curtain: 'rèm', guests: 'khách', locker: 'tủ có khóa', lockers: 'tủ có khóa', toothbrush: 'bàn chải đánh răng', soap: 'xà phòng', shampoo: 'dầu gội', expo: 'triển lãm', residential: 'để ở' },
-  grammar: [['first-conditional', 'when you turn it off, it is very dark'], ['modals-obligation', 'You do not have to pack much'], ['modals-obligation', 'You cannot stand up in it'], ['relative-clauses', 'businessmen who had missed the last train'], ['relative-clauses', 'There is no door that you can shut'], ['passive', 'the lockers are numbered too'], ['comparatives', 'a bigger locker for your bag'], ['purpose-and-patterns', 'a lamp for reading']],
-  practiceNote: 'Bài giải thích một kiểu khách sạn, có trình tự rõ (vào cửa, cởi giày, lễ tân, tủ đồ, tắm, ngủ), nên phần hiểu bài có câu sắp xếp thứ tự, câu về kích thước con nhộng và câu suy luận vì sao phải giữ yên lặng. Từ vựng rất thực dụng khi đi công tác: reception, towel, included (“breakfast included”), pack, no need to, number (đánh số — như đánh số kích thước trên bản vẽ). Ngữ pháp: do not have to, cannot, bị động are numbered.',
+  gloss: { 'guest': 'khách', 'divide': 'chia', 'pigeons': 'bồ câu', 'baskets': 'giỏ', 'staff': 'nhân viên', 'weapon': 'vũ khí', 'explode': 'nổ', 'bill': 'hóa đơn', 'worth': 'đáng giá', 'expert': 'chuyên gia', 'electricity': 'điện', 'electric': 'điện', 'measuring': 'đo', 'thirty-third': 'thứ ba mươi ba', 'sign': 'tấm biển', 'mixed': 'trộn', 'eighteen': 'mười tám', 'soft': 'mềm' },
+  grammar: [['past-continuous', 'the man who said that he had a terrible new weapon was looking after a bird'], ['past-perfect', 'he had been one of the most famous people in the world'], ['past-perfect', 'Other hotels had asked him to leave'], ['relative-clauses', 'A woman who cleaned the rooms'], ['comparatives', 'one of the most famous people in the world'], ['past-perfect', 'nobody knew where it had come from'], ['purpose-and-patterns', 'so that the bird had a soft place']],
+  practiceNote: 'Chuyện thật về những năm cuối của Nikola Tesla ở khách sạn New Yorker. Chuyện mười tám chiếc khăn là lời kể truyền lại nên bài ghi “people say”. Ngữ pháp chính: quá khứ hoàn thành (had + V3).',
   practice: [
-    { t: 'mc', k: 'c:main', q: 'What is the story mainly about?', o: [['Capsule hotels in Japan: how they started and how a stay works', 'Đúng: khách sạn con nhộng đầu tiên năm 1979 và các bước của một lần ở lại.'], ['How to build a sauna', 'Sai: Nakano có một phòng xông hơi, nhưng bài nói về khách sạn con nhộng.'], ['Why the trains in Osaka stop at night, and how people get home then', 'Sai: lỡ chuyến tàu cuối chỉ là lý do có khách sạn con nhộng.']], a: 0, why: 'Bài kể khách sạn con nhộng ra đời năm 1979 và cách một lần lưu trú diễn ra.', ref: 'the capsule hotel' },
-    { t: 'mc', k: 'c:why', q: 'Why did Yukio Nakano start the first capsule hotel?', o: [['Businessmen who missed the last train had to find a place to sleep.', 'Đúng: “He saw a real need: businessmen who had missed the last train had to find a real place to sleep.”'], ['He wanted to build the biggest and most beautiful hotel in Japan.', 'Sai: ngược lại — mỗi chỗ ngủ chỉ vừa một người.'], ['Tourists asked for a new kind of hotel.', 'Sai: khách du lịch thích nó về sau; khách ban đầu là doanh nhân.']], a: 0, why: 'Ông thấy nhu cầu của doanh nhân lỡ chuyến tàu cuối.', ref: 'businessmen who had missed the last train had to find a real place to sleep' },
-    { t: 'mc', k: 'c:size', q: 'How big is a normal capsule?', o: [['About 190 cm long, 90 cm wide and 75 cm high', 'Đúng: đủ để nằm và ngồi, nhưng không đứng được.'], ['About 3 meters long and 2 meters high', 'Sai: bài nói “You cannot stand up in it”, nên không thể cao 2 mét.'], ['About 1 meter long', 'Sai: dài khoảng 190 cm — đủ cho một người nằm.']], a: 0, why: '190 × 90 × 75 cm: ngồi và nằm được, không đứng được.', ref: 'only about 190 centimeters long' },
-    { t: 'match', k: 'c:order', q: 'Match each step of a stay with what you do.', pairs: [['1. At the entrance', 'take off your shoes and put them in a locker'], ['2. At reception', 'pay and get a key'], ['3. In the bath', 'use the towel that is included'], ['4. In the capsule', 'pull down the blind and sleep']], why: 'Trình tự trong đoạn 4 và 5.' },
-    { t: 'mc', k: 'c:tf', q: 'True or false? “The first capsule hotel is still open today.”', o: [['True', 'Đúng: Capsule Inn Osaka vẫn mở cửa.'], ['False', 'Sai: câu này đúng với bài. Capsule Inn Osaka vẫn mở cửa.']], a: 0, why: 'Capsule Inn Osaka vẫn mở cửa.', ref: 'Its name was Capsule Inn Osaka, and it is still open today.' },
-    { t: 'mc', k: 'c:infer', q: 'Why do most capsule hotels ask guests to be quiet?', o: [['A blind or a curtain cannot shut out the noise of other people.', 'Đúng: “You cannot shut out the noise of other people, so most capsule hotels ask guests to be quiet.”'], ['The capsules are too small to stand up in.', 'Sai: không đứng được là chuyện kích thước; lý do yêu cầu yên lặng là rèm không chặn được tiếng ồn.'], ['The hotel is next to a train station, and the trains are already very loud.', 'Sai: bài không nói vậy; lý do là không có cửa để đóng.']], a: 0, why: 'Rèm không cản được tiếng ồn.', ref: 'You cannot shut out the noise of other people' },
-    { t: 'mc', k: 'c:detail', q: 'What was the price of one night in 1979?', o: [['1,600 yen', 'Đúng: “In 1979, one night cost 1,600 yen”.'], ['392 yen', 'Sai: 392 là số buồng và phòng của khách sạn ngày nay.'], ['2,100 yen', 'Sai: 2100 là năm trong khẩu hiệu “the business hotel of 2100”.']], a: 0, why: 'Năm 1979, một đêm giá 1.600 yên.', ref: 'one night cost 1,600 yen' },
-    { t: 'dict', k: 'c:listen', a: 'Then you go to reception, pay, and get a key.', why: 'reception /rɪˈsepʃn/ — nhấn âm hai; get a nối âm: /ɡet‿ə/.' },
-    { t: 'mc', k: 'w:included', q: 'Towels, a toothbrush and soap are ______.', o: [['included', 'Đúng: be included = đã được bao gồm (trong giá).'], ['including', 'Sai: including là giới từ (bao gồm cả), không đứng sau are.'], ['include', 'Sai: include là động từ chủ động; đồ dùng là thứ ĐƯỢC bao gồm.']], a: 0, why: 'be included = đã bao gồm (tính từ).', ref: 'soap and shampoo are included' },
-    { t: 'mc', k: 'w:need', q: 'There is no ______ to think about the size.', o: [['need', 'Đúng: There is no need to + V = không cần phải…'], ['needs', 'Sai: “There is no needs” sai — cụm cố định dùng need số ít.'], ['needed', 'Sai: sau no cần danh từ, không dùng V3.']], a: 0, why: 'There is no need to + V = không cần phải…', ref: 'there is no need to think about the size' },
-    { t: 'mc', k: 'w:pack', q: 'You do not have to ______ much, because many things are included.', o: [['pack', 'Đúng: pack = xếp đồ vào túi (cho chuyến đi).'], ['packet', 'Sai từ loại: packet = gói (danh từ).'], ['shut', 'Sai nghĩa: shut = đóng (cửa).']], a: 0, why: 'pack = xếp đồ vào túi (cho chuyến đi).', ref: 'You do not have to pack much' },
-    { t: 'mc', k: 'w:reception', q: 'When you arrive at a hotel, you go to ______.', o: [['reception', 'Đúng: reception = quầy lễ tân.'], ['receipt', 'Sai: receipt = biên lai; viết gần giống reception.'], ['recipe', 'Sai: recipe = công thức nấu ăn.']], a: 0, why: 'reception = quầy lễ tân.', ref: 'Then you go to reception' },
-    { t: 'mc', k: 'w:number', q: 'On the FAI drawing, we ______ each dimension from 1 to 50.', o: [['number', 'Đúng: number (động từ) = đánh số; sau we dùng V nguyên mẫu.'], ['numeral', 'Sai: numeral = chữ số (danh từ).'], ['numbers of', 'Sai: “numbers of” là danh từ + of, không làm động từ.']], a: 0, why: 'number (động từ) = đánh số. We + V nguyên mẫu.', ref: 'the hotel numbers each one' },
-    { t: 'mc', k: 'g:modals-obligation', q: 'You ______ pack much, because many things are included.', o: [['do not have to', 'Đúng: do not have to = không cần phải (vì đồ đã có sẵn).'], ['must not', 'Sai nghĩa: must not = bị cấm; khách không bị cấm mang đồ.'], ['have not to', 'Sai: phủ định của have to là do not have to.']], a: 0, why: 'do not have to = không bắt buộc; must not = cấm.', ref: 'You do not have to pack much' },
-    { t: 'mc', k: 'g:passive', q: 'The lockers ______ too.', o: [['are numbered', 'Đúng: tủ ĐƯỢC đánh số → bị động hiện tại are + V3.'], ['number', 'Sai: chủ động — các tủ tự đánh số.'], ['are numbering', 'Sai: thì tiếp diễn chủ động — các tủ đang đánh số (cái gì đó).']], a: 0, why: 'are + V3.', ref: 'the lockers are numbered too' },
-    { t: 'mc', k: 'g:relative-clauses', q: 'There is no door ______ you can shut.', o: [['that', 'Đúng: that thay cho a door (vật), làm tân ngữ của shut.'], ['who', 'Sai: who dùng cho người.'], ['where', 'Sai: where dùng cho nơi chốn; cửa là một vật.']], a: 0, why: 'a door THAT …', ref: 'There is no door that you can shut' },
-    { t: 'mc', k: 'g:first-conditional', q: 'When you ______ the lamp off, it is very dark.', o: [['turn', 'Đúng: when + hiện tại đơn cho điều luôn xảy ra.'], ['will turn', 'Sai: không dùng will trong mệnh đề when nói về sự thật chung.'], ['turned', 'Sai thì: câu nói điều luôn đúng ở hiện tại.']], a: 0, why: 'When/If + hiện tại, + hiện tại (sự thật chung).', ref: 'when you turn it off, it is very dark' }
+    { t: 'mc', k: 'c:main', q: 'What is this story about?', o: [['A famous man’s last years in a hotel', 'Đúng: Tesla ở phòng 3327.'], ['A hotel that was only for birds', 'Sai: chỉ có một vị khách nuôi chim.'], ['A bomb that exploded in a hotel', 'Sai: trong hộp chỉ có dụng cụ cũ.']], a: 0, why: 'Ý chính.', ref: 'he lived in a hotel' },
+    { t: 'mc', k: 'c:detail', q: 'Why did he like room 3327?', o: [['You can divide the number by three.', 'Đúng: 3327 ÷ 3 = 1109.'], ['It had the best view of the city.', 'Sai: bài không nói vậy.'], ['It was the cheapest room there.', 'Sai: bài không nói vậy.']], a: 0, why: 'Đoạn 2.', ref: 'a room that you could divide by three' },
+    { t: 'mc', k: 'c:why', q: 'Why did the woman go up to Tesla’s floor?', o: [['A lost bird was in the hotel.', 'Đúng: ai cũng biết ông thương chim.'], ['Tesla had not paid his bill.', 'Sai: đó là chuyện ở khách sạn khác.'], ['He wanted eighteen more towels.', 'Sai: không phải lý do hôm đó.']], a: 0, why: 'Đoạn 4.', ref: 'a lost bird flew into an empty room' },
+    { t: 'mc', k: 'c:infer', q: 'Why did the staff leave before the box was opened?', o: [['They thought that it might explode.', 'Đúng: Tesla đã viết như vậy.'], ['They did not like the smell of it.', 'Sai: bài không nói vậy.'], ['They had to clean the other rooms.', 'Sai: bài không nói vậy.']], a: 0, why: 'Đoạn 6.', ref: 'it would explode' },
+    { t: 'mc', k: 'c:tf1', q: 'True or false? “Tesla was rich when he lived in room 3327.”', o: [['True', 'Sai: ông già và nghèo.'], ['False', 'Đúng: ngày xưa ông mới nổi tiếng.']], a: 1, why: 'Đoạn 1.' },
+    { t: 'mc', k: 'c:tf2', q: 'True or false? “He gave the lost bird a soft place and some food.”', o: [['True', 'Đúng: ông trải khăn bên cửa sổ.'], ['False', 'Sai: xem lại đoạn 4.']], a: 0, why: 'Đoạn 4.' },
+    { t: 'mc', k: 'c:tf3', q: 'True or false? “The box had an ordinary measuring tool in it.”', o: [['True', 'Đúng: một dụng cụ đo điện cũ.'], ['False', 'Sai: xem lại đoạn 6.']], a: 0, why: 'Đoạn 6.' },
+    { t: 'dict', k: 'c:listen', a: 'The staff left the room quickly.', why: 'left là quá khứ của leave.' },
+    { t: 'mc', k: 'w:towel', q: 'After a shower, I need a clean ______. (= khăn tắm)', o: [['towel', 'Đúng: towel = khăn tắm.'], ['lamp', 'Sai nghĩa: lamp = đèn.'], ['basket', 'Sai nghĩa: basket = giỏ.']], a: 0, why: 'towel = khăn tắm.', ref: 'eighteen clean towels' },
+    { t: 'gap', k: 'w:reception', q: 'Please leave your key at ______. (= quầy lễ tân)', a: 'reception', why: 'at reception, không có the.', ref: 'The people at reception' },
+    { t: 'gap', k: 'w:included', q: 'Breakfast is ______ in the price. (= đã gồm)', a: 'included', why: 'be included in the price.', ref: 'included in the price of a room' },
+    { t: 'gap', k: 'w:tidy', q: 'Keep your desk clean and ______. (= gọn gàng)', a: 'tidy', why: 'tidy ≠ untidy.', ref: 'clean and tidy' }
   ],
-  extra: [],
-  write: { vi: 'Lần gần nhất bạn đi công tác hoặc du lịch, bạn ở đâu? Viết 2–4 câu tiếng Anh, cố dùng các từ dưới đây.', use: ['reception', 'included', 'pack', 'towel'], model: 'Last month, I went to a customer’s factory and stayed in a small hotel. At reception, they told me that breakfast was included. I did not pack much, only two shirts. The hotel gave me a clean towel every day.' },
-  fact: { card: 'Khách sạn con nhộng đầu tiên, Capsule Inn Osaka, mở ngày 1/2/1979, do Yukio Nakano lập để doanh nhân lỡ chuyến tàu cuối có chỗ ngủ, kiến trúc sư Kisho Kurokawa thiết kế. Con nhộng thường dài 190 cm, rộng 90 cm, cao 75 cm, có TV, báo thức, ổ điện và đèn riêng; khăn tắm, bàn chải, xà phòng và phòng tắm lớn đã gồm trong giá.',
-    bonus: 'Kurokawa’s idea came from his “Residential Capsule” at the 1970 Osaka World Expo.', bonusSrc: 'Uniqhotels — Capsule Inn Osaka: the first capsule hotel in the world' },
+  extra: [
+    { t: 'match', k: 'w:set', q: 'Match the words with their meanings.', pairs: [['shut', 'to close'], ['pack', 'to put things into a bag or a box'], ['lamp', 'a thing that gives light'], ['number', 'to give 1, 2, 3 to each thing']], why: 'shut = đóng; pack = xếp đồ; lamp = đèn; number = đánh số.' },
+    { t: 'mc', k: 'g:past-perfect', q: 'Other hotels ______ him to leave before he came to this one.', o: [['had asked', 'Đúng: việc xảy ra trước.'], ['have asked', 'Sai: kể chuyện quá khứ dùng had.'], ['has asked', 'Sai: hotels số nhiều, và cần had.']], a: 0, why: 'had + V3.', ref: 'Other hotels had asked him to leave' },
+    { t: 'order', k: 'g:past-perfect', a: 'Nobody knew where the bird had come from.', why: 'where + S + had + V3.', ref: 'nobody knew where it had come from' },
+    { t: 'error', k: 'g:past-perfect', q: 'He had been famous before he become poor.', wrong: 'become', fix: 'became', why: 'before + quá khứ đơn: became.' }
+  ],
+  write: { vi: 'Bạn đã từng gặp một vị khách, đồng nghiệp hay hàng xóm có thói quen lạ chưa? Viết 3–4 câu tiếng Anh. Cố dùng các từ dưới đây.', use: ['tidy', 'need', 'shut', 'had'], model: 'My old neighbor had a strange habit. He never shut his front door, because his three cats needed to come and go. His house was very tidy, but there were small cups of milk everywhere. When he moved away, he had already asked my mother to feed the cats.' },
+  fact: { card: 'Nikola Tesla sống mười năm cuối ở phòng 3327 khách sạn New Yorker, vì số đó chia hết cho ba. Chiếc hộp “vũ khí” ông để lại một khách sạn khác chỉ có một dụng cụ đo điện trở cũ.',
+    bonus: 'Police once stopped Tesla because he was trying to catch a sick bird in front of a big church. He had to explain who he was.', bonusSrc: 'Big Think' },
   sources: [
-    { t: 'Uniqhotels — Capsule Inn Osaka: the first capsule hotel in the world', u: 'https://www.uniqhotels.com/capsule-inn-osaka-the-first-capsule-hotel-in-the-world' }
+    { t: 'Science History Institute — The Undying Appeal of Nikola Tesla’s Death Ray', u: 'https://www.sciencehistory.org/stories/magazine/the-undying-appeal-of-nikola-teslas-death-ray/' },
+    { t: 'Big Think — Tesla’s Pigeon', u: 'https://bigthink.com/?p=486821' },
+    { t: 'IEEE Spectrum — Nikola Tesla Slept Here', u: 'https://spectrum.ieee.org/nikola-tesla-slept-here' }
   ],
-  note: 'Theo Uniqhotels (một nguồn): Capsule Inn Osaka mở 1/2/1979, được gọi là khách sạn con nhộng đầu tiên; người sáng lập Yukio Nakano có tiệm xông hơi, muốn doanh nhân lỡ chuyến tàu cuối có chỗ ngủ đàng hoàng; Kisho Kurokawa thiết kế, công ty nội thất Kotobuki sản xuất; giá 1.600 yên/đêm năm 1979; khẩu hiệu “khách sạn doanh nhân của năm 2100”; con nhộng thường 190 × 90 × 75 cm; TV, báo thức, đèn riêng, ổ điện; rèm che, không cách âm; nhà tắm dùng chung; khăn tắm, bàn chải, xà phòng, dầu gội miễn phí; spa và xông hơi đã gồm trong giá. Thêm từ nguồn: ý tưởng từ “Residential Capsule” ở Expo Osaka 1970; tổng 392 phòng và con nhộng; loại New Deluxe (2025) có bàn, ghế; phòng chờ tầng 4 có ảnh năm 1979 và TV cũ; năm 2014 được Osaka chọn vào danh sách “Living Architecture”. Kiến thức phổ thông, không lấy từ nguồn trên: Nakagin Capsule Tower (Tokyo, 1972, 140 phòng, cửa sổ tròn, tháo dỡ năm 2022); con nhộng xếp chồng hai tầng và được đánh số; tủ để giày ở lối vào, nhận chìa khóa ở quầy lễ tân, tủ lớn cho hành lý; quy định giữ yên lặng; nay có ở nhiều thành phố Nhật, nhiều nơi có tầng cho nữ; khách du lịch thích trải nghiệm này. Câu “nhiều người nói thoải mái cho một hai đêm” là nhận xét chung.',
-  verified: '2026-11-13'
+  note: 'Science History Institute (đọc): chuyển hết khách sạn này tới khách sạn khác, tầng 33, mất tháng 1/1943 ở tuổi 86, chuyên gia đọc giấy tờ hai ngày, hộp gói giấy nâu 10.000 đô la, nhân viên bỏ chạy, bên trong là cầu Wheatstone. Big Think (đọc): bồ câu lạc tháng 2/1935, khăn bên cửa sổ, cửa sổ để mở, giỏ, tự trộn thức ăn, bị các khách sạn yêu cầu rời đi. Listverse (trích đoạn): 18 chiếc khăn, số chia hết cho ba (kể lại, chưa có nguồn gốc). IEEE, Untapped Cities (trích đoạn): 1933–1943, phòng 3327, biển tên trên cửa.',
+  verified: '2026-12-26'
 });

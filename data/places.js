@@ -3,7 +3,7 @@
    Checked by tools/check-content.js: every story except Career is on the map exactly once. */
 EI.places(`
 Corning, New York | 42.14 | -77.05 | a2-p1-01
-New York | 40.71 | -74.01 | a2-p1-02 b2-p2-58 b1-p1-26 b1-p1-42 b1-p2-08 a2-p2-15 a2-p3-16 b1-p1-11 b1-p1-17 b1-p2-03 b1-p2-30 a2-p2-32 b2-p1-52 b2-p2-09 b2-p2-48 a2-p1-52
+New York | 40.71 | -74.01 | a2-p1-02 b2-p2-58 b1-p1-26 b1-p1-42 b1-p2-08 a2-p2-15 a2-p3-16 b1-p1-11 b1-p1-17 b1-p2-03 b1-p2-30 a2-p2-32 b2-p1-52 b2-p2-09 b2-p2-48 a2-p1-52 a2-p1-44
 Newfoundland, Canada | 49.5 | -57.8 | a2-p1-03 a2-p1-18
 New Jersey | 40.49 | -74.44 | a2-p1-04 b2-p1-35 b2-p1-54 b2-p2-32 b1-p2-23 b1-p3-08
 Amsterdam | 52.37 | 4.90 | a2-p1-05 b2-p1-07 a2-p2-53
@@ -33,8 +33,7 @@ Neuschwanstein, Bavaria | 47.56 | 10.75 | a2-p1-34
 Berkeley, California | 37.87 | -122.27 | a2-p1-37 b1-p3-01
 Philadelphia | 39.95 | -75.17 | a2-p1-39 b1-p1-39 b1-p2-24 b2-p2-11
 Yellowstone | 44.6 | -110.5 | a2-p1-41 b1-p2-11
-Kamikatsu, Japan | 33.89 | 134.40 | a2-p1-42
-Osaka, Japan | 34.69 | 135.50 | a2-p1-44 b2-p1-28 a2-p3-05
+Osaka, Japan | 34.69 | 135.50 | b2-p1-28 a2-p3-05
 Chamonix, France | 45.92 | 6.87 | a2-p1-47
 St. Petersburg, Florida | 27.77 | -82.64 | a2-p1-51 b2-p2-38
 Mycenae, Greece | 37.73 | 22.76 | b1-p2-04
@@ -58,7 +57,7 @@ Frankfurt, Germany | 50.11 | 8.68 | a2-p2-33
 Hollywood | 34.10 | -118.33 | a2-p2-35 b1-p2-16
 Kristianstad, Sweden | 56.03 | 14.16 | a2-p2-36
 Chennai, India | 13.08 | 80.27 | a2-p2-38
-Mumbai, India | 19.08 | 72.88 | a2-p2-39 a2-p3-12
+Mumbai, India | 19.08 | 72.88 | a2-p2-39 a2-p3-12 a2-p1-42
 Uberaba, Brazil | -19.75 | -47.93 | a2-p2-40
 Tuvalu | -8.52 | 179.2 | a2-p2-41
 Havana, Cuba | 23.11 | -82.37 | a2-p2-42

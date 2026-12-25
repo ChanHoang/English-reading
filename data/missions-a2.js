@@ -264,8 +264,8 @@ chat: Emma
 + Ask for gas. | Đúng: petrol (Anh) = gas (Mỹ).
 = Thanks! Now I will go and find a pub.
 # a2-p1-28
-fix: In 1930, a cereal factory changed its schedule from three groups of eight hours to four groups of [six|ten|four|seven|Bốn nhóm, mỗi nhóm sáu tiếng.] hours. So it could employ about three hundred more [doctors|people|machines|children|Mục đích là có thêm việc làm.]. In five years, the number of accidents [rose|fell|stayed the same|doubled|Giảm 41 phần trăm.] by 41 percent.
-After the war, many men chose eight hours because they wanted more [time|money|friends|sleep|Có xe mới, ti vi mới để mua.]. Most of the people who kept the short day were [women|bosses|teachers|soldiers|Tới những năm 1980.]. When they lost it, they organized a funeral in a [church|bar|school|hospital|Quanh một chiếc hộp đen có bộ xương giấy.].
+fix: In 1930, a cereal factory changed its schedule from three groups of eight hours to four groups of [ten|six|four|seven|Bốn nhóm, mỗi nhóm sáu tiếng.] hours. So it could employ about three hundred more [doctors|people|machines|children|Mục đích là có thêm việc làm.]. In five years, the number of accidents [rose|fell|stayed the same|doubled|Giảm 41 phần trăm.] by 41 percent.
+After the war, many men chose eight hours because they wanted more [time|money|friends|sleep|Có xe mới, ti vi mới để mua.]. Most of the people who kept the short day were [bosses|women|teachers|soldiers|Tới những năm 1980.]. When they lost it, they organized a funeral in a [church|bar|school|hospital|Quanh một chiếc hộp đen có bộ xương giấy.].
 # a2-p1-29
 ev: Peruggia hid in a small room for the night. / He took the painting off the wall. / A plumber helped him with a locked door. / The painting stayed in a wooden box. / He wrote to an art dealer in Florence.
 chat: Khoa
@@ -340,8 +340,8 @@ chat: Dũng
 + No, somebody shot him with an arrow. | Đúng: mũi tên ở vai trái.
 = A crime in the mountains! That is a real detective story.
 # a2-p1-36
-fix: In 1918, William Robey bought a full sheet of one hundred stamps at the [bank|post office|station|airport|Anh rút tiền ở ngân hàng, rồi mua tem ở bưu điện.]. On every stamp, the plane was flying [upside down|at night|over the sea|very slowly|Tờ giấy bị xoay ngược khi in màu thứ hai.]. A week later, he sold the sheet for 15,000 dollars.
-In 1955, four of the stamps were stolen from a [show|plane|ship|church|Bị lấy cắp ở một cuộc triển lãm tem.]. Sixty years later, a young man found one in a box from his [teacher|grandfather|boss|neighbor|Hộp có đĩa hát cũ và một chiếc đồng hồ.], and he gave it back.
+fix: In 1918, William Robey bought a full sheet of one hundred stamps at the [bank|post office|station|airport|Anh rút tiền ở ngân hàng, rồi mua tem ở bưu điện.]. On every stamp, the plane was flying [at night|upside down|over the sea|very slowly|Tờ giấy bị xoay ngược khi in màu thứ hai.]. A week later, he sold the sheet for 15,000 dollars.
+In 1955, four of the stamps were stolen from a [plane|show|ship|church|Bị lấy cắp ở một cuộc triển lãm tem.]. Sixty years later, a young man found one in a box from his [teacher|grandfather|boss|neighbor|Hộp có đĩa hát cũ và một chiếc đồng hồ.], and he gave it back.
 # a2-p1-37
 ev: George came late to the lecture. / He copied two problems from the blackboard. / He threw his paper on the professor’s desk. / The professor banged on his front door. / George learned that the problems were famous.
 chat: Linh
@@ -397,8 +397,21 @@ chat: Tâm
 + He held his small glasses in the sun. | Đúng: thấu kính gom ánh nắng.
 = OK, I will send you a map. And I am taking matches in every pocket.
 # a2-p1-42
-fix: Kamikatsu is a small town in the mountains of Japan. People there put their rubbish into [five|45|80|200|Người dân phân rác thành 45 loại.] different kinds. Most people [burn|bring|sell|throw|Phần lớn người dân tự mang rác đến trạm.] their rubbish to the station themselves, and before that they wash every bottle and can.
-In a small shop, people leave things that they do not need, and other people can take them [for a high price|free|at night|on Fridays|Ai cần thì lấy miễn phí.]. The town wanted “zero waste” by 2020. It [reached|did not reach|forgot|changed|Năm 2020 vẫn còn khoảng 20 phần trăm rác không tái chế được.] this goal, but it recycles about 80 percent.
+ev: Afroz Shah moved into a home on the tenth floor. / He began to pick up rubbish with an old neighbor. / Fishermen, school children and film stars came to help. / Some men shouted at them, and Shah stopped for a short time. / Almost a hundred baby turtles went to the water.
+chat: Minh
+> I want to clean the small river near my house, but I am only one person!
++ Shah began with one old neighbor. Ask one person first. | Đúng: chuyện bắt đầu với hai người.
+- Wait until a thousand people come. | Sai: bài khuyên đừng đợi.
+- Write to the turtles. | Sai: rùa chỉ xuất hiện ở cuối chuyện.
+> And if the rubbish comes back next week?
+- Then stop. It was a bad idea. | Sai: biển mang rác về mỗi tuần, họ vẫn làm tiếp.
++ It will. Go again the next weekend. | Đúng: họ làm mỗi cuối tuần.
+- Take it to the ocean. | Sai: biển sẽ mang nó trở lại.
+> What do I need?
++ Only your hands, some bags, and a good wash after it. | Đúng: họ bắt đầu bằng đôi tay.
+- A lawyer. | Sai: Shah chọn không ra tòa.
+- A home on the tenth floor. | Sai: đó chỉ là chỗ Shah ở.
+= OK. Saturday morning. Are you coming?
 # a2-p1-43
 ev: Chaplin danced on stage as a child. / He joined a company that made funny shows. / He made the Tramp. / He made his first film with talking. / He got an Oscar for his life’s work.
 chat: Giang
@@ -416,8 +429,8 @@ chat: Giang
 - His films were not popular in Europe. | Bài không nói vậy.
 = And they clapped for 12 minutes when he came back. Lovely.
 # a2-p1-44
-fix: The first capsule hotel opened in Osaka in 1979. It was made for businessmen who missed the last [plane|train|meeting|meal|Khách đầu tiên là người lỡ chuyến tàu cuối.]. Each capsule is a small sleeping box. You can sit in it, but you cannot [read|stand up|sleep|lie down|Hộp chỉ cao khoảng 75 cm.].
-When you arrive, you take off your [coat|shoes|glasses|hat|Khách cởi giày và cất vào tủ nhỏ.] and put them in a locker. Towels and a toothbrush are [very expensive|included|not allowed|dirty|Khăn, bàn chải, xà phòng đã gồm trong giá.]. The first hotel is still open today.
+fix: The old man on the thirty-third floor was Nikola Tesla. He wanted a room number that you could divide by [two|three|five|ten|Phòng 3327 chia hết cho ba.]. He never shut his [door|window|box|book|Bồ câu bay vào lối đó.], because his friends, the birds, came in through it.
+In another hotel, he could not pay, so he gave them a [lamp|box|bird|towel|Hộp gói giấy nâu, ghi giá 10.000 đô la.] and said that it was a dangerous weapon. Years later, an expert opened it and found an old [gun|measuring tool|clock|letter|Một dụng cụ đo điện mà trường học nào cũng có.].
 # a2-p1-45
 chat: Kiên
 > A customer is coming from London tomorrow. I am so nervous about my manners!
@@ -485,8 +498,8 @@ chat: Uyên
 + She still lived in the kitchen and worked as a servant. | Đúng: đám cưới được giữ bí mật.
 = Strange story! I will write about my six hours tonight.
 # a2-p1-50
-fix: In January 1975, a jazz pianist came to an opera house in Germany. The concert was the idea of a [secretary|student|driver|teacher|Vera Brandes là sinh viên, mới mười tám tuổi.] who was only eighteen. The right piano was in the building, but in the wrong [city|color|place|box|Cây đàn đúng để ở chỗ khác trong tòa nhà.].
-The small piano was bad, and he did not want to play. She ran after him in the [snow|rain|dark theater|park|Cô đứng dưới mưa cạnh cửa xe.]. He played after all, and the record of that night sold about four [hundred|thousand|million|billion|Khoảng bốn triệu bản.] copies.
+fix: In January 1975, a jazz pianist came to an opera house in Germany. The concert was the idea of a [secretary|student|driver|teacher|Vera Brandes là sinh viên, mới mười tám tuổi.] who was only eighteen. The right piano was in the building, but in the wrong [city|place|color|box|Cây đàn đúng để ở chỗ khác trong tòa nhà.].
+The small piano was bad, and he did not want to play. She ran after him in the [snow|rain|dark theater|park|Cô đứng dưới mưa cạnh cửa xe.]. He played after all, and the record of that night sold about four [thousand|million|hundred|billion|Khoảng bốn triệu bản.] copies.
 # a2-p1-51
 ev: Fansler had an idea for an airline. / Benoist built the airboats. / A man paid $400 for the first ticket. / They landed on the water to fix a chain. / The airline stopped in the spring.
 chat: Hùng

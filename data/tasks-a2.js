@@ -226,11 +226,11 @@ n: he · eat · root · of · plant · for · five weeks = He ate the root of a 
 n: two men · find · him · after · 37 days = Two men found him after 37 days.
 num: 52 = the age of Truman Everts | 37 = the days that he was lost | 600 = the dollars that a judge offered | 9,000 = the square kilometers of the park | 1871 = the year when he wrote his story
 # a2-p1-42
-note: Your office wants to sort its rubbish. Tell them about this town.
-n: people · sort · rubbish · 45 kinds = People sort their rubbish into 45 kinds.
-n: town · recycle · about · 80 percent = The town recycles about 80 percent of it.
-n: free shop · find · new homes · old things = A free shop finds new homes for old things.
-num: 45 = the kinds of rubbish | 80 = the percent that the town recycles | 20 = the average percent in Japan | 1,500 = the people in the town, or a few less | 2020 = the year of the goal: no rubbish at all
+note: Your friends want to do something about plastic. Tell them this story.
+n: Shah · and · old neighbor · begin · clean · beach = Shah and an old neighbor began to clean the beach.
+n: 1,500 people · help · after · one year = 1,500 people helped after one year.
+n: baby turtles · come back · 2018 = Baby turtles came back in 2018.
+num: 2015 = the year when they began | 84 = the age of the neighbor | 2.5 = the length of the beach in kilometers | 9,000 = the tons of rubbish in the city every day | 20 = the years without baby turtles
 # a2-p1-43
 ask: A guide at a film museum
 q: When did he start to act? | When he was a child. At ten, he joined a dance group. | was
@@ -238,11 +238,10 @@ q: How much money did he make? | $670,000 a year in 1916, more than any other ac
 q: What did he do in his films? | He wrote them, made them and starred in them. | does
 num: 1889 = the year he was born | 150 = the dollars a week from his first film company | 35 = his films in 1914 alone | 1931 = the year of City Lights | 1940 = the year of his first film with talking
 # a2-p1-44
-note: You slept in a capsule hotel. Write to a friend.
-n: capsule · be · small · but · tidy = The capsule was small but tidy. = The capsule is small but tidy.
-n: you · put · shoes · small locker = You put your shoes in a small locker.
-n: first · capsule hotel · open · Osaka · 1979 = The first capsule hotel opened in Osaka in 1979.
-num: 1979 = the year the first one opened | 1,600 = the price of one night in yen | 190 = the length of a capsule in centimeters | 75 = the height of a capsule in centimeters | 392 = the capsules and rooms there today
+ask: A guide at the hotel in New York
+q: Why did Tesla want room 3327? | He liked numbers that you can divide by three. | is
+q: Why did he never shut his window? | His friends, the birds, came in through it. | was
+q: What was in the box? | An old tool for measuring electricity. | did
 # a2-p1-45
 ask: A guide at Balmoral
 q: Did the two walkers know the Queen? | No. To them, she was just an old lady on a walk. | does

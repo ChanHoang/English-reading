@@ -1,5 +1,5 @@
 EI.words('A2', `
-# ---- a2-p1-42 The Town With 45 Kinds of Rubbish
+# ---- a2-p1-42 A Date With the Ocean
 recycle|v|/ˌriːˈsaɪkl/|to make something new from things that people have used and do not want|We {recycle} the plastic runners from the molding machines.|recycle paper; recycle bottles; recycled plastic|tái chế|2|recycled material = vật liệu tái chế. Trong ép nhựa: regrind = nhựa nghiền tái sử dụng.|recycling (n)
 wash|n|/wɑːʃ/|the act of cleaning something with water|Give the cup a quick {wash} before you use it.|have a wash; give something a wash; in the wash|sự rửa, sự giặt|2|Danh từ: a quick wash. Động từ wash (A1).|wash (v)
 pollution|n|/pəˈluːʃn/|dirty or dangerous things in the air, water or land|Air {pollution} is bad in Hanoi in winter.|air pollution; water pollution; reduce pollution|sự ô nhiễm|2|pollute (v) = làm ô nhiễm.|pollute (v)
@@ -12,99 +12,111 @@ feature|n|/ˈfiːtʃər/|an important or interesting part of something|The best 
 `);
 
 EI.reading({
-  id: 'a2-p1-42', level: 'A2', pass: 1, n: 42,
-  title: 'The Town With 45 Kinds of Rubbish',
-  image: { q: 'Kamikatsu', auto: true },
-  topic: 'life', era: '1997 · nay', year: 2003, region: 'Japan',
-  predict: { q: 'Thị trấn Kamikatsu ở Nhật phân loại rác thành bao nhiêu loại?', o: ['45 loại', '3 loại', '10 loại'] },
+  id: 'a2-p1-42', level: 'A2', pass: 1, n: 42, rev: 2,
+  title: 'A Date With the Ocean',
+  image: { q: 'Versova beach Mumbai | Versova beach | olive ridley turtle hatchlings beach', auto: true },
+  topic: 'nature', era: '2015–2018', year: 2015, region: 'Mumbai, India',
+  predict: { q: 'Năm 2015, một luật sư và một ông cụ 84 tuổi bắt đầu nhặt rác trên bãi biển bẩn nhất nhì Mumbai. Hơn hai năm sau, ai quay lại bãi biển?', o: ['Rùa biển', 'Khách du lịch nước ngoài', 'Những người bán hàng'] },
   targets: ['recycle', 'wash', 'pollution', 'population', 'can', 'furniture', 'alternative', 'ideal', 'feature'],
   text: [
     [
-      ["In most homes, there are one or two {bins=bin} for {rubbish}.", "Ở hầu hết các gia đình, có một hoặc hai thùng rác."],
-      ["In the small Japanese town of Kamikatsu, people sort their {rubbish} into 45 kinds.", "Ở thị trấn nhỏ Kamikatsu của Nhật Bản, người dân phân loại rác thành 45 loại."],
-      ["They {recycle} about 80 percent of it, and the average in Japan is only about 20 percent.", "Họ tái chế khoảng 80 phần trăm, trong khi mức trung bình ở Nhật chỉ khoảng 20 phần trăm."],
-      ["How did a small town in the mountains do this?", "Làm sao một thị trấn nhỏ trên núi làm được điều này?"]
+      ["Afroz Shah was a young lawyer in Mumbai, one of the biggest cities in India.", "Afroz Shah là một luật sư trẻ ở Mumbai, một trong những thành phố lớn nhất Ấn Độ."],
+      ["In 2015, he moved into a new home on the tenth floor.", "Năm 2015, anh dọn tới nhà mới ở tầng mười."],
+      ["From the window he could see the ocean, and it looked like the {ideal} place to live.", "Từ cửa sổ anh nhìn thấy biển, và nơi đó trông như chỗ ở lý tưởng."],
+      ["Then he looked down at the beach.", "Rồi anh nhìn xuống bãi biển."],
+      ["He had played there as a child, and he remembered clean sand.", "Hồi nhỏ anh từng chơi ở đó, và anh nhớ bãi cát sạch."],
+      ["Now there was no sand at all.", "Giờ chẳng thấy cát đâu."],
+      ["There were only plastic bags, old shoes and bottles, and in some places they were as high as a man.", "Chỉ có túi ni lông, giày cũ và chai lọ, và có chỗ chúng cao bằng một người."]
     ],
     [
-      ["Kamikatsu is in Tokushima, about an hour by car from Tokushima city.", "Kamikatsu nằm ở tỉnh Tokushima, cách thành phố Tokushima khoảng một giờ đi ô tô."],
-      ["Forests cover 85 percent of the land, and the people live in 55 small communities between 100 and 800 meters high.", "Rừng phủ 85 phần trăm diện tích, và người dân sống trong 55 cộng đồng nhỏ ở độ cao từ 100 đến 800 mét."],
-      ["The {population} is small: fewer than 1,500 people, and most of them are old.", "Dân số rất ít: chưa đến 1.500 người, và phần lớn là người già."],
-      ["With such a small {population}, spread over so many villages, collecting {rubbish} by truck was difficult and expensive.", "Với dân số ít như vậy, lại sống rải rác ở nhiều làng, việc thu gom rác bằng xe tải vừa khó vừa tốn kém."]
+      ["Where did it all come from?", "Tất cả từ đâu ra?"],
+      ["Mumbai has a {population} of many millions, and every day they throw away more than nine thousand tons of rubbish.", "Mumbai có dân số nhiều triệu người, và mỗi ngày họ vứt đi hơn chín nghìn tấn rác."],
+      ["Some of it falls into small rivers.", "Một phần rơi xuống các con sông nhỏ."],
+      ["The rivers carry it to the ocean, and the ocean brings it back.", "Sông đưa nó ra biển, và biển mang nó trở lại."],
+      ["That is a sad {feature} of plastic: it does not go away, it only goes somewhere else.", "Đó là một đặc điểm đáng buồn của nhựa: nó không biến mất, nó chỉ đi chỗ khác."]
     ],
     [
-      ["For many years, the town {burned=burn} its {rubbish} in the open, and this caused smoke and {pollution}.", "Trong nhiều năm, thị trấn đốt rác ngoài trời, và việc này gây ra khói và ô nhiễm."],
-      ["Later, it used two small machines for {burning=burn} {rubbish}.", "Về sau, thị trấn dùng hai lò đốt rác nhỏ."],
-      ["But in 2001, it had to close them because the government said that the {pollution} from them was not safe.", "Nhưng năm 2001 phải đóng cửa chúng vì chính phủ cho rằng khí thải từ chúng không an toàn."],
-      ["The town had spent a lot of money on these machines for nothing, so Kamikatsu needed an {alternative}.", "Thị trấn đã tốn nhiều tiền vô ích cho những lò này, nên Kamikatsu cần một phương án khác."],
-      ["The {alternative} was sorting.", "Phương án đó là phân loại."],
-      ["In 1997, the town had started with 9 kinds, and after 2001, it had 35, and then 45.", "Năm 1997, thị trấn bắt đầu với 9 loại, sau năm 2001 là 35 loại, rồi 45 loại."],
-      ["In 2003, Kamikatsu became the first town in Japan to say that it wanted “zero waste.”", "Năm 2003, Kamikatsu trở thành thị trấn đầu tiên ở Nhật tuyên bố muốn “không rác thải”."],
-      ["Its goal was no {rubbish} at all by 2020.", "Mục tiêu là không còn chút rác nào vào năm 2020."]
+      ["What can one man do about {pollution} like that?", "Một người thì làm được gì trước sự ô nhiễm như vậy?"],
+      ["Shah was a lawyer, so he could go to court.", "Shah là luật sư, nên anh có thể ra tòa."],
+      ["Or he could write angry messages on the internet.", "Hoặc anh có thể viết những dòng giận dữ trên mạng."],
+      ["He thought about both, and then he chose an {alternative}: his own two hands.", "Anh nghĩ tới cả hai, rồi chọn một cách khác: đôi tay của chính mình."],
+      ["He talked to a neighbor, Harbansh Mathur, who was eighty-four years old.", "Anh nói chuyện với một người hàng xóm, Harbansh Mathur, tám mươi tư tuổi."],
+      ["In October, the young man and the old man walked down to the beach and began to pick up rubbish.", "Tháng 10, người trẻ và người già đi xuống bãi biển và bắt đầu nhặt rác."]
     ],
     [
-      ["Most people bring their things to the town’s waste station themselves.", "Phần lớn người dân tự mang đồ đến trạm rác của thị trấn."],
-      ["People without a car are able to ask the town to pick up their {rubbish}.", "Ai không có xe có thể nhờ thị trấn đến lấy rác."],
-      ["Before that, they give each bottle and each {can} a quick {wash}.", "Trước đó, họ rửa sơ qua từng chai và từng lon."],
-      ["After a {wash}, plastic and glass are clean, and companies are able to {recycle} them more easily.", "Sau khi rửa, nhựa và thủy tinh sạch sẽ, và các công ty có thể tái chế chúng dễ dàng hơn."],
-      ["Aluminum {cans=can} and steel {cans=can} go into different boxes, and the station makes the aluminum ones into small, heavy blocks.", "Lon nhôm và lon thép được bỏ vào các thùng khác nhau, và trạm nén lon nhôm thành những khối nhỏ, nặng."],
-      ["One {feature} of the station is its signs.", "Một đặc điểm của trạm là các tấm biển."],
-      ["They show where each kind of {rubbish} goes, what it becomes, and how much money the town gets for it.", "Chúng cho biết mỗi loại rác đi đâu, trở thành gì, và thị trấn thu được bao nhiêu tiền từ nó."],
-      ["Food waste is about 40 percent of home {rubbish}, but it does not go to the station.", "Rác thực phẩm chiếm khoảng 40 phần trăm rác gia đình, nhưng nó không đến trạm."],
-      ["Most families turn it into soil at home.", "Hầu hết các gia đình ủ nó thành đất ở nhà."]
+      ["It looked stupid.", "Trông thật ngớ ngẩn."],
+      ["The beach was two and a half kilometers long, and there were two of them.", "Bãi biển dài hai cây số rưỡi, và họ chỉ có hai người."],
+      ["But the next weekend they were there again, and the next.", "Nhưng cuối tuần sau họ lại có mặt, và cuối tuần sau nữa."],
+      ["Shah went from door to door and talked to people.", "Shah đi gõ cửa từng nhà và nói chuyện với mọi người."],
+      ["Some neighbors came, then fishermen, then school children, and later even film stars.", "Vài người hàng xóm tới, rồi ngư dân, rồi học sinh, và sau này có cả ngôi sao điện ảnh."],
+      ["He called it “a date with the ocean.”", "Anh gọi đó là “một buổi hẹn với biển”."],
+      ["A date is usually more romantic.", "Một buổi hẹn thường lãng mạn hơn thế."],
+      ["They stood in dirty water under a hot sun, and they pulled out bags, clothes and old shoes.", "Họ đứng trong nước bẩn dưới nắng gắt, và lôi lên nào túi, quần áo và giày cũ."],
+      ["After each date, everybody needed a very good {wash}.", "Sau mỗi buổi hẹn, ai cũng cần tắm rửa thật kỹ."]
     ],
     [
-      ["Another {feature} is a small shop called Kurukuru, where people leave things that they do not need.", "Một đặc điểm khác là một cửa hàng nhỏ tên Kurukuru, nơi mọi người để lại những thứ họ không cần."],
-      ["Other people are free to take them, and the shop finds new homes for about 550 kilograms of things every month.", "Người khác được tự do lấy chúng, và mỗi tháng cửa hàng tìm chủ mới cho khoảng 550 ki-lô-gam đồ."],
-      ["Five restaurants in the town follow the zero waste rules: for example, they pour tea into the customers’ own bottles.", "Năm nhà hàng trong thị trấn làm theo các quy tắc không rác thải: ví dụ, họ rót trà vào chai riêng của khách."],
-      ["From April 2024, the drinks company Suntory planned to buy the town’s plastic bottles and make them into new ones.", "Từ tháng 4 năm 2024, công ty đồ uống Suntory có kế hoạch mua chai nhựa của thị trấn để làm thành chai mới."],
-      ["In 2020, the town opened a Zero Waste Center with a small hotel called Hotel WHY.", "Năm 2020, thị trấn mở Trung tâm Không rác thải với một khách sạn nhỏ tên Hotel WHY."],
-      ["The hotel’s walls, windows and {furniture} came from old things that people did not want.", "Tường, cửa sổ và đồ nội thất của khách sạn đều làm từ đồ cũ mà mọi người không dùng nữa."],
-      ["Each piece of {furniture} was once somebody’s {rubbish}.", "Mỗi món đồ nội thất từng là rác của ai đó."],
-      ["There are no TVs in the rooms, and in its first three years, the hotel had more guests than the town has people.", "Phòng không có TV, và trong ba năm đầu, khách sạn đón nhiều khách hơn cả dân số của thị trấn."]
+      ["And every weekend, the ocean brought more.", "Và cuối tuần nào biển cũng mang thêm rác tới."],
+      ["After one year, 1,500 people had helped, and they had taken away three million kilograms.", "Sau một năm, đã có 1.500 người giúp, và họ đã mang đi ba triệu ki lô gam."],
+      ["In most places, the rubbish now came only up to their feet.", "Ở đa số chỗ, rác giờ chỉ còn cao tới mắt cá chân."],
+      ["There were bad days, too.", "Cũng có những ngày tệ."],
+      ["Some men came and shouted at them, week after week, and Shah stopped for a short time.", "Vài người đàn ông tới la hét họ, hết tuần này tới tuần khác, và Shah ngừng lại một thời gian ngắn."],
+      ["Then he began again.", "Rồi anh lại bắt đầu."],
+      ["He paid for a lot of the work himself.", "Anh tự trả phần lớn chi phí."],
+      ["His old friend Mathur did not live to see the end of the story.", "Ông bạn già Mathur không còn sống để thấy đoạn kết của câu chuyện."]
     ],
     [
-      ["Kamikatsu is not an {ideal} example of “zero waste”: in 2020, it still could not {recycle} about 20 percent of its {rubbish}.", "Kamikatsu không phải ví dụ lý tưởng về “không rác thải”: năm 2020, thị trấn vẫn chưa tái chế được khoảng 20 phần trăm rác."],
-      ["So it did not reach its goal, and now it has a new ten-year plan.", "Vì vậy họ chưa đạt mục tiêu, và giờ họ có một kế hoạch mười năm mới."],
-      ["Many people in the town are old, and volunteers help old people who do not have a car.", "Nhiều người trong thị trấn đã già, và các tình nguyện viên giúp những người già không có xe."],
-      ["Most of the farmers are 70 or older, and their biggest business is leaves for Japanese food.", "Phần lớn nông dân từ 70 tuổi trở lên, và nghề lớn nhất của họ là bán lá trang trí món ăn Nhật."],
-      ["It brings in more than 200 million yen a year.", "Nghề này mang về hơn 200 triệu yên mỗi năm."],
-      ["But for many towns around the world, it is close to an {ideal}.", "Nhưng với nhiều thị trấn trên thế giới, nó gần như là một hình mẫu lý tưởng."],
-      ["It shows that a small place with little money is able to make much less {pollution}.", "Nó cho thấy một nơi nhỏ, ít tiền vẫn có thể giảm ô nhiễm rất nhiều."],
-      ["The town’s idea is simple: when you sort it, it has value; when you do not, it is just {rubbish}.", "Ý tưởng của thị trấn rất đơn giản: khi bạn phân loại, nó có giá trị; khi không, nó chỉ là rác."]
+      ["On a morning in March 2018, Shah was walking on the beach.", "Một buổi sáng tháng 3 năm 2018, Shah đang đi dạo trên bãi biển."],
+      ["There was sand under his feet.", "Dưới chân anh là cát."],
+      ["Something very small was moving on it, and then something else.", "Có thứ gì rất nhỏ đang động đậy trên đó, rồi một thứ khác nữa."],
+      ["They were baby turtles, almost a hundred of them, and they were going to the water.", "Đó là rùa con, gần một trăm con, và chúng đang đi ra biển."],
+      ["Nobody had seen that here for about twenty years.", "Khoảng hai mươi năm rồi không ai thấy cảnh đó ở đây."],
+      ["He called his friends, and they stood around the turtles and kept the dogs away.", "Anh gọi bạn bè, và họ đứng quanh đàn rùa để ngăn lũ chó."],
+      ["He later said that he had cried.", "Sau này anh kể rằng anh đã khóc."]
+    ],
+    [
+      ["A clean beach is not the end of {pollution}.", "Một bãi biển sạch chưa phải là chấm dứt ô nhiễm."],
+      ["If a city with a big {population} uses a bag for ten minutes and throws it away, the ocean will bring it back.", "Nếu một thành phố đông dân dùng cái túi mười phút rồi vứt đi, biển sẽ mang nó trở lại."],
+      ["It is good to {recycle} a {can}, but it is better to buy less.", "Tái chế một cái lon là tốt, nhưng mua ít đi còn tốt hơn."],
+      ["People {recycle} metal well, and an old {can} becomes a new {can} again and again.", "Người ta tái chế kim loại rất tốt, và lon cũ thành lon mới hết lần này tới lần khác."],
+      ["Old {furniture} can go to somebody who needs it.", "Đồ nội thất cũ có thể tới tay người cần nó."],
+      ["If a piece of {furniture} is broken, somebody can repair it.", "Nếu một món đồ bị hỏng, có người sửa được."],
+      ["A quick {wash}, and you can use an old bottle again.", "Rửa nhanh một cái, và bạn dùng lại được cái chai cũ."],
+      ["There is always an {alternative}.", "Lúc nào cũng có một cách khác."],
+      ["And do not wait for the {ideal} day, or for a thousand helpers.", "Và đừng đợi ngày lý tưởng, hay đợi một nghìn người giúp."],
+      ["The best {feature} of this story is that it began with two people and no plan.", "Điều hay nhất của chuyện này là nó bắt đầu với hai người và không có kế hoạch nào."]
     ]
   ],
-  gloss: { pour: 'rót', drinks: 'đồ uống', farmers: 'nông dân', leaves: 'lá cây', yen: 'yên (tiền Nhật)', sort: 'phân loại', average: 'mức trung bình', communities: 'cộng đồng', spread: 'trải ra, rải rác', collecting: 'thu gom', truck: 'xe tải', trucks: 'xe tải', waste: 'rác thải', zero: 'không (số 0)', goal: 'mục tiêu', aluminum: 'nhôm', steel: 'thép', blocks: 'khối', soil: 'đất', guests: 'khách', value: 'giá trị' },
-  grammar: [['passive', 'Forests cover 85 percent of the land'], ['modals-obligation', 'it had to close them'], ['relative-clauses', 'a small shop called Kurukuru, where people leave things'], ['relative-clauses', 'old things that people did not want'], ['comparatives', 'the hotel had more guests than the town has people'], ['quantifiers', 'fewer than 1,500 people'], ['purpose-and-patterns', 'the first town in Japan to say that it wanted'], ['first-conditional', 'when you sort it, it has value']],
-  practiceNote: 'Bài giải thích một mô hình có thật, nên phần hiểu bài hỏi lý do (vì sao Kamikatsu không xây lò đốt mới), cách làm (rửa, phân loại, tự mang đến trạm) và một câu đánh giá công bằng (vì sao nó chưa phải ví dụ lý tưởng). Từ vựng: recycle, pollution, population, can (danh từ: cái lon), furniture không đếm được, alternative TO, feature (cũng là “đặc trưng” trên bản vẽ). Ngữ pháp: had to, fewer than, more … than, mệnh đề quan hệ where/that.',
+  gloss: { 'neighbors': 'hàng xóm', 'neighbor': 'hàng xóm', 'lawyer': 'luật sư', 'ocean': 'đại dương', 'court': 'tòa án', 'plastic': 'nhựa', 'tons': 'tấn', 'fishermen': 'ngư dân', 'romantic': 'lãng mạn', 'turtles': 'rùa biển', 'shouted': 'la hét', 'cried': 'khóc', 'sand': 'cát', 'bottle': 'chai', 'bottles': 'chai', 'date': 'buổi hẹn', 'stupid': 'ngớ ngẩn', 'stars': 'ngôi sao', 'helpers': 'người giúp', 'weekend': 'cuối tuần', 'kilograms': 'ki lô gam', 'tenth': 'thứ mười' },
+  grammar: [['past-continuous', 'Shah was walking on the beach'], ['past-continuous', 'Something very small was moving on it'], ['past-perfect', 'they had taken away three million kilograms'], ['past-perfect', 'He had played there as a child'], ['relative-clauses', 'somebody who needs it'], ['comparatives', 'one of the biggest cities in India'], ['first-conditional', 'the ocean will bring it back']],
+  practiceNote: 'Chuyện thật về Afroz Shah và bãi biển Versova ở Mumbai. Ngữ pháp chính: quá khứ tiếp diễn (was/were + V-ing).',
   practice: [
-    { t: 'mc', k: 'c:main', q: 'What is the story mainly about?', o: [['A small Japanese town that sorts its rubbish into 45 kinds and recycles about 80 percent', 'Đúng: Kamikatsu phân 45 loại rác và tái chế khoảng 80%, so với trung bình 20% ở Nhật.'], ['How to build a machine for burning rubbish that is clean, safe and cheap for a small town', 'Sai: lò đốt của thị trấn bị đóng; bài kể về cách thay thế nó.'], ['A hotel with no TVs', 'Sai: khách sạn chỉ là một phần của Trung tâm Zero Waste.']], a: 0, why: 'Bài kể Kamikatsu phân loại 45 loại rác, tái chế khoảng 80%.', ref: 'people sort their rubbish into 45 kinds' },
-    { t: 'mc', k: 'c:why', q: 'Why did Kamikatsu need an alternative to burning rubbish?', o: [['The government said that the pollution from its machines was not safe.', 'Đúng: năm 2001 thị trấn phải đóng hai lò đốt vì “the pollution from them was not safe”.'], ['People did not like the smell.', 'Sai: bài không nói về mùi; lý do là chính phủ nói khói không an toàn.'], ['The government gave it a lot of money to try a new kind of machine.', 'Sai: ngược lại — thị trấn đã tốn nhiều tiền cho các máy “for nothing”.']], a: 0, why: 'Lò đốt nhỏ bị đóng năm 2001 vì khói thải không an toàn, nên thị trấn chuyển sang phân loại rác.', ref: 'the government said that the pollution from them was not safe' },
-    { t: 'mc', k: 'c:detail', q: 'What do people do before they bring bottles and cans to the station?', o: [['They give them a quick wash.', 'Đúng: “they give each bottle and each can a quick wash” để dễ tái chế.'], ['They burn them.', 'Sai: thị trấn đã bỏ việc đốt rác.'], ['They make them into small blocks.', 'Sai: ép lon nhôm thành khối nhỏ là việc của trạm rác, SAU khi người dân mang đến; trước đó người dân rửa sơ từng chai, từng lon.']], a: 0, why: 'Họ rửa sơ từng chai, từng lon để dễ tái chế.', ref: 'they give each bottle and each can a quick wash' },
-    { t: 'match', k: 'c:numbers', q: 'Match each number with what it shows.', pairs: [['45', 'kinds of rubbish'], ['80 percent', 'the part of the rubbish that Kamikatsu recycles'], ['1,500', 'the population is fewer than this'], ['550 kilograms', 'things that the Kurukuru shop finds new homes for each month']], why: 'Các con số trong bài.' },
-    { t: 'mc', k: 'c:tf', q: 'True or false? “Trucks collect the rubbish from every home in Kamikatsu.”', o: [['True', 'Sai: “Most people bring their things to the town’s waste station themselves”; chỉ ai không có xe mới nhờ đến lấy.'], ['False', 'Đúng: phần lớn người dân tự mang rác đến trạm.']], a: 1, why: 'Phần lớn người dân tự mang đến trạm; ai không có xe mới nhờ thị trấn đến lấy.', ref: 'Most people bring their things to the town’s waste station themselves' },
-    { t: 'mc', k: 'c:hotel', q: 'What is special about Hotel WHY?', o: [['Its walls, windows and furniture came from old things.', 'Đúng: “The hotel’s walls, windows and furniture came from old things that people did not want.”'], ['It has a TV in every room.', 'Sai: ngược lại — “There are no TVs in the rooms”.'], ['It is the biggest and most expensive hotel in Japan.', 'Sai: đó là một khách sạn nhỏ ở một thị trấn nhỏ.']], a: 0, why: 'Khách sạn làm từ đồ cũ người ta không dùng nữa.', ref: 'The hotel’s walls, windows and furniture came from old things' },
-    { t: 'mc', k: 'c:infer', q: 'Why is Kamikatsu “not an ideal example”?', o: [['It did not reach its goal of zero waste by 2020.', 'Đúng: năm 2020 vẫn còn khoảng 20% rác không tái chế được.'], ['It recycles less than other towns in Japan.', 'Sai: ngược lại — 80% so với trung bình khoảng 20% ở Nhật.'], ['It burns all its rubbish.', 'Sai: thị trấn đã ngừng đốt rác từ năm 2001.']], a: 0, why: 'Năm 2020 vẫn còn khoảng 20% rác chưa tái chế, nên thị trấn chưa đạt mục tiêu.', ref: 'Kamikatsu is not an ideal example' },
-    { t: 'dict', k: 'c:listen', a: 'Before that, they give each bottle and each can a quick wash.', why: 'each bottle; a quick wash nối âm: /ə‿kwɪk wɑːʃ/.' },
-    { t: 'mc', k: 'w:population', q: 'The ______ of Kamikatsu is fewer than 1,500 people.', o: [['population', 'Đúng: population = dân số.'], ['pollution', 'Sai: pollution = ô nhiễm; viết gần giống population.'], ['feature', 'Sai nghĩa: feature = đặc điểm.']], a: 0, why: 'population = dân số; pollution = ô nhiễm.', ref: 'The population is small' },
-    { t: 'mc', k: 'w:furniture', q: 'Each ______ was once somebody’s rubbish.', o: [['piece of furniture', 'Đúng: furniture không đếm được → each piece of furniture.'], ['furniture', 'Sai: each đi với danh từ đếm được số ít; furniture không đếm được.'], ['furnitures', 'Sai: furniture không đếm được nên không thêm -s.']], a: 0, why: 'furniture không đếm được: a piece of furniture.', ref: 'Each piece of furniture' },
-    { t: 'mc', k: 'w:alternative', q: 'Kamikatsu needed an ______ to burning its rubbish.', o: [['alternative', 'Đúng: an alternative (to something) = phương án thay thế.'], ['ideal', 'Sai: ideal ở đây là tính từ (lý tưởng); “an ideal to burning” không đúng.'], ['alternatively', 'Sai từ loại: alternatively là trạng từ; sau an cần danh từ.']], a: 0, why: 'an alternative TO something = phương án thay thế.', ref: 'Kamikatsu needed an alternative' },
-    { t: 'mc', k: 'w:recycle', q: 'Clean plastic is easier to ______.', o: [['recycle', 'Đúng: easier to + V nguyên mẫu — recycle = tái chế.'], ['recycling', 'Sai: sau to (easier to) cần V nguyên mẫu.'], ['recycled', 'Sai: sau to cần V nguyên mẫu, không dùng V3.']], a: 0, why: 'recycle = tái chế.', ref: 'companies are able to recycle them more easily' },
-    { t: 'mc', k: 'w:feature', q: 'On a drawing, a hole is a ______ that you can measure.', o: [['feature', 'Đúng: feature = đặc điểm; trên bản vẽ: đặc trưng hình học (lỗ, rãnh…).'], ['future', 'Sai: future = tương lai; viết gần giống feature.'], ['figure', 'Sai: figure = con số hoặc hình minh họa; đặc trưng đo được là feature.']], a: 0, why: 'feature = đặc điểm; trong đo lường: đặc trưng hình học.', ref: 'One feature of the station is its signs' },
-    { t: 'mc', k: 'g:modals-obligation', q: 'In 2001, the town ______ close its machines.', o: [['had to', 'Đúng: bắt buộc trong quá khứ → had to + V.'], ['must', 'Sai: must không dùng để kể một việc bắt buộc trong quá khứ.'], ['has to', 'Sai thì: chuyện năm 2001.']], a: 0, why: 'had to + V = đã phải.', ref: 'it had to close them' },
-    { t: 'mc', k: 'g:quantifiers', q: 'The population is ______ than 1,500 people.', o: [['fewer', 'Đúng: fewer than + số người, vật đếm được.'], ['fewest', 'Sai: fewest là so sánh nhất và không đi với than.'], ['few', 'Sai: few không phải dạng so sánh, không đi với than.']], a: 0, why: 'fewer than + số lượng người/vật đếm được.', ref: 'fewer than 1,500 people' },
-    { t: 'mc', k: 'g:comparatives', q: 'The hotel had ______ guests than the town has people.', o: [['more', 'Đúng: more + danh từ + than = nhiều … hơn.'], ['most', 'Sai: most là so sánh nhất, không đi với than.'], ['many', 'Sai: many không phải dạng so sánh; với than cần more.']], a: 0, why: 'more … than.', ref: 'the hotel had more guests than the town has people' },
-    { t: 'mc', k: 'g:relative-clauses', q: 'It is a small shop ______ people leave things that they do not need.', o: [['where', 'Đúng: where thay cho a small shop (nơi chốn); sau nó là mệnh đề đầy đủ.'], ['who', 'Sai: who dùng cho người.'], ['what', 'Sai: what không đứng sau danh từ để mở mệnh đề quan hệ.']], a: 0, why: 'a shop WHERE …', ref: 'where people leave things' }
+    { t: 'mc', k: 'c:main', q: 'What is this story about?', o: [['Two people who began to clean a beach', 'Đúng: rồi hàng trăm người tham gia.'], ['A lawyer who won a case about a beach', 'Sai: anh không chọn ra tòa.'], ['A city that made a law about plastic bags', 'Sai: bài không kể chuyện đó.']], a: 0, why: 'Ý chính.', ref: 'began to pick up rubbish' },
+    { t: 'mc', k: 'c:detail', q: 'How long was the beach?', o: [['Two and a half kilometers', 'Đúng: chỉ có hai người bắt đầu.'], ['Ten kilometers', 'Sai: mười là số tầng nhà.'], ['Almost a hundred meters', 'Sai: một trăm là số rùa.']], a: 0, why: 'Đoạn 4.', ref: 'two and a half kilometers long' },
+    { t: 'mc', k: 'c:why', q: 'Why did the rubbish come back every weekend?', o: [['The ocean brought it from the rivers.', 'Đúng: rác ra sông, ra biển, rồi dạt vào.'], ['The helpers left it on the sand.', 'Sai: họ mang nó đi.'], ['Visitors had parties at night.', 'Sai: bài không nói vậy.']], a: 0, why: 'Đoạn 2.', ref: 'the ocean brings it back' },
+    { t: 'mc', k: 'c:infer', q: 'What did the baby turtles show?', o: [['The beach was clean enough for animals.', 'Đúng: hai mươi năm mới lại có.'], ['The dogs of the city were hungry.', 'Sai: chó chỉ là mối nguy cho rùa.'], ['The water was warmer than before.', 'Sai: bài không nói vậy.']], a: 0, why: 'Đoạn 6.', ref: 'Nobody had seen that here for about twenty years' },
+    { t: 'mc', k: 'c:tf1', q: 'True or false? “Shah began to clean the beach alone.”', o: [['True', 'Sai: có ông Mathur 84 tuổi.'], ['False', 'Đúng: người trẻ và người già cùng bắt đầu.']], a: 1, why: 'Đoạn 3.' },
+    { t: 'mc', k: 'c:tf2', q: 'True or false? “He paid for a lot of the work himself.”', o: [['True', 'Đúng: đoạn 5.'], ['False', 'Sai: xem lại đoạn 5.']], a: 0, why: 'Đoạn 5.' },
+    { t: 'mc', k: 'c:tf3', q: 'True or false? “Shah and his friends kept dogs away from the turtles.”', o: [['True', 'Đúng: họ đứng quanh đàn rùa.'], ['False', 'Sai: xem lại đoạn 6.']], a: 0, why: 'Đoạn 6.' },
+    { t: 'dict', k: 'c:listen', a: 'There was sand under his feet.', why: 'feet là số nhiều của foot.' },
+    { t: 'mc', k: 'w:pollution', q: 'Plastic in the rivers is a kind of ______. (= sự ô nhiễm)', o: [['pollution', 'Đúng: water pollution.'], ['population', 'Sai nghĩa: population = dân số.'], ['furniture', 'Sai nghĩa: furniture = đồ nội thất.']], a: 0, why: 'pollution = ô nhiễm; population = dân số.', ref: 'A clean beach is not the end of pollution' },
+    { t: 'gap', k: 'w:population', q: 'The ______ of my city is about one million. (= dân số)', a: 'population', why: 'population of + nơi chốn.', ref: 'Mumbai has a population of many millions' },
+    { t: 'gap', k: 'w:furniture', q: 'We need some new ______ for the living room. (= đồ nội thất)', a: 'furniture', why: 'furniture không đếm được, không có -s.', ref: 'If a piece of furniture is broken' },
+    { t: 'gap', k: 'w:recycle', q: 'We ______ paper, glass and metal. (= tái chế)', a: 'recycle', why: 'recycle = tái chế.', ref: 'It is good to recycle a can' }
   ],
-  extra: [],
-  write: { vi: 'Ở nhà máy hoặc ở nhà bạn, rác được phân loại thế nào? Viết 2–4 câu tiếng Anh, cố dùng các từ dưới đây.', use: ['recycle', 'can', 'alternative', 'pollution'], model: 'In our factory, we recycle plastic runners and cardboard boxes. At home, we put cans and bottles in a different bin. There is no good alternative to plastic bags in my local market yet. I hope my city will have less pollution in the future.' },
-  fact: { card: 'Kamikatsu (tỉnh Tokushima, Nhật) có chưa đến 1.500 dân. Năm 2001, thị trấn phải đóng lò đốt rác; năm 2003 trở thành nơi đầu tiên ở Nhật tuyên bố “không rác thải”. Người dân tự rửa, phân loại rác thành 45 loại và mang đến trạm; tỉ lệ tái chế khoảng 80% (trung bình cả nước khoảng 20%).',
-    bonus: 'Residents get points for recycling some things, for example magazines, and they can change the points for shopping vouchers.', bonusSrc: 'Nippon.com — Kamikatsu: Leading the World in Waste Reduction' },
+  extra: [
+    { t: 'match', k: 'w:set', q: 'Match the words with their meanings.', pairs: [['alternative', 'another thing that you can choose'], ['ideal', 'perfect for something'], ['can', 'a metal box for food or a drink'], ['feature', 'an important part of something that you notice']], why: 'alternative = lựa chọn khác; ideal = lý tưởng; can = lon; feature = đặc điểm.' },
+    { t: 'mc', k: 'g:past-continuous', q: 'Shah ______ on the beach when he saw the turtles.', o: [['was walking', 'Đúng: việc đang diễn ra khi việc khác xen vào.'], ['walks', 'Sai: chuyện quá khứ.'], ['were walking', 'Sai: Shah số ít → was.']], a: 0, why: 'was/were + V-ing.', ref: 'Shah was walking on the beach' },
+    { t: 'order', k: 'g:past-continuous', a: 'The baby turtles were going to the water.', why: 'S + were + V-ing.', ref: 'they were going to the water' },
+    { t: 'error', k: 'g:past-continuous', q: 'Something small were moving on the sand.', wrong: 'were', fix: 'was', why: 'something số ít → was.' }
+  ],
+  write: { vi: 'Bạn đã từng thấy một nơi bẩn trở nên sạch chưa, hoặc bạn muốn làm sạch nơi nào? Viết 3–4 câu tiếng Anh. Cố dùng các từ dưới đây.', use: ['pollution', 'recycle', 'can', 'was'], model: 'There was a small river behind my school. Last summer, some students were picking up plastic bags there, and I helped them for one morning. We found an old chair and a hundred cans. We could recycle the cans, but the pollution comes from the houses near the river.' },
+  fact: { card: 'Từ tháng 10/2015, luật sư Afroz Shah và ông hàng xóm 84 tuổi nhặt rác ở bãi biển Versova, Mumbai. Tháng 3/2018, gần một trăm rùa con nở ở đó, lần đầu sau khoảng hai mươi năm.',
+    bonus: 'When Shah moved to the beach, there were only 52 toilets for 25,000 poor people near it, so the volunteers cleaned toilets, too.', bonusSrc: 'Al Jazeera' },
   sources: [
-    { t: 'Nippon.com — Kamikatsu: Leading the World in Waste Reduction', u: 'https://www.nippon.com/en/guide-to-japan/gu900257/' },
-    { t: 'Nippon.com — The Kamikatsu Zero Waste Campaign: How a Little Town Achieved a Top Recycling Rate', u: 'https://www.nippon.com/en/guide-to-japan/gu900038/the-kamikatsu-zero-waste-campaign-how-a-little-town-achieved-a-top-recycling-rate.html' },
-    { t: 'World Economic Forum — The inspiring thing that happened when a Japanese village went almost waste-free', u: 'https://www.weforum.org/stories/2019/01/the-inspiring-thing-that-happened-when-a-japanese-village-went-almost-waste-free/' },
-    { t: 'Kamikatsu Zero Waste Academy — History', u: 'https://zwtk.jp/en/history/' }
+    { t: 'Al Jazeera — Filthy Mumbai beach rebreeds turtles, thanks to a city lawyer', u: 'https://www.aljazeera.com/amp/features/2018/4/22/filthy-mumbai-beach-rebreeds-turtles-thanks-to-a-city-lawyer' },
+    { t: 'UN Environment Programme — One year on, the world’s largest beach clean-up', u: 'https://www.unep.org/news-and-stories/story/one-year-worlds-largest-beach-clean-still-fighting-plastic-tide' },
+    { t: 'SBS — The world’s largest beach clean-up', u: 'https://www.sbs.com.au/language/english/the-world-s-largest-beach-clean-up' }
   ],
-  note: 'Hai nguồn: tuyên bố “zero waste” năm 2003, đầu tiên ở Nhật (cả hai); 45 loại (cả hai); tái chế khoảng 80% (bài gu900257: 80% năm 2021; bài gu900038: 81% năm 2016); trước kia đốt rác ngoài trời (cả hai). Một nguồn (gu900038): ở tỉnh Tokushima, khoảng một giờ đi xe; rừng 85%; 55 cộng đồng ở độ cao 100–800 m; mua xe rác cho các làng rải rác rất tốn kém; lon nhôm được nén thành khối; biển chỉ nơi tái chế, sản phẩm và giá. Một nguồn (gu900257): dưới 1.500 dân, phần lớn là người già; trung bình cả nước khoảng 20%; 9 loại năm 1997, 35 loại sau khi đóng lò năm 2001, nay 45; rác hữu cơ khoảng 40%, phần lớn hộ có máy ủ phân; cửa hàng Kurukuru, khoảng 550 kg mỗi tháng; Trung tâm Zero Waste mở 30/5/2020, Hotel WHY làm từ vật liệu bỏ đi, không có TV, ba năm đầu đón nhiều khách hơn dân số; chưa đạt mục tiêu 2020, có kế hoạch 10 năm mới; câu “phân loại thì có giá trị, không phân loại chỉ là rác”; điểm thưởng đổi phiếu mua hàng; năm nhà hàng theo quy tắc không rác thải, rót trà vào bình của khách; Suntory dự định mua lại chai nhựa từ tháng 4/2024; nghề bán lá hơn 200 triệu yên/năm, phần lớn nông dân từ 70 tuổi. Sửa ngày 13/11/2026 sau khi đọc thêm hai nguồn: WEF — chính phủ trung ương coi lò đốt là rủi ro sức khỏe và an toàn vì lượng dioxin thải ra, thị trấn đã tốn nhiều tiền cho lò đốt bỏ không; người dân phải rửa và phân loại rác tại nhà trước khi mang đến trung tâm; ai không có phương tiện có thể đăng ký ở tòa thị chính để được đến lấy rác. zwtk.jp (Kamikatsu Zero Waste Academy) — đốt ngoài trời ở Hibigatani từ khoảng 1975, hai lò nhỏ lắp năm 1998, đo dioxin thấy một lò không đạt, thị trưởng quyết định đóng cả hai (tháng 1/2001); trạm Hibigatani mở năm 1997 với 9 loại, năm 2001 là 35 loại; nhóm tình nguyện Recycle Kamikatsu giúp người già không có xe. Bản trước có câu “lò lớn mới quá đắt”, “không có xe chở rác” và “phân loại vất vả với người già” — không có nguồn nào nói vậy (WEF còn nói người dân thấy phân loại “không khó đến thế”), nên đã bỏ hoặc sửa. Kiến thức phổ thông, không lấy từ nguồn: lon nhôm và lon thép bỏ riêng.',
-  verified: '2026-11-13'
+  note: 'Al Jazeera (đọc): lớn lên ở Versova, nhà tầng 10, ngừng ngắn vì bị la hét, tự trả tiền, gần 100 rùa con ngày 22/3/2018, khoảng hai thập niên, đuổi chó, khóc. UNEP (đọc): tháng 10/2015, ông Mathur 84 tuổi, 1.500 người và ba triệu kg sau một năm, 9.000 tấn rác mỗi ngày, “a date with the ocean”, ngôi sao điện ảnh. SBS (trích đoạn): cân nhắc kiện ra tòa hoặc than phiền trên mạng.',
+  verified: '2026-12-26'
 });

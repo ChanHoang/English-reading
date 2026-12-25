@@ -10,7 +10,7 @@ EI.reading({
       ["In 1791, during the French Revolution, the French Academy of Sciences proposed a new unit of length for all people and all time.", "Năm 1791, trong thời Cách mạng Pháp, Viện Hàn lâm Khoa học Pháp đề xuất một đơn vị đo chiều dài mới cho mọi người và mọi thời đại."],
       ["The meter would be one ten-millionth of the distance from the North Pole to the equator, measured along the line of longitude that passes through Paris.", "Mét sẽ bằng một phần mười triệu khoảng cách từ cực Bắc đến xích đạo, đo dọc theo đường kinh tuyến đi qua Paris."],
       ["It was a beautiful but {abstract} idea: nobody could walk from the pole to the equator with a ruler.", "Đó là một ý tưởng đẹp nhưng trừu tượng: không ai có thể cầm thước đi bộ từ cực đến xích đạo."],
-      ["To turn the {abstract} definition into a real length, someone had to measure part of the Earth very carefully and then {figure~v=figure~v} out the rest.", "Để biến định nghĩa trừu tượng thành một độ dài thực, ai đó phải đo một phần Trái Đất thật cẩn thận rồi tính ra phần còn lại."],
+      ["To turn the {abstract} definition into a real length, someone had to measure part of the Earth very carefully and then {figure=figure~v} out the rest.", "Để biến định nghĩa trừu tượng thành một độ dài thực, ai đó phải đo một phần Trái Đất thật cẩn thận rồi tính ra phần còn lại."],
       ["The plan was to measure the arc between Dunkirk, on the North Sea, and Barcelona, on the Mediterranean, and to find the exact latitude of each end.", "Kế hoạch là đo cung kinh tuyến giữa Dunkirk, bên Biển Bắc, và Barcelona, bên Địa Trung Hải, rồi xác định vĩ độ chính xác của mỗi đầu."]
     ],
     [
@@ -46,7 +46,7 @@ EI.reading({
       ["One writer compares it to the width of a coin seen from a kilometer away.", "Một tác giả so sánh nó với bề rộng của một đồng xu nhìn từ khoảng cách một kilômét."],
       ["It was an {awkward} problem, because at least one of his careful measurements had to be wrong, and he could not tell which.", "Đó là một vấn đề khó xử, vì ít nhất một trong những phép đo cẩn thận của ông phải sai, và ông không thể biết là cái nào."],
       ["He could not go back to the castle to check, and he could not ask anyone for help without admitting the problem.", "Ông không thể quay lại lâu đài để kiểm tra, và cũng không thể nhờ ai giúp mà không thừa nhận vấn đề."],
-      ["He hoped to repeat the measurements later and {figure~v=figure~v} out which one was wrong.", "Ông hy vọng sau này sẽ đo lại và tìm ra cái nào sai."],
+      ["He hoped to repeat the measurements later and {figure=figure~v} out which one was wrong.", "Ông hy vọng sau này sẽ đo lại và tìm ra cái nào sai."],
       ["Historians who later read his papers describe him as being in a panic.", "Các nhà sử học sau này đọc giấy tờ của ông mô tả ông như đang hoảng loạn."],
       ["The difference {troubled=trouble~v} him for the rest of his life.", "Sự chênh lệch đó làm ông day dứt suốt phần đời còn lại."]
     ],
@@ -81,8 +81,8 @@ EI.reading({
       ["Méchain believed that enough care could give any accuracy he wanted, so a difference between two careful measurements felt like a personal failure.", "Méchain tin rằng đủ cẩn thận thì có thể đạt bất kỳ độ chính xác nào ông muốn, nên một sự chênh lệch giữa hai phép đo cẩn thận giống như một thất bại cá nhân."],
       ["In the early nineteenth century, mathematicians began to treat measurements with the tools of {probability}, and to describe the laws that {govern} random errors.", "Vào đầu thế kỷ 19, các nhà toán học bắt đầu xử lý các phép đo bằng công cụ của xác suất, và mô tả các quy luật chi phối sai số ngẫu nhiên."],
       ["{Probability} cannot remove a hidden bias, though: repeating a measurement many times does not cancel a systematic error that is inside every reading.", "Tuy vậy, xác suất không thể loại bỏ một độ lệch ẩn: lặp lại phép đo nhiều lần không triệt tiêu được một sai số hệ thống nằm trong mọi lần đọc."],
-      ["Rules like these {govern} every calibration laboratory today, and they helped to {shape~v=shape~v} modern quality control.", "Những quy tắc như vậy chi phối mọi phòng hiệu chuẩn ngày nay, và chúng góp phần định hình kiểm soát chất lượng hiện đại."],
-      ["Méchain’s story helped to {shape~v=shape~v} how historians understand that change.", "Câu chuyện của Méchain góp phần định hình cách các nhà sử học hiểu sự thay đổi đó."],
+      ["Rules like these {govern} every calibration laboratory today, and they helped to {shape=shape~v} modern quality control.", "Những quy tắc như vậy chi phối mọi phòng hiệu chuẩn ngày nay, và chúng góp phần định hình kiểm soát chất lượng hiện đại."],
+      ["Méchain’s story helped to {shape=shape~v} how historians understand that change.", "Câu chuyện của Méchain góp phần định hình cách các nhà sử học hiểu sự thay đổi đó."],
       ["For anyone who measures parts, the lesson is simple: when two results disagree, report both and look for the {root} cause, because {silence} only hides the problem.", "Với bất kỳ ai đo chi tiết, bài học rất đơn giản: khi hai kết quả không khớp, hãy báo cáo cả hai và tìm nguyên nhân gốc, vì im lặng chỉ che giấu vấn đề."],
       ["Methods like repeated measurements and gauge studies exist because people like Méchain had no such tools, and a strong {desire} to be right was not enough.", "Những phương pháp như đo lặp lại và nghiên cứu hệ thống đo tồn tại vì những người như Méchain không có công cụ đó, và một khát khao mạnh mẽ được đúng là chưa đủ."]
     ]

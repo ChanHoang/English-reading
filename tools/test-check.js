@@ -692,7 +692,17 @@ Please suggest me some hotels near your office.|Please suggest some hotels near 
 The due date was in last Friday.|The due date was last Friday.
 Sorry for push you, but our boss is asking.|Sorry for pushing you, but our boss is asking.
 Thank you for your support in long time.|Thank you for your support over the years.
-Wish you and your family have a merry Christmas.|I wish you and your family a merry Christmas.`.split('\n').map(l => l.split('|')); let miss = 0;
+Wish you and your family have a merry Christmas.|I wish you and your family a merry Christmas.
+We held a meeting yesterday for discuss the crack problem.|We held a meeting yesterday to discuss the crack problem.
+The attendance were the mold team, the production and me.|The attendees were the mold team, the production and me.
+Firstly, I presented the picture of crack.|Firstly, I presented the picture of the crack.
+The crack appear near the gate, its length is 3 mm.|The crack appears near the gate, its length is 3 mm.
+Production said the machine setting didn't changed since last month.|Production said the machine setting didn't change since last month.
+We decide to add a radius 0.5 at the corner.|We decide to add a 0.5 mm radius at the corner.
+If the result OK, we can run mass production.|If the result is OK, we can run mass production.
+All data must record in the system.|All data must be recorded in the system.
+Nobody don't have question so the meeting finished at 4 PM.|Nobody has any questions so the meeting finished at 4 PM.
+If there is anything wrong, please feedback to me.|If there is anything wrong, please give me feedback.`.split('\n').map(l => l.split('|')); let miss = 0;
 PAIRS.forEach(([w, r]) => { const x = EI.check(w).filter(q => q.n), got = x.length ? EI.checkFix(w, x[0]) : ''; if (got !== r) { miss++; console.log('PAIR ' + w + ' -> ' + (got || '(no remark)') + ' ; expected ' + (r || '(no remark)')); } });
 console.log(PAIRS.length - miss + ' of ' + PAIRS.length + ' typical sentences');
 console.log('false alarms ' + bad + ' in ' + n + ' correct sentences (' + (bad / n * 100).toFixed(2) + '%), hits ' + hit + ' of ' + all + ' wrong sentences');

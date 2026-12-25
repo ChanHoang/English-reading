@@ -994,3 +994,8 @@ Yêu cầu của chủ dự án và cách làm:
 ## 91. v0.32.3: Check my text cho email gửi khách (2026-12-25)
 
 - Đoạn viết thứ sáu, một email dài gửi khách (30 câu, 27 câu có lỗi): lần đo đầu 7/27. Đã thêm khoảng 30 luật (update on, still have not received, would like to, suggest + V-ing, thiếu be sau because / if, đơn vị tăng giảm…).
+
+## 92. v0.32.4: Check my text cho biên bản họp (2026-12-25)
+
+- Đoạn viết thứ bảy, một biên bản họp ngắn (20 câu, 20 câu có lỗi): lần đo đầu 10/20. Thêm 17 luật (minutes of the meeting, attendees, must be recorded, think of a solution, a 0.5 mm radius…).
+- Bảy đoạn mới trong ngày, lần đo đầu cộng lại: 82/230 câu có lỗi (khoảng 36%), thấp nhất 17%, cao nhất 50%.

@@ -1004,3 +1004,9 @@ Yêu cầu của chủ dự án và cách làm:
 
 - Khi kéo dài bốn chuyện của §84, vài câu thêm vào không có trong ghi chép nguồn (lý do chọn tháng 8 và tên chương trình truyền hình ở Kiruna, ống nước của phòng Microsoft, chuyện nội bộ BBC, chắt của bà Elsie). Đã bỏ hoặc viết lại; phần còn là kiến thức phổ thông được ghi trong `note`.
 - Bài ngắn hơn mức gợi ý một chút; giữ vậy, không kéo dài bằng chi tiết chưa có nguồn.
+
+## 94. v0.33: bảy chuyện mới, có file ghi chép nguồn (2026-12-25)
+
+- a2-p2-56 (Thụy Điển đổi bên đường, 1967), a2-p2-57 (con dê rơm ở Gävle), a2-p2-58 (chim B6 bay 11 ngày), b1-p2-39 (Rubik và khối lập phương của mình), b1-p2-40 (bóng đèn từ năm 1901), b1-p2-41 (hồ Peigneur chảy xuống mỏ muối), b2-p2-53 (khuôn LEGO trong móng nhà). Không thêm từ mới.
+- Rút kinh nghiệm từ §93: mọi dữ kiện được ghi ra file riêng ngay sau khi đọc nguồn, và bài chỉ viết từ file đó. Phần bình luận, ví von hay kiến thức phổ thông được ghi rõ trong `note`.
+- b2-p2-53 dựa chủ yếu trên trang lịch sử của chính LEGO; bài nói rõ đâu là lời công ty, đâu là suy đoán, và nhắc cách hỏi lại một dung sai “nổi tiếng”.

@@ -73,6 +73,13 @@ Sitka, Alaska | 57.05 | -135.33 | a2-p2-50
 La Gomera, Canary Islands | 28.1 | -17.22 | a2-p2-51
 Bergen, Norway | 60.39 | 5.32 | a2-p2-52
 Monowi, Nebraska | 42.83 | -98.33 | a2-p2-54
+Stockholm, Sweden (H-Day) | 59.33 | 18.07 | a2-p2-56
+Gävle, Sweden | 60.67 | 17.14 | a2-p2-57
+Ansons Bay, Tasmania | -41.05 | 148.27 | a2-p2-58
+Budapest, Hungary | 47.50 | 19.04 | b1-p2-39
+Livermore, California | 37.68 | -121.74 | b1-p2-40
+Lake Peigneur, Louisiana | 29.98 | -91.98 | b1-p2-41
+Billund, Denmark | 55.73 | 9.12 | b2-p2-53
 Lake Lugano, Switzerland | 45.99 | 8.97 | a2-p2-55
 Kiruna, Sweden | 67.86 | 20.23 | b1-p2-37
 Minneapolis, Minnesota | 44.98 | -93.27 | b1-p2-38

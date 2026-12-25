@@ -37,6 +37,7 @@ b2-p2-45 | Một hành khách thấy vết nứt cạnh cửa rồi tự nhủ: 
 a2-p1-07 | Nút bấm nói “hủy chuyến”, mà không ai chạm vào nó.
 a2-p2-18 | Dụng cụ đo sai 1,3 mm, và cả tấm gương được mài đúng theo cái sai đó.
 a2-p3-18 | Con tàu mới tinh gãy đôi khi trời lặng gió.
+b1-p2-41 | Một cái lỗ rộng bằng cái đĩa ăn, và cả một cái hồ chui xuống.
 b1-p3-09 | Một con số đúng với tên lửa cũ, quá lớn với tên lửa mới.
 b2-p2-10 | Thiếu một nét gạch trên một chữ cái.
 b2-p2-36 | Ba milimét, ở chỗ không ai nhìn thấy được.
@@ -131,6 +132,7 @@ b2-p1-50 | Một mảnh giấy theo mũi khoan lên từ độ sâu 700 mét.
 a2-p3-04 | Vì sao cái kệ xiêu vẹo tự tay lắp lại đẹp đến thế?
 a2-p3-13 | Thử tự cù mình đi. Bộ não đã biết trước.
 a2-p3-14 | Giọng trong bản ghi âm là của ai vậy?
+b1-p2-39 | Người làm ra câu đố cũng không biết nó có lời giải.
 b1-p3-03 | Ba cánh cửa, và mười nghìn lá thư giận dữ.
 b1-p3-04 | Tên cướp tin rằng nước chanh làm hắn tàng hình.
 b2-p3-07 | Trên lọ thuốc ghi rõ: đây không phải thuốc.
@@ -184,6 +186,7 @@ b2-p2-42 | Miếng khoai được thiết kế như một cây cầu.
 = Phần lớn là bài A2 và B1, nên đây là mạch chuyện dễ để bắt đầu.
 a2-p1-20 | Chúng gọi nhau, và mỗi con có một tiếng gọi riêng.
 a2-p1-40 | Nhảy bắt mồi khi không có trọng lực thì nhảy kiểu gì?
+a2-p2-58 | Năm tháng tuổi, mười một ngày bay, không dừng lần nào.
 a2-p3-05 | Con tàu quá ồn, và một kỹ sư thích ngắm chim.
 a2-p3-08 | Quân đội mang súng máy tới. Chim không biết mình phải thua.
 a2-p3-09 | Ba con bồ câu trong mũi một quả bom.
@@ -238,10 +241,13 @@ b1-p2-34 | Bảy mươi quyển sách và một con lừa.
 = Đồ thiết kế hay thì ít ai để ý, vì nó chỉ lặng lẽ làm việc. Các chuyện này nhìn vào cái góc bo, hàng răng nhỏ, khối cao su, và cả những món không ai mở ra sửa được.
 a2-p2-33 | Đếm từng bước chân trong bếp.
 a2-p2-53 | Vì sao có những món đồ không thể mở ra để sửa?
+a2-p2-56 | Đổi bên đường cho cả một nước chỉ trong một đêm.
 a2-p3-03 | Một cái góc vuông, và một bài học rất đắt.
 b1-p2-23 | Khoảng ba mươi năm thất bại trước khi cái khóa thôi tự bung.
 b1-p2-35 | Càng bị xe cán, nó càng sạch.
+b1-p2-40 | Bóng đèn không ai dám tắt từ năm 1901.
 b2-p3-05 | Đọc được từ mọi góc, kể cả khi bị bẩn.
+b2-p2-53 | Vì sao khuôn cũ bị chôn dưới sàn nhà?
 ? A good design … ; When it works well, people … ; The designer understood that …
 ! A good design is often one that nobody notices. The round corner of a plane window looks simple, but it was learned from a terrible mistake. Percy Shaw put glass eyes in the road, and the wheels of the cars keep them clean. He did not fight the rain; he used it. But a good design should also be easy to repair. If a machine is closed with glue, somebody forgot the person who will own it in five years.
 `);

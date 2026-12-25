@@ -1330,4 +1330,52 @@ chat: Phúc
 - Only children under five | Sai: cả người đứng đầu BBC cũng không chắc.
 + Yes, and some asked where they could buy a tree. | Đúng.
 = OK, I will not send it to my mother. Or perhaps I will…
+# a2-p2-56
+ev: Most Swedes say no to the change. / The parliament decides to change anyway. / Workers cover the new lights with black plastic. / A horn sounds across Stockholm. / The number of accidents goes back to normal.
+chat: Quân
+> I hate it! My company changed all the rules this week.
+- In Sweden, they changed the money in one night. | Sai: họ đổi bên đường để lái xe.
++ In Sweden, all the cars changed sides in one night. | Đúng: 3/9/1967.
+- In Sweden, they changed the rules every week. | Sai: chỉ một lần, sau bốn năm chuẩn bị.
+> Wow. There were a lot of accidents, right?
++ No, there were fewer than usual, and nobody died that day. | Đúng: ai cũng lái cẩn thận.
+- Yes, more than on any other day. | Sai: ít hơn ngày thường.
+- Yes, but only in the first five minutes. | Sai: bài không nói vậy.
+> So a change is not dangerous?
+- Not at all. You can close your eyes. | Đùa thôi, đừng làm vậy.
+- It is dangerous only on the first day. | Sai: ngày đầu ai cũng tỉnh táo.
++ Be careful after a few weeks, when it feels easy. | Đúng: sau khoảng sáu tuần.
+= OK, I will put it in my calendar: “In six weeks, wake up!”
+# a2-p2-57
+ev: Some shops want more customers for Christmas. / The first goat burns on the last night of the year. / A camera watches the goat for the first time. / The goat burns a few hours after its birthday party. / Birds pull the straw out of the goat.
+chat: Ngọc
+> I saw a photo of a giant goat. Is it real?
++ Yes, but it is made of straw. It stands in Gävle, in Sweden. | Đúng.
+- Yes, it is the biggest animal in Sweden. | Sai: nó làm bằng rơm.
+- No, somebody made it on a computer. | Sai: năm nào người ta cũng dựng thật.
+> Why is everybody talking about it?
+- Because people eat it at Christmas | Sai: chỉ có chim ăn hạt trong rơm.
++ Because nobody knows if it will still be there at Christmas | Đúng: nhiều năm nó bị đốt.
+- Because it can walk | Vô lý.
+> Poor goat! Can't they protect it?
+- They have never tried. | Sai: họ canh, phun chất chống cháy, gắn camera.
+- They keep it in a museum now. | Sai: nó vẫn đứng ở quảng trường.
++ They try every year. Sometimes it works, and sometimes it doesn't. | Đúng.
+= I will look at the camera tonight. Good luck, goat!
+# a2-p2-58
+ev: Scientists put a small radio on a young bird. / B6 eats for about six weeks. / Its stomach gets smaller and its heart gets bigger. / B6 flies over the ocean day and night. / It comes down on a beach in Tasmania.
+chat: Tâm
+> My flight tomorrow is eleven hours. I will die!
++ A young bird flew for eleven days without a stop. | Đúng: B6, từ Alaska tới Tasmania.
+- A young bird flew for eleven hours without a stop. | Sai: mười một ngày.
+- A young bird slept on the water for eleven days. | Sai: nó không đậu được trên nước.
+> Eleven days? What did it eat?
+- Fish from the ocean | Sai: nó không ăn gì trên đường.
++ Nothing. It ate a lot before the trip. | Đúng: khoảng sáu tuần.
+- Food from the scientists | Sai: bài không nói vậy.
+> And who showed it the way?
+- The other birds in its family | Sai: không có chim lớn nào dẫn.
+- The small radio on its back | Sai: máy chỉ cho biết nó ở đâu.
++ Nobody. Scientists still don't know how it does that. | Đúng.
+= OK, I will take a big breakfast and stop crying.
 `);

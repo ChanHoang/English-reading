@@ -178,3 +178,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.32.3** (2026-12-25): Check my text thêm khoảng 30 luật cho email gửi khách (`DECISIONS.md` §91).
 - **v0.32.4** (2026-12-25): Check my text thêm luật cho biên bản họp (`DECISIONS.md` §92).
 - **v0.32.5** (2026-12-25): sửa bốn chuyện mới: bỏ các chi tiết không đối chiếu được với nguồn (`DECISIONS.md` §93).
+- **v0.33** (2026-12-25): bảy chuyện mới: cả nước Thụy Điển đổi bên đường trong một đêm, con dê rơm Gävle, chim B6 bay 11 ngày không nghỉ, Rubik không giải được khối của mình, bóng đèn sáng từ 1901, cái hồ chui xuống mỏ muối, khuôn LEGO trong móng nhà (`DECISIONS.md` §94).

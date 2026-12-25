@@ -1092,4 +1092,52 @@ chat: Vy
 - Doctors at a university | Sai: bài không nói vậy.
 + Newspapers, after an interview about one visitor | Đúng: mỗi bài lại làm chuyện mạnh hơn.
 = Thank you. Now I hear my heart, my fridge and my neighbor. Good night.
+# b1-p2-39
+ev: Rubik plays with eight blocks and rubber bands. / He looks at the round stones by the river. / He turns the colored cube and cannot turn it back. / He shows the solved cube to his mother. / A big company gives the cube a new name.
+chat: Bình
+> I have had this cube for two weeks. I will never solve it!
+- The inventor solved it in one minute on the first day. | Sai: lần đầu anh mất khoảng một tháng.
++ The inventor needed about a month the first time. | Đúng.
+- The inventor never solved it. | Sai: anh giải được và khoe với mẹ.
+> Really? But he made it!
++ He made it, but he did not know if there was an answer. | Đúng: chưa ai từng gặp bài toán này.
+- He asked his students for the answer. | Sai: bài không nói vậy.
+- He had lost the book with the answer. | Vô lý: chưa có sách nào.
+> Can't I just turn it until it is right?
+- Yes, it takes about 43 turns. | Sai: 43 tỷ tỷ là số cách sắp xếp.
+- Yes, most people do that. | Sai: xoay bừa gần như không bao giờ về được.
++ No, there are more than 43 quintillion patterns. | Đúng.
+= Then I still have two weeks. After that, I will buy a book.
+# b1-p2-40
+ev: A businessman probably gives the firefighters a bulb. / A reporter asks old people about the bulb. / The bulb drives through the town with police cars. / A viewer in Australia sees a dark picture. / The town has a party for one million hours.
+chat: Loan
+> My new lamp died after one year. Old things were better!
+- True. All old bulbs still work today. | Sai: hàng nghìn bóng chết ngay năm đầu.
++ One bulb from 1901 still works, but we don't see the ones that died. | Đúng: chỉ thấy cái còn sống sót.
+- One bulb from 1901 works, because it was made for 1,000 hours. | Sai: 1.000 giờ là thỏa thuận năm 1924.
+> 1901? And it was never off?
++ It was off a few times, but only for a short time. | Đúng: 22 phút năm 1976, khoảng 9 tiếng năm 2013.
+- It is off every night. | Sai: nó sáng cả ngày đêm.
+- It was off for seventy-one years. | Sai: đó là số năm trước khi có người hỏi tuổi nó.
+> So why does it live so long?
+- Because it is very bright | Sai: giờ nó chỉ khoảng 4 oát.
+- Because of its camera | Vô lý.
++ Nobody is sure, but it never gets very hot or cold. | Đúng: ít bật tắt, công suất thấp.
+= I see. I will ask my lamp to be less bright and more patient.
+# b1-p2-41
+ev: The drill gets stuck far below the lake. / The platform falls over and disappears. / An electrician sees water in the mine. / A canal runs backwards into the lake. / Nine boats come up again.
+chat: Dũng
+> I drilled one hole in the wrong place today. My boss is angry.
++ In 1980, one hole in the wrong place emptied a lake. | Đúng: hồ Peigneur.
+- In 1980, one hole in the wrong place filled a lake with oil. | Sai: nước rút xuống mỏ muối.
+- In 1980, a boss fell into a lake. | Sai: bài không nói vậy.
+> How can a small hole do that?
+- The drill was as wide as the lake. | Sai: chỉ khoảng 35 cm.
++ There was a salt mine below, and the water made the hole wider. | Đúng: muối tan trong nước.
+- The lake was more than 370 meters deep. | Sai: đó là độ sâu của mũi khoan.
+> Terrible! Did anybody die?
+- Yes, twelve men on the platform | Sai: họ kịp rời đi.
+- Nobody knows. | Sai: mọi người đều thoát.
++ No, all the miners and the men on the platform got out. | Đúng.
+= Good. Then I will tell my boss that our hole was a cheap one.
 `);

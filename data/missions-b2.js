@@ -1296,4 +1296,20 @@ chat: Đạt
 # b2-p2-52
 fix: In May 2000, millions of people received an e-mail that looked like a [love letter|telephone bill|job offer|school report|Tiêu đề là ILOVEYOU.]. When they opened it, the program destroyed their pictures and sent itself to everybody in the [address book|building|street|family|Nó gửi tới cả sổ địa chỉ.]. The author was a student who wanted other people’s [passwords|cars|photographs|homework|Anh muốn mật khẩu để lên mạng miễn phí.].
 He was never punished, because his country had no [law|police|computer|telephone|Khi đó chưa có luật về máy tính.] against this at that time. If a message makes you hurry, it is better to [call|pay|answer|thank|Hãy gọi cho người gửi trước khi nhấp.] the person first.
+# b2-p2-53
+ev: LEGO buys its molds in Copenhagen. / Ove Nielsen arrives in Billund with the machines. / ABS takes the place of the old material. / The company stops putting molds into concrete. / Workers find 120 molds under an old building.
+chat: Hưng
+> Why do you clean that mold again? It ran perfectly last month!
+- LEGO never cleans its molds, and they are fine. | Sai: cứ khoảng bốn tuần chạy là tháo ra làm sạch.
++ LEGO takes a mold apart after about four weeks of production. | Đúng: rồi mất khoảng hai tuần để sẵn sàng lại.
+- LEGO cleans its molds once every ten years. | Sai: thường xuyên hơn nhiều.
+> OK, but they work with five microns, I read.
++ Then ask which feature, how it was measured and at what temperature. | Đúng: câu hỏi của bài.
+- Yes, every brick is exactly the same as every other brick. | Sai: không bao giờ giống hệt theo nghĩa chặt chẽ.
+- That is the thickness of a human hair. | Sai: khoảng một phần mười sợi tóc.
+> Fair enough. And what do they do with old molds?
+- They sell them to other toy companies. | Sai: ai có khuôn thì làm được gạch.
+- They still put all of them under new buildings. | Sai: cách đó dừng khoảng năm 1980.
++ They destroy them, but first they keep the parts that are still good. | Đúng.
+= Then please keep the good parts of me, too, when I am too old for this shift.
 `);

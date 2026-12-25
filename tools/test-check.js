@@ -213,7 +213,54 @@ Two of the five part failed.|Two of the five parts failed.
 You are right, I made mistake.|You are right, I made a mistake.
 My phone is out battery.|My phone is out of battery.
 Can you speak more slow, please?|Can you speak more slowly, please?
-I forgot bring my notebook.|I forgot to bring my notebook.`.split('\n').map(l => l.split('|')); let miss = 0;
+I forgot bring my notebook.|I forgot to bring my notebook.
+We have two option for this issue.|We have two options for this issue.
+I will discuss it to my manager tomorrow.|I will discuss it with my manager tomorrow.
+We found that some parts have scratch.|We found that some parts have scratches.
+The dimension is fail at cavity 3.|The dimension fails at cavity 3.
+All of dimension pass.|All dimensions pass.
+The part is deform after 24 hours.|The part is deformed after 24 hours.
+I am very exciting to join your team.|I am very excited to join your team.
+Would you mind to send me the file again?|Would you mind sending me the file again?
+We are not able finish it today.|We are not able to finish it today.
+It is hard for measure this hole.|It is hard to measure this hole.
+The operator didn't followed the MSOP.|The operator didn't follow the MSOP.
+He used to working at night.|He used to work at night.
+I have a good news for you.|I have good news for you.
+Can I ask you question?|Can I ask you a question?
+We should discuss about this in the meeting.|We should discuss this in the meeting.
+I am thinking to change my job.|I am thinking about changing my job.
+Thank you for send me the file.|Thank you for sending me the file.
+We are sorry for the late.|We are sorry for the delay.
+How is the weather look like?|What does the weather look like?
+My boss said me to wait.|My boss told me to wait.
+I have to do overtime in this weekend.|I have to do overtime this weekend.
+We ship 500 parts yesterday.|We shipped 500 parts yesterday.
+The report was sent since Monday.|The report was sent on Monday.
+Don't forget to checking the gauge.|Don't forget to check the gauge.
+We decided don't change the design.|We decided not to change the design.
+These result are not reliable.|These results are not reliable.
+It took me two hour to finish.|It took me two hours to finish.
+The machine stop suddenly this morning.|The machine stopped suddenly this morning.
+I will go to there next week.|I will go there next week.
+There were a mistake in the table.|There was a mistake in the table.
+He work as a engineer for Goodview.|He works as a engineer for Goodview.
+Each cavity have five samples.|Each cavity has five samples.
+The parts which made in China are cheaper.|The parts made in China are cheaper.
+We have a lots of problems.|We have a lot of problems.
+I am a quality engineer, and my work is measure plastic part.|I am a quality engineer, and my work is to measure plastic part.
+In my free time, I am often read book.|In my free time, I often read book.
+My company is in a industrial zone near Hanoi.|My company is in an industrial zone near Hanoi.
+I called to the mold maker and he told that he will fix it.|I called the mold maker and he told that he will fix it.
+He come to our factory in the afternoon.|He comes to our factory in the afternoon.
+We checked the pin together, and we saw that it was wear.|We checked the pin together, and we saw that it was worn.
+The new pin will be arrive on Monday.|The new pin will arrive on Monday.
+I hope the result will better than last time.|I hope the result will be better than last time.
+I learn English because of my job need it.|I learn English because my job needs it.
+Everyday I read one story and write three sentence.|Every day I read one story and write three sentence.
+Sometime I don't know how to say a word.|Sometimes I don't know how to say a word.
+My daughter like the story about the ducks.|My daughter likes the story about the ducks.
+I feel happy when I can understand everythings.|I feel happy when I can understand everything.`.split('\n').map(l => l.split('|')); let miss = 0;
 PAIRS.forEach(([w, r]) => { const x = EI.check(w).filter(q => q.n), got = x.length ? EI.checkFix(w, x[0]) : ''; if (got !== r) { miss++; console.log('PAIR ' + w + ' -> ' + (got || '(no remark)') + ' ; expected ' + (r || '(no remark)')); } });
 console.log(PAIRS.length - miss + ' of ' + PAIRS.length + ' typical sentences');
 console.log('false alarms ' + bad + ' in ' + n + ' correct sentences (' + (bad / n * 100).toFixed(2) + '%), hits ' + hit + ' of ' + all + ' wrong sentences');

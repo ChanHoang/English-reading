@@ -916,3 +916,8 @@ Yêu cầu của chủ dự án và cách làm:
 ## 77. v0.26.1: mỗi nhắc nhở có câu thật để so (2026-12-25)
 
 - Dưới mỗi gợi ý sửa của Check my text có nút **Real sentences**: hiện tới ba câu của web dùng đúng cụm đã sửa, có tiếng và bản dịch, ngay tại chỗ, không rời bài đang viết. Dùng chung phần tìm câu của §74.
+
+## 78. v0.26.2: thêm một đợt luật cho Check my text (2026-12-25)
+
+- Viết thêm hai đoạn văn mới (40 câu công việc rời và 15 câu nhật ký), xem máy bỏ sót gì rồi thêm khoảng 30 luật: thì quá khứ có mốc thời gian, will be + động từ, be + often, these + số ít, because of + mệnh đề. Trước khi thêm luật, máy bắt được khoảng 40% trong hai đoạn này.
+- `tools/test-check.js` nay có 249 câu.

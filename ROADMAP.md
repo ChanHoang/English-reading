@@ -156,3 +156,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.25.1** (2026-12-25): hai bài A2 mới: đàn vịt nhựa ngoài đại dương, và hòn đảo nói chuyện bằng tiếng huýt sáo (`DECISIONS.md` §75).
 - **v0.26** (2026-12-25): **Check my text** đọc kỹ hơn: thêm khoảng 215 luật cho giới từ, be + động từ, to, câu hỏi trong câu, số ít số nhiều và câu email công việc (`DECISIONS.md` §76).
 - **v0.26.1** (2026-12-25): Check my text: nút Real sentences cho xem câu thật dùng cụm đã sửa (`DECISIONS.md` §77).
+- **v0.26.2** (2026-12-25): Check my text: thêm khoảng 30 luật nữa (thì quá khứ có mốc thời gian, will be + động từ, these + số ít…) (`DECISIONS.md` §78).

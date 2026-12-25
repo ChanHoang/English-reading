@@ -2196,9 +2196,37 @@ EI.imgIndex = {
 "q": "fingerprint card police 1900s",
 "f": ""
 },
+"b1-p2-27": {
+"f": "b1-p2-27.webp",
+"v": "554f08a3",
+"w": 960,
+"h": 720,
+"t": "Dance-o-mat 47.JPG",
+"by": "Schwede66",
+"lic": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Dance-o-mat_47.JPG",
+"q": "Dance-O-Mat Christchurch"
+},
 "b1-p2-28": {
 "q": "Ashington colliery miners",
 "f": ""
+},
+"b1-p2-29": {
+"q": "beehive fence elephants Kenya",
+"f": ""
+},
+"b1-p2-30": {
+"f": "b1-p2-30.webp",
+"v": "527120f5",
+"w": 960,
+"h": 432,
+"t": "Sullivan Street Sign 001.jpg",
+"by": "Kidfly182",
+"lic": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Sullivan_Street_Sign_001.jpg",
+"q": "Sullivan Street Greenwich Village New York"
 },
 "b1-p3-01": {
 "f": "b1-p3-01.webp",

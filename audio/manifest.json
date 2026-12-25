@@ -4561,6 +4561,12 @@
 "t": "There were none.",
 "v": "h"
 },
+"12air6d3kxp": {
+"d": 3.58,
+"h": "fd2d218244",
+"t": "Report the value that is farthest from the nominal.",
+"v": "h"
+},
 "12ak3m022un": {
 "d": 7.45,
 "h": "1927899704",
@@ -7468,6 +7474,12 @@
 "h": "fca4b6f03d",
 "t": "likely",
 "v": "b"
+},
+"13n1m3lckbz": {
+"d": 3.51,
+"h": "be1110ade3",
+"t": "Clean the part and the fixture with a soft cloth.",
+"v": "h"
 },
 "13n2js5jo3x": {
 "d": 3.62,
@@ -11907,6 +11919,12 @@
 "d": 5.79,
 "h": "529e1e3f62",
 "t": "Both were well educated, and the villagers looked to them as their spiritual leaders.",
+"v": "h"
+},
+"15s97fev58w": {
+"d": 6.04,
+"h": "3b650178a4",
+"t": "Stay at least 0.5 mm away from the edge, the gate and the parting line.",
 "v": "h"
 },
 "15sc7mi5al": {
@@ -31718,6 +31736,12 @@
 "t": "He played at Wembley at about 3 p.m., flew across the Atlantic on Concorde, a very fast plane, and played again in Philadelphia at 8 p.m.",
 "v": "b"
 },
+"1f6kmewj8lw": {
+"d": 3.55,
+"h": "e89cd5dec8",
+"t": "Make sure that the part sits flat on all three pads.",
+"v": "h"
+},
 "1f6ktkmf55d": {
 "d": 4.39,
 "h": "57f84ffaca",
@@ -36008,6 +36032,12 @@
 "t": "Until her death in 1986, Frances said that the fifth photo was real, although Elsie said that it was a trick like the others.",
 "v": "h"
 },
+"1ha6w3txxfq": {
+"d": 3.38,
+"h": "fdc476d3b6",
+"t": "Round the result to three decimal places.",
+"v": "h"
+},
 "1ha9vj65cez": {
 "d": 10.12,
 "h": "4f65e9e8b0",
@@ -37864,6 +37894,12 @@
 "d": 2.5,
 "h": "bece6f69b4",
 "t": "A few languages are missing.",
+"v": "h"
+},
+"1i4qtsozbmp": {
+"d": 4.1,
+"h": "aced206245",
+"t": "Close the caliper gently; do not squeeze the part.",
 "v": "h"
 },
 "1i4rkxl55pp": {
@@ -66760,6 +66796,12 @@
 "t": "Thirty-three men were trapped about 700 meters below the surface and about five kilometers from the entrance.",
 "v": "h"
 },
+"1w1nu93aqor": {
+"d": 4.17,
+"h": "58b4ca0bd2",
+"t": "Place the part in the fixture with datum A facing down.",
+"v": "h"
+},
 "1w1sshh0b6d": {
 "d": 7.9,
 "h": "1957f30c1c",
@@ -69697,6 +69739,12 @@
 "t": "The company is planning an expansion into Asia.",
 "v": "h"
 },
+"1xgqghaxg2w": {
+"d": 4.29,
+"h": "0146d317f1",
+"t": "Record the maximum and the minimum value for each cavity.",
+"v": "h"
+},
 "1xgsk7oq9hx": {
 "d": 9.74,
 "h": "aff16c2ede",
@@ -71010,6 +71058,12 @@
 "d": 3.59,
 "h": "c2017e99de",
 "t": "The bank chose to provide most of its loans to women.",
+"v": "h"
+},
+"1y3gcr8h0im": {
+"d": 5.26,
+"h": "d13734dde8",
+"t": "If a result is out of tolerance, measure the part again before you report it.",
 "v": "h"
 },
 "1y3hprjsakk": {
@@ -77642,6 +77696,12 @@
 "t": "She puts beans in her soup.",
 "v": "b"
 },
+"216sqpuvnt3": {
+"d": 3.19,
+"h": "e9c0f1a586",
+"t": "Set the origin at the center of hole B.",
+"v": "h"
+},
 "216u53w4sqr": {
 "d": 3.17,
 "h": "04a27d9a9e",
@@ -77970,6 +78030,12 @@
 "d": 6.72,
 "h": "a244cc7dec",
 "t": "The worst part was that he no longer saw a wall between two pockets, his own and the company’s.",
+"v": "h"
+},
+"21c5tz8lo87": {
+"d": 4.06,
+"h": "23e9f49d4b",
+"t": "Take twelve points on each circle, evenly spaced.",
 "v": "h"
 },
 "21cazgqk0dg": {
@@ -83409,6 +83475,12 @@
 "d": 0.86,
 "h": "884788d17d",
 "t": "thimble",
+"v": "h"
+},
+"23yqm23tovl": {
+"d": 4.8,
+"h": "84674f79e4",
+"t": "The difference between the cavities is 0.04 mm.",
 "v": "h"
 },
 "23z0oh1ifmw": {
@@ -100080,6 +100152,12 @@
 "t": "His name was Eratosthenes, and his tools were a stick, the Sun and some careful thinking.",
 "v": "h"
 },
+"2bs0v8fitok": {
+"d": 4.04,
+"h": "04a1548c1b",
+"t": "Check the calibration label and set the gauge to zero.",
+"v": "h"
+},
 "2bs3dcx11mi": {
 "d": 7.27,
 "h": "313f058f49",
@@ -110012,6 +110090,12 @@
 "t": "The bride wore a white dress.",
 "v": "h"
 },
+"2gamez61amt": {
+"d": 3.43,
+"h": "baa3fcd2c9",
+"t": "Clamp the part lightly so that it does not bend.",
+"v": "h"
+},
 "2gart5dyyjq": {
 "d": 1.05,
 "h": "b81e53d9cd",
@@ -110972,6 +111056,12 @@
 "d": 8.34,
 "h": "a7a2e51315",
 "t": "Penzias and Wilson did not ignore the problem, and they did not accept the first explanation that seemed reasonably likely.",
+"v": "h"
+},
+"2j3cmtsb5k": {
+"d": 5.53,
+"h": "8f807f230d",
+"t": "All five samples show the same result, so the cause is probably in the mold.",
 "v": "h"
 },
 "2j3ue2xw6h": {
@@ -112487,6 +112577,12 @@
 "d": 1.12,
 "h": "0d65fe48b6",
 "t": "reflective",
+"v": "h"
+},
+"3agll5ruhc": {
+"d": 6.69,
+"h": "68b7683e84",
+"t": "Measure the diameter at three depths: 2, 5 and 8 mm from the top surface.",
 "v": "h"
 },
 "3alwd1wyli": {
@@ -114546,6 +114642,12 @@
 "d": 0.98,
 "h": "c268ed45ab",
 "t": "monkey",
+"v": "h"
+},
+"47o5zffflb": {
+"d": 4.14,
+"h": "25b062ca74",
+"t": "Do not take points on flash or on ejector pin marks.",
 "v": "h"
 },
 "47pf93ac2k": {
@@ -117488,6 +117590,12 @@
 "t": "For studying obesity in a whole population, many experts still think that it is a useful tool.",
 "v": "h"
 },
+"5o9dgrv4mz": {
+"d": 3.59,
+"h": "b91eb24443",
+"t": "The X axis runs from hole B to hole C.",
+"v": "h"
+},
 "5odvh5qmvk": {
 "d": 3.34,
 "h": "e077d853b8",
@@ -119062,6 +119170,12 @@
 "d": 2.77,
 "h": "b8d626d31d",
 "t": "Iwerks drew the new character quickly.",
+"v": "h"
+},
+"6do1rllb69": {
+"d": 3.83,
+"h": "2b177f0101",
+"t": "Focus on the edge again before you take each point.",
 "v": "h"
 },
 "6doainz4j2": {
@@ -123991,6 +124105,12 @@
 "d": 0.87,
 "h": "499984fb69",
 "t": "mild",
+"v": "h"
+},
+"8p063w28qg": {
+"d": 4.41,
+"h": "ef30ca9c60",
+"t": "Dimension 7 is within tolerance but close to the lower limit.",
 "v": "h"
 },
 "8p6jmtzhcj": {
@@ -132855,6 +132975,12 @@
 "t": "Von Frisch taught at the University of Munich till the Second World War, when his institute was destroyed.",
 "v": "h"
 },
+"cytli3yusx": {
+"d": 5.47,
+"h": "a767f52cae",
+"t": "Repeat the measurement three times without moving the part, and report the average.",
+"v": "h"
+},
 "cyvcz22yo": {
 "d": 9.65,
 "h": "fcf650c990",
@@ -134581,6 +134707,12 @@
 "t": "There was only one thing that he could hit, and he hit it.",
 "v": "h"
 },
+"ds32dcgids": {
+"d": 5.6,
+"h": "f02df0f315",
+"t": "The go pin must enter the hole without force, and the no-go pin must not enter.",
+"v": "h"
+},
 "ds4du35ly9": {
 "d": 4.58,
 "h": "4ce880d3d4",
@@ -135848,6 +135980,12 @@
 "d": 1.03,
 "h": "7dad435dc4",
 "t": "cafeteria",
+"v": "h"
+},
+"eftgied11f": {
+"d": 5.45,
+"h": "a9f4415bbf",
+"t": "The drawing shows no tolerance for dimension 15. Please advise.",
 "v": "h"
 },
 "eftgzpf3st": {
@@ -146960,6 +147098,12 @@
 "t": "She works in fashion.",
 "v": "h"
 },
+"jx3xtk9b82": {
+"d": 5.12,
+"h": "99a73d124d",
+"t": "This dimension was measured with a pin gauge because the probe cannot reach it.",
+"v": "h"
+},
 "jx7u9s50iq": {
 "d": 6.98,
 "h": "faf45610cb",
@@ -148449,6 +148593,12 @@
 "t": "The children were called “Polio Pioneers”, and each one received a certificate and a small pin, a badge that said they had helped.",
 "v": "h"
 },
+"kpm6f4un4o": {
+"d": 7.42,
+"h": "0c43ff8eeb",
+"t": "Datum A controls the tilt, datum B controls the rotation, and datum C sets the origin.",
+"v": "h"
+},
 "kpns0yqjpa": {
 "d": 5.7,
 "h": "432db0fa0b",
@@ -149523,6 +149673,12 @@
 "d": 7.82,
 "h": "73b0fdd6df",
 "t": "That may be the biggest advantage of all: an engineer who walks in the forest sees things that other engineers do not.",
+"v": "h"
+},
+"l6s2tsehax": {
+"d": 6.5,
+"h": "2fac40b135",
+"t": "Dimension 12 is over the upper limit by 0.03 mm in all cavities.",
 "v": "h"
 },
 "l70c9rr1sy": {
@@ -168133,6 +168289,12 @@
 "t": "intend",
 "v": "h"
 },
+"u6cljine52": {
+"d": 4.67,
+"h": "954d909a27",
+"t": "Take eight points on surface A to create the primary datum plane.",
+"v": "h"
+},
 "u6fjwlwrbq": {
 "d": 5.21,
 "h": "a36bdb1440",
@@ -169032,6 +169194,12 @@
 "d": 14.19,
 "h": "30b49952b9",
 "t": "Wikipedia notes that the clockmaker Henry Hindley had built a screw-cutting lathe around 1739, but Maudslay’s machine is described as the first one that was practical for industrial work.",
+"v": "h"
+},
+"umnfk4tt74": {
+"d": 3.78,
+"h": "0171c788f0",
+"t": "Run the alignment again after you turn the part over.",
 "v": "h"
 },
 "umr6rm7a77": {
@@ -172696,6 +172864,12 @@
 "t": "Part of that message is in Vietnamese, and it has been out there since 1977.",
 "v": "h"
 },
+"wfpu71lfuj": {
+"d": 4.18,
+"h": "b38bbb49ff",
+"t": "Dimension 9 is for reference only and was not measured.",
+"v": "h"
+},
 "wfx3w6sc3x": {
 "d": 9.33,
 "h": "be194bb670",
@@ -174889,6 +175063,13 @@
 "d": 3.19,
 "h": "fb85957063",
 "t": "In a wet year, the ring is wider.",
+"v": "h"
+},
+"xieotlnop": {
+"d": 5.22,
+"h": "3ccd1eabd6",
+"s": "Keep the part at 20 degrees Celsius for at least two hours before you measure it.",
+"t": "Keep the part at 20 °C for at least two hours before you measure it.",
 "v": "h"
 },
 "xih501s7yv": {

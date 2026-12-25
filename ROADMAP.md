@@ -47,6 +47,7 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 | v0.35 | Viết báo cáo | Write up FAI results; bảng MSOP nhiều kích thước (`DECISIONS.md` §96) | Xong (2026-12-25) |
 | v0.36 | Máy đọc kỹ hơn, đợt bốn; bản dịch | Check my text đọc thêm tám đoạn mới; đối chiếu bản dịch của mọi bài (`DECISIONS.md` §97) | Xong (2026-12-25) |
 | v0.37 | Nói, và dễ dùng hơn | Practice a call có 18 cuộc; kiểm tra khả năng tiếp cận trên 21 màn hình (`DECISIONS.md` §98) | Xong (2026-12-25) |
+| v0.38 | Nghĩa của từ | Bấm một từ thấy nghĩa thường gặp trước; sửa khoảng 530 dạng từ (`DECISIONS.md` §99) | Xong (2026-12-25) |
 
 **Pass 3** (chủ dự án, 2026-11-29): giữ nguyên số từ của mỗi bài Pass 1; thay vì giảm từ, thêm một lượt chuyện mới chỉ dùng từ đã học, chọn chuyện lạ và có ích để đọc thấy hứng thú. Quy định ở `tasks/v0.11.md`.
 
@@ -188,3 +189,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.35** (2026-12-25): Write up FAI results (dán số đo, máy viết nhận xét bằng tiếng Anh); bảng MSOP nhiều kích thước chép được sang Excel (`DECISIONS.md` §96).
 - **v0.36** (2026-12-25): Check my text thêm khoảng 170 luật (lần đo đầu trên bài mới: 47%); sửa 10 câu dịch sau khi đối chiếu tự động 23.674 câu (`DECISIONS.md` §97).
 - **v0.37** (2026-12-25): Practice a call có 18 cuộc (thêm: lỗ ngoài dung sai, đánh giá phòng đo, sửa máy CMM, đón khách, phòng khám, trễ chuyến bay); sửa các lỗi tiếp cận (`DECISIONS.md` §98).
+- **v0.38** (2026-12-25): sửa nghĩa hiện ra khi bấm một từ: khoảng 530 dạng từ trước đây hiện nghĩa hiếm hoặc nghĩa của bài khác (`DECISIONS.md` §99).

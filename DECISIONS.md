@@ -1039,3 +1039,10 @@ Yêu cầu của chủ dự án và cách làm:
 - Practice a call có 18 cuộc: thêm lỗ ngoài dung sai (nói với khách), câu hỏi khi đánh giá phòng đo, gọi dịch vụ sửa máy CMM, đón khách ở nhà máy, đặt lịch phòng khám, trễ chuyến bay. Vẫn là tình huống tưởng tượng.
 - Chạy axe-core trên 21 màn hình, nền sáng và tối: không có lỗi tương phản. Đã sửa: nút Back đọc đúng chữ hiển thị, màn hình danh sách Vocabulary và Grammar có tiêu đề và vùng chính, ô chọn ở MSOP và FAI giữ con trỏ bàn phím sau khi chọn. Mục Word families, Practice a call, MSOP, FAI nay sáng đúng tab.
 - Đo lần mở đầu tiên trên bản đăng (mạng 8 Mbps, CPU chậm 4 lần): khoảng 1,9 giây; chuyển màn hình dưới 70 ms.
+
+## 99. v0.38: nghĩa của từ khi bấm trong bài đọc (2026-12-25)
+
+- Lấy mẫu ngẫu nhiên các từ bấm được thì thấy một lỗi lớn: dạng có đuôi của từ (wanted, stories, events, points…) lấy nghĩa mà **một bài khác** đã ghi riêng cho ngữ cảnh của bài đó (wanted = “áp phích truy tìm”, stories = “tầng nhà”), và vài từ rất thường gặp chỉ hiện nghĩa hiếm (check = “hóa đơn”, book = “đặt phòng”, minutes = “biên bản cuộc họp”). Khoảng 530 dạng từ bị ảnh hưởng, trong đó check, book, wanted, minutes, all mỗi từ xuất hiện 150–550 lần.
+- Đã sửa `EI.look`: nghĩa riêng của bài đang đọc → nghĩa thường gặp của từ gốc → nghĩa của từ trong bộ từ → cuối cùng mới tới nghĩa ghi ở bài khác. Từ có đuôi -ed, -ing ưu tiên nghĩa động từ. Từ viết hoa có đuôi -er, -es không còn bị cắt (Miller, Hayes là tên người). riding là ride, không phải rid.
+- Thêm nghĩa thường gặp cho khoảng 90 từ và 110 dạng từ (`EI.basic`, `EI.basicForms` trong `data/basic.js`).
+- Tra từ nhanh hơn: bảng nghĩa không còn dựng lại mỗi lần bấm trong lúc nội dung đang tải.

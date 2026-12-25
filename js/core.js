@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.37';
+EI.VERSION = 'v0.38';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -141,6 +141,7 @@ EI.open = r => {
 };
 EI.ms = r => (r.S, EI.MS[r.id] || {});
 /* Basic words without an entry of their own: data/basic.js. Expressions and practice emails for "Read an email": data/mail.js */
+EI.BF = {}; EI.basicForms = txt => txt.trim().split(/(?:; |\n)(?=[a-z'-]+=)/).forEach(x => { const i = x.indexOf('='); EI.BF[x.slice(0, i).trim()] = x.slice(i + 1).trim(); });   // the meaning of one form of a word: minutes, lasted
 EI.BA = {}; EI.basic = txt => txt.trim().split(/(?:; |\n)(?=[a-z0-9'-]+=)/).forEach(x => { const i = x.indexOf('='); EI.BA[x.slice(0, i).trim()] = x.slice(i + 1).trim(); });
 EI.ML = []; EI.mail = txt => blocks(txt).forEach(([hd, ls]) => { const [title, vi] = cells(hd); ls.forEach(l => { const [f, m, note] = cells(l), fs = f.split(/, /).map(x => x.trim()); EI.ML.push({ w: fs[0], fs, vi: m, note: note || '', title, tvi: vi }); }); });
 EI.MS2 = []; EI.mailSamples = txt => blocks(txt).forEach(([hd, ls]) => { const [title, vi] = cells(hd), ps = [[]]; ls.forEach(l => { if (l === '-') ps.push([]); else ps[ps.length - 1].push(cells(l)); }); EI.MS2.push({ title, vi, ps }); });
@@ -166,7 +167,7 @@ EI.lemma = s => {
   if (/ies$|ied$/.test(s)) c.push(s.slice(0, -3) + 'y');
   if (s.endsWith('s')) c.push(s.slice(0, -1));
   if (/(s|x|z|ch|sh|o)es$/.test(s) && s.length > 4) c.push(s.slice(0, -2));
-  const B = EI.BA || {}, end = (q, n) => { if (!q.test(s)) return; const a = s.slice(0, -n); if (B[a + 'e'] && !W[a + 'e'] && !B[a] && !W[a.slice(0, -1)]) return; c.push(a, a + 'e'); if (/([b-df-hj-np-tv-z])\1$/.test(a) && !B[a]) c.push(a.slice(0, -1)); if (/ck$/.test(a)) c.push(a.slice(0, -1)); };   // stopped: stop; but asked is not “as”, added is not “ad”
+  const B = EI.BA || {}, end = (q, n) => { if (!q.test(s)) return; const a = s.slice(0, -n); if (B[a + 'e'] && !W[a + 'e'] && !B[a] && !W[a.slice(0, -1)]) return; if (/^[^aeiou]*[aeiou][bdgmnprt]$/.test(a) && W[a + 'e']) c.push(a + 'e'); c.push(a, a + 'e'); if (/([b-df-hj-np-tv-z])\1$/.test(a) && !B[a]) c.push(a.slice(0, -1)); if (/ck$/.test(a)) c.push(a.slice(0, -1)); };   // stopped: stop; but asked is not “as”, added is not “ad”
   end(/ed$/, 2); end(/ing$/, 3);
   return c.find(x => W[x]) || null;
 };
@@ -558,7 +559,7 @@ const lemC = new Map(), lem = w => { let x = lemC.get(w); if (x === undefined) {
 /* The meaning of any word: an entry of the word list, a basic word, or a word that is explained in one of the stories.
    Gives { e } or { vi, base }, or null. Endings (-s, -ed, -er, ’s) and irregular forms are taken off when needed. */
 let GL = null;
-const glAll = () => { if (GL) return GL; const g = {}; EI.R.forEach(r => { if (EI.has(r.id)) for (const k in r.gloss || {}) { const v = r.gloss[k]; if (!/^\(/.test(v)) (g[k.toLowerCase()] = g[k.toLowerCase()] || []).push(v); } }); for (const k in g) g[k] = g[k].sort((a, b) => a.length - b.length)[0]; if (EI.allIn) GL = g; return g; };
+let GP = null, GN = -1; const glAll = () => { if (GL) return GL; const n = EI.R.reduce((k, r) => k + (EI.has(r.id) ? 1 : 0), 0); if (GP && n === GN) return GP; GN = n; const g = GP = {}; EI.R.forEach(r => { if (EI.has(r.id)) for (const k in r.gloss || {}) { const v = r.gloss[k]; if (!/^\(/.test(v)) (g[k.toLowerCase()] = g[k.toLowerCase()] || []).push(v); } }); for (const k in g) g[k] = g[k].sort((a, b) => a.length - b.length)[0]; if (EI.allIn) GL = g; return g; };
 /* The pairs of a word-family pattern: [{ a, b }] with { w, pos, vi } each; a = the word it starts from. Read once from the family cells of the word lists. */
 let FP = null;
 EI.famPairs = id => {
@@ -580,10 +581,13 @@ EI.famPairs = id => {
 EI.look = w0 => {
   const w = String(w0).toLowerCase().replace(/’/g, "'"), W = EI.W, G = glAll(), B = EI.BA;
   const one = x => { if (B[x] && !W[x]) return { vi: B[x], base: x, basic: 1 }; const k = W[x] ? x : EI.lem1(x); if (k && W[k]) return { e: W[k], base: W[k].hw, alt: B[k] || B[x] }; const y = IRV[x]; if (y && y !== x) { if (B[y]) return { vi: B[y], base: y, basic: 1 }; if (W[y]) return { e: W[y], base: y }; } return null; };
-  let r = one(w); if (r) return r; if (G[w]) return { vi: G[w], base: w };
-  const c = []; if (/'s?$/.test(w)) c.push(w.replace(/'s?$/, '')); if (/ies$|ied$|ier$|iest$|ily$/.test(w)) c.push(w.replace(/(ies|ied|ier|iest|ily)$/, 'y'));
-  [/s$/, /es$/, /ed$/, /ing$/, /er$/, /est$/, /ly$/, /r$/, /st$/, /d$/].forEach(q => { if (q.test(w) && w.length > 3) { const x = w.replace(q, ''); c.push(x); if (/ing$|ed$/.test(w)) c.push(x + 'e'); if (/(.)\1$/.test(x)) c.push(x.slice(0, -1)); } });
-  for (const x of c) if (x.length > 1 && ((r = one(x)) || (G[x] && (r = { vi: G[x], base: x })))) return r;
+  const vb = r => { if (!r) return r; if (EI.BF[w]) return Object.assign(r, r.e ? { alt: EI.BF[w] } : { vi: EI.BF[w] });   // -ed and -ing: the meaning of the verb, when the word also has another one
+    if (r.e && !r.alt && /(ed|ing)$/.test(w) && r.base.toLowerCase() !== w && !/\bv\b/.test(r.e.pos)) { const b = r.base.toLowerCase(), z = W[b + '~v'], v = EI.FV[b + '~v'] || (z && z.vi); if (v) r.alt = v; } return r; };
+  let r = vb(one(w)); if (r) return r; const nm = /^[A-Z]/.test(String(w0)) && !/^(old|new|bigg|high|long|bett|lat|earli|fast|cheap|low|larg|small|great|strong|hard|easi|young|warm|cold|clos|near|deep)(er|est)$/.test(w); if (EI.BF[w]) return { vi: EI.BF[w], base: w }; if (/(er|est|ly|ers)$/.test(w) && G[w] && !nm) return { vi: G[w], base: w };   // Miller is not a mill
+  const c = []; if (/'s?$/.test(w)) c.push(w.replace(/'s?$/, '')); if (/s'$/.test(w)) c.push(w.slice(0, -2)); if (/ies$|ied$|ier$|iest$|ily$/.test(w)) c.push(w.replace(/(ies|ied|ier|iest|ily)$/, 'y'));
+  [/s$/, /es$/, /ed$/, /ing$/, /er$/, /est$/, /ly$/, /r$/, /st$/, /d$/].forEach(q => { if (q.test(w) && w.length > 3 && !(nm && /^\/(er|r|st|est|d)\$/.test(String(q)))) { const x = w.replace(q, ''), k = String(q); if (/^\/(d|r|st)\$/.test(k) && !/e$/.test(x) || k === '/es$/' && !/(s|x|z|ch|sh|o)$/.test(x)) return; c.push(x); if (/ing$|ed$/.test(w)) { if (/^[^aeiou]*[aeiou][bdgmnprt]$/.test(x)) c.splice(c.indexOf(x), 0, x + 'e'); else c.push(x + 'e'); } if (/(.)\1$/.test(x)) c.push(x.slice(0, -1)); } });
+  for (const x of c) if (x.length > 1 && (r = vb(one(x)))) return r;   // breaks = break: the everyday word first, then what another story said about this form
+  if (EI.BF[w]) return { vi: EI.BF[w], base: w }; if (G[w]) return { vi: G[w], base: w }; for (const x of c) if (x.length > 1 && G[x]) return { vi: G[x], base: x };
   if (/^[a-z]+-[a-z]/.test(w)) { const ps = w.split('-').map(x => EI.look(x)); if (ps.every(Boolean)) return { vi: ps.map((x, i) => w.split('-')[i] + ': ' + (x.e ? x.e.vi : x.vi)).join(' · '), base: w }; }
   return null;
 };

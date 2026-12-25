@@ -1417,6 +1417,45 @@ EI.imgIndex = {
 "q": "drying spaghetti Naples | macaroni drying Naples | pasta drying Italy 19th century | drying macaroni",
 "tv": "338bce53"
 },
+"a2-p2-56": {
+"f": "a2-p2-56.webp",
+"v": "cffee1cb",
+"w": 960,
+"h": 729,
+"t": "Kungsgatan 3 september 1967 Dagen H.jpg",
+"by": "Jacob Forsell",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Kungsgatan_3_september_1967_Dagen_H.jpg",
+"q": "Dagen H Stockholm 1967 | Kungsgatan 1967 | Högertrafikomläggningen",
+"tv": "cffee1cb"
+},
+"a2-p2-57": {
+"f": "a2-p2-57.webp",
+"v": "e97a5c60",
+"w": 960,
+"h": 720,
+"t": "Gavle goat 2019.jpg",
+"by": "Sinikka Halme",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Gavle_goat_2019.jpg",
+"q": "Gävlebocken | Gävle goat",
+"tv": "e97a5c60"
+},
+"a2-p2-58": {
+"f": "a2-p2-58.webp",
+"v": "8e15524b",
+"w": 960,
+"h": 1440,
+"t": "Bar-tailed Godwit 01.jpg",
+"by": "Herbertkikoy",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Bar-tailed_Godwit_01.jpg",
+"q": "bar-tailed godwit flying | Limosa lapponica baueri | bar-tailed godwit",
+"tv": "8e15524b"
+},
 "a2-p3-01": {
 "f": "a2-p3-01.webp",
 "v": "e4d71b28",
@@ -2846,6 +2885,32 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Consumer_Reports_-_product_testing_-_headphones_in_anechoic_chamber.tif",
 "q": "headphones in anechoic chamber Consumer Reports | anechoic chamber headphones | anechoic chamber speaker testing | anechoic chamber sound",
 "tv": "4efac1ea"
+},
+"b1-p2-39": {
+"f": "b1-p2-39.webp",
+"v": "96e052f5",
+"w": 960,
+"h": 960,
+"t": "Rubiks cube by keqs.jpg",
+"by": "Lars Karlsson ( Keqs )",
+"lic": "CC BY-SA 3.0",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Rubiks_cube_by_keqs.jpg",
+"q": "Rubik's Cube prototype | Magic Cube Politoys | Rubik's Cube",
+"tv": "96e052f5"
+},
+"b1-p2-41": {
+"f": "b1-p2-41.webp",
+"v": "9f118b2a",
+"w": 800,
+"h": 800,
+"t": "MAPPA PEIGNEUR.jpeg",
+"by": "Enrico Cabianca",
+"lic": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:MAPPA_PEIGNEUR.jpeg",
+"q": "Lake Peigneur | Lake Peigneur Jefferson Island Louisiana",
+"tv": "9f118b2a"
 },
 "b1-p3-01": {
 "f": "b1-p3-01.webp",
@@ -4666,6 +4731,19 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Divers_2000_Dreamcast_keyboard.jpg",
 "q": "ILOVEYOU computer worm | computer keyboard 2000 | Manila 2000",
 "tv": "26e7070a"
+},
+"b2-p2-53": {
+"f": "b2-p2-53.webp",
+"v": "0f868ead",
+"w": 960,
+"h": 640,
+"t": "Decommissioned-lego-moulds.jpg",
+"by": "Art81827",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Decommissioned-lego-moulds.jpg",
+"q": "LEGO mould | LEGO injection mold | LEGO bricks Billund factory",
+"tv": "0f868ead"
 },
 "b2-p3-01": {
 "f": "b2-p3-01.webp",

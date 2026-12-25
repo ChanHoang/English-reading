@@ -1300,6 +1300,19 @@ EI.imgIndex = {
 "q": "Arbre du Ténéré",
 "tv": "159319a0"
 },
+"a2-p2-47": {
+"f": "a2-p2-47.webp",
+"v": "091ff96b",
+"w": 960,
+"h": 720,
+"t": "Plaza Murillo en La Paz - Bolivia.jpg",
+"by": "Parallelepiped09",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Plaza_Murillo_en_La_Paz_-_Bolivia.jpg",
+"q": "Plaza Murillo La Paz",
+"tv": "091ff96b"
+},
 "a2-p2-48": {
 "f": "a2-p2-48.webp",
 "v": "7bbee663",

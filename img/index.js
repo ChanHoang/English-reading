@@ -2136,6 +2136,70 @@ EI.imgIndex = {
 "q": "1888 match factory workers strike London",
 "f": ""
 },
+"b1-p2-20": {
+"q": "vintage baking powder tin Rumford",
+"f": ""
+},
+"b1-p2-21": {
+"f": "b1-p2-21.webp",
+"v": "63e1836c",
+"w": 960,
+"h": 1227,
+"t": "SnowflakesWilsonBentley.jpg",
+"by": "Wilson Bentley",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:SnowflakesWilsonBentley.jpg",
+"q": "Wilson Bentley snowflake photographs plate"
+},
+"b1-p2-22": {
+"f": "b1-p2-22.webp",
+"v": "29fc4052",
+"w": 960,
+"h": 1440,
+"t": "SRI Shakey robot, 1969, Computer History Museum.jpg",
+"by": "The wub",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:SRI_Shakey_robot,_1969,_Computer_History_Museum.jpg",
+"q": "Shakey the robot"
+},
+"b1-p2-23": {
+"q": "zipper closeup metal teeth",
+"f": ""
+},
+"b1-p2-24": {
+"f": "b1-p2-24.webp",
+"v": "470af507",
+"w": 960,
+"h": 960,
+"t": "Vintage diamond engagement ring.jpg",
+"by": "CatherineLewis1976",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Vintage_diamond_engagement_ring.jpg",
+"q": "vintage diamond engagement ring"
+},
+"b1-p2-25": {
+"f": "b1-p2-25.webp",
+"v": "7c93d1b4",
+"w": 960,
+"h": 720,
+"t": "England expects...retouched.jpg",
+"by": "No machine-readable author provided. Tkgd2007 assumed (based on copyright claims).",
+"lic": "CC BY-SA 3.0",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/",
+"src": "https://commons.wikimedia.org/wiki/File:England_expects...retouched.jpg",
+"q": "signal flags HMS Victory England expects"
+},
+"b1-p2-26": {
+"q": "fingerprint card police 1900s",
+"f": ""
+},
+"b1-p2-28": {
+"q": "Ashington colliery miners",
+"f": ""
+},
 "b1-p3-01": {
 "f": "b1-p3-01.webp",
 "v": "84e761d0",

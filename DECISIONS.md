@@ -1046,3 +1046,4 @@ Yêu cầu của chủ dự án và cách làm:
 - Đã sửa `EI.look`: nghĩa riêng của bài đang đọc → nghĩa thường gặp của từ gốc → nghĩa của từ trong bộ từ → cuối cùng mới tới nghĩa ghi ở bài khác. Từ có đuôi -ed, -ing ưu tiên nghĩa động từ. Từ viết hoa có đuôi -er, -es không còn bị cắt (Miller, Hayes là tên người). riding là ride, không phải rid.
 - Thêm nghĩa thường gặp cho khoảng 90 từ và 110 dạng từ (`EI.basic`, `EI.basicForms` trong `data/basic.js`).
 - Tra từ nhanh hơn: bảng nghĩa không còn dựng lại mỗi lần bấm trong lúc nội dung đang tải.
+- v0.38.1: thêm nghĩa cho 139 tên nước, quốc tịch, thành phố, hành tinh hay gặp (American có trong 126 bài nhưng trước đây chỉ hiện “có thể là tên riêng”), và nghĩa thứ hai cho 22 từ (heat = nhiệt; làm nóng…). Lấy mẫu lại 130 từ ngẫu nhiên: chỉ tên riêng là không có nghĩa.

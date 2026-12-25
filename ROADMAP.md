@@ -190,3 +190,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.36** (2026-12-25): Check my text thêm khoảng 170 luật (lần đo đầu trên bài mới: 47%); sửa 10 câu dịch sau khi đối chiếu tự động 23.674 câu (`DECISIONS.md` §97).
 - **v0.37** (2026-12-25): Practice a call có 18 cuộc (thêm: lỗ ngoài dung sai, đánh giá phòng đo, sửa máy CMM, đón khách, phòng khám, trễ chuyến bay); sửa các lỗi tiếp cận (`DECISIONS.md` §98).
 - **v0.38** (2026-12-25): sửa nghĩa hiện ra khi bấm một từ: khoảng 530 dạng từ trước đây hiện nghĩa hiếm hoặc nghĩa của bài khác (`DECISIONS.md` §99).
+- **v0.38.1** (2026-12-25): thêm nghĩa cho 139 tên nước, quốc tịch, thành phố hay gặp, và nghĩa thứ hai cho 22 từ (`DECISIONS.md` §99).

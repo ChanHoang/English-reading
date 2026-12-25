@@ -574,16 +574,16 @@ EI.imgIndex = {
 },
 "a2-p1-45": {
 "f": "a2-p1-45.webp",
-"v": "a15b9bab",
+"v": "201ac973",
 "w": 960,
-"h": 137,
-"t": "Edinburgh Night castle and Balmoral Clock Tower P-EDI Banner.jpg",
-"by": "Jenni Douglas from Edinburgh, Scotland",
-"lic": "CC BY 2.0",
-"lu": "https://creativecommons.org/licenses/by/2.0",
-"src": "https://commons.wikimedia.org/wiki/File:Edinburgh_Night_castle_and_Balmoral_Clock_Tower_P-EDI_Banner.jpg",
-"q": "Balmoral Castle Scotland hills | Balmoral estate hills | Balmoral Castle",
-"tv": "a15b9bab"
+"h": 310,
+"t": "Balmoral Castle panorama 20211026.jpg",
+"by": "Daniel Kraft",
+"lic": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Balmoral_Castle_panorama_20211026.jpg",
+"q": "Balmoral Castle Aberdeenshire | Balmoral estate Cairngorms | River Dee Aberdeenshire",
+"tv": "201ac973"
 },
 "a2-p1-46": {
 "f": "a2-p1-46.webp",
@@ -691,16 +691,16 @@ EI.imgIndex = {
 },
 "a2-p1-54": {
 "f": "a2-p1-54.webp",
-"v": "b553d3af",
+"v": "ccb808d2",
 "w": 960,
-"h": 1280,
-"t": "Ibm typewriter ribonn 0001.jpg",
-"by": "Joxemai",
-"lic": "CC BY-SA 3.0",
-"lu": "https://creativecommons.org/licenses/by-sa/3.0",
-"src": "https://commons.wikimedia.org/wiki/File:Ibm_typewriter_ribonn_0001.jpg",
-"q": "electric typewriter 1950s office | IBM electric typewriter | typewriter desk 1950s",
-"tv": "b553d3af"
+"h": 796,
+"t": "IBM 72 im Unterricht (Sp).JPG",
+"by": "Lothar Spurzem",
+"lic": "CC BY-SA 2.0 de",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+"src": "https://commons.wikimedia.org/wiki/File:IBM_72_im_Unterricht_(Sp).JPG",
+"q": "IBM Selectric typewriter | electric typewriter",
+"tv": "ccb808d2"
 },
 "a2-p2-01": {
 "f": "a2-p2-01.webp",
@@ -1458,16 +1458,16 @@ EI.imgIndex = {
 },
 "a2-p2-59": {
 "f": "a2-p2-59.webp",
-"v": "1063a863",
+"v": "cb3fc9db",
 "w": 960,
-"h": 943,
-"t": "Manuscript Illumination with Crucifixion in an Initial T, from a Missal MET sf28-140s1.jpg",
-"by": "",
-"lic": "CC0",
-"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-"src": "https://commons.wikimedia.org/wiki/File:Manuscript_Illumination_with_Crucifixion_in_an_Initial_T,_from_a_Missal_MET_sf28-140s1.jpg",
-"q": "Medieval cat manuscript illumination | cat",
-"tv": "1063a863"
+"h": 710,
+"t": "Old Jack, the famous New Orleans mouser, clearing Uncle Sam's barn of bank and Clay rats; ... LCCN2008661752.jpg",
+"by": "Williams, Michael.",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Old_Jack,_the_famous_New_Orleans_mouser,_clearing_Uncle_Sam%27s_barn_of_bank_and_Clay_rats;_..._LCCN2008661752.jpg",
+"q": "cat paw print clay | cat paw prints | cat paw",
+"tv": "cb3fc9db"
 },
 "a2-p2-60": {
 "f": "a2-p2-60.webp",
@@ -1494,6 +1494,19 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Duke_of_Wellington_statue_with_cone,_Glasgow_(geograph_6978476).jpg",
 "q": "Duke of Wellington statue Glasgow cone | Equestrian statue of the Duke of Wellington, Glasgow",
 "tv": "87686b19"
+},
+"a2-p2-62": {
+"f": "a2-p2-62.webp",
+"v": "3506efc5",
+"w": 960,
+"h": 720,
+"t": "WER Kishi station wicket and stationmaster's room.jpg",
+"by": "Twilight2640 at Japanese Wikipedia",
+"lic": "CC BY-SA 3.0",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/",
+"src": "https://commons.wikimedia.org/wiki/File:WER_Kishi_station_wicket_and_stationmaster%27s_room.jpg",
+"q": "Tama cat stationmaster Kishi Station | Kishi Station Wakayama cat roof",
+"tv": "3506efc5"
 },
 "a2-p3-01": {
 "f": "a2-p3-01.webp",
@@ -3028,6 +3041,19 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:1950s_sugar_cube_wooden_shipping_crate_by_Swedish_company_Svenska_sockerfabriks_aktiebolaget.jpg",
 "q": "Heathrow Airport 1960s cargo aircraft | wooden shipping crate | London Heathrow 1964",
 "tv": "e62b1aa1"
+},
+"b1-p2-47": {
+"f": "b1-p2-47.webp",
+"v": "5d433525",
+"w": 960,
+"h": 640,
+"t": "Cook Phillip Park Pool Water feature 2017.jpg",
+"by": "Wpcpey",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Cook_Phillip_Park_Pool_Water_feature_2017.jpg",
+"q": "Sydney International Aquatic Centre pool | Olympic swimming pool 50 m",
+"tv": "5d433525"
 },
 "b1-p3-01": {
 "f": "b1-p3-01.webp",
@@ -4887,6 +4913,45 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Hvalsey_Church.jpg",
 "q": "Hvalsey church ruins | Hvalsey Church",
 "tv": "b454e45f"
+},
+"b2-p2-56": {
+"f": "b2-p2-56.webp",
+"v": "080313aa",
+"w": 960,
+"h": 960,
+"t": "Silicon Graphics Tezro Workstation.jpg",
+"by": "Telecineguy",
+"lic": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Silicon_Graphics_Tezro_Workstation.jpg",
+"q": "Silicon Graphics workstation | SGI Octane workstation | computer tape cartridge",
+"tv": "080313aa"
+},
+"b2-p2-57": {
+"f": "b2-p2-57.webp",
+"v": "949edf10",
+"w": 960,
+"h": 1198,
+"t": "CSIRO ScienceImage 4350 CSIROs Parkes Radio Telescope with moon in the background.jpg",
+"by": "division, CSIRO",
+"lic": "CC BY 3.0",
+"lu": "https://creativecommons.org/licenses/by/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_4350_CSIROs_Parkes_Radio_Telescope_with_moon_in_the_background.jpg",
+"q": "Parkes radio telescope | Parkes Observatory",
+"tv": "949edf10"
+},
+"b2-p2-58": {
+"f": "b2-p2-58.webp",
+"v": "07fde157",
+"w": 960,
+"h": 911,
+"t": "Alf M. Landon visiting Los Angeles during his campaign.jpg",
+"by": "Los Angeles Daily News",
+"lic": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Alf_M._Landon_visiting_Los_Angeles_during_his_campaign.jpg",
+"q": "1936 election Roosevelt Landon campaign | old postcards pile | mail sacks post office 1930s",
+"tv": "07fde157"
 },
 "b2-p3-01": {
 "f": "b2-p3-01.webp",

@@ -155,3 +155,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.25** (2026-12-25): **How do people say it?**: tìm trong 26.000 câu của web bằng tiếng Anh hoặc tiếng Việt, kèm các từ hay đứng trước và sau (`DECISIONS.md` §74).
 - **v0.25.1** (2026-12-25): hai bài A2 mới: đàn vịt nhựa ngoài đại dương, và hòn đảo nói chuyện bằng tiếng huýt sáo (`DECISIONS.md` §75).
 - **v0.26** (2026-12-25): **Check my text** đọc kỹ hơn: thêm khoảng 215 luật cho giới từ, be + động từ, to, câu hỏi trong câu, số ít số nhiều và câu email công việc (`DECISIONS.md` §76).
+- **v0.26.1** (2026-12-25): Check my text: nút Real sentences cho xem câu thật dùng cụm đã sửa (`DECISIONS.md` §77).

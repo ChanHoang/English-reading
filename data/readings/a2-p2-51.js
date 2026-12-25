@@ -1,7 +1,7 @@
 EI.reading({
   id: 'a2-p2-51', level: 'A2', pass: 2, n: 51,
   title: 'The Island That Whistles',
-  image: { q: 'La Gomera barranco landscape', auto: true },
+  image: { q: 'Valle Gran Rey La Gomera', auto: true },
   topic: 'language', era: 'before 1402–now', year: 1999, region: 'La Gomera, Canary Islands',
   predict: { q: 'Trên đảo La Gomera, học sinh học một “ngôn ngữ” không cần nói thành lời. Họ dùng gì?', o: ['Tiếng huýt sáo', 'Tiếng trống', 'Cờ màu'] },
   targets: ['communicate', 'finger', 'cross', 'everyday', 'pass'],

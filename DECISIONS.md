@@ -912,3 +912,7 @@ Yêu cầu của chủ dự án và cách làm:
 - `tools/test-check.js` có thêm 202 câu sai điển hình: gợi ý đầu tiên phải ra đúng câu mong đợi. Với câu viết đúng, máy phải im lặng: 1 nhắc nhở trên 26.656 câu đúng của web.
 - Giới hạn, ghi lại cho trung thực: 202 câu kia là câu đã dùng để viết luật. Trên các câu sai mới hoàn toàn, máy chỉ bắt được khoảng một phần ba. Vì vậy giao diện giữ câu “không có nhắc nhở không có nghĩa là bài đã đúng”.
 - Luật mới tìm ra một lỗi thật trong bài mẫu của b1-p1-34 (“a new software”): đã sửa.
+
+## 77. v0.26.1: mỗi nhắc nhở có câu thật để so (2026-12-25)
+
+- Dưới mỗi gợi ý sửa của Check my text có nút **Real sentences**: hiện tới ba câu của web dùng đúng cụm đã sửa, có tiếng và bản dịch, ngay tại chỗ, không rời bài đang viết. Dùng chung phần tìm câu của §74.

@@ -30,12 +30,21 @@ BITRATE = '40k'   # new files; the first 26,000 are 48k (the published site must
 CFG = f'v1.1|{SPEED}|{PAUSE_COMMA}|{PAUSE_MID}|{PAUSE_STOP}|{PAUSE_WORD}|{LEAD}|48k'   # the last part stays as it was, so a new bitrate does not make every file again
 ABBR = r'(?:St|Dr|Mr|Mrs|Ms|Jr|Sr|vs|etc|e\.g|i\.e|a\.m|p\.m|U\.S|[A-Z])\.'
 
-def spoken(text, rules):
+def spoken(text, rules, het=(), phon=(), words={}):
+    if text in words:
+        return '/' + words[text] + '/'   # sounds instead of letters
     s = text
     for pat, rep in rules:
         s = re.sub(pat, rep, s)
-    s = re.sub(r'<spell>(.*?)</spell>', lambda m: ' '.join(m.group(1)), s)
-    return re.sub(r'\s+', ' ', s).strip()
+    for w, say, how, pat in het:   # one spelling, two sounds (live, lead, read, use …): the words around decide
+        def one(m):
+            win = s[max(0, m.start() - 60):m.start()] + '⟦' + m.group(0) + '⟧' + s[m.end():m.end() + 60]
+            hit = re.search(pat, win) is not None
+            return (say[0].upper() + say[1:] if m.group(0)[0].isupper() else say) if hit == (how == 'if') else m.group(0)
+        s = re.sub(r'\b(?:' + w + r')\b', one, s, flags=re.I)
+    s = re.sub(r'<spell>(.*?)</spell>', lambda m: ' '.join('eigh' if c == 'A' else c for c in m.group(1)), s)   # a letter A alone would be read as the article “a”
+    fix = ''.join('⦃' + a + '>' + b + '⦄' for pat, a, b in phon if re.search(pat, s, re.I))   # applied to the sounds in render()
+    return re.sub(r'\s+', ' ', s).strip() + fix
 
 def pieces(s, original=None):
     """Cut a spoken sentence into (text, pause after) pieces. No cut inside numbers (3,000; 6.5) or after abbreviations."""
@@ -88,8 +97,15 @@ def ensure_model():
 def render(k, text, voice, original=None):
     import numpy as np
     parts, sr = [], 24000
-    for t, pause in pieces(text, original):
-        a, sr = k.create(t, voice=VOICES[voice], speed=SPEED, lang='en-us')
+    fix = re.findall('⦃(.*?)>(.*?)⦄', text); text = re.sub('⦃.*?⦄', '', text)
+    for t, pause in ([(text, PAUSE_WORD)] if text.startswith('/') and text.endswith('/') else pieces(text, original)):
+        if t.startswith('/') or fix:
+            ph = t.strip('/') if t.startswith('/') else k.tokenizer.phonemize(t, 'en-us')
+            for a0, b0 in fix:
+                ph = ph.replace(a0, b0)
+            a, sr = k.create(ph, voice=VOICES[voice], speed=SPEED, lang='en-us', is_phonemes=True)
+        else:
+            a, sr = k.create(t, voice=VOICES[voice], speed=SPEED, lang='en-us')
         a = trim(np.asarray(a, dtype=np.float32), sr)
         parts += [a, np.zeros(int(pause * sr), dtype=np.float32)]
     return np.concatenate([np.zeros(int(LEAD * sr), dtype=np.float32)] + parts), sr
@@ -124,7 +140,7 @@ def main():
     ap.add_argument('--only'); ap.add_argument('--check', action='store_true'); ap.add_argument('--limit', type=int, default=0); ap.add_argument('--index-only', action='store_true', help='only rebuild audio/index.js from what exists (keeps part files)'); ap.add_argument('--shard', help='k/n: make every n-th file, for running n processes at once')
     o = ap.parse_args()
     items = json.loads(subprocess.run(['node', os.path.join(ROOT, 'tools', 'audio-items.js')], capture_output=True, check=True, text=True).stdout)
-    rules = json.load(open(os.path.join(ROOT, 'tools', 'audio-lexicon.json')))['rules']
+    lex = json.load(open(os.path.join(ROOT, 'tools', 'audio-lexicon.json'))); rules, het = lex['rules'], lex.get('heteronyms', [])
     os.makedirs(AUDIO, exist_ok=True)
     mp = os.path.join(AUDIO, 'manifest.json')
     man = json.load(open(mp)) if os.path.exists(mp) else {}
@@ -133,7 +149,7 @@ def main():
         man.update(json.load(open(os.path.join(AUDIO, f))))
     want = {}
     for it in items:
-        sp = spoken(it['text'], rules)
+        sp = spoken(it['text'], rules, het, lex.get('phonemes', []), lex.get('words', {}))
         want[it['key']] = dict(v=it['voice'], t=it['text'], s=sp, src=it['src'], h=hashlib.sha1((sp + '|' + it['voice'] + '|' + CFG).encode()).hexdigest()[:10])
     todo = [k for k, w in want.items() if man.get(k, {}).get('h') != w['h'] or not os.path.exists(os.path.join(AUDIO, k + '.mp3'))]
     stale = [k for k in man if k not in want]

@@ -1081,3 +1081,10 @@ Yêu cầu của chủ dự án và cách làm:
 - Số nhiệm vụ mỗi bài không tăng: kiểu mới thay chỗ kiểu cũ. Ứng dụng chọn kiểu lâu chưa gặp nhất, nên các bài liền nhau khác nhau; làm lại thì gặp nhiệm vụ khác.
 - Người trả lời luôn là hướng dẫn viên hoặc đồng nghiệp tưởng tượng, không để người thật trong chuyện tự nói.
 - Đã viết cho toàn bộ A2, B1 và Career. B2 viết sau.
+
+## 105. v0.42.1: rà cách đọc của 32.000 câu (2026-12-26)
+
+- Kiểm tra bằng chuỗi âm vị mà máy đọc dùng, thay vì nghe từng câu. Độ dài mọi file đều bình thường; lỗi nằm ở cách đọc.
+- Đã sửa khoảng 1.340 câu và từ. Các nhóm lỗi: từ một cách viết hai cách đọc (live, lead kim loại, read quá khứ, use, close, record, resume); chữ A trong FAI, PPAP, DNA bị đọc như mạo từ “a”; chữ viết tắt bị đọc thành từ (AIAG, USL, FMEA); tên Việt có dấu bị đánh vần; mm, cm, km đọc thành chữ cái; micrometer, distribute, versatile đặt sai trọng âm; động từ trên thẻ từ (insert, increase, export) đọc như danh từ, trái với phiên âm ghi trên thẻ.
+- Luật nằm trong `tools/audio-lexicon.json` (có chú thích từng phần). Chỉ các câu đổi luật được tạo lại.
+- Từ có cả hai cách đọc và cả hai đều được dạy (produce, survey, transport…) dùng chung một file nên vẫn đọc theo danh từ.

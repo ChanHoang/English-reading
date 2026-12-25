@@ -1,5 +1,5 @@
 EI.words('A2', `
-# ---- a2-p1-54 Home Words at Work
+# ---- a2-p1-54 The Secretary Who Painted Her Mistakes
 brush|n, v|/brʌʃ/|(n) a thing with many short hairs or thin pieces of plastic on a long part that you hold, for cleaning, painting or your hair; (v) to clean something with one; also, with “up on”, to quickly make a skill strong again after a long time without using it|I {brush} my teeth twice a day.|a toothbrush; a hairbrush; brush your teeth; brush up on your English|bàn chải; chải, đánh (răng); (brush up on) ôn lại, trau dồi|2|brush up on + kỹ năng: I need to brush up on my English before the audit.|
 conference|n|/ˈkɑːnfərəns/|a big meeting, often for one or more days, where many people listen to talks about their work|She gave a talk at a {conference} in Singapore.|a conference call; a conference room; at a conference|hội nghị, hội thảo|2|conference call = cuộc gọi nhiều bên. conference room = phòng họp lớn.|meeting (n)
 good|n|/ɡʊd/|something that helps people or is right; also, after “for”, for all time, for ever|The new rule is for your own {good}.|for good; for your own good; do good|điều tốt, lợi ích; (for good) mãi mãi|2|Danh từ, khác tính từ good (tốt). “He left the company for good” = nghỉ hẳn, không quay lại.|
@@ -15,100 +15,129 @@ washing|n|/ˈwɑːʃɪŋ/|clothes that you need to clean or have just cleaned|I 
 `);
 
 EI.reading({
-  id: 'a2-p1-54', level: 'A2', pass: 1, n: 54,
-  title: 'Home Words at Work',
-  image: { q: 'office meeting table | meeting room', auto: true },
-  topic: 'language', era: 'nay', year: 2026, region: 'English at work',
-  predict: { q: 'Đồng nghiệp người Anh nói “The printer has a paper jam.” Có chuyện gì?', o: ['Máy in bị kẹt giấy', 'Máy in dính mứt', 'Máy in hết giấy'] },
+  id: 'a2-p1-54', level: 'A2', pass: 1, n: 54, rev: 2,
+  title: 'The Secretary Who Painted Her Mistakes',
+  image: { q: 'electric typewriter 1950s office | IBM electric typewriter | typewriter desk 1950s', auto: true },
+  topic: 'engineering', era: '1956', year: 1956, region: 'Dallas, Texas',
+  predict: { q: 'Bette là thư ký ở một ngân hàng và hay gõ sai. Cô bí mật mang theo một lọ nhỏ tới chỗ làm. Trong lọ có gì?', o: ['Sơn trắng', 'Sơn móng tay đỏ', 'Thuốc đau đầu'] },
   targets: ['brush', 'conference', 'good', 'happily', 'headache', 'jam', 'lawyer', 'little', 'lovely', 'nut', 'review', 'washing'],
   text: [
     [
-      ["Many English words have one meaning at home and another meaning at work.", "Nhiều từ tiếng Anh có một nghĩa ở nhà và một nghĩa khác ở chỗ làm."],
-      ["If you know both, you will understand your customers and your team much more easily.", "Nếu bạn biết cả hai, bạn sẽ hiểu khách hàng và đồng đội dễ dàng hơn nhiều."],
-      ["Here are some of them.", "Dưới đây là một vài từ như vậy."]
+      ["Imagine that it is 1951, and you are a secretary in a bank.", "Hãy tưởng tượng bây giờ là năm 1951, và bạn là thư ký ở một ngân hàng."],
+      ["Your boss has a big {conference} at nine o’clock, and he needs a letter.", "Sếp bạn có một hội nghị lớn lúc chín giờ, và ông cần một lá thư."],
+      ["You have typed almost the whole page, and then your finger hits the wrong key.", "Bạn đã gõ gần hết trang, rồi ngón tay bạn gõ nhầm phím."],
+      ["There is no computer, so you cannot just take the letter away.", "Không có máy tính, nên bạn không thể xóa chữ đó đi."],
+      ["A dirty shirt goes in the {washing}, but a dirty page goes in the bin.", "Áo bẩn thì cho vào đống đồ giặt, còn trang giấy bẩn thì cho vào thùng rác."],
+      ["You must start again from the first word.", "Bạn phải bắt đầu lại từ chữ đầu tiên."]
     ],
     [
-      ["At breakfast, {jam} is a sweet food made of fruit and sugar, and many people put it on bread.", "Vào bữa sáng, mứt là món ngọt làm từ trái cây và đường, và nhiều người phết nó lên bánh mì."],
-      ["But in an office, you may hear: “The printer has a paper {jam} again!”", "Nhưng ở văn phòng, bạn có thể nghe: “Máy in lại kẹt giấy rồi!”"],
-      ["This means that the paper cannot move inside the printer.", "Câu này có nghĩa là giấy không chạy được bên trong máy in."],
-      ["And on the road, a traffic {jam} is a long line of cars and motorcycles that cannot move.", "Còn trên đường, tắc đường là một hàng dài ô tô và xe máy không nhúc nhích được."]
+      ["This was a daily {headache} for Bette Nesmith, who worked at a bank in Dallas.", "Đây là chuyện đau đầu mỗi ngày của Bette Nesmith, người làm ở một ngân hàng tại Dallas."],
+      ["She was a good secretary, but she was not a very good typist.", "Cô là một thư ký giỏi, nhưng gõ máy không giỏi lắm."],
+      ["The bank had bought new electric typewriters, and they were fast.", "Ngân hàng đã mua máy chữ điện mới, và chúng rất nhanh."],
+      ["A paper {jam} was bad, but a small mistake was worse.", "Kẹt giấy đã tệ, nhưng một lỗi nhỏ còn tệ hơn."],
+      ["If you tried to take it off, the ink made a black {cloud} on the page.", "Nếu bạn cố tẩy, mực sẽ loang thành một đám đen trên trang giấy."],
+      ["Bette had a young son, Michael, and she was raising him alone.", "Bette có một cậu con trai nhỏ, Michael, và cô nuôi con một mình."],
+      ["She earned 300 dollars a month, and she could not lose this job.", "Cô kiếm được 300 đô la một tháng, và không thể để mất việc này."]
     ],
     [
-      ["A {nut} is also two things.", "“Nut” cũng là hai thứ."],
-      ["In the kitchen, a {nut} is a small dry fruit with a hard outside, and Vietnam sells a lot of cashew {nuts=nut} to other countries.", "Trong bếp, nut là một loại hạt khô nhỏ có vỏ cứng, và Việt Nam bán rất nhiều hạt điều cho các nước khác."],
-      ["In a factory, a {nut} is a small piece of metal with a hole in the middle, and you turn it onto a bolt to hold two parts together.", "Trong nhà máy, nut là một miếng kim loại nhỏ có lỗ ở giữa, và bạn vặn nó vào bu lông để giữ hai chi tiết lại với nhau."],
-      ["From this, English has the phrase “the {nuts=nut} and bolts”: it means the basic, practical details of something.", "Từ đó, tiếng Anh có cụm “the nuts and bolts”: nghĩa là những chi tiết cơ bản, thực tế của một việc."],
-      ["For example: “On my first day, my manager explained the {nuts=nut} and bolts of the new job.”", "Ví dụ: “Ngày đầu tiên, quản lý giải thích cho tôi những điều cơ bản của công việc mới.”"],
-      ["Dictionaries say that people first wrote this phrase in the late 1950s.", "Các từ điển nói rằng cụm này được ghi nhận lần đầu vào cuối những năm 1950."]
+      ["One winter, some artists were painting {lovely} pictures on the windows of the bank.", "Một mùa đông, mấy họa sĩ đang vẽ những bức tranh rất đẹp lên cửa kính ngân hàng."],
+      ["Bette loved art, so she watched them.", "Bette yêu nghệ thuật, nên cô đứng xem."],
+      ["Sometimes they made a mistake too.", "Đôi khi họ cũng vẽ sai."],
+      ["But they did not take anything off.", "Nhưng họ không tẩy gì cả."],
+      ["They just put some more paint over it with a {brush}.", "Họ chỉ dùng cọ phủ thêm ít sơn lên."],
+      ["Why could a typist not do the same?", "Tại sao người gõ máy lại không thể làm như vậy?"]
     ],
     [
-      ["Every morning, you {brush} your teeth, and painters use a {brush} at work.", "Mỗi sáng, bạn đánh răng, và thợ sơn dùng cọ trong công việc."],
-      ["A painter’s {brush} and a {brush} for your hair are very different, but English uses one word for both.", "Cọ của thợ sơn và lược chải tóc rất khác nhau, nhưng tiếng Anh dùng một từ cho cả hai."],
-      ["But when somebody says, “I need to {brush} up on my English,” they want to quickly make a skill strong again after a long time without using it.", "Nhưng khi ai đó nói “I need to brush up on my English”, họ muốn nhanh chóng làm một kỹ năng mạnh lên trở lại sau thời gian dài không dùng."],
-      ["For example: “I must {brush} up on GD&T before the customer audit.”", "Ví dụ: “Tôi phải ôn lại GD&T trước đợt audit của khách hàng.”"],
-      ["When you have a {headache}, your head hurts.", "Khi bạn bị đau đầu, đầu bạn đau."],
-      ["At work, people also use the word for a difficult problem: “This new part is a real {headache}.”", "Ở chỗ làm, người ta cũng dùng từ này cho một vấn đề khó: “Chi tiết mới này thật nhức đầu.”"],
-      ["{Washing} is a home word: it means the clothes that you clean, or have just cleaned, in a {washing} machine.", "Washing là một từ ở nhà: nó chỉ quần áo bạn giặt, hoặc vừa giặt xong, trong máy giặt."],
-      ["Many people do the {washing} on the weekend.", "Nhiều người giặt giũ vào cuối tuần."]
+      ["At home, she put some white paint in the machine that she used for cooking.", "Ở nhà, cô cho ít sơn trắng vào chiếc máy xay cô dùng để nấu ăn."],
+      ["The white of the bank’s paper was a {little} different, so she changed the color until it was the same.", "Màu trắng của giấy ngân hàng hơi khác một chút, nên cô chỉnh màu cho tới khi giống hệt."],
+      ["She put the paint in a small bottle and took it to work with a thin {brush}.", "Cô cho sơn vào một lọ nhỏ và mang tới chỗ làm cùng một cây cọ mảnh."],
+      ["Now a mistake took a few seconds.", "Giờ thì sửa một lỗi chỉ mất vài giây."],
+      ["It was a {little} strange to paint a letter, so at first she told nobody.", "Sơn lên một lá thư thì hơi kỳ, nên lúc đầu cô không nói với ai."]
     ],
     [
-      ["Now here are some real work words.", "Giờ là vài từ thật sự của công việc."],
-      ["A {conference} is a big meeting, often for one or two days, where many people listen to talks about their work.", "Conference là một cuộc họp lớn, thường kéo dài một hai ngày, nơi nhiều người nghe các bài nói về công việc của họ."],
-      ["A “{conference} call” is a phone or video call with three or more people, for example you, your manager and the customer.", "“Conference call” là cuộc gọi điện thoại hoặc video có từ ba người trở lên, ví dụ bạn, quản lý của bạn và khách hàng."],
-      ["Before a customer accepts a new part, there is often a design {review}: engineers look at the drawings again and check every detail.", "Trước khi khách hàng chấp nhận một chi tiết mới, thường có một buổi duyệt thiết kế: các kỹ sư xem lại bản vẽ và kiểm tra từng chi tiết."],
-      ["As a verb, “{review}” means to look at something again carefully: “Please {review} the FAI report and send me your comments.”", "Là động từ, “review” nghĩa là xem lại một thứ thật kỹ: “Vui lòng xem lại báo cáo FAI và gửi tôi nhận xét.”"],
-      ["When a company signs a big agreement with a customer, a {lawyer} usually reads it first.", "Khi một công ty ký một thỏa thuận lớn với khách hàng, luật sư thường đọc nó trước."],
-      ["A {lawyer} knows the law and helps people and companies with it.", "Luật sư hiểu luật và giúp người và công ty trong các việc liên quan đến luật."]
+      ["But the other secretaries saw the bottle.", "Nhưng các thư ký khác thấy cái lọ."],
+      ["They wanted some too.", "Họ cũng muốn có."],
+      ["How many mistakes does an office make in one day?", "Một văn phòng gõ sai bao nhiêu lỗi trong một ngày?"],
+      ["A lot!", "Rất nhiều!"],
+      ["Bette saw that people would {happily} pay for a clean page.", "Bette nhận ra người ta sẽ sẵn lòng trả tiền để có một trang giấy sạch."],
+      ["She wrote “Mistake Out” on the bottles and started to sell them.", "Cô viết “Mistake Out” lên các lọ và bắt đầu bán."]
     ],
     [
-      ["Some small words are very useful in emails.", "Một số từ nhỏ rất có ích trong email."],
-      ["“I will {happily} help you” means “I am very happy to help you,” and it sounds friendly.", "“I will happily help you” nghĩa là “Tôi rất vui được giúp bạn”, và nghe thân thiện."],
-      ["“The part is a {little} too long” means that it is too long, but not by much.", "“The part is a little too long” nghĩa là chi tiết dài quá, nhưng không nhiều."],
-      ["And if a customer asks for one more report, you can answer: “I will {happily} send it to you today.”", "Và nếu khách hàng xin thêm một báo cáo, bạn có thể trả lời: “Tôi rất sẵn lòng gửi cho anh/chị trong hôm nay.”"],
-      ["In a measuring report, you can write: “Dimension 5 is a {little} out of tolerance.”", "Trong báo cáo đo, bạn có thể viết: “Kích thước 5 hơi vượt dung sai.”"],
-      ["In Britain, people often say “{Lovely}!” when something is fine, or to say thanks.", "Ở Anh, người ta hay nói “Lovely!” khi mọi thứ ổn, hoặc để cảm ơn."],
-      ["So if you write, “I sent the report this morning,” a British customer may answer, “{Lovely}, thank you!”", "Vì vậy nếu bạn viết “Tôi đã gửi báo cáo sáng nay”, một khách hàng người Anh có thể trả lời “Lovely, thank you!”"],
-      ["And “for {good}” does not mean “nice”: it means “for ever,” as in “The old machine is gone for {good}.”", "Còn “for good” không có nghĩa là “tốt”: nó nghĩa là “mãi mãi”, như trong “Cái máy cũ đã đi hẳn rồi.”"],
-      ["“It is for your own {good}” means “It will help you, even if you do not like it now.”", "“It is for your own good” nghĩa là “Điều này sẽ giúp bạn, dù bây giờ bạn không thích.”"]
+      ["Most kitchens have bread, {jam} and {nuts=nut}.", "Đa số nhà bếp có bánh mì, mứt và các loại hạt."],
+      ["Hers had buckets of white paint.", "Bếp của cô có những xô sơn trắng."],
+      ["Michael and his friends filled the bottles in the garage for a dollar an hour.", "Michael và bạn bè đổ sơn vào lọ trong ga-ra với giá một đô la một giờ."],
+      ["His chemistry teacher helped her to make the paint better.", "Thầy dạy hóa của cậu giúp cô làm loại sơn tốt hơn."],
+      ["After a day in the office, other mothers did the {washing} and went to bed.", "Sau một ngày ở văn phòng, các bà mẹ khác giặt đồ rồi đi ngủ."],
+      ["Bette worked with her bottles at night.", "Bette làm việc với những cái lọ vào ban đêm."]
     ],
     [
-      ["So when you learn a new word, look for its second meaning too.", "Vậy khi học một từ mới, hãy tìm cả nghĩa thứ hai của nó."],
-      ["Many words do two jobs: one at home and one at work.", "Nhiều từ làm hai việc: một ở nhà và một ở chỗ làm."]
+      ["Money was another {headache} and a hard {nut}.", "Tiền là một chuyện đau đầu khác, một vấn đề khó."],
+      ["If you want a patent, you usually need a {lawyer} and a lot of papers.", "Nếu muốn có bằng sáng chế, bạn thường cần một luật sư và rất nhiều giấy tờ."],
+      ["Just to ask for one cost 400 dollars, more than her pay for a month.", "Chỉ riêng việc nộp đơn đã tốn 400 đô la, hơn một tháng lương của cô."],
+      ["She was not a {lawyer}, a chemist or a business woman.", "Cô không phải luật sư, nhà hóa học hay doanh nhân."],
+      ["She wrote to IBM, the company that made the typewriters, and it said no.", "Cô viết thư cho IBM, công ty làm ra máy chữ, và họ từ chối."]
+    ],
+    [
+      ["Then she made the best mistake of her life.", "Rồi cô mắc lỗi hay nhất đời mình."],
+      ["One day, she typed a letter for the bank and did not {review} it before she sent it.", "Một hôm, cô gõ một lá thư cho ngân hàng và không xem lại trước khi gửi."],
+      ["Under the letter, she had put the name of her own company: The Mistake Out Company.", "Cuối thư, cô đã ghi tên công ty của chính mình: The Mistake Out Company."],
+      ["There was not enough white paint in the world for that mistake.", "Trên đời không có đủ sơn trắng để che lỗi đó."],
+      ["The bank sent her home for {good}.", "Ngân hàng cho cô nghỉ việc luôn."]
+    ],
+    [
+      ["Now she had time.", "Giờ thì cô có thời gian."],
+      ["In 1958, a magazine for secretaries gave her product a good {review}.", "Năm 1958, một tạp chí dành cho thư ký khen sản phẩm của cô."],
+      ["A big company ordered 400 bottles, and many small orders came too.", "Một công ty lớn đặt 400 lọ, và nhiều đơn nhỏ cũng tới."],
+      ["She changed the name to Liquid Paper.", "Cô đổi tên sản phẩm thành Liquid Paper."],
+      ["The work moved from the kitchen to the garage, then to a small house, then to a real factory.", "Công việc chuyển từ bếp ra ga-ra, rồi tới một ngôi nhà nhỏ, rồi tới một nhà máy thật."],
+      ["In the 1970s, the factory could make 25 million bottles a year.", "Những năm 1970, nhà máy có thể làm 25 triệu lọ một năm."],
+      ["People in thirty-one countries {happily} painted over their mistakes.", "Người ở ba mươi mốt nước vui vẻ sơn đè lên những lỗi sai của mình."]
+    ],
+    [
+      ["Bette remembered how it was to be a mother with a job and little money.", "Bette nhớ cảm giác làm một người mẹ đi làm mà ít tiền."],
+      ["Her company had a library and a place for the workers’ children.", "Công ty của bà có thư viện và chỗ trông con cho công nhân."],
+      ["She believed that a business must do some {good} for people.", "Bà tin rằng một doanh nghiệp phải làm điều gì tốt cho con người."],
+      ["In 1979, she sold it for 47.5 million dollars.", "Năm 1979, bà bán nó với giá 47,5 triệu đô la."],
+      ["Some of the money helped other women who wanted to start something.", "Một phần số tiền đó giúp những phụ nữ khác muốn khởi sự."],
+      ["Her son, who had filled the first bottles, became a pop star.", "Con trai bà, người từng đổ đầy những lọ đầu tiên, trở thành ngôi sao nhạc pop."]
+    ],
+    [
+      ["Today, a computer takes our mistakes away, and there are only a few bottles left in the desks.", "Ngày nay, máy tính xóa lỗi giúp ta, và chỉ còn ít lọ trong ngăn bàn."],
+      ["But her idea is still a {lovely} one, before a big {conference} or on any bad day.", "Nhưng ý tưởng của bà vẫn rất đẹp, trước một hội nghị lớn hay vào bất cứ ngày tồi tệ nào."],
+      ["You do not always have to start again.", "Bạn không phải lúc nào cũng bắt đầu lại từ đầu."],
+      ["Sometimes a little white paint is enough.", "Đôi khi một ít sơn trắng là đủ."]
     ]
   ],
-  gloss: { verb: 'động từ', measuring: 'đo, đo lường', bolt: 'bu lông', bolts: 'bu lông', cashew: 'hạt điều', practical: 'thực tế', basic: 'cơ bản', audit: 'cuộc đánh giá, kiểm tra (audit)', tolerance: 'dung sai', dimension: 'kích thước', agreement: 'thỏa thuận, hợp đồng', dictionaries: 'các từ điển', 'gd&t': 'dung sai hình học (GD&T)', fai: 'kiểm tra mẫu đầu (FAI)' },
-  grammar: [['first-conditional', 'If you know both, you will understand your customers'], ['modals-obligation', 'I must brush up on GD&T'], ['relative-clauses', 'a long line of cars and motorcycles that cannot move'], ['relative-clauses', 'where many people listen to talks about their work'], ['comparatives', 'much more easily'], ['quantifiers', 'Many English words have one meaning'], ['present-perfect', 'or have just cleaned'], ['linking', 'it is too long, but not by much']],
-  practiceNote: 'Bài giải thích từ (language/work): mỗi từ có một nghĩa ở nhà và một nghĩa ở chỗ làm. Không có “câu chuyện”, nên phần hiểu bài là chọn nghĩa đúng trong ngữ cảnh công việc (paper jam, the nuts and bolts, brush up on, for good, Lovely!). Từ vựng: 12 từ, nhiều từ có hai nghĩa — chú ý good ở đây là danh từ (for good), little là trạng từ (a little). Ngữ pháp: câu điều kiện loại 1, must, mệnh đề quan hệ that/where, much more + trạng từ.',
+  gloss: { 'typist': 'người đánh máy', 'typed': 'gõ máy', 'typewriters': 'máy chữ', 'ink': 'mực', 'patent': 'bằng sáng chế', 'chemist': 'nhà hóa học', 'chemistry': 'môn hóa học', 'garage': 'ga-ra', 'buckets': 'xô', 'bin': 'thùng rác', 'secretary': 'thư ký', 'secretaries': 'thư ký', 'raising': 'nuôi dạy', 'liquid': 'chất lỏng', 'pop star': 'ngôi sao nhạc pop', 'electric': 'chạy điện', 'mistake': 'lỗi', 'mistakes': 'lỗi', 'enough': 'đủ', 'hard nut': 'vấn đề khó' },
+  grammar: [['quantifiers', 'a lot of papers'], ['quantifiers', 'a mother with a job and little money'], ['quantifiers', 'there are only a few bottles left'], ['quantifiers', 'How many mistakes does an office make'], ['first-conditional', 'If you want a patent, you usually need a lawyer'], ['past-continuous', 'some artists were painting lovely pictures'], ['past-perfect', 'The bank had bought new electric typewriters'], ['modals-obligation', 'You must start again from the first word'], ['relative-clauses', 'the company that made the typewriters']],
+  practiceNote: 'Chuyện thật của Bette Nesmith Graham, người làm ra bút xóa Liquid Paper. Ngữ pháp chính: lượng từ (a lot of, a few, little, many, some, enough).',
   practice: [
-    { t: 'mc', k: 'c:main', q: 'What is the text mainly about?', o: [['English words that have one meaning at home and another at work', 'Đúng: “Many English words have one meaning at home and another meaning at work.”'], ['How to cook with nuts and jam', 'Sai: nut và jam chỉ là ví dụ của từ hai nghĩa.'], ['How to repair a printer', 'Sai: kẹt giấy chỉ là một ví dụ cho từ jam.']], a: 0, why: 'Bài giải thích các từ có nghĩa ở nhà và nghĩa ở chỗ làm.', ref: 'Many English words have one meaning at home and another meaning at work.' },
-    { t: 'mc', k: 'c:jam', q: 'A colleague says, “The printer has a paper jam.” What is the problem?', o: [['The paper cannot move inside the printer.', 'Đúng: paper jam = kẹt giấy — “the paper cannot move inside the printer.”'], ['There is fruit on the paper.', 'Sai: đó là nghĩa jam ở nhà (mứt); ở văn phòng jam là bị kẹt.'], ['The printer has no paper.', 'Sai: máy CÓ giấy, nhưng giấy không di chuyển được.']], a: 0, why: 'paper jam = kẹt giấy.', ref: 'the paper cannot move inside the printer' },
-    { t: 'mc', k: 'c:nuts', q: 'What does “the nuts and bolts of the new job” mean?', o: [['The basic, practical details of the job', 'Đúng: the nuts and bolts = những chi tiết cơ bản, thực tế.'], ['The tools that you need for the job', 'Sai: hiểu từng chữ (đai ốc, bu lông); thành ngữ chỉ các chi tiết cơ bản của công việc.'], ['The food at the new company', 'Sai: nut ở đây không phải hạt để ăn.']], a: 0, why: 'the nuts and bolts = những chi tiết cơ bản, thực tế.', ref: 'it means the basic, practical details of something' },
-    { t: 'mc', k: 'c:brush', q: 'Your friend says, “I need to brush up on my English.” What does she want?', o: [['To quickly make her English strong again', 'Đúng: brush up on = ôn lại để kỹ năng mạnh lên sau một thời gian không dùng.'], ['To clean her English books', 'Sai: brush up on không liên quan đến bàn chải hay lau chùi.'], ['To stop learning English', 'Sai: ngược lại — cô muốn học lại.']], a: 0, why: 'brush up on = ôn lại để kỹ năng mạnh lên trở lại.', ref: 'they want to quickly make a skill strong again' },
-    { t: 'match', k: 'c:meanings', q: 'Match each phrase with its meaning at work.', pairs: [['a real headache', 'a difficult problem'], ['a conference call', 'a call with three or more people'], ['a design review', 'engineers check the drawings again'], ['for good', 'for ever']], why: 'Đoạn 4, 5 và 6.' },
-    { t: 'mc', k: 'c:lovely', q: 'You write, “I sent the report this morning.” A British customer answers, “Lovely, thank you!” What does she mean?', o: [['That is fine — thanks.', 'Đúng: ở Anh, “Lovely!” dùng khi mọi việc ổn, hoặc để cảm ơn.'], ['Your report is very beautiful.', 'Sai: đó là nghĩa đen của lovely; ở đây là cách nói ổn rồi, cảm ơn.'], ['Please send it again.', 'Sai: ngược lại — khách đã hài lòng.']], a: 0, why: 'Ở Anh, “Lovely!” = ổn rồi / cảm ơn.', ref: 'people often say “Lovely!” when something is fine, or to say thanks' },
-    { t: 'mc', k: 'c:little', q: '“Dimension 5 is a little out of tolerance.” What does this mean?', o: [['It is out of tolerance, but not by much.', 'Đúng: a little = hơi, một chút — vẫn là NGOÀI dung sai.'], ['It is inside the tolerance.', 'Sai: “out of tolerance” là ngoài dung sai, dù chỉ một chút.'], ['It is very far out of tolerance.', 'Sai: a little cho biết chỉ lệch một chút.']], a: 0, why: 'a little = hơi, một chút.', ref: 'it is too long, but not by much' },
-    { t: 'mc', k: 'c:tf', q: 'True or false? “‘For good’ means ‘very nice’.”', o: [['True', 'Sai: “‘for good’ does not mean ‘nice’: it means ‘for ever’”.'], ['False', 'Đúng: for good = mãi mãi.']], a: 1, why: 'for good = mãi mãi, không phải “tốt”.', ref: 'it means “for ever,”' },
-    { t: 'dict', k: 'c:listen', a: 'Here are some of them.', why: 'Nối âm: some of them /sʌm‿əv‿ðəm/.' },
-    { t: 'mc', k: 'w:conference', q: 'The customer, my manager and I had a ______ call this morning.', o: [['conference', 'Đúng: a conference call = cuộc gọi có ba bên trở lên.'], ['confidence', 'Sai: confidence = sự tự tin; viết gần giống conference.'], ['conversation', 'Sai: không có cụm “conversation call”.']], a: 0, why: 'conference call = cuộc gọi nhiều bên.', ref: 'A “conference call” is a phone or video call with three or more people' },
-    { t: 'mc', k: 'w:review', q: 'Please ______ the FAI report before you send it to the customer.', o: [['review', 'Đúng: review = xem lại kỹ để kiểm tra.'], ['view', 'Chưa đúng ở đây: view chỉ là xem; trước khi gửi khách cần xem lại kỹ để tìm lỗi — review.'], ['reviewed', 'Sai: câu mệnh lệnh (Please…) dùng V nguyên mẫu.']], a: 0, why: 'review = xem lại kỹ.', ref: 'Please review the FAI report' },
-    { t: 'mc', k: 'w:lawyer', q: 'Before we sign the agreement, our ______ will read it.', o: [['lawyer', 'Đúng: lawyer = luật sư.'], ['law', 'Sai: law = luật, không phải người.'], ['lower', 'Sai: lower = thấp hơn, hạ xuống; đọc gần giống lawyer.']], a: 0, why: 'lawyer = luật sư.', ref: 'a lawyer usually reads it first' },
-    { t: 'mc', k: 'w:headache', q: 'I worked at the computer for ten hours, and now I have a ______.', o: [['headache', 'Đúng: have a headache = bị đau đầu.'], ['headline', 'Sai: headline = tiêu đề bài báo.'], ['heading', 'Sai: heading = tiêu đề một mục.']], a: 0, why: 'have a headache = bị đau đầu.', ref: 'When you have a headache, your head hurts.' },
-    { t: 'mc', k: 'w:happily', q: 'If you need help with the new fixture, I will ______ help you.', o: [['happily', 'Đúng: bổ nghĩa cho động từ help cần trạng từ — happily = vui lòng.'], ['lovely', 'Sai từ loại: lovely là TÍNH từ dù có đuôi -ly; không bổ nghĩa cho động từ.'], ['happy', 'Sai từ loại: happy là tính từ; “will happy help” sai.']], a: 0, why: 'Bổ nghĩa cho động từ help cần trạng từ: happily.', ref: 'I will happily help you' },
-    { t: 'mc', k: 'w:washing', q: 'My clothes are dirty, so I will do the ______ tonight.', o: [['washing', 'Đúng: do the washing = giặt quần áo.'], ['washer', 'Sai: washer = máy giặt, hoặc vòng đệm (long đền) trong cơ khí.'], ['washroom', 'Sai: washroom = nhà vệ sinh.']], a: 0, why: 'do the washing = giặt quần áo.', ref: 'Many people do the washing on the weekend.' },
-    { t: 'mc', k: 'w:nut', q: 'In the factory, you turn a ______ onto a bolt.', o: [['nut', 'Đúng: nut = đai ốc — vặn vào bu lông (bolt).'], ['bolt', 'Sai: bolt = bu lông; đai ốc mới là thứ vặn vào bu lông.'], ['washer', 'Sai: washer = vòng đệm; nó lồng vào bu lông chứ không vặn vào.']], a: 0, why: 'nut = đai ốc (bu lông = bolt).', ref: 'you turn it onto a bolt' },
-    { t: 'mc', k: 'g:first-conditional', q: 'If you know both, you ______ your customers more easily.', o: [['will understand', 'Đúng: điều kiện có thật → If + hiện tại đơn, will + V.'], ['understood', 'Sai thì: câu nói về tương lai, không phải quá khứ.'], ['would understood', 'Sai: sau would cần V nguyên mẫu; và đây không phải câu giả định.']], a: 0, why: 'If + present simple, will + V.', ref: 'If you know both, you will understand your customers' },
-    { t: 'mc', k: 'g:modals-obligation', q: 'I ______ brush up on GD&T before the customer audit.', o: [['must', 'Đúng: must + V nguyên mẫu = phải (tự thấy cần).'], ['must to', 'Sai: sau must không có to.'], ['musts', 'Sai: động từ khuyết thiếu không thêm -s.']], a: 0, why: 'must + V nguyên mẫu.', ref: 'I must brush up on GD&T' },
-    { t: 'mc', k: 'g:relative-clauses', q: 'A conference is a big meeting ______ many people listen to talks.', o: [['where', 'Đúng: where thay cho a big meeting (nơi diễn ra); sau nó là mệnh đề đầy đủ.'], ['who', 'Sai: who dùng cho người.'], ['what', 'Sai: what không đứng sau danh từ để mở mệnh đề quan hệ.']], a: 0, why: 'a meeting WHERE …', ref: 'where many people listen to talks about their work' },
-    { t: 'mc', k: 'g:comparatives', q: 'You will understand your team much more ______.', o: [['easily', 'Đúng: trạng từ bổ nghĩa cho động từ understand → more easily.'], ['easy', 'Sai: easy là tính từ; bổ nghĩa cho động từ cần trạng từ.'], ['easier', 'Sai: câu đã có more; “more easier” là so sánh hai lần.']], a: 0, why: 'more + trạng từ: more easily.', ref: 'much more easily' }
+    { t: 'mc', k: 'c:main', q: 'What is this story about?', o: [['A secretary who made a business from her mistakes', 'Đúng: từ lỗi gõ máy tới Liquid Paper.'], ['A painter who made pictures for the windows of banks', 'Sai: họa sĩ chỉ cho cô ý tưởng.'], ['A bank that built the first electric typewriter', 'Sai: ngân hàng chỉ mua máy.']], a: 0, why: 'Ý chính.', ref: 'She changed the name to Liquid Paper' },
+    { t: 'mc', k: 'c:detail', q: 'Where did her idea come from?', o: [['From artists who painted over their mistakes', 'Đúng: họa sĩ vẽ trên cửa kính ngân hàng.'], ['From a chemistry teacher at her son’s school', 'Sai: thầy giúp cải tiến sau này.'], ['From a letter that she got from IBM', 'Sai: IBM từ chối cô.']], a: 0, why: 'Đoạn 3.', ref: 'put some more paint over it' },
+    { t: 'mc', k: 'c:why', q: 'Why did the bank send her home?', o: [['She put her own company’s name in a bank letter.', 'Đúng: ghi The Mistake Out Company.'], ['She sold white paint to the bank’s customers.', 'Sai: bài không nói vậy.'], ['She made too many mistakes on the typewriter.', 'Sai: lý do là cái tên dưới lá thư.']], a: 0, why: 'Đoạn 8.', ref: 'the name of her own company' },
+    { t: 'mc', k: 'c:infer', q: 'Why was it “the best mistake of her life”?', o: [['She now had time for her own business.', 'Đúng: mất việc nên có thời gian.'], ['The bank paid her a lot for the paint.', 'Sai: bài không nói vậy.'], ['Her boss laughed and gave her more money.', 'Sai: cô mất việc.']], a: 0, why: 'Đoạn 8 và 9.', ref: 'Now she had time' },
+    { t: 'mc', k: 'c:tf1', q: 'True or false? “IBM helped her to sell the first bottles.”', o: [['True', 'Sai: IBM từ chối.'], ['False', 'Đúng: cô phải tự bán.']], a: 1, why: 'Đoạn 7.' },
+    { t: 'mc', k: 'c:tf2', q: 'True or false? “Her son and his friends worked for her in the garage.”', o: [['True', 'Đúng: một đô la một giờ.'], ['False', 'Sai: xem lại đoạn 6.']], a: 0, why: 'Đoạn 6.' },
+    { t: 'mc', k: 'c:tf3', q: 'True or false? “At first, she told nobody about the paint.”', o: [['True', 'Đúng: lúc đầu cô không nói với ai.'], ['False', 'Sai: xem lại đoạn 4.']], a: 0, why: 'Đoạn 4.' },
+    { t: 'dict', k: 'c:listen', a: 'They wanted some too.', why: 'wanted đọc là /ˈwɑːntɪd/.' },
+    { t: 'mc', k: 'w:headache', q: 'The new machine stops every hour. It is a real ______. (= chuyện nhức đầu)', o: [['headache', 'Đúng: vấn đề gây khó chịu.'], ['washing', 'Sai nghĩa: washing = đồ giặt.'], ['brush', 'Sai nghĩa: brush = cọ, bàn chải.']], a: 0, why: 'headache = đau đầu; chuyện nhức đầu.', ref: 'a daily headache for Bette Nesmith' },
+    { t: 'gap', k: 'w:lawyer', q: 'Our ______ read the agreement before we signed it. (= luật sư)', a: 'lawyer', why: 'lawyer = luật sư.', ref: 'you usually need a lawyer' },
+    { t: 'gap', k: 'w:good', q: 'He left the company for ______. (= luôn, không quay lại)', a: 'good', why: 'for good = mãi mãi.', ref: 'The bank sent her home for good' },
+    { t: 'match', k: 'w:set', q: 'Match the words with their meanings.', pairs: [['review', 'to look at something again carefully'], ['conference', 'a big meeting with many people'], ['jam', 'when paper cannot move in a machine'], ['lovely', 'very nice or beautiful']], why: 'review = xem lại; conference = hội nghị; jam = kẹt giấy; lovely = rất đẹp.' }
   ],
-  extra: [],
-  write: { vi: 'Viết 2–4 câu tiếng Anh về một ngày làm việc của bạn, cố dùng các từ dưới đây.', use: ['review', 'headache', 'little', 'happily'], model: 'This morning, I reviewed the FAI report for the new part. One dimension was a little out of tolerance, and that was a real headache. My manager said he would happily help me.' },
-  fact: { card: '“The nuts and bolts” (những chi tiết cơ bản, thực tế) được ghi nhận lần đầu khoảng năm 1955–1960. “Brush up (on)” = nhanh chóng trau dồi lại một kỹ năng lâu không dùng.',
-    bonus: 'Oxford’s example for “brush up on” is about a trip: you must brush up on your Spanish before you go to Seville.', bonusSrc: 'Oxford Learner’s Dictionaries — brush up on' },
+  extra: [
+    { t: 'mc', k: 'g:quantifiers', q: 'There were ______ mistakes in the letter: only two or three.', o: [['a few', 'Đúng: a few + danh từ đếm được.'], ['a little', 'Sai: a little + danh từ không đếm được.'], ['a lot', 'Sai: thiếu of, và nghĩa là nhiều.']], a: 0, why: 'a few mistakes; a little paint.', ref: 'only a few bottles left' },
+    { t: 'order', k: 'g:quantifiers', a: 'You need a little white paint.', why: 'a little + không đếm được (paint).', ref: 'a little white paint is enough' },
+    { t: 'error', k: 'g:quantifiers', q: 'How much bottles did they fill?', wrong: 'much', fix: 'many', why: 'Bottles đếm được: How many.' }
+  ],
+  write: { vi: 'Ở chỗ làm, bạn từng mắc một lỗi nhỏ nào và sửa thế nào? Viết 3–4 câu tiếng Anh. Cố dùng các từ dưới đây.', use: ['review', 'headache', 'little', 'few'], model: 'Last month, I made a few mistakes in a report. I was a little tired, and I did not review the numbers. It was a headache, because the customer had already seen it. Now I always wait ten minutes and read my work again.' },
+  fact: { card: 'Bette Nesmith Graham, thư ký ngân hàng ở Dallas, pha sơn trắng trong bếp để che lỗi đánh máy. Năm 1979 bà bán công ty Liquid Paper với giá 47,5 triệu đô la.',
+    bonus: 'Her son was Michael Nesmith of the pop group The Monkees.', bonusSrc: 'USPTO' },
   sources: [
-    { t: 'Dictionary.com — nuts and bolts', u: 'https://www.dictionary.com/browse/nuts-and-bolts' },
-    { t: 'Oxford Learner’s Dictionaries — brush up on', u: 'https://www.oxfordlearnersdictionaries.com/definition/english/brush-up-on' }
+    { t: 'USPTO — Perseverance, thy name is Bette', u: 'https://www.uspto.gov/learning-and-resources/journeys-innovation/historical-stories/perseverance-thy-name-bette' },
+    { t: 'The Hustle — The secretary who turned Liquid Paper into a multimillion-dollar business', u: 'https://thehustle.co/the-secretary-who-turned-liquid-paper-into-a-multimillion-dollar-business' },
+    { t: 'Lemelson-MIT — Bette Graham', u: 'https://lemelson.mit.edu/resources/bette-graham' }
   ],
-  note: 'Bài giải thích nghĩa từ, không phải câu chuyện. Dictionary.com: “nuts and bolts” = các mặt cơ bản, thiết yếu (ví dụ “to learn the nuts and bolts of a new job”); Collins (trên cùng trang): chi tiết thiết yếu, thực tế; ghi nhận lần đầu 1955–60. Oxford Learner’s: “brush up (on)” = nhanh chóng cải thiện một kỹ năng, nhất là kỹ năng lâu không dùng. Các nghĩa còn lại (jam, paper jam, traffic jam, nut/đai ốc, headache nghĩa bóng, washing, conference call, design review, review động từ, lawyer, happily, a little, “Lovely!” kiểu Anh, for good, for your own good) là kiến thức phổ thông về tiếng Anh. Việt Nam xuất khẩu nhiều hạt điều: kiến thức phổ thông.',
-  verified: '2026-11-13'
+  note: 'USPTO: nuôi con một mình, 300 đô la một tháng, họa sĩ vẽ cửa kính mùa đông, cọ nhỏ, thầy hóa của con, 1 đô la một giờ, phí bằng sáng chế 400 đô la, IBM từ chối 1957, mất việc vì ký “The Mistake Out Company”, tạp chí The Secretary 1958 và đơn 400 lọ, 25 triệu lọ một năm, thư viện và nhà trẻ, 47,5 triệu đô la. The Hustle: máy xay trong bếp, lọ sơn móng tay, dùng bí mật ở chỗ làm, bán năm 1979 (USPTO ghi 1980). Lemelson-MIT (trích đoạn): chỉnh màu cho khớp giấy ngân hàng. Cảnh mở đầu “hãy tưởng tượng” là minh họa chung.',
+  verified: '2026-12-26'
 });

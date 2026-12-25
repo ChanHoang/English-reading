@@ -1,5 +1,5 @@
 EI.words('A2', `
-# ---- a2-p1-41 A Park on Top of a Volcano
+# ---- a2-p1-41 Thirty-Seven Days Alone
 camp|v, n|/kæmp/|to stay and sleep outside for a few nights, for example on holiday; also a place where people do this|We {camped} by the river for two nights.|go camping; camp in the forest; a summer camp|cắm trại; khu trại|1|go camping = đi cắm trại.|camping (n)
 camping|n|/ˈkæmpɪŋ/|the activity of staying and sleeping outside for a few nights on holiday|{Camping} is popular in Da Lat.|go camping; a camping trip|việc cắm trại|1||camp (v)
 fish|v|/fɪʃ/|to try to catch animals that live in water|My father likes to {fish} in the lake on Sundays.|go fishing; fish for something|câu cá, đánh cá|1|Động từ fish; danh từ fish (A1) = con cá. go fishing = đi câu cá.|fishing (n)
@@ -14,91 +14,127 @@ environment|n|/ɪnˈvaɪrənmənt/|the air, water and land where people, animals
 `);
 
 EI.reading({
-  id: 'a2-p1-41', level: 'A2', pass: 1, n: 41,
-  title: 'A Park on Top of a Volcano',
-  image: { q: 'Yellowstone Grand Prismatic Spring', auto: true },
-  topic: 'travel', era: '1872 · nay', year: 1872, region: 'USA',
-  predict: { q: 'Công viên quốc gia đầu tiên trên thế giới là công viên nào?', o: ['Yellowstone (Mỹ)', 'Phong Nha – Kẻ Bàng (Việt Nam)', 'Một công viên ở London'] },
+  id: 'a2-p1-41', level: 'A2', pass: 1, n: 41, rev: 2,
+  title: 'Thirty-Seven Days Alone',
+  image: { q: 'Yellowstone Lake shore forest | Yellowstone Lake', auto: true },
+  topic: 'nature', era: '1870', year: 1870, region: 'Yellowstone, United States',
+  predict: { q: 'Năm 1870, một người đàn ông 52 tuổi bị lạc trong vùng Yellowstone. Ông làm mất ngựa, súng và diêm. Ông nhóm lửa bằng gì?', o: ['Một chiếc ống nhòm nhỏ để xem kịch', 'Hai viên đá', 'Nước suối nóng'] },
   targets: ['camp', 'camping', 'fish', 'fishing', 'cloud', 'wet', 'blow', 'scary', 'square', 'past', 'environment'],
   text: [
     [
-      ["On March 1, 1872, the United States made Yellowstone the first national park in the world.", "Ngày 1 tháng 3 năm 1872, Mỹ biến Yellowstone thành công viên quốc gia đầu tiên trên thế giới."],
-      ["The idea was new: some land should belong to everybody, and people should keep its natural {environment} safe for the future.", "Ý tưởng này còn mới: một số vùng đất nên thuộc về mọi người, và người ta nên giữ gìn môi trường tự nhiên của nó cho tương lai."],
-      ["Today, Yellowstone is about 3,472 {square} miles, or about 8,991 {square} kilometers.", "Ngày nay, Yellowstone rộng khoảng 3.472 dặm vuông, tức khoảng 8.991 ki-lô-mét vuông."],
-      ["Most of it is in the state of Wyoming, and a small part is in Montana and Idaho.", "Phần lớn nằm ở bang Wyoming, và một phần nhỏ ở Montana và Idaho."],
-      ["About 80 percent of the park is forest, and only about 5 percent is water.", "Khoảng 80 phần trăm diện tích công viên là rừng, và chỉ khoảng 5 phần trăm là nước."]
+      ["In August 1870, nineteen men rode into a wild place in the north-west of the United States.", "Tháng 8 năm 1870, mười chín người đàn ông cưỡi ngựa vào một vùng hoang dã ở tây bắc nước Mỹ."],
+      ["Its name was Yellowstone, and it had no roads, no hotels and no good map.", "Nơi đó tên là Yellowstone, và không có đường, không khách sạn, không có bản đồ tử tế."],
+      ["It is a very big place, almost 9,000 {square} kilometers.", "Đó là một nơi rất rộng, gần 9.000 ki-lô-mét vuông."],
+      ["The men wanted to see if the strange stories about it were true.", "Họ muốn xem những câu chuyện kỳ lạ về nơi này có thật không."],
+      ["One of them was Truman Everts, who was fifty-two and had just lost his job.", "Một người trong số đó là Truman Everts, năm mươi hai tuổi và vừa mất việc."],
+      ["He was not a hunter or a soldier.", "Ông không phải thợ săn hay lính."],
+      ["For him, it was a long {camping} trip with friends.", "Với ông, đó là một chuyến cắm trại dài với bạn bè."]
     ],
     [
-      ["But Yellowstone is not only a big, beautiful forest.", "Nhưng Yellowstone không chỉ là một khu rừng đẹp."],
-      ["It sits on top of an active volcano, one of the biggest in the world.", "Nó nằm trên đỉnh một ngọn núi lửa đang hoạt động, một trong những ngọn lớn nhất thế giới."],
-      ["Under the ground, the rock is very hot, and it heats the water.", "Dưới lòng đất, đá rất nóng, và nó làm nóng nước."],
-      ["So the park has more than 10,000 hot springs, pools and other hot places, and more than 500 geysers.", "Vì vậy công viên có hơn 10.000 suối nước nóng, hồ nước nóng và những điểm nóng khác, cùng hơn 500 mạch nước phun."],
-      ["That is more than half of all the geysers in the world.", "Con số đó chiếm hơn một nửa số mạch nước phun trên toàn thế giới."],
-      ["A geyser {blows=blow} hot water and steam high into the air, and then it stops for a time.", "Mạch nước phun thổi nước nóng và hơi nước lên cao, rồi ngừng lại một thời gian."],
-      ["The most famous one, Old Faithful, {blows=blow} about every 90 minutes, and big {clouds=cloud} of steam go up into the sky.", "Mạch nổi tiếng nhất, Old Faithful, phun khoảng 90 phút một lần, và những đám mây hơi nước lớn bốc lên trời."],
-      ["On cold mornings, you can see white {clouds=cloud} over the hot pools.", "Vào những buổi sáng lạnh, bạn có thể thấy những đám mây trắng trên các hồ nước nóng."]
+      ["On September 9, the group was moving slowly through a thick forest near a big lake.", "Ngày 9 tháng 9, nhóm đang đi chậm qua một khu rừng rậm gần một cái hồ lớn."],
+      ["Everts went another way, and soon he could not see the others.", "Everts đi sang lối khác, và chẳng mấy chốc không thấy những người kia nữa."],
+      ["He was not afraid, because this had happened before.", "Ông không sợ, vì chuyện này đã từng xảy ra."],
+      ["The next day, he got off his horse to look for the right way, and he did not tie it.", "Hôm sau, ông xuống ngựa để tìm đường, và không buộc ngựa lại."],
+      ["The horse ran away.", "Con ngựa chạy mất."],
+      ["His gun, his blankets, his matches and his {fishing} things were all on its back.", "Súng, chăn, diêm và đồ câu cá của ông đều ở trên lưng nó."],
+      ["So there was no hunting and no {fishing} for him.", "Vậy là ông không thể đi săn hay câu cá."],
+      ["Now he had his clothes, two knives and a small pair of glasses that people use at a play.", "Giờ ông chỉ còn quần áo trên người, hai con dao và một chiếc ống nhòm nhỏ để xem kịch."],
+      ["Soon he lost the knives too.", "Ít lâu sau ông làm mất cả dao."]
     ],
     [
-      ["The park also has between 1,000 and 3,000 earthquakes every year.", "Công viên còn có từ 1.000 đến 3.000 trận động đất mỗi năm."],
-      ["Living on a volcano sounds {scary}, but most of these earthquakes are too small to feel.", "Sống trên núi lửa nghe có vẻ đáng sợ, nhưng hầu hết những trận động đất này quá nhỏ để cảm nhận được."],
-      ["For most visitors, the most {scary} moment is when a big wild animal comes close.", "Với phần lớn du khách, khoảnh khắc đáng sợ nhất là khi một con thú hoang lớn đến gần."],
-      ["Yellowstone has 67 kinds of mammals, among them two kinds of {bears=bear}, and also bison, the big animals that you often see on the roads.", "Yellowstone có 67 loài thú, trong đó có hai loài gấu, và cả bò rừng bison, loài vật to lớn mà bạn thường thấy trên đường."],
-      ["The park also has 285 kinds of birds, and grizzly {bears=bear} are on the list of animals that need special help.", "Công viên còn có 285 loài chim, và gấu xám nằm trong danh sách những loài cần được bảo vệ đặc biệt."],
-      ["Bison often walk {past} the cars very slowly.", "Bò rừng thường đi ngang qua xe ô tô rất chậm rãi."],
-      ["The rule is simple: stay in your car, wait, and let them go {past}.", "Quy tắc rất đơn giản: ngồi yên trong xe, chờ, và để chúng đi qua."],
-      ["And never {feed} the animals: food from people can make them sick or dangerous.", "Và đừng bao giờ cho thú ăn: thức ăn của người có thể làm chúng bị bệnh hoặc trở nên nguy hiểm."],
-      ["Visitors with {pets=pet} must keep them close to the roads and the cars.", "Du khách mang theo thú cưng phải giữ chúng ở gần đường và xe."]
+      ["For three days, he found nothing to eat.", "Suốt ba ngày, ông không tìm được gì để ăn."],
+      ["Then he saw a tall green plant, a thistle, and pulled it out of the ground.", "Rồi ông thấy một cây xanh cao, cây kế, và nhổ nó lên khỏi đất."],
+      ["Its root was soft and tasted good.", "Rễ của nó mềm và ăn ngon."],
+      ["That root was his breakfast, lunch and dinner for the next five weeks.", "Rễ cây ấy là bữa sáng, bữa trưa và bữa tối của ông trong năm tuần tiếp theo."],
+      ["He even made a hook from a pin, because he wanted to {fish}.", "Ông còn làm lưỡi câu từ một cái ghim, vì muốn câu cá."],
+      ["Once, a small cold bird came too close, and he ate it.", "Có lần, một con chim nhỏ bị cóng tới quá gần, và ông ăn nó."]
     ],
     [
-      ["If you do not want to {camp}, there are nine hotels in the park with more than 2,000 rooms.", "Nếu bạn không muốn cắm trại, trong công viên có chín khách sạn với hơn 2.000 phòng."],
-      ["But many people come to {camp}.", "Nhưng nhiều người đến để cắm trại."],
-      ["The park has 12 campgrounds with more than 2,000 places for tents, and about 300 more places far from the roads.", "Công viên có 12 khu cắm trại với hơn 2.000 chỗ dựng lều, và khoảng 300 chỗ nữa ở xa đường."],
-      ["People who {camp} far from the roads need a paper from the park.", "Những ai cắm trại ở xa đường cần một tờ giấy phép của công viên."],
-      ["{Camping} is cheap, but it is not always comfortable, because the weather in the mountains changes fast.", "Cắm trại thì rẻ, nhưng không phải lúc nào cũng thoải mái, vì thời tiết trên núi thay đổi rất nhanh."],
-      ["Some parts of the park get only about 10 inches of rain and snow a year, but the southwest corner is very {wet}, with about 80 inches.", "Một số nơi trong công viên chỉ có khoảng 10 inch mưa tuyết mỗi năm, nhưng góc tây nam thì rất ẩm ướt, khoảng 80 inch."],
-      ["So bring clothes for cold and {wet} weather, even in summer.", "Vì vậy hãy mang quần áo cho thời tiết lạnh và ẩm ướt, ngay cả vào mùa hè."],
-      ["For many families, {camping} near the lake is the best part of the trip.", "Với nhiều gia đình, cắm trại gần hồ là phần tuyệt nhất của chuyến đi."]
+      ["The forest is a {scary} place at night.", "Ban đêm, khu rừng là một nơi đáng sợ."],
+      ["One night, a loud cry woke him, and he knew that sound: it was a mountain lion.", "Một đêm, một tiếng kêu to làm ông tỉnh giấc, và ông biết tiếng đó: một con sư tử núi."],
+      ["He climbed a tree as fast as he could.", "Ông trèo lên cây nhanh hết sức."],
+      ["The cat cried, and Everts shouted back at it.", "Con thú kêu, và Everts hét lại nó."],
+      ["That did not help, so he sat still and did not make a sound.", "Cách đó không ăn thua, nên ông ngồi yên và không phát ra tiếng nào."],
+      ["In the end, the animal went away.", "Cuối cùng, con vật bỏ đi."],
+      ["That was a {scary} night, but the weather was a bigger danger.", "Đó là một đêm đáng sợ, nhưng thời tiết còn nguy hiểm hơn."]
     ],
     [
-      ["Yellowstone Lake is big: about 20 miles long and 14 miles wide, and about 132 {square} miles in all.", "Hồ Yellowstone rất lớn: dài khoảng 20 dặm, rộng 14 dặm, tổng diện tích khoảng 132 dặm vuông."],
-      ["It is high in the mountains, at about 2,357 meters.", "Nó nằm trên núi cao, ở độ cao khoảng 2.357 mét."],
-      ["{Fishing} is popular there, but you need a paper from the park, and there are many rules.", "Câu cá rất phổ biến ở đó, nhưng bạn cần giấy phép của công viên, và có nhiều quy định."],
-      ["Five of the 16 kinds that live in the water came from other places, and some of them hurt the old ones.", "Năm trong 16 loài sống dưới nước đến từ nơi khác, và một số loài làm hại các loài vốn có."],
-      ["So in some places, people who {fish} must keep these new ones and not put them back.", "Vì vậy ở một số nơi, người câu phải giữ lại những loài mới này chứ không được thả chúng về hồ."],
-      ["In this way, {fishing} can help to protect the {environment} of the lake.", "Bằng cách đó, việc câu cá có thể giúp bảo vệ môi trường của hồ."],
-      ["So if you go to {fish}, read the rules first.", "Vì vậy nếu bạn đi câu cá, hãy đọc quy định trước."],
-      ["More than 150 years after 1872, Yellowstone is still a place where hot water {blows=blow} out of the ground and wild animals walk {past} your car.", "Hơn 150 năm sau năm 1872, Yellowstone vẫn là nơi nước nóng phun lên từ lòng đất và thú hoang đi ngang qua xe của bạn."]
+      ["Then the snow came, and a cold wind {blew=blow} for two days.", "Rồi tuyết tới, và gió lạnh thổi suốt hai ngày."],
+      ["Everts was {wet} and very cold, and his feet were starting to freeze.", "Everts bị ướt và rất lạnh, và bàn chân ông bắt đầu đóng băng."],
+      ["But Yellowstone is a strange {environment}: in many places, the ground is hot.", "Nhưng Yellowstone là một môi trường kỳ lạ: ở nhiều chỗ, mặt đất nóng."],
+      ["He found some small holes where steam {blew=blow} out of the earth, and he {camped=camp} between them.", "Ông tìm thấy mấy cái lỗ nhỏ có hơi nước phun lên từ lòng đất, và cắm trại giữa chúng."],
+      ["It was a warm bed, but not a safe one.", "Đó là chiếc giường ấm, nhưng không an toàn."],
+      ["One night, the thin ground broke, and hot water burned his leg badly.", "Một đêm, lớp đất mỏng vỡ ra, và nước nóng làm ông bỏng nặng ở chân."]
+    ],
+    [
+      ["He needed a fire, but his matches were gone.", "Ông cần lửa, nhưng diêm đã mất."],
+      ["Then he looked at the little glasses in his hand.", "Rồi ông nhìn chiếc ống nhòm nhỏ trong tay."],
+      ["If you hold a glass like that in the sun, it will make one very hot point of light.", "Nếu bạn giơ một thấu kính như thế dưới nắng, nó sẽ tạo ra một điểm sáng rất nóng."],
+      ["He held it over some dry wood, and a thin {cloud} of smoke went up.", "Ông giơ nó trên ít củi khô, và một làn khói mỏng bay lên."],
+      ["Now he had fire every day when the sun was out.", "Giờ ông có lửa vào mỗi ngày nắng."],
+      ["But when there were {clouds=cloud} in the sky or the wood was {wet}, he had nothing.", "Nhưng khi trời có mây hoặc củi bị ướt, ông không có gì cả."]
+    ],
+    [
+      ["The days went {past}, and nobody came.", "Ngày này qua ngày khác, và không ai tới."],
+      ["His friends had looked for him, but they had to go home before winter.", "Bạn bè đã đi tìm ông, nhưng họ phải về nhà trước mùa đông."],
+      ["Everts walked, and later he moved on his hands and knees.", "Everts đi bộ, và về sau ông phải bò."],
+      ["He was so weak that he started to see people who were not there.", "Ông yếu tới mức bắt đầu nhìn thấy những người không có thật."],
+      ["An old friend came and told him which way to go.", "Một người bạn cũ hiện ra và bảo ông nên đi hướng nào."],
+      ["Everts did what he said.", "Everts làm theo lời người đó."]
+    ],
+    [
+      ["A judge offered 600 dollars to the person who found his body.", "Một thẩm phán treo thưởng 600 đô la cho ai tìm được thi thể ông."],
+      ["After thirty-seven days, two men from the mountains saw something that was moving slowly on a hill.", "Sau ba mươi bảy ngày, hai người vùng núi thấy có gì đó đang nhúc nhích trên một ngọn đồi."],
+      ["“Are you Mr. Everts?” one of them asked.", "“Ông có phải ông Everts không?” một người hỏi."],
+      ["“Yes,” he answered. “All that is left of him.”", "“Phải,” ông trả lời. “Tất cả những gì còn lại của ông ta.”"],
+      ["One man walked more than a hundred kilometers to get help, and the other stayed with him.", "Một người đi bộ hơn một trăm ki-lô-mét để tìm người giúp, còn người kia ở lại với ông."]
+    ],
+    [
+      ["The two men did not get the money.", "Hai người đó không nhận được tiền thưởng."],
+      ["The judge had offered it for a dead man, and Everts was alive.", "Thẩm phán treo thưởng cho một người chết, mà Everts thì còn sống."],
+      ["Years later, one of them asked Everts himself.", "Nhiều năm sau, một trong hai người hỏi chính Everts."],
+      ["But he did not want to pay, because he believed that he had almost saved himself.", "Nhưng ông không muốn trả, vì ông tin rằng mình đã gần như tự cứu được mình."]
+    ],
+    [
+      ["In 1871, Everts wrote his story for a magazine, and all of America read about Yellowstone.", "Năm 1871, Everts viết câu chuyện của mình cho một tạp chí, và cả nước Mỹ đọc về Yellowstone."],
+      ["A year later, all those {square} kilometers became the first national park in the world, to protect the {environment}.", "Một năm sau, tất cả những ki-lô-mét vuông ấy trở thành vườn quốc gia đầu tiên trên thế giới, để bảo vệ môi trường."],
+      ["Today, people can {camp} there and {fish} there, but they must follow the rules.", "Ngày nay, người ta có thể cắm trại và câu cá ở đó, nhưng phải theo quy định."],
+      ["If you go {camping} there, you will see a mountain with his name near the north gate.", "Nếu bạn đi cắm trại ở đó, bạn sẽ thấy một ngọn núi mang tên ông gần cổng phía bắc."],
+      ["Thousands of cars drive {past} every summer.", "Mỗi mùa hè, hàng nghìn chiếc xe chạy ngang qua."],
+      ["The plant that saved him has his name too.", "Loài cây đã cứu ông cũng mang tên ông."],
+      ["So tell your friends where you are going, and tie your horse.", "Vậy nên hãy nói cho bạn bè biết bạn đi đâu, và nhớ buộc ngựa lại."]
     ]
   ],
-  gloss: { grizzly: 'grizzly bear = gấu xám Bắc Mỹ', birds: 'chim', volcano: 'núi lửa', active: 'đang hoạt động', springs: 'suối (hot springs = suối nước nóng)', pools: 'hồ nhỏ, vũng nước', geysers: 'mạch nước phun', geyser: 'mạch nước phun', steam: 'hơi nước', earthquakes: 'trận động đất', mammals: 'động vật có vú', bison: 'bò rừng bison', campgrounds: 'khu cắm trại', tents: 'cái lều', inches: 'inch (1 inch ≈ 2,5 cm)', miles: 'dặm (1 dặm ≈ 1,6 km)', southwest: 'tây nam', faithful: 'trung thành (Old Faithful = tên mạch nước)', belong: 'thuộc về', natural: 'tự nhiên', heats: 'làm nóng' },
-  grammar: [['passive', 'the first national park in the world'], ['modals-obligation', 'People who camp far from the roads need a paper'], ['modals-obligation', 'people who fish must keep these new ones'], ['relative-clauses', 'the big animals that you often see on the roads'], ['relative-clauses', 'a place where hot water blows out of the ground'], ['comparatives', 'one of the biggest in the world'], ['quantifiers', 'more than half of all the geysers'], ['first-conditional', 'if you go to fish, read the rules first']],
-  practiceNote: 'Bài giới thiệu một địa điểm du lịch có nhiều con số và quy định, nên phần hiểu bài có câu về núi lửa và mạch nước phun, câu về quy tắc với thú hoang, câu về cắm trại và câu suy luận vì sao câu cá lại giúp bảo vệ hồ. Từ vựng: camp/camping, fish (động từ)/fishing, blow – blew, square meters, scary khác scared, past (đi ngang qua). Ngữ pháp: must, mệnh đề quan hệ that/where, câu điều kiện với mệnh lệnh.',
+  gloss: { 'thistle': 'cây kế', 'root': 'rễ', 'hook': 'lưỡi câu', 'pin': 'cái ghim', 'steam': 'hơi nước', 'blankets': 'chăn', 'tie': 'buộc', 'hunter': 'thợ săn', 'judge': 'thẩm phán', 'lion': 'sư tử', 'mountain lion': 'sư tử núi (báo sư tử)', 'freeze': 'đóng băng', 'knees': 'đầu gối', 'gun': 'súng', 'matches': 'diêm', 'rode': 'cưỡi (ngựa)', 'body': 'thi thể', 'soldier': 'lính', 'weak': 'yếu', 'smoke': 'khói', 'wild': 'hoang dã' },
+  grammar: [['first-conditional', 'If you go camping there, you will see a mountain'], ['first-conditional', 'If you hold a glass like that in the sun, it will make'], ['relative-clauses', 'something that was moving slowly on a hill'], ['relative-clauses', 'The plant that saved him has his name too'], ['past-continuous', 'the group was moving slowly through a thick forest'], ['past-perfect', 'His friends had looked for him'], ['modals-obligation', 'they had to go home before winter'], ['comparatives', 'He climbed a tree as fast as he could']],
+  practiceNote: 'Chuyện thật của Truman Everts, do chính ông kể lại năm 1871. Ngữ pháp chính: câu điều kiện loại 1 (If + hiện tại, will + V).',
   practice: [
-    { t: 'mc', k: 'c:main', q: 'What is the story mainly about?', o: [['Yellowstone, the first national park in the world, and what visitors can do and see there', 'Đúng: bài giới thiệu núi lửa, mạch nước phun, thú hoang, cắm trại và câu cá ở Yellowstone.'], ['How to build a volcano', 'Sai: núi lửa có sẵn dưới công viên; bài không nói cách làm.'], ['The history of Wyoming', 'Sai: Wyoming chỉ là bang chứa phần lớn công viên.']], a: 0, why: 'Bài giới thiệu Yellowstone: núi lửa, mạch nước phun, thú hoang, cắm trại, câu cá.', ref: 'the first national park in the world' },
-    { t: 'mc', k: 'c:why', q: 'Why does Yellowstone have so many hot springs and geysers?', o: [['It sits on top of an active volcano, and the hot rock heats the water.', 'Đúng: “Under the ground, the rock is very hot, and it heats the water.”'], ['It gets a lot of rain.', 'Sai: mưa không làm nước nóng; có vùng còn rất khô (khoảng 10 inch mỗi năm).'], ['People heat the water for visitors.', 'Sai: nước nóng tự nhiên, do đá nóng dưới lòng đất.']], a: 0, why: 'Đá dưới lòng đất rất nóng vì núi lửa đang hoạt động.', ref: 'It sits on top of an active volcano' },
-    { t: 'mc', k: 'c:detail', q: 'How often does Old Faithful blow water into the air?', o: [['About every 90 minutes', 'Đúng: “Old Faithful, blows about every 90 minutes”.'], ['About every 90 seconds', 'Sai: 90 PHÚT (minutes), không phải 90 giây.'], ['1,000 to 3,000 times a year', 'Sai: đó là số trận động đất mỗi năm ở công viên.']], a: 0, why: 'Khoảng 90 phút một lần.', ref: 'blows about every 90 minutes' },
-    { t: 'mc', k: 'c:rule', q: 'What should you do when bison walk near your car?', o: [['Stay in your car, wait and let them go past.', 'Đúng: “stay in your car, wait, and let them go past.”'], ['Get out and give them food.', 'Sai: “never feed the animals” — thức ăn của người làm chúng bệnh hoặc nguy hiểm.'], ['Drive fast past them.', 'Sai: quy tắc là chờ chúng đi qua.']], a: 0, why: 'Ngồi yên trong xe, chờ, để chúng đi qua; không bao giờ cho thú ăn.', ref: 'stay in your car, wait, and let them go past' },
-    { t: 'match', k: 'c:numbers', q: 'Match each number with what it shows.', pairs: [['1872', 'the year the park started'], ['10,000', 'hot springs, pools and other hot places'], ['67', 'kinds of mammals'], ['12', 'campgrounds']], why: 'Các con số trong bài.' },
-    { t: 'mc', k: 'c:tf', q: 'True or false? “Some parts of Yellowstone get much more rain and snow than others.”', o: [['True', 'Đúng: có nơi khoảng 10 inch, góc tây nam khoảng 80 inch một năm.'], ['False', 'Sai: câu này đúng với bài. Có nơi khoảng 10 inch, góc tây nam khoảng 80 inch một năm.']], a: 0, why: 'Có nơi khoảng 10 inch, góc tây nam khoảng 80 inch một năm.', ref: 'Some parts of the park get only about 10 inches of rain and snow a year, but the southwest corner is very wet, with about 80 inches.' },
-    { t: 'mc', k: 'c:infer', q: 'How can fishing help the lake?', o: [['People keep the new kinds that hurt the old ones and do not put them back.', 'Đúng: giữ lại các loài từ nơi khác đến, để bảo vệ các loài vốn có trong hồ.'], ['People put more new kinds in the lake.', 'Sai: ngược lại — loài mới làm hại loài cũ, nên phải bớt chúng đi.'], ['People stop the water from getting hot.', 'Sai: câu cá không liên quan đến nhiệt độ nước.']], a: 0, why: 'Giữ lại các loài ngoại lai để bảo vệ loài bản địa.', ref: 'fishing can help to protect the environment of the lake' },
-    { t: 'dict', k: 'c:listen', a: 'So bring clothes for cold and wet weather, even in summer.', why: 'clothes /kloʊðz/ (gần như một âm tiết); wet weather — hai âm /w/.' },
-    { t: 'mc', k: 'w:camp', q: 'People who ______ far from the roads need a paper from the park.', o: [['camp', 'Đúng: sau people who cần động từ chia thì — camp = cắm trại.'], ['camping', 'Sai: “who camping” thiếu động từ chính; camping là danh từ.'], ['fishing', 'Sai: cũng thiếu động từ, và câu nói về cắm trại xa đường.']], a: 0, why: 'Sau people who cần động từ: camp.', ref: 'People who camp far from the roads' },
-    { t: 'mc', k: 'w:blow', q: 'A geyser ______ hot water and steam high into the air.', o: [['blows', 'Đúng: sự thật chung; a geyser số ít → blows.'], ['blow', 'Sai: chủ ngữ số ít ở hiện tại đơn phải thêm -s.'], ['blew', 'Sai thì: đây là sự thật chung, dùng hiện tại; blew là quá khứ.']], a: 0, why: 'Chủ ngữ số ít, hiện tại đơn → blows. (blow – blew – blown)', ref: 'A geyser blows hot water' },
-    { t: 'mc', k: 'w:scary', q: 'Living on a volcano sounds ______.', o: [['scary', 'Đúng: scary = đáng sợ — tính chất của sự việc (sống trên núi lửa).'], ['scared', 'Sai: scared = cảm thấy sợ — mô tả người (I am scared).'], ['square', 'Sai nghĩa: square = vuông.']], a: 0, why: 'scary = đáng sợ (tính chất của sự việc); scared = sợ (cảm giác của người).', ref: 'Living on a volcano sounds scary' },
-    { t: 'mc', k: 'w:square', q: 'The lab is 40 ______ meters.', o: [['square', 'Đúng: square meters = mét vuông (m²).'], ['squares', 'Sai: square đứng trước meters như tính từ, không thêm -s.'], ['quarter', 'Sai nghĩa: quarter = một phần tư.']], a: 0, why: 'square meters = mét vuông (m²).', ref: 'about 8,991 square kilometers' },
-    { t: 'mc', k: 'w:past', q: 'Bison often walk ______ the cars very slowly.', o: [['past', 'Đúng: walk past = đi ngang qua (past là giới từ).'], ['passed', 'Sai: passed là động từ quá khứ của pass; sau walk cần giới từ past — hai từ đọc giống nhau.'], ['pass', 'Sai: pass là động từ; “walk pass the cars” sai.']], a: 0, why: 'walk past = đi ngang qua. passed là quá khứ của động từ pass.', ref: 'Bison often walk past the cars' },
-    { t: 'mc', k: 'g:modals-obligation', q: 'In some places, people who fish ______ keep these new ones.', o: [['must', 'Đúng: must + V nguyên mẫu = bắt buộc theo quy định.'], ['can to', 'Sai: sau can không có to; và can là được phép, không phải bắt buộc.'], ['musts', 'Sai: động từ khuyết thiếu không thêm -s.']], a: 0, why: 'must + V nguyên mẫu.', ref: 'people who fish must keep these new ones' },
-    { t: 'mc', k: 'g:relative-clauses', q: 'Yellowstone is a place ______ hot water blows out of the ground.', o: [['where', 'Đúng: where thay cho a place; sau nó là mệnh đề đầy đủ (hot water blows…).'], ['which', 'Sai: which làm chủ ngữ/tân ngữ; mệnh đề sau đã đủ thành phần nên cần where (= in which).'], ['who', 'Sai: who dùng cho người.']], a: 0, why: 'a place WHERE + mệnh đề đầy đủ.', ref: 'a place where hot water blows out of the ground' },
-    { t: 'mc', k: 'g:first-conditional', q: 'If you go to fish, ______ the rules first.', o: [['read', 'Đúng: If + hiện tại đơn, + câu mệnh lệnh (V nguyên mẫu).'], ['will reading', 'Sai: sau will dùng V nguyên mẫu, không dùng V-ing.'], ['reads', 'Sai: câu mệnh lệnh dùng V nguyên mẫu, không thêm -s.']], a: 0, why: 'If + hiện tại đơn, + mệnh lệnh / will + V.', ref: 'if you go to fish, read the rules first' },
-    { t: 'mc', k: 'g:quantifiers', q: 'Yellowstone has more than ______ of all the geysers in the world.', o: [['half', 'Đúng: more than half of = hơn một nửa.'], ['a half of', 'Sai: không nói “more than a half of”; dùng more than half of.'], ['halves', 'Sai: halves là số nhiều (hai nửa), không hợp với “hơn một nửa”.']], a: 0, why: 'more than half of + danh từ.', ref: 'more than half of all the geysers' }
+    { t: 'mc', k: 'c:main', q: 'What is this story about?', o: [['A lost man who lived through 37 hard days', 'Đúng: Everts sống sót 37 ngày.'], ['A hunter who killed a mountain lion', 'Sai: ông không giết con vật nào lớn.'], ['A group that built the first hotel in a park', 'Sai: khi đó chưa có khách sạn.']], a: 0, why: 'Ý chính.', ref: 'After thirty-seven days' },
+    { t: 'mc', k: 'c:detail', q: 'How did Everts make a fire?', o: [['With his glasses and the sun', 'Đúng: thấu kính gom ánh nắng.'], ['With matches from his bag', 'Sai: diêm ở trên lưng ngựa.'], ['With hot water from the ground', 'Sai: nước nóng làm ông bị bỏng.']], a: 0, why: 'Đoạn 6.', ref: 'he looked at the little glasses' },
+    { t: 'mc', k: 'c:why', q: 'Why did he sleep between the holes with steam?', o: [['Because the ground was warm there', 'Đúng: ông đang rất lạnh.'], ['Because no animals lived near them', 'Sai: bài không nói vậy.'], ['Because he could cook fish there', 'Sai: bài không nói ông câu được cá.']], a: 0, why: 'Đoạn 5.', ref: 'It was a warm bed' },
+    { t: 'mc', k: 'c:infer', q: 'Why did the judge pay nothing?', o: [['He had offered money only for a body.', 'Đúng: thưởng cho ai tìm được thi thể.'], ['He did not believe the two men.', 'Sai: bài không nói vậy.'], ['Everts had already paid them the money.', 'Sai: Everts cũng không trả.']], a: 0, why: 'Đoạn 9.', ref: 'The judge had offered it for a dead man' },
+    { t: 'mc', k: 'c:tf1', q: 'True or false? “Everts tied his horse to a tree.”', o: [['True', 'Sai: ông không buộc ngựa.'], ['False', 'Đúng: vì vậy nó chạy mất.']], a: 1, why: 'Đoạn 2.' },
+    { t: 'mc', k: 'c:tf2', q: 'True or false? “He ate the same plant for about five weeks.”', o: [['True', 'Đúng: rễ cây kế.'], ['False', 'Sai: xem lại đoạn 3.']], a: 0, why: 'Đoạn 3.' },
+    { t: 'mc', k: 'c:tf3', q: 'True or false? “He sometimes saw people who were not really there.”', o: [['True', 'Đúng: ông đã rất yếu.'], ['False', 'Sai: xem lại đoạn 7.']], a: 0, why: 'Đoạn 7.' },
+    { t: 'dict', k: 'c:listen', a: 'That was a scary night.', why: 'scary đọc là /ˈskeri/.' },
+    { t: 'mc', k: 'w:cloud', q: 'There is a big gray ______ over the lake. (= đám mây)', o: [['cloud', 'Đúng.'], ['crowd', 'Sai nghĩa: crowd = đám đông.'], ['square', 'Sai nghĩa: square = hình vuông.']], a: 0, why: 'cloud = mây.', ref: 'clouds in the sky' },
+    { t: 'gap', k: 'w:wet', q: 'It rained all day, and my shoes are ______. (= ướt)', a: 'wet', why: 'wet ≠ dry.', ref: 'the wood was wet' },
+    { t: 'gap', k: 'w:past', q: 'We stood by the road, and three buses went ______. (= ngang qua)', a: 'past', why: 'go past = đi ngang qua.', ref: 'cars drive past every summer' },
+    { t: 'match', k: 'w:set', q: 'Match the words with their meanings.', pairs: [['camp', 'to sleep outside for a few nights'], ['fish', 'to try to catch animals in the water'], ['blow', 'to move like the wind'], ['scary', 'making you feel afraid']], why: 'camp = cắm trại; fish = câu cá; blow = thổi; scary = đáng sợ.' }
   ],
-  extra: [],
-  write: { vi: 'Bạn đã từng đi cắm trại, câu cá hoặc đến một công viên quốc gia chưa? Viết 2–4 câu tiếng Anh, cố dùng các từ dưới đây.', use: ['camping', 'fish', 'wet', 'environment'], model: 'Last year, my friends and I went camping in Ba Vi National Park. We tried to fish in a small lake, but we caught nothing. It rained at night, and our clothes got wet. We took all our rubbish home to protect the environment.' },
-  fact: { card: 'Yellowstone (Mỹ) trở thành công viên quốc gia đầu tiên trên thế giới ngày 1/3/1872. Rộng khoảng 8.991 km², nằm trên một núi lửa đang hoạt động, có hơn 10.000 điểm nhiệt và hơn 500 mạch nước phun (hơn một nửa của thế giới), 1.000–3.000 trận động đất mỗi năm, 67 loài thú và 12 khu cắm trại.',
-    bonus: 'The park also has about 290 waterfalls, and the tallest one near a road, Lower Falls, is about 94 meters high.', bonusSrc: 'Yellowstone Forever — Yellowstone National Park Facts' },
+  extra: [
+    { t: 'mc', k: 'g:first-conditional', q: 'If you ______ your friends, they will know where to look.', o: [['tell', 'Đúng: If + hiện tại đơn.'], ['will tell', 'Sai: không dùng will ngay sau if.'], ['told', 'Sai: đây là chuyện tương lai.']], a: 0, why: 'If + hiện tại, will + V.', ref: 'If you go camping there' },
+    { t: 'order', k: 'g:first-conditional', a: 'If you go there, you will see the mountain.', why: 'If + hiện tại, will + V.', ref: 'you will see a mountain with his name' },
+    { t: 'error', k: 'g:first-conditional', q: 'If it rained tomorrow, the wood will be wet.', wrong: 'rained', fix: 'rains', why: 'Sau if dùng hiện tại đơn: If it rains.' }
+  ],
+  write: { vi: 'Bạn sắp đi cắm trại hoặc leo núi hai ngày với bạn. Viết 3–4 câu tiếng Anh: bạn mang gì, và nếu trời mưa hay bị lạc thì sẽ làm gì. Cố dùng các từ dưới đây.', use: ['camping', 'wet', 'cloud', 'if'], model: 'Next month, my friends and I will go camping near a lake. I will take a map, a light and some warm clothes. If I see black clouds, I will go back to the tent before everything gets wet. If we get lost, we will stay together and wait for help.' },
+  fact: { card: 'Năm 1870, Truman Everts lạc 37 ngày trong vùng Yellowstone, sống nhờ rễ cây kế và nhóm lửa bằng ống nhòm xem kịch. Bài viết của ông giúp nước Mỹ biết tới nơi này; hai năm sau đó là vườn quốc gia đầu tiên.',
+    bonus: 'In 1872, people asked Everts to be the first boss of the new park. He said no, because the job had no pay.', bonusSrc: 'VTDigger' },
   sources: [
-    { t: 'Yellowstone Forever — Yellowstone National Park Facts', u: 'https://www.yellowstone.org/experience/visitor-information/yellowstone-national-park-facts/' }
+    { t: 'VTDigger — Then Again: After 37 days in the wild', u: 'https://vtdigger.org/2021/04/18/then-again-after-37-days-in-the-wild-are-you-mr-everts-yes-all-that-is-left-of-him/' },
+    { t: 'National Park Service — Truman C. Everts: Yellowstone’s First Unlucky Adventurer', u: 'https://www.nps.gov/yell/blogs/truman-c-everts-yellowstone-s-first-unlucky-adventurer.htm' },
+    { t: 'Project Gutenberg — Thirty-Seven Days of Peril (Everts, 1871)', u: 'https://www.gutenberg.org/ebooks/30924' }
   ],
-  note: 'Theo Yellowstone Forever (một nguồn): thành lập 1/3/1872, công viên quốc gia đầu tiên; 3.472 dặm vuông (8.991 km²); 96% ở Wyoming, phần còn lại ở Montana và Idaho; khoảng 80% rừng, 5% nước; nằm trên núi lửa đang hoạt động, miệng núi lửa thuộc loại lớn nhất thế giới; 1.000–3.000 trận động đất mỗi năm; hơn 10.000 điểm nhiệt, hơn 500 mạch nước phun (hơn một nửa của thế giới); 67 loài thú, hai loài gấu; 16 loài cá, 5 loài ngoại lai, một số loài gây hại; 285 loài chim; gấu xám thuộc loài bị đe dọa; chín khách sạn với hơn 2.000 phòng; hồ Yellowstone 20 × 14 dặm, 131,7 dặm vuông, cao 7.733 feet (≈ 2.357 m); 7 + 5 khu cắm trại (450+ và 1.700+ chỗ) và 301 chỗ cắm trại xa đường; lượng mưa tuyết 10–80 inch; khoảng 290 thác, Lower Falls 308 feet (≈ 94 m). Kiến thức phổ thông, không lấy từ nguồn trên: Old Faithful phun khoảng 90 phút một lần; hầu hết động đất quá nhỏ để cảm nhận; bò rừng bison trên đường và quy tắc chờ trong xe; không cho thú ăn; thú cưng phải ở gần đường và xe; cần giấy phép để cắm trại xa đường và để câu cá; ở một số nơi phải giữ lại cá ngoại lai (cá hồi hồ); thời tiết núi thay đổi nhanh. Câu “ý tưởng đất thuộc về mọi người” là diễn giải về khái niệm công viên quốc gia.',
-  verified: '2026-11-13'
+  note: 'VTDigger: tuổi 52, mất việc 1870, ngựa chạy mất cùng chăn, diêm, súng, đồ câu; ba ngày không ăn, cây kế năm tuần; sư tử núi; bão tuyết hai ngày và con chim; suối nóng, bỏng; ống nhòm và lửa; ảo giác; 600 đô la cho thi thể; đi 70 dặm (khoảng 113 km) tìm người giúp; không ai trả thưởng; câu “all that is left of him” (tựa bài, theo bài báo 1871). Yellowstone National Park Trips (trích đoạn): lưỡi câu từ cái ghim, mất hai con dao. NPS: 37 ngày, Baronett và Pritchett tìm thấy. Ngày lạc 9/9 theo Yellowstone Insider (trích đoạn). Số người trong đoàn (19), diện tích 8.983 km², vườn quốc gia năm 1872, núi Mount Everts gần cổng bắc: kiến thức phổ thông.',
+  verified: '2026-12-26'
 });

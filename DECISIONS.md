@@ -1137,3 +1137,10 @@ Yêu cầu của chủ dự án và cách làm:
 - Check my text thêm khoảng 65 luật từ 16 đoạn văn mới. Lần đo đầu, khi chưa sửa gì: 49% và 43% (gần như mọi đoạn mới đều ở mức này, nên con số thật cho một bài bất kỳ là khoảng 45–60%). Sau khi thêm luật: 80% và 72%.
 - Chế độ kể chuyện: sau “When I was a child …” hoặc “I remember a day when …”, các câu tiếp theo được nhắc về quá khứ, kể cả câu có every, often; dừng khi gặp now, today.
 - Báo nhầm: 2 trên 28.336 câu đúng; 0 trên 3.533 đoạn văn của các bài đọc.
+
+## 113. v0.46: năm bài dạng danh sách thành năm chuyện thật (2026-12-26)
+
+- Năm bài A2 · Pass 1 (41, 45, 46, 48, 54) là bài liệt kê (thông tin công viên, cách chào ở các nước, lịch sử thẻ tín dụng, thành ngữ thể thao, từ nhiều nghĩa), không có người và không có chuyện. Đã thay bằng: Truman Everts 37 ngày ở Yellowstone (1870), hai du khách không nhận ra Nữ hoàng (Balmoral), nửa tờ vé số thay tiền boa (Yonkers, 1984), đội một người của Babe Didrikson (1932), thư ký pha sơn che lỗi đánh máy (Liquid Paper). Giữ mã bài và từ mục tiêu, đánh dấu `rev: 2`.
+- Chỗ các nguồn không khớp thì bài không nói (cách Cunningham báo tin cho Penzo) hoặc nói rõ là lời kể của một người (Griffin, biệt danh Babe).
+- Công cụ kiểm tra đọc được số viết bằng chữ (twenty-four, two and a half), nên cảnh báo số liệu trong nhiệm vụ giảm từ khoảng 70 xuống 6, đều là số tính ra từ bài.
+- Thêm một vòng nữa (v0.46): sáu đoạn mới, lần đo đầu 36%, sau khoảng 25 luật 71%. Chế độ kể chuyện hiểu thêm “In 2019 …”, “Three years ago …”, và không bị ngắt bởi một câu có is hoặc every.

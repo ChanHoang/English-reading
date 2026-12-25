@@ -117,6 +117,7 @@ b2-p2-48 | “Tổng đình công, ngay bây giờ!”
 
 # survive | Getting Out Alive | What keeps people going when help is far away? | Điều gì giữ người ta đứng vững khi chưa ai tới cứu?
 = Dưới mỏ, trên băng, ngoài không gian. Ở chuyện nào mọi người cũng sống sót, và không chuyện nào chỉ nhờ may mắn.
+a2-p1-41 | Mất ngựa, mất súng, mất diêm, và 37 ngày một mình trong rừng.
 a2-p2-12 | Chín tiếng gõ vào một ống thép.
 b1-p1-05 | Con tàu chìm rồi, và 28 người vẫn còn trên băng.
 b1-p1-10 | Bộ lọc hình vuông, cái lỗ hình tròn, và băng dính.
@@ -212,6 +213,7 @@ b2-p1-58 | Có những từ hôm nay phải dùng rất cẩn thận.
 
 # want | How to Make People Want It | What makes people want something? | Điều gì khiến người ta muốn một thứ?
 = Bán hàng có cách thật thà và cách khôn khéo. Mạch này có cả hai, và để bạn tự phân biệt.
+a2-p1-54 | Cô giấu cái lọ đi, và cả văn phòng đều muốn có một lọ.
 a2-p2-36 | Một phát minh cứu người, và họ cho không.
 b1-p1-20 | Lần đầu tiên khách được tự lấy hàng trên kệ.
 b1-p1-38 | Hãng lốp xe phát sách miễn phí về… nơi ăn ngủ.

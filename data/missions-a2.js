@@ -381,20 +381,21 @@ chat: Mai
 fix: Amr Mohamed was an 18-year-old student from [America|Egypt|Japan|Colorado|Amr ở Alexandria, Ai Cập.]. He asked a simple question: can a jumping spider catch its food in space? In 2012, a spider called Nefertiti flew to the space station. In her box, she got small [fish|flies|frogs|leaves|Thức ăn là ruồi giấm.] to eat.
 At first she was confused, but she learned [slowly|fast|nothing|to fly|Cô nhện học rất nhanh và lại bắt được ruồi.]. After 100 days, she came back to Earth [dead|alive|bigger|blind|Cô trở về còn sống và được trưng bày ở bảo tàng.]. Visitors could see her in a museum for a few days.
 # a2-p1-41
+ev: Everts loses his friends in the forest. / His horse runs away with everything. / He finds a plant that he can eat. / He makes a fire with the sun. / Two men find him on a hill.
 chat: Tâm
-> We are going to Yellowstone! Can I give the bears some bread?
-+ No! Food from people can make them sick or dangerous. | Đúng: tuyệt đối không cho thú ăn.
-- Yes, the bears like it, but do it only from the window of your car. | Sai: không bao giờ cho thú ăn.
-- There are no bears there. | Sai: có hai loài gấu.
-> OK. And if a big animal stands next to our car?
-- Get out and take a photo with it. | Nguy hiểm: phải ở trong xe.
-- Drive fast towards it. | Bài khuyên chờ cho chúng đi qua.
-+ Stay in the car and wait. | Đúng: để chúng đi qua.
-> Why is the water so hot there?
-- The sun heats it all day. | Sai: nhiệt đến từ dưới đất.
-+ The park is on top of a volcano. | Đúng: đá nóng dưới đất làm nóng nước.
-- People heat it for the hotels. | Bài không nói vậy.
-= A volcano?! Maybe I will just look at your photos.
+> I am going camping in the mountains alone. I do not need to tell anybody, do I?
++ Tell somebody! Everts got lost in Yellowstone for thirty-seven days. | Đúng: hãy báo cho ai đó biết bạn đi đâu.
+- You are right. Everts told nobody, and he was home for dinner. | Sai: ông bị lạc 37 ngày.
+- Take a horse. A horse always stays with you. | Sai: ngựa của Everts chạy mất.
+> Thirty-seven days! What did he eat?
+- His friends left some bread for him in a tree. | Sai: bài không nói vậy.
++ The root of a tall green plant, for about five weeks. | Đúng: rễ cây kế.
+- He caught a big fish in the lake every day. | Sai: ông chỉ làm được lưỡi câu.
+> And how did he make a fire?
+- He rubbed two stones together. | Sai: bài không nói vậy.
+- He had matches in his shirt. | Sai: diêm ở trên lưng ngựa.
++ He held his small glasses in the sun. | Đúng: thấu kính gom ánh nắng.
+= OK, I will send you a map. And I am taking matches in every pocket.
 # a2-p1-42
 fix: Kamikatsu is a small town in the mountains of Japan. People there put their rubbish into [five|45|80|200|Người dân phân rác thành 45 loại.] different kinds. Most people [burn|bring|sell|throw|Phần lớn người dân tự mang rác đến trạm.] their rubbish to the station themselves, and before that they wash every bottle and can.
 In a small shop, people leave things that they do not need, and other people can take them [for a high price|free|at night|on Fridays|Ai cần thì lấy miễn phí.]. The town wanted “zero waste” by 2020. It [reached|did not reach|forgot|changed|Năm 2020 vẫn còn khoảng 20 phần trăm rác không tái chế được.] this goal, but it recycles about 80 percent.
@@ -419,22 +420,22 @@ fix: The first capsule hotel opened in Osaka in 1979. It was made for businessme
 When you arrive, you take off your [coat|shoes|glasses|hat|Khách cởi giày và cất vào tủ nhỏ.] and put them in a locker. Towels and a toothbrush are [very expensive|included|not allowed|dirty|Khăn, bàn chải, xà phòng đã gồm trong giá.]. The first hotel is still open today.
 # a2-p1-45
 chat: Kiên
-> I meet a customer from Japan tomorrow. Should I kiss him on the cheek?
-- Yes, three times. | Sai: ba lần là kiểu của Nga và Ukraina.
-+ No! In Japan people bow. | Đúng: cúi càng sâu càng lịch sự.
-- Yes, but only his nose. | Sai: chạm mũi là kiểu của người Māori.
-> And next week a customer from India. Is a handshake OK?
-+ Yes, but use your right hand. | Đúng: ở đó tay trái bị coi là không sạch.
-- Yes, but use your left hand and hold his arm. | Sai: đưa tay trái có thể bị coi là thô lỗ.
-- No, never touch anybody. | Bài không nói vậy.
-> What if I am not sure?
-- Do nothing and look at your phone. | Bất lịch sự.
-- Bump noses with everybody. It works in every country. | Sai: chỉ ở vài nước.
-+ Watch what the local people do, and smile. | Đúng: để họ bắt đầu trước.
-= Good idea. I will practice my smile.
+> A customer is coming from London tomorrow. I am so nervous about my manners!
+- Do not talk to her. That is the safest way. | Sai: im lặng mới là bất lịch sự.
++ Just be polite and friendly. Two walkers once talked to the Queen like that, and they did not know it. | Đúng.
+- Call her “sir.” | Sai: “sir” chỉ dùng cho đàn ông.
+> They did not know that she was the Queen? What did they ask her?
++ They asked if she had ever met the Queen. | Đúng: và bà trả lời: “Tôi thì chưa.”
+- They asked her for money and a cup of tea. | Sai: bài không nói vậy.
+- They asked her to leave the path. | Sai: bài không nói vậy.
+> What did she do then?
+- She was angry, and she called the police. | Sai: bà nói đùa với họ.
+- She told them her name and shook their hands. | Sai: bà không nói mình là ai.
++ She made a joke, and she took a photo for them. | Đúng: chụp ảnh người Mỹ với Griffin.
+= I love her! OK, tomorrow I will smile, and I will bring my camera.
 # a2-p1-46
-fix: The Diners Club started in New York in 1950. Its members could eat first and pay [never|later|twice|in gold|Thành viên ký nhận rồi trả tiền sau, mỗi tháng một lần.]. After one year, about 20,000 people had the card.
-Tips are different in every country. In the United States, people usually leave [one percent|15 percent or more|half the bill|nothing|Ở Mỹ thường để lại 15 phần trăm trở lên.]. In Japan, a tip can look [polite|rude|cheap|funny|Ở Nhật để tiền boa có thể bị coi là bất lịch sự.]. In Vietnam, look at the bill first: if there is no service charge, about [50|10|30|90|Khoảng 10 phần trăm là hợp lý.] percent is fine.
+fix: Robert ate at Sal’s, and Phyllis was the [owner|waitress|cook|singer|Bà làm phục vụ ở đó hai mươi bốn năm.]. They had an old friendship, and each of them chose [one|three|six|ten|Mỗi người chọn ba số.] numbers for the ticket.
+Robert did not leave a tip. He gave her half of the [pizza|ticket|check|restaurant|Bà chọn nửa tờ vé số thay cho tiền boa.]. The chance to win was very [big|small|good|real|Khoảng một phần 3,5 triệu.], but all six numbers were right. They had signed [a long|no|a red|the same|Họ không ký giấy tờ gì.] paper, and he gave her three million dollars.
 # a2-p1-47
 ev: Chamonix had a sports week in the snow. / An American won the first gold medal. / Canada won the hockey final. / Sonja Henie won her first gold medal. / Haug’s family gave a medal to Haugen.
 chat: Việt
@@ -452,8 +453,21 @@ chat: Việt
 + Yes. In 1974, a man found a mistake in the numbers from 1924. | Đúng: huy chương đồng được trao lại.
 = Then I will check my time. And run again!
 # a2-p1-48
-fix: Many English expressions at work come from sports. A “ballpark figure” is a number that is [perfect|about right|secret|too high|Con số ước lượng, chỉ khoảng đúng.]. If your report was “a home run,” it was a great [mistake|success|problem|game|Home run là cú đánh tốt nhất → thành công lớn.].
-“To learn the ropes” comes from [golf|sailing|boxing|baseball|Thủy thủ mới phải học các loại dây trên tàu.], and it means to learn a new job. If you “drop the ball,” you [win|forget something important|start again|ask for help|Quên làm một việc quan trọng.]. These expressions are fine in a chat, but not in a formal report.
+ev: Babe gets a job at a company in Dallas. / She comes to the field near Chicago alone. / She wins with thirty points. / She gets three medals at the Olympics. / She starts to win big golf games.
+chat: Ngọc
+> Our company team has only one person for the sports day: me.
++ Babe Didrikson was a team of one, and she won. | Đúng: thắng cả đội 22 người.
+- Then you cannot go. A team of one never wins. | Sai: Babe đã thắng.
+- Ask Babe Didrikson to come. She lives in Chicago. | Sai: cô mất năm 1956.
+> Alone? How many events did she do?
+- One, and then she went home. | Sai: cô thi tám môn.
++ Eight, in about three hours. | Đúng.
+- Twenty-two, one for every point. | Sai: 22 là số người của đội thứ hai.
+> And what did she do after the Olympics?
+- She stopped all sports and worked in a bank. | Sai: cô vẫn chơi thể thao.
+- She sold dolls. | Sai: đó là câu đùa của cô.
++ She played many sports, and golf was the one that she loved most. | Đúng.
+= Great. I will do eight events too. The first one is breakfast.
 # a2-p1-49
 ev: Hannah started to work when she was eight. / She met Arthur Munby in London. / She wrote about her work for many years. / They married in secret. / People opened the boxes in Cambridge.
 chat: Uyên
@@ -509,8 +523,8 @@ chat: Tùng
 + Her two sons were with her. They pushed the car up the hills. | Đúng: Eugen 15 tuổi và Richard 13 tuổi.
 = What a woman! OK, I am looking for a pin now.
 # a2-p1-54
-fix: Many words have one meaning at home and another one at work. A “paper jam” means that the paper cannot [burn|move|get wet|be red|Giấy bị kẹt, không chạy được trong máy in.] inside the printer. In a factory, a nut is a small piece of [food|metal|paper|wood|Trong nhà máy, nut là đai ốc bằng kim loại.] with a hole in the middle.
-If you “brush up on” your English, you make it [worse|better|shorter|louder|Ôn lại cho tốt lên sau một thời gian không dùng.] again. And “the old machine is gone for good” means that it [will come back soon|will not come back|is very good|is cheap|For good = mãi mãi.].
+fix: Bette was a secretary at a [school|bank|hotel|factory|Cô làm ở một ngân hàng tại Dallas.]. She made mistakes on her new typewriter, and she got her idea from some [lawyers|artists|children|cooks|Các họa sĩ vẽ lên cửa kính, sơn đè lên chỗ sai.]. At home, she put white [milk|paint|soap|sugar|Sơn trắng.] in a small bottle.
+Her son and his friends filled the bottles in the [bank|garage|library|street|Trong ga-ra, một đô la một giờ.]. She lost her job because she wrote the wrong [name|price|day|color|Cô ghi tên công ty của mình dưới lá thư của ngân hàng.] under a letter. In 1979, she [closed|sold|painted|forgot|Bà bán công ty với giá 47,5 triệu đô la.] the company for 47.5 million dollars.
 # a2-p2-01
 ev: Abebe ran his first marathon. / His old running shoes fell apart. / He won in Rome with no shoes. / Doctors operated on his appendix. / He won in Tokyo.
 chat: Long

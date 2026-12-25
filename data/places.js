@@ -10,7 +10,7 @@ Amsterdam | 52.37 | 4.90 | a2-p1-05 b2-p1-07 a2-p2-53
 Timbuktu, Mali | 16.77 | -3.01 | a2-p1-06
 Cleveland | 41.50 | -81.69 | a2-p1-08
 Boston | 42.36 | -71.06 | a2-p1-09 a2-p2-23 b1-p1-16 b1-p2-20 b2-p1-46 b2-p1-63 b2-p2-15 b2-p3-07 b2-p3-10 a2-p3-20 a2-p3-04 b2-p2-14 b2-p1-22
-Chicago | 41.88 | -87.63 | a2-p1-10 b2-p1-17 a2-p2-07 b2-p1-32 b2-p1-47 b2-p1-53 b2-p2-28 b2-p3-04 b2-p3-08 a2-p2-10
+Chicago | 41.88 | -87.63 | a2-p1-10 b2-p1-17 a2-p2-07 b2-p1-32 b2-p1-47 b2-p1-53 b2-p2-28 b2-p3-04 b2-p3-08 a2-p2-10 a2-p1-48
 Suffolk, England | 52.2 | 1.3 | a2-p1-11 b2-p1-09 a2-p2-11
 Vienna | 48.21 | 16.37 | a2-p1-12 b1-p1-29 b2-p1-12
 St. Louis | 38.63 | -90.20 | a2-p1-13 b2-p3-03
@@ -123,6 +123,9 @@ Jarrow, England | 54.98 | -1.49 | b1-p1-25
 Oxford, England | 51.75 | -1.26 | b1-p1-27
 Tuscumbia, Alabama | 34.73 | -87.70 | b1-p1-28
 Texas | 30.67 | -96.37 | b1-p1-30
+Dallas, Texas | 32.78 | -96.80 | a2-p1-54
+Balmoral, Scotland | 57.04 | -3.23 | a2-p1-45
+Yonkers, New York | 40.93 | -73.90 | a2-p1-46
 Lake District, England | 54.4 | -3.0 | b1-p1-31
 Atlantic Ocean | 49 | -35 | b1-p1-33 b2-p1-49
 Chillicothe, Missouri | 39.8 | -93.55 | b1-p1-34
@@ -222,5 +225,5 @@ Statue of Liberty, New York | 40.55 | -74.12 | b2-p3-06
 New Mexico | 33.68 | -106.48 | b2-p3-11
 Leipzig, Germany | 51.34 | 12.37 | b2-p3-15
 space | | | a2-p1-07 a2-p1-24 a2-p1-26 a2-p1-40 a2-p2-18 a2-p2-28 b1-p1-10 b1-p2-01 b2-p1-01 b2-p2-29
-everywhere | | | a2-p1-45 a2-p1-46 a2-p1-48 a2-p1-54 a2-p3-14 b1-p1-52 b1-p3-03 b1-p3-18 b1-p3-19 b2-p1-58 b2-p3-14
+everywhere | | | a2-p3-14 b1-p1-52 b1-p3-03 b1-p3-18 b1-p3-19 b2-p1-58 b2-p3-14
 `);

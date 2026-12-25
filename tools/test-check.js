@@ -12,7 +12,32 @@ EI.PH.forEach(g => g.ls.forEach(l => { n++; const t = l[0].replace(/[[\]]/g, '')
 console.log(Object.entries(by).sort((a, b) => b[1] - a[1]).map(x => x[1] + ' ' + x[0]).join('\n'));
 let hit = 0, all = 0; EI.G.forEach(g => g.errors.forEach(e => { const s = e[0].replace(/\s*\(.*\)$/, ''); all++; const xs = EI.check(s).filter(x => x.n); if (xs.length) hit++; else if (verb) console.log('MISSED ' + g.id + ' | ' + s); }));
 // common wrong sentences: the first remark must give exactly the right sentence; an empty right side means that the sentence is already correct
-const PAIRS = `I lost my wallet in the bus.|I lost my wallet on the bus.
+const PAIRS = `It is a cake name banh dau xanh.|It is a cake named banh dau xanh.
+There not many things to do.|There are not many things to do.
+The street is full with motorbikes.|The street is full of motorbikes.
+Most people here works in factories.|Most people here work in factories.
+I don't want move.|I don't want to move.
+It was my first times abroad.|It was my first time abroad.
+This word is difficult for spell.|This word is difficult to spell.
+My company sent me for learn about CMM.|My company sent me to learn about CMM.
+Some words are easy remember.|Some words are easy to remember.
+I bought it three years before.|I bought it three years ago.
+I had bought it three years before.|
+I take pictures about people.|I take pictures of people.
+I like the faces of old person.|I like the faces of old people.
+I spend too much money for it.|I spend too much money on it.
+I asked how often do they check the parts.|I asked how often they check the parts.
+The gauge was not calibrate.|The gauge was not calibrated.
+The battery is run out fast.|The battery runs out fast.
+I wait for your answer.|I am waiting for your answer.
+Today I learned 15 new word.|Today I learned 15 new words.
+Some word is easy.|Some words are easy.
+Two country built it.|Two countries built it.
+My job is measure too.|My job is measuring too.
+The train never late.|The train is never late.
+Yesterday we visited a supplier. The factory is clean. We ask many questions.|Yesterday we visited a supplier. The factory is clean. We asked many questions.
+In 2019 I go to Japan.|In 2019 I went to Japan.
+I lost my wallet in the bus.|I lost my wallet on the bus.
 I never forget him.|I will never forget him.
 Everybody looked to me.|Everybody looked at me.
 I was the only person know the machine.|I was the only person who knows the machine.

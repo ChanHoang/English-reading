@@ -221,11 +221,11 @@ n: spider · live · space station · for · 100 days = The spider lived on the 
 n: she · learn · hunt · without · jumping = She learned to hunt without jumping.
 num: 18 = the age of the student | 100 = her days on the station | 1,584 = her trips around the Earth | 2012 = the year she flew to space | 10 = her age in months at the end
 # a2-p1-41
-ask: A park ranger
-q: How often does Old Faithful blow? | About every 90 minutes. | many
-q: Is the volcano still active? | Yes, and we have many small earthquakes every year. | does
-q: How many hotels are there? | Nine, with more than 2,000 rooms. | much
-num: 1872 = the year it became a park | 90 = the minutes between two shows of Old Faithful | 500 = the geysers, or a few more | 67 = the kinds of mammals | 285 = the kinds of birds
+note: You work in the park. Tell the visitors about Mr. Everts.
+n: horse · run away · with · his gun · and · matches = His horse ran away with his gun and matches.
+n: he · eat · root · of · plant · for · five weeks = He ate the root of a plant for five weeks.
+n: two men · find · him · after · 37 days = Two men found him after 37 days.
+num: 52 = the age of Truman Everts | 37 = the days that he was lost | 600 = the dollars that a judge offered | 9,000 = the square kilometers of the park | 1871 = the year when he wrote his story
 # a2-p1-42
 note: Your office wants to sort its rubbish. Tell them about this town.
 n: people · sort · rubbish · 45 kinds = People sort their rubbish into 45 kinds.
@@ -245,16 +245,16 @@ n: you · put · shoes · small locker = You put your shoes in a small locker.
 n: first · capsule hotel · open · Osaka · 1979 = The first capsule hotel opened in Osaka in 1979.
 num: 1979 = the year the first one opened | 1,600 = the price of one night in yen | 190 = the length of a capsule in centimeters | 75 = the height of a capsule in centimeters | 392 = the capsules and rooms there today
 # a2-p1-45
-ask: A friend who travels a lot
-q: How do people say hello in Japan? | They bow. A deeper bow is more polite. | does
-q: How many kisses do they give in Spain? | Two, one on each cheek. | much
-q: What should I do in a new country? | Watch the local people and let them start. | must
+ask: A guide at Balmoral
+q: Did the two walkers know the Queen? | No. To them, she was just an old lady on a walk. | does
+q: Who took the first photo? | The Queen did. Then Griffin took one of her with the walkers. | is
+q: How long had she visited this area? | For more than eighty years, since she was a little girl. | did
 # a2-p1-46
-note: You pay with a card. Tell your friend how it started.
-n: 1950 · two men · start · Diners Club = In 1950, two men started the Diners Club.
-n: first · only · 27 restaurants · take · card = At first, only 27 restaurants took the card.
-n: after · one year · 20,000 people · use · card = After one year, 20,000 people used the card.
-num: 7 = the percent that restaurants paid the club | 3 = the dollars that a member paid each year | 27 = the first restaurants | 200 = the first members | 20,000 = the users after one year
+note: You work at Sal’s. Tell a new waitress about the famous tip.
+n: they · choose · three numbers · each = They chose three numbers each.
+n: he · leave · no tip · because · she · want · half · ticket = He left no tip because she wanted half of the ticket.
+n: ticket · win · six million dollars · and · he · give · her · half = The ticket won six million dollars, and he gave her half.
+num: 55 = the age of Robert Cunningham | 24 = the years that Phyllis had worked there | 6 million = the dollars of the prize | 3.5 million = the tickets for one winner, more or less | 20 = the years until all the money was paid
 # a2-p1-47
 ask: A sports historian
 q: How many women took part? | Only 13, and only in figure skating. | much
@@ -304,20 +304,20 @@ n: Takaki · test · new · food · on · ship = Takaki tested new food on a shi
 n: sailors · eat · curry · every · Friday = Sailors eat curry every Friday.
 num: 1872 = the year of the first curry recipe in Japan | 16 = the men who became ill on the test trip | 333 = all the men on that ship | 1908 = the year of the navy’s cook book | 1999 = the year the city became a “curry town”
 # a2-p1-48
-ask: An American colleague
-q: What does “learn the ropes” mean? | It means to learn how to do a new job. | is
-q: Where does “ballpark figure” come from? | From baseball. It is a number that is close, but not exact. | is
-q: What should I say to a quick call? | Most Americans just say: sure! | does
+ask: A guide at a sports museum
+q: How many people were in her team? | Only one. Babe Didrikson did everything alone. | much
+q: How many points did she get? | Thirty. The second team had twenty-two people and twenty-two points. | was
+q: Which sport did she love most? | Golf. In 1947, she won the biggest prize for women in Britain. | is
 # a2-p1-50
 ask: A teacher who loves old words
 q: What did “goodbye” mean at first? | It was “God be with you”. | does
 q: What does a disaster have to do with stars? | The old words mean “bad star”. | did
 q: Which word means “little mouse”? | “Muscle”. Some people thought muscles looked like mice. | does
 # a2-p1-54
-ask: A colleague at the factory
-q: What is a nut in a factory? | A small piece of metal with a hole. You turn it onto a bolt. | does
-q: What do people do with jam at breakfast? | They put it on bread. At work, a jam is bad news. | does
-q: Can one word have two meanings? | Yes, many home words mean another thing at work. | has
+ask: A colleague at the museum of office things
+q: What did she put in the first bottles? | White paint. She changed the color until it was the same as the paper. | was
+q: Why did she lose her job? | She put the name of her own company in a letter from the bank. | does
+q: How much money did she get for the company? | 47.5 million dollars, in 1979. | many
 `);
 EI.missions(`
 # a2-p2-01

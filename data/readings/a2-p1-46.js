@@ -1,5 +1,5 @@
 EI.words('A2', `
-# ---- a2-p1-46 Cash, Cards and Tips
+# ---- a2-p1-46 Half a Lottery Ticket
 cash|n|/kæʃ/|money in metal pieces or paper notes, not on a card|Do you want to pay in {cash} or by card?|pay in cash; cash only; a cash machine|tiền mặt|1|pay in cash = trả bằng tiền mặt.|
 credit|n|/ˈkredɪt/|a way of buying something now and paying for it later|You can buy the machine on {credit}.|a credit card; on credit; credit limit|tín dụng, sự mua chịu|2|credit card = thẻ tín dụng; debit card = thẻ ghi nợ.|
 check|n|/tʃek/|(American English) a piece of paper that shows how much you have to pay in a restaurant; also a paper that you write on to pay money from your bank|Can we have the {check}, please?|ask for the check; pay the check; write a check|hóa đơn (nhà hàng, Anh-Mỹ); séc|2|Anh-Anh: the bill (hóa đơn), cheque (séc). Động từ check (A1) = kiểm tra.|
@@ -12,85 +12,120 @@ attractive|adj|/əˈtræktɪv/|nice to look at; also interesting and good, so th
 `);
 
 EI.reading({
-  id: 'a2-p1-46', level: 'A2', pass: 1, n: 46,
-  title: 'Cash, Cards and Tips',
-  image: { q: 'credit card payment terminal', auto: true },
-  topic: 'work', era: '1950 · nay', year: 1950, region: 'USA & World',
-  predict: { q: 'Thẻ tín dụng nhiều người dùng đầu tiên ra đời năm 1950 và dùng để trả tiền ở đâu?', o: ['Nhà hàng', 'Trạm xăng', 'Siêu thị'] },
+  id: 'a2-p1-46', level: 'A2', pass: 1, n: 46, rev: 2,
+  title: 'Half a Lottery Ticket',
+  image: { q: 'New York pizzeria interior | pizzeria New York | pizza restaurant New York', auto: true },
+  topic: 'work', era: '1984', year: 1984, region: 'Yonkers, New York',
+  predict: { q: 'Năm 1984, một cảnh sát Mỹ ăn tối xong và nói đùa với cô phục vụ. Thay vì tiền boa, ông đề nghị cho cô thứ gì?', o: ['Một nửa tờ vé số của ông', 'Chiếc xe cũ của ông', 'Một chiếc bánh pizza'] },
   targets: ['cash', 'credit', 'check', 'tip', 'apply', 'arrangement', 'any', 'better', 'attractive'],
   text: [
     [
-      ["Imagine that you finish a nice dinner in a restaurant, the waiter brings the {check}, and you find that your wallet is at home.", "Hãy tưởng tượng bạn vừa ăn xong một bữa tối ngon ở nhà hàng, người phục vụ mang hóa đơn đến, và bạn nhận ra ví tiền để ở nhà."],
-      ["According to the company Diners Club, this happened to a businessman called Frank McNamara in New York in 1949.", "Theo công ty Diners Club, chuyện này đã xảy ra với một doanh nhân tên Frank McNamara ở New York năm 1949."],
-      ["The story says that he had no {cash}, and that this gave him an idea: a card that lets you eat now and pay later.", "Câu chuyện kể rằng ông không có tiền mặt, và điều này cho ông một ý tưởng: một tấm thẻ cho phép ăn trước, trả tiền sau."],
-      ["Not everybody believes the story: in 2008, a book about the {credit} card said that it probably never happened.", "Không phải ai cũng tin câu chuyện ấy: năm 2008, một cuốn sách về thẻ tín dụng nói rằng có lẽ nó chưa từng xảy ra."],
-      ["But the card was real.", "Nhưng tấm thẻ thì có thật."]
+      ["On Friday, March 30, 1984, Robert Cunningham went to his favorite pizza restaurant.", "Thứ Sáu, ngày 30 tháng 3 năm 1984, Robert Cunningham tới tiệm pizza ưa thích."],
+      ["It was Sal’s, in Yonkers, a city just north of New York.", "Đó là tiệm Sal’s ở Yonkers, một thành phố ngay phía bắc New York."],
+      ["He was fifty-five and worked for the police in the next town.", "Ông năm mươi lăm tuổi và làm cảnh sát ở thị trấn bên cạnh."],
+      ["He had eaten at Sal’s for years, and he usually had the same plate of pasta.", "Ông đã ăn ở Sal’s nhiều năm, và thường gọi cùng một đĩa mì."],
+      ["The waitress was Phyllis Penzo, who had worked there for twenty-four years.", "Người phục vụ là Phyllis Penzo, đã làm ở đó hai mươi bốn năm."],
+      ["They were old friends, and they always talked and laughed.", "Họ là bạn cũ, và lúc nào cũng nói chuyện, cười đùa."]
     ],
     [
-      ["In 1950, McNamara and Ralph Sneider started the Diners Club.", "Năm 1950, McNamara và Ralph Sneider thành lập câu lạc bộ Diners Club."],
-      ["Members could sign for their meal and pay for it later, once a month.", "Hội viên có thể ký nhận bữa ăn và trả tiền sau, mỗi tháng một lần."],
-      ["The club had an {arrangement} with restaurants: the restaurants paid the club 7 percent of each meal, and each member paid $3 a year.", "Câu lạc bộ có thỏa thuận với các nhà hàng: nhà hàng trả cho câu lạc bộ 7 phần trăm giá mỗi bữa ăn, và mỗi hội viên trả 3 đô la một năm."],
-      ["This {arrangement} was {attractive} for the restaurants too, because members often came back and spent more.", "Thỏa thuận này cũng hấp dẫn với các nhà hàng, vì hội viên thường quay lại và chi nhiều hơn."],
-      ["At first, there were only 27 restaurants and 200 members, and most of the members were friends of the two men.", "Lúc đầu chỉ có 27 nhà hàng và 200 hội viên, và phần lớn hội viên là bạn bè của hai người."],
-      ["But the idea was {attractive}, and after one year, about 20,000 people used the card.", "Nhưng ý tưởng ấy hấp dẫn, và sau một năm, khoảng 20.000 người dùng tấm thẻ."],
-      ["In Los Angeles, a man called Alfred Bloomingdale had a similar club, and soon the two clubs became one.", "Ở Los Angeles, một người tên Alfred Bloomingdale có một câu lạc bộ tương tự, và chẳng bao lâu hai câu lạc bộ sáp nhập làm một."],
-      ["Bloomingdale believed that one day, plastic cards would take the place of {cash}.", "Bloomingdale tin rằng một ngày nào đó, thẻ nhựa sẽ thay thế tiền mặt."],
-      ["About eight years later, American Express started its own cards, and Bank of America started a card that later became Visa.", "Khoảng tám năm sau, American Express ra mắt thẻ riêng, và Bank of America ra mắt một loại thẻ sau này trở thành Visa."]
+      ["That day, Robert had a lottery ticket on the table.", "Hôm đó, Robert có một tờ vé số trên bàn."],
+      ["He had to choose six numbers, but he had not chosen them yet.", "Ông phải chọn sáu số, nhưng vẫn chưa chọn."],
+      ["“You pick three, and I will pick three,” was his idea.", "Ý của ông là: “Cô chọn ba số, tôi chọn ba số.”"],
+      ["Phyllis took the date of her daughter’s wedding and the month when her granddaughter was born.", "Phyllis lấy ngày cưới của con gái và tháng sinh của cháu gái."],
+      ["So her numbers were 7, 29 and 9.", "Vậy là các số của bà là 7, 29 và 9."],
+      ["Robert took the first three numbers that came to him.", "Robert lấy ba số đầu tiên nảy ra trong đầu."]
     ],
     [
-      ["Today, you can {apply} for a {credit} card online in a few minutes.", "Ngày nay, bạn có thể đăng ký thẻ tín dụng trực tuyến trong vài phút."],
-      ["When you {apply}, the bank looks at how much money you earn and how you have paid in the past.", "Khi bạn đăng ký, ngân hàng kiểm tra bạn kiếm được bao nhiêu và trước đây bạn trả tiền thế nào."],
-      ["In 1967, four banks in California started another card, and 12 years later, it became MasterCard.", "Năm 1967, bốn ngân hàng ở California ra mắt một loại thẻ khác, và 12 năm sau nó trở thành MasterCard."],
-      ["More than 75 percent of Americans have at least one {credit} card, and in 2012, people in the United States used their {credit} cards 26.2 billion times.", "Hơn 75 phần trăm người Mỹ có ít nhất một thẻ tín dụng, và năm 2012, người dân Mỹ đã quẹt thẻ tín dụng 26,2 tỷ lần."],
-      ["So is a card {any} {better} than {cash}?", "Vậy thẻ có tốt hơn chút nào so với tiền mặt không?"],
-      ["For big things and for travel, a card often works {better}, because you do not have to carry a lot of {cash}.", "Với những món đồ lớn và khi đi du lịch, thẻ thường tiện hơn, vì bạn không phải mang theo nhiều tiền mặt."],
-      ["But if you do not pay on time, {credit} becomes very expensive, so it is not {any} cheaper in the end.", "Nhưng nếu bạn không trả đúng hạn, tín dụng trở nên rất đắt, nên rốt cuộc nó chẳng rẻ hơn chút nào."]
+      ["After the meal, she brought the {check}.", "Ăn xong, bà mang hóa đơn tới."],
+      ["In America, the {tip} is an important part of a waitress’s pay.", "Ở Mỹ, tiền boa là một phần quan trọng trong thu nhập của người phục vụ."],
+      ["Robert usually left a few dollars in {cash}, and he said himself that he was not a big tipper.", "Robert thường để lại vài đô la tiền mặt, và chính ông nói mình không phải người boa nhiều."],
+      ["Now he gave her a choice, half as a joke.", "Giờ ông cho bà chọn, nửa đùa nửa thật."],
+      ["Which would she like {better}: her usual {tip}, or half of the ticket?", "Bà thích cái nào hơn: tiền boa như mọi khi, hay một nửa tờ vé số?"]
     ],
     [
-      ["Cards changed how we pay, but one old custom is still here: the {tip}.", "Thẻ đã thay đổi cách chúng ta trả tiền, nhưng một phong tục cũ vẫn còn: tiền boa."],
-      ["A {tip} is extra money that you give to say thank you, and the rules are very different from country to country.", "Tiền boa là khoản tiền thêm bạn đưa để cảm ơn, và quy tắc rất khác nhau giữa các nước."],
-      ["In the United States, people usually leave 15 percent or more when they pay the {check} in a restaurant.", "Ở Mỹ, người ta thường để lại 15 phần trăm hoặc hơn khi thanh toán hóa đơn ở nhà hàng."],
-      ["In an American restaurant, you can say: “Can we have the {check}, please?”", "Ở nhà hàng Mỹ, bạn có thể nói: “Cho chúng tôi xin hóa đơn.”"],
-      ["In Britain and France, restaurants usually expect about 10 to 15 percent, but first, look at the bill: if it has a service charge, the {tip} is already {included}.", "Ở Anh và Pháp, nhà hàng thường mong khoảng 10 đến 15 phần trăm, nhưng trước hết hãy xem hóa đơn: nếu có phí phục vụ, tiền boa đã được tính vào."],
-      ["In Japan, China and South Korea, people do not usually leave a {tip}, and it can even look {rude}, because workers get a normal salary.", "Ở Nhật, Trung Quốc và Hàn Quốc, người ta thường không để tiền boa, và việc đó thậm chí có thể bị coi là thô lỗ, vì người làm đã có lương bình thường."],
-      ["In Vietnam, you should look at the bill first, and if there is no service charge, about 10 percent is fine.", "Ở Việt Nam, bạn nên xem hóa đơn trước, và nếu không có phí phục vụ, khoảng 10 phần trăm là ổn."],
-      ["In Australia, you do not usually need to leave a {tip} in a coffee shop, but in a nice restaurant, 10 to 15 percent is polite.", "Ở Úc, bạn thường không cần để tiền boa ở quán cà phê, nhưng ở nhà hàng sang, 10 đến 15 phần trăm là lịch sự."],
-      ["In Indonesia, Malaysia and Singapore, a 10 percent {tip} is often part of the bill already.", "Ở Indonesia, Malaysia và Singapore, khoản boa 10 phần trăm thường đã nằm sẵn trong hóa đơn."],
-      ["Many guides say that it is {better} to leave a {tip} in local {cash}, not on a card.", "Nhiều cẩm nang nói rằng tốt hơn nên để tiền boa bằng tiền mặt địa phương, chứ không phải qua thẻ."],
-      ["The same rule does not {apply} everywhere, so when you are not sure, ask a local person.", "Không phải nơi nào cũng áp dụng cùng một quy tắc, nên khi không chắc, hãy hỏi người địa phương."],
-      ["And maybe, before your next dinner, make sure that your wallet is in your pocket.", "Và có lẽ, trước bữa tối tiếp theo, hãy kiểm tra xem ví đã ở trong túi chưa."]
+      ["Was half a ticket {any} {better} than two or three dollars?", "Một nửa tờ vé có tốt hơn hai ba đô la chút nào không?"],
+      ["Not if you like numbers.", "Không, nếu bạn thích con số."],
+      ["The chance to win was about one in 3.5 million, so the offer was not very {attractive}.", "Cơ hội trúng là khoảng một phần 3,5 triệu, nên lời đề nghị không hấp dẫn lắm."],
+      ["But Phyllis wanted to take a chance.", "Nhưng Phyllis muốn thử vận may."],
+      ["She laughed and said yes.", "Bà cười và đồng ý."],
+      ["Robert paid the {check}, left no {tip} and went out.", "Robert trả hóa đơn, không để lại tiền boa và đi ra."],
+      ["They signed no paper, because it was only a friendly {arrangement}.", "Họ không ký giấy tờ gì, vì đó chỉ là một thỏa thuận vui giữa bạn bè."],
+      ["Phyllis went back to work and forgot it.", "Phyllis quay lại làm việc và quên mất chuyện đó."]
+    ],
+    [
+      ["On Saturday night, Robert looked at the winning numbers.", "Tối thứ Bảy, Robert xem các số trúng thưởng."],
+      ["The first one was right, and so was the next one.", "Số đầu tiên đúng, và số tiếp theo cũng đúng."],
+      ["All six were right!", "Cả sáu số đều đúng!"],
+      ["He did not believe it, so his wife, Gina, looked too.", "Ông không tin, nên vợ ông, Gina, cũng xem lại."],
+      ["On Monday, the lottery office told him that nobody else had those numbers.", "Thứ Hai, văn phòng xổ số báo cho ông rằng không ai khác có các số đó."],
+      ["The prize was six million dollars.", "Giải thưởng là sáu triệu đô la."]
+    ],
+    [
+      ["Now stop for a moment and think about it.", "Giờ hãy dừng một chút và nghĩ xem."],
+      ["The ticket was his, and he had paid for it.", "Tờ vé là của ông, và ông đã trả tiền mua."],
+      ["Their {arrangement} was a joke over a plate of pasta.", "Thỏa thuận của họ chỉ là câu đùa bên đĩa mì."],
+      ["No law {applied=apply} to it, and Phyllis did not even remember it.", "Không luật nào áp dụng cho nó, và Phyllis còn chẳng nhớ."],
+      ["If he said nothing, nobody would know.", "Nếu ông không nói gì, sẽ không ai biết."],
+      ["Three million dollars is an {attractive} reason to forget.", "Ba triệu đô la là một lý do hấp dẫn để quên đi."]
+    ],
+    [
+      ["But Robert told her, and he gave her half.", "Nhưng Robert nói cho bà biết, và chia cho bà một nửa."],
+      ["“It’s her {tip},” he said to the newspapers.", "“Đó là tiền boa của cô ấy,” ông nói với báo chí."],
+      ["He also {credited=credit} her with half of the work: she had picked three of the six numbers.", "Ông cũng ghi công bà một nửa: bà đã chọn ba trong sáu số."],
+      ["The idea was his, and the luck was theirs.", "Ý tưởng là của ông, còn may mắn là của cả hai."],
+      ["His wife agreed with him.", "Vợ ông đồng ý với ông."],
+      ["No waitress had ever been {tipped=tip} {better}.", "Chưa có người phục vụ nào từng được boa hậu hơn."]
+    ],
+    [
+      ["They did not get a big bag of {cash}.", "Họ không nhận một bao tiền mặt lớn."],
+      ["The lottery paid the money slowly, over twenty years.", "Xổ số trả tiền dần dần, trong hai mươi năm."],
+      ["Each of them got about 143,000 dollars a year before tax.", "Mỗi người nhận khoảng 143.000 đô la một năm, trước thuế."],
+      ["Robert wanted to make his house bigger, and Phyllis wanted to buy a house with her husband.", "Robert muốn mở rộng nhà, còn Phyllis muốn mua nhà với chồng."]
+    ],
+    [
+      ["Ten years later, Hollywood made a film from the story.", "Mười năm sau, Hollywood làm một bộ phim từ câu chuyện này."],
+      ["In the film, the policeman and the waitress fall in love.", "Trong phim, viên cảnh sát và cô phục vụ yêu nhau."],
+      ["That part is not true: both of them were happily married to other people.", "Phần đó không có thật: cả hai đều đã có gia đình và hạnh phúc."],
+      ["Is the film {any} more interesting than the real story?", "Bộ phim có thú vị hơn câu chuyện thật chút nào không?"],
+      ["I do not think so.", "Tôi không nghĩ vậy."],
+      ["Love makes people do strange things, and everybody has seen that in films.", "Tình yêu khiến người ta làm những chuyện lạ, và ai cũng đã thấy điều đó trên phim."],
+      ["But have you ever met a man who gave away three million dollars because he had said so?", "Nhưng bạn đã bao giờ gặp một người cho đi ba triệu đô la chỉ vì mình đã nói thế chưa?"],
+      ["The newspapers {credited=credit} the two friends with some very good luck.", "Báo chí nói hai người bạn gặp may lớn."],
+      ["I would {credit} Robert with something better than luck.", "Còn tôi muốn ghi công Robert vì một điều tốt hơn cả may mắn."],
+      ["A small rule {applied=apply} here, and you will not find it in a law book.", "Một quy tắc nhỏ được áp dụng ở đây, và bạn sẽ không tìm thấy nó trong sách luật."],
+      ["A deal is a deal.", "Đã hứa là làm."]
     ]
   ],
-  gloss: { similar: 'tương tự', plastic: 'nhựa', billion: 'tỷ', waiter: 'người phục vụ (bàn)', wallet: 'cái ví', businessman: 'doanh nhân', believes: 'tin', members: 'hội viên', member: 'hội viên', sign: 'ký tên', meal: 'bữa ăn', earn: 'kiếm (tiền)', custom: 'phong tục', expect: 'mong đợi', bill: 'hóa đơn (Anh-Anh)', charge: 'phí (service charge = phí phục vụ)', local: 'địa phương', guides: 'cẩm nang, sách hướng dẫn', pocket: 'túi (áo, quần)' },
-  grammar: [['present-perfect', 'how you have paid in the past'], ['comparatives', 'is a card any better than cash?'], ['comparatives', 'it is not any cheaper in the end'], ['modals-obligation', 'you do not have to carry a lot of cash'], ['modals-obligation', 'you should look at the bill first'], ['first-conditional', 'if you do not pay on time, credit becomes very expensive'], ['relative-clauses', 'a card that lets you eat now and pay later'], ['quantifiers', 'at least one credit card']],
-  practiceNote: 'Bài về tiền bạc, gần với đời sống và công tác nước ngoài, nên phần hiểu bài phân biệt rõ câu chuyện “có thể chưa từng xảy ra” với sự thật về Diners Club, hỏi về thỏa thuận 7 phần trăm, và về quy tắc tiền boa ở từng nước. Từ vựng: cash, credit, the check (Anh-Mỹ) và the bill (Anh-Anh), tip (cũng là “đầu dò” và “lời khuyên”), apply FOR, any better. Ngữ pháp: so sánh với any, should, do not have to, câu điều kiện loại 1.',
+  gloss: { 'lottery': 'xổ số', 'eaten': 'ăn (V3 của eat)', 'chosen': 'chọn (V3 của choose)', 'pasta': 'mì Ý', 'waitress': 'nữ phục vụ', 'granddaughter': 'cháu gái', 'prize': 'giải thưởng', 'tipper': 'người cho tiền boa', 'tax': 'thuế', 'deal': 'thỏa thuận', 'tipped': 'cho tiền boa', 'Hollywood': 'kinh đô phim Mỹ', 'plate': 'đĩa', 'pick': 'chọn', 'picked': 'chọn', 'married': 'đã kết hôn', 'winning': 'trúng thưởng' },
+  grammar: [['present-perfect', 'everybody has seen that in films'], ['present-perfect', 'But have you ever met a man'], ['past-perfect', 'he had not chosen them yet'], ['past-perfect', 'No waitress had ever been tipped better'], ['relative-clauses', 'a man who gave away three million dollars'], ['modals-obligation', 'He had to choose six numbers'], ['comparatives', 'Is the film any more interesting than the real story'], ['comparatives', 'Robert wanted to make his house bigger'], ['past-simple', 'They signed no paper']],
+  practiceNote: 'Chuyện thật ở Yonkers, New York, năm 1984; phim It Could Happen to You (1994) dựa trên chuyện này. Ngữ pháp chính: hiện tại hoàn thành với ever, never, yet.',
   practice: [
-    { t: 'mc', k: 'c:main', q: 'What is the story mainly about?', o: [['How the first popular credit card started, and how tipping is different in different countries', 'Đúng: Diners Club năm 1950 ở nửa đầu, quy tắc tiền boa ở nửa sau.'], ['How to open a restaurant in New York', 'Sai: nhà hàng chỉ là nơi câu chuyện bắt đầu.'], ['Why cash is better than cards', 'Sai: bài không kết luận vậy; còn nói thẻ tiện hơn khi mua đồ lớn và đi xa.']], a: 0, why: 'Bài kể chuyện Diners Club năm 1950 và quy tắc tiền boa ở các nước.', ref: 'Cards changed how we pay' },
-    { t: 'mc', k: 'c:story', q: 'Is the story about McNamara’s forgotten wallet certainly true?', o: [['No, a 2008 book says that it probably never happened.', 'Đúng: “Not everybody believes the story” — cuốn sách năm 2008 nói nó có lẽ không xảy ra.'], ['Yes, everybody agrees.', 'Sai: bài nói rõ không phải ai cũng tin.'], ['Yes, there is a photo of it.', 'Sai: bài không nhắc đến ảnh nào.']], a: 0, why: '“According to the company…” và “The story says…” báo đây là lời kể của một bên, không phải sự thật đã kiểm chứng.', ref: 'Not everybody believes the story' },
-    { t: 'mc', k: 'c:deal', q: 'What was the arrangement between the club and the restaurants?', o: [['The restaurants paid the club 7 percent of each meal.', 'Đúng: “the restaurants paid the club 7 percent of each meal”.'], ['The club paid the restaurants $3 a year.', 'Sai: 3 đô là phí mỗi HỘI VIÊN trả cho câu lạc bộ mỗi năm.'], ['The meals were free for members.', 'Sai: hội viên ký trước và trả tiền sau, mỗi tháng một lần.']], a: 0, why: 'Nhà hàng trả 7%, hội viên trả 3 đô la/năm.', ref: 'the restaurants paid the club 7 percent of each meal' },
-    { t: 'match', k: 'c:numbers', q: 'Match each number with what it shows.', pairs: [['27', 'restaurants at the start'], ['200', 'members at the start'], ['20,000', 'people who used the card after one year'], ['75 percent', 'Americans with at least one credit card']], why: 'Các con số trong bài.' },
-    { t: 'mc', k: 'c:japan', q: 'Why can a tip look rude in Japan?', o: [['Workers get a normal salary and do not depend on tips.', 'Đúng: “because workers get a normal salary.”'], ['The bill already has a service charge.', 'Sai: phí dịch vụ trên hóa đơn là chuyện ở Anh, Pháp hay Việt Nam; ở Nhật, tiền boa có thể bị coi là bất lịch sự vì người làm đã có lương bình thường.'], ['It is against the law.', 'Sai: bài chỉ nói nó “can even look rude”, không nói luật cấm.']], a: 0, why: 'Người làm đã có lương bình thường.', ref: 'because workers get a normal salary' },
-    { t: 'mc', k: 'c:tf', q: 'True or false? “In Britain, the bill sometimes includes the tip already.”', o: [['True', 'Đúng: hãy xem hóa đơn trước: có phí phục vụ thì tiền boa đã được tính.'], ['False', 'Sai: câu này đúng với bài. Hãy xem hóa đơn trước: có phí phục vụ thì tiền boa đã được tính.']], a: 0, why: 'Hãy xem hóa đơn trước: có phí phục vụ thì tiền boa đã được tính.', ref: 'the tip is already included' },
-    { t: 'mc', k: 'c:infer', q: 'When can a credit card become more expensive than cash?', o: [['When you do not pay on time', 'Đúng: “if you do not pay on time, credit becomes very expensive”.'], ['When you use it for travel', 'Sai: ngược lại — khi đi xa, thẻ thường tiện hơn tiền mặt.'], ['When you leave a tip', 'Sai: bài khuyên để tiền boa bằng tiền mặt, nhưng không nói việc đó làm thẻ đắt hơn.']], a: 0, why: 'Không trả đúng hạn thì tín dụng rất đắt.', ref: 'if you do not pay on time, credit becomes very expensive' },
-    { t: 'dict', k: 'c:listen', a: 'Can we have the check, please?', why: 'Câu hay dùng ở nhà hàng Mỹ; Anh-Anh: Can we have the bill, please?' },
-    { t: 'mc', k: 'w:check', q: 'In an American restaurant, you ask for the ______ when you want to pay.', o: [['check', 'Đúng: the check (Anh-Mỹ) = the bill (Anh-Anh) = hóa đơn.'], ['tip', 'Sai: tip = tiền boa, khoản trả thêm; không phải hóa đơn.'], ['credit', 'Sai nghĩa: credit = tín dụng.']], a: 0, why: 'the check (Anh-Mỹ) = the bill (Anh-Anh) = hóa đơn.', ref: 'pay the check in a restaurant' },
-    { t: 'mc', k: 'w:apply', q: 'Today, you can ______ for a credit card online.', o: [['apply', 'Đúng: apply FOR something = đăng ký, xin (một thẻ, một việc làm).'], ['apply to', 'Sai: apply to + nơi nhận (apply to a bank); thứ mình xin thì dùng apply for.'], ['application', 'Sai từ loại: application là danh từ (đơn đăng ký).']], a: 0, why: 'apply FOR something = đăng ký, xin.', ref: 'you can apply for a credit card online' },
-    { t: 'mc', k: 'w:any', q: 'Is a card ______ better than cash?', o: [['any', 'Đúng: any + so sánh hơn trong câu hỏi = có … hơn chút nào không.'], ['some', 'Sai: câu hỏi với so sánh hơn dùng any, không dùng some.'], ['more', 'Sai: “more better” sai — better đã là so sánh hơn.']], a: 0, why: 'any + so sánh hơn trong câu hỏi: any better = có tốt hơn chút nào không.', ref: 'is a card any better than cash?' },
-    { t: 'mc', k: 'w:cash', q: 'Money in metal pieces and paper notes is ______.', o: [['cash', 'Đúng: cash = tiền mặt (tiền xu và tiền giấy).'], ['credit', 'Sai: credit = tín dụng — mua trước, trả sau.'], ['a check', 'Sai: check = hóa đơn hoặc tờ séc, không phải tiền xu và tiền giấy.']], a: 0, why: 'cash = tiền mặt.', ref: 'he had no cash' },
-    { t: 'mc', k: 'w:attractive', q: 'The idea was ______, and after one year, about 20,000 people used the card.', o: [['attractive', 'Đúng: attractive (tính từ) = hấp dẫn.'], ['attract', 'Sai từ loại: attract là động từ (thu hút).'], ['attraction', 'Sai từ loại: attraction là danh từ (sức hút, điểm tham quan).']], a: 0, why: 'attractive = hấp dẫn.', ref: 'But the idea was attractive' },
-    { t: 'mc', k: 'g:modals-obligation', q: 'With a card, you ______ carry a lot of cash.', o: [['do not have to', 'Đúng: do not have to = không cần phải (có thẻ thì không cần mang nhiều tiền).'], ['must not', 'Sai nghĩa: must not = bị cấm; không ai cấm mang tiền mặt.'], ['should to', 'Sai: sau should không có to.']], a: 0, why: 'do not have to + V = không cần phải.', ref: 'you do not have to carry a lot of cash' },
-    { t: 'mc', k: 'g:first-conditional', q: 'If you do not pay on time, credit ______ very expensive.', o: [['becomes', 'Đúng: sự thật chung → If + hiện tại, + hiện tại đơn; credit số ít → becomes.'], ['will became', 'Sai: sau will dùng V nguyên mẫu (will become).'], ['became', 'Sai thì: câu nói điều luôn đúng ở hiện tại.']], a: 0, why: 'If + hiện tại đơn, + hiện tại đơn / will + V.', ref: 'credit becomes very expensive' },
-    { t: 'mc', k: 'g:present-perfect', q: 'The bank checks how you ______ in the past.', o: [['have paid', 'Đúng: cách bạn trả tiền từ trước đến nay → have + V3.'], ['has paid', 'Sai: chủ ngữ you dùng have.'], ['have pay', 'Sai: sau have cần V3 (paid).']], a: 0, why: 'have/has + V3.', ref: 'how you have paid in the past' },
-    { t: 'mc', k: 'g:relative-clauses', q: 'He wanted a card ______ lets you eat now and pay later.', o: [['that', 'Đúng: that thay cho a card (vật) và làm chủ ngữ của lets.'], ['who', 'Sai: who dùng cho người.'], ['where', 'Sai: where dùng cho nơi chốn.']], a: 0, why: 'a card THAT …', ref: 'a card that lets you eat now and pay later' }
+    { t: 'mc', k: 'c:main', q: 'What is this story about?', o: [['A man who kept a small promise', 'Đúng: ông chia một nửa giải thưởng như đã nói.'], ['A waitress who found a ticket', 'Sai: tờ vé là của Robert.'], ['A policeman who lost his money', 'Sai: ông trúng giải.']], a: 0, why: 'Ý chính.', ref: 'A deal is a deal' },
+    { t: 'mc', k: 'c:detail', q: 'How did Phyllis choose her numbers?', o: [['From important dates in her family', 'Đúng: ngày cưới con gái, tháng sinh cháu gái.'], ['From the prices on the menu', 'Sai: bài không nói vậy.'], ['From a book about the lottery', 'Sai: bài không nói vậy.']], a: 0, why: 'Đoạn 2.', ref: 'the date of her daughter’s wedding' },
+    { t: 'mc', k: 'c:why', q: 'Why was the offer “not very attractive”?', o: [['The chance to win was very small.', 'Đúng: khoảng một phần 3,5 triệu.'], ['The ticket was old and dirty.', 'Sai: bài không nói vậy.'], ['Robert wanted her to pay half.', 'Sai: bà không phải trả gì.']], a: 0, why: 'Đoạn 4.', ref: 'about one in 3.5 million' },
+    { t: 'mc', k: 'c:infer', q: 'What does “a deal is a deal” mean here?', o: [['You must do what you said you would do.', 'Đúng: đã hứa thì phải làm.'], ['You must always sign a paper with friends.', 'Sai: họ không ký gì cả.'], ['You should not talk about money at dinner.', 'Sai: bài không nói vậy.']], a: 0, why: 'Đoạn 9.', ref: 'A deal is a deal' },
+    { t: 'mc', k: 'c:tf1', q: 'True or false? “They wrote their arrangement on paper.”', o: [['True', 'Sai: họ không ký giấy tờ gì.'], ['False', 'Đúng: chỉ là lời nói.']], a: 1, why: 'Đoạn 4.' },
+    { t: 'mc', k: 'c:tf2', q: 'True or false? “Robert’s wife agreed to share the money.”', o: [['True', 'Đúng: Gina đồng ý với ông.'], ['False', 'Sai: xem lại đoạn 7.']], a: 0, why: 'Đoạn 7.' },
+    { t: 'mc', k: 'c:tf3', q: 'True or false? “In real life, Robert and Phyllis fell in love.”', o: [['True', 'Sai: chuyện đó chỉ có trong phim.'], ['False', 'Đúng: cả hai đều đã có gia đình.']], a: 1, why: 'Đoạn 9.' },
+    { t: 'dict', k: 'c:listen', a: 'She brought the check.', why: 'brought đọc là /brɔːt/.' },
+    { t: 'mc', k: 'w:check', q: 'Can we have the ______, please? We want to pay. (= hóa đơn)', o: [['check', 'Đúng: Mỹ gọi là check, Anh gọi là bill.'], ['tip', 'Sai nghĩa: tip = tiền boa.'], ['cash', 'Sai nghĩa: cash = tiền mặt.']], a: 0, why: 'check = hóa đơn ở nhà hàng.', ref: 'Robert paid the check' },
+    { t: 'gap', k: 'w:cash', q: 'I have no ______ with me. Can I pay by card? (= tiền mặt)', a: 'cash', why: 'cash = tiền giấy, tiền xu.', ref: 'a few dollars in cash' },
+    { t: 'gap', k: 'w:any', q: 'Is the new restaurant ______ better than the old one? (= chút nào)', a: 'any', why: 'any + so sánh hơn trong câu hỏi.', ref: 'Is the film any more interesting' },
+    { t: 'match', k: 'w:set', q: 'Match the words with their meanings.', pairs: [['tip', 'extra money for a waiter'], ['arrangement', 'a plan that two people agree on'], ['attractive', 'so good that people want it'], ['apply', 'to be true for a person or a thing']], why: 'tip = tiền boa; arrangement = thỏa thuận; attractive = hấp dẫn; apply = áp dụng.' }
   ],
-  extra: [],
-  write: { vi: 'Bạn thường trả tiền bằng tiền mặt, thẻ hay ví điện tử? Có để lại tiền boa không? Viết 2–4 câu, cố dùng các từ dưới đây.', use: ['cash', 'credit', 'tip', 'better'], model: 'I usually pay by phone, but I always carry some cash for small shops. I do not have a credit card yet. When I travel for work, a card works better than cash. In Vietnam, I sometimes leave a small tip for the driver.' },
-  fact: { card: 'Năm 1950, Frank McNamara và Ralph Sneider lập Diners Club, thẻ cho phép ăn ở nhà hàng trước, trả sau: nhà hàng trả câu lạc bộ 7%, hội viên trả 3 đô la/năm; lúc đầu có 27 nhà hàng và 200 hội viên, một năm sau khoảng 20.000 người dùng. Câu chuyện “quên ví năm 1949” có thể chỉ là giai thoại. Quy tắc tiền boa khác nhau: Mỹ khoảng 15% trở lên; Nhật thường không boa.',
-    bonus: 'In its second year, the Diners Club made about $60,000 and opened in Canada, Cuba and France.', bonusSrc: 'Business Insider — The credit card was invented by a man who forgot his wallet at dinner' },
+  extra: [
+    { t: 'mc', k: 'g:present-perfect', q: '______ you ever won a prize?', o: [['Have', 'Đúng: Have + you + ever + V3.'], ['Did', 'Sai: did đi với V nguyên thể (win).'], ['Are', 'Sai: are không đi với won ở đây.']], a: 0, why: 'Have you ever + V3?', ref: 'have you ever met a man' },
+    { t: 'order', k: 'g:present-perfect', a: 'I have never bought a lottery ticket.', why: 'have + never + V3.', ref: 'everybody has seen that in films' },
+    { t: 'error', k: 'g:present-perfect', q: 'She has work here for twenty-four years.', wrong: 'work', fix: 'worked', why: 'has + V3: has worked.' }
+  ],
+  write: { vi: 'Nếu là Robert, bạn sẽ nói cho Phyllis biết không? Bạn đã từng giữ (hoặc quên) một lời hứa nhỏ chưa? Viết 3–4 câu tiếng Anh. Cố dùng các từ dưới đây.', use: ['arrangement', 'tip', 'attractive', 'have'], model: 'I have never won the lottery, but I have made a small arrangement with my brother. If one of us wins, we will share the money. Three million dollars is very attractive, but my brother is more important. And I always leave a tip, just to be sure.' },
+  fact: { card: 'Năm 1984, cảnh sát Robert Cunningham cho cô phục vụ Phyllis Penzo chọn: tiền boa hay nửa tờ vé số. Tờ vé trúng 6 triệu đô la, và ông chia đúng một nửa dù không có giấy tờ nào.',
+    bonus: 'The winning numbers were 7, 9, 21, 28, 29 and 43.', bonusSrc: 'Lincoln Parish Journal' },
   sources: [
-    { t: 'Business Insider — The credit card was invented by a man who forgot his wallet at dinner', u: 'https://web.archive.org/web/20240920011600/https://www.businessinsider.in/the-credit-card-was-invented-by-a-man-who-forgot-his-wallet-at-dinner/articleshow/46436925.cms' },
-    { t: 'Capital One — A Guide to Tipping Around the World', u: 'https://www.capitalone.com/bank/money-management/travel/do-you-tip/' }
+    { t: 'Lincoln Parish Journal — What a tip!', u: 'https://lincolnparishjournal.com/2022/04/07/what-a-tip/' },
+    { t: 'UPI, April 2, 1984 — Waitress gets $3 million tip', u: 'https://www.upi.com/Archives/1984/04/02/Waitress-gets-3-million-tip/3655449730000/' },
+    { t: 'Snopes — Lottery ticket tip', u: 'https://www.snopes.com/luck/lottery.asp' }
   ],
-  note: 'Diners Club (Business Insider, một nguồn): Diners Club kể ý tưởng đến với McNamara năm 1949 ở một nhà hàng New York khi ông quên ví; sách của Jonathan Levine năm 2008 cho rằng chuyện “bữa tối đầu tiên” không xảy ra — bài viết ghi rõ là “câu chuyện kể”; lập năm 1950 cùng Ralph Sneider; hội viên ký nhận và trả sau; nhà hàng trả 7%, hội viên 3 đô la/năm; 27 nhà hàng, 200 hội viên, phần lớn là bạn bè; khoảng 20.000 người sau năm đầu; năm thứ hai lãi khoảng 60.000 đô la, mở ở Canada, Cuba, Pháp; khoảng tám năm sau American Express và Bank of America (BankAmericard, sau là Visa) ra thẻ; hơn 75% người Mỹ có ít nhất một thẻ; Alfred Bloomingdale với câu lạc bộ Dine and Sign ở Los Angeles sáp nhập, ông tin thẻ nhựa sẽ thay tiền; năm 1967 bốn ngân hàng California lập MasterCharge, 12 năm sau thành MasterCard; năm 2012 có 26,2 tỷ giao dịch thẻ tín dụng ở Mỹ. Tiền boa (Capital One, một nguồn): Anh và Pháp 10–15%, có phí phục vụ thì đã gồm tiền boa; Nhật, Trung Quốc, Hàn Quốc không boa, có thể bị coi là thô lỗ vì nhân viên có lương; Việt Nam xem hóa đơn trước, nếu chưa có thì khoảng 10%; nên boa bằng tiền mặt địa phương; nơi du lịch ở châu Âu có khi mong 15% kiểu Mỹ; Úc: quán cà phê không cần boa, nhà hàng sang 10–15%; Indonesia, Malaysia, Singapore thường đã có 10% trong hóa đơn. Kiến thức phổ thông, không lấy từ các nguồn trên: hội viên trả mỗi tháng một lần; nhà hàng có lợi vì hội viên quay lại; đăng ký thẻ trực tuyến và ngân hàng kiểm tra thu nhập, lịch sử trả nợ; thẻ tín dụng đắt nếu trả trễ; ở Mỹ thường boa 15% trở lên ở nhà hàng.',
-  verified: '2026-11-13'
+  note: 'Lincoln Parish Journal (dẫn báo tháng 4/1984): ngày, tuổi 55, mỗi người chọn ba số và cách chọn, tỉ lệ 1/3.529.562, không để tiền boa, vợ Gina, văn phòng xổ số ngày thứ Hai, không có nghĩa vụ pháp lý. UPI (trích đoạn): “It’s her tip”, món mì. Snopes: 24 năm làm phục vụ (UPI ghi 19 năm ở Sal’s), bà cười rồi quên, 142.857,50 đô la mỗi năm. The Yonkers Ledger (trích đoạn): dự định mở rộng nhà, mua nhà. Các nguồn kể khác nhau về lúc ông báo tin (đến tiệm tối thứ Bảy hoặc gọi điện sáng Chủ nhật), nên bài không nói. Phim It Could Happen to You (1994): kiến thức phổ thông.',
+  verified: '2026-12-26'
 });

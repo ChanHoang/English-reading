@@ -18,7 +18,7 @@ EI.reading({
   text: [
     [
       ["In the nineteenth century, many big houses in England had two worlds.", "Vào thế kỷ 19, nhiều ngôi nhà lớn ở Anh có hai thế giới."],
-      ["The family lived {upstairs}, in rooms with nice furniture and big windows.", "Gia đình chủ nhà sống ở tầng trên, trong những căn phòng có đồ đạc đẹp và cửa sổ lớn."],
+      ["The family lived {upstairs}, in rooms with nice {furniture} and big windows.", "Gia đình chủ nhà sống ở tầng trên, trong những căn phòng có đồ đạc đẹp và cửa sổ lớn."],
       ["The servants worked {downstairs}, in the kitchen, and they often slept in small rooms under the {roof}.", "Người hầu làm việc ở tầng dưới, trong bếp, và họ thường ngủ trong những căn phòng nhỏ dưới mái nhà."],
       ["They used the {back} door and the {back} stairs, so the family did not see them very often.", "Họ dùng cửa sau và cầu thang sau, nên gia đình chủ nhà không thường xuyên nhìn thấy họ."]
     ],

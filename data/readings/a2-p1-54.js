@@ -27,7 +27,7 @@ EI.reading({
       ["Your boss has a big {conference} at nine o’clock, and he needs a letter.", "Sếp bạn có một hội nghị lớn lúc chín giờ, và ông cần một lá thư."],
       ["You have typed almost the whole page, and then your finger hits the wrong key.", "Bạn đã gõ gần hết trang, rồi ngón tay bạn gõ nhầm phím."],
       ["There is no computer, so you cannot just take the letter away.", "Không có máy tính, nên bạn không thể xóa chữ đó đi."],
-      ["A dirty shirt goes in the {washing}, but a dirty page goes in the bin.", "Áo bẩn thì cho vào đống đồ giặt, còn trang giấy bẩn thì cho vào thùng rác."],
+      ["A dirty shirt goes in the {washing}, but a dirty page goes in the {bin}.", "Áo bẩn thì cho vào đống đồ giặt, còn trang giấy bẩn thì cho vào thùng rác."],
       ["You must start again from the first word.", "Bạn phải bắt đầu lại từ chữ đầu tiên."]
     ],
     [

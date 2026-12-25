@@ -41,7 +41,7 @@ EI.reading({
       ["Or he could write angry messages on the internet.", "Hoặc anh có thể viết những dòng giận dữ trên mạng."],
       ["He thought about both, and then he chose an {alternative}: his own two hands.", "Anh nghĩ tới cả hai, rồi chọn một cách khác: đôi tay của chính mình."],
       ["He talked to a neighbor, Harbansh Mathur, who was eighty-four years old.", "Anh nói chuyện với một người hàng xóm, Harbansh Mathur, tám mươi tư tuổi."],
-      ["In October, the young man and the old man walked down to the beach and began to pick up rubbish.", "Tháng 10, người trẻ và người già đi xuống bãi biển và bắt đầu nhặt rác."]
+      ["In October, the young man and the old man walked down to the beach and began to pick up {rubbish}.", "Tháng 10, người trẻ và người già đi xuống bãi biển và bắt đầu nhặt rác."]
     ],
     [
       ["It looked stupid.", "Trông thật ngớ ngẩn."],

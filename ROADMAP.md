@@ -218,3 +218,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.46.7** (2026-12-26): sửa đáp án sai ở chín chỗ trong nhiệm vụ “Sửa lời kể” của sáu bài A2 vừa viết lại.
 - **v0.47** (2026-12-26): mỗi chuyện có một bản kể trong nửa phút bằng tiếng Anh dễ: lời kể mẫu sau Practice, bản dễ trước bài B1/B2, và One-minute stories để nghe lại các chuyện đã đọc; sửa 24 đáp án sai ở sáu bài B2.
 - **v0.47.1** (2026-12-26): hai chuyện mới thay hai bài giống sách giáo khoa (ly Sourtoe, phim bị cấm vì quá hài); nút “Say it first” trong lời kể mẫu: nhìn tiếng Việt, nói tiếng Anh, bấm để so.
+- **v0.47.2** (2026-12-26): bài chính tả Anh – Mỹ thành chuyện tổng thống Mỹ ra lệnh viết “thru” năm 1906.

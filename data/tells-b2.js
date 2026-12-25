@@ -378,12 +378,12 @@ EI.missions(`
 ~ Before that, one ton cost almost six dollars, and now it was sixteen cents! | Trước đó một tấn tốn gần sáu đô la, giờ còn mười sáu xu!
 ~ That is why your things from far away are so cheap. | Vì vậy đồ từ nơi xa về tới tay bạn mới rẻ đến thế.
 # b2-p1-55
-~ Is it color or colour? | Viết là color hay colour?
-~ Both are right, it depends on where you are. | Cả hai đều đúng, tùy bạn đang ở đâu.
-~ An American called Webster wanted his country to have its own spelling, so he took out some letters. | Một người Mỹ tên Webster muốn nước mình có chính tả riêng, nên bỏ bớt vài chữ.
-~ Some of his ideas did not work, and nobody writes “tung” for tongue! | Vài ý của ông không thành, và chẳng ai viết “tung” thay cho tongue!
-~ Australians write “labour” with a u. | Người Úc viết “labour” có chữ u.
-~ But their Labor Party has no u, and nobody really knows why. | Nhưng Đảng Labor của họ lại không có chữ u, và không ai thật sự biết vì sao.
+~ In 1906, the American president said: from today, we write “thru” and not “through”! | Năm 1906, tổng thống Mỹ nói: từ hôm nay, ta viết “thru” chứ không viết “through”!
+~ He had a list of three hundred short words, and a rich friend who paid for the idea. | Ông có một danh sách ba trăm từ ngắn, và một người bạn giàu trả tiền cho ý tưởng này.
+~ The newspapers laughed for months, and they even spelled his name in a funny way. | Báo chí cười suốt mấy tháng, và còn viết tên ông theo kiểu buồn cười.
+~ Then a judge was angry, and then Congress said no. | Rồi một thẩm phán nổi giận, rồi Quốc hội nói không.
+~ So the president gave up. | Thế là tổng thống bỏ cuộc.
+~ But some of the short words stayed, because people liked them. | Nhưng một số từ ngắn vẫn ở lại, vì người ta thích chúng.
 # b2-p1-56
 ~ For more than a thousand years, doctors learned about the body from one old book. | Hơn một nghìn năm, bác sĩ học về cơ thể từ một cuốn sách cổ.
 ~ The man who wrote it had only looked at animals! | Mà người viết chỉ từng xem cơ thể động vật!

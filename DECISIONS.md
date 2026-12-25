@@ -1197,3 +1197,8 @@ Yêu cầu của chủ dự án và cách làm:
 - b1-p1-52 (phản xạ đầu gối) và b2-p1-58 (lịch sử nghĩa của từ) giống bài kiến thức, trái với tiêu chí của chủ dự án. Thay bằng chuyện ly Sourtoe ở Dawson City và chuyện phim Life of Brian bị cấm. Giữ mã bài và từ mục tiêu.
 - Chuyện Life of Brian kể cả hai phía của cuộc tranh cãi và không phán xét niềm tin tôn giáo. Hai chuyện đều ghi trong chú thích chỗ các nguồn không khớp.
 - Lời kể mẫu có thêm nút **Say it first**: chỉ hiện tiếng Việt, người học tự nói câu tiếng Anh rồi bấm để so. Không chấm điểm.
+
+## 122. v0.47.2: bài chính tả Anh – Mỹ thành chuyện (2026-12-26)
+
+- b2-p1-55 vốn là danh sách khác biệt chính tả. Thay bằng chuyện Theodore Roosevelt ra lệnh viết “thru”, “altho” năm 1906. Giữ mã bài, 22 từ mục tiêu, và phần chọn một chuẩn cho báo cáo ở cuối bài.
+- Đánh dấu lần gặp thứ hai cho sáu từ A2, vì chuyện chứa lần gặp cũ đã bị thay (laptop, rubbish, bin, queen, furniture, towel).

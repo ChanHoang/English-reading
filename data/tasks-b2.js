@@ -325,11 +325,11 @@ q: How much did it cost to load loose cargo? | About $5.83 a ton. | many
 q: Who had this idea? | A truck driver named Malcom McLean. | whose
 num: 58 = the boxes on the first trip | 7 = the minutes for each box | 5.83 = the dollars to load a ton by hand | 16 = the cents to load a ton on the first ship, or a little less | 24,000 = the boxes on the latest ships, or a few more
 # b2-p1-55
-note: Two people wrote one report, and the spelling is mixed. Give them three clear rules.
+note: Two people wrote one report, and the spelling is mixed. Give them clear advice.
 n: choose · one standard · and · use · it · in · whole · report = Choose one standard and use it in the whole report.
 n: American English · write · color · and · British English · write · colour = American English writes color, and British English writes colour.
-n: mixed · spelling · look · careless = Mixed spelling looks careless.
-num: 1828 = the year of the American dictionary | 1902 = the first year with the spelling Labor in the party's papers | 1912 = the year from which the party wrote Labor again | 2 = the standards of spelling, British and American
+n: president · order · new · spelling · but · Congress · say no = The president ordered a new spelling, but Congress said no.
+num: 1828 = the year of the American dictionary | 300 = the words in the new list | 142 = the votes against the new spelling | 25 = the votes on the other side | 1920 = the year when the board closed
 # b2-p1-56
 ask: A librarian who shows the old book to visitors
 q: How old was the author? | He was only 28. | much

@@ -31,7 +31,7 @@ EI.reading({
       ["Years later, he told this story on television.", "Nhiều năm sau, ông kể câu chuyện này trên truyền hình."]
     ],
     [
-      ["If you meet a queen, there are many small rules.", "Nếu bạn gặp một nữ hoàng, có rất nhiều quy tắc nhỏ."],
+      ["If you meet a {queen}, there are many small rules.", "Nếu bạn gặp một nữ hoàng, có rất nhiều quy tắc nhỏ."],
       ["A man in the royal family is “{sir},” and the Queen was “ma’am.”", "Đàn ông trong hoàng gia được gọi là “sir”, còn Nữ hoàng là “ma’am”."],
       ["You wait until she speaks first.", "Bạn đợi tới khi bà nói trước."],
       ["You {shake} her hand only if she gives it to you, and you do not hold it for long.", "Bạn chỉ bắt tay nếu bà đưa tay ra, và không nắm lâu."],

@@ -154,7 +154,6 @@ Detroit | 42.33 | -83.05 | b1-p2-12 b2-p2-37
 Caucasus mountains | 43.4 | 40.4 | b1-p2-14
 Riace, Italy | 38.42 | 16.48 | b1-p2-15
 Melbourne, Australia | -37.81 | 144.96 | b1-p2-17
-Canberra, Australia | -35.28 | 149.13 | b2-p1-55
 Jericho, Vermont | 44.50 | -72.99 | b1-p2-21
 Trafalgar, Spain | 36.18 | -6.03 | b1-p2-25
 Christchurch, New Zealand | -43.53 | 172.64 | b1-p2-27
@@ -181,6 +180,7 @@ Cavendish, Vermont | 43.38 | -72.60 | b2-p1-10
 Warsaw, Poland | 52.23 | 21.01 | b2-p1-11
 Dawson City, Canada | 64.06 | -139.43 | b1-p1-52
 Aberystwyth, Wales | 52.42 | -4.08 | b2-p1-58
+Oyster Bay, New York | 40.87 | -73.53 | b2-p1-55
 Gimli, Canada | 50.63 | -96.99 | b2-p1-14
 Halifax, Canada | 44.65 | -63.57 | b2-p1-15
 Hanoi, Vietnam | 21.03 | 105.85 | b2-p1-16

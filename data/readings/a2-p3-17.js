@@ -8,7 +8,7 @@ EI.reading({
   text: [
     [
       ["Look at the top line of letters on your keyboard: Q, W, E, R, T, Y.", "Hãy nhìn dòng chữ trên cùng của bàn phím: Q, W, E, R, T, Y."],
-      ["You see it every day, on your laptop at work and in the keyboard {app} on your phone.", "Bạn thấy nó mỗi ngày, trên laptop ở chỗ làm và trong ứng dụng bàn phím trên điện thoại."],
+      ["You see it every day, on your {laptop} at work and in the keyboard {app} on your phone.", "Bạn thấy nó mỗi ngày, trên laptop ở chỗ làm và trong ứng dụng bàn phím trên điện thoại."],
       ["The order looks like it has no plan at all.", "Thứ tự trông như chẳng theo kế hoạch nào."],
       ["Why is A not next to B?", "Tại sao A không nằm cạnh B?"],
       ["Why is the most common English letter, E, not in the middle?", "Tại sao chữ cái phổ biến nhất trong tiếng Anh, E, không nằm ở giữa?"],

@@ -7,7 +7,7 @@ EI.reading({
   targets: ['coach~v', 'swim~n', 'proper', 'judge'],
   text: [
     [
-      ["In 2000, a young man from Equatorial Guinea, a small country in Africa, arrived in Sydney with a towel and an old pair of shorts.", "Năm 2000, một chàng trai từ Guinea Xích Đạo, một nước nhỏ ở châu Phi, tới Sydney với một chiếc khăn tắm và một cái quần đùi cũ."],
+      ["In 2000, a young man from Equatorial Guinea, a small country in Africa, arrived in Sydney with a {towel} and an old pair of shorts.", "Năm 2000, một chàng trai từ Guinea Xích Đạo, một nước nhỏ ở châu Phi, tới Sydney với một chiếc khăn tắm và một cái quần đùi cũ."],
       ["His name was Eric Moussambani, he was twenty-two, and he was going to swim at the Olympic Games.", "Anh tên là Eric Moussambani, hai mươi hai tuổi, và sắp bơi ở Thế vận hội."],
       ["It was his first trip outside his country.", "Đó là chuyến đi đầu tiên của anh ra khỏi nước mình."],
       ["He went to look at the pool, and he stood still.", "Anh tới xem bể bơi, và đứng sững lại."],

@@ -537,7 +537,7 @@ chat: Tùng
 = What a woman! OK, I am looking for a pin now.
 # a2-p1-54
 fix: Bette was a secretary at a [school|bank|hotel|factory|Cô làm ở một ngân hàng tại Dallas.]. She made mistakes on her new typewriter, and she got her idea from some [lawyers|artists|children|cooks|Các họa sĩ vẽ lên cửa kính, sơn đè lên chỗ sai.]. At home, she put white [milk|paint|soap|sugar|Sơn trắng.] in a small bottle.
-Her son and his friends filled the bottles in the [bank|garage|library|street|Trong ga-ra, một đô la một giờ.]. She lost her job because she wrote the wrong [name|price|day|color|Cô ghi tên công ty của mình dưới lá thư của ngân hàng.] under a letter. In 1979, she [closed|sold|painted|forgot|Bà bán công ty với giá 47,5 triệu đô la.] the company for 47.5 million dollars.
+Her son and his friends filled the bottles in the [bank|garage|library|street|Trong ga-ra, một đô la một giờ.]. She lost her job because she wrote the wrong [price|name|day|color|Cô ghi tên công ty của mình dưới lá thư của ngân hàng.] under a letter. In 1979, she [closed|sold|painted|forgot|Bà bán công ty với giá 47,5 triệu đô la.] the company for 47.5 million dollars.
 # a2-p2-01
 ev: Abebe ran his first marathon. / His old running shoes fell apart. / He won in Rome with no shoes. / Doctors operated on his appendix. / He won in Tokyo.
 chat: Long

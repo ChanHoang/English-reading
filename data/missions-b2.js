@@ -1103,9 +1103,9 @@ chat: Vinh
 - You could measure how much the satellite weighs from the time station’s signal. | Sai: đài phát giờ chỉ giúp ghi thời gian.
 = Turn it around… I like that. I’m going to try it on my boss’s questions, too.
 # b2-p2-32
-fix: In 1957, Alfred Fielding and Marc Chavannes joined two shower curtains with heat, because they wanted to make a new kind of [packaging|wallpaper|raincoat|computer|Họ muốn làm giấy dán tường.]. Nobody wanted it. Instead of giving up, they wrote down more than four [hundred|thousand|million|dozen|Hơn 400 ý tưởng.] possible uses.
-One of these was to keep greenhouses warm, but the test was a [success|failure|joke|secret|Vật liệu giữ nhiệt không đủ tốt.]. The first important customer was IBM, which needed to protect its new [glasses|computers|curtains|trucks|IBM cần bảo vệ máy tính 1401.] on the road. Before that, workers had filled the boxes with old [newspapers|bubbles|pillows|carpets|Trước đó người ta nhét báo cũ, mùn cưa.].
-In 2015, the company showed a new version that is delivered flat. Fans were unhappy, because it does not [pop|burn|bend|float|Khí chuyển sang bong bóng bên cạnh nên không nổ.].
+fix: In 1957, Alfred Fielding and Marc Chavannes joined two shower curtains with heat, because they wanted to make a new kind of [packaging|wallpaper|raincoat|computer|Họ muốn làm giấy dán tường.]. Nobody wanted it. Instead of giving up, they wrote down more than four [thousand|hundred|million|dozen|Hơn 400 ý tưởng.] possible uses.
+One of these was to keep greenhouses warm, but the test was a [success|failure|joke|secret|Vật liệu giữ nhiệt không đủ tốt.]. The first important customer was IBM, which needed to protect its new [glasses|computers|curtains|trucks|IBM cần bảo vệ máy tính 1401.] on the road. Before that, workers had filled the boxes with old [bubbles|newspapers|pillows|carpets|Trước đó người ta nhét báo cũ, mùn cưa.].
+In 2015, the company showed a new version that is delivered flat. Fans were unhappy, because it does not [burn|pop|bend|float|Khí chuyển sang bong bóng bên cạnh nên không nổ.].
 # b2-p2-33
 ev: Rømer helps a French astronomer to time the eclipses in Denmark. / He is invited to Paris. / He tells the Academy that Io will be ten minutes late. / Io comes out of the shadow later than the tables say. / Huygens calculates a speed for light. / An English astronomer finds the same result by another method.
 chat: Hải
@@ -1199,7 +1199,7 @@ chat: Sơn
 + No. It quickly tells you what can scratch what. Just don’t calculate with it. | Đúng: hữu ích để so sánh, không để tính.
 = Then I’m buying a case. And I’m staying away from the beach.
 # b2-p2-42
-fix: In 1956, the chemist Fredric Baur had to find a better potato chip. He did not use slices. He used a dough, so that every chip had [a different|the same|a square|no|Mọi miếng cùng một hình.] form. He chose the shape of a saddle, because it is strong and can be [stacked|rolled|melted|folded|Hình yên ngựa xếp chồng được.].
+fix: In 1956, the chemist Fredric Baur had to find a better potato chip. He did not use slices. He used a dough, so that every chip had [a different|the same|a square|no|Mọi miếng cùng một hình.] form. He chose the shape of a saddle, because it is strong and can be [rolled|stacked|melted|folded|Hình yên ngựa xếp chồng được.].
 At first, the chips had one big problem: they [broke|tasted|smelled|looked|Lúc đầu chúng ăn rất dở.] terrible. Another researcher solved it, and in 1968 they were sold for the first time. In a British court, the company said that its product was not really made from potato, because it did not want to pay [workers|a tax|a doctor|rent|Khoai lát phải chịu thuế ở Anh.]. In 2009, it [won|lost|sold|left|Tòa phúc thẩm xử công ty thua.] the case.
 # b2-p2-43
 ev: A new system uses large concrete panels to build homes quickly. / Ronan Point is finished. / A gas explosion destroys one corner of the tower. / The law about damage to buildings is changed. / The tower is taken apart slowly. / Engineers find other towers that were never made stronger.
@@ -1237,8 +1237,8 @@ chat: Vy
 - Nobody needs to. A machine will always make a loud noise before it breaks. | Sai: không có cảnh báo trước.
 = I’ve told them. They stopped the press and said thank you. I feel ten centimeters taller.
 # b2-p2-46
-fix: The rudder is moved by [oil|water|steam|sand|Dầu áp suất cao làm bánh lái chuyển động.] under high pressure, and a small valve controls it. In the test of August 1996, very [hot|old|cold|dirty|Dầu rất nóng bắn vào chiếc van rất lạnh.] oil was shot into a very cold valve. The valve stuck for a few seconds, and the next day the investigators found [no|a deep|a long|a red|Không có vết nào.] mark on the metal.
-A young engineer then studied the charts. He saw that the inner part could go too far and open the wrong hole, so the rudder moved [in the opposite direction|more slowly|only at night|without any oil|Đạp trái thì bánh lái quay sang phải.]. The valve from Pittsburgh was [inside|outside|above|far from|Nó vẫn nằm trong dung sai.] the tolerance.
+fix: The rudder is moved by [water|oil|steam|sand|Dầu áp suất cao làm bánh lái chuyển động.] under high pressure, and a small valve controls it. In the test of August 1996, very [old|hot|cold|dirty|Dầu rất nóng bắn vào chiếc van rất lạnh.] oil was shot into a very cold valve. The valve stuck for a few seconds, and the next day the investigators found [a deep|no|a long|a red|Không có vết nào.] mark on the metal.
+A young engineer then studied the charts. He saw that the inner part could go too far and open the wrong hole, so the rudder moved [more slowly|in the opposite direction|only at night|without any oil|Đạp trái thì bánh lái quay sang phải.]. The valve from Pittsburgh was [outside|inside|above|far from|Nó vẫn nằm trong dung sai.] the tolerance.
 # b2-p2-47
 ev: Two people with covered lamps stand on two hills. / Fizeau and Foucault take a photograph of the sun. / Light travels from Suresnes to Montmartre and back through a wheel. / Cornu improves the method by taking the middle of two moments. / The speed of light gets a fixed value, and the meter is made from it.
 chat: Minh
@@ -1256,8 +1256,8 @@ chat: Minh
 - No. Light needs no time at all to get from one place to another. | Sai: ánh sáng cần thời gian.
 = Ha, then I’ll stay with holes. They don’t run away so fast.
 # b2-p2-48
-fix: In 1909, the workers of many blouse factories went on [strike|holiday|stage|sale|go on strike = đình công.]. At Triangle, however, nothing changed, and one door was still [locked|painted|missing|broken|Cửa vẫn bị khóa.] in March 1911. The people on the tenth floor were warned by [telephone|letter|bell|radio|Tầng mười được báo bằng điện thoại.], but nobody called the ninth.
-Later, a commission visited factories, and twenty new laws were passed. Since then, factory doors have had to open [outward|inward|upward|slowly|Cửa phải mở ra ngoài.]. Frances Perkins, who had seen the fire, became Secretary of [Labor|War|Sport|Health|Bà là Bộ trưởng Lao động.] in 1933.
+fix: In 1909, the workers of many blouse factories went on [holiday|strike|stage|sale|go on strike = đình công.]. At Triangle, however, nothing changed, and one door was still [painted|locked|missing|broken|Cửa vẫn bị khóa.] in March 1911. The people on the tenth floor were warned by [letter|telephone|bell|radio|Tầng mười được báo bằng điện thoại.], but nobody called the ninth.
+Later, a commission visited factories, and twenty new laws were passed. Since then, factory doors have had to open [inward|outward|upward|slowly|Cửa phải mở ra ngoài.]. Frances Perkins, who had seen the fire, became Secretary of [War|Labor|Sport|Health|Bà là Bộ trưởng Lao động.] in 1933.
 # b2-p2-49
 ev: Selfridge finds a job in a store in Chicago. / He travels to London and is surprised by its shops. / He opens a new store on Oxford Street. / His wife dies, and he spends more and more money. / The board tells him to leave the company. / He dies in a rented apartment.
 chat: Trang
@@ -1275,8 +1275,8 @@ chat: Trang
 + Keep two pockets: one for you and one for the shop. He forgot that. | Đúng: “a wall between two pockets”.
 = Two pockets. Got it. First class can wait… until the second shop!
 # b2-p2-50
-fix: The idea for the Homeless World Cup was born in 2001, at a conference about [street papers|tennis courts|hotel rooms|film music|Hội nghị về báo đường phố.] in Cape Town. The first games took place in [Graz|London|New York|Seoul|Giải đầu tiên ở Graz, Áo.] two years later, with eighteen teams. Each team has [four|eleven|seven|two|Bốn người trên sân.] people on the pitch, and a match lasts [fourteen|ninety|forty-five|five|Hai hiệp bảy phút.] minutes.
-A player may take part only [once|twice|on Sundays|as a goalkeeper|Mỗi người chỉ dự một lần trong đời.], because the goal is that he does not need the games any more next year.
+fix: The idea for the Homeless World Cup was born in 2001, at a conference about [tennis courts|street papers|hotel rooms|film music|Hội nghị về báo đường phố.] in Cape Town. The first games took place in [London|Graz|New York|Seoul|Giải đầu tiên ở Graz, Áo.] two years later, with eighteen teams. Each team has [eleven|four|seven|two|Bốn người trên sân.] people on the pitch, and a match lasts [ninety|fourteen|forty-five|five|Hai hiệp bảy phút.] minutes.
+A player may take part only [twice|once|on Sundays|as a goalkeeper|Mỗi người chỉ dự một lần trong đời.], because the goal is that he does not need the games any more next year.
 # b2-p2-51
 ev: Diaghilev’s company brings its shows to Paris. / The dancers and the orchestra prepare the new piece in many rehearsals. / The audience shouts during the first performance. / Stravinsky is carried through the streets. / The word “riot” is used to sell tickets in America. / The lost dance is put together again.
 chat: Đạt
@@ -1294,8 +1294,8 @@ chat: Đạt
 + That’s all. He isn’t a liar; a story just grows a little every year. | Đúng: “They were not telling lies”.
 = Ha! Okay, but at the next lunch I’ll still let him tell it. It’s a great story.
 # b2-p2-52
-fix: In May 2000, millions of people received an e-mail that looked like a [love letter|telephone bill|job offer|school report|Tiêu đề là ILOVEYOU.]. When they opened it, the program destroyed their pictures and sent itself to everybody in the [address book|building|street|family|Nó gửi tới cả sổ địa chỉ.]. The author was a student who wanted other people’s [passwords|cars|photographs|homework|Anh muốn mật khẩu để lên mạng miễn phí.].
-He was never punished, because his country had no [law|police|computer|telephone|Khi đó chưa có luật về máy tính.] against this at that time. If a message makes you hurry, it is better to [call|pay|answer|thank|Hãy gọi cho người gửi trước khi nhấp.] the person first.
+fix: In May 2000, millions of people received an e-mail that looked like a [telephone bill|love letter|job offer|school report|Tiêu đề là ILOVEYOU.]. When they opened it, the program destroyed their pictures and sent itself to everybody in the [building|address book|street|family|Nó gửi tới cả sổ địa chỉ.]. The author was a student who wanted other people’s [cars|passwords|photographs|homework|Anh muốn mật khẩu để lên mạng miễn phí.].
+He was never punished, because his country had no [police|law|computer|telephone|Khi đó chưa có luật về máy tính.] against this at that time. If a message makes you hurry, it is better to [pay|call|answer|thank|Hãy gọi cho người gửi trước khi nhấp.] the person first.
 # b2-p2-53
 ev: LEGO buys its molds in Copenhagen. / Ove Nielsen arrives in Billund with the machines. / ABS takes the place of the old material. / The company stops putting molds into concrete. / Workers find 120 molds under an old building.
 chat: Hưng

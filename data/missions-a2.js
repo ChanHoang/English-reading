@@ -984,6 +984,70 @@ chat: Thảo
 + No, but they choose one and make a small plan for it. | Đúng: mỗi lần một vấn đề.
 - No, she sends them to New York. | Vô lý.
 = One problem, one plan. I can do that. Do you have time to listen?
+# a2-p2-46
+ev: Soldiers dig a well near the tree. / A truck breaks off a big branch. / A driver hits the tree, and it breaks. / The tree goes to a museum. / Somebody puts up a metal tree.
+chat: Khoa
+> I am looking for your house, but there is only one big tree here!
++ That is good. In Niger, people crossed a desert with the help of one tree. | Đúng: cây Ténéré là mốc đường.
+- That is good. In Niger, everybody lives in a tree. | Vô lý.
+- That is bad. Trees never help you to find your way. | Sai: cây Ténéré thì có.
+> Only one tree in a desert? How did it live?
+- Travelers gave it their last water. | Sai: bài không nói vậy.
++ Its roots went more than 30 meters down to water. | Đúng.
+- It rained there every evening. | Sai: ở đó rất khô.
+> Can I visit it?
+- Yes, it is still growing in the sand. | Sai: nó bị đâm gãy năm 1973.
++ Only in a museum. A truck hit it in 1973. | Đúng: ở Niamey.
+- No, somebody made a boat from it. | Sai.
+= One tree in all that sand, and he hit it! OK, I can see your house now.
+# a2-p2-47
+ev: The clock is changed. / People look up and think that it is a mistake. / A minister explains the clock. / Tourists take photos of it.
+chat: Linh
+> Look at this photo from Bolivia. The clock is wrong!
+- Yes, it is always three hours late. | Sai: nó chỉ đúng giờ.
++ It is right, but it turns to the left. | Đúng: đọc như trong gương.
+- Yes, somebody broke it. | Sai.
+> To the left? Why?
++ In the south of the world, the shadow of the sun goes that way. | Đúng: đó là Đồng hồ phương Nam.
+- The workers put it on the wall from behind. | Sai: người ta cố ý.
+- It is cheaper like that. | Sai: bài không nói vậy.
+> So why do all our clocks turn to the right?
+- Because the right hand is stronger. | Sai.
+- Because of a law from La Paz. | Sai.
++ Because the first ones came from the north and copied the shadow there. | Đúng.
+= Now I don’t know which one is strange!
+# a2-p2-48
+ev: Samoa has the same day two times. / Many people from Samoa live in New Zealand. / The country goes from Thursday to Saturday. / Samoa is one of the first countries in the new year.
+chat: Tuấn
+> I need one more day for my report. Can we skip Friday, please?
++ Samoa did that in 2011! After Thursday came Saturday. | Đúng: 29 rồi 31 tháng 12.
+- Nobody can do that. Every country has had every day. | Sai: Samoa đã bỏ một ngày.
+- Samoa did that every year. | Sai: chỉ một lần.
+> Great! Did they get more time?
+- Yes, everybody slept for 30 hours. | Sai.
++ No, they lost a day. In 1892, they got one more. | Đúng: hai lần ngày 4 tháng 7.
+- No, they had to work on Sunday. | Sai: bài không nói vậy.
+> But why did they want to lose a day?
++ To have the same working days as Australia and New Zealand. | Đúng: trước đó mất hai ngày mỗi tuần.
+- To have a shorter winter. | Vô lý.
+- To forget a bad Friday. | Sai.
+= OK, then I will move to 1892 and finish my report.
+# a2-p2-49
+ev: Sawadogo comes back to his village. / He digs holes in the dry season. / Termites make tunnels in the ground. / Small trees grow between his plants. / Farmers from many villages come to learn.
+chat: Ngọc
+> Nothing grows in my garden. The ground is as hard as a stone!
+- Then wait for rain and do nothing. | Không ổn: Sawadogo làm ngược lại.
++ A farmer in Burkina Faso dug holes and put animal waste into them. | Đúng: cách zaï cải tiến.
+- A farmer in Burkina Faso put stones into his soup. | Vô lý.
+> And that helped?
++ Yes, termites came and opened the ground for the rain. | Đúng: đường hầm của mối giúp nước thấm.
+- Yes, the holes were full of cold water from a shop. | Sai.
+- No, his plants all died. | Sai: cánh đồng xanh trở lại.
+> Termites? What did his neighbors say?
+- They helped him from the first day. | Sai: họ cười ông.
++ They thought he was mad, but later many farmers did the same. | Đúng.
+- They sold him more termites. | Sai.
+= I will dig tomorrow. But please, no termites in my kitchen!
 # a2-p3-01
 ev: “Call and response” was written into a railway manual. / Workers started to point, too. / A research team counted mistakes in a test. / Subway workers in New York started to point and call.
 chat: Nam

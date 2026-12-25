@@ -871,3 +871,9 @@ Yêu cầu của chủ dự án và cách làm:
 - **Lỗi từ v0.21:** danh sách ảnh tải sau khi trang đầu đã hiện, nhưng chỉ trang Reading được vẽ lại, nên mở web lên thì Today không có ảnh cho tới khi bấm đi chỗ khác. Ảnh chụp kiểm tra trước đó luôn vẽ lại trang rồi mới chụp nên không thấy. Nay kiểm thử giao diện mở trang như lần đầu và đòi phải có ảnh.
 - **Take it with you** (Today): lưu sẵn ba chuyện tiếp theo lên máy (chữ, giọng đọc của mọi câu, từ và ví dụ, hình) để học khi không có mạng. Trước đây chỉ câu đã nghe mới được giữ lại. Settings → Audio cho biết đang giữ bao nhiêu file và có nút xóa.
 - **Listen to the trail** ghép các câu thành một file: nay thêm khung thông tin ở đầu để máy nào cũng biết đúng độ dài, vì giọng đọc đăng lên web giờ có tốc độ bit thay đổi (`tools/pack-mp3.c`).
+
+## 70. v0.23.2: bốn chuyện A2 nữa (2026-12-25)
+
+- a2-p2-46 cây Ténéré (Niger), 47 đồng hồ quay ngược (La Paz), 48 ngày thứ Sáu biến mất (Samoa), 49 Yacouba Sawadogo và loài mối (Burkina Faso). Không từ mới, 18 từ A2 được gặp lại. Làm được vì `tools/pack-mp3.c` đã giải phóng khoảng 180 MB.
+- Mạch **A Lot From Very Little** có thêm bài 49; mạch **The Rules That Make Things Fit** có thêm bài 47.
+- Việc bài 49 không nhắc: những năm cuối ông Sawadogo mất một phần đất vì dự án nhà ở (ghi trong `note`).

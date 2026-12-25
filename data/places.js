@@ -65,6 +65,10 @@ Havana, Cuba | 23.11 | -82.37 | a2-p2-42
 Marshall Islands | 7.1 | 171.2 | a2-p2-43
 Lima, Peru | -12.05 | -77.04 | a2-p2-44
 Harare, Zimbabwe | -17.83 | 31.05 | a2-p2-45
+Ténéré, Niger | 17.75 | 10.07 | a2-p2-46
+La Paz, Bolivia | -16.5 | -68.13 | a2-p2-47
+Samoa | -13.83 | -171.77 | a2-p2-48
+Gourga, Burkina Faso | 13.6 | -2.45 | a2-p2-49
 Berlin | 52.52 | 13.40 | a2-p3-02 b1-p1-22 b1-p2-02 b1-p2-10 b2-p1-45 b2-p2-34
 Farnborough, England | 51.29 | -0.75 | a2-p3-03
 Nagoya, Japan | 35.18 | 136.91 | a2-p3-06 b2-p2-06 b2-p3-05

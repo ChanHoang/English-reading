@@ -132,6 +132,10 @@ EI.files = [
   'data/readings/a2-p2-43.js',
   'data/readings/a2-p2-44.js',
   'data/readings/a2-p2-45.js',
+  'data/readings/a2-p2-46.js',
+  'data/readings/a2-p2-47.js',
+  'data/readings/a2-p2-48.js',
+  'data/readings/a2-p2-49.js',
   // A2 · Pass 3 (v0.11): long readings, no new words
   'data/readings/a2-p3-01.js',
   'data/readings/a2-p3-02.js',

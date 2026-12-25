@@ -142,3 +142,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.22.1** (2026-12-25): **Sounds**: 18 điểm phát âm người Việt hay sai, có cặp từ để nghe và thu giọng. 45 câu mẫu cho email công việc trong Writing desk. Career mở bằng thẻ có ảnh (`DECISIONS.md` §67).
 - **v0.23** (2026-12-25): sáu chuyện A2 từ châu Phi, Nam Mỹ, Caribe và Thái Bình Dương (a2-p2-40 … 45), không từ mới; mạch **A Lot From Very Little** (`DECISIONS.md` §68).
 - **v0.23.1** (2026-12-25): **Take it with you**: lưu sẵn ba chuyện tiếp theo để học khi không có mạng. Sửa lỗi Today không có ảnh khi vừa mở web. Trang đăng nhẹ đi khoảng 180 MB, giọng đọc giữ nguyên chất lượng (`DECISIONS.md` §68–69).
+- **v0.23.2** (2026-12-25): bốn chuyện A2: cái cây cô đơn nhất thế giới (Niger), đồng hồ quay ngược (Bolivia), ngày thứ Sáu biến mất (Samoa), người nông dân và loài mối (Burkina Faso) (`DECISIONS.md` §70).

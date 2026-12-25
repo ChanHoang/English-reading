@@ -73,6 +73,7 @@ b2-p3-01 | Nếu chính vật chuẩn thay đổi, thì cái gì mới đúng?
 # fit | The Rules That Make Things Fit | Who decides how the world fits together? | Ai quyết định để mọi thứ khớp với nhau?
 = Lịch, con ốc, tờ giấy, đường ray. Ta chỉ để ý tới tiêu chuẩn vào ngày nó không có.
 a2-p1-14 | Có một năm, tháng Hai ở một nước có 30 ngày.
+a2-p2-47 | Chiếc đồng hồ quay ngược mà vẫn đúng giờ.
 b1-p1-46 | Vài vạch đen trên gói kẹo cao su.
 b1-p3-14 | Vì sao phi công nói “Charlie” mà không nói “C”?
 b2-p1-54 | Chiếc hộp nhàm chán làm giá xếp hàng giảm hơn ba mươi lần.
@@ -220,6 +221,7 @@ a2-p2-44 | Thành phố không có mưa, nhưng không khí đầy nước.
 a2-p2-45 | Cả nước có hai bác sĩ. Ông nhìn quanh xem còn ai.
 a2-p2-42 | Không có internet ở nhà? Internet tự đi bộ tới cửa.
 a2-p2-41 | Một nước rất nhỏ nhìn ra mình đang có gì trong tay.
+a2-p2-49 | Đất chết, một cái cuốc, và loài côn trùng ai cũng ghét.
 a2-p2-06 | 42 người, và món nợ chung chỉ 27 đô.
 ? They had no money, but they had … ; Instead of buying …, they used … ; In my town, we could …
 ! In Brazil, a mechanic used an old bottle and some water to bring sunlight into his workshop. In Lima, families catch water from the fog with a plastic net. In Zimbabwe, a doctor had no money for more experts, so he asked grandmothers to listen. All of them first looked at the things and people that were already there. I think that is the secret: do not only ask what is missing, ask what you have.

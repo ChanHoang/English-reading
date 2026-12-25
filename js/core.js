@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.20.2';
+EI.VERSION = 'v0.20.3';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -48,9 +48,9 @@ EI.tById = id => EI.T.find(t => t.id === id);
 EI.trailOf = rid => EI.T.find(t => t.S.some(x => x[0] === rid));
 EI.trailDone = t => t.S.filter(x => EI.lessonDone(x[0])).length;
 EI.trailNext = t => { const x = t.S.find(x => !EI.lessonDone(x[0]) && !EI.skipped(x[0])); return x ? EI.rById(x[0]) : null; };
-// the trail of the story finished last, while it still has stories to read
+// the trail the learner is following: a story opened from the trail has been finished, and there are stories left
 EI.curTrail = () => {
-  const L = EI.S.lessons, ts = EI.T.filter(t => EI.trailDone(t) && EI.trailNext(t)), last = t => Math.max(...t.S.map(x => (L[x[0]] || {}).doneDay || 0));
+  const L = EI.S.lessons, last = t => Math.max(...t.S.map(x => { const l = L[x[0]] || {}; return l.tr === t.id ? l.doneDay || 0 : 0; })), ts = EI.T.filter(t => last(t) > 0 && EI.trailNext(t));
   return ts.sort((a, b) => last(b) - last(a))[0] || null;
 };
 EI.missions = txt => blocks(txt).forEach(([id, ls]) => {
@@ -150,7 +150,7 @@ EI.blank = () => ({
   v: 1, created: EI.today(), lastExport: null, lastKind: null,
   settings: { theme: 'system', fs: 1, cap: 15, replayKey: 'Alt+R', keys: null, seek: 5, voice: '', vsrc: 'ai', rate: 1, hl: true,
     topics: { history: 2, science: 1, engineering: 1, nature: 1, body: 1, space: 1, life: 1, work: 1, travel: 1, food: 1, culture: 1, sport: 1, language: 1 } },
-  words: {}, gq: {}, lessons: {}, gram: {}, days: {}, errors: [], facts: [], sentences: [], scanned: {}, scores: {}, mine: {}, gstat: {}, skip: {}, trail: {}, heard: {},
+  words: {}, gq: {}, lessons: {}, gram: {}, days: {}, errors: [], facts: [], sentences: [], scanned: {}, scores: {}, mine: {}, gstat: {}, skip: {}, trail: {},
   cur: { v: 'today' }
 });
 EI.load = () => {
@@ -518,7 +518,6 @@ EI.importState = (o, mode) => {
   S.skip = S.skip || {}; for (const k in inc.skip || {}) { const a = S.skip[k], b = inc.skip[k]; if (!a || b[1] > a[1]) S.skip[k] = b; }
   S.gstat = S.gstat || {}; for (const k in inc.gstat || {}) { const a = S.gstat[k], b = inc.gstat[k]; if (!a || b.n > a.n) S.gstat[k] = b; }
   S.trail = S.trail || {}; for (const k in inc.trail || {}) { const a = S.trail[k], b = inc.trail[k]; if (!a || b.at > a.at) S.trail[k] = b; }   // answers to the big questions: the later text wins
-  S.heard = S.heard || {}; for (const k in inc.heard || {}) { const a = S.heard[k], b = inc.heard[k]; S.heard[k] = a ? [Math.max(a[0], b[0]), Math.max(a[1], b[1])] : b; }
   S.created = Math.min(S.created, inc.created || S.created);
 };
 
@@ -529,7 +528,7 @@ EI.importState = (o, mode) => {
 EI.SYNC_URL = 'https://ei-sync.chanhoang226.workers.dev';   // the deployed Worker (empty = sync hidden)
 (function () {
   const Y = EI.sync = {}, CK = 'ei.sync', AL = '0123456789ABCDEFGHJKMNPQRSTVWXYZ';
-  const FIELDS = ['created', 'words', 'gq', 'lessons', 'scores', 'gram', 'days', 'facts', 'sentences', 'errors', 'scanned', 'mine', 'gstat', 'skip', 'trail', 'heard'];
+  const FIELDS = ['created', 'words', 'gq', 'lessons', 'scores', 'gram', 'days', 'facts', 'sentences', 'errors', 'scanned', 'mine', 'gstat', 'skip', 'trail'];
   const ls = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { /* storage blocked */ } return null; };
   Y.url = () => (ls('ei.syncUrl') || EI.SYNC_URL || '').replace(/\/+$/, '');   // ei.syncUrl: override for tests
   Y.available = () => !EI.inlined && !!Y.url() && typeof fetch === 'function' && !!(window.crypto && crypto.getRandomValues);
@@ -689,7 +688,7 @@ A.setRate = r => { if (el && A.playing && !el.paused && !el.ended) { el.playback
 // seconds already heard in the current file (null for the browser voice)
 A.pos = () => (el && A.playing && !el.paused && isFinite(el.currentTime) ? el.currentTime : null);
 A.stop = () => { EI.radio.pause(); seq++; if (el) try { el.pause(); } catch (e) { /* ignore */ } if (A.tts) speechSynthesis.cancel(); };
-/* ---------- Listen again: finished stories one after another ----------
+/* ---------- Listen to a trail: its finished stories one after another, only when the learner asks for it ----------
    Each story is joined into one audio file in memory, so it keeps playing with the screen locked, and the
    phone's lock screen and earphone buttons can control it (Media Session). Only the recorded voice is used. */
 const BR1 = [0, 32, 40, 48, 56, 64, 80, 96, 112, 128, 160, 192, 224, 256, 320], BR2 = [0, 8, 16, 24, 32, 40, 48, 56, 64, 80, 96, 112, 128, 144, 160];
@@ -712,9 +711,6 @@ EI.mp3Frames = u => {
 const R = EI.radio = { on: false, q: [], i: 0, base: 0, T: null, onchange: null };
 let rel = null, rurl = null, rseq = 0, t0 = 0; const built = new Map();
 R.can = r => A.rec() && r.S.every(o => A.fileFor(o.plain));
-// finished stories, the ones not met for the longest time first
-R.met = id => Math.max(((EI.S.heard || {})[id] || [0, 0])[1], (EI.S.lessons[id] || {}).doneDay || 0);
-R.queue = (ids, n) => { const xs = (ids || EI.R.map(r => r.id)).filter(EI.lessonDone); return xs.sort((a, b) => R.met(a) - R.met(b) || (((EI.S.heard || {})[a] || [0])[0] - ((EI.S.heard || {})[b] || [0])[0])).slice(0, n || 5); };
 const build = id => {
   if (built.has(id)) return built.get(id);
   const r = EI.rById(id), urls = r.S.map(o => (A.fileFor(o.plain) || {}).url), out = new Array(urls.length); let k = 0;
@@ -731,7 +727,7 @@ R.si = () => { if (!R.T) return 0; const x = R.pos() + 0.02; let i = 0; while (i
 const media = () => {
   const ms = typeof navigator !== 'undefined' && navigator.mediaSession; if (!ms || typeof MediaMetadata === 'undefined') return;
   const r = EI.rById(R.q[R.i]), im = EI.imgIndex && EI.imgIndex[r.id];
-  ms.metadata = new MediaMetadata({ title: r.title, artist: 'English Improve', album: 'Listen again', artwork: im && im.f ? [{ src: new URL('img/' + im.f, location.href).href, type: 'image/webp' }] : [] });
+  ms.metadata = new MediaMetadata({ title: r.title, artist: 'English Improve', album: R.name || '', artwork: im && im.f ? [{ src: new URL('img/' + im.f, location.href).href, type: 'image/webp' }] : [] });
   const h = { play: () => R.play(), pause: () => R.pause(), nexttrack: () => R.go(1), previoustrack: () => R.go(-1), seekbackward: () => R.step(-1), seekforward: () => R.step(1) };
   Object.keys(h).forEach(k => { try { ms.setActionHandler(k, h[k]); } catch (e) { /* not supported */ } });
 };
@@ -739,7 +735,7 @@ const run = (si, my) => {
   if (rurl) URL.revokeObjectURL(rurl);
   R.base = R.T.at[si]; rurl = URL.createObjectURL(new Blob(R.T.parts.slice(si), { type: 'audio/mpeg' }));
   rel.onended = () => {
-    if (my !== rseq) return; flush(); const id = R.T.id, H = EI.S.heard || (EI.S.heard = {}), a = H[id] || [0, 0]; H[id] = [a[0] + 1, EI.today()]; EI.save();
+    if (my !== rseq) return; flush();
     if (R.i + 1 < R.q.length) R.go(1); else { R.on = false; R.end = true; tell(); }
   };
   rel.onerror = () => { if (my === rseq) { R.on = false; R.err = 'Could not play the audio.'; tell(); } };

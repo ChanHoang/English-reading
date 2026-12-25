@@ -802,3 +802,11 @@ Yêu cầu của chủ dự án và cách làm:
 - Dữ liệu mới được đồng bộ: `trail` (câu trả lời, bản lưu sau thắng) và `heard` (số lần nghe, ngày nghe cuối).
 - Bỏ nút C1 trong Reading vì không có bài nào.
 - b2-p2-49, 50, 52: đã mở nguồn và đối chiếu (§60 ghi là chưa). Sửa: Selfridge và hải quân, thứ tự thuê lâu đài; lý do rời New York; bản đầu của virus gửi cho người ở Philippines.
+
+## 62. v0.20.3: gỡ nghe lại giãn cách; câu bạn đã gặp từ này (2026-12-25)
+
+- **Sửa sai của quản lý:** §61 thêm “Listen again” (tự chọn chuyện lâu chưa gặp, nhắc ở Today) dù chủ dự án đã từ chối nghe lại cách quãng từ §9. Đã gỡ: thẻ ở Today, thứ tự theo ngày, dữ liệu `heard`. Chỉ giữ nút **Listen** trong trang của một mạch, phát theo thứ tự các chuyện đã đọc khi người học tự bấm.
+- Câu hỏi dừng giữa bài cũng nằm trong danh sách đã từ chối (§9), không làm. Danh sách các điều đã từ chối nay ở `AGENTS.md` để đọc trước khi thêm tính năng.
+- **Gặp lại từ trong chuyện cũ:** bấm một từ mục tiêu khi đọc thì khung nghĩa hiện câu có từ đó trong một chuyện đã học xong (chuyện gần nhất trước, có nút xem câu khác). Trang từ hiện các câu đã gặp trước, chuyện chưa đọc gấp lại. Lý do: chủ dự án nêu việc học từ thiếu lặp lại đa dạng; nội dung đã có sẵn, không thêm bài tập.
+- Today chỉ hiện mạch chuyện khi người học đã mở chuyện từ trang của mạch đó (`lessons[id].tr`), không phải chỉ vì chuyện vừa đọc tình cờ thuộc một mạch.
+- Bỏ nút C1 trống trong Vocabulary.

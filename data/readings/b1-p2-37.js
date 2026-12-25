@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b1-p2-37', level: 'B1', pass: 2, n: 37,
   title: 'The Church That Went for a Walk',
-  image: { q: 'Kiruna Church move 2025', auto: true },
+  image: { q: 'Kiruna kyrka | Kiruna Church | Kiruna church Sweden', auto: true },
   topic: 'engineering', era: '1912–2025', year: 2025, region: 'Kiruna, Sweden',
   predict: { q: 'Tháng 8 năm 2025, một nhà thờ gỗ nặng 672 tấn “đi bộ” năm ki-lô-mét. Vì sao?', o: ['Mặt đất bên dưới đang lún vì mỏ sắt', 'Để nhường chỗ cho sân bay', 'Để dựng phim'] },
   targets: ['expand', 'northern', 'location', 'move', 'warning', 'throughout'],

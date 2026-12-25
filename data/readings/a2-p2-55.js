@@ -1,7 +1,7 @@
 EI.reading({
   id: 'a2-p2-55', level: 'A2', pass: 2, n: 55,
   title: 'The Year Spaghetti Grew on Trees',
-  image: { q: 'Castagnola Lake Lugano', auto: true },
+  image: { q: 'plate of spaghetti tomato sauce | spaghetti on a plate', auto: true },
   topic: 'culture', era: '1957', year: 1957, region: 'Ticino, Switzerland',
   predict: { q: 'Ngày 1 tháng 4 năm 1957, truyền hình Anh chiếu cảnh nông dân hái gì trên cây?', o: ['Mì Ý', 'Chuối', 'Trứng gà'] },
   targets: ['search', 'pull', 'smile', 'surprise'],

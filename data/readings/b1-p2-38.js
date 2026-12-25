@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b1-p2-38', level: 'B1', pass: 2, n: 38,
   title: 'The Quietest Room in the World',
-  image: { q: 'anechoic chamber', auto: true },
+  image: { q: 'anechoic chamber acoustic microphone | anechoic chamber loudspeaker | acoustic anechoic room', auto: true },
   topic: 'science', era: '2004–2021', year: 2015, region: 'Redmond and Minneapolis, USA',
   predict: { q: 'Trong căn phòng yên tĩnh nhất thế giới, bạn nghe thấy gì?', o: ['Chính cơ thể mình', 'Hoàn toàn không gì cả', 'Tiếng xe ngoài đường'] },
   targets: ['layer', 'absolutely', 'necessarily', 'fairly', 'unlikely', 'indeed'],

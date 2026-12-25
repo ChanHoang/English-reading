@@ -960,3 +960,9 @@ Yêu cầu của chủ dự án và cách làm:
 - **In pieces**: ô câu trong bài đọc có nút chia câu dài thành từng cụm, mỗi cụm một dòng (`EI.pieces` trong `js/core.js`). Khi thu giọng (Speak along, Say six lines) câu luôn hiện theo cụm để biết chỗ ngắt. Máy chọn chỗ ngắt bằng các từ mở đầu cụm (because, that, in, and…), dấu phẩy và độ dài cụm; đọc thử hai mẫu 40 và 60 câu, khoảng 5–8% chỗ ngắt chưa tự nhiên. Cài đặt nhớ lựa chọn; mặc định tắt.
 - **Check my text**: khoảng 80 luật mới từ ba bộ câu tự viết. Lần đo đầu (trước khi viết luật): 50/62 câu lỗi kinh điển, 21/56 câu email công việc, 23/57 câu thuyết trình và chuyện hằng ngày. Sau khi thêm luật, 525/525 cặp câu mẫu đúng; 1 báo nhầm trong 27.116 câu đúng của web; 0 báo nhầm trong 70 câu đúng viết riêng để thử.
 - Mọi gợi ý thay cho chữ mở đầu câu giữ chữ hoa.
+
+## 86. v0.30: Word families; Check my text dùng họ từ (2026-12-25)
+
+- **Vocabulary → Word families**: 11 kiểu đổi từ (decide → decision, approve → approval, danger → dangerous, short → shorten, work = work…), khoảng 1.100 cặp. Cặp lấy tự động từ ô “family” có sẵn của các bộ từ (`EI.famPairs`); `data/family.js` chỉ giữ kiểu, câu sai hay gặp, và nghĩa tiếng Việt của khoảng 460 từ hoặc dạng từ chưa có mục riêng (người viết soạn, không chép từ điển). Mỗi cặp có nút xem câu thật trong web cho từng dạng. Không có bài kiểm tra.
+- Trang chi tiết của từ có link sang kiểu đổi từ tương ứng.
+- **Check my text** dùng chính dữ liệu này: “your approve” → approval, “very danger” → dangerous. Danh sách động từ của máy kiểm tra thiếu khoảng 30 động từ thường gặp (compare, share, support…), đã bổ sung.

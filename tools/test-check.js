@@ -536,7 +536,22 @@ Some parts inside was broken.|Some parts inside were broken.
 I attached some photo for your reference.|I attached some photos for your reference.
 We want to return back these parts.|We want to return these parts.
 Please advise how can we do that.|Please advise how we can do that.
-Many thank and best regard.|Many thanks and best regards.`.split('\n').map(l => l.split('|')); let miss = 0;
+Many thank and best regard.|Many thanks and best regards.
+We are waiting for your approve.|We are waiting for your approval.
+Thank you for your understand.|Thank you for your understanding.
+The improve of the mold is good.|The improvement of the mold is good.
+We need to make a decide today.|We need to make a decision today.
+This machine is very danger.|This machine is very dangerous.
+The develop of the new part takes six months.|The development of the new part takes six months.
+Your suggest is very useful.|Your suggestion is very useful.
+We received an inform from the supplier.|We received some information from the supplier.
+The arrive of the goods was late.|The arrival of the goods was late.
+It was a big disappoint for the team.|It was a big disappointment for the team.
+The explain in this email is not clear.|The explanation in this email is not clear.
+He gave me a good advise.|He gave me some good advice.
+This job is very stress.|This job is very stressful.
+We need to make a decide today.|We need to make a decision today.
+The compare between two methods is in the table.|The comparison between two methods is in the table.`.split('\n').map(l => l.split('|')); let miss = 0;
 PAIRS.forEach(([w, r]) => { const x = EI.check(w).filter(q => q.n), got = x.length ? EI.checkFix(w, x[0]) : ''; if (got !== r) { miss++; console.log('PAIR ' + w + ' -> ' + (got || '(no remark)') + ' ; expected ' + (r || '(no remark)')); } });
 console.log(PAIRS.length - miss + ' of ' + PAIRS.length + ' typical sentences');
 console.log('false alarms ' + bad + ' in ' + n + ' correct sentences (' + (bad / n * 100).toFixed(2) + '%), hits ' + hit + ' of ' + all + ' wrong sentences');

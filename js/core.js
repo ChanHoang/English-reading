@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.29';
+EI.VERSION = 'v0.30';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -73,6 +73,10 @@ EI.PH = []; EI.phrases = txt => blocks(txt).forEach(([hd, ls]) => { const [title
 EI.SO = []; EI.sounds = xs => { EI.SO = xs; };
 /* Mix-ups: data/mixups.js; Numbers: data/numbers.js */
 const cells = l => l.split('|').map(x => x.trim());
+EI.FA = []; EI.FV = {}; EI.families = (txt, vi) => {
+  txt.trim().split('\n').forEach(l => { const [id, title, ft, end, how, x, y] = l.split(' | ').map(t => t.replace(/\s*\|?$/, '').trim()), [f, t] = (ft || '').split(' '); EI.FA.push({ id, title, from: f || '', to: t || '', re: end && end !== '-' ? new RegExp(end) : null, vi: how, x: x ? [x, y] : null }); });
+  vi.split(/;(?! )/).forEach(l => { const i = l.indexOf('='); EI.FV[l.slice(0, i)] = l.slice(i + 1); });
+};
 EI.MX = []; EI.mixups = txt => blocks(txt).forEach(([hd, ls]) => { const ws = hd.split(' · '), g = { id: ws.join('-').replace(/[^a-z]+/g, '-'), title: hd, ws, vi: '', items: [], x: null };
   ls.forEach(l => { if (l[0] === '!') g.vi = l.slice(1).trim(); else if (/^x /.test(l)) g.x = cells(l.slice(2)); else { const [f, use, ex, vi, no] = cells(l), fs = f.split(',').map(x => x.trim()); g.items.push({ w: fs[0], fs, use, ex, vi, no: no === '-' }); } }); EI.MX.push(g); });
 EI.mixOf = id => EI.MX.find(g => g.id === id); EI.mixFor = hw => EI.MX.filter(g => g.ws.includes(hw));
@@ -552,6 +556,24 @@ const lemC = new Map(), lem = w => { let x = lemC.get(w); if (x === undefined) {
    Gives { e } or { vi, base }, or null. Endings (-s, -ed, -er, ’s) and irregular forms are taken off when needed. */
 let GL = null;
 const glAll = () => { if (GL) return GL; const g = {}; EI.R.forEach(r => { if (EI.has(r.id)) for (const k in r.gloss || {}) { const v = r.gloss[k]; if (!/^\(/.test(v)) (g[k.toLowerCase()] = g[k.toLowerCase()] || []).push(v); } }); for (const k in g) g[k] = g[k].sort((a, b) => a.length - b.length)[0]; if (EI.allIn) GL = g; return g; };
+/* The pairs of a word-family pattern: [{ a, b }] with { w, pos, vi } each; a = the word it starts from. Read once from the family cells of the word lists. */
+let FP = null;
+EI.famPairs = id => {
+  if (!FP) {
+    FP = {}; const L = { n: 'n', v: 'v', adj: 'j', adv: 'a' }, ps = t => t.split(/[,;/]/).map(x => L[x.trim()]).filter(Boolean), seen = new Set(), put = (k, a, b) => { const q = k + a.w + '>' + b.w; if (seen.has(q)) return; seen.add(q); (FP[k] || (FP[k] = [])).push({ a, b }); };
+    const NO = new Set('laughter traveller clearance previous package investment servant'.split(' ')), LIKE = new Set('speech speak choice choose thought think proof prove belief believe'.split(' ')), viOf = w => EI.W[w] ? EI.W[w].vi : EI.FV[w] || (EI.BA[w] || '');
+    Object.values(EI.W).forEach(e => { const w = e.hw.toLowerCase(); if (!e.fam || /[^a-z]/.test(w)) return;
+      e.fam.split(/,\s*(?=[a-z-]+ \()/i).forEach(f => { const m = f.trim().match(/^([a-z]+) \(([^)]+)\)$/i); if (!m) return; const o = m[1].toLowerCase();
+        if (o !== w && o.slice(0, 3) !== w.slice(0, 3) && !(LIKE.has(o) && LIKE.has(w))) return;
+        ps(e.pos).forEach(p => ps(m[2]).forEach(q => {
+          if (o === w) { if (p !== q && /[nv]/.test(p) && /[nv]/.test(q)) { const at = c => { const z = [EI.W[w], EI.W[w + '~' + c]].find(z => z && ps(z.pos)[0] === c) || (EI.W[w] && ps(EI.W[w].pos).includes(c) ? EI.W[w] : null); return EI.FV[w + '~' + c] || (z ? z.vi : ''); }; put('same', { w, pos: 'n', vi: at('n') }, { w, pos: 'v', vi: at('v') }); } return; }
+          for (const [a, b] of [[{ w, pos: p }, { w: o, pos: q }], [{ w: o, pos: q }, { w, pos: p }]]) {
+            const k = EI.FA.find(x => x.re && x.from.includes(a.pos) && x.to === b.pos && x.re.test(b.w) && !NO.has(b.w) && !(x.id === 'noun' && /(ize|en)$/.test(a.w)) && !(x.id === 'verb' && /(or|er|ed|ist|ant|ism)$/.test(a.w)) && !(x.re.test(a.w) && b.w.length <= a.w.length) && (b.w.length > a.w.length - 2 || x.id === 'noun')); if (!k) continue;
+            a.vi = viOf(a.w); b.vi = viOf(b.w); if (a.vi && b.vi) put(k.id, a, b); break;
+          } })); }); });
+  }
+  return FP[id] || [];
+};
 EI.look = w0 => {
   const w = String(w0).toLowerCase().replace(/’/g, "'"), W = EI.W, G = glAll(), B = EI.BA;
   const one = x => { if (B[x] && !W[x]) return { vi: B[x], base: x, basic: 1 }; const k = W[x] ? x : EI.lem1(x); if (k && W[k]) return { e: W[k], base: W[k].hw, alt: B[k] || B[x] }; const y = IRV[x]; if (y && y !== x) { if (B[y]) return { vi: B[y], base: y, basic: 1 }; if (W[y]) return { e: W[y], base: y }; } return null; };

@@ -166,3 +166,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.28** (2026-12-25): Check my text thêm khoảng 90 luật, đo trên bốn đoạn văn mới (`DECISIONS.md` §83).
 - **v0.28.1** (2026-12-25): bốn chuyện mới: thị trấn chỉ có một người, năm mì Ý mọc trên cây, nhà thờ đi bộ năm ki-lô-mét, căn phòng yên tĩnh nhất thế giới (`DECISIONS.md` §84).
 - **v0.29** (2026-12-25): **In pieces** chia câu dài thành từng cụm khi đọc và khi thu giọng; Check my text thêm khoảng 80 luật (`DECISIONS.md` §85).
+- **v0.30** (2026-12-25): **Word families** (Vocabulary): 11 kiểu đổi từ, khoảng 1.100 cặp, mỗi dạng có câu thật; Check my text nhận ra động từ dùng nhầm chỗ danh từ và ngược lại (`DECISIONS.md` §86).

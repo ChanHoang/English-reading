@@ -2899,18 +2899,31 @@ EI.imgIndex = {
 "q": "Rubik's Cube prototype | Magic Cube Politoys | Rubik's Cube",
 "tv": "96e052f5"
 },
+"b1-p2-40": {
+"f": "b1-p2-40.webp",
+"v": "693d65e4",
+"w": 960,
+"h": 1440,
+"t": "Livermore Centennial Light Bulb.jpg",
+"by": "LPS.1",
+"lic": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"src": "https://commons.wikimedia.org/wiki/File:Livermore_Centennial_Light_Bulb.jpg",
+"q": "Centennial Bulb | carbon filament lamp 1900 | carbon filament light bulb",
+"tv": "693d65e4"
+},
 "b1-p2-41": {
 "f": "b1-p2-41.webp",
-"v": "9f118b2a",
-"w": 800,
-"h": 800,
-"t": "MAPPA PEIGNEUR.jpeg",
-"by": "Enrico Cabianca",
-"lic": "CC BY 4.0",
-"lu": "https://creativecommons.org/licenses/by/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:MAPPA_PEIGNEUR.jpeg",
-"q": "Lake Peigneur | Lake Peigneur Jefferson Island Louisiana",
-"tv": "9f118b2a"
+"v": "6861420b",
+"w": 960,
+"h": 720,
+"t": "JosephJeffersonHouse1.jpg",
+"by": "Z28scrambler",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:JosephJeffersonHouse1.jpg",
+"q": "Rip Van Winkle Gardens Jefferson Island | Joseph Jefferson House Louisiana | Lake Peigneur Louisiana photograph",
+"tv": "6861420b"
 },
 "b1-p3-01": {
 "f": "b1-p3-01.webp",

@@ -1201,4 +1201,39 @@ chat: Sơn
 # b2-p2-42
 fix: In 1956, the chemist Fredric Baur had to find a better potato chip. He did not use slices. He used a dough, so that every chip had [a different|the same|a square|no|Mọi miếng cùng một hình.] form. He chose the shape of a saddle, because it is strong and can be [stacked|rolled|melted|folded|Hình yên ngựa xếp chồng được.].
 At first, the chips had one big problem: they [broke|tasted|smelled|looked|Lúc đầu chúng ăn rất dở.] terrible. Another researcher solved it, and in 1968 they were sold for the first time. In a British court, the company said that its product was not really made from potato, because it did not want to pay [workers|a tax|a doctor|rent|Khoai lát phải chịu thuế ở Anh.]. In 2009, it [won|lost|sold|left|Tòa phúc thẩm xử công ty thua.] the case.
+# b2-p2-43
+ev: A new system uses large concrete panels to build homes quickly. / Ronan Point is finished. / A gas explosion destroys one corner of the tower. / The law about damage to buildings is changed. / The tower is taken apart slowly. / Engineers find other towers that were never made stronger.
+chat: Phúc
+> The customer wants the new cover by Friday. We could close it now and skip the check of the inside joint. It’s only one step!
+- Good idea. After it’s closed, we can still look at the joint whenever we like. | Sai: sau khi đóng thì không thấy gì nữa.
++ Don’t skip that one. Once it’s closed, nobody can see whether the joint is really good. | Đúng: báo cũ trong mối nối của Ronan Point.
+- No problem. If all the rules are followed, a small step can’t cause a big accident. | Sai: Ronan Point tuân theo mọi quy định.
+> OK, OK. But the team gets a bonus for every finished piece. They’ll hate extra checks.
++ That’s the danger. People who are paid by the piece save minutes in places that nobody checks. | Đúng: thợ được trả theo sản phẩm.
+- Great system! Paying by the piece always makes the quality better, too. | Sai: ngược với câu chuyện.
+- Then pay them more for each piece, and nobody will ever leave out a bolt again. | Sai: vẫn khuyến khích làm nhanh.
+> And what if one clip breaks later? Is that a drama?
+- No. If one clip breaks, the others will learn to hold more by themselves. | Sai: không có cơ sở.
+- Yes, always. Every small damage has to destroy the whole product. | Sai: thiết kế tốt thì không.
++ It depends. One broken clip should mean a loose corner, not a cover that falls off. | Đúng: thiệt hại không được vượt xa nguyên nhân.
+= Understood. I’ll ask for one more day. And no newspapers in the joints!
+# b2-p2-44
+fix: The first plan for the Sampoong building had [two|four|six|ten|Kế hoạch ban đầu có bốn tầng.] floors. The owner changed it into a department store and added another floor. The construction company [agreed|refused|laughed|waited|Công ty xây dựng từ chối vì nguy hiểm.], so he finished the work with his own firm. The columns should have been eighty centimeters thick, but some were only [ninety|sixty|six|seventy-nine|Vài cột chỉ dày 60 cm.].
+In 1993, three heavy machines were dragged across the [street|roof|basement|garden|Máy điều hòa bị kéo trên mái.], and cracks appeared. On June 29, 1995, engineers warned the owner, but he [thanked|ignored|paid|hired|Ông gạt bỏ lời cảnh báo.] them, because he did not want to lose a day of sales.
+# b2-p2-45
+ev: The manufacturer first writes about problems with the joint. / Owners of the planes are asked to look for cracks. / A passenger sees a crack beside the door. / A part of the roof is torn away in the air. / The pilots land on the nearest island. / Old joints are replaced.
+chat: Vy
+> I saw a crack in the handle of our big press this morning. But I’m new here… the mechanics surely know about it, right?
+- Surely. A new person should never say anything in the first month. | Sai: chính lối nghĩ này đã nguy hiểm.
++ Don’t assume that. A passenger once saw a crack beside a plane door and told nobody. | Đúng: chuyện chuyến bay 243.
+- If you can see it, then it can’t be dangerous. Only hidden cracks are. | Sai: vết nứt bà ấy thấy là thật.
+> OK, I’ll tell them. They say the press is only three years old, so it can’t be tired metal.
+- Right. Metal gets tired only after exactly nineteen years. | Sai: theo số chu kỳ, không theo năm.
+- Right. A press doesn’t fly, so its metal can’t get tired at all. | Sai: uốn lặp lại đều gây mỏi.
++ Ask how many times it has closed. Metal gets old in cycles, not in years. | Đúng: 89.680 chu kỳ.
+> Two million times! Wow. And who checks it?
++ Ask how: when, with what light, and for how long. A tired eye misses things. | Đúng: kiểm tra ban đêm và mắt mệt.
+- It doesn’t matter. If the paper says that it was checked, everything is fine. | Sai: “On paper, everything was in order”.
+- Nobody needs to. A machine will always make a loud noise before it breaks. | Sai: không có cảnh báo trước.
+= I’ve told them. They stopped the press and said thank you. I feel ten centimeters taller.
 `);

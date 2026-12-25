@@ -126,3 +126,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.19.5** (2026-12-25): B2 · Pass 2 đợt 3, hai bài: `b2-p2-39` Honoré Blanc, chi tiết lắp lẫn và dưỡng lọt/không lọt, `b2-p2-40` cuộc chiến khổ đường ray ở Anh. Công cụ tải ảnh dừng sau 20 phút và giữ phần đã tải.
 - **v0.19.6** (2026-12-25): B2 · Pass 2 đợt 3, hai bài: `b2-p2-41` mười viên đá của Mohs và bẫy của thang thứ bậc, `b2-p2-42` Pringles, miếng khoai thiết kế như cây cầu. Thêm hoặc thay ảnh cho hơn 40 bài. Xem `DECISIONS.md` §59.
 - **v0.19.7** (2026-12-25): sửa nốt ảnh lạc đề của khoảng mười bài; sơ đồ nền trong suốt không còn bị nền đen.
+- **v0.19.8** (2026-12-25): B2 · Pass 2 đợt 3, ba bài: `b2-p2-43` tòa Ronan Point và sập dây chuyền, `b2-p2-44` trung tâm mua sắm Sampoong và cột 60 cm thay vì 80 cm, `b2-p2-45` chuyến bay Aloha 243 và vết nứt cạnh cửa.

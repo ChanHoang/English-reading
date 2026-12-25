@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.33';
+EI.VERSION = 'v0.34';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -330,7 +330,7 @@ EI.sentsOf = w => {
 EI.mineSent = m => { const r = EI.rById(m.rid), o = r && r.S[m.si]; return o && o.tk[m.j] && o.tk[m.j].t.toLowerCase() === m.surf.toLowerCase() ? { r, o } : null; };
 EI.addMine = (r, si, j) => {
   const o = r.S[si], t = o.tk[j], key = t.t.toLowerCase(), S = EI.S;
-  if (!S.mine[key]) { const g = r.gloss || {}; S.mine[key] = { surf: t.t, rid: r.id, si, j, vi: g[key] || g[key.replace(/(es|s|ed|d|ing)$/, '')] || '', step: 0, due: EI.today(), m: 1, lap: 0, lt: '', h: [], first: EI.today() }; }
+  if (!S.mine[key]) { const g = r.gloss || {}; S.mine[key] = { surf: t.t, rid: r.id, si, j, vi: g[key] || g[key.replace(/(es|s|ed|d|ing)$/, '')] || (EI.look(t.t) || {}).vi || '', step: 0, due: EI.today(), m: 1, lap: 0, lt: '', h: [], first: EI.today() }; }
   return key;
 };
 EI.mineItem = key => {

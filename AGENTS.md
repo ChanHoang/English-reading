@@ -21,6 +21,7 @@ data/sounds.js, data/phrases.js                    âm người Việt hay sai; 
 data/mixups.js, data/numbers.js                   từ hay nhầm; cách nói con số (DECISIONS.md §71)
 data/family.js                                    kiểu đổi từ (decide → decision); cặp từ lấy từ ô family của bộ từ (§86)
 data/calls.js                                     Practice a call: các cuộc nói chuyện tưởng tượng (§87)
+data/msop.js                                      Build an MSOP step: câu mẫu theo kích thước và thiết bị (§95)
 data/basic.js, data/mail.js                       nghĩa của từ cơ bản; cụm từ và email mẫu cho Read an email (DECISIONS.md §79)
 js/check.js, data/forms.js                        Check my text: quy tắc tìm lỗi và danh sách từ (DECISIONS.md §66)
 tools/test-check.js, tools/make-forms.js          đo chất lượng của js/check.js; tạo lại data/forms.js

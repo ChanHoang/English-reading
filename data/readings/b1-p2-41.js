@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b1-p2-41', level: 'B1', pass: 2, n: 41,
   title: 'The Lake That Went Down a Hole',
-  image: { q: 'Lake Peigneur | Lake Peigneur Jefferson Island Louisiana', auto: true },
+  image: { q: 'Rip Van Winkle Gardens Jefferson Island | Joseph Jefferson House Louisiana | Lake Peigneur Louisiana photograph', auto: true },
   topic: 'engineering', era: '1980', year: 1980, region: 'Louisiana, USA',
   predict: { q: 'Sáng 20/11/1980, một mũi khoan dầu chạm vào thứ gì dưới đáy hồ?', o: ['Một mỏ muối', 'Một con tàu đắm', 'Một hang cá sấu'] },
   targets: ['pour', 'loss', 'calm', 'hurry', 'operation', 'determine'],

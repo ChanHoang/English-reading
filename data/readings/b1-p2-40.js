@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b1-p2-40', level: 'B1', pass: 2, n: 40,
   title: 'The Light That Nobody Turns Off',
-  image: { q: 'Centennial Light Livermore bulb | Centennial Light', auto: true },
+  image: { q: 'Centennial Bulb | carbon filament lamp 1900 | carbon filament light bulb', auto: true },
   topic: 'engineering', era: '1901–today', year: 1901, region: 'Livermore, California',
   predict: { q: 'Một bóng đèn ở trạm cứu hỏa California được bật từ năm 1901. Nó còn sáng không?', o: ['Vẫn còn sáng', 'Tắt năm 1976', 'Đã bán cho bảo tàng'] },
   targets: ['generation', 'switch', 'remind', 'despite', 'security', 'careless'],

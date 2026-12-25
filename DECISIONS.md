@@ -1010,3 +1010,11 @@ Yêu cầu của chủ dự án và cách làm:
 - a2-p2-56 (Thụy Điển đổi bên đường, 1967), a2-p2-57 (con dê rơm ở Gävle), a2-p2-58 (chim B6 bay 11 ngày), b1-p2-39 (Rubik và khối lập phương của mình), b1-p2-40 (bóng đèn từ năm 1901), b1-p2-41 (hồ Peigneur chảy xuống mỏ muối), b2-p2-53 (khuôn LEGO trong móng nhà). Không thêm từ mới.
 - Rút kinh nghiệm từ §93: mọi dữ kiện được ghi ra file riêng ngay sau khi đọc nguồn, và bài chỉ viết từ file đó. Phần bình luận, ví von hay kiến thức phổ thông được ghi rõ trong `note`.
 - b2-p2-53 dựa chủ yếu trên trang lịch sử của chính LEGO; bài nói rõ đâu là lời công ty, đâu là suy đoán, và nhắc cách hỏi lại một dung sai “nổi tiếng”.
+
+## 95. v0.34: Build an MSOP step, Words you looked up (2026-12-25)
+
+- **Build an MSOP step** (`data/msop.js`, thẻ Emails and calls ở Career và Writing desk): chọn loại kích thước, thiết bị, hệ chuẩn, số điểm đo…; máy ghép ra từng bước bằng tiếng Anh đơn giản và tiếng Việt. Chép sang Excel thành ba cột, hoặc mở ở Writing desk để sửa. Câu do quản lý viết theo cách đo thông thường, không trích tiêu chuẩn nào; trang có dặn phải sửa theo bản vẽ và quy định công ty. Lựa chọn được nhớ trên máy (`S.msop`).
+- Đo song song bằng thước đo cao: đặt chuẩn A úp xuống bàn máp. Độ đảo hướng kính: trục chuẩn lấy từ hai vòng điểm trên chuẩn A. Thước cặp, đồng hồ so và pin gauge chỉ ghi hai chữ số thập phân.
+- **Words you looked up**: từ bấm trong lúc đọc được nhớ theo bài (`tp`) và liệt kê ở cuối bài, kèm câu có từ đó; thêm vào sổ từ bằng một lần bấm. Không phải bài tập, không chấm.
+- Nhãn số phiên bản trên thanh đầu có thể co lại, để thanh này không tràn ở màn hình hẹp.
+- Hình của b1-p2-41 là sơ đồ tiếng Ý và lộ trước diễn biến, nên đổi từ khóa tìm; b1-p2-40 chưa có hình, cũng đổi từ khóa.

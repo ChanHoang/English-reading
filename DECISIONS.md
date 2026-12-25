@@ -1066,3 +1066,10 @@ Yêu cầu của chủ dự án và cách làm:
 - Chủ dự án quyết định chuyển. Mã đã sẵn, nhưng `EI.AUDIO_URL` còn trống nên trang chạy như cũ cho tới khi kho có đủ file.
 - Worker tự lấy file còn thiếu từ trang hoặc repo rồi cất vào R2, nên không tạo khóa API và không có gì bí mật trong GitHub. Chỉ cất file có trong `audio/index.js`, nên người lạ không làm đầy kho được.
 - Chuyển theo từng bước, giữ giọng đọc trong bản đăng tới khi dùng ổn (`media/README.md`).
+
+## 103. v0.41: web nghe từ Cloudflare R2 (2026-12-26)
+
+- Chủ dự án đã bật R2. Kho `ei-voice` (châu Á – Thái Bình Dương) và Worker `ei-voice` được tạo qua kết nối Cloudflare; workflow **Fill the voice store (R2)** đã chép đủ file.
+- File trong máy (học offline) luôn lưu theo địa chỉ của trang, dù tải từ R2. Nhờ vậy các chuyện đã lưu trước đây vẫn dùng được, và đổi chỗ chứa sau này không phải tải lại.
+- R2 không trả lời trong 6 giây, hoặc báo lỗi, thì trang dùng file đăng cùng trang và để R2 nghỉ một phút.
+- Bản đăng vẫn còn giọng đọc. Chỉ bỏ sau khi chủ dự án nghe ổn vài ngày.

@@ -562,8 +562,12 @@ with sync_playwright() as pw:
         vc = b.new_context(viewport={'width': 390, 'height': 844}, service_workers='block'); v = vc.new_page(); got = []; v.on('response', lambda r: got.append((r.url, r.status)) if '.mp3' in r.url else None)
         v.add_init_script("localStorage.setItem('ei.audioUrl', 'http://localhost:8788')"); v.goto(URL); v.wait_for_selector('.shell'); v.wait_for_function("() => !!EI.audioIndex")
         SAY = "() => new Promise(r => { const t = EI.R[0].S[0].plain; EI.audio.say(t, {}); setTimeout(() => r(EI.audio.playing ? EI.audio.playing.url : ''), 1500); })"
-        ok('Voice from R2: played from the other address', v.evaluate(SAY).startswith('http://localhost:8788/audio/') and got and all(u.startswith('http://localhost:8788/') and s == 200 for u, s in got), got[:3])
+        ok('Voice from R2: played from the other address', v.evaluate(SAY) != '' and got and all(u.startswith('http://localhost:8788/') and s == 200 for u, s in got), got[:3])
         ok('Voice from R2: a whole story can be joined for listening', v.evaluate("async () => { const r = EI.R[0]; return EI.radio.can(r); }"))
+        sc = b.new_context(viewport={'width': 390, 'height': 844}); sp = sc.new_page(); sp.goto(URL); sp.wait_for_function("() => navigator.serviceWorker && navigator.serviceWorker.controller", timeout=15000)
+        sp.evaluate("() => localStorage.setItem('ei.audioUrl', 'http://localhost:8788')"); sp.wait_for_function("() => !!EI.audioIndex"); sp.evaluate(SAY)
+        ks = sp.evaluate("async () => (await (await caches.open('ei-audio-v1')).keys()).map(r => r.url)")
+        ok('Voice from R2: kept on the device under the address of the site', len(ks) >= 1 and all('8788' not in k and '/audio/' in k for k in ks), ks[:3]); sc.close()
         vs.kill(); vs.wait(); vc.close(); vc = b.new_context(viewport={'width': 390, 'height': 844}, service_workers='block'); v = vc.new_page(); got = []; v.on('response', lambda r: got.append((r.url, r.status)) if '.mp3' in r.url else None)
         v.add_init_script("localStorage.setItem('ei.audioUrl', 'http://localhost:8788')"); v.goto(URL); v.wait_for_selector('.shell'); v.wait_for_function("() => !!EI.audioIndex")
         ok('Voice from R2: when it cannot be reached, the file of the site is used', v.evaluate(SAY) != '' and any('localhost:8788' not in u and s == 200 for u, s in got), got[:3]); vc.close()

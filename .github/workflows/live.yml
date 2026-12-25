@@ -1,0 +1,24 @@
+name: Test the live site
+
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ['Publish site']
+    types: [completed]
+
+permissions:
+  contents: read
+
+jobs:
+  live:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            tools
+            js
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - run: python tools/live-test.py

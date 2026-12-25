@@ -1,5 +1,5 @@
 /* English Improve service worker: offline after the first load (stale-while-revalidate). */
-const CACHE = 'english-improve-v146', AUDIO = 'ei-audio-v1', PICS = 'ei-pics-v1';   // recorded voice files and word pictures live in their own caches, kept across app updates
+const CACHE = 'english-improve-v147', AUDIO = 'ei-audio-v1', PICS = 'ei-pics-v1';   // recorded voice files and word pictures live in their own caches, kept across app updates
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(
   caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE && k !== AUDIO && k !== PICS).map(k => caches.delete(k)))).then(() => self.clients.claim())
@@ -20,8 +20,9 @@ self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET' || !/^https?:/.test(req.url)) return;
   if (/\/v1\/s\//.test(req.url)) return;   // sync API: always live, never cached
-  if (/\/audio\/[0-9a-z]+\.mp3/.test(req.url)) {   // cache-first: the file name and ?v= change when the audio changes
-    e.respondWith(caches.open(AUDIO).then(async c => (await c.match(req)) || fetch(req).then(res => { if (res && res.ok && res.status === 200) c.put(req, res.clone()); return res; })));
+  if (/\/audio\/[0-9a-z]+\.mp3/.test(req.url)) {   // cache-first: the file name and ?v= change when the audio changes. Stored under the site's own address, also when it came from R2.
+    const key = new URL(req.url.replace(/^.*?(?=audio\/[0-9a-z]+\.mp3)/, ''), self.registration.scope).href;
+    e.respondWith(caches.open(AUDIO).then(async c => (await c.match(key)) || fetch(req).then(res => { if (res && res.ok && res.status === 200) c.put(key, res.clone()); return res; })));
     return;
   }
   if (/\/img\/w\/[^/]+\.svg/.test(req.url)) {   // word pictures: cache-first, ?v= changes when a picture changes

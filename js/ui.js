@@ -227,7 +227,7 @@ A.offSave = async () => {
   try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => 0); } catch (e) { /* the browser decides */ }
   const c = await caches.open(VOICES), fs = offIds().map(offFiles), todo = [...fs.flatMap(f => f.voice.map(u => [u, 1])), ...[...new Set(fs.flatMap(f => [...f.pics, ...f.words]))].map(u => [u, 0])]; OFF.all = todo.length;
   const show = () => { const p = $('#offp'), b = $('#offb'); if (p) p.textContent = OFF.n + ' / ' + OFF.all; if (b) { b.disabled = true; b.textContent = 'Saving…'; } }; show();
-  const one = async () => { let x; while ((x = todo.shift())) { try { if (x[1]) { if (!(await c.match(x[0]))) { const r = await fetch(x[0]); if (!r.ok) throw 0; if (!(await c.match(x[0]))) await c.put(x[0], r); } } else await fetch(x[0]); } catch (e) { if (x[1]) OFF.bad++; } OFF.n++; show(); } };
+  const one = async () => { let x; while ((x = todo.shift())) { try { if (x[1]) { if (!(await c.match(x[0]))) { const r = await EI.audio.grab(x[0]); if (!(await c.match(x[0]))) await c.put(x[0], r); } } else await fetch(x[0]); } catch (e) { if (x[1]) OFF.bad++; } OFF.n++; show(); } };
   await Promise.all([1, 2, 3, 4, 5, 6].map(one)); OFF.on = 0; paintOff();
 };
 async function paintVoices() {   // Settings: how much is stored on this device

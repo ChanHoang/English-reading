@@ -32,12 +32,13 @@ tools/check-content.js                            kiểm tra nội dung — ph�
 tools/tag-targets.js                              tìm từ mục tiêu chưa đánh dấu
 tools/mc-review.js                                rà và sửa giải thích từng phương án trắc nghiệm (status, dump, apply)
 tools/e2e-test.py                                 kiểm thử giao diện (Playwright)
+tools/live-test.py                                kiểm thử trang đã đăng (chạy trên GitHub sau mỗi lần đăng)
 tools/fetch-images.py, tools/image-items.js       ảnh bài đọc từ Wikimedia Commons (chạy trên GitHub Actions; img/, img/t/ là bản nhỏ cho thẻ, tools/img-review/)
 tools/bundle.js                                   khi đăng web: một file chung và các file phần khoảng 20 bài (không dùng khi viết bài; xem DECISIONS.md §64)
 tools/pack-mp3.c                                  khi đăng web: thu nhỏ file giọng đọc, âm thanh giữ nguyên từng mẫu
 tools/sync-test.mjs, tools/sync-dev-server.mjs   kiểm thử và chạy thử máy chủ đồng bộ
 sync/worker.js, sync/README.md                    máy chủ đồng bộ (Cloudflare Worker + KV) và cách cài
-media/worker.js, media/README.md                   kho giọng đọc trên Cloudflare R2 và cách chuyển (§102); tools/voice-worker-test.mjs, tools/fill-voice.mjs
+media/worker.js, media/README.md                   kho giọng đọc trên Cloudflare R2 và cách chuyển (§102–103); tools/voice-worker-test.mjs, tools/fill-voice.mjs
 CONTENT_GUIDE.md, DECISIONS.md                    chuẩn nội dung, nhật ký quyết định
 ROADMAP.md                                        lộ trình và số phiên bản (EI.VERSION trong js/core.js)
 ```

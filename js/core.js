@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.40.3';
+EI.VERSION = 'v0.41';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -894,11 +894,11 @@ EI.audioKey = str => {   // cyrb53 hash, base 36
 const A = EI.audio = { tts: typeof speechSynthesis !== 'undefined' && typeof SpeechSynthesisUtterance !== 'undefined', voices: [] };
 // Recorded AI voice: audio/<EI.audioKey(text)>.mp3 made by tools/make-audio.py; audio/index.js lists them (key -> 'h:xxxx').
 // EI.AUDIO_URL: the Worker in front of Cloudflare R2 (media/README.md); empty = the files published with the site.
-EI.AUDIO_URL = '';
-A.base = () => { let u = EI.AUDIO_URL; try { u = localStorage.getItem('ei.audioUrl') || u; } catch (e) { /* no storage */ } return u ? u.replace(/\/+$/, '') + '/' : ''; };   // ei.audioUrl: override for tests
+EI.AUDIO_URL = 'https://ei-voice.chanhoang226.workers.dev';
+A.base = () => { let u = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? '' : EI.AUDIO_URL; try { u = localStorage.getItem('ei.audioUrl') || u; } catch (e) { /* no storage */ } return u ? u.replace(/\/+$/, '') + '/' : ''; };   // ei.audioUrl: override for tests
 const VNAME = { h: 'Heart', b: 'Bella' };
 A.rec = () => !EI.inlined && EI.S.settings.vsrc !== 'browser' && typeof fetch === 'function' && typeof Audio !== 'undefined' && !!EI.audioIndex && Object.keys(EI.audioIndex).length > 0;
-A.fileFor = text => { if (!A.rec()) return null; const k = EI.audioKey(String(text || '').trim()), v = EI.audioIndex[k]; if (!v) return null; const p = v.split(':'); return { url: A.base() + 'audio/' + k + '.mp3?v=' + p[1], voice: p[0], dur: p[2] ? +p[2] / 10 : null }; };
+A.fileFor = text => { if (!A.rec()) return null; const k = EI.audioKey(String(text || '').trim()), v = EI.audioIndex[k]; if (!v) return null; const p = v.split(':'); return { url: 'audio/' + k + '.mp3?v=' + p[1], voice: p[0], dur: p[2] ? +p[2] / 10 : null }; };
 // length in seconds at 1×: from the file list when there is a file, otherwise a guess for the browser voice (about 2.6 words a second)
 A.dur = text => { const f = A.fileFor(text); if (f && f.dur) return { s: f.dur, est: false }; const n = String(text || '').split(/\s+/).filter(Boolean).length; return { s: 0.5 + n / 2.6, est: true }; };
 Object.defineProperty(A, 'ok', { get: () => A.tts || A.rec() });
@@ -918,7 +918,10 @@ let el = null, seq = 0, blobUrl = null;
 // Files of the next sentences are fetched while this one plays, so there is no wait between two sentences on a slow network.
 const pre = new Map();
 // When the voice comes from R2 and cannot be reached, the file published with the site is tried before the browser voice.
-const grab = url => { const ask = u => fetch(u).then(r => { if (!r.ok) throw new Error('audio ' + r.status); return r; }); return /^https?:/.test(url) ? ask(url).catch(() => ask(url.replace(/^.*?(?=audio\/)/, ''))) : ask(url); };
+// A file is always named by its own path (audio/<key>.mp3?v=…), also in the offline store, so stories saved earlier stay usable wherever the voice comes from.
+let down = 0;   // R2 did not answer: leave it alone for a minute instead of waiting for it at every sentence
+const ask = (u, ms) => { const c = ms && typeof AbortController !== 'undefined' ? new AbortController() : null, t = c && setTimeout(() => c.abort(), ms); return fetch(u, c ? { signal: c.signal } : {}).then(r => { if (t) clearTimeout(t); if (!r.ok) { const e = new Error('audio ' + r.status); e.status = r.status; throw e; } return r; }); };
+const grab = A.grab = url => { const b = A.base(); return b && Date.now() > down ? ask(b + url, 6000).catch(e => { if (e.status !== 404) down = Date.now() + 60000; return ask(url); }) : ask(url); };
 const getFile = url => { let p = pre.get(url); if (!p) { p = grab(url).then(r => r.blob()); p.catch(() => pre.delete(url)); pre.set(url, p); if (pre.size > 10) pre.delete(pre.keys().next().value); } return p; };
 A.ahead = texts => texts.forEach(t => { const f = t && A.fileFor(t); if (f) getFile(f.url); });
 const SILENT = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';

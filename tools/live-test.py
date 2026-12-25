@@ -1,0 +1,27 @@
+#!/usr/bin/env python3
+"""Opens the published site as a visitor and checks that it starts, that the voice plays and where the voice comes from.
+Run:  python3 tools/live-test.py [address]        (GitHub Actions does this after every publish)"""
+import sys, re, time, pathlib
+from playwright.sync_api import sync_playwright
+URL = sys.argv[1] if len(sys.argv) > 1 else 'https://chanhoang.github.io/English-reading/'
+core = (pathlib.Path(__file__).parent.parent / 'js/core.js').read_text(encoding='utf-8')
+want = re.search(r"EI\.VERSION = '([^']+)'", core).group(1); store = re.search(r"EI\.AUDIO_URL = '([^']*)'", core).group(1)
+bad = 0
+def ok(name, cond, extra=''):
+    global bad; bad += not cond; print(('PASS  ' if cond else 'FAIL  ') + name + '  ' + str(extra))
+with sync_playwright() as pw:
+    b = pw.chromium.launch(args=['--autoplay-policy=no-user-gesture-required'])
+    for i in range(8):   # the new version can take a minute to reach every server
+        cx = b.new_context(viewport={'width': 390, 'height': 844}); p = cx.new_page(); errs = []; got = []
+        p.on('pageerror', lambda e: errs.append(str(e))); p.on('response', lambda r: got.append((r.url, r.status, r.headers.get('x-voice', ''))) if '.mp3' in r.url else None)
+        t = time.time(); p.goto(URL + '?t=' + str(int(t))); p.wait_for_selector('.shell', timeout=60000); sec = time.time() - t; v = p.evaluate("() => EI.VERSION")
+        if v == want or i == 7: break
+        cx.close(); time.sleep(30)
+    ok('The site opens with version ' + want, v == want, v + ', %.1f s' % sec)
+    p.wait_for_function("() => !!EI.audioIndex", timeout=60000)
+    r = p.evaluate("""async () => { const o = []; for (const r of [EI.R[0], EI.R[7], EI.R[19]]) { let s; for (let i = 0; i < 40 && !s; i++) { try { s = r.S; } catch (e) { await new Promise(z => setTimeout(z, 250)); } }
+      const f = EI.audio.fileFor(s[2].plain), t = performance.now(), x = await EI.audio.grab(f.url), b = await x.arrayBuffer(); o.push([x.url, b.byteLength, Math.round(performance.now() - t)]); } return o; }""")
+    ok('Three sentences could be fetched' + (' from the voice store' if store else ''), all(n > 500 and u.startswith(store or URL) for u, n, ms in r), r)
+    said = p.evaluate("() => new Promise(r => { const t = EI.R[0].S[0].plain; EI.audio.say(t, {}); setTimeout(() => r(!!EI.audio.playing), 5000); })"); ok('A sentence is played with the recorded voice', said, got[-1:])
+    ok('No JavaScript errors', not errs, errs[:3]); b.close()
+sys.exit(1 if bad else 0)

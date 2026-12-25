@@ -198,3 +198,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.40.1** (2026-12-25): chỉnh nghĩa hai cụm từ sau khi đọc lại 110 chỗ khớp ngẫu nhiên.
 - **v0.40.2** (2026-12-25): Check my text nhận ra thêm “the material make”, “the operator forget”.
 - **v0.40.3** (2026-12-26): chuẩn bị chuyển giọng đọc sang Cloudflare R2; trang vẫn chạy như cũ (`DECISIONS.md` §102).
+- **v0.41** (2026-12-26): giọng đọc lấy từ Cloudflare R2, trang đã đăng còn giữ bản dự phòng; chuyện đã lưu offline vẫn dùng được (`DECISIONS.md` §103).

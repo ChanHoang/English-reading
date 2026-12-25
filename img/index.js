@@ -2120,6 +2120,22 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Reggio_Calabria_-_Museo_archeologico_nazionale_-_Bronzi_di_Riace_-_01.jpg",
 "q": "Riace bronzes Reggio Calabria museum"
 },
+"b1-p2-16": {
+"q": "sound engineer television studio 1950s audio console",
+"f": ""
+},
+"b1-p2-17": {
+"q": "secret ballot polling booth 1880s engraving",
+"f": ""
+},
+"b1-p2-18": {
+"q": "old typewriter manuscript papers desk",
+"f": ""
+},
+"b1-p2-19": {
+"q": "1888 match factory workers strike London",
+"f": ""
+},
 "b1-p3-01": {
 "f": "b1-p3-01.webp",
 "v": "84e761d0",

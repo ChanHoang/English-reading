@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b2-p2-48', level: 'B2', pass: 2, n: 48,
   title: 'The Locked Door',
-  image: { q: 'Triangle Shirtwaist Factory | Brown Building Greenwich Village', auto: true },
+  image: { q: 'shirtwaist strike | Brown Building New York University | Asch Building', auto: true },
   topic: 'history', era: '1909–1933', year: 1911, region: 'United States',
   predict: { q: 'Điều gì thay đổi sau vụ cháy xưởng may Triangle ở New York năm 1911?', o: ['Hai mươi luật mới về an toàn lao động ra đời', 'Các xưởng may bị cấm hoàn toàn', 'Chủ xưởng bị kết án tù chung thân'] },
   targets: ['strike', 'immigration', 'forbid', 'prohibit', 'jury', 'theft', 'parade', 'fuel~v', 'offense', 'resolution', 'silk', 'weekly', 'bar~v', 'outfit', 'agenda'],

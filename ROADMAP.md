@@ -129,3 +129,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.19.8** (2026-12-25): B2 · Pass 2 đợt 3, ba bài: `b2-p2-43` tòa Ronan Point và sập dây chuyền, `b2-p2-44` trung tâm mua sắm Sampoong và cột 60 cm thay vì 80 cm, `b2-p2-45` chuyến bay Aloha 243 và vết nứt cạnh cửa.
 - **v0.19.9** (2026-12-25): B2 · Pass 2 đợt 3, bốn bài: `b2-p2-46` chiếc van của Boeing 737, `b2-p2-47` Fizeau đo tốc độ ánh sáng, `b2-p2-48` cánh cửa khóa ở xưởng Triangle, `b2-p2-49` Harry Gordon Selfridge.
 - **v0.20** (2026-12-25): xong B2 · Pass 2 đợt 3. Ba bài cuối: `b2-p2-50` giải bóng đá của người vô gia cư, `b2-p2-51` đêm đầu của The Rite of Spring và câu chuyện lớn dần, `b2-p2-52` virus ILOVEYOU.
+- **v0.20.1** (2026-12-25): thay ảnh lạc đề hoặc không chắc đúng của `b2-p2-44`, `46`, `47`, tìm lại ảnh cho `b2-p2-48`; cập nhật `AGENTS.md`.

@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b2-p2-46', level: 'B2', pass: 2, n: 46,
   title: 'The Valve That Passed Every Test',
-  image: { q: 'Boeing 737 rudder | Boeing 737 tail', auto: true },
+  image: { q: 'USAir 737 | USAir Boeing 737-300', auto: true },
   topic: 'engineering', era: '1991–1999', year: 1996, region: 'United States',
   predict: { q: 'Vì sao mất hơn bốn năm mới tìm ra lỗi của một chiếc van nhỏ?', o: ['Van chỉ kẹt trong một điều kiện rất hiếm và không để lại dấu vết', 'Chiếc van bị giấu đi', 'Không ai nghi ngờ bộ phận đuôi máy bay'] },
   targets: ['hunt~n', 'stall', 'make~n', 'distract', 'whisper', 'interact', 'mode', 'low~n', 'free~v', 'depressing', 'dynamic', 'tone'],

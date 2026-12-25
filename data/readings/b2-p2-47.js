@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b2-p2-47', level: 'B2', pass: 2, n: 47,
   title: 'Light Between Two Hills',
-  image: { q: 'Hippolyte Fizeau | Fizeau speed of light apparatus | Montmartre 19th century', auto: true },
+  image: { q: 'Fizeau wheel | Fizeau toothed wheel | Suresnes', auto: true },
   topic: 'science', era: '1638–1983', year: 1849, region: 'France',
   predict: { q: 'Năm 1849, Fizeau đo tốc độ ánh sáng bằng gì?', o: ['Một bánh răng quay và một tấm gương cách 8,6 km', 'Hai chiếc đồng hồ đặt ở hai thành phố', 'Một khẩu pháo và một chiếc kính thiên văn'] },
   targets: ['shade', 'blind', 'equal~n', 'wind~v', 'arrow', 'progress~v', 'stimulate', 'title~v', 'border~v', 'bush', 'firework', 'negative~n'],

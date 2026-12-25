@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b2-p2-44', level: 'B2', pass: 2, n: 44,
   title: 'Sixty Centimeters Instead of Eighty',
-  image: { q: 'Sampoong Department Store memorial | Seoul Gangnam street', auto: true },
+  image: { q: 'Gangnam-daero | Gangnam Seoul', auto: true },
   topic: 'engineering', era: '1987–1996', year: 1995, region: 'South Korea',
   predict: { q: 'Vì sao trung tâm mua sắm này ở Seoul sập dù không có động đất hay bom?', o: ['Thiết kế bị sửa nhiều lần và các cảnh báo bị bỏ qua', 'Một chiếc máy bay đâm vào', 'Đường tàu điện ngầm bên dưới bị sập'] },
   targets: ['opening~n', 'counter', 'basement', 'sentence~v', 'offender', 'license', 'ethic', 'discount~v', 'ashamed', 'worse~n', 'chair~v', 'evil', 'teens', 'saving'],

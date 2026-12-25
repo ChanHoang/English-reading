@@ -116,3 +116,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.18.7** (2026-12-25): nhiệm vụ riêng cho toàn bộ 87 bài B1 (Pass 1, 2, 3); cả thảy 200/334 bài có nhiệm vụ riêng.
 - **v0.18.8** (2026-12-25): nhiệm vụ riêng cho 114 bài B2 và 20 bài Career; **cả 334 bài đã có nhiệm vụ riêng**. Công cụ kiểm tra báo lỗi khi bài thiếu nhiệm vụ. Xem `DECISIONS.md` §57.
 - **v0.18.9** (2026-12-25): phần trả lời tin nhắn khó đoán hơn: viết lại khoảng 360 câu sai cho dài và hợp lý ngang câu đúng (trước đó câu đúng gần như luôn dài nhất). Xem `DECISIONS.md` §57.
+- **v0.18.10** (2026-12-25): B1 · Pass 2 đợt 2, bốn bài đầu: `b1-p2-16` (hộp cười của truyền hình), `b1-p2-17` (bỏ phiếu kín ở Úc), `b1-p2-18` (nhà thơ Ern Malley không có thật), `b1-p2-19` (đình công của công nhân làm diêm).

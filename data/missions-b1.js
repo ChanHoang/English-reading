@@ -828,4 +828,42 @@ chat: Thanh
 # b1-p3-20
 fix: In 2017, Kobe Steel, a famous Japanese company, admitted something ugly. For years, people had changed the numbers on the [prices|certificates|machines|letters|Số liệu trên chứng chỉ vật liệu bị làm giả.] of its metal. When a result was a little outside the customer’s specification, somebody changed the [metal|number|customer|test machine|Người ta sửa con số thay vì báo NG.], and the metal was sent as if it were normal. More than [six|six hundred|sixty|six thousand|605 khách hàng bị ảnh hưởng.] customers received such products.
 For almost all of the products, customers found no safety problem. But a customer pays for the promise on the paper too. Trust takes decades to build and only [years|days|decades|money|Mất lòng tin chỉ trong vài ngày.] to lose. If a dimension is out of tolerance, the right answer is NG.
+# b1-p2-16
+fix: Charley Douglass was a sound engineer. He saw a problem with TV comedies: some audiences laughed too much, and others didn’t laugh at all. So he built a machine that was full of recorded [voices|laughs|songs|bells|Trong máy là tiếng cười thu sẵn.]. He took them from the show of an actor who told stories without a single [camera|word|friend|mistake|Red Skelton diễn không lời.]. He played the machine with his fingers and one [elbow|foot|stick|button|Chân điều khiển tiếng cười dài bao lâu.], like an organ.
+Producers loved it, but nobody was allowed to [buy|watch|pay|hear|Không ai được xem ông làm việc.] him while he was working. In 1965, CBS showed the same comedy with laughs and without them. The silent one was [more|less|equally|surprisingly|Bản không có tiếng cười bị đánh giá thấp hơn.] popular.
+# b1-p2-17
+ev: Soldiers were called out in Melbourne on an election day. / Nicholson asked for secret voting. / Voters in Victoria marked their papers in private. / Britain started to use the idea. / Almost every state in America had the new system.
+chat: Thảo
+> We’re choosing a new team leader tomorrow. Everybody should just say a name aloud, right?
++ I’d use paper and a box. When people have to say it aloud, they may be afraid of the boss. | Đúng: đó là vấn đề của cách bầu công khai.
+- Yes, it’s faster. In the old days, nobody ever had a problem with that in Australia. | Sai: có mua chuộc, đánh nhau và trả thù.
+- Yes, and buy everybody a drink first. | Đó là cách mua phiếu ngày xưa.
+> Good point. Should people bring their own paper?
+- Yes. That’s how Chapman did it, and it’s cheaper for us. | Sai ngược: Chapman để chính quyền in mọi phiếu.
++ No, give everybody the same paper with all the names on it. | Đúng: phiếu giống nhau thì không nhận ra của ai.
+- Yes, in bright colors, so we can see who chose whom. | Sai: vậy thì mất tính kín.
+> And how do they show their choice?
+- They write their own name on the back. | Sai: vậy thì không còn kín.
+- They cross out every name and explain why. | Sai: gạch hết thì không chọn ai cả.
++ They put an X next to one name. South Australia started that. | Đúng: đơn giản hơn gạch bỏ tên.
+= Great. One box, twelve papers, and I’m not going to look!
+# b1-p2-18
+fix: In 1943, a young magazine editor in Australia got a letter from a woman called Ethel. Her brother Ern had died, she wrote, and she had found his [paintings|poems|watches|songs|Trong đồ của Ern là thơ.]. The editor thought that they were wonderful and printed them. But Ern had never [died|existed|written|worked|Ern là nhân vật bịa.]! Two young men in the [police|army|theater|bank|Hai tác giả đang trong quân đội.] had invented him. They said that they had written all his work in one [year|afternoon|month|night|Họ kể là chỉ mất một buổi chiều.], with words from a dictionary and other books.
+People laughed at the editor, and he even had to pay five pounds in court. But he never changed his mind: for him, the poems were still [bad|good|boring|modern|Harris luôn cho rằng thơ hay.].
+# b1-p2-19
+ev: Annie Besant published her article. / The women refused to sign a paper. / A worker lost her job. / About 1,400 people walked out. / The company stopped the fines. / The women started a union.
+chat: Liên
+> At my cousin’s shop, the boss takes money from her wages if she’s one minute late. Is that new?
++ No, it’s very old. In 1888, workers in a London match factory even had to pay for dirty feet. | Đúng: tiền phạt ba xu.
+- Yes, no company ever did that in the past. In those days, bosses were much kinder to young workers. | Sai ngược với câu chuyện.
+- Yes, but in London the workers liked it. | Sai: họ đình công.
+> Terrible! And what did they do about it?
+- They bought new shoes and came earlier every morning. | Sai: nhiều người không có tiền mua giày.
+- One of them wrote to the Queen, and the Queen closed the factory. | Sai: bài không có chuyện này.
++ They stopped work together. In less than three weeks, the fines were gone. | Đúng: khoảng 1.400 người.
+> My cousin is shy. She can’t say anything alone.
++ Then she should talk to the others first. It only worked because they did it together. | Đúng: một mình thì mất việc, cùng nhau thì thay đổi được.
+- Then she should just wait. Things always get better if you say nothing. | Trái với câu chuyện.
+- Then she should buy a fancy hat for the boss. | Lạc đề.
+= Good idea. There are six of them. I’ll tell her to start with coffee, not with a strike!
 `);

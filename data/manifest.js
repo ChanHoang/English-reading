@@ -282,6 +282,12 @@ EI.files = [
   'data/readings/b1-p2-14.js',
   // b1-p2-15 (tasks/v0.6.md)
   'data/readings/b1-p2-15.js',
+
+  // b1-p2-16 … (tasks/v0.18.md, v0.19)
+  'data/readings/b1-p2-16.js',
+  'data/readings/b1-p2-17.js',
+  'data/readings/b1-p2-18.js',
+  'data/readings/b1-p2-19.js',
   // B1 · Pass 3 (v0.12): long readings, no new words
   'data/readings/b1-p3-01.js',
   'data/readings/b1-p3-02.js',

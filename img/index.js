@@ -4154,15 +4154,14 @@ EI.imgIndex = {
 },
 "car-07": {
 "f": "car-07.webp",
-"v": "524c8446",
+"v": "b30036de",
 "w": 960,
-"h": 658,
-"t": "% de aportación al PIB 2003-2014 (23 al 32).jpg",
-"by": "Miguel Vega Hernández",
-"lic": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:%25_de_aportaci%C3%B3n_al_PIB_2003-2014_(23_al_32).jpg",
-"q": "Shewhart control chart | XbarR chart | control chart"
+"h": 450,
+"t": "Control Chart (tr).png",
+"by": "ControlChart.svg : The original uploader was DanielPenfield at English Wikipedia . derivative work : DeeMusil ( talk ) - ControlChart cz.svg derivative work: An",
+"lic": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Control_Chart_(tr).png"
 },
 "car-08": {
 "f": "car-08.webp",
@@ -4178,15 +4177,14 @@ EI.imgIndex = {
 },
 "car-09": {
 "f": "car-09.webp",
-"v": "4e3b416e",
+"v": "135546c3",
 "w": 960,
-"h": 1280,
-"t": "Tinchurin Curriculum Vitae (1935-12-27).jpg",
-"by": "Kärim Tinçurin",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:Tinchurin_Curriculum_Vitae_(1935-12-27).jpg",
-"q": "curriculum vitae document | job application form | handshake business"
+"h": 992,
+"t": "Interviewees queueing for social worker interview at Xibeiwang Town (20220914080525).jpg",
+"by": "N509FZ",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Interviewees_queueing_for_social_worker_interview_at_Xibeiwang_Town_(20220914080525).jpg"
 },
 "car-10": {
 "f": "car-10.webp",

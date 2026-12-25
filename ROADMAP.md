@@ -38,6 +38,10 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 | v0.26 | Máy đọc kỹ hơn | Check my text: thêm khoảng 215 luật cho lỗi người Việt hay mắc, 202 câu kiểm thử (`DECISIONS.md` §76) | Xong (2026-12-25) |
 | v0.27 | Đọc email thật | Read an email: việc được nhờ, hạn chót, cụm từ email và nghề; nghĩa cho hơn 1.000 từ cơ bản khi bấm trong bài (`DECISIONS.md` §79) | Xong (2026-12-25) |
 | v0.28 | Máy đọc kỹ hơn, đợt hai | Check my text: thêm khoảng 90 luật, đo trên các đoạn văn mới (`DECISIONS.md` §83) | Xong (2026-12-25) |
+| v0.29 | Câu dài | In pieces: chia câu dài thành từng cụm khi đọc và khi thu giọng (`DECISIONS.md` §85) | Xong (2026-12-25) |
+| v0.30 | Họ từ | Word families: 11 kiểu đổi từ, khoảng 1.100 cặp (`DECISIONS.md` §86) | Xong (2026-12-25) |
+| v0.31 | Nói | Practice a call: 12 cuộc nói chuyện ngắn, nghe rồi tự trả lời (`DECISIONS.md` §87, §89) | Xong (2026-12-25) |
+| v0.32 | Máy đọc kỹ hơn, đợt ba | Check my text cho bài viết ngắn về chuyện đã đọc (`DECISIONS.md` §88, §90) | Xong (2026-12-25) |
 
 **Pass 3** (chủ dự án, 2026-11-29): giữ nguyên số từ của mỗi bài Pass 1; thay vì giảm từ, thêm một lượt chuyện mới chỉ dùng từ đã học, chọn chuyện lạ và có ích để đọc thấy hứng thú. Quy định ở `tasks/v0.11.md`.
 

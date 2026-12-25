@@ -174,7 +174,7 @@ function calHTML(n) {
   for (let d = first; d <= t; d++) { const a = D[d] && (D[d].r || D[d].l || D[d].t > 60); h += '<i class="' + (a ? 's' : '') + (d === t ? ' t' : '') + '">' + EI.dayDate(d).getDate() + '</i>'; }
   return h + '</div>';
 }
-const thumb = r => { const m = !EI.inlined && EI.imgIndex && EI.imgIndex[r.id]; return m && m.f ? '<img src="img/t/' + r.id + '.webp?v=' + esc(m.v) + '" alt="" width="320" height="200" loading="lazy" decoding="async">' : '<span class="noimg">' + esc(EI.TOPICS[r.topic]) + '</span>'; };
+const thumb = r => { const m = !EI.inlined && EI.imgIndex && EI.imgIndex[r.id]; return m && m.f ? '<img src="img/t/' + r.id + '.webp?v=' + esc(m.v) + '-2" alt="" width="320" height="200" loading="lazy" decoding="async">' : '<span class="noimg">' + esc(EI.TOPICS[r.topic]) + '</span>'; };
 const big = r => { const m = !EI.inlined && EI.imgIndex && EI.imgIndex[r.id]; return m && m.f ? '<img src="img/' + esc(m.f) + '?v=' + esc(m.v) + '" alt="" width="' + m.w + '" height="' + m.h + '" decoding="async">' : ''; };
 // one story as a card: picture, level, state, the question it starts with
 function cover(r, o) {
@@ -210,7 +210,7 @@ function vToday() {
 const OFF = { on: 0, n: 0, all: 0, bad: 0 }, VOICES = 'ei-audio-v1';   // the same cache as in sw.js
 const offIds = () => { const ls = EI.plan().lesson, a = ls && ls.kind === 'reading' ? [ls.id] : []; EI.nextReadings().forEach(r => { if (a.length < 3 && !a.includes(r.id)) a.push(r.id); }); return a; };
 const offFiles = id => { const r = EI.rById(id), v = t => (EI.audio.fileFor(t) || {}).url, im = EI.imgIndex && EI.imgIndex[id];
-  return { voice: [...new Set([...r.S.map(o => v(o.plain)), ...r.targets.flatMap(w => [v(EI.W[w].hw), v(EI.W[w].exPlain)])].filter(Boolean))], pics: im && im.f ? ['img/' + im.f + '?v=' + im.v, 'img/t/' + id + '.webp?v=' + im.v] : [], words: r.targets.flatMap(w => (EI.PIC[w] || '').split('|').filter(x => x && x[0] !== '"').map(x => 'img/w/' + x.replace(/^[+~-]/, '') + '.svg?v=' + EI.picV)) }; };
+  return { voice: [...new Set([...r.S.map(o => v(o.plain)), ...r.targets.flatMap(w => [v(EI.W[w].hw), v(EI.W[w].exPlain)])].filter(Boolean))], pics: im && im.f ? ['img/' + im.f + '?v=' + im.v, 'img/t/' + id + '.webp?v=' + im.v + '-2'] : [], words: r.targets.flatMap(w => (EI.PIC[w] || '').split('|').filter(x => x && x[0] !== '"').map(x => 'img/w/' + x.replace(/^[+~-]/, '') + '.svg?v=' + EI.picV)) }; };
 const offOK = () => !EI.inlined && 'caches' in window && EI.audioIndex && EI.audio.rec();
 function offHTML() {
   if (!offOK()) return ''; const ids = offIds(); if (!ids.length) return '';

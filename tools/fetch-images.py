@@ -184,6 +184,9 @@ def fetch(it, ix, page=None):
     return True
 
 
+TOP = set('a2-p1-23 a2-p1-35 a2-p1-43 a2-p2-05 a2-p2-10 a2-p2-19 a2-p3-02 a2-p3-14 a2-p3-20 b1-p1-02 b1-p1-24 b1-p1-27 b1-p1-28 b1-p1-37 b1-p1-38 b1-p1-40 b1-p2-10 b1-p2-15 b1-p2-43 b1-p3-14 b1-p3-17 b2-p1-19 b2-p1-25 b2-p1-30 b2-p1-36 b2-p1-42 b2-p1-60 b2-p2-10 b2-p2-15 b2-p3-06'.split())
+
+
 def thumbs(ix):
     todo = [k for k, e in ix.items() if e.get('f') and (e.get('tv') != e['v'] or not os.path.exists(os.path.join(IMG, 't', k + '.webp')))]
     if '--check' in sys.argv or not todo:
@@ -192,7 +195,7 @@ def thumbs(ix):
     os.makedirs(os.path.join(IMG, 't'), exist_ok=True)
     for k in todo:
         im = Image.open(os.path.join(IMG, ix[k]['f'])).convert('RGB')
-        im = ImageOps.fit(im, (400, 250), Image.LANCZOS, centering=(0.5, 0.35))   # portraits: keep the upper part, where faces are
+        im = ImageOps.fit(im, (400, 250), Image.LANCZOS, centering=(0.5, 0.1 if k in TOP else 0.35))   # keep the upper part, where faces are; TOP: a tall picture with the head (or the subject) near the upper edge
         im.save(os.path.join(IMG, 't', k + '.webp'), 'WEBP', quality=58, method=6)
         ix[k]['tv'] = ix[k]['v']
     for f in os.listdir(os.path.join(IMG, 't')):

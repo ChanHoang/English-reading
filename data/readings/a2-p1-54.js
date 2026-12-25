@@ -17,7 +17,7 @@ washing|n|/ˈwɑːʃɪŋ/|clothes that you need to clean or have just cleaned|I 
 EI.reading({
   id: 'a2-p1-54', level: 'A2', pass: 1, n: 54, rev: 2,
   title: 'The Secretary Who Painted Her Mistakes',
-  image: { q: 'electric typewriter 1950s office | IBM electric typewriter | typewriter desk 1950s', auto: true },
+  image: { q: 'IBM Selectric typewriter | electric typewriter', auto: true },
   topic: 'engineering', era: '1956', year: 1956, region: 'Dallas, Texas',
   predict: { q: 'Bette là thư ký ở một ngân hàng và hay gõ sai. Cô bí mật mang theo một lọ nhỏ tới chỗ làm. Trong lọ có gì?', o: ['Sơn trắng', 'Sơn móng tay đỏ', 'Thuốc đau đầu'] },
   targets: ['brush', 'conference', 'good', 'happily', 'headache', 'jam', 'lawyer', 'little', 'lovely', 'nut', 'review', 'washing'],

@@ -112,9 +112,9 @@ Before every measurement, check zero. | Check zero before every measurement
 At the first trial, problems are normal. | Problems are normal at the first trial | Problems at the first trial are normal
 The first steps are about people and facts. | The first steps are about facts and people
 What are you doing at the moment? | At the moment what are you doing
-What was Spencer doing when the chocolate melted? | When the chocolate melted what was Spencer doing
+What was Stookey doing when the plate fell? | When the plate fell what was Stookey doing
 Have you finished the report yet? | Have you yet finished the report
-He had worked with metal before he started printing. | Before he started printing he had worked with metal
+The translators had worked for seven years before the book appeared. | Before the book appeared the translators had worked for seven years
 The report will be sent on Friday. | On Friday the report will be sent
 If I had known, I would have told you. | I would have told you if I had known
 If we had ordered more steel, we would not be waiting now. | We would not be waiting now if we had ordered more steel | If we had ordered more steel we would not now be waiting

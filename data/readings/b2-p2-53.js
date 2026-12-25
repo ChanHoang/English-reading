@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b2-p2-53', level: 'B2', pass: 2, n: 53,
   title: 'The Steel Under the Toy Factory',
-  image: { q: 'LEGO mould | LEGO injection mold | LEGO bricks Billund factory', auto: true },
+  image: { q: 'Lego bricks | toy building bricks', auto: true },
   topic: 'engineering', era: '1953–2016', year: 2016, region: 'Billund, Denmark',
   predict: { q: 'Năm 2016, khi phá trụ sở cũ của LEGO, thợ tìm thấy gì trong móng nhà?', o: ['120 bộ khuôn thép cũ', 'Một hộp tiền vàng', 'Hàng triệu viên gạch nhựa'] },
   targets: ['accurate', 'adjust', 'alter', 'component', 'identical', 'maintain', 'precise', 'retain', 'reveal', 'requirement', 'variation', 'entirely', 'vital', 'volume'],

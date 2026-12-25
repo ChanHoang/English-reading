@@ -15,7 +15,7 @@ touch|v|/tʌtʃ/|to put your hand or another part of your body on somebody or so
 EI.reading({
   id: 'a2-p1-45', level: 'A2', pass: 1, n: 45, rev: 2,
   title: 'Have You Ever Met the Queen?',
-  image: { q: 'Balmoral Castle Scotland hills | Balmoral estate hills | Balmoral Castle', auto: true },
+  image: { q: 'Balmoral Castle Aberdeenshire | Balmoral estate Cairngorms | River Dee Aberdeenshire', auto: true },
   topic: 'life', era: '2022', year: 2022, region: 'Scotland',
   predict: { q: 'Hai du khách Mỹ gặp một bà cụ đi dạo ở vùng đồi Scotland. Họ không biết đó là Nữ hoàng Anh. Một người đưa máy ảnh cho bà. Để làm gì?', o: ['Nhờ bà chụp ảnh ông với người vệ sĩ', 'Nhờ bà sửa giúp', 'Tặng bà làm quà'] },
   targets: ['polite', 'rude', 'manner', 'invite', 'please', 'pleased', 'sir', 'welcome', 'shake', 'touch'],

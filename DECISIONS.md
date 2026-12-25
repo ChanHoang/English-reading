@@ -1151,3 +1151,10 @@ Yêu cầu của chủ dự án và cách làm:
 - Ba chuyện mới: a2-p2-62 (mèo Tama làm trưởng ga Kishi), b1-p2-45 (nhà hàng số một London không có thật), b1-p2-46 (Reg Spiers gửi mình về Úc trong thùng gỗ). Mỗi bài nhắm vào các từ ít gặp nhất.
 - Còn khoảng 60 từ B1, B2 chỉ gặp ở một bài: ưu tiên khi chọn từ cho bài Pass 2 mới.
 - Hai bản dịch sai được sửa khi đối chiếu số liệu Anh – Việt của toàn bộ câu: “tàu ngầm” trong bài tàu điện ngầm London, “một năm sau” trong bài Starbucks.
+- Phần ngữ pháp A2 vẫn lấy ví dụ từ mười chuyện đầu tiên đã bị thay (lò vi sóng, mì ăn liền, penicillin, cọc trên sông, bạch tuộc…). Khoảng 80 câu ví dụ và câu hỏi của 16 bài A2, cùng vài câu của B1, nay lấy từ các chuyện hiện có (tấm kính của Stookey, thuyền Turtle, cá voi xanh, Timbuktu, cái nút ABORT, Boiardi, tòa tháp kính).
+
+## 115. v0.46.2: xem lại toàn bộ ảnh bài đọc (2026-12-26)
+
+- Ảnh được lấy tự động từ kết quả tìm kiếm đầu tiên, nên đã xem lại cả 410 ảnh một lượt: 12 ảnh không đúng chuyện (bàn làm việc, Balmoral, máy chữ, mèo trên sách…) có từ khóa tìm mới.
+- Ảnh dọc bị cắt mất đầu người trong thẻ chuyện: khoảng 30 ảnh nay giữ phần trên (danh sách `TOP` trong `tools/fetch-images.py`).
+- “Publish site” hỏng hai lần trong đêm vì GitHub không thấy gói vừa tải lên; quy trình nay tự thử lại sau 45 giây.

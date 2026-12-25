@@ -11,7 +11,7 @@ sure|adv|/ʃʊr/|(informal, especially American English) yes; of course|“Can y
 EI.reading({
   id: 'a2-p1-48', level: 'A2', pass: 1, n: 48, rev: 2,
   title: 'The Team of One',
-  image: { q: 'Babe Didrikson 1932 hurdles track | 1932 Olympics Los Angeles stadium | Los Angeles Memorial Coliseum 1932', auto: true },
+  image: { q: 'javelin throw athletics women | javelin throw stadium', auto: true },
   topic: 'sport', era: '1932', year: 1932, region: 'Evanston, near Chicago',
   predict: { q: 'Năm 1932, một đội điền kinh thắng giải toàn nước Mỹ, dù đội đứng thứ hai có 22 người. Đội thắng có mấy người?', o: ['Một người', 'Năm người', 'Ba mươi người'] },
   targets: ['baseball', 'golf', 'sailing', 'running', 'run', 'sure'],

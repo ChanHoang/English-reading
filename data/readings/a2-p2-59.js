@@ -1,7 +1,7 @@
 EI.reading({
   id: 'a2-p2-59', level: 'A2', pass: 2, n: 59,
   title: 'The Cat Who Walked Across a Book',
-  image: { q: 'Medieval cat manuscript illumination | cat', auto: true },
+  image: { q: 'cat paw print clay | cat paw prints | cat paw', auto: true },
   topic: 'culture', era: '1420–2013', year: 1445, region: 'Dubrovnik, Croatia',
   predict: { q: 'Năm 2011, một nhà sử học mở cuốn sổ viết tay năm 1445. Ông thấy gì trên trang giấy?', o: ['Dấu chân mèo bằng mực', 'Một bức tranh con rồng', 'Một lá thư tình'] },
   targets: ['step', 'wooden', 'protect', 'rude', 'surprising'],

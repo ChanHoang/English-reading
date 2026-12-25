@@ -3,10 +3,10 @@
 EI.grammar({ id: 'past-perfect', n: 1, level: 'B1', title: 'Past perfect', vi: 'Thì quá khứ hoàn thành', mins: 9,
   use: ['Việc xảy ra TRƯỚC một việc khác (hoặc trước một thời điểm) trong quá khứ: when we arrived, the meeting had started.', 'Khi kể chuyện bằng quá khứ đơn mà cần “lùi lại” xa hơn: Gutenberg, who had worked with metal, had an idea.', 'Thường đi với before, after, when, already, by the time, never … before.'],
   forms: [
-    ['Affirmative', 'S + had + V3', 'He had worked with metal before he started printing.', 'had dùng cho mọi chủ ngữ; viết tắt ’d: She’d left.'],
-    ['Negative', 'S + had not (hadn’t) + V3', 'They had not seen a printed book before.', 'Phủ định: had not + V3.'],
+    ['Affirmative', 'S + had + V3', 'The translators had worked for seven years before the book appeared.', 'had dùng cho mọi chủ ngữ; viết tắt ’d: She’d left.'],
+    ['Negative', 'S + had not (hadn’t) + V3', 'They had not noticed the missing word before.', 'Phủ định: had not + V3.'],
     ['Yes/No question', 'Had + S + V3?', 'Had the meeting started when you arrived? — Yes, it had.', 'Đảo had lên đầu câu.'],
-    ['Wh- question', 'Wh- + had + S + V3?', 'What had he done before he moved to Mainz?', 'Từ hỏi + had + chủ ngữ + V3.']
+    ['Wh- question', 'Wh- + had + S + V3?', 'What had the printers done before the court called them?', 'Từ hỏi + had + chủ ngữ + V3.']
   ],
   ex: [['The translators had worked on it for about seven years, and it became the most important religious book in the English language.', 'Các dịch giả đã làm việc trên nó khoảng bảy năm, và nó trở thành cuốn sách tôn giáo quan trọng nhất trong tiếng Anh.', 'b1-p1-01'], ['Barker’s father had run the same printing house before him, and the family had printed books for the royal family for years.', 'Cha của Barker đã điều hành chính nhà in đó trước ông, và gia đình ông đã in sách cho hoàng gia nhiều năm.', 'b1-p1-01'], ['When the inspector arrived, the operator had already measured ten parts.', 'Khi người kiểm tra đến, người vận hành đã đo xong mười chi tiết.']],
   errors: [['When I arrived, the train already left.', 'When I arrived, the train had already left.', 'Việc “tàu đi” xảy ra trước việc “tôi đến”: cần had + V3. Tiếng Việt chỉ dùng “đã” cho cả hai nên dễ quên.'], ['I had went there before.', 'I had gone there before.', 'Sau had là V3 (gone), không dùng V2 (went).'], ['Yesterday I had finished the report.', 'Yesterday I finished the report.', 'Chỉ một việc trong quá khứ, không có việc nào sau nó: dùng quá khứ đơn.']],
@@ -16,14 +16,14 @@ EI.grammar({ id: 'past-perfect', n: 1, level: 'B1', title: 'Past perfect', vi: '
     { t: 'gap', q: 'Before 1450, most books in Europe ______ (be) copied by hand.', a: 'had been', why: 'Tình trạng trước một mốc quá khứ: had been (bị động: had been copied).' },
     { t: 'mc', q: 'She ______ a CMM before she joined our company.', o: [['had never used', 'Đúng: “chưa từng” tính đến một mốc quá khứ (trước khi vào công ty) → had never + V3.'], ['never had used', 'Sai trật tự: never đứng giữa had và V3 (had never used).'], ['had never use', 'Sai: sau had cần V3 used.']], a: 0 },
     { t: 'error', q: 'By the time the police came, the thieves had went.', wrong: 'went', fix: 'gone', why: 'had + V3: go – went – gone.' },
-    { t: 'order', a: 'He had worked with metal before he started printing.', why: 'Việc làm kim loại (had worked) xảy ra trước việc in (started).' },
+    { t: 'order', a: 'The translators had worked for seven years before the book appeared.', why: 'Việc dịch (had worked) xảy ra trước khi sách ra đời (appeared).' },
     { t: 'write', q: 'Join the two sentences with “after”: “The mold was repaired. We started production.”', model: 'After the mold had been repaired, we started production.', why: 'Việc sửa khuôn xảy ra trước: had been repaired.', okLabel: 'Mine matches', badLabel: 'Mine was different' }
   ] });
 
 EI.grammar({ id: 'used-to', n: 2, level: 'B1', title: 'Used to and would', vi: 'used to / would: thói quen trong quá khứ', mins: 8,
   use: ['used to + V: thói quen hoặc tình trạng trong quá khứ mà NAY KHÔNG CÒN: I used to smoke (bây giờ không hút nữa).', 'would + V: chỉ cho HÀNH ĐỘNG lặp lại trong quá khứ (không dùng cho tình trạng): Every morning, he would check the machines.', 'Khác be used to + V-ing (quen với): I am used to working at night.'],
   forms: [
-    ['Affirmative', 'S + used to + V', 'Books used to be very expensive.', 'Dùng cho mọi chủ ngữ, không thêm -s.'],
+    ['Affirmative', 'S + used to + V', 'Tulips used to be very expensive.', 'Dùng cho mọi chủ ngữ, không thêm -s.'],
     ['Negative', 'S + did not use to + V', 'People did not use to travel so much.', 'Sau did not, viết use to (không có d).'],
     ['Yes/No question', 'Did + S + use to + V?', 'Did you use to live in Hanoi?', 'Câu hỏi cũng dùng use to.'],
     ['would', 'S + would + V (hành động lặp lại)', 'On Sundays, my grandfather would take us to the market.', 'Không dùng would cho tình trạng: KHÔNG nói I would live in Hue.']
@@ -36,7 +36,7 @@ EI.grammar({ id: 'used-to', n: 2, level: 'B1', title: 'Used to and would', vi: '
     { t: 'mc', q: 'Did you ______ in a factory?', o: [['use to work', 'Đúng: sau did (câu hỏi, phủ định) viết use to, vì did đã mang dấu quá khứ.'], ['used to work', 'Sai: sau did không viết used — giống như không nói “did you worked”.'], ['used to working', 'Sai: used to (thói quen cũ) + V nguyên mẫu; be used to + V-ing là cấu trúc khác (quen với).']], a: 0 },
     { t: 'gap', q: 'Every evening, my father ______ (would / read) the newspaper after dinner.', a: 'would read', why: 'Hành động lặp lại trong quá khứ: would + V.' },
     { t: 'error', q: 'I am used to get up early for the morning shift.', wrong: 'get', fix: 'getting', why: 'be used to + V-ing = quen với việc gì.' },
-    { t: 'order', a: 'Books used to be very expensive.', why: 'used to + be + tính từ.' },
+    { t: 'order', a: 'Tulips used to be very expensive.', why: 'used to + be + tính từ.' },
     { t: 'write', q: 'Rewrite with “used to”: “In the past, I smoked. Now I don’t.”', model: 'I used to smoke.', why: 'used to + V cho thói quen đã bỏ.', okLabel: 'Mine matches', badLabel: 'Mine was different' }
   ] });
 
@@ -105,7 +105,7 @@ EI.grammar({ id: 'gerund-infinitive', n: 6, level: 'B1', title: 'Verb + -ing or 
   forms: [
     ['verb + -ing', 'enjoy / finish / avoid / keep + V-ing', 'We finished measuring the parts at five.', ''],
     ['verb + to V', 'want / decide / plan / hope + to V', 'They decided to change the mold.', ''],
-    ['stop', 'stop doing ≠ stop to do', 'He stopped printing red titles. / He stopped to drink some water.', 'Nghĩa khác nhau hoàn toàn.'],
+    ['stop', 'stop doing ≠ stop to do', 'He stopped printing Bibles. / He stopped to drink some water.', 'Nghĩa khác nhau hoàn toàn.'],
     ['after a preposition', 'preposition + V-ing', 'Thank you for helping me. She is good at drawing.', '']
   ],
   ex: [['The printers had to stop selling the book, and most copies were destroyed.', 'Hai thợ in phải ngừng bán sách, và phần lớn các bản bị tiêu hủy.', 'b1-p1-01'], ['Please remember to send the report before Friday.', 'Nhớ gửi báo cáo trước thứ Sáu nhé.']],
@@ -145,7 +145,7 @@ EI.grammar({ id: 'modals-deduction', n: 7, level: 'B1', title: 'Must, might, can
 EI.grammar({ id: 'passive-tenses', n: 8, level: 'B1', title: 'Passive in different tenses', vi: 'Bị động ở các thì', mins: 9,
   use: ['Bị động = be + V3, và thì nằm ở động từ be: is made, was made, has been made, is being made, will be made, can be made.', 'Dùng khi người làm không quan trọng, không biết, hoặc khi nói về sản phẩm, quy trình (rất hay gặp trong báo cáo kỹ thuật).', 'Thêm by + người/vật khi cần nói ai làm.'],
   forms: [
-    ['Present perfect', 'has/have been + V3', 'Forty-nine copies have been kept until today.', 'Kết quả đến nay.'],
+    ['Present perfect', 'has/have been + V3', 'Only a dozen copies have been kept until today.', 'Kết quả đến nay.'],
     ['Present continuous', 'is/are being + V3', 'The mold is being repaired right now.', 'Đang được làm.'],
     ['Future', 'will be + V3', 'The report will be sent on Friday.', ''],
     ['Modal', 'can / must / should be + V3', 'The gauge must be checked every month.', 'Rất hay gặp trong quy trình (MSOP).'],
@@ -159,7 +159,7 @@ EI.grammar({ id: 'passive-tenses', n: 8, level: 'B1', title: 'Passive in differe
     { t: 'mc', q: 'Your parts ______ yesterday, so they will arrive on Monday.', o: [['were shipped', 'Đúng: hàng ĐƯỢC gửi (bị động), có mốc “yesterday” → quá khứ đơn: were + V3.'], ['have been shipped', 'Sai: hiện tại hoàn thành không đi với mốc thời gian đã qua (yesterday).'], ['are shipping', 'Sai thì: hiện tại tiếp diễn không đi với yesterday; việc gửi đã xong.']], a: 0 },
     { t: 'mc', q: 'All gauges ______ every six months.', o: [['must be calibrated', 'Đúng: dụng cụ ĐƯỢC hiệu chuẩn (bị động), là quy định → must be + V3.'], ['must calibrate', 'Sai: chủ động nghĩa là dụng cụ tự hiệu chuẩn (cái gì); gauges là vật được hiệu chuẩn.'], ['must be calibrate', 'Sai: sau must be cần V3 calibrated.']], a: 0 },
     { t: 'gap', q: 'The FAI report ______ (send) to the customer tomorrow.', a: 'will be sent', why: 'Tương lai bị động: will be + V3.' },
-    { t: 'error', q: 'Forty-nine copies have kept until today.', wrong: 'kept', fix: 'been kept', why: 'Bị động hoàn thành: have been + V3.' },
+    { t: 'error', q: 'Only a dozen copies have kept until today.', wrong: 'kept', fix: 'been kept', why: 'Bị động hoàn thành: have been + V3.' },
     { t: 'order', a: 'The report will be sent on Friday.', why: 'S + will be + V3 + thời gian.' },
     { t: 'write', q: 'Make it passive: “Someone has changed the drawing.”', model: 'The drawing has been changed.', why: 'has been + V3; người làm không quan trọng nên bỏ by someone.', okLabel: 'Mine matches', badLabel: 'Mine was different' }
   ] });

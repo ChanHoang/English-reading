@@ -1106,4 +1106,39 @@ chat: Vinh
 fix: In 1957, Alfred Fielding and Marc Chavannes joined two shower curtains with heat, because they wanted to make a new kind of [packaging|wallpaper|raincoat|computer|Họ muốn làm giấy dán tường.]. Nobody wanted it. Instead of giving up, they wrote down more than four [hundred|thousand|million|dozen|Hơn 400 ý tưởng.] possible uses.
 One of these was to keep greenhouses warm, but the test was a [success|failure|joke|secret|Vật liệu giữ nhiệt không đủ tốt.]. The first important customer was IBM, which needed to protect its new [glasses|computers|curtains|trucks|IBM cần bảo vệ máy tính 1401.] on the road. Before that, workers had filled the boxes with old [newspapers|bubbles|pillows|carpets|Trước đó người ta nhét báo cũ, mùn cưa.].
 In 2015, the company showed a new version that is delivered flat. Fans were unhappy, because it does not [pop|burn|bend|float|Khí chuyển sang bong bóng bên cạnh nên không nổ.].
+# b2-p2-33
+ev: Rømer helps a French astronomer to time the eclipses in Denmark. / He is invited to Paris. / He tells the Academy that Io will be ten minutes late. / Io comes out of the shadow later than the tables say. / Huygens calculates a speed for light. / An English astronomer finds the same result by another method.
+chat: Hải
+> Our sensor in the warehouse always shows the temperature peak eight minutes after the one at the door. It’s broken, isn’t it?
+- Yes, a sensor that is always wrong by the same amount has to be thrown away at once. | Sai: sai lệch đều đặn là một thông điệp.
++ Maybe not. If it’s always late by the same time, perhaps the warm air just needs time to get there. | Đúng: giống Io, “tin đến muộn”.
+- No, sensors can’t be wrong. It must be the clock on the wall, because clocks lose eight minutes a year. | Sai: không có căn cứ.
+> Hm. How could I prove it to my boss? She trusts the old numbers.
++ Predict the time of the next peak, write it down before it happens, and let her check it. | Đúng: cách của Rømer trước Viện Hàn lâm.
+- Tell her that famous scientists agree with you, so there’s no need to check anything. | Sai: Rømer đưa ra dự đoán ai cũng kiểm tra được.
+- Take the average of both sensors, and don’t mention the delay to anybody. | Sai: đừng giấu sai lệch trong trung bình.
+> And if she still doesn’t believe me?
+- Then you were wrong. A good idea is always accepted by everyone on the first day. | Sai: Cassini không bao giờ chấp nhận.
+- Then hide the results. Rømer changed his numbers to please his director. | Sai: ông không làm vậy.
++ Keep your notes. Rømer’s own director never agreed, but another method proved him right. | Đúng: năm 1727.
+= Fair enough. I predict that my boss will need fifty years, too.
+# b2-p2-34
+fix: A sheet of A4 has a very special shape. If you cut it in half, each half has [a longer|the same|a rounder|no|Hình dạng giữ nguyên.] shape. The German professor Lichtenberg described this in a [letter|law|newspaper|poem|Ông viết trong một lá thư năm 1786.] in 1786, but the idea was forgotten for more than a hundred years.
+Walter Porstmann built his system on the largest sheet, which has an area of one square [centimeter|meter|mile|foot|A0 có diện tích 1 mét vuông.]. In 1922, it became a German standard. Nobody was [asked|forced|paid|allowed|Không ai bị buộc phải dùng.] to use it, but the national [army|railway|bank|theater|Đường sắt quốc gia chuyển sang dùng năm 1923.] changed over in 1923, and others followed. Today most countries use A4, but not [Germany|the United States|Japan|Britain|Mỹ dùng khổ “letter”.].
+# b2-p2-35
+ev: An engineer writes about the danger of waste tips. / Part of an older tip at Aberfan moves down the mountain. / The council writes to the Coal Board about the school. / The top of tip number seven sinks during the night. / The report says who was responsible. / A new law covers the safety of tips.
+chat: Diệu
+> I found a crack in the wall behind the machines. It’s not my department, so I’ll just forget it, OK?
+- OK. If it’s dangerous, the right department has already seen it, so writing would only annoy them. | Sai: ở Aberfan ai cũng nghĩ đó là việc của người khác.
++ Please don’t. Find out whose job it is, and write to them today. | Đúng: bài học của câu chuyện.
+- Wait until the wall moves. Before that, nobody can know whether there’s a problem. | Sai: đã có nhiều dấu hiệu trước năm 1966.
+> I wrote last month. They said “thank you, we will look at it.” So it’s done, right?
+- Yes, a promise in writing means that the work is finished. | Sai: Ủy ban đã hứa mà không làm.
+- Yes, and if something happens later, the letter will repair the wall. | Sai: lá thư không thay cho hành động.
++ Not yet. An answer isn’t an action. Ask for a date, and go and look yourself. | Đúng: thư từ kéo dài tám tháng mà không ai xử lý.
+> What should I put in the message?
++ Say what you saw, where it is, and what could happen. Add a photo. | Đúng: mô tả mối nguy rõ ràng, cụ thể.
+- Keep it short: “Something is strange somewhere.” They’ll understand. | Sai: quá mơ hồ.
+- Write only that you’re not responsible, so nobody can blame you afterwards. | Sai: mục đích là ngăn tai nạn.
+= Done. I sent it, and I put a note in my calendar for Monday.
 `);

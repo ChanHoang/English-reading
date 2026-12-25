@@ -1091,7 +1091,8 @@ function seekTo(sec) {
 }
 function playerHTML() {
   return '<div class="player" role="group" aria-label="Audio player">' +
-    '<div class="ptrack"><input type="range" id="pseek" min="0" max="1" step="0.1" value="0" aria-label="Position in the story"><span id="ptime" class="ptime">0:00 / 0:00</span></div>' +
+    '<div class="ptrack"><input type="range" id="pseek" min="0" max="1" step="0.1" value="0" aria-label="Position in the story"><span id="ptime" class="ptime">0:00 / 0:00</span>' +
+    '<select id="prate" aria-label="Speed">' + [0.5, 0.75, 1, 1.25, 1.5, 2].map(x => '<option value="' + x + '"' + (S.settings.rate === x ? ' selected' : '') + '>' + x + '×</option>').join('') + '</select></div>' +
     '<div class="pctl">' + ic('phones') +
     '<button class="btn icon" data-a="pPrev" aria-label="Previous sentence">' + ic('prev') + '</button>' +
     '<button class="btn icon" id="pplay" data-a="pPlay" aria-label="Play or pause">' + ic('play') + '</button>' +
@@ -1099,8 +1100,7 @@ function playerHTML() {
     '<button class="btn icon" data-a="pAgain" aria-label="Hear this sentence again">' + ic('again') + '</button>' +
     '<span class="pseekg"><button class="btn small" data-a="pBack" aria-label="Go back ' + step() + ' seconds">−' + step() + 's</button>' +
     '<select id="pstep" aria-label="How far back or forward">' + STEPS.map(x => '<option value="' + x + '"' + (step() === x ? ' selected' : '') + '>' + x + ' s</option>').join('') + '</select>' +
-    '<button class="btn small" data-a="pFwd" aria-label="Go forward ' + step() + ' seconds">+' + step() + 's</button></span>' +
-    '<select id="prate" aria-label="Speed">' + [0.5, 0.75, 1, 1.25, 1.5, 2].map(x => '<option value="' + x + '"' + (S.settings.rate === x ? ' selected' : '') + '>' + x + '×</option>').join('') + '</select></div></div>';
+    '<button class="btn small" data-a="pFwd" aria-label="Go forward ' + step() + ' seconds">+' + step() + 's</button></span>' + '</div></div>';
 }
 function paintPlayer() {
   const b = $('#pplay'); if (!b) return;

@@ -32,6 +32,7 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 | v0.20 | B2 · Pass 2, đợt 3 | 22 bài (b2-p2-31 … 52, 1.000–1.100 từ, 12–20 từ ôn/bài); còn khoảng 100 từ B2 mới gặp ở một bài (`tasks/v0.18.md`) | Xong |
 | v0.21 | Khám phá chuyện và cách học từ | Không thêm bài: thư viện có ảnh, bản đồ chuyện, học từ theo nhóm nhỏ, kể lại theo hình, tìm kiếm toàn trang, Progress theo tab (`DECISIONS.md` §63) | Xong (2026-12-25) |
 | v0.22 | Viết | Không thêm bài: Check my text, Writing desk, Write it back, từ điển hình theo chủ đề (`DECISIONS.md` §66) | Xong (2026-12-25) |
+| v0.23 | A2 · Pass 2, đợt 3 | 10 chuyện (a2-p2-40 … 49, khoảng 600 từ) từ những nơi còn trống trên bản đồ, không thêm từ mới; học khi không có mạng (`DECISIONS.md` §68–70) | Xong (2026-12-25) |
 
 **Pass 3** (chủ dự án, 2026-11-29): giữ nguyên số từ của mỗi bài Pass 1; thay vì giảm từ, thêm một lượt chuyện mới chỉ dùng từ đã học, chọn chuyện lạ và có ích để đọc thấy hứng thú. Quy định ở `tasks/v0.11.md`.
 
@@ -143,3 +144,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.23** (2026-12-25): sáu chuyện A2 từ châu Phi, Nam Mỹ, Caribe và Thái Bình Dương (a2-p2-40 … 45), không từ mới; mạch **A Lot From Very Little** (`DECISIONS.md` §68).
 - **v0.23.1** (2026-12-25): **Take it with you**: lưu sẵn ba chuyện tiếp theo để học khi không có mạng. Sửa lỗi Today không có ảnh khi vừa mở web. Trang đăng nhẹ đi khoảng 180 MB, giọng đọc giữ nguyên chất lượng (`DECISIONS.md` §68–69).
 - **v0.23.2** (2026-12-25): bốn chuyện A2: cái cây cô đơn nhất thế giới (Niger), đồng hồ quay ngược (Bolivia), ngày thứ Sáu biến mất (Samoa), người nông dân và loài mối (Burkina Faso) (`DECISIONS.md` §70).
+- **v0.23.3** (2026-12-25): thanh nghe trên điện thoại còn hai hàng thay vì ba, thêm chỗ cho bài đọc.

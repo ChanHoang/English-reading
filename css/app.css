@@ -328,6 +328,14 @@ span.blank{cursor:default;font-weight:600;color:var(--ink)}
 .chat{display:flex;flex-direction:column;gap:.5rem}
 .bub{align-self:flex-start;max-width:85%;background:var(--soft);border-radius:1rem 1rem 1rem .3rem;padding:.55rem .85rem;font-family:var(--font-read)}
 .bub.me{align-self:flex-end;background:var(--accent);color:var(--accent-ink);border-radius:1rem 1rem .3rem 1rem}
+/* ask the guide, numbers and names, from notes to sentences (v0.42) */
+.bub.card{border:1.5px dashed var(--accent);background:none}
+.chips.ans{align-items:center}
+.nrow{display:flex;gap:.8rem;align-items:baseline;border-bottom:1px solid var(--line);padding:.4rem 0} .nrow b{min-width:6.5rem;font-family:var(--font-read)} .nrow span{flex:1;min-width:0}
+.bignum{font-family:var(--font-read);font-size:clamp(1.7rem,6vw,2.4rem);line-height:1.2;margin:.7rem 0;text-align:center;text-wrap:balance}
+.nt{display:flex;flex-direction:column;gap:.4rem;border-top:1px solid var(--line);padding:.8rem 0} .nt p{margin:0} .nt textarea{min-height:0}
+.notes{display:flex;flex-wrap:wrap;gap:.35rem} .notes span{background:var(--mark);color:var(--mark-ink);border-radius:.25rem;padding:.1rem .45rem;font-size:.95em}
+.nt .mdl{font-family:var(--font-read);border-left:3px solid var(--line);padding-left:.7rem} .nt.ok .cktext svg{color:var(--good)} .nt.bad .cktext svg{color:var(--bad)}
 .seq{margin:0;padding-left:1.4rem;display:flex;flex-direction:column;gap:.45rem;font-family:var(--font-read)} .seq:empty{display:none}
 .pick{display:flex;align-items:center;gap:.5rem;border-top:1px solid var(--line);padding:.35rem 0} .pick .li{flex:1;min-width:0}
 details.note summary{cursor:pointer;font-weight:600}

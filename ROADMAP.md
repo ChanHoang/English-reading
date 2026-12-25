@@ -199,3 +199,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.40.2** (2026-12-25): Check my text nhận ra thêm “the material make”, “the operator forget”.
 - **v0.40.3** (2026-12-26): chuẩn bị chuyển giọng đọc sang Cloudflare R2; trang vẫn chạy như cũ (`DECISIONS.md` §102).
 - **v0.41** (2026-12-26): giọng đọc lấy từ Cloudflare R2, trang đã đăng còn giữ bản dự phòng; chuyện đã lưu offline vẫn dùng được (`DECISIONS.md` §103).
+- **v0.42** (2026-12-26): Practice có ba kiểu nhiệm vụ mới: Ask the guide, Numbers and names, From notes to sentences, cho mọi bài A2, B1 và Career; ứng dụng chọn kiểu lâu chưa gặp nhất (`DECISIONS.md` §104).

@@ -10,6 +10,7 @@ English Improve: web tĩnh (HTML/CSS/JS thuần, không build, không thư việ
 index.html, css/app.css, js/core.js, js/ui.js     ứng dụng
 data/manifest.js                                  danh sách file nội dung (thứ tự nạp)
 data/words-*.js, data/grammar-*.js                bộ từ, bài ngữ pháp
+data/missions-*.js, data/tasks-*.js              nhiệm vụ của bước Practice (CONTENT_GUIDE 4b)
 data/readings/<level>-p<pass>-<nn>.js             mỗi bài đọc một file
 data/ex-vi-<level>.js                             bản dịch tiếng Việt của câu ví dụ mỗi từ
 data/pics.js, img/w/                              hình minh họa của mỗi từ

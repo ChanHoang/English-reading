@@ -1073,3 +1073,11 @@ Yêu cầu của chủ dự án và cách làm:
 - File trong máy (học offline) luôn lưu theo địa chỉ của trang, dù tải từ R2. Nhờ vậy các chuyện đã lưu trước đây vẫn dùng được, và đổi chỗ chứa sau này không phải tải lại.
 - R2 không trả lời trong 6 giây, hoặc báo lỗi, thì trang dùng file đăng cùng trang và để R2 nghỉ một phút.
 - Bản đăng vẫn còn giọng đọc. Chỉ bỏ sau khi chủ dự án nghe ổn vài ngày.
+
+## 104. v0.42: Practice có thêm ba kiểu nhiệm vụ (2026-12-26)
+
+- Chủ dự án nói phần bài tập chán. Trước đây mọi bài chỉ có hai kiểu nhiệm vụ gắn với chuyện (trả lời tin nhắn, tìm chỗ kể sai), đi kèm xếp thứ tự hoặc nghe tìm từ.
+- Ba kiểu mới (`data/tasks-*.js`): **Ask the guide** (đã có câu trả lời, xếp từ thành câu hỏi, có từ thừa), **Numbers and names** (mỗi con số là gì trong chuyện), **From notes to sentences** (viết ghi chú thành câu; máy kiểm tra đủ ý, dạng động từ, mạo từ và các lỗi Check my text biết, rồi cho câu mẫu).
+- Số nhiệm vụ mỗi bài không tăng: kiểu mới thay chỗ kiểu cũ. Ứng dụng chọn kiểu lâu chưa gặp nhất, nên các bài liền nhau khác nhau; làm lại thì gặp nhiệm vụ khác.
+- Người trả lời luôn là hướng dẫn viên hoặc đồng nghiệp tưởng tượng, không để người thật trong chuyện tự nói.
+- Đã viết cho toàn bộ A2, B1 và Career. B2 viết sau.

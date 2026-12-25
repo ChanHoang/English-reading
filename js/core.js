@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.41';
+EI.VERSION = 'v0.42';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -104,9 +104,15 @@ EI.curTrail = () => {
   return ts.sort((a, b) => last(b) - last(a))[0] || null;
 };
 EI.missions = txt => blocks(txt).forEach(([id, ls]) => {
-  const M = EI.MS[id] = {}; let T = null, fx = null;
+  const M = EI.MS[id] || (EI.MS[id] = {}); let T = null, fx = null;   // a story can have blocks in two files: missions-a2.js and tasks-a2.js
   ls.forEach(l => {
-    if (l.startsWith('ev:')) M.ev = l.slice(3).split(' / ').map(x => x.trim());
+    const cut = s => s.split('|').map(x => x.trim());
+    if (l.startsWith('ask:')) { M.ask = { who: l.slice(4).trim(), qs: [] }; fx = null; }
+    else if (l.startsWith('q:')) { const [q, a, x] = cut(l.slice(2)); M.ask.qs.push({ q, a, x: x ? x.split(' ') : [] }); }
+    else if (l.startsWith('num:')) { fx = null; M.num = cut(l.slice(4)).map(x => { const i = x.indexOf(' = '); return [x.slice(0, i).trim(), x.slice(i + 3).trim()]; }); }
+    else if (l.startsWith('note:')) { M.note = { to: l.slice(5).trim(), ls: [] }; fx = null; }
+    else if (l.startsWith('n:')) { const [n, ...m] = l.slice(2).split(' = ').map(x => x.trim()); M.note.ls.push({ n: n.split(' · '), m }); }
+    else if (l.startsWith('ev:')) M.ev = l.slice(3).split(' / ').map(x => x.trim());
     else if (l.startsWith('chat:')) M.chat = { who: l.slice(5).trim(), turns: [], end: '' };
     else if (l.startsWith('fix:')) { fx = [l.slice(4).trim()]; M.fix = fx; }
     else if (l[0] === '>') M.chat.turns.push(T = { m: l.slice(1).trim(), o: [] });
@@ -114,7 +120,7 @@ EI.missions = txt => blocks(txt).forEach(([id, ls]) => {
     else if (l[0] === '=') M.chat.end = l.slice(1).trim();
     else if (fx) fx.push(l);
   });
-  if (M.fix) M.fix = M.fix.map(segs);
+  if (M.fix && typeof M.fix[0] === 'string') M.fix = M.fix.map(segs);
 });
 EI.emails = txt => blocks(txt).forEach(([id, ls]) => {   // several emails under one grammar point; each starts with its '@' line
   const E = EI.EM[id] = EI.EM[id] || [];
@@ -503,14 +509,39 @@ EI.keepWords = (r, L) => {   // words for the words part: missed in Check yourse
   const have = new Set(); EI.cloze(r).forEach(c => c.blanks.forEach(b => have.add(b.lem)));
   return [...miss, ...rest].filter(w => have.has(w)).slice(0, 6);
 };
+/* Which kind of task comes now: the one this learner has not had for the longest time, so two stories in a row do not ask the same thing,
+   and taking the practice again gives another task. L.ps = when the practice of a lesson was started. */
+const lastKind = c => Math.max(0, ...Object.values(EI.S.lessons).map(l => l.q && l.q.some(x => x[0] === c) ? l.ps || 1 : 0));
+EI.pickKind = cs => cs.map(c => [c, lastKind(c)]).sort((a, b) => a[1] - b[1])[0][0];
 EI.missionQueue = (r, L, sound) => {
   const M = EI.ms(r), q = [], old = EI.practiceQueue(r), sp = sound ? EI.spots(r) : [], mg = EI.mainGram(r), en = EI.emailNo(r);
-  if (M.ev) q.push('S'); else sp.forEach((_, i) => q.push('t' + i));
-  if (M.chat || M.fix) q.push('m');
+  const one = [M.ev ? 'S' : sp.length ? 't' : '', M.num ? 'n' : ''].filter(Boolean), two = [M.chat ? 'm' : M.fix ? 'f' : '', M.ask ? 'a' : '', M.note ? 'o' : ''].filter(Boolean);
+  if (one.length) { const k = EI.pickKind(one); if (k === 't') sp.forEach((_, i) => q.push('t' + i)); else q.push(k); }
+  if (two.length) q.push(EI.pickKind(two));
   else old.filter(x => (x[0] === 'p' || x[0] === 'x') && EI.sec(x[0] === 'p' ? r.practice[+x.slice(1)] : r.extra[+x.slice(1)]) === 'c').slice(0, 3).forEach(x => q.push(x));
   L.kw = EI.keepWords(r, L); if (L.kw.length) q.push('k');
   if (en >= 0) q.push('e|' + mg + '|' + en); else old.filter(x => x[0] === 'g').slice(0, 3).forEach(x => q.push(x));
-  return q;
+  L.ps = Date.now(); return q;
+};
+/* A sentence written from notes (task "From notes to sentences"): are all the notes in it, are the verbs in the form of the model,
+   and does the checker (js/check.js) find a mistake? Several models can be given; the closest one is used. */
+const nWords = s => String(s).toLowerCase().replace(/’/g, "'").replace(/\bcan't\b|\bcannot\b/g, 'can not').replace(/\bwon't\b/g, 'will not').replace(/n't\b/g, ' not').replace(/(\d),(?=\d{3})/g, '$1').match(/[a-z0-9]+(?:['.-][a-z0-9]+)*/g) || [];
+const SMALL = new Set('a an the of to in on at for with and or but by from as that it its is was were are be been'.split(' '));
+
+const NL = { died: 'die', dies: 'die', dying: 'die', tied: 'tie', lied: 'lie', could: 'can', would: 'will', people: 'person', children: 'child', men: 'man', women: 'woman', feet: 'foot', teeth: 'tooth', mice: 'mouse', an: 'a', fixed: 'fix', mixed: 'mix', means: 'mean', repeated: 'repeat', agreed: 'agree', swung: 'swing', shot: 'shoot', stuck: 'stick', dug: 'dig', sank: 'sink', sunk: 'sink', froze: 'freeze', frozen: 'freeze', burnt: 'burn' };
+EI.noteCheck = (text, line) => {
+  const lem = w => (NL[w] || lemOf(w)).replace(/e$/, '').replace(/([bdfgmnprt])\1$/, '$1'), mine = nWords(text), have = new Set(mine), lems = new Set(mine.map(lem)), same = (a, b) => { const A = nWords(b), S = new Set(A); return A.filter(w => have.has(w)).length / Math.max(A.length, mine.length); };
+  const model = line.m.slice().sort((a, b) => same(text, b) - same(text, a))[0], M = nWords(model), keys = line.n.flatMap(nWords).filter(w => !SMALL.has(w));
+  const miss = keys.filter(k => !have.has(k) && !lems.has(lem(k)) && !M.some(w => lem(w) === lem(k) && have.has(w)));
+  const form = [...new Set(keys.filter(k => !miss.includes(k)).map(k => [k, M.find(w => lem(w) === lem(k))]).filter(x => x[1] && !have.has(x[1])).map(x => mine.find(w => lem(w) === lem(x[0])) + '>' + x[1]))].map(x => x.split('>'));
+  const ing = form.filter(([w, x]) => !(/ing$/.test(w) && /^(was|were)$/.test(mine[mine.indexOf(w) - 1]) && !/ing$/.test(x)));   // was looking for looked: also right
+  // a note that has a, an or the in the model needs some determiner in the learner's sentence, too
+  const DET = /^(a|an|the|my|your|his|her|its|our|their|this|that|these|those|some|any|no|one|two|three|four|five|six|each|every|another|\d{1,3})$/, art = [];
+  line.n.forEach(x => { const f = nWords(x), i = f.length ? M.findIndex((w, k) => k > 0 && w === f[0] && f.every((y, q) => M[k + q] === y)) : -1, j = mine.findIndex((w, k) => f.every((y, q) => mine[k + q] === y));
+    if (i > 0 && j >= 0 && /^(a|an|the)$/.test(M[i - 1]) && !DET.test(mine[j - 1] || '') && !DET.test(mine[j - 2] || '') && !SMALL.has(f[0])) art.push([x, M[i - 1] + ' ' + x]); });
+  const xs = EI.check ? EI.check(text) : [], real = xs.filter(x => x.fix == null || !/^[.,?! ]*$/.test(x.fix) && x.fix.toLowerCase().replace(/[.,]/g, '') !== String(text).substr(x.i, x.n).toLowerCase().replace(/[.,]/g, '')), n = keys.length;   // a missing full stop or capital letter is shown, but costs nothing
+  const res = !mine.length || miss.length * 2 > n ? 'bad' : miss.length || ing.length || art.length || real.length ? 'hint' : 'ok';
+  return { res, model, miss, form: ing.concat(art.filter(a => !xs.some(x => x.fix && nWords(x.fix).join(' ').includes(a[1])))), xs, extra: M.map(w => !have.has(w)) };
 };
 // the list Today offers: the best next story first, then stories on other topics; stories marked "I know this one" are left out
 EI.skipped = id => !!((EI.S.skip || {})[id] || [])[0];
@@ -555,7 +586,7 @@ EI.search = q => {
    All sentences of the stories, the word examples, the email lines and the mix-ups, with their translations. English words match in every form
    (decide = decided); a Vietnamese phrase is looked up in the translations. Also counts which words stand just before and after. */
 const IRV = {}; ('lay laid|blow blew blown|feed fed|undertake undertook undertaken|spring sprang sprung|seek sought|undergo underwent undergone|swear swore sworn|forbid forbade forbidden|overcome overcame|be am is are was were been|have has had|do does did done|go goes went gone|say said|tell told|speak spoke spoken|see saw seen|take took taken|give gave given|get got gotten|make made|know knew known|think thought|come came|find found|leave left|feel felt|put|bring brought|begin began begun|keep kept|hold held|write wrote written|stand stood|hear heard|let|mean meant|set|meet met|run ran|pay paid|sit sat|lead led|grow grew grown|lose lost|fall fell fallen|send sent|build built|draw drew drawn|break broke broken|spend spent|cut|rise rose risen|drive drove driven|buy bought|wear wore worn|choose chose chosen|eat ate eaten|win won|teach taught|catch caught|fight fought|throw threw thrown|sell sold|fly flew flown|show showed shown|understand understood|become became|sleep slept|steal stole stolen|hide hid hidden|forget forgot forgotten|ring rang rung|sing sang sung|swim swam swum|drink drank drunk|bite bit bitten|shake shook shaken|wake woke woken|ride rode ridden|lend lent|deal dealt|dig dug|hang hung|bend bent|burn burned burnt|learn learned learnt|this these|that those|man men|woman women|child children|foot feet|tooth teeth|mouse mice|person people|good better best|bad worse worst|a an').split('|').forEach(l => { const ws = l.split(' '); ws.forEach(w => { IRV[w] = ws[0]; }); });
-const lemC = new Map(), lem = w => { let x = lemC.get(w); if (x === undefined) { x = IRV[w] || EI.lemma(w) || w.replace(/(ies|ied)$/, 'y').replace(/(?<=[a-z]{3})(es|ed|ing|s)$/, ''); lemC.set(w, x); } return x; };
+const lemOf = w => lem(w), lemC = new Map(), lem = w => { let x = lemC.get(w); if (x === undefined) { x = IRV[w] || EI.lemma(w) || w.replace(/(ies|ied)$/, 'y').replace(/(?<=[a-z]{3})(es|ed|ing|s)$/, ''); lemC.set(w, x); } return x; };
 /* The meaning of any word: an entry of the word list, a basic word, or a word that is explained in one of the stories.
    Gives { e } or { vi, base }, or null. Endings (-s, -ed, -er, ’s) and irregular forms are taken off when needed. */
 let GL = null;

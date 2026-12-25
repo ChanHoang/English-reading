@@ -49,6 +49,20 @@ def answer(p, right=True):
         n = p.evaluate("() => EIui.cur().it.ev.length")
         if not right: p.click(Q + f'[data-a=seqTap][data-i="{n - 1}"]')
         for k in range(n - 1): p.click(Q + f'[data-a=seqTap][data-i="{k}"]')
+    elif t == 'ask':
+        for k in range(p.evaluate("() => EIui.cur().it.qs.length")):
+            if not right and k == 0:
+                p.evaluate("() => { const r = EIui.cur(); r.sel = r.need.map((_, i) => i).reverse(); }"); p.click(Q + '[data-a=askGo]')
+            p.evaluate("() => { EIui.cur().sel = []; }"); p.evaluate("() => EIui.render()")
+            for i in range(p.evaluate("() => EIui.cur().need.length")): p.click(Q + f'[data-a=sel][data-i="{i}"]')
+            p.click(Q + '[data-a=askGo]')
+    elif t == 'num':
+        n = p.evaluate("() => EIui.cur().it.ps.length")
+        if not right: p.click(Q + f'[data-a=numTap][data-i="{p.evaluate("() => { const r = EIui.cur(); return r.no[1]; }")}"]')
+        for k in range(n - 1): p.click(Q + f'[data-a=numTap][data-i="{p.evaluate("() => { const r = EIui.cur(); return r.no[r.at]; }")}"]')
+    elif t == 'note':
+        for i, m in enumerate(p.evaluate("() => EIui.cur().it.ls.map(l => l.m[0])")): p.fill(Q + f'[data-nt="{i}"]', m if right else 'he go')
+        p.click(Q + '[data-a=noteGo]'); p.wait_for_selector(Q + '.mdl')
     elif t == 'write':
         p.fill(Q + '[data-ans]', 'This is my own sentence.'); p.click(Q + '[data-a=showModel]'); p.click(Q + ('[data-a=self][data-r="ok"]' if right else '[data-a=self]:not([data-r="ok"])'))
     return it
@@ -246,6 +260,12 @@ with sync_playwright() as pw:
     a2 = short('a2-p1-02', False, 'all'); kinds2 = [x['t'] for x in a2 if not x['fu']]
     ok('Short practice: words that were all right in Check yourself are not asked again', 'cloze' not in kinds2 and kinds2 == ['error', 'error', 'error', 'fix', 'fix'], kinds2)
     ok('Short practice: wrong answers lower the score', state(p)['scores']['a2-p1-02']['last'] < 80, state(p)['scores']['a2-p1-02'])
+    # ---- ask the guide, numbers and names, from notes to sentences: the kind that was not used for the longest time comes next
+    a3 = short('a2-p1-03', True, 'all'); a4 = short('a2-p1-04', False, 'all'); k3, k4 = [[x['t'] for x in a if not x['fu']] for a in (a3, a4)]; k5 = p.evaluate("() => { const r = EI.rById('a2-p1-04'), L = EI.S.lessons[r.id]; return [L.q.find(x => 'mfao'.includes(x[0])), EI.missionQueue(r, L, true).find(x => 'mfao'.includes(x[0]))]; }")
+    ok('Practice: the next stories bring other kinds of tasks', k3[:2] == ['num', 'ask'] and 'note' in k4, (k3, k4))
+    ok('Practice: taking it again brings another task than before', k5[0] == 'o' and k5[1] != 'o', k5)
+    nc = p.evaluate("() => { const l = { n: ['1943', 'young student', 'look for', 'drug'], m: ['In 1943, a young student looked for a drug.'] }; return ['In 1943 a young student looked for a drug', 'In 1943 a young student look for a drug', 'In 1943, young student looked for a drug.', 'A student', ''].map(t => EI.noteCheck(t, l).res); }")
+    ok('From notes to sentences: complete, wrong verb form, no article, too little, empty', nc == ['ok', 'hint', 'hint', 'bad', 'bad'], nc)
     # ---- Today: choose a story, or say it is known already
     p.evaluate("() => { ['a2-p1-01', 'a2-p1-02'].forEach(id => { delete EI.S.lessons[id]; delete EI.S.scores[id]; }); EI.save(); EIui.go({v:'today'}); }")
     n3 = p.locator('.alt').count(); k0 = p.locator('.alt [data-a=known] >> nth=0').get_attribute('data-id'); p.click('.alt [data-a=known] >> nth=0')

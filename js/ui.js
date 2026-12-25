@@ -90,6 +90,7 @@ function keep() { /* re-render without losing the scroll position (show/hide mea
 }
 function render() {
   document.querySelectorAll('.qcard[data-q] [data-ans]').forEach(x => { const r = runs.get(x.closest('.qcard').dataset.q); if (r && !r.done && !x.disabled) r.val = x.value; });
+  document.querySelectorAll('.qcard[data-q] [data-nt]').forEach(x => { const r = runs.get(x.closest('.qcard').dataset.q); if (r && !r.done) r.nt[+x.dataset.nt] = x.value; });
   document.querySelectorAll('.qcard[data-q] [data-cz]').forEach(x => { const r = runs.get(x.closest('.qcard').dataset.q); if (r && !r.done) r.fill[+x.dataset.cz] = x.value; });
   const c = S.cur, v = c.v;
   applyTheme();
@@ -249,6 +250,9 @@ function startItem(it, ctx, sig) {
   if (it.t === 'fix') { run.fx = {}; run.wt = 0; run.at = -1; }
   if (it.t === 'chat') { run.cv = it.turns.map(t => shuffle(t.o.map((_, i) => i))); run.cp = it.turns.map(() => []); run.ct = 0; }
   if (it.t === 'seq') { run.so = shuffle(it.ev.map((_, i) => i)); if (run.so.every((x, i) => x === i)) run.so.reverse(); run.sq = 0; run.bad = 0; run.sw = -1; }
+  if (it.t === 'ask') { run.at = 0; run.tr = 0; run.pt = []; askTurn(); }
+  if (it.t === 'num') { run.no = shuffle(it.ps.map((_, i) => i)); run.nn = shuffle(it.ps.map((_, i) => i)); run.at = 0; run.bad = 0; run.sw = []; }
+  if (it.t === 'note') run.nt = it.ls.map(() => '');
   if (it.t === 'match') { run.right = shuffle(it.pairs.map((_, i) => i)); run.pick = {}; }
   return run;
 }
@@ -291,6 +295,9 @@ function itemHTML() {
     if (!run.done) h += '<div class="rowg"><button class="btn primary" data-a="check">Check</button></div>';
   } else if (it.t === 'fix') h += fixHTML(it);
   else if (it.t === 'chat') h += chatHTML(it);
+  else if (it.t === 'ask') h += askHTML(it);
+  else if (it.t === 'num') h += numHTML(it);
+  else if (it.t === 'note') h += noteHTML(it);
   else if (it.t === 'seq') {
     h += '<ol class="seq">' + it.ev.map((x, i) => i < run.sq || run.done ? '<li>' + esc(x) + '</li>' : '').join('') + '</ol>' +
       (run.done ? '' : '<div class="opts">' + run.so.filter(i => i >= run.sq).map(i => '<button class="btn opt' + (run.sw === i ? ' wrong' : '') + '" data-a="seqTap" data-i="' + i + '">' + esc(it.ev[i]) + '</button>').join('') + '</div>');
@@ -358,6 +365,69 @@ A.seqTap = d => {
   run.sq++; run.sw = -1; if (run.sq === n - 1) run.sq = n;   // the last one places itself
   if (run.sq < n) { render(); return; }
   run.pts = [Math.max(0, 2 - run.bad * 0.5), 2]; run.title = run.bad ? 'In order, after ' + run.bad + ' wrong tap' + (run.bad > 1 ? 's' : '') : 'In order, first time'; finish(run.bad ? (run.bad < 3 ? 'hint' : 'bad') : 'ok');
+};
+/* ask the guide: the answer is there already; build the question it belongs to from the words (one or two words are left over) */
+function askTurn() {
+  const t = run.it.qs[run.at], ws = t.q.replace(/\?$/, '').split(' '), first = ws[0]; if (!/^(I|I'm)$/.test(first)) ws[0] = first[0].toLowerCase() + first.slice(1);
+  run.need = ws; run.words = [...ws, ...t.x]; run.pool = shuffle(run.words.map((_, i) => i)); run.sel = []; run.tr = 0; run.say = '';
+}
+function askHTML(it) {
+  const me = t => '<div class="bub me">' + esc(t) + '</div>', you = (t, c) => '<div class="bub' + (c || '') + '">' + esc(t) + '</div>'; let h = '<div class="chat"><p class="small muted">' + esc(it.who) + '</p>';
+  it.qs.forEach((t, i) => { if (i < run.at || run.done) h += me(t.q) + you(t.a); });
+  if (run.done) return h + '</div>';
+  const t = it.qs[run.at];
+  return h + '<p class="small muted">What do you ask to get this answer?</p>' + you(t.a, ' card') + '</div>' +
+    '<div class="chips ans" aria-label="Your question">' + run.sel.map((i, k) => '<button class="wchip" data-a="unsel" data-k="' + k + '">' + esc(run.words[i]) + '</button>').join('') + (run.sel.length ? '<span>?</span>' : '<span class="small muted">' + run.need.length + ' words</span>') + '</div>' +
+    '<div class="chips">' + run.pool.filter(i => !run.sel.includes(i)).map(i => '<button class="wchip" data-a="sel" data-i="' + i + '">' + esc(run.words[i]) + '</button>').join('') + '</div>' +
+    (run.say ? '<p class="vi" role="status">' + esc(run.say) + '</p>' : '') + '<div class="rowg"><button class="btn primary" data-a="askGo">Ask</button>' + (run.tr > 1 ? '<button class="btn" data-a="askShow">Show me</button>' : '') + '<span class="small muted num">' + (run.at + 1) + ' / ' + it.qs.length + '</span></div>';
+}
+const askNext = pt => {
+  const it = run.it, t = it.qs[run.at]; run.pt.push(pt); EI.audio.say(t.q, { onend: ok => { if (ok) EI.audio.say(t.a); } }); run.at++;
+  if (run.at < it.qs.length) { askTurn(); render(); return; }
+  const got = run.pt.reduce((a, b) => a + b, 0), n = it.qs.length, k = run.pt.filter(x => x === 1).length; run.pts = [got, n]; run.title = k + ' of ' + n + ' right the first time'; finish(k === n ? 'ok' : got * 2 >= n ? 'hint' : 'bad');
+};
+A.askGo = () => {
+  if (run.done) return; const w = run.sel.map(i => norm(run.words[i])), a = run.need.map(norm), x = run.it.qs[run.at].x.map(norm);
+  if (w.length < a.length) { toast('The question has ' + a.length + ' words.'); return; }
+  if (w.join(' ') === a.join(' ')) { askNext(run.tr ? 0.5 : 1); return; }
+  run.tr++; let k = 0; while (k < a.length && w[k] === a[k]) k++;
+  const cnt = (L, z) => L.filter(y => y === z).length, over = w.find(z => cnt(w, z) > cnt(a, z) && x.includes(z));
+  run.say = (over ? 'Không dùng “' + over + '” trong câu này. ' : '') + (k > 0 ? 'Đúng đến “' + run.sel.slice(0, k).map(i => run.words[i]).join(' ') + '”; xem lại từ tiếp theo.' : over ? '' : 'Bắt đầu bằng từ hỏi (what, when, how…) hoặc trợ động từ (did, was, can…).'); render();
+};
+A.askShow = () => { if (!run.done) askNext(0); };
+/* the numbers and names of the story: what does each one stand for? */
+function numHTML(it) {
+  const row = i => '<div class="nrow"><b>' + esc(it.ps[i][0]) + '</b><span>' + esc(it.ps[i][1]) + '</span></div>';
+  if (run.done) return it.ps.map((_, i) => row(i)).join('');
+  const cur = run.no[run.at], got = run.no.slice(0, run.at);
+  return got.map(row).join('') + '<p class="bignum">' + esc(it.ps[cur][0]) + '</p><div class="opts">' + run.nn.filter(i => !got.includes(i)).map(i => '<button class="btn opt' + (run.sw.includes(i) ? ' wrong' : '') + '" data-a="numTap" data-i="' + i + '"' + (run.sw.includes(i) ? ' disabled' : '') + '>' + esc(it.ps[i][1]) + '</button>').join('') + '</div>';
+}
+A.numTap = d => {
+  if (run.done) return; const i = +d.i, n = run.it.ps.length, cur = run.no[run.at];
+  if (i !== cur) { run.bad++; run.sw.push(i); render(); return; }
+  run.at++; run.sw = []; if (run.at < n - 1) { render(); return; }
+  run.pts = [Math.max(0, 2 - run.bad * 0.5), 2]; run.title = run.bad ? 'All matched, after ' + run.bad + ' wrong tap' + (run.bad > 1 ? 's' : '') : 'All matched, first time'; finish(run.bad ? (run.bad < 3 ? 'hint' : 'bad') : 'ok');
+};
+/* from notes to sentences: three notes about the story, one sentence for each; the checker reads them, then a model to compare with */
+function noteHTML(it) {
+  const ed = (t, xs) => { let h = '', i = 0; xs.forEach(x => { h += esc(t.slice(i, x.i)) + '<mark class="ckm">' + (esc(t.slice(x.i, x.i + x.n)) || '&nbsp;') + '</mark>'; i = x.i + x.n; }); return h + esc(t.slice(i)); };
+  return (it.to ? '<p>' + esc(it.to) + '</p>' : '') + it.ls.map((l, i) => {
+    const g = run.gr && run.gr[i], notes = '<p class="notes">' + l.n.map(x => '<span>' + esc(x) + '</span>').join('') + '</p>';
+    if (!g) return '<div class="nt">' + notes + '<textarea rows="2" data-nt="' + i + '" aria-label="Sentence ' + (i + 1) + '" autocomplete="off" spellcheck="false">' + esc(run.nt[i]) + '</textarea></div>';
+    const M = g.model.split(' '); let k = 0;
+    const model = M.map(w => { const c = (w.match(/[A-Za-z0-9]+(?:['’.,-][A-Za-z0-9]+)*/g) || []).length, neu = c && g.extra.slice(k, k + c).some(Boolean); k += c; return neu ? '<b>' + esc(w) + '</b>' : esc(w); }).join(' ');
+    return '<div class="nt ' + g.res + '">' + notes + '<p class="cktext">' + (g.res === 'hint' ? '' : ic(g.res === 'bad' ? 'x' : 'check') + ' ') + (run.nt[i].trim() ? ed(run.nt[i], g.xs) : '—') + '</p>' +
+      (g.miss.length ? '<p class="vi">Còn thiếu ý: <b>' + esc(g.miss.join(', ')) + '</b></p>' : '') + g.form.map(f => '<p class="vi"><s>' + esc(f[0]) + '</s> → <b>' + esc(f[1]) + '</b>' + (/^(a|an|the) /.test(f[1]) ? ': cần mạo từ hoặc từ hạn định trước danh từ này.' : ': xem lại dạng của từ.') + '</p>').join('') +
+      g.xs.map(x => '<p class="vi">' + (x.fix == null ? '' : (x.n ? '<s>' + esc(run.nt[i].slice(x.i, x.i + x.n)) + '</s> ' : '') + '→ <b>' + (x.fix === '' ? '(bỏ)' : esc(x.fix)) + '</b>: ') + esc(x.vi) + '</p>').join('') +
+      '<p class="mdl"><button class="btn icon ghost wsay" data-a="say" data-t="' + esc(g.model) + '" aria-label="Hear the model sentence">' + ic('phones') + '</button> ' + model + '</p></div>';
+  }).join('') + (run.done ? '<p class="vi small">Dòng cuối mỗi ô là câu mẫu; chữ đậm là chỗ khác câu của bạn. Khác chưa chắc là sai: máy chỉ bắt được những lỗi hay gặp.</p>' : '<div class="rowg"><button class="btn primary" data-a="noteGo">Check my sentences</button></div>');
+}
+A.noteGo = () => {
+  if (run.done) return; const me = run, card = document.querySelector('.qcard[data-q="' + CSS.escape(run.sig || '') + '"]'); if (card) card.querySelectorAll('[data-nt]').forEach(x => { me.nt[+x.dataset.nt] = x.value; });
+  if (me.nt.filter(x => x.trim()).length < me.it.ls.length) { toast('Write a sentence for every note first.'); return; }
+  const go = () => { if (me.done) return; run = me; me.gr = me.it.ls.map((l, i) => EI.noteCheck(me.nt[i], l)); const n = me.gr.length, got = me.gr.reduce((a, g) => a + (g.res === 'ok' ? 1 : g.res === 'hint' ? 0.5 : 0), 0), k = me.gr.filter(g => g.res === 'ok').length;
+    me.nt.forEach(t => S.sentences.push({ en: t.trim(), kind: 'written', d: EI.today(), src: me.ctx.r ? me.ctx.r.title : '' })); me.pts = [got, n]; me.title = k + ' of ' + n + ' with no mistake found'; finish(k === n ? 'ok' : got * 2 >= n ? 'hint' : 'bad'); };
+  ckLoad().then(go, go);   // without the checker (offline before its first use) the notes and the verb forms are still compared
 };
 const ansEl = () => document.querySelector('.qcard[data-q="' + CSS.escape(run.sig || '') + '"] [data-ans]') || $('#ans');
 const hintOf = it => { const a = [].concat(it.a)[0]; return a[0] + ' ' + '_ '.repeat(a.length - 1) + '(' + a.length + ' letters)'; };
@@ -834,6 +904,9 @@ const SEC = { c: 'Understanding the story', w: 'Vocabulary of this story', g: 'G
 const PARTVI = {
   seq: 'Năm việc này xảy ra theo thứ tự nào? Bấm việc xảy ra trước nhất, rồi đến việc tiếp theo.',
   story: 'Nghe câu trong bài rồi so với chữ trên màn hình: có một từ đã bị đổi.',
+  num: 'Mỗi con số hoặc tên này là gì trong câu chuyện? Chọn ý đúng.',
+  guide: 'Người hướng dẫn đã có sẵn câu trả lời. Xếp các từ thành câu hỏi dẫn tới câu trả lời đó; sẽ có từ thừa.',
+  note: 'Bạn ghi chú vội khi đọc. Viết mỗi dòng thành một câu hoàn chỉnh: chia động từ, thêm the, a, giới từ khi cần.',
   chat: 'Một người bạn hỏi bạn về câu chuyện. Chọn câu trả lời đúng với bài và hợp lý nhất.',
   fix: 'Có người kể lại câu chuyện nhưng nhớ nhầm vài chi tiết. Bấm vào chỗ sai rồi chọn từ đúng.',
   ask: 'Vài câu hỏi ngắn về câu chuyện.',
@@ -844,8 +917,9 @@ function newTest(r, L, long) { L.long = long ? 1 : 0; L.q = long ? EI.practiceQu
 /* the practice comes in parts (understanding, vocabulary, grammar); L.pi is the first item of the current part,
    a follow-up item ('F…') belongs to the part it was added to */
 // the short practice is grouped by task (story, mission, words, email), the long test by section
-const secOf = (r, ref) => { const L = S.lessons[r.id]; if (L.long) return EI.sec(resolveQ(r, ref)); const c = ref[0]; return c === 'S' || c === 't' ? 'story' : c === 'm' || c === 'p' || c === 'x' ? 'mission' : c === 'k' || c === 'w' ? 'words' : 'email'; };
-const partName = (r, s) => { const M = EI.ms(r); return SEC[s] || { story: M.ev ? 'What happened?' : 'Listen and compare', mission: M.chat ? 'Answer ' + M.chat.who : M.fix ? 'Find the mistakes' : 'About the story', words: 'Your words', email: 'Fix the email' }[s]; };
+const secOf = (r, ref) => { const L = S.lessons[r.id]; if (L.long) return EI.sec(resolveQ(r, ref)); const c = ref[0]; return c === 'S' || c === 't' || c === 'n' ? 'story' : c === 'm' || c === 'f' || c === 'a' || c === 'o' || c === 'p' || c === 'x' ? 'mission' : c === 'k' || c === 'w' ? 'words' : 'email'; };
+const refIn = (r, s) => ((S.lessons[r.id] || {}).q || []).find(x => x[0] !== 'F' && secOf(r, x) === s) || '';
+const partName = (r, s) => { const M = EI.ms(r), c = refIn(r, s)[0]; return SEC[s] || { story: c === 'n' ? 'Numbers and names' : M.ev ? 'What happened?' : 'Listen and compare', mission: c === 'a' ? 'Ask the guide' : c === 'o' ? 'From notes to sentences' : M.chat && c !== 'f' ? 'Answer ' + M.chat.who : M.fix ? 'Find the mistakes' : 'About the story', words: 'Your words', email: 'Fix the email' }[s]; };
 function partEnd(r, L) { const s0 = secOf(r, L.q[L.pi]); let j = L.pi + 1; while (j < L.q.length && (L.q[j][0] === 'F' || secOf(r, L.q[j]) === s0)) j++; return j; }
 function partsOf(r, L) { const out = []; L.q.forEach((ref, i) => { if (ref[0] === 'F') return; const s = secOf(r, ref); if (!out.length || out[out.length - 1].s !== s) out.push({ s, at: i }); }); return out; }
 const markCI = (plain, ph) => { const i = plain.toLowerCase().indexOf(ph.toLowerCase()); return i < 0 ? esc(plain) : esc(plain.slice(0, i)) + '<b>' + esc(plain.slice(i, i + ph.length)) + '</b>' + esc(plain.slice(i + ph.length)); };
@@ -911,7 +985,7 @@ function vLesson(r) {
     run = null;
     h += '<div class="parts">' + parts.map((x, k) => '<span class="chip' + (k === cur ? ' on' : '') + '">' + (k < cur ? ic('check') : '') + (k + 1) + '. ' + esc(partName(r, x.s)) + '</span>').join('') + '</div>' +
       (end - L.pi < 2 ? '' : '<div class="meter"><i style="width:' + Math.round((end - L.pi - open) / (end - L.pi) * 100) + '%"></i></div>') +
-      '<p class="vi">' + (L.long ? 'Trả lời hết các câu trong phần này, theo thứ tự nào cũng được, rồi sang phần sau.' : PARTVI[sec === 'mission' ? ((EI.ms(r)).chat ? 'chat' : (EI.ms(r)).fix ? 'fix' : 'ask') : sec === 'story' && (EI.ms(r)).ev ? 'seq' : sec]) + '</p>' + items +
+      '<p class="vi">' + (L.long ? 'Trả lời hết các câu trong phần này, theo thứ tự nào cũng được, rồi sang phần sau.' : PARTVI[{ S: 'seq', n: 'num', a: 'guide', o: 'note', m: EI.ms(r).chat ? 'chat' : 'fix', f: 'fix', p: 'ask', x: 'ask' }[L.q[L.pi][0]] || sec]) + '</p>' + items +
       '<div class="rowg partnext">' + (open ? (end - L.pi < 2 ? '' : '<span class="small muted">' + open + ' question' + (open > 1 ? 's' : '') + ' left in this part</span>') : '<button class="btn primary" data-a="nextPart">' + (end >= L.q.length ? 'See my score' : 'Next: ' + esc(partName(r, secOf(r, L.q[end])))) + '</button>') + '</div>' +
       (!L.long && L.pi === 0 && !Object.keys(L.res).length ? '<p class="small muted">Prefer a test? <button class="btn small ghost" data-a="longTest">Take the long test (about 20 questions)</button></p>' : '');
   } else if (L.stage === 'write') {
@@ -948,7 +1022,10 @@ function resolveQ(r, ref) {
   const M = EI.ms(r);
   if (ref === 'S') return { t: 'seq', k: 'c:seq', ev: M.ev, head: 'What happened first?' };
   if (ref[0] === 't') return EI.spots(r)[+ref.slice(1)];
-  if (ref === 'm') return M.chat ? Object.assign({ t: 'chat', k: 'c:chat', head: 'A message from ' + M.chat.who }, M.chat) : { t: 'fix', k: 'c:fix', ps: M.fix, bad: M.fix.flat().filter(x => typeof x !== 'string'), head: 'Find the mistakes' };
+  if (ref === 'n') return { t: 'num', k: 'c:num', ps: M.num, head: 'Numbers and names of the story' };
+  if (ref === 'a') return { t: 'ask', k: 'c:ask', who: M.ask.who, qs: M.ask.qs, head: 'Ask the guide' };
+  if (ref === 'o') return { t: 'note', k: 'c:note', to: M.note.to, ls: M.note.ls, head: 'From notes to sentences' };
+  if (ref === 'm' || ref === 'f') return M.chat ? Object.assign({ t: 'chat', k: 'c:chat', head: 'A message from ' + M.chat.who }, M.chat) : { t: 'fix', k: 'c:fix', ps: M.fix, bad: M.fix.flat().filter(x => typeof x !== 'string'), head: 'Find the mistakes' };
   if (ref === 'k') { const kw = S.lessons[r.id].kw || [], bl = EI.cloze(r).flatMap(c => c.blanks).filter(b => kw.includes(b.lem)); return { t: 'cloze', k: 'w:cloze', head: 'Your words in the story', chunk: { sents: [...new Set(bl.map(b => b.si))], blanks: bl } }; }
   if (ref.startsWith('e|')) { const [, gid, i] = ref.split('|'), m = EI.EM[gid][+i], g = EI.gById(gid); return { t: 'fix', k: 'g:' + gid, who: m.who, subj: m.subj, ps: m.ps, bad: m.ps.flat().filter(x => typeof x !== 'string'), head: 'Fix the email · ' + g.title }; }
   if (ref[0] === 'p') return r.practice[+ref.slice(1)];

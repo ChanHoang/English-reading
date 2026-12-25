@@ -18,10 +18,10 @@ const EI = ctx.EI, app = [], ms = {}, js = v => JSON.stringify(v);
 const words = EI.words, missions = EI.missions;
 let grab = null;
 EI.words = (l, t, m) => { if (grab) grab.push('EI.words(' + [l, t, m].filter(x => x !== undefined).map(js).join(', ') + ');'); words(l, t, m); };
-EI.missions = txt => { txt.split(/^# /m).slice(1).forEach(b => { ms[b.slice(0, b.indexOf('\n')).trim()] = '# ' + b.trim(); }); missions(txt); };
+EI.missions = txt => { txt.split(/^# /m).slice(1).forEach(b => { const id = b.slice(0, b.indexOf('\n')).trim(); ms[id] = (ms[id] ? ms[id] + '\n' : '') + '# ' + b.trim(); }); missions(txt); };
 const files = EI.files.filter(f => !f.startsWith('audio/'));
 for (const f of files) {
-  const story = f.startsWith('data/readings/'), task = /data\/missions-/.test(f);
+  const story = f.startsWith('data/readings/'), task = /data\/(missions|tasks)-/.test(f);
   grab = story ? [] : null; run(f);
   if (story) app.push(...grab); else if (!task) app.push('/* ' + f + ' */\n' + rd(f));
 }

@@ -175,6 +175,23 @@ fix: Đoạn kể lại 60–100 từ, có 3–4 chỗ sai viết [chữ sai|ch�
 Đoạn thứ hai (nếu cần) viết ở dòng mới.
 ```
 
+**Ba kiểu nữa, ở `data/tasks-<cấp>.js`** (từ v0.42; một bài có thể có khối ở cả hai file):
+
+```
+# a2-p1-01
+ask: The guide at a glass museum                         người trả lời: một hướng dẫn viên, KHÔNG phải nhân vật thật
+q: How hot did the oven get? | 900 degrees. … | was      câu hỏi | câu trả lời | một hoặc hai từ thừa
+num: 600 = the heat it should have | 900 = … | …         4–6 số hoặc tên, mỗi cái là gì trong chuyện
+note: Tình huống viết, một hoặc hai câu tiếng Anh dễ
+n: 1776 · David Bushnell · build · small boat = In 1776, David Bushnell built a small boat. = câu mẫu khác nếu có
+```
+
+- Ứng dụng chọn kiểu mà người học **lâu chưa gặp nhất** (`EI.pickKind`), nên hai bài liền nhau không hỏi giống nhau, và làm lại Practice thì gặp nhiệm vụ khác.
+- `q`: 4–12 từ, chỉ có **một** cách xếp đúng. Từ thừa là lỗi hay gặp (did/was/does, dạng quá khứ sau did, much/many) và không được xếp thành một câu đúng khác.
+- `num`: số phải có trong bài. Nghĩa ngắn, không để hai số có thể đổi chỗ cho nhau.
+- `n`: động từ để nguyên thể, bỏ mạo từ và phần lớn giới từ. Câu mẫu phải chứa đủ ý trong ghi chú và không bị Check my text bắt lỗi (công cụ kiểm tra).
+- Không để người thật tự nói. Người trả lời là hướng dẫn viên, thầy giáo, đồng nghiệp.
+
 - Mọi chi tiết đúng phải lấy từ bài; ngoài các chỗ trong ngoặc vuông, đoạn kể **không được có lỗi nào khác**. Chỗ sai phải là chi tiết rõ ràng trong bài, không phải chuyện chữ nghĩa.
 - Các phương án khác cũng phải sai. Với email: đọc lại câu với từng phương án, không để phương án nào cũng đúng ngữ pháp.
 - Mỗi bài đều phải có khối nhiệm vụ (từ v0.18.8, thiếu là lỗi).

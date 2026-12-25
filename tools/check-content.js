@@ -58,6 +58,18 @@ Object.entries(EI.MS).forEach(([id, M]) => {
   if (M.chat) { if (M.chat.turns.length < 2 || !M.chat.end) E(id, 'chat needs 2+ turns and a last message (=)');
     M.chat.turns.forEach((t, i) => { if (t.o.length !== 3 || t.a == null || t.o.some(o => !o[0] || !o[1])) E(id, 'chat turn ' + (i + 1) + ' needs three replies, one with +, each with a reason'); }); }
 });
+/* ask / num / note (data/tasks-*.js): the answers and numbers come from the story, the models follow their notes and pass the checker */
+{
+  run('js/check.js'); run('data/forms.js'); let n = 0; const low = s => String(s).toLowerCase().replace(/’/g, "'"), ws = s => low(s).match(/[a-z0-9]+(?:['.,-][a-z0-9]+)*/g) || [];
+  const WN = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12 };
+  Object.entries(EI.MS).forEach(([id, M]) => {
+    const r = EI.rById(id); if (!r) return; const T = low(r.S.map(o => o.plain).join(' ') + ' ' + r.fact.card + ' ' + r.fact.bonus + ' ' + r.title), W = new Set(ws(T)), has = x => W.has(x) || (WN[x] && W.has(String(WN[x]))) || Object.keys(WN).some(k => String(WN[k]) === x && W.has(k)), nums = (s, at) => (low(s).match(/\d+(?:[.,]\d+)*/g) || []).forEach(x => { if (!has(x) && !T.includes(x)) Wn(id, at + ': the number ' + x + ' is not in the story'); });
+    if (M.ask) { n++; if (M.ask.qs.length < 3) E(id, 'ask: needs 3 questions'); M.ask.qs.forEach(q => { if (!/\?$/.test(q.q || '') || !q.a || !q.x.length) E(id, 'q: must be  question? | answer | one or two extra words'); else { nums(q.q + ' ' + q.a, 'ask'); const L = ws(q.q); q.x.forEach(x => { if (L.includes(low(x))) E(id, 'ask: the extra word is also in the question: ' + x); }); if (L.length < 4 || L.length > 12) Wn(id, 'ask: a question of ' + L.length + ' words'); EI.check(q.q + ' ' + q.a).forEach(x => Wn(id, 'ask: checker: ' + (q.q + ' ' + q.a).slice(x.i, x.i + x.n) + ' -> ' + x.fix)); } }); }
+    if (M.num) { n++; if (M.num.length < 4 || M.num.length > 6) E(id, 'num: needs 4 to 6 pairs'); if (new Set(M.num.map(x => x[1])).size !== M.num.length || new Set(M.num.map(x => x[0])).size !== M.num.length) E(id, 'num: two are the same'); M.num.forEach(x => { if (!x[0] || !x[1]) E(id, 'num: must be  number = meaning'); nums(x[0], 'num'); if (!/\d/.test(x[0]) && !ws(x[0]).every(has)) Wn(id, 'num: not in the story: ' + x[0]); }); }
+    if (M.note) { n++; if (M.note.ls.length !== 3) E(id, 'note: needs 3 lines'); M.note.ls.forEach(l => { if (!l.m.length || l.n.length < 3) { E(id, 'n: must be  note · note · note = Model sentence.'); return; } l.m.forEach(m => { nums(m, 'note'); const g = EI.noteCheck(m, { n: l.n, m: [m] }); if (g.res !== 'ok') E(id, 'note: the model does not follow its notes or has a mistake: ' + m + ' ' + JSON.stringify([g.miss, g.form, g.xs.map(x => x.fix)])); }); }); }
+  });
+  console.log('TASKS\n  ' + n + ' tasks: ask, num, note');
+}
 EI.R.forEach(r => { if (!EI.MS[r.id]) E(r.id, 'no practice task: add a block to data/missions-<level>.js (CONTENT_GUIDE.md 4b)'); });
 /* ---------- story map: data/places.js — every story outside Career in exactly one place ---------- */
 {

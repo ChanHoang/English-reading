@@ -535,16 +535,16 @@ EI.imgIndex = {
 },
 "a2-p1-42": {
 "f": "a2-p1-42.webp",
-"v": "aa53e923",
+"v": "d6655ca2",
 "w": 960,
-"h": 712,
-"t": "Kamikatsu town office.jpg",
-"by": "Navian",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:Kamikatsu_town_office.jpg",
-"q": "Kamikatsu",
-"tv": "aa53e923"
+"h": 720,
+"t": "Versova beach in Mumbai 2.jpg",
+"by": "Shishirdasika",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Versova_beach_in_Mumbai_2.jpg",
+"q": "Versova beach Mumbai | Versova beach | olive ridley turtle hatchlings beach",
+"tv": "d6655ca2"
 },
 "a2-p1-43": {
 "f": "a2-p1-43.webp",
@@ -561,16 +561,16 @@ EI.imgIndex = {
 },
 "a2-p1-44": {
 "f": "a2-p1-44.webp",
-"v": "87937c58",
+"v": "de24300d",
 "w": 960,
-"h": 540,
-"t": "Capsule hotel.jpg",
-"by": "Trueshow111",
+"h": 752,
+"t": "New Yorker Hotel Manhattan-20090520-RM-155537.jpg",
+"by": "Ermell",
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Capsule_hotel.jpg",
-"q": "capsule hotel Tokyo | capsule inn",
-"tv": "87937c58"
+"src": "https://commons.wikimedia.org/wiki/File:New_Yorker_Hotel_Manhattan-20090520-RM-155537.jpg",
+"q": "New Yorker Hotel Manhattan | Hotel New Yorker building | Wyndham New Yorker Hotel",
+"tv": "de24300d"
 },
 "a2-p1-45": {
 "f": "a2-p1-45.webp",

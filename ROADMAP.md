@@ -28,7 +28,7 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 | v0.16 | B2 · Pass 2 | Khoảng 15 chuyện mới (1.000–1.300 từ), không thêm từ mới; ôn các từ B2 chỉ gặp ở một bài Pass 1, giống A2 · Pass 2 và B1 · Pass 2 (`tasks/v0.16.md`) | Xong (2026-12-13) |
 | v0.17 | B2 · Pass 2, đợt 2 | 15 chuyện mới (b2-p2-16 … 30, 1.000–1.300 từ), không thêm từ mới; 300 từ B2 mới gặp một lần được ôn (`tasks/v0.17.md`) | Xong (2026-12-13) |
 | v0.18 | A2 · Pass 2, đợt 2 | 10 bài (a2-p2-30 … 39, 600–800 từ) cho 31 từ A2 còn mới gặp ở một bài: **mọi từ A2 có ở ít nhất hai bài** (`tasks/v0.18.md`) | Xong (2026-12-14) |
-| v0.19 | B1 · Pass 2, đợt 2 | 12 bài (800–1.000 từ), khoảng 200/235 từ B1 còn mới gặp ở một bài (`tasks/v0.18.md`) | Kế hoạch |
+| v0.19 | B1 · Pass 2, đợt 2 | 15 bài (b1-p2-16 … 30, 800–1.000 từ); còn khoảng 45 từ B1 mới gặp ở một bài, sẽ gặp lại trong B2 (`tasks/v0.18.md`) | Xong |
 | v0.20 | B2 · Pass 2, đợt 3 | 22 bài (1.000–1.300 từ, 20 từ/bài), khoảng 420/443 từ B2 còn mới gặp ở một bài (`tasks/v0.18.md`) | Kế hoạch |
 
 **Pass 3** (chủ dự án, 2026-11-29): giữ nguyên số từ của mỗi bài Pass 1; thay vì giảm từ, thêm một lượt chuyện mới chỉ dùng từ đã học, chọn chuyện lạ và có ích để đọc thấy hứng thú. Quy định ở `tasks/v0.11.md`.
@@ -118,3 +118,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.18.9** (2026-12-25): phần trả lời tin nhắn khó đoán hơn: viết lại khoảng 360 câu sai cho dài và hợp lý ngang câu đúng (trước đó câu đúng gần như luôn dài nhất). Xem `DECISIONS.md` §57.
 - **v0.18.10** (2026-12-25): B1 · Pass 2 đợt 2, bốn bài đầu: `b1-p2-16` (hộp cười của truyền hình), `b1-p2-17` (bỏ phiếu kín ở Úc), `b1-p2-18` (nhà thơ Ern Malley không có thật), `b1-p2-19` (đình công của công nhân làm diêm).
 - **v0.18.11** (2026-12-25): B1 · Pass 2 đợt 2, chín bài tiếp: bột nở (`b1-p2-20`), bông tuyết của Bentley (21), robot Shakey (22), khóa kéo (23), “A Diamond Is Forever” (24), cờ hiệu của Nelson (25), dấu ngón cái trên sơn ướt (26), Dance-O-Mat (27), thợ mỏ học vẽ (28).
+- **v0.19** (2026-12-25): B1 · Pass 2 đợt 2 hoàn tất (15 bài b1-p2-16 … 30): thêm hàng rào tổ ong chặn voi ở Kenya (`b1-p2-29`) và The Fantasticks, vở nhạc kịch 153 ghế diễn gần 42 năm (`b1-p2-30`); sửa dấu từ mục tiêu bị hiện ký hiệu ~ ở `b1-p2-19`.

@@ -17,8 +17,8 @@ EI.reading({
       ["It bought work {cheap} there, too.", "Ở đó, hãng cũng mua sức lao động với giá rẻ."],
       ["Most of its workers were women and girls, and some of them had only just left their childhood behind.", "Phần lớn công nhân là phụ nữ và các cô gái, và vài người chỉ vừa rời tuổi thơ."],
       ["They stood for ten hours or more every day, cutting wood or filling boxes.", "Họ đứng mười tiếng hoặc hơn mỗi ngày, cắt gỗ hoặc xếp diêm vào hộp."],
-      ["They were among the {worst~adv} paid workers in the city.", "Họ thuộc số những người lao động được trả lương thấp nhất thành phố."],
-      ["The {worst~adv} treated were the {young}: some of them were only 14 and took home about four shillings a week.", "Bị đối xử tệ nhất là những người trẻ: vài em mới 14 tuổi và mang về nhà khoảng bốn shilling một tuần."],
+      ["They were among the {worst=worst~adv} paid workers in the city.", "Họ thuộc số những người lao động được trả lương thấp nhất thành phố."],
+      ["The {worst=worst~adv} treated were the {young}: some of them were only 14 and took home about four shillings a week.", "Bị đối xử tệ nhất là những người trẻ: vài em mới 14 tuổi và mang về nhà khoảng bốn shilling một tuần."],
       ["And at the end of the week, their money was often even less than they had expected.", "Và cuối tuần, tiền của họ thường còn ít hơn họ tưởng."]
     ],
     [

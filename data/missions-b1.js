@@ -945,4 +945,23 @@ chat: Hạnh
 # b1-p2-28
 fix: In 1934, some coal miners in the north of England wanted to learn about art in the [morning|evening|summer|kitchen|Lớp học diễn ra buổi tối, sau giờ làm.]. Their teacher showed them pictures of old Italian paintings, but the men were not interested. So he changed his method and asked them to [sell|make|buy|copy|Ông bảo họ tự làm tranh.] pictures themselves. They painted their own lives: birds, dogs, women at home and men under the ground.
 A picture never cost much, and the money went into a common [bank|box|hat|book|Tiền bỏ vào quỹ chung.]. The painters became famous, but they [left|kept|hated|lost|Họ vẫn tiếp tục làm ở mỏ.] their jobs in the mine.
+# b1-p2-29
+ev: Local people notice that elephants leave trees with bees alone. / King’s team records the sound of angry bees and runs away. / Elephants hear the bees from a hidden speaker and leave. / A stone hits a nest, and King learns that quiet bees are not enough. / Boxes of bees are hung on a wire around the fields. / A nine-year study shows that most elephants turn around.
+chat: Rudo
+> Elephants ate my whole field last night. I want to build something strong. Should I use dry bushes?
++ Bushes don’t stop them. Try boxes of bees on a wire. | Đúng: hàng rào bụi cây khô không chặn được voi.
+- Yes, dry bushes work better than anything else in the long study. | Sai: bụi cây không chặn được voi.
+- Yes, and paint them red, because elephants hate that color. | Sai: bài không nói gì về màu sắc.
+> Bees? But they sleep in their box. Why would an elephant care?
+- It cares because the boxes smell of spicy chilies all day long. | Sai: thứ làm voi sợ là ong giận dữ.
++ The wire shakes the boxes, and then the bees are not quiet any more. | Đúng: voi đẩy dây, thùng lắc, ong bay ra.
+- It doesn’t. The boxes are there only for honey, so you still need a gun. | Sai: hàng rào có tác dụng, mật là phần thêm.
+> OK. And will it work every single year?
+- Always. The study found no problems, even in very dry years. | Sai: năm khô hạn ong bỏ đi.
+- No, it works for one month, and then the elephants learn to eat the bees. | Sai: nghiên cứu theo dõi chín năm.
++ Not always. When it is very dry, the bees may leave, so grow some chilies, too. | Đúng: hàng rào không hoàn hảo; voi không thích ớt.
+= Thank you! I’ll call you when I have the first honey. Or the first angry elephant.
+# b1-p2-30
+fix: The Fantasticks opened in 1960 in a theater with only 153 [doors|seats|actors|pianos|Nhà hát có 153 ghế.]. After the first night, many people told the producer to close the show, but he used his own [house|savings|costumes|children|Ông bỏ tiền tiết kiệm của mình.] to keep it open.
+For nine weeks, the show [made|lost|found|borrowed|Chín tuần đầu vở diễn bị lỗ.] money. Then people began to talk about it. It was cheap to run, because it had [many|no|two hundred|new|Vở không có trang phục đắt tiền.] expensive costumes. It finally closed in 2002, after almost 42 [weeks|years|months|days|Vở diễn kéo dài gần 42 năm.].
 `);

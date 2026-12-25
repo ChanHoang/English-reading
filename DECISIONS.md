@@ -772,3 +772,10 @@ Yêu cầu của chủ dự án và cách làm:
 - Chuyện có người chết: không xếp chi tiết đau thương vào phần đùa, không hỏi con số nạn nhân như câu đố.
 - `check-content.js` báo lỗi khi một bài thiếu nhiệm vụ. Bài mới phải có khối nhiệm vụ cùng PR.
 - v0.18.9: rà lại phần chat thấy câu trả lời đúng là câu dài nhất ở 489/507 lượt, nên đoán được mà không cần đọc. Viết lại khoảng 360 câu sai cho dài và hợp lý hơn (thường là chi tiết của bài bị nói ngược); còn khoảng 55% lượt câu đúng dài nhất, và chỉ 1/5 dài hơn rõ rệt.
+
+## 58. v0.18.10–v0.19: B1 · Pass 2, đợt 2 (2026-12-25)
+
+- 15 bài b1-p2-16 … 30 thay cho 12 bài trong kế hoạch, để nhiều từ B1 gặp lại ở chuyện thứ hai hơn. Mỗi bài có nhiệm vụ riêng. Chuyện được chọn vì ít người Việt đã nghe: hộp cười, phiếu kín, bột nở, Shakey, Dance-O-Mat, thợ mỏ Ashington, hàng rào ong, The Fantasticks…
+- Đổi hai chuyện trong kế hoạch: Francisca Rojas (có bạo lực với trẻ em) → Harry Jackson và dấu ngón cái trên sơn ướt (London, 1902); thêm b1-p2-27 … 30 ngoài kế hoạch.
+- Từ B1 còn lại chỉ gặp ở một bài (phần nhiều là từ lẻ như helicopter, hurricane, nuclear, rugby) không ép vào chuyện; ưu tiên dùng lại khi viết B2.
+- `check-content.js` báo lỗi khi dấu từ mục tiêu ghi thẳng khóa nghĩa (`{will~n}`), vì trang sẽ hiện cả phần `~n`; phải viết `{will=will~n}`.

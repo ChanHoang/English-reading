@@ -138,6 +138,7 @@ for (const r of EI.R) {
       if (!t.w) return; wordsN++;
       if (t.tg) {
         if (!t.lem || !W[t.lem]) return E(r.id, 'marked word {' + t.t + '} has no entry in the word list');
+        if (t.t.includes('~')) E(r.id, 'mark {' + t.t + '}: write {word=key}, the page would show the ~');
         occ[t.lem] = (occ[t.lem] || 0) + 1; (sents[t.lem] = sents[t.lem] || new Set()).add(o.i);
         if (r.targets.includes(t.lem)) tgTok++;
         return;

@@ -890,3 +890,7 @@ Yêu cầu của chủ dự án và cách làm:
 - b1-p2-31 nghệ sĩ kịch câm ở Bogotá, 32 dàn nhạc từ rác ở Cateura, 33 chuột tìm mìn Magawa, 34 thư viện trên lưng lừa. Không từ mới; 25 từ B1 trước nay chưa là mục tiêu ở Pass 2 (reliable, effective, educate, talent, poverty…) nay được gặp lại. Mỗi bài 5–7 từ mục tiêu, ít hơn bài Pass 2 cũ, vì các từ còn lại không hợp chuyện.
 - Bài 31 nói về một chính trị gia: chỉ kể việc làm và số liệu, nói rõ có nhiều nguyên nhân khác, không khen chê. Bài 33 không mô tả thương tích.
 - Mạch **A Lot From Very Little** có thêm bài 32 và 34.
+
+## 73. v0.24.2: gọn lại trên điện thoại (2026-12-25)
+
+- Đi hết một bài như người mới, chỉ bằng thao tác chạm, trên màn hình 390 px. Sửa: thẻ “Before you read” sau khi đã đoán chuyển xuống cuối bước Learn words; hàng tên từ, phiên âm và Known nằm trên một dòng, liên kết Cambridge xuống cạnh Show meaning; câu Listen and compare có nút nghe ở bên trái và không lặp tiêu đề từng thẻ; lời hướng dẫn chạm ở bước đọc thu lại thành một dòng sau ba chuyện đầu.

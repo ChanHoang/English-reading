@@ -74,7 +74,7 @@ EI.reading({
       ["In the same years, the city also built better roads and new bus lines, and other mayors worked on the problem, too.", "Cũng trong những năm đó, thành phố làm đường tốt hơn và mở tuyến xe buýt mới, và các thị trưởng khác cũng góp sức."],
       ["Twenty people with white faces cannot do that alone.", "Hai mươi người mặt trắng không thể một mình làm được việc đó."],
       ["But other cities found the idea {effective} enough to copy it: later, mimes also worked in the streets of Caracas and Lima.", "Nhưng các thành phố khác thấy ý tưởng đủ hiệu quả để làm theo: về sau, nghệ sĩ kịch câm cũng làm việc trên đường phố Caracas và Lima."],
-      ["In La Paz, the helpers even wore zebra costumes.", "Ở La Paz, những người giúp việc này còn mặc trang phục ngựa vằn."],
+      ["In La Paz, the people who did this work even wore zebra costumes.", "Ở La Paz, những người giúp việc này còn mặc trang phục ngựa vằn."],
       ["Nobody can argue with a zebra, either.", "Cũng chẳng ai cãi nhau được với một con ngựa vằn."]
     ],
     [

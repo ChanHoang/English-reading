@@ -471,3 +471,7 @@ details.note summary{cursor:pointer;font-weight:600}
 .nus{display:grid;grid-template-columns:repeat(auto-fill,minmax(19rem,1fr));gap:.5rem} .nu{display:grid;grid-template-columns:8.5rem 1fr auto;gap:.7rem;align-items:center;text-align:left;padding:.6rem .8rem;border:1px solid var(--line);border-radius:.6rem;background:var(--surface);cursor:pointer;min-width:0} .nu:hover{border-color:var(--accent)} .nu b{font-family:var(--font-read);font-size:1.05em} .nu small{display:block} .nu svg{color:var(--muted)}
 .nub{border:1px dashed var(--muted);border-radius:.4rem;background:none;color:var(--muted);padding:0 .5rem;cursor:pointer;font:inherit;line-height:1.4}
 @media (max-width:560px){ .nus{grid-template-columns:1fr} .nu{grid-template-columns:5.8rem 1fr auto} }
+.lwv{gap:.9rem} .lwv .vit{margin:0}
+@media (max-width:560px){ .lw>.rowg:first-child{flex-wrap:nowrap;gap:.5rem} .lw>.rowg:first-child .ipa{min-width:0;overflow:hidden;text-overflow:ellipsis} .lw>.rowg:first-child .btn.ghost:last-child{padding-inline:.4rem} }
+.spotr{display:grid;grid-template-columns:auto 1fr;gap:.8rem;align-items:start} .taps summary{cursor:pointer}
+.qcard:has(.spotr)~.qcard:has(.spotr)>.eyebrow{display:none}

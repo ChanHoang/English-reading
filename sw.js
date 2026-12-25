@@ -1,5 +1,5 @@
 /* English Improve service worker: offline after the first load (stale-while-revalidate). */
-const CACHE = 'english-improve-v113', AUDIO = 'ei-audio-v1', PICS = 'ei-pics-v1';   // recorded voice files and word pictures live in their own caches, kept across app updates
+const CACHE = 'english-improve-v114', AUDIO = 'ei-audio-v1', PICS = 'ei-pics-v1';   // recorded voice files and word pictures live in their own caches, kept across app updates
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(
   caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE && k !== AUDIO && k !== PICS).map(k => caches.delete(k)))).then(() => self.clients.claim())

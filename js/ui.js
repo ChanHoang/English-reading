@@ -269,8 +269,8 @@ function itemHTML() {
       '<div class="chips">' + run.pool.filter(i => !run.sel.includes(i)).map(i => '<button class="wchip" data-a="sel" data-i="' + i + '">' + esc(run.words[i]) + '</button>').join('') + '</div>' +
       (run.done ? '' : '<div class="rowg"><button class="btn primary" data-a="check">Check</button></div>');
   } else if (it.t === 'error') {
-    h += (it.audio ? listen : '') + '<p class="once">' + esc(it.head2 || 'One word in this sentence is wrong. Tap it.') + '</p><p>' + it.q.split(' ').map((w, i) => {
-      const hit = norm(w) === norm(it.wrong); return '<button class="etok' + (run.done ? (hit ? ' right' : i === run.pick ? ' wrong' : '') : '') + '" data-a="tapErr" data-i="' + i + '">' + esc(w) + '</button>'; }).join(' ') + '</p>';
+    h += '<p class="once">' + esc(it.head2 || 'One word in this sentence is wrong. Tap it.') + '</p><div class="' + (it.audio ? 'spotr' : '') + '">' + (it.audio ? listen : '') + '<p>' + it.q.split(' ').map((w, i) => {
+      const hit = norm(w) === norm(it.wrong); return '<button class="etok' + (run.done ? (hit ? ' right' : i === run.pick ? ' wrong' : '') : '') + '" data-a="tapErr" data-i="' + i + '">' + esc(w) + '</button>'; }).join(' ') + '</p></div>';
   } else if (it.t === 'match') {
     h += '<p>' + esc(it.q || 'Match each word with its meaning.') + '</p>' + it.pairs.map((p, i) => '<div class="mrow"><b>' + esc(p[0]) + '</b><select data-m="' + i + '"' + dis + '><option value="">choose…</option>' +
       run.right.map(j => '<option value="' + j + '"' + (run.pick[i] === j ? ' selected' : '') + '>' + esc(it.pairs[j][1]) + '</option>').join('') + '</select></div>').join('') +
@@ -822,6 +822,7 @@ function predictRev(r, L, open) {
     r.predict.o.map((o, i) => '<button class="btn opt' + (i === g ? ' picked' : '') + '" aria-pressed="' + (i === g) + '" data-a="reguess" data-i="' + i + '">' + esc(o) + (i === g ? '<small>Your guess</small>' : '') + '</button>').join('') +
     '</div><p class="vi">Đây là câu đoán trước khi đọc, không tính điểm. Đọc xong, xem lại dự đoán của mình có đúng không; muốn đổi lựa chọn thì bấm vào phương án khác.</p></details>';
 }
+const TAPS = 'Bấm vào một từ để xem nghĩa và nghe; bấm vào một câu để nghe và xem bản dịch. Khi đang phát, bấm vào câu nào thì đọc ngay từ câu đó. Bấm giữ một câu để hiện bản dịch ngay dưới câu.';   // shown in full for the first three stories, then behind one line
 const STAGES = [['learn', 'Learn words'], ['read', 'Read & listen'], ['gram', 'Grammar'], ['practice', 'Practice']];
 const SEC = { c: 'Understanding the story', w: 'Vocabulary of this story', g: 'Grammar of this story' };
 const PARTVI = {
@@ -858,11 +859,11 @@ function vLesson(r) {
   if (L.stage === 'predict') {
     h += heroHTML(r) + '<section class="card"><h2>Before you read</h2><p>' + esc(r.predict.q) + '</p><div class="opts">' + r.predict.o.map((o, i) => '<button class="btn opt" data-a="guess" data-i="' + i + '">' + esc(o) + '</button>').join('') + '</div><p class="vi">Đoán nhanh thôi, không tính đúng sai. Đoán trước giúp bạn đọc có mục đích. Bạn có thể dừng ở bất kỳ bước nào và quay lại sau.</p>' + (r.level === CAR || L.doneDay ? '' : '<div class="rowg"><button class="btn ghost small" data-a="known" data-id="' + r.id + '">' + (EI.skipped(r.id) ? 'Marked as known · undo' : 'Tôi biết chuyện này rồi') + '</button></div>') + '</section>';
   } else if (L.stage === 'learn' || L.stage === 'drill') {
-    L.stage = 'learn'; h += predictRev(r, L, !!L.prevOpen) + learnHTML(r, L);
+    L.stage = 'learn'; h += learnHTML(r, L) + predictRev(r, L, !!L.prevOpen);
   } else if (L.stage === 'read') {
     const c = S.cur;
     h += '<div class="tools"><button class="chip' + (S.settings.hl ? ' on' : '') + '" data-a="tHl">Target words</button><button class="chip' + (c.gr ? ' on' : '') + '" data-a="tGr">Grammar</button><button class="chip' + (c.veil ? ' on' : '') + '" data-a="tVeil">' + ic('phones') + ' first, text after</button><button class="chip' + (c.focus ? ' on' : '') + '" data-a="tFocus">Focus</button><button class="chip" data-a="tType" aria-label="Text size and paper">Aa</button><button class="chip" data-a="spk">' + ic('mic') + ' Say six lines</button></div>' +
-      '<p class="vi">Bấm vào một từ để xem nghĩa và nghe; bấm vào một câu để nghe và xem bản dịch. Khi đang phát, bấm vào câu nào thì đọc ngay từ câu đó. Bấm giữ một câu để hiện bản dịch ngay dưới câu.</p>' +
+      (S.facts.length < 3 ? '<p class="vi">' + TAPS + '</p>' : '<details class="taps"><summary class="small muted">What can I tap?</summary><p class="vi">' + TAPS + '</p></details>') +
       heroHTML(r) + '<article class="reader' + (S.settings.hl ? ' hl' : '') + (c.gr ? ' gr' : '') + (c.veil ? ' veil' : '') + '" id="reader">' + readerHTML(r) + '</article>' + predictRev(r, L, L.prevOpen !== false) +
       '<div class="rowg"><button class="btn primary" data-a="stage" data-s="gram">Next: grammar in this story</button><button class="btn" data-a="stage" data-s="practice">Go to practice</button></div>';
     // wide screen: the picture sits in the free column on the left of the story (above the word / sentence panel), so the story stays short
@@ -980,8 +981,8 @@ function learnHTML(r, L) {
   if (step === 'meet') {
     if (W.k === 0) h += '<p class="vi">' + (r.pass === 1 ? '' : r.pass === 2 ? 'Bạn đã gặp các từ này ở Pass 1, giờ gặp lại trong chuyện mới. ' : 'Bài này không có từ mới. Bạn đã học ' + fo.filter(w => S.words[w]).length + ' trong ' + fo.length + ' từ được ôn ở đây. ') + 'Mỗi lượt chỉ ' + ws.length + ' từ: nhìn, nghe rồi viết. Từ nào biết chắc rồi thì bấm Known.</p>';
     h += '<section class="card">' + ws.map(w => { const e = EI.W[w];
-      return '<div class="lw"><div class="rowg"><b class="def">' + esc(e.hw) + '</b><span class="small muted">' + esc(e.pos) + '</span><span class="ipa">' + esc(e.ipa) + '</span><button class="btn icon ghost" data-a="say" data-t="' + esc(e.hw) + '" aria-label="Hear the word">' + ic('phones') + '</button><span class="small">' + cambA(w, 'Cambridge') + '</span><button class="btn ghost" style="margin-left:auto" data-a="lKnown" data-w="' + esc(w) + '">Known</button></div>' +
-        picH(e) + '<p>' + esc(e.def) + '</p>' + viT(openVi.has(w), e.vi, 'lVi', w) + exQ(e, openVi.has(w)) + '</div>'; }).join('') + '</section><div class="rowg"><button class="btn primary" data-a="wsStep" data-s="hear">Next: hear and find</button></div>' + list;
+      return '<div class="lw"><div class="rowg"><b class="def">' + esc(e.hw) + '</b><span class="small muted">' + esc(e.pos) + '</span><span class="ipa">' + esc(e.ipa) + '</span><button class="btn icon ghost" data-a="say" data-t="' + esc(e.hw) + '" aria-label="Hear the word">' + ic('phones') + '</button><button class="btn ghost" style="margin-left:auto" data-a="lKnown" data-w="' + esc(w) + '">Known</button></div>' +
+        picH(e) + '<p>' + esc(e.def) + '</p>' + '<div class="rowg lwv">' + viT(openVi.has(w), e.vi, 'lVi', w) + '<span class="small">' + cambA(w, 'Cambridge') + '</span></div>' + exQ(e, openVi.has(w)) + '</div>'; }).join('') + '</section><div class="rowg"><button class="btn primary" data-a="wsStep" data-s="hear">Next: hear and find</button></div>' + list;
   } else if (step === 'hear') {
     if (!W.h || W.h.k !== W.k || W.h.ord.some(w => !ws.includes(w))) W.h = { k: W.k, ord: shuffle(ws), i: 0, bad: {}, til: shuffle(ws) };
     const H = W.h, cur = H.ord[H.i], fin = H.i >= H.ord.length, snd = EI.audio.ok;

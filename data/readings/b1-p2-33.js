@@ -39,8 +39,8 @@ EI.reading({
       ["The founder of APOPO had kept rats as a boy, and he knew how clever they were.", "Người sáng lập APOPO từng nuôi chuột hồi nhỏ, và ông biết chúng thông minh thế nào."],
       ["Their answer was the African giant pouched rat, an animal that is native to that part of the world and can live for about eight years.", "Câu trả lời của họ là chuột túi khổng lồ châu Phi, một loài vật bản địa của vùng đó và có thể sống khoảng tám năm."],
       ["It weighs about one kilogram.", "Nó nặng khoảng một ki-lô-gam."],
-      ["It can {hardly} see, but it can smell a very small amount of the {chemical}.", "Nó hầu như không nhìn thấy gì, nhưng ngửi được một lượng rất nhỏ hóa chất đó."],
       ["That is a lot for a rat, but it is too light to set off a mine.", "Với một con chuột thì thế là nhiều, nhưng vẫn quá nhẹ để làm mìn nổ."],
+      ["It can {hardly} see, but it can smell a very small amount of the {chemical}.", "Nó hầu như không nhìn thấy gì, nhưng ngửi được một lượng rất nhỏ hóa chất đó."],
       ["APOPO says that no rat has ever been hurt in this work.", "APOPO nói rằng chưa có con chuột nào bị thương khi làm việc này."]
     ],
     [

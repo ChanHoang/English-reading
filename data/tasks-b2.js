@@ -852,4 +852,22 @@ q: How could two million people be wrong? | They were not wrong. They were just 
 q: Did the telephone book cause the mistake? | Only a part of it. The people who didn't answer were a bigger problem. | was
 q: What did Gallup do better? | He asked fewer people, but he chose them so that they looked like the country. | was
 num: 10 million = the cards that were sent | 57 = the percent that the magazine gave to Landon | 61 = the percent that Roosevelt got, almost | 50,000 = the people that Gallup asked | 46 = the states that Roosevelt won
+# b2-p2-59
+note: You work in Aneyoshi. Explain the stone to the visitors.
+n: tsunami · destroy · village · in 1896 · and · again · in 1933 = A tsunami destroyed the village in 1896 and again in 1933.
+n: people · move · up · hill · and · put up · stone = The people moved up the hill and put up a stone.
+n: in 2011 · water · stop · below · stone = In 2011, the water stopped below the stone.
+num: 1896 = the year of the first tsunami in the story | 1933 = the year after which they moved up the hill | 600 = the age of some of the stones, or more | 3 = the generations that remember a disaster | 100 = the meters between the water and the stone
+# b2-p2-60
+ask: A guide at the Golden Gate Bridge
+q: Why did the engineer want a net? | He did not accept that builders had to die. The net caught nineteen men. | was
+q: What was the club? | It was a club for the men who had fallen into the net and lived. | did
+q: Why did the net not stop the accident in 1937? | A platform of five tons fell on it. It was made for a man, not for a machine. | was
+num: 11 = the dollars that a worker could earn in a day | 130,000 = the price of the net in dollars | 19 = the men who were saved by the net | 5 = the weight of the platform in tons | 1937 = the year when the bridge opened
+# b2-p2-61
+note: Your company is planning a new building. Tell this story in the meeting.
+n: Ed Roberts · use · wheelchair · and · every curb · stop · him = Ed Roberts used a wheelchair, and every curb stopped him.
+n: in 1971 · city · agree · to · build · ramps · on · fifteen corners = In 1971, the city agreed to build ramps on fifteen corners.
+n: today · almost · everybody · use · them = Today, almost everybody uses them.
+num: 14 = the age when Ed became ill | 2 = the fingers that he could move | 1971 = the year of the meeting | 15 = the corners in the first plan, and the height of a curb in centimeters | 19 = the years until the national law
 `);

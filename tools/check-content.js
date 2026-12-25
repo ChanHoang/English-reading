@@ -179,7 +179,7 @@ const rows = [];
 for (const r of EI.R) {
   if (only && r.id !== only) continue;
   console.log(' ' + r.id + '  ' + r.title);
-  const [lo, hi] = (r.pass === 3 && LEN3[r.level]) || LEN[r.level];
+  const [lo0, hi] = (r.pass === 3 && LEN3[r.level]) || LEN[r.level], lo = r.pass === 2 ? { A2: 590, B1: 650, B2: 700 }[r.level] || lo0 : lo0;   // Pass 2 may be shorter since v0.46
   if (r.wc < lo || r.wc > hi) Wn(r.id, 'length ' + r.wc + ' words, guide for ' + r.level + ' is ' + lo + '–' + hi);
   if (!r.sources || !r.sources.length) E(r.id, 'needs at least one source');
   if (!r.verified) E(r.id, 'missing verified date');

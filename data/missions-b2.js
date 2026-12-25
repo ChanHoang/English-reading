@@ -1366,4 +1366,39 @@ The first tests found nothing, because the team let the ovens [explode|finish|co
 # b2-p2-58
 fix: In 1936, a magazine sent a questionnaire to ten million people, and more than two million [disappeared|answered|voted twice|complained|Hơn hai triệu tấm thẻ quay về.]. It said that [Roosevelt|Landon|Gallup|Kansas|Tạp chí đoán Landon thắng với 57 phần trăm.] would win easily, but it was wrong. Its addresses came from telephone books, car registers and clubs, so [poor|rich|old|tall|Người nghèo không có điện thoại, ô tô hay thẻ hội viên.] people were missing.
 Even more important, the people who were [happy|angry|busy|young|Người muốn thay đổi thì đi tìm cây bút.] with the government answered more often than the others. George Gallup asked only about 50,000 people, but he chose them [quickly|carefully|by telephone|at night|Đúng tỉ lệ giàu nghèo, nam nữ, nghề nghiệp.], and he had the right winner.
+# b2-p2-59
+ev: The first tsunami destroys the village. / The people build their houses near the water again. / The village moves uphill and puts up a stone. / The children learn about the stone at school. / The water stops about a hundred meters below the stone.
+chat: Linh
+> I found an old red line on the floor of our workshop. Nobody knows why it is there. I will paint over it.
++ Ask the oldest person first. In Aneyoshi, one old sentence on a stone saved every house. | Đúng: có thể vạch đỏ cũng có lý do.
+- Good. Old rules are always wrong. | Sai: ngược với bài.
+- Paint it blue instead. Then the sea will stop. | Vô lý.
+> What did the sentence say?
+- Buy a boat before the next storm. | Sai: bài không nói vậy.
+- Pray at the temple every morning. | Sai: đó là quy định xây nhà.
++ Do not build any homes below this point. | Đúng.
+> But other towns had such stones too, didn't they?
++ Yes, hundreds. But after about three generations, people stop reading them. | Đúng: ký ức phai dần.
+- No, there was only one in the whole country. | Sai: có hàng trăm tảng.
+- Yes, and nobody in those towns was hurt. | Sai: hơn mười tám nghìn người chết hoặc mất tích.
+= Then I will write the reason next to the line. In big letters.
+# b2-p2-60
+fix: Before the Golden Gate Bridge, builders expected one death for every [year|million dollars|bridge|storm|Một quy luật kinh nghiệm buồn.] that a bridge cost. The chief engineer put a [roof|net|boat|wall|Tấm lưới như trong rạp xiếc.] under the whole bridge, and it caught nineteen men. They called themselves the Halfway to [Heaven|Hell|Home|Work|Nửa đường xuống địa ngục.] Club.
+The net made the men [slower|faster|richer|weaker|Không sợ từng bước chân thì làm nhanh hơn.], and some of them even jumped into it for fun. But in February 1937, a platform of five [meters|tons|men|dollars|Sàn công tác nặng năm tấn.] fell and tore the net. It had been made to catch a man, not a [bird|machine|hat|ship|Lưới được thiết kế để đỡ người rơi.].
+# b2-p2-61
+ev: Ed gets ill and needs a wheelchair. / The university gives him a room in its hospital. / The Rolling Quads go to the city council. / A national law opens new buildings to everyone. / His wheelchair goes to a museum in Washington.
+chat: Quân
+> I have to write instructions for the new gauge. The operators are all young and clever, so I will keep it short.
++ Write it for the person who is new, tired and left-handed. Then it will work for everybody. | Đúng: hiệu ứng vỉa hè vát.
+- Write it for the average person. That is always enough. | Sai: bài khuyên điều ngược lại.
+- Don't write anything. Clever people never read. | Vô lý.
+> Why should I think about one person?
+- Because the law says that every page needs one reader. | Sai: bài không nói vậy.
++ Because in Berkeley, ramps for wheelchairs helped mothers, postmen and travelers too. | Đúng.
+- Because one person can break the gauge. | Không liên quan tới bài.
+> Who built those ramps? The students, at night, with hammers?
+- Yes, all of them in one night. | Sai: đó phần lớn là huyền thoại.
+- No, a television company did it. | Sai: bài không nói vậy.
++ That is mostly a legend. The city council voted for the first fifteen corners in 1971. | Đúng.
+= OK. I will give my page to the newest person in the team and watch what happens.
 `);

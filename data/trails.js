@@ -113,6 +113,7 @@ b1-p2-19 | Một nghìn bốn trăm người cùng bước ra khỏi cổng nhà
 b2-p1-42 | Công ty gọi điện thúc giục hết lần này tới lần khác. Bà nói: chưa.
 b2-p1-27 | Viên chỉ huy biên phòng có súng, và chỉ vài giây để chọn.
 b2-p2-48 | “Tổng đình công, ngay bây giờ!”
+b2-p2-61 | Mười lăm xăng-ti-mét bê tông, và một nhóm sinh viên không chịu.
 ? It was hard to say no because … ; He / She said no in a quiet way: … ; I would say no if …
 ! Jacques Plante was a goalie. A hard shot hit his face, and he said that he would only play with a mask. Many people did not like the idea, but his team won. Stanislav Petrov saw a warning on a screen in 1983. He decided that it was a mistake, and he was right. Both men trusted what they knew. I think you should say no when other people can get hurt, even if your boss is not happy.
 
@@ -279,6 +280,7 @@ b1-p1-14 | Một cục đồng gỉ dưới đáy biển có bánh răng bên tr
 b1-p2-05 | Bốn cậu bé, một cái lỗ, và bầy thú trên tường đá.
 b2-p1-09 | Con tàu đã mục hết, nhưng cát còn nhớ hình của nó.
 b2-p2-55 | Tin cuối cùng từ Greenland là một đám cưới.
+b2-p2-59 | Một câu khắc trên đá, và những đứa trẻ thuộc lòng nó.
 ? The people were gone, but … was still there ; Nobody wrote it down, so … ; In a thousand years, people will find …
 ! A cat walked across a book in 1445, and we can still see its feet. Michelangelo made a snowman in 1494, and nothing is left of it but a few words. The Norse people of Greenland disappeared, and their last news is about a wedding. It is strange: we do not choose what stays. Perhaps in a thousand years, somebody will find my measuring reports and wonder who I was.
 `);

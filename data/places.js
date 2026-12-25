@@ -107,7 +107,7 @@ Milwaukee | 43.04 | -87.91 | a2-p3-17
 Portland, Oregon | 45.52 | -122.68 | a2-p3-18
 Leiden, Netherlands | 52.16 | 4.49 | b1-p1-02
 Weddell Sea | -69 | -51 | b1-p1-05
-San Francisco | 37.77 | -122.42 | b1-p1-06 b1-p2-22 b1-p3-05
+San Francisco | 37.77 | -122.42 | b1-p1-06 b1-p2-22 b1-p3-05 b2-p2-60
 Isle of Lewis, Scotland | 58.2 | -7.0 | b1-p1-07
 Edinburgh | 55.95 | -3.19 | b1-p1-08
 Moscow | 55.76 | 37.62 | b1-p1-09 b1-p1-32
@@ -143,6 +143,8 @@ Troy, Ohio | 40.04 | -84.20 | b1-p1-46
 Pueblo, Colorado | 38.25 | -104.61 | b1-p1-47
 Monaco | 43.74 | 7.42 | b1-p1-48
 Sydney, Australia | -33.87 | 151.21 | b1-p1-49 b1-p2-18 b1-p2-47
+Aneyoshi, Japan | 39.53 | 142.04 | b2-p2-59
+Berkeley, California | 37.87 | -122.27 | b2-p2-61
 Parkes, Australia | -33.00 | 148.26 | b2-p2-57
 Richmond, California | 37.93 | -122.35 | b2-p2-56
 Seattle | 47.61 | -122.33 | b1-p1-50

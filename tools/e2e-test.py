@@ -403,6 +403,7 @@ with sync_playwright() as pw:
     ok('Library: level and pass filters', p3.locator('.covs .cov').count() == n3, n3)
     p3.click('[data-a=libClear]'); p3.fill('#lq', 'cau'); a1 = p3.locator('.covs .cov').count(); p3.fill('#lq', 'cầu'); a2 = p3.locator('.covs .cov').count(); p3.fill('#lq', 'The Bridge That'); a3 = p3.inner_text('.covs .cov >> nth=0')
     ok('Library: search in Vietnamese (with or without accents) and in English titles, focus stays in the box', a1 > a2 > 0 and 'Bridge' in a3 and p3.evaluate("() => document.activeElement.id") == 'lq', (a1, a2, a3))
+    ok('Searching the library does not disturb the practice tasks of a story', p3.evaluate("() => EI.R.filter(r => r.level === 'A2').every(r => EI.spots(r).every(x => x.t === 'error' && x.wrong && x.fix))"))
     p3.fill('#lq', ''); p3.click('[data-a=dice]'); ok('Library: Surprise me opens an unread story', p3.evaluate("() => !!EI.S.cur.rid && !EI.lessonDone(EI.S.cur.rid)")); p3.evaluate("() => EIui.A.back()")
     p3.click('[data-a=libTab][data-t=map]'); p3.wait_for_selector('#map')
     ok('Map: every story is counted once, on the map or beside it', p3.evaluate("() => { const t = [...document.querySelectorAll('.pin')].reduce((a, g) => a + (+(g.querySelector('text') || {textContent: 1}).textContent), 0); return t + EI.PL.filter(p => p.la == null).reduce((a, p) => a + p.ids.length, 0); }") == N)

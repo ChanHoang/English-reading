@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.21';
+EI.VERSION = 'v0.21.1';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -470,7 +470,7 @@ EI.flat = flat;
 // Typed with accents: the accents must match ("cầu" is not "câu"); typed without: accents are ignored. Vietnamese and English words match from their first letter.
 const low = x => String(x || '').toLowerCase().normalize('NFC').replace(/[’']/g, "'").trim();
 const has = (hay, t) => { for (let i = hay.indexOf(t); i >= 0; i = hay.indexOf(t, i + 1)) if (i === 0 || !/[\p{L}\d]/u.test(hay[i - 1])) return true; return false; };
-EI.storyParts = r => r._sp || (r._sp = [r.title, r.predict.q + ' ' + r.era + ' ' + r.region + ' ' + ((EI.placeOf(r.id) || {}).name || '') + ' ' + EI.TOPICS[r.topic], r.fact.card].map(x => [low(x), flat(x)]));
+EI.storyParts = r => r._tx || (r._tx = [r.title, r.predict.q + ' ' + r.era + ' ' + r.region + ' ' + ((EI.placeOf(r.id) || {}).name || '') + ' ' + EI.TOPICS[r.topic], r.fact.card].map(x => [low(x), flat(x)]));
 EI.finder = q => { const ac = flat(q) !== low(q), k = ac ? 0 : 1, f = ac ? low(q) : flat(q), ts = f.split(/\s+/).filter(Boolean); return { f, k, ts, story: r => { const p = EI.storyParts(r), a = p[0][k], b = p[1][k], c = p[2][k]; if (has(a, f)) return 1; if (ts.every(t => has(a, t))) return 2; if (has(b + ' ' + c, f)) return 3; return ts.every(t => has(a, t) || has(b, t) || has(c, t)) ? 4 : 0; } }; };
 EI.search = q => {
   if (flat(q).length < 2) return null; const F = EI.finder(q), n = F.k ? flat : low, by = xs => xs.filter(x => x[1]).sort((x, y) => x[1] - y[1] || (x[2] || 0) - (y[2] || 0)).map(x => x[0]);

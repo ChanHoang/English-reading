@@ -1456,6 +1456,19 @@ EI.imgIndex = {
 "q": "bar-tailed godwit flying | Limosa lapponica baueri | bar-tailed godwit",
 "tv": "8e15524b"
 },
+"a2-p2-59": {
+"f": "a2-p2-59.webp",
+"v": "1063a863",
+"w": 960,
+"h": 943,
+"t": "Manuscript Illumination with Crucifixion in an Initial T, from a Missal MET sf28-140s1.jpg",
+"by": "",
+"lic": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"src": "https://commons.wikimedia.org/wiki/File:Manuscript_Illumination_with_Crucifixion_in_an_Initial_T,_from_a_Missal_MET_sf28-140s1.jpg",
+"q": "Medieval cat manuscript illumination | cat",
+"tv": "1063a863"
+},
 "a2-p2-60": {
 "f": "a2-p2-60.webp",
 "v": "d674aaf6",
@@ -2963,6 +2976,19 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Professional_tea-taster_George_F._Mitchell_in_1927.jpg",
 "q": "tea tasting cups professional | Tea tasting",
 "tv": "6f68533f"
+},
+"b1-p2-43": {
+"f": "b1-p2-43.webp",
+"v": "37f6833e",
+"w": 960,
+"h": 1160,
+"t": "Three lb peanut butter jar.jpg",
+"by": "Twopower332.1938",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Three_lb_peanut_butter_jar.jpg",
+"q": "peanut butter jar | Peanut butter",
+"tv": "37f6833e"
 },
 "b1-p2-44": {
 "f": "b1-p2-44.webp",

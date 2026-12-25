@@ -526,7 +526,7 @@ EI.imgIndex = {
 "lic": "CC0",
 "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
 "src": "https://commons.wikimedia.org/wiki/File:August_2007_capsule_hotel_in_Osaka.jpg",
-"q": "capsule hotel Japan"
+"q": "capsule hotel Japan | capsule hotel"
 },
 "a2-p1-45": {
 "f": "a2-p1-45.webp",
@@ -577,8 +577,16 @@ EI.imgIndex = {
 "q": "baseball game stadium"
 },
 "a2-p1-49": {
-"q": "Victorian kitchen servants basement",
-"f": ""
+"f": "a2-p1-49.webp",
+"v": "d963ec71",
+"w": 960,
+"h": 866,
+"t": "Illustrations by K. M. Skeaping for the Holiday Prize by E. D. Adams-pg-010-While her maid arranged her tresses.jpg",
+"by": "Illustrations by Kenneth Mathiason Skeaping (1857-1947) (the father of the Sculptor John Rattenbury Skeaping and of painter Lily Skeaping Kaufmann)",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Illustrations_by_K._M._Skeaping_for_the_Holiday_Prize_by_E._D._Adams-pg-010-While_her_maid_arranged_her_tresses.jpg",
+"q": "Victorian maid | housemaid"
 },
 "a2-p1-50": {
 "f": "a2-p1-50.webp",
@@ -630,15 +638,15 @@ EI.imgIndex = {
 },
 "a2-p1-54": {
 "f": "a2-p1-54.webp",
-"v": "967b9ade",
+"v": "f3f4d457",
 "w": 960,
-"h": 644,
-"t": "Dean Rusk, Lyndon B. Johnson and Robert McNamara in Cabinet Room meeting February 1968.jpg",
-"by": "Yoichi Okamoto",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:Dean_Rusk,_Lyndon_B._Johnson_and_Robert_McNamara_in_Cabinet_Room_meeting_February_1968.jpg",
-"q": "office meeting room"
+"h": 720,
+"t": "Yappa Office The Round Table (3348629201).jpg",
+"by": "Tomer Gabel from Israel",
+"lic": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Yappa_Office_The_Round_Table_(3348629201).jpg",
+"q": "office meeting table | meeting room"
 },
 "a2-p2-01": {
 "f": "a2-p2-01.webp",
@@ -773,8 +781,16 @@ EI.imgIndex = {
 "q": "Roughs Tower Sealand fort"
 },
 "a2-p2-12": {
-"q": "Quecreek mine rescue capsule",
-"f": ""
+"f": "a2-p2-12.webp",
+"v": "597fcada",
+"w": 800,
+"h": 805,
+"t": "Quecreek Mine Rescue Site.jpg",
+"by": "Tyrol5",
+"lic": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Quecreek_Mine_Rescue_Site.jpg",
+"q": "Quecreek mine | Quecreek"
 },
 "a2-p2-13": {
 "f": "a2-p2-13.webp",
@@ -1069,8 +1085,16 @@ EI.imgIndex = {
 "f": ""
 },
 "a2-p2-38": {
-"q": "Ramanujan Hardy plaque Colinette Road Putney 1729",
-"f": ""
+"f": "a2-p2-38.webp",
+"v": "da69e960",
+"w": 960,
+"h": 541,
+"t": "Vintage London Taxi - panoramio.jpg",
+"by": "pudina",
+"lic": "CC BY 3.0",
+"lu": "https://creativecommons.org/licenses/by/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Vintage_London_Taxi_-_panoramio.jpg",
+"q": "vintage London taxi | London taxi"
 },
 "a2-p2-39": {
 "f": "a2-p2-39.webp",
@@ -1230,15 +1254,15 @@ EI.imgIndex = {
 },
 "a2-p3-13": {
 "f": "a2-p3-13.webp",
-"v": "7c851c6c",
+"v": "2b82902b",
 "w": 960,
-"h": 640,
-"t": "White feathers (Dandelion).jpg",
-"by": "Vipinjacobdavid",
-"lic": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:White_feathers_(Dandelion).jpg",
-"q": "white feather macro"
+"h": 579,
+"t": "Red feather macro detail (211934581).jpg",
+"by": "Sue Corbisez",
+"lic": "CC BY 3.0",
+"lu": "https://creativecommons.org/licenses/by/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Red_feather_macro_detail_(211934581).jpg",
+"q": "feather macro | feather"
 },
 "a2-p3-14": {
 "f": "a2-p3-14.webp",
@@ -1310,7 +1334,7 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "https://creativecommons.org/licenses/by-sa/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:Tsukuba_Express_station.jpg",
-"q": "Tsukuba Express train"
+"q": "Tsukuba Express train | Tsukuba Express"
 },
 "a2-p3-20": {
 "f": "a2-p3-20.webp",
@@ -1661,8 +1685,16 @@ EI.imgIndex = {
 "q": "Helen Keller Anne Sullivan"
 },
 "b1-p1-29": {
-"q": "Mechanical Turk chess automaton engraving",
-"f": ""
+"f": "b1-p1-29.webp",
+"v": "8143f918",
+"w": 960,
+"h": 825,
+"t": "Racknitz - The Turk 1.jpg",
+"by": "Joseph Racknitz",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Racknitz_-_The_Turk_1.jpg",
+"q": "Mechanical Turk chess | chess automaton"
 },
 "b1-p1-30": {
 "f": "b1-p1-30.webp",
@@ -1714,15 +1746,15 @@ EI.imgIndex = {
 },
 "b1-p1-34": {
 "f": "b1-p1-34.webp",
-"v": "4c55e633",
-"w": 800,
-"h": 714,
-"t": "Grave of Otto Frederick Rohwedder (1880–1960) at Riverside Cemetery, Albion, Michigan.jpg",
-"by": "Nick Number",
-"lic": "CC BY 4.0",
-"lu": "https://creativecommons.org/licenses/by/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Grave_of_Otto_Frederick_Rohwedder_(1880%E2%80%931960)_at_Riverside_Cemetery,_Albion,_Michigan.jpg",
-"q": "Rohwedder bread slicer"
+"v": "ae704e34",
+"w": 960,
+"h": 640,
+"t": "Fresh made bread 05.jpg",
+"by": "FranHogan",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Fresh_made_bread_05.jpg",
+"q": "sliced bread loaf | sliced bread"
 },
 "b1-p1-35": {
 "f": "b1-p1-35.webp",
@@ -1822,15 +1854,15 @@ EI.imgIndex = {
 },
 "b1-p1-43": {
 "f": "b1-p1-43.webp",
-"v": "0e85a3f7",
-"w": 888,
-"h": 499,
-"t": "The Von Trapp Singers.jpg",
-"by": "Peter_Glyn",
-"lic": "CC BY-SA 3.0",
-"lu": "https://creativecommons.org/licenses/by-sa/3.0",
-"src": "https://commons.wikimedia.org/wiki/File:The_Von_Trapp_Singers.jpg",
-"q": "von Trapp family singers"
+"v": "93befedb",
+"w": 640,
+"h": 480,
+"t": "2004-02-25 - 16 - Von Trapp Family Lodge, Stowe.jpg",
+"by": "Dudesleeper at English Wikipedia",
+"lic": "CC BY 2.5",
+"lu": "https://creativecommons.org/licenses/by/2.5",
+"src": "https://commons.wikimedia.org/wiki/File:2004-02-25_-_16_-_Von_Trapp_Family_Lodge,_Stowe.jpg",
+"q": "Trapp Family Lodge | Salzburg view"
 },
 "b1-p1-44": {
 "f": "b1-p1-44.webp",
@@ -1930,15 +1962,15 @@ EI.imgIndex = {
 },
 "b1-p1-52": {
 "f": "b1-p1-52.webp",
-"v": "c2b7fb19",
+"v": "d357cc4a",
 "w": 960,
-"h": 2376,
-"t": "The Journal of nervous and mental disease (1874) (14592167658).jpg",
-"by": "Internet Archive Book Images",
-"lic": "No restrictions",
-"lu": "https://www.flickr.com/commons/usage/",
-"src": "https://commons.wikimedia.org/wiki/File:The_Journal_of_nervous_and_mental_disease_(1874)_(14592167658).jpg",
-"q": "patellar reflex test"
+"h": 427,
+"t": "Reflex hammer.jpg",
+"by": "Samir at English Wikipedia",
+"lic": "CC BY-SA 3.0",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Reflex_hammer.jpg",
+"q": "reflex hammer"
 },
 "b1-p2-01": {
 "f": "b1-p2-01.webp",
@@ -2121,16 +2153,40 @@ EI.imgIndex = {
 "q": "Riace bronzes Reggio Calabria museum"
 },
 "b1-p2-16": {
-"q": "sound engineer television studio 1950s audio console",
-"f": ""
+"f": "b1-p2-16.webp",
+"v": "1a928de4",
+"w": 960,
+"h": 1280,
+"t": "Japanese audio engineer at mixing console.jpg",
+"by": "Sgroey",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Japanese_audio_engineer_at_mixing_console.jpg",
+"q": "audio mixing console | mixing console"
 },
 "b1-p2-17": {
-"q": "secret ballot polling booth 1880s engraving",
-"f": ""
+"f": "b1-p2-17.webp",
+"v": "385e23de",
+"w": 960,
+"h": 720,
+"t": "Election room at ZŠ Ohradní in Michle, Prague.jpg",
+"by": "Jiří Sedláček",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Election_room_at_Z%C5%A0_Ohradn%C3%AD_in_Michle,_Prague.jpg",
+"q": "polling booth | ballot box"
 },
 "b1-p2-18": {
-"q": "old typewriter manuscript papers desk",
-"f": ""
+"f": "b1-p2-18.webp",
+"v": "e1204873",
+"w": 960,
+"h": 640,
+"t": "Mesin Ketik Klasik (Typewriter).jpg",
+"by": "Galeri ega",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Mesin_Ketik_Klasik_(Typewriter).jpg",
+"q": "manual typewriter | typewriter"
 },
 "b1-p2-19": {
 "q": "1888 match factory workers strike London",
@@ -2165,8 +2221,16 @@ EI.imgIndex = {
 "q": "Shakey the robot"
 },
 "b1-p2-23": {
-"q": "zipper closeup metal teeth",
-"f": ""
+"f": "b1-p2-23.webp",
+"v": "543fddef",
+"w": 960,
+"h": 1288,
+"t": "Macro YKK Zipper.jpg",
+"by": "Jorgebarrios",
+"lic": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Macro_YKK_Zipper.jpg",
+"q": "zipper macro | zipper"
 },
 "b1-p2-24": {
 "f": "b1-p2-24.webp",
@@ -2193,8 +2257,16 @@ EI.imgIndex = {
 "q": "signal flags HMS Victory England expects"
 },
 "b1-p2-26": {
-"q": "fingerprint card police 1900s",
-"f": ""
+"f": "b1-p2-26.webp",
+"v": "ea5d3bf9",
+"w": 742,
+"h": 557,
+"t": "Mohr2002 triptychon fingerprints part oldwoman ink on wood 60x100cm.jpg",
+"by": "Vagabundus",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Mohr2002_triptychon_fingerprints_part_oldwoman_ink_on_wood_60x100cm.jpg",
+"q": "fingerprint ink | fingerprint"
 },
 "b1-p2-27": {
 "f": "b1-p2-27.webp",
@@ -2209,8 +2281,16 @@ EI.imgIndex = {
 "q": "Dance-O-Mat Christchurch"
 },
 "b1-p2-28": {
-"q": "Ashington colliery miners",
-"f": ""
+"f": "b1-p2-28.webp",
+"v": "893b4cc8",
+"w": 960,
+"h": 704,
+"t": "The former Woodhorn Colliery - geograph.org.uk - 3478558.jpg",
+"by": "Steve Fareham",
+"lic": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:The_former_Woodhorn_Colliery_-_geograph.org.uk_-_3478558.jpg",
+"q": "Woodhorn colliery | Ashington colliery"
 },
 "b1-p2-29": {
 "q": "beehive fence elephants Kenya",
@@ -2286,7 +2366,7 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Chocolate_Coated_Marshmallows_@_Melba%E2%80%99s_Chocolate_Factory_7Aug23.jpg",
-"q": "Marshmallows"
+"q": "marshmallows"
 },
 "b1-p3-06": {
 "f": "b1-p3-06.webp",
@@ -2650,15 +2730,15 @@ EI.imgIndex = {
 },
 "b2-p1-16": {
 "f": "b2-p1-16.webp",
-"v": "0996d10a",
+"v": "0fbece01",
 "w": 960,
-"h": 712,
-"t": "Unidentified monument in French Hanoi (1900's).jpg",
-"by": "Uncredited photographer.",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:Unidentified_monument_in_French_Hanoi_(1900%27s).jpg",
-"q": "Hanoi 1900"
+"h": 640,
+"t": "Brown Rat (Rattus norvegicus) also called Norway Rat or Common Rat -with food container - Mathias Baldwin Park, Philadelphia, Pennsylvania, USA.jpg",
+"by": "Chuck Homler d/b/a Focus On Wildlife",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Brown_Rat_(Rattus_norvegicus)_also_called_Norway_Rat_or_Common_Rat_-with_food_container_-_Mathias_Baldwin_Park,_Philadelphia,_Pennsylvania,_USA.jpg",
+"q": "Rattus norvegicus | brown rat"
 },
 "b2-p1-17": {
 "f": "b2-p1-17.webp",
@@ -2985,15 +3065,15 @@ EI.imgIndex = {
 },
 "b2-p1-44": {
 "f": "b2-p1-44.webp",
-"v": "0d940770",
-"w": 922,
-"h": 1340,
-"t": "Sevilla FC-Leicester City. miércoles 22 de febrero de 2017, octavos de final UEFA Champions League -partido de Ida-.jpg",
-"by": "Tuculet2017",
+"v": "369014c6",
+"w": 960,
+"h": 326,
+"t": "King Power Stadium wide view.jpg",
+"by": "Pottercomuneo",
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Sevilla_FC-Leicester_City._mi%C3%A9rcoles_22_de_febrero_de_2017,_octavos_de_final_UEFA_Champions_League_-partido_de_Ida-.jpg",
-"q": "Leicester City 2016 champions"
+"src": "https://commons.wikimedia.org/wiki/File:King_Power_Stadium_wide_view.jpg",
+"q": "King Power Stadium"
 },
 "b2-p1-45": {
 "q": "Fanny Hensel Das Jahr manuscript",
@@ -3048,15 +3128,15 @@ EI.imgIndex = {
 },
 "b2-p1-50": {
 "f": "b2-p1-50.webp",
-"v": "17321e18",
+"v": "429cca77",
 "w": 960,
-"h": 722,
-"t": "Senator Mark Warner with Chilean Miners Rescue Support Team.jpg",
-"by": "NASA",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:Senator_Mark_Warner_with_Chilean_Miners_Rescue_Support_Team.jpg",
-"q": "2010 Copiapo mining accident rescue"
+"h": 768,
+"t": "Capsula Fenix 2 museo regional Atacama Copiapo.png",
+"by": "Agustin Briones",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Capsula_Fenix_2_museo_regional_Atacama_Copiapo.png",
+"q": "Fenix capsule Copiapo | San Jose mine Chile"
 },
 "b2-p1-51": {
 "f": "b2-p1-51.webp",
@@ -3143,15 +3223,15 @@ EI.imgIndex = {
 },
 "b2-p1-58": {
 "f": "b2-p1-58.webp",
-"v": "8a45d4d6",
+"v": "51ff54a4",
 "w": 960,
-"h": 1391,
-"t": "Guy Fawkes effigy by William Warby from Flickr.jpg",
-"by": "William Warby",
-"lic": "CC BY 2.0",
-"lu": "https://creativecommons.org/licenses/by/2.0",
-"src": "https://commons.wikimedia.org/wiki/File:Guy_Fawkes_effigy_by_William_Warby_from_Flickr.jpg",
-"q": "fireworks Guy Fawkes night"
+"h": 650,
+"t": "Dictionary indents headon.jpg",
+"by": "Till Niermann",
+"lic": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Dictionary_indents_headon.jpg",
+"q": "dictionary page | dictionary"
 },
 "b2-p1-59": {
 "f": "b2-p1-59.webp",
@@ -3179,15 +3259,15 @@ EI.imgIndex = {
 },
 "b2-p1-61": {
 "f": "b2-p1-61.webp",
-"v": "242f103a",
+"v": "551c74cd",
 "w": 960,
-"h": 540,
-"t": "Injection molding machine clamping unit.jpg",
-"by": "PedroCalamaro",
-"lic": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Injection_molding_machine_clamping_unit.jpg",
-"q": "injection molding machine"
+"h": 360,
+"t": "Billiard balls in art AE149N515 0017.jpg",
+"by": "Fondo Antiguo de la Biblioteca de la Universidad de Sevilla",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Billiard_balls_in_art_AE149N515_0017.jpg",
+"q": "billiard balls"
 },
 "b2-p1-62": {
 "f": "b2-p1-62.webp",
@@ -3337,8 +3417,16 @@ EI.imgIndex = {
 "f": ""
 },
 "b2-p2-06": {
-"q": "kanban card Toyota",
-"f": ""
+"f": "b2-p2-06.webp",
+"v": "57b6f713",
+"w": 736,
+"h": 447,
+"t": "Kanban-board.png",
+"by": "BradBradleySecond",
+"lic": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Kanban-board.png",
+"q": "kanban"
 },
 "b2-p2-07": {
 "f": "b2-p2-07.webp",
@@ -3510,19 +3598,27 @@ EI.imgIndex = {
 },
 "b2-p2-21": {
 "f": "b2-p2-21.webp",
-"v": "001a0054",
-"w": 697,
-"h": 925,
-"t": "Shasta Dam, California in June 1942 construction detail, from- Central tower from which cable buckets carry materials 1a34232v (cropped).jpg",
-"by": "Russell Lee",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:Shasta_Dam,_California_in_June_1942_construction_detail,_from-_Central_tower_from_which_cable_buckets_carry_materials_1a34232v_(cropped).jpg",
-"q": "Kodak color film 1950s"
+"v": "71614c81",
+"w": 960,
+"h": 640,
+"t": "Used 135 film cartridges.jpg",
+"by": "Petar Milošević",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Used_135_film_cartridges.jpg",
+"q": "Kodak film | Kodak color film"
 },
 "b2-p2-22": {
-"q": "Piltdown gravel pit Sussex",
-"f": ""
+"f": "b2-p2-22.webp",
+"v": "d9bd4f69",
+"w": 640,
+"h": 480,
+"t": "Piltdown Man public house - geograph.org.uk - 21000.jpg",
+"by": "Nigel Freeman",
+"lic": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Piltdown_Man_public_house_-_geograph.org.uk_-_21000.jpg",
+"q": "Piltdown"
 },
 "b2-p2-23": {
 "f": "b2-p2-23.webp",
@@ -3573,12 +3669,28 @@ EI.imgIndex = {
 "q": "Beaufort scale table"
 },
 "b2-p2-27": {
-"q": "Atwater respiration calorimeter Wesleyan",
-"f": ""
+"f": "b2-p2-27.webp",
+"v": "e3c82c42",
+"w": 960,
+"h": 778,
+"t": "Respiration calorimeter.jpg",
+"by": "Unknown author",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Respiration_calorimeter.jpg",
+"q": "respiration calorimeter | calorimeter"
 },
 "b2-p2-28": {
-"q": "raising of Chicago Lake Street 1860 jackscrews",
-"f": ""
+"f": "b2-p2-28.webp",
+"v": "202f273a",
+"w": 960,
+"h": 519,
+"t": "Street Raising on Lake Street.jpg",
+"by": "Edward Mendel",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Street_Raising_on_Lake_Street.jpg",
+"q": "raising of Chicago | screw jack"
 },
 "b2-p2-29": {
 "f": "b2-p2-29.webp",
@@ -3618,15 +3730,15 @@ EI.imgIndex = {
 },
 "b2-p2-32": {
 "f": "b2-p2-32.webp",
-"v": "9bdd32bb",
+"v": "a803cc62",
 "w": 960,
-"h": 828,
-"t": "Larry the cat laying with bubble wrap (DSCF6686).jpg",
-"by": "Trougnouf (Benoit Brummer)",
-"lic": "CC BY 4.0",
-"lu": "https://creativecommons.org/licenses/by/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Larry_the_cat_laying_with_bubble_wrap_(DSCF6686).jpg",
-"q": "bubble wrap"
+"h": 768,
+"t": "Square-shaped bubble wrap (126wiki).jpg",
+"by": "Easysayg",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Square-shaped_bubble_wrap_(126wiki).jpg",
+"q": "bubble wrap texture | bubble wrap macro | bubble wrap roll"
 },
 "b2-p3-01": {
 "f": "b2-p3-01.webp",
@@ -3654,15 +3766,15 @@ EI.imgIndex = {
 },
 "b2-p3-03": {
 "f": "b2-p3-03.webp",
-"v": "ee9b738b",
+"v": "0dcf3a88",
 "w": 960,
-"h": 697,
-"t": "Elementary school female students exam, Vazvan - 1966.jpg",
-"by": "Unknown author",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:Elementary_school_female_students_exam,_Vazvan_-_1966.jpg",
-"q": "students exam"
+"h": 700,
+"t": "Student reading in the Shaw Library, 1964.jpg",
+"by": "",
+"lic": "No restrictions",
+"lu": "https://www.flickr.com/commons/usage/",
+"src": "https://commons.wikimedia.org/wiki/File:Student_reading_in_the_Shaw_Library,_1964.jpg",
+"q": "student reading library | library reading room"
 },
 "b2-p3-04": {
 "f": "b2-p3-04.webp",
@@ -3858,15 +3970,15 @@ EI.imgIndex = {
 },
 "car-05": {
 "f": "car-05.webp",
-"v": "f25a33a6",
+"v": "c665434c",
 "w": 960,
-"h": 1081,
-"t": "HC Mais drawings 1883 -- Wire cable tramways, mechanisms 002.png",
-"by": "Henry Coathupe Mais",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:HC_Mais_drawings_1883_--_Wire_cable_tramways,_mechanisms_002.png",
-"q": "engineering drawing"
+"h": 720,
+"t": "Micrometer measuring glaze thickness.jpg",
+"by": "Encik Tekateki",
+"lic": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"src": "https://commons.wikimedia.org/wiki/File:Micrometer_measuring_glaze_thickness.jpg",
+"q": "micrometer measuring | micrometer"
 },
 "car-06": {
 "f": "car-06.webp",
@@ -3917,39 +4029,39 @@ EI.imgIndex = {
 },
 "car-10": {
 "f": "car-10.webp",
-"v": "b7c6706f",
+"v": "5d253359",
 "w": 960,
-"h": 720,
-"t": "Quality Control of Ceramic Mugs.jpg",
-"by": "Encik Tekateki",
+"h": 541,
+"t": "Help Desk.jpg",
+"by": "Fanti Salms",
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Quality_Control_of_Ceramic_Mugs.jpg",
-"q": "quality control inspection"
+"src": "https://commons.wikimedia.org/wiki/File:Help_Desk.jpg",
+"q": "help desk | customer service desk"
 },
 "car-11": {
 "f": "car-11.webp",
-"v": "f9375f42",
-"w": 960,
-"h": 640,
-"t": "Exhibitors at the Career Fair (30983205220).jpg",
-"by": "German Embassy London",
-"lic": "CC BY 2.0",
-"lu": "https://creativecommons.org/licenses/by/2.0",
-"src": "https://commons.wikimedia.org/wiki/File:Exhibitors_at_the_Career_Fair_(30983205220).jpg",
-"q": "career fair"
+"v": "f8919cd7",
+"w": 800,
+"h": 1321,
+"t": "Ascensor del Monte de San Pedro, La Coruña, España, 2015-09-25, DD 113.JPG",
+"by": "Diego Delso",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Ascensor_del_Monte_de_San_Pedro,_La_Coru%C3%B1a,_Espa%C3%B1a,_2015-09-25,_DD_113.JPG",
+"q": "elevator buttons"
 },
 "car-12": {
 "f": "car-12.webp",
-"v": "d2033e57",
-"w": 960,
-"h": 1298,
-"t": "Extremely open plan office - geograph.org.uk - 5279397.jpg",
-"by": "Neil Owen",
-"lic": "CC BY-SA 2.0",
-"lu": "https://creativecommons.org/licenses/by-sa/2.0",
-"src": "https://commons.wikimedia.org/wiki/File:Extremely_open_plan_office_-_geograph.org.uk_-_5279397.jpg",
-"q": "open plan office"
+"v": "a9b764a7",
+"w": 600,
+"h": 473,
+"t": "Rex Shoe Factory, New Orleans 1917 - Workers in Sample Room.jpg",
+"by": "Mr. Covert",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Rex_Shoe_Factory,_New_Orleans_1917_-_Workers_in_Sample_Room.jpg",
+"q": "factory floor workers | factory floor"
 },
 "car-13": {
 "f": "car-13.webp",
@@ -3965,15 +4077,15 @@ EI.imgIndex = {
 },
 "car-14": {
 "f": "car-14.webp",
-"v": "0555d55c",
-"w": 500,
-"h": 356,
-"t": "Screenshot of the ESO News newsletter as seen in an email client (ann13041b).tiff",
-"by": "ESO",
-"lic": "CC BY 4.0",
-"lu": "https://creativecommons.org/licenses/by/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Screenshot_of_the_ESO_News_newsletter_as_seen_in_an_email_client_(ann13041b).tiff",
-"q": "email client screenshot"
+"v": "fd05a95a",
+"w": 960,
+"h": 641,
+"t": "Woman with long nails typing on a laptop keyboard.jpg",
+"by": "Shixart1985",
+"lic": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Woman_with_long_nails_typing_on_a_laptop_keyboard.jpg",
+"q": "typing on laptop | laptop keyboard"
 },
 "car-15": {
 "f": "car-15.webp",
@@ -4045,6 +4157,6 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Ishikawa_Diagram.png",
-"q": "Ishikawa diagram"
+"q": "Ishikawa diagram | fishbone diagram"
 }
 };

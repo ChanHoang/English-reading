@@ -3604,6 +3604,30 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:%CE%9A%CE%AC%CF%83%CF%84%CF%81%CE%BF_%CE%9C%CE%BF%CE%BD%CE%B6%CE%BF%CF%85%CE%AF%CE%BA_3231_-_3233.jpg",
 "q": "Montjuïc castle Barcelona"
 },
+"b2-p2-31": {
+"f": "b2-p2-31.webp",
+"v": "c3b8df6a",
+"w": 666,
+"h": 460,
+"t": "Sputnik 1 satellite replica.png",
+"by": "Soyuz235",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Sputnik_1_satellite_replica.png",
+"q": "Sputnik 1 satellite model"
+},
+"b2-p2-32": {
+"f": "b2-p2-32.webp",
+"v": "9bdd32bb",
+"w": 960,
+"h": 828,
+"t": "Larry the cat laying with bubble wrap (DSCF6686).jpg",
+"by": "Trougnouf (Benoit Brummer)",
+"lic": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Larry_the_cat_laying_with_bubble_wrap_(DSCF6686).jpg",
+"q": "bubble wrap"
+},
 "b2-p3-01": {
 "f": "b2-p3-01.webp",
 "v": "e3e35eec",

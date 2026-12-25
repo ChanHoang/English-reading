@@ -36,7 +36,7 @@ EI.reading({
       ["Getting ready begins with the company.", "Việc chuẩn bị bắt đầu từ công ty."],
       ["According to its posting, Samtec was started in 1976, is owned privately, and is a billion-dollar company that makes electronic connectors.", "Theo tin tuyển dụng, Samtec được thành lập năm 1976, là công ty tư nhân, và là một công ty tỷ đô làm đầu nối điện tử."],
       ["It has more than 40 sites and sells its products in more than 125 countries.", "Công ty có hơn 40 địa điểm và bán sản phẩm ở hơn 125 quốc gia."],
-      ["The job is {onsite} in New Albany, Indiana, in the United States, so you cannot do it from home.", "Công việc làm tại chỗ ở New Albany, Indiana, Hoa Kỳ."],
+      ["The job is {onsite} in New Albany, Indiana, in the United States, so you cannot do it from home.", "Công việc làm tại chỗ ở New Albany, Indiana, Hoa Kỳ, nên bạn không thể làm từ nhà."],
       ["If the company is far from your home, the {interviewer} will probably ask whether you can {relocate}, so think about your honest answer before the call.", "Nếu công ty ở xa nhà bạn, người phỏng vấn có lẽ sẽ hỏi bạn có thể chuyển đến làm việc không, nên hãy nghĩ trước câu trả lời trung thực của mình."],
       ["Some companies help new staff {relocate}, but you should never guess; ask the {recruiter}, and ask what an {onsite} day looks like.", "Một số công ty hỗ trợ nhân viên mới chuyển nơi ở, nhưng đừng bao giờ đoán; hãy hỏi chuyên viên tuyển dụng."]
     ],

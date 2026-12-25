@@ -74,7 +74,7 @@ EI.reading({
     ],
     [
       ["In 1955, Ventris received an award from the Queen for his work.", "Năm 1955, Ventris nhận một danh hiệu của Nữ hoàng cho công trình của mình."],
-      ["A year later, on September 6, 1956, his car hit a parked truck at night, and he died at the age of 34.", "Một năm sau, ngày 6 tháng 9 năm 1956, xe của anh đâm vào một chiếc xe tải đang đỗ, và anh qua đời ở tuổi 34."],
+      ["A year later, on September 6, 1956, his car hit a parked truck at night, and he died at the age of 34.", "Một năm sau, ngày 6 tháng 9 năm 1956, xe của anh đâm vào một chiếc xe tải đang đỗ trong đêm, và anh qua đời ở tuổi 34."],
       ["His book with Chadwick, Documents in Mycenaean Greek, came out a few weeks later.", "Cuốn sách anh viết cùng Chadwick, “Tài liệu bằng tiếng Hy Lạp Mycenae”, ra đời vài tuần sau đó."],
       ["Linear A, the older script, has never been deciphered, and it is still a {mystery} today.", "Linear A, loại chữ cũ hơn, chưa bao giờ được giải mã, và đến nay vẫn là một điều bí ẩn."]
     ]

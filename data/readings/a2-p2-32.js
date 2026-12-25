@@ -8,7 +8,7 @@ EI.reading({
   text: [
     [
       ["Ice {hockey} is a fast and dangerous game.", "Khúc côn cầu trên băng là một môn thể thao nhanh và nguy hiểm."],
-      ["Players hit a small, hard black disc, the puck, with long sticks, and it can fly at more than 150 kilometers per hour.", "Các cầu thủ dùng gậy dài đánh một đĩa cao su nhỏ, cứng gọi là puck, và nó có thể bay hơn 150 km/h."],
+      ["Players hit a small, hard black disc, the puck, with long sticks, and it can fly at more than 150 kilometers per hour.", "Các cầu thủ dùng gậy dài đánh một chiếc đĩa đen nhỏ và cứng, gọi là puck, và nó có thể bay hơn 150 km/h."],
       ["The goalie stands in front of the net and stops the puck with his body.", "Thủ môn đứng trước khung thành và chặn puck bằng cơ thể."],
       ["He also wears thick pads on his legs and a big glove on his hand.", "Thủ môn còn mang tấm đệm dày ở chân và một chiếc găng to trên tay."],
       ["Today, every goalie wears a mask, but for many years, goalies in the NHL, the top {hockey} league in North America, played with nothing on their faces.", "Ngày nay thủ môn nào cũng đeo mặt nạ, nhưng trong nhiều năm, thủ môn ở NHL, giải khúc côn cầu hàng đầu Bắc Mỹ, chơi mà mặt không có gì che."],

@@ -67,7 +67,7 @@ EI.reading({
       ["Red {carpets=carpet} are not only for films.", "Thảm đỏ không chỉ dành cho phim ảnh."],
       ["When a president visits another country, there is often a red {carpet} at the airport.", "Khi một tổng thống thăm nước khác, ở sân bay thường có thảm đỏ."],
       ["In English, “to roll out the red {carpet}” means “to welcome somebody in a very special way.”", "Trong tiếng Anh, “to roll out the red carpet” có nghĩa là “đón tiếp ai đó một cách rất đặc biệt”."],
-      ["For example: “We rolled out the red {carpet} for the customer’s visit to our factory.”", "Ví dụ: “We rolled out the red {carpet} for the customer’s visit to our factory.” (Chúng tôi đón tiếp long trọng chuyến thăm nhà máy của khách hàng.)"],
+      ["For example: “We rolled out the red {carpet} for the customer’s visit to our factory.”", "Ví dụ: “We rolled out the red carpet for the customer’s visit to our factory.” (Chúng tôi đón tiếp long trọng chuyến thăm nhà máy của khách hàng.)"],
       ["From a Greek play to the Oscars, a red {carpet} has always said the same thing: “You are important.”", "Từ một vở kịch Hy Lạp đến lễ trao giải Oscar, thảm đỏ luôn nói cùng một điều: “Bạn là người quan trọng.”"]
     ]
   ],

@@ -166,6 +166,8 @@ for (const r of EI.R) {
   let tgTok = 0; const above = {}, unknown = {}; let aboveN = 0, wordsN = 0; const glossCount = {};
   r.S.forEach(o => {
     if (!o.vi) E(r.id, 'sentence without Vietnamese: ' + o.plain);
+    if (o.vi && /[{}|]/.test(o.vi)) E(r.id, 'mark-up left in the Vietnamese: ' + o.vi);
+    if (o.vi) { const V = (o.vi.match(/\d[\d.,]*\d|\d/g) || []).map(v => +v.replace(/\.(?=\d{3}(\D|$))/g, '').replace(',', '.')), yr = n => /^\d{2}00$/.test(n) && o.plain.includes(n + 's'), miss = (o.plain.match(/\d[\d,.]*\d|\d/g) || []).map(n => n.replace(/,/g, '')).filter(n => +n > 12 && !yr(n) && !V.includes(+n)); if (miss.length && !/mươi|mười|trăm|nghìn|ngàn/.test(o.vi)) Wn(r.id, 'number missing in the Vietnamese (' + miss.join(', ') + '): ' + o.plain); }
     o.tk.forEach((t, j) => {
       if (!t.w) return; wordsN++;
       if (t.tg) {

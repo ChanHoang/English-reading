@@ -702,7 +702,409 @@ We decide to add a radius 0.5 at the corner.|We decide to add a 0.5 mm radius at
 If the result OK, we can run mass production.|If the result is OK, we can run mass production.
 All data must record in the system.|All data must be recorded in the system.
 Nobody don't have question so the meeting finished at 4 PM.|Nobody has any questions so the meeting finished at 4 PM.
-If there is anything wrong, please feedback to me.|If there is anything wrong, please give me feedback.`.split('\n').map(l => l.split('|')); let miss = 0;
+If there is anything wrong, please feedback to me.|If there is anything wrong, please give me feedback.
+Last month my family have a trip to Da Lat.|Last month my family had a trip to Da Lat.
+We went there by bus and it take seven hours.|We went there by bus and it takes seven hours.
+The weather in there was very cold.|The weather there was very cold.
+My wife forgot to bring warm clothes so we must buy new ones.|My wife forgot to bring warm clothes so we had to buy new ones.
+The hotel is small but have a beautiful garden.|The hotel is small but has a beautiful garden.
+We waked up early to see the sunrise.|We woke up early to see the sunrise.
+I have ate a lot of strawberries.|I have eaten a lot of strawberries.
+My son was very exciting because he saw a horse.|My son was very excited because he saw a horse.
+He asked me that can he ride it.|He asked me if he could ride it.
+The food was more cheap than I thought.|The food was cheaper than I thought.
+We took many photo with the flowers.|We took many photos with the flowers.
+In the evening we just stayed at hotel and played card.|In the evening we just stayed at the hotel and played card.
+It rained heavy on the second day.|It rained heavily on the second day.
+Although it rained but we still went out.|Although it rained, we still went out.
+We visited a farm which it grows coffee.|We visited a farm which grows coffee.
+The owner teached us how to make coffee.|The owner taught us how to make coffee.
+I have never drink so good coffee before.|I have never drunk so good coffee before.
+We decided going home on Sunday.|We decided to go home on Sunday.
+On the way home, the bus was broken down.|On the way home, the bus broke down.
+We had to wait for the driver fix it.|We had to wait for the driver to fix it.
+Everybody were tired but happy.|Everybody was tired but happy.
+Next year I want go to the beach.|Next year I want to go to the beach.
+If we will have time, we will stay longer.|If we have time, we will stay longer.
+It was the best trip in my life.|It was the best trip of my life.
+I spent two millions dong for the gifts.|I spent two million dong for the gifts.
+My daughter likes take pictures.|My daughter likes taking pictures.
+The view from the top was so beautiful that I can not forget.|The view from the top was so beautiful that I could not forget.
+We arrived to home at midnight.|We arrived home at midnight.
+I hope to come back there again someday.|I hope to come back there someday.
+Before you use the machine, you must to read this guide.|Before you use the machine, you must read this guide.
+First, open the cover and check inside have any dust.|First, open the cover and check if there is any dust inside.
+Don't touch to the probe with your hand.|Don't touch the probe with your hand.
+Turn on the computer and waiting for two minutes.|Turn on the computer and wait for two minutes.
+Put the part on the table carefully and don't let it moves.|Put the part on the table carefully and don't let it move.
+Choose the correct program follow the part number.|Choose the correct program according to the part number.
+If you can't find the program, ask to your leader.|If you can't find the program, ask your leader.
+Press the green button for start.|Press the green button to start.
+The machine will moves slowly to the first point.|The machine will move slowly to the first point.
+During the machine is running, do not open the door.|While the machine is running, do not open the door.
+When the measurement finish, the result appear on the screen.|When the measurement finishes, the result appear on the screen.
+Check the number is red or not.|Check whether the number is red.
+If have a red number, measure it one more time.|If there is a red number, measure it one more time.
+Do not forget save the file.|Do not forget to save the file.
+The name of file must include date and cavity number.|The name of the file must include date and cavity number.
+Print the report and gives it to the engineer.|Print the report and give it to the engineer.
+Every parts must be put back in the box.|Every part must be put back in the box.
+Clean the table by a soft cloth.|Clean the table with a soft cloth.
+You need turn off the air before going home.|You need to turn off the air before going home.
+If the machine have a strange noise, stop it immediately.|If the machine has a strange noise, stop it immediately.
+Don't try repair it by yourself.|Don't try to repair it by yourself.
+Call to the maintenance team and write what did you see.|Call the maintenance team and write what did you see.
+The machine need calibrate every year.|The machine needs to be calibrated every year.
+The last calibration was did in May.|The last calibration was done in May.
+New staffs need to be trained in two weeks.|New staff need to be trained in two weeks.
+It is not difficult if you practice everyday.|It is not difficult if you practice every day.
+I usually takes about ten minutes for one part.|I usually take about ten minutes for one part.
+You can ask me anytime when you have question.|You can ask me anytime when you have a question.
+Remember that a small mistake can makes a big problem.|Remember that a small mistake can make a big problem.
+Good luck with your new work!|Good luck with your new job!
+I am writing to complain about a jacket what I bought last week.|I am writing to complain about a jacket that I bought last week.
+I ordered size M but you sent to me size L.|I ordered size M but you sent me size L.
+The color also is different with the picture on your website.|The color also is different from the picture on your website.
+When I opened the box, there have a hole on the left sleeve.|When I opened the box, there was a hole on the left sleeve.
+I called to your shop three times but nobody answer.|I called your shop three times but nobody answer.
+I sent an email since Monday but I still don't receive any reply.|I sent an email on Monday but I still don't receive any reply.
+I feel very disappointed about your service.|I feel very disappointed with your service.
+I have been your customer since three years.|I have been your customer for three years.
+This is first time I have this problem.|This is the first time I have this problem.
+I would like that you change it for a new one.|I would like you to change it for a new one.
+If you don't have the right size, please give back me the money.|If you don't have the right size, please give me back the money.
+Please reply me as soon as possible.|Please reply to me as soon as possible.
+Working at home have many advantages.|Working at home has many advantages.
+Firstly, people don't have to spend time for travel.|Firstly, people don't have to spend time traveling.
+Secondly, they can take care their children easier.|Secondly, they can take care of their children easier.
+But some people can not focus because of their house is noisy.|But some people cannot focus because of their house is noisy.
+They also feel lonely because they don't meet nobody.|They also feel lonely because they don't meet anybody.
+In my opinion, company should let workers to choose.|In my opinion, companies should let workers to choose.
+Two days in home and three days in the office is good idea.|Two days at home and three days in the office is good idea.
+However, not every jobs can do from home.|However, not every jobs can be done from home.
+For example, a person who measure parts must be at the factory.|For example, a person who measures parts must be at the factory.
+I think that technology will make this more easy in future.|I think that technology will make this easier in future.
+My manager doesn't agree this idea.|My manager doesn't agree with this idea.
+He thinks people will be lazy if there is not anyone watch them.|He thinks people will be lazy if there is not anyone to watch them.
+I understand him, but we should trust each others.|I understand him, but we should trust each other.
+The most important is that the work is finished in time.|The most important thing is that the work is finished in time.
+That is why do I support this idea.|That is why I support this idea.
+My name is Nam and I live with my parent in Bac Ninh.|My name is Nam and I live with my parents in Bac Ninh.
+I am second child in my family.|I am the second child in my family.
+My older brother work as a driver.|My older brother works as a driver.
+He is more taller than me.|He is taller than me.
+Every morning I wake up at 6 and take shower.|Every morning I wake up at 6 and take a shower.
+Then I go to work by my motorbike.|Then I go to work by motorbike.
+It takes me 20 minutes for go to the factory.|It takes me 20 minutes to go to the factory.
+After work I often go to the gym or playing football.|After work I often go to the gym or play football.
+My best friend name is Tuan.|My best friend’s name is Tuan.
+We know each other since high school.|We have known each other since high school.
+He is very funny and always make me laugh.|He is very funny and always makes me laugh.
+He has short black hair and wear glasses.|He has short black hair and wears glasses.
+Now he live in Ho Chi Minh city.|Now he lives in Ho Chi Minh city.
+We call together every weekend.|We call each other every weekend.
+In my free time I like to listen music and watch movie.|In my free time I like to listen to music and watch movie.
+I also interested in learning English.|I am also interested in learning English.
+English is difficult but I think it very useful for my job.|English is difficult but I think it is very useful for my job.
+I am learning it since two years.|I have been learning it for two years.
+I want to improve my speaking skill.|I want to improve my speaking skills.
+Sometime I feel shy when I talk with foreigner.|Sometimes I feel shy when I talk with foreigner.
+My teacher said me that I should practice more.|My teacher told me that I should practice more.
+I dream to travel to Europe one day.|I dream of traveling to Europe one day.
+I never been to another country.|I have never been to another country.
+My mother cooks very good.|My mother cooks very well.
+She is a very kind and hard worker woman.|She is a very kind and hardworking woman.
+My father like growing plants in the garden.|My father likes growing plants in the garden.
+On weekend, we usually have dinner together.|On weekends, we usually have dinner together.
+I love my family so much and I feel lucky because have them.|I love my family so much and I feel lucky because I have them.
+Hi Anna, are you free now? I have a question want to ask you.|Hi Anna, are you free now? I have a question to ask you.
+Do you saw the email from the customer this morning?|Did you see the email from the customer this morning?
+They said that the drawing have a new revision.|They said that the drawing has a new revision.
+But I didn't received the new file.|But I didn't receive the new file.
+Can you sent it to me?|Can you send it to me?
+Also, I don't understand what is the meaning of note 5.|Also, I don't understand what the meaning of note 5 is.
+Is it mean we have to measure all cavities?|Does it mean we have to measure all cavities?
+If yes, I will need more two days.|If yes, I will need two more days.
+The CMM is busy until Thursday, so I can't to start before that.|The CMM is busy until Thursday, so I can't start before that.
+Ok, I will wait you.|Ok, I will wait for you.
+By the way, the meeting tomorrow is change to 3 pm.|By the way, the meeting tomorrow has been changed to 3 pm.
+Please inform to your team.|Please inform your team.
+I am not sure that Lan can join or not.|I am not sure whether Lan can join or not.
+She is on leave until the end of week.|She is on leave until the end of the week.
+I already sent the report for you yesterday.|I already sent the report to you yesterday.
+The file is too big so I can't attach it on the email.|The file is too big so I can't attach it to the email.
+I put it in the share folder.|I put it in the shared folder.
+Please take a look and let me know if have any problem.|Please take a look and let me know if there is any problem.
+There is some mistakes in page 3.|There are some mistakes in page 3.
+The value of dimension 8 is wrong, it should to be 12.5.|The value of dimension 8 is wrong, it should be 12.5.
+Thanks for remind me.|Thanks for reminding me.
+Do you know why the result are different?|Do you know why the result is different?
+Maybe because of the part was not cooled enough.|Maybe because the part was not cooled enough.
+Have a nice weekend and see you on next Monday!|Have a nice weekend and see you next Monday!
+On December 3, the customer complain about a burr on the edge of the part.|On December 3, the customer complained about a burr on the edge of the part.
+The quantity of defect is 25 parts per 1000.|The quantity of defects is 25 parts per 1000.
+We checked immediately our stock and found 40 more bad parts.|We checked our stock immediately and found 40 more bad parts.
+All of them was separated and put a red label.|All of them were separated and put a red label.
+We stopped to ship the parts until the problem was solved.|We stopped shipping the parts until the problem was solved.
+The root cause is the parting line of the mold was worn.|The root cause is that the parting line of the mold was worn.
+Beside, the operator did not check the first shot carefully.|Besides, the operator did not check the first shot carefully.
+The mold has been used since 3 years without maintenance.|The mold has been used for 3 years without maintenance.
+We measured burr by microscope and the maximum is 0.03 mm.|We measured burr with a microscope and the maximum is 0.03 mm.
+The limit in the drawing is 0.05 mm, so the result is accept.|The limit in the drawing is 0.05 mm, so the result is accepted.
+We will add this point in the check list.|We will add this point in the checklist.
+The operators will be train again before December 20.|The operators will be trained again before December 20.
+The leader have responsibility to check the record everyday.|The leader has responsibility to check the record everyday.
+We also will check others molds which have same structure.|We also will check other molds which have same structure.
+To prevent this problem happen again, we will do maintenance every 50,000 shots.|To prevent this problem from happening again, we will do maintenance every 50,000 shots.
+Replacement parts will send to you in Friday.|Replacement parts will be sent to you in Friday.
+We are so sorry about the inconvenient.|We are so sorry about the inconvenience.
+The number of bad parts have decreased since last week.|The number of bad parts has decreased since last week.
+None of the new parts have burr.|None of the new parts have burrs.
+Please find the attach file for the detail.|Please find the attached file for the detail.
+If you need any more information, please feel free contact me.|If you need any more information, please feel free to contact me.
+The next report will be sent after we finish verify.|The next report will be sent after we finish verifying.
+It is take about two weeks to confirm the effect.|It takes about two weeks to confirm the effect.
+Every shift must to check five parts at the beginning.|Every shift must check five parts at the beginning.
+The camera can detects the burr automatic.|The camera can detects the burr automatically.
+My brother works in a bank, and he likes his job.|
+Does your brother work there too?|
+Let my brother drive the car.|
+I want my son to learn English.|
+She made her daughter go to bed early.|
+What does he like to eat?|
+If he goes, I will stay.|
+The teacher suggested that he study every day.|
+I have a meeting at nine and then a call with the supplier.|
+We went to the hotel, ate dinner and slept early.|
+They asked me to check the report before Friday.|
+The number of parts per box is 200.|
+More than two people called me yesterday.|
+We need two more days to finish the test.|
+I do not know what the problem is.|
+What is the problem with this file?|
+Do you know where he lives?|
+We stopped to buy some water on the way.|
+He stopped smoking two years ago.|
+The reason is simple.|
+The problem is the price of the material.|
+The main reason is that the mold is worn.|
+In my life I have never seen such a big ship.|
+She plays cards with her friends on Sundays.|
+The bus broke down near the bridge.|
+Working from home has many advantages.|
+Working people have less free time.|
+The machine needs cleaning every week.|
+This machine needs to be repaired soon.|
+Nobody knows the answer.|
+Everyone in the team was happy with the result.|
+I told the operator to check the first part of each shift.|
+Turn on the machine and wait for the green light.|
+Clean the table with a soft cloth and let it dry.|
+Please let me know if there is any problem.|
+Please send me the drawing when you have time.|
+The customer wants us to deliver the parts by the end of the month.|
+The customer asked us why the results were different.|
+We will send you the shared folder link.|
+I think it is very useful for new staff.|
+I found it very useful.|
+We consider this part critical.|
+He sent the box back to us.|
+Please give me back my book.|
+He is tall and has short black hair.|
+She has two children and lives near the office.|
+He can read and write English.|
+He likes to swim and play football.|
+It takes about ten minutes to measure one part.|
+The part was measured with a caliper.|
+This was the first time I had flown.|
+It is the best film I have ever seen.|
+We had the same problem last year.|
+The other molds have the same structure.|
+Others think that this is too expensive.|
+Check whether the number is red.|
+Is the number red or not?|
+Help me carry these boxes, please.|
+We know each other well.|
+I have known him since high school.|
+The leader is responsible for this record.|
+We are interested in your new product.|
+I worried about the test all night.|
+I am sorry for the late reply.|
+The change to the drawing was small.|
+The result is a change to the process.|
+It was difficult to find the end of the line.|
+By the end of the day, all the parts had been checked.|
+If you have any questions, please call me.|
+When you have finished, turn off the light.|
+The jacket that I bought last week has a hole.|
+Tell me what you need.|
+Show the customer what we found.|
+You can ask the team what they think.|
+I like coffee and my wife likes tea.|
+People like fast food because it is cheap.|
+I would like to take a break now.|
+They took photos of the old city.|
+She takes the bus to work.|
+Can you take a look at page 3?|
+We cannot do this from home.|
+The job can be done from home.|
+More two-shot molds are used today.|
+At the hotel, there was a swimming pool.|
+The box has a cover on the left side.|
+I am the second child in my family.|
+He was first in the race.|
+The file is too big to send by email.|
+Our maintenance plan now includes this check.|
+We expect the supplier to confirm the date tomorrow.|
+The supplier confirmed that the parts will arrive on Monday.|
+I hope the weather is good this weekend.|
+My English skills are better than last year.|
+She is a hard worker and a good friend.|
+The robot moves automatically to the next point.|
+This is an automatic machine.|
+We checked our stock immediately.|
+He carefully opened the box.|
+I must go home early because my son is sick.|
+Yesterday I had to go home early.|
+Yesterday I read a story about a man who live alone in the forest.|Yesterday I read a story about a man who lives alone in the forest.
+He built a small house by his own hands.|He built a small house with his own hands.
+He didn't have electricity so he use candle at night.|He didn't have electricity so he used candle at night.
+Every morning he walked to river to take water.|Every morning he walked to the river to take water.
+He brought it home and take care of it.|He brought it home and took care of it.
+After few weeks the dog can walk again.|After a few weeks the dog can walk again.
+They became best friend.|They became best friends.
+The people in village said that he is crazy.|The people in the village said that he is crazy.
+But he didn't care about what did they say.|But he didn't care about what they said.
+He felt down and broke his leg.|He fell down and broke his leg.
+The dog runned back to the village for find help.|The dog ran back to the village for find help.
+It barked very loud until someone come out.|It barked very loud until someone came out.
+The villagers followed the dog and found him lie in the snow.|The villagers followed the dog and found him lying in the snow.
+The doctor said he was very luck.|The doctor said he was very lucky.
+Since that day, everyone in village love the dog.|Since that day, everyone in the village love the dog.
+I like this story because of it is true.|I like this story because it is true.
+It teach us that we should to be kind with animals.|It teaches us that we should to be kind with animals.
+The story make me cried.|The story make me cry.
+Whenever I come home, he always wait me at the door.|Whenever I come home, he always wait for me at the door.
+I can't imagine my life if don't have him.|I can't imagine my life if I don't have him.
+We will arrive to the airport at about 10 pm.|We will arrive at the airport at about 10 pm.
+Do you have a car can pick us up?|Do you have a car that can pick us up?
+How much does it costs?|How much does it cost?
+We prefer a quiet room in the high floor.|We prefer a quiet room on the high floor.
+Is the breakfast include in the price?|Is the breakfast included in the price?
+I also want know if you have a swimming pool.|I also want to know if you have a swimming pool.
+Can we checkout late in the last day?|Can we check out late in the last day?
+Our flight is at 7 pm so we need a place to leave our luggages.|Our flight is at 7 pm so we need a place to leave our luggage.
+Please tell me what kind of document do I need to bring.|Please tell me what kind of document I need to bring.
+How far is it from hotel to the city center?|How far is it from the hotel to the city center?
+We are planning visit the old town and the museum.|We are planning to visit the old town and the museum.
+Is there any bus go there?|Is there any bus going there?
+Should we bring an umbrella or can borrow from hotel?|Should we bring an umbrella or can borrow from the hotel?
+We would be very appreciate if you can reply soon.|We would really appreciate it if you can reply soon.
+I already paid the deposit by my credit card.|I have already paid the deposit by my credit card.
+But I haven't receive the confirm email yet.|But I haven't received the confirm email yet.
+If you need my passport number, please let me to know.|If you need my passport number, please let me know.
+We like local food but not too much spicy.|We like local food but not too spicy.
+I'm looking forward for your reply.|I'm looking forward to your reply.
+Thank you for your helping.|Thank you for your help.
+She was very kind to us.|
+We went to the village by bus.|
+He walked from village to village.|
+In the evening, we sit in the garden and talk.|
+I have a friend who can help you.|
+There is a machine that can do this.|
+Is there a bus to the airport?|
+Are there any trains going there today?|
+I found him in the kitchen.|
+He found it easy to use.|
+We waited for a few minutes.|
+Few people know this story.|
+Only a few people came.|
+They were good friends.|
+We are planning a visit to the factory.|
+The plan changed last week.|
+I would appreciate it if you could reply soon.|
+You can pay in cash or by card.|
+Please send me a confirmation email.|
+Can you suggest a good hotel near the station?|
+I look forward to hearing from you.|
+He took the bus and went home.|
+She opened the box and saw a letter.|
+He came in and sat down.|
+They made me laugh.|
+Let us know when you arrive.|
+He is thirty years old.|
+The baby is ten months old.|
+Can we check out at noon?|
+The login page does not work.|
+On the last day, we visited a museum.|
+Everyone in the office likes her.|
+Does everyone in the team know about this?|
+Nobody at work told me.|
+I care about what people think.|
+Do you know what time it is?|
+I remember where I put it.|
+He went to the shop for some milk.|
+We drove to Hue for the weekend.|
+She was happy that he had come.|
+He said that he was tired.|
+I thought he would come.|
+I know that he will come.|
+If I had more time, I would travel more.|
+If he had called me, I would have helped him.|
+You can swim, can't you?|
+It was in Paris that they met.|
+What I like is the food.|
+It is time to go.|
+It is time for lunch.|
+We had the car repaired yesterday.|
+My sister had her hair cut last week.|
+I remember meeting him once.|
+Remember to lock the door.|
+Neither of them was right.|
+The bridge has been repaired.|
+The mold is being repaired now.|
+They have measured the parts already.|
+The report must be sent today.|
+He must have forgotten.|
+You should have told me.|
+The company has changed its name.|
+Its name is on the label.|
+The engineer whose report I read is Korean.|
+The man who called you is here.|
+The hotel, which is near the lake, is expensive.|
+That is the reason why we stopped.|
+The number is on page 12.|
+The parts were checked by the new operator.|
+We use a caliper for this dimension.|
+The hole is measured with a pin gauge.|
+Two of the samples were damaged.|
+The other samples were fine.|
+Many people in the city use motorbikes.|
+The people in my team are friendly.|
+He speaks English well and writes good reports.|
+She usually gets up early and goes running.|
+They often go to the gym or play football.|
+I need three more samples.|
+Three more people joined us.|
+This will take more than two hours.|
+The end of the week is a busy time.|
+I am sure that he can do it.|
+I am not sure whether he can do it.|
+I wonder why it broke.|
+Tell him to call me.|
+Ask the leader to sign the form.|
+The supplier asked us to wait.|
+The customer rejected the first samples.|
+The machine stopped twice yesterday.|
+We stopped the machine to clean it.|
+The problem is that nobody checked the file.|
+The reason for the delay was the weather.|
+We informed the customer immediately.|
+Please attach the photos to the email.|
+The attached file is too large.|
+I hurt my leg when I fell down the stairs.|
+I felt tired after the trip.|
+The road was covered with snow.|`.split('\n').map(l => l.split('|')); let miss = 0;
 PAIRS.forEach(([w, r]) => { const x = EI.check(w).filter(q => q.n), got = x.length ? EI.checkFix(w, x[0]) : ''; if (got !== r) { miss++; console.log('PAIR ' + w + ' -> ' + (got || '(no remark)') + ' ; expected ' + (r || '(no remark)')); } });
 console.log(PAIRS.length - miss + ' of ' + PAIRS.length + ' typical sentences');
 console.log('false alarms ' + bad + ' in ' + n + ' correct sentences (' + (bad / n * 100).toFixed(2) + '%), hits ' + hit + ' of ' + all + ' wrong sentences');

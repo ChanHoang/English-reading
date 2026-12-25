@@ -68,7 +68,7 @@ EI.reading({
       ["Visitors who look at what is left of the {original=original~n} today can see the switches and cables that the six women once set by hand.", "Khách tham quan nhìn những gì còn lại của bản gốc ngày nay có thể thấy các công tắc và dây cáp mà sáu người phụ nữ từng tự tay điều chỉnh."]
     ],
     [
-      ["In the 1990s, Kleiman found that most of the women had not even been invited to ENIAC’s birthday party in 1996, so she began to record their stories.", "Vào những năm 1990, Kleiman biết rằng phần lớn những người phụ nữ ấy thậm chí không được mời dự lễ kỷ niệm 50 năm của ENIAC, nên cô bắt đầu ghi lại câu chuyện của họ."],
+      ["In the 1990s, Kleiman found that most of the women had not even been invited to ENIAC’s birthday party in 1996, so she began to record their stories.", "Vào những năm 1990, Kleiman biết rằng phần lớn những người phụ nữ ấy thậm chí không được mời dự lễ kỷ niệm sinh nhật ENIAC năm 1996, nên cô bắt đầu ghi lại câu chuyện của họ."],
       ["Her work, and later her documentary The Computers, changed their story for the {better=better~n}.", "Công việc của cô, và sau này là bộ phim tài liệu The Computers, đã thay đổi câu chuyện của họ theo hướng tốt đẹp hơn."],
       ["By the time they were famous, most of them were in their seventies, and some had already died.", "Đến khi họ nổi tiếng, phần lớn đã ngoài bảy mươi tuổi, và một số đã qua đời."],
       ["Jean Jennings Bartik, the last of the six, died in 2011 at the age of 86, and a computer museum at her old university in Missouri carries her name.", "Jean Jennings Bartik, người cuối cùng trong sáu người, mất năm 2011, thọ 86 tuổi, và một bảo tàng máy tính tại trường đại học cũ của bà ở Missouri mang tên bà."],

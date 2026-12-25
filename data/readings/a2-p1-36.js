@@ -72,7 +72,7 @@ EI.reading({
       ["But Rowland Hill’s two ideas are still with us.", "Nhưng hai ý tưởng của Rowland Hill vẫn ở lại với chúng ta."],
       ["{Firstly}, the sender pays, or nobody pays.", "Thứ nhất, người gửi trả tiền, hoặc không ai phải trả."],
       ["{Secondly}, for a {chat} app, the distance does not matter.", "Thứ hai, với một ứng dụng trò chuyện, khoảng cách không còn quan trọng."],
-      ["And the old {stamp}? Today, a Penny Black can cost much more than one {penny}.", "Còn con tem cũ thì sao? Ngày nay, một con Penny Black có thể đắt hơn một penny rất, rất nhiều."]
+      ["And the old {stamp}? Today, a Penny Black can cost much more than one {penny}.", "Còn con tem cũ thì sao? Ngày nay, một con Penny Black có thể đắt hơn một penny rất nhiều."]
     ]
   ],
   gloss: { frame: 'khung', glue: 'keo dán', scissors: 'cái kéo', copies: 'bản sao (ở đây: bản làm giả)', mark: 'dấu, vết (động từ: đóng dấu)', marked: 'đóng dấu', brown: 'màu nâu', jump: 'nhảy', refugees: 'người tị nạn', merry: 'vui vẻ', euros: 'đồng euro', pound: 'bảng Anh', weighed: 'nặng' },

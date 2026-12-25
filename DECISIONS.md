@@ -1025,3 +1025,11 @@ Yêu cầu của chủ dự án và cách làm:
 - Máy chỉ làm phép tính và câu chữ. Câu “đã đo lại” chỉ xuất hiện khi người dùng chọn “rồi”. Không tính Cpk từ vài mẫu. Câu “cần nhỏ hơn khoảng …” nói về kích thước chi tiết, không nói sửa thép thế nào.
 - Phép tính được so với một cách tính độc lập trên 20.000 bộ số ngẫu nhiên: không lệch lần nào.
 - **Bảng MSOP**: thêm nhiều kích thước vào một bảng; bước chung viết một lần ở đầu và cuối; chép sang Excel thành năm cột.
+
+## 97. v0.36: Check my text đọc thêm tám đoạn mới; đối chiếu bản dịch (2026-12-25)
+
+- Tám đoạn viết mới (chuyến đi Đà Lạt, hướng dẫn dùng máy, khiếu nại, ý kiến, giới thiệu bản thân, tin nhắn công việc, báo cáo khắc phục, email cho khách sạn), lần đo đầu, trước khi thêm luật: tìm được 108/228 câu có lỗi (47%, từ 39% tới 63% tùy đoạn). Lần đo trước là 36%. Sau đó thêm khoảng 170 luật. **Con số để nói với người dùng vẫn là “khoảng một nửa”**, vì đoạn mới tiếp theo sẽ lại có lỗi chưa gặp.
+- Câu sai trong các bài ngữ pháp: nhận ra 126/143 (trước: 94). Các luật mới dẫn tới đúng bài ngữ pháp.
+- Báo nhầm: 1 trên 27.517 câu đúng của trang, 0 trên 200 câu đúng viết riêng (một báo nhầm đã sửa). `tools/test-check.js` có thêm hơn 380 câu.
+- Đối chiếu tự động 23.674 câu với bản dịch: con số, tên tháng, hướng, màu, phủ định, độ dài. Tìm ra 9 câu dịch thiếu hoặc lệch một chi tiết và một dấu ngoặc nhọn còn sót; đã sửa. `check-content.js` nay báo lỗi khi bản dịch còn ký hiệu đánh dấu và nhắc khi bản dịch thiếu một con số.
+- 1.514 câu trích trong phần giải thích Practice đều có thật trong bài hoặc trong câu hỏi.

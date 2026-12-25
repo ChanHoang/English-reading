@@ -46,7 +46,7 @@ EI.reading({
       ["It took many years before most drivers understood how important it was.", "Phải mất nhiều năm, phần lớn người lái mới hiểu nó quan trọng thế nào."]
     ],
     [
-      ["Then Volvo did something that companies do not often do.", "Rồi Volvo làm một việc đáng ngạc nhiên."],
+      ["Then Volvo did something that companies do not often do.", "Rồi Volvo làm một việc mà các công ty ít khi làm."],
       ["The company had a patent for the new {belt}, so it could stop other companies from using the idea.", "Công ty có bằng sáng chế cho loại dây mới, nên có thể ngăn các hãng khác dùng ý tưởng này."],
       ["But it did not.", "Nhưng họ không làm vậy."],
       ["Volvo made it an open patent: any car maker could use the design for free.", "Volvo biến nó thành bằng sáng chế mở: bất kỳ hãng xe nào cũng có thể dùng thiết kế này miễn phí."],

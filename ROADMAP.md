@@ -45,6 +45,7 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 | v0.33 | Bảy chuyện mới | Có file ghi chép nguồn cho từng dữ kiện (`DECISIONS.md` §94) | Xong (2026-12-25) |
 | v0.34 | Công cụ cho công việc | Build an MSOP step; Words you looked up (`DECISIONS.md` §95) | Xong (2026-12-25) |
 | v0.35 | Viết báo cáo | Write up FAI results; bảng MSOP nhiều kích thước (`DECISIONS.md` §96) | Xong (2026-12-25) |
+| v0.36 | Máy đọc kỹ hơn, đợt bốn; bản dịch | Check my text đọc thêm tám đoạn mới; đối chiếu bản dịch của mọi bài (`DECISIONS.md` §97) | Xong (2026-12-25) |
 
 **Pass 3** (chủ dự án, 2026-11-29): giữ nguyên số từ của mỗi bài Pass 1; thay vì giảm từ, thêm một lượt chuyện mới chỉ dùng từ đã học, chọn chuyện lạ và có ích để đọc thấy hứng thú. Quy định ở `tasks/v0.11.md`.
 
@@ -184,3 +185,5 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.33** (2026-12-25): bảy chuyện mới: cả nước Thụy Điển đổi bên đường trong một đêm, con dê rơm Gävle, chim B6 bay 11 ngày không nghỉ, Rubik không giải được khối của mình, bóng đèn sáng từ 1901, cái hồ chui xuống mỏ muối, khuôn LEGO trong móng nhà (`DECISIONS.md` §94).
 - **v0.34** (2026-12-25): Build an MSOP step (chọn kích thước, thiết bị, cách đo; máy viết từng bước bằng tiếng Anh và tiếng Việt); Words you looked up ở cuối bài đọc (`DECISIONS.md` §95).
 - **v0.35** (2026-12-25): Write up FAI results (dán số đo, máy viết nhận xét bằng tiếng Anh); bảng MSOP nhiều kích thước chép được sang Excel (`DECISIONS.md` §96).
+- **v0.36** (2026-12-25): Check my text thêm khoảng 170 luật (lần đo đầu trên bài mới: 47%); sửa 10 câu dịch sau khi đối chiếu tự động 23.674 câu (`DECISIONS.md` §97).
+- **v0.36** (2026-12-25): Check my text thêm khoảng 170 luật (lần đo đầu trên bài mới: 47%); sửa 10 câu dịch sau khi đối chiếu tự động 23.674 câu (`DECISIONS.md` §97).

@@ -412,7 +412,7 @@ with sync_playwright() as pw:
     w.click('[data-a=go][data-v=desk]'); ok('Writing desk: the checker is not loaded before it is used', w.evaluate("() => !EI.check"))
     w.fill('#deskt', 'Dear Mr. Kim,\nWe have measure 5 sample from T1. She work in our team. We recieve many informations.\nBest regards,\nKai'); w.click('[data-a=ck]'); w.wait_for_selector('.ckl')
     got = w.evaluate("() => [...document.querySelectorAll('.ckl li')].map(x => x.querySelector('s').textContent + '>' + (x.querySelector('b') || {}).textContent)")
-    ok('Check my text finds the usual mistakes and a misspelled word', got == ['measure>measured', 'sample>samples', 'work>works', 'recieve>receive', 'informations>information'], got)
+    ok('Check my text finds the usual mistakes and a misspelled word', got == ['measure>measured', 'sample>samples', 'She work>She works', 'recieve>receive', 'informations>information'], got)
     w.click('[data-a=ckSee] >> nth=1'); ok('Check my text: the corrected words are shown in real sentences', w.evaluate("() => { const b = [...document.querySelectorAll('.ckl .ssr b')]; return b.length === 3 && b.every(x => /^samples?$/i.test(x.textContent)); }"), w.inner_text('.ckl')[:300])
     w.click('[data-a=ckFix] >> nth=0'); ok('Check my text: Fix this changes the text and checks again', 'have measured 5' in w.input_value('#deskt') and w.locator('.ckl li').count() == 4)
     w.click('[data-a=ckRule] >> nth=0'); ok('Check my text: the rule opens beside the text', w.locator('.dialog .gtable').count() == 1); w.click('.dialog [data-a=closeModal]')

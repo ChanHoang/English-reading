@@ -1406,16 +1406,16 @@ EI.imgIndex = {
 },
 "a2-p2-55": {
 "f": "a2-p2-55.webp",
-"v": "8307f87a",
+"v": "c139f4fc",
 "w": 960,
-"h": 696,
-"t": "ETH-BIB-Castagnola, Hangar, Lugano-Inlandflüge-LBS MH01-001980.tif",
-"by": "Walter Mittelholzer",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Castagnola,_Hangar,_Lugano-Inlandfl%C3%BCge-LBS_MH01-001980.tif",
-"q": "Castagnola Lake Lugano",
-"tv": "8307f87a"
+"h": 1280,
+"t": "Spaghetti in Spicy Tomato Sauce with Smoked Fish ready to eat.jpg",
+"by": "NiferO",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Spaghetti_in_Spicy_Tomato_Sauce_with_Smoked_Fish_ready_to_eat.jpg",
+"q": "plate of spaghetti tomato sauce | spaghetti on a plate",
+"tv": "c139f4fc"
 },
 "a2-p3-01": {
 "f": "a2-p3-01.webp",
@@ -2822,21 +2822,30 @@ EI.imgIndex = {
 "tv": "e6d327b9"
 },
 "b1-p2-37": {
-"q": "Kiruna Church move 2025",
-"f": ""
+"f": "b1-p2-37.webp",
+"v": "07018341",
+"w": 960,
+"h": 768,
+"t": "Kiruna kyrka September 2017 04.jpg",
+"by": "Arild Vågen",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Kiruna_kyrka_September_2017_04.jpg",
+"q": "Kiruna kyrka | Kiruna Church | Kiruna church Sweden",
+"tv": "07018341"
 },
 "b1-p2-38": {
 "f": "b1-p2-38.webp",
-"v": "d5fb75d8",
+"v": "485331f7",
 "w": 960,
 "h": 720,
-"t": "Radio-frequency-anechoic-chamber-HDR-0a.jpg",
-"by": "Adamantios",
-"lic": "CC BY-SA 3.0",
-"lu": "https://creativecommons.org/licenses/by-sa/3.0",
-"src": "https://commons.wikimedia.org/wiki/File:Radio-frequency-anechoic-chamber-HDR-0a.jpg",
-"q": "anechoic chamber",
-"tv": "d5fb75d8"
+"t": "Voyager Technologies’ Griffin-1 Completes Environmental Testing at NASA JPL (PIA26708 figB).jpg",
+"by": "NASA/JPL-Caltech",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Voyager_Technologies%E2%80%99_Griffin-1_Completes_Environmental_Testing_at_NASA_JPL_(PIA26708_figB).jpg",
+"q": "anechoic chamber acoustic microphone | anechoic chamber loudspeaker | acoustic anechoic room",
+"tv": "485331f7"
 },
 "b1-p3-01": {
 "f": "b1-p3-01.webp",

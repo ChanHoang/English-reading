@@ -2669,6 +2669,19 @@ EI.imgIndex = {
 "q": "Bogotá street traffic crosswalk",
 "f": ""
 },
+"b1-p2-32": {
+"f": "b1-p2-32.webp",
+"v": "14230ddb",
+"w": 640,
+"h": 443,
+"t": "Instruments made from recycled metal (14350937984).jpg",
+"by": "Frank Kovalchek from Anchorage, Alaska, USA",
+"lic": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Instruments_made_from_recycled_metal_(14350937984).jpg",
+"q": "Recycled Orchestra of Cateura",
+"tv": "14230ddb"
+},
 "b1-p2-33": {
 "q": "APOPO HeroRAT African giant pouched rat",
 "f": ""

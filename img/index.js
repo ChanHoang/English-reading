@@ -1456,6 +1456,32 @@ EI.imgIndex = {
 "q": "bar-tailed godwit flying | Limosa lapponica baueri | bar-tailed godwit",
 "tv": "8e15524b"
 },
+"a2-p2-60": {
+"f": "a2-p2-60.webp",
+"v": "d674aaf6",
+"w": 960,
+"h": 646,
+"t": "Palazzo Medici Riccardi, Inner Façade, Florence, Italy.jpg",
+"by": "Julian Lupyan",
+"lic": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"src": "https://commons.wikimedia.org/wiki/File:Palazzo_Medici_Riccardi,_Inner_Fa%C3%A7ade,_Florence,_Italy.jpg",
+"q": "Palazzo Medici Riccardi courtyard Florence | Palazzo Medici Riccardi",
+"tv": "d674aaf6"
+},
+"a2-p2-61": {
+"f": "a2-p2-61.webp",
+"v": "87686b19",
+"w": 791,
+"h": 800,
+"t": "Duke of Wellington statue with cone, Glasgow (geograph 6978476).jpg",
+"by": "JThomas",
+"lic": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Duke_of_Wellington_statue_with_cone,_Glasgow_(geograph_6978476).jpg",
+"q": "Duke of Wellington statue Glasgow cone | Equestrian statue of the Duke of Wellington, Glasgow",
+"tv": "87686b19"
+},
 "a2-p3-01": {
 "f": "a2-p3-01.webp",
 "v": "e4d71b28",
@@ -2924,6 +2950,32 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:JosephJeffersonHouse1.jpg",
 "q": "Rip Van Winkle Gardens Jefferson Island | Joseph Jefferson House Louisiana | Lake Peigneur Louisiana photograph",
 "tv": "6861420b"
+},
+"b1-p2-42": {
+"f": "b1-p2-42.webp",
+"v": "6f68533f",
+"w": 960,
+"h": 510,
+"t": "Professional tea-taster George F. Mitchell in 1927.jpg",
+"by": "No attribution",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Professional_tea-taster_George_F._Mitchell_in_1927.jpg",
+"q": "tea tasting cups professional | Tea tasting",
+"tv": "6f68533f"
+},
+"b1-p2-44": {
+"f": "b1-p2-44.webp",
+"v": "d3cac29b",
+"w": 960,
+"h": 643,
+"t": "Hochrheinbrücke(ws).jpg",
+"by": "Wladyslaw",
+"lic": "CC BY-SA 3.0",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Hochrheinbr%C3%BCcke(ws).jpg",
+"q": "Laufenburg Rhine bridge Hochrheinbrücke | Laufenburg (Baden)",
+"tv": "d3cac29b"
 },
 "b1-p3-01": {
 "f": "b1-p3-01.webp",
@@ -4757,6 +4809,32 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Decommissioned-lego-moulds.jpg",
 "q": "LEGO mould | LEGO injection mold | LEGO bricks Billund factory",
 "tv": "0f868ead"
+},
+"b2-p2-54": {
+"f": "b2-p2-54.webp",
+"v": "a1cce1fc",
+"w": 960,
+"h": 720,
+"t": "Bingo balls in bingo drum.jpg",
+"by": "elizaIO",
+"lic": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Bingo_balls_in_bingo_drum.jpg",
+"q": "lottery balls | Lottery",
+"tv": "a1cce1fc"
+},
+"b2-p2-55": {
+"f": "b2-p2-55.webp",
+"v": "b454e45f",
+"w": 960,
+"h": 720,
+"t": "Hvalsey Church.jpg",
+"by": "Number 57 at English Wikipedia",
+"lic": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"src": "https://commons.wikimedia.org/wiki/File:Hvalsey_Church.jpg",
+"q": "Hvalsey church ruins | Hvalsey Church",
+"tv": "b454e45f"
 },
 "b2-p3-01": {
 "f": "b2-p3-01.webp",

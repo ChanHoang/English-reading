@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.26.2';
+EI.VERSION = 'v0.27';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -133,6 +133,10 @@ EI.open = r => {
   if (b.ms) EI.missions(b.ms); EI.prep(r); return r;
 };
 EI.ms = r => (r.S, EI.MS[r.id] || {});
+/* Basic words without an entry of their own: data/basic.js. Expressions and practice emails for "Read an email": data/mail.js */
+EI.BA = {}; EI.basic = txt => txt.trim().split(/(?:; |\n)(?=[a-z0-9'-]+=)/).forEach(x => { const i = x.indexOf('='); EI.BA[x.slice(0, i).trim()] = x.slice(i + 1).trim(); });
+EI.ML = []; EI.mail = txt => blocks(txt).forEach(([hd, ls]) => { const [title, vi] = cells(hd); ls.forEach(l => { const [f, m, note] = cells(l), fs = f.split(/, /).map(x => x.trim()); EI.ML.push({ w: fs[0], fs, vi: m, note: note || '', title, tvi: vi }); }); });
+EI.MS2 = []; EI.mailSamples = txt => blocks(txt).forEach(([hd, ls]) => { const [title, vi] = cells(hd), ps = [[]]; ls.forEach(l => { if (l === '-') ps.push([]); else ps[ps.length - 1].push(cells(l)); }); EI.MS2.push({ title, vi, ps }); });
 EI.grammar = g => EI.G.push(g);
 EI.rById = id => EI.R.find(r => r.id === id);
 EI.gById = id => EI.G.find(g => g.id === id);
@@ -144,13 +148,14 @@ EI.lemma = s => {
   if (W[s]) return s;
   const c = [];
   if (/ies$|ied$/.test(s)) c.push(s.slice(0, -3) + 'y');
-  if (s.endsWith('es')) c.push(s.slice(0, -2));
   if (s.endsWith('s')) c.push(s.slice(0, -1));
-  if (s.endsWith('ed')) c.push(s.slice(0, -2), s.slice(0, -1), s.slice(0, -3));
-  if (s.endsWith('ing')) c.push(s.slice(0, -3), s.slice(0, -3) + 'e', s.slice(0, -4));
+  if (/(s|x|z|ch|sh|o)es$/.test(s) && s.length > 4) c.push(s.slice(0, -2));
+  const B = EI.BA || {}, end = (q, n) => { if (!q.test(s)) return; const a = s.slice(0, -n); if (B[a + 'e'] && !W[a + 'e'] && !B[a] && !W[a.slice(0, -1)]) return; c.push(a, a + 'e'); if (/([b-df-hj-np-tv-z])\1$/.test(a) && !B[a]) c.push(a.slice(0, -1)); if (/ck$/.test(a)) c.push(a.slice(0, -1)); };   // stopped: stop; but asked is not “as”, added is not “ad”
+  end(/ed$/, 2); end(/ing$/, 3);
   return c.find(x => W[x]) || null;
 };
 // {word} marks a target word used in its target sense; {surface=lemma} for irregular forms.
+EI.lem1 = s => { const x = String(s).toLowerCase().replace(/’/g, "'"); return !EI.W[x] && EI.BA[x] ? null : EI.lemma(x); };   // for a word that is not marked in the text
 EI.toks = raw => {
   const out = [], re = /\{([^}=]+)(?:=([^}]+))?\}([\p{L}']*)|(\p{L}[\p{L}'’-]*)|(\d[\d,.]*\d|\d)|([^\p{L}\d{]+)/gu;
   let m;
@@ -532,13 +537,54 @@ EI.search = q => {
 /* ---------- sentence search: how do people really say it? ----------
    All sentences of the stories, the word examples, the email lines and the mix-ups, with their translations. English words match in every form
    (decide = decided); a Vietnamese phrase is looked up in the translations. Also counts which words stand just before and after. */
-const IRV = {}; ('be am is are was were been|have has had|do does did done|go goes went gone|say said|tell told|speak spoke spoken|see saw seen|take took taken|give gave given|get got gotten|make made|know knew known|think thought|come came|find found|leave left|feel felt|put|bring brought|begin began begun|keep kept|hold held|write wrote written|stand stood|hear heard|let|mean meant|set|meet met|run ran|pay paid|sit sat|lead led|grow grew grown|lose lost|fall fell fallen|send sent|build built|draw drew drawn|break broke broken|spend spent|cut|rise rose risen|drive drove driven|buy bought|wear wore worn|choose chose chosen|eat ate eaten|win won|teach taught|catch caught|fight fought|throw threw thrown|sell sold|fly flew flown|show showed shown|understand understood|become became|sleep slept|steal stole stolen|hide hid hidden|forget forgot forgotten|ring rang rung|sing sang sung|swim swam swum|drink drank drunk|bite bit bitten|shake shook shaken|wake woke woken|ride rode ridden|lend lent|deal dealt|dig dug|hang hung|bend bent|burn burned burnt|learn learned learnt|this these|that those|man men|woman women|child children|foot feet|tooth teeth|mouse mice|person people|good better best|bad worse worst|a an').split('|').forEach(l => { const ws = l.split(' '); ws.forEach(w => { IRV[w] = ws[0]; }); });
+const IRV = {}; ('lay laid|blow blew blown|feed fed|undertake undertook undertaken|spring sprang sprung|seek sought|undergo underwent undergone|swear swore sworn|forbid forbade forbidden|overcome overcame|be am is are was were been|have has had|do does did done|go goes went gone|say said|tell told|speak spoke spoken|see saw seen|take took taken|give gave given|get got gotten|make made|know knew known|think thought|come came|find found|leave left|feel felt|put|bring brought|begin began begun|keep kept|hold held|write wrote written|stand stood|hear heard|let|mean meant|set|meet met|run ran|pay paid|sit sat|lead led|grow grew grown|lose lost|fall fell fallen|send sent|build built|draw drew drawn|break broke broken|spend spent|cut|rise rose risen|drive drove driven|buy bought|wear wore worn|choose chose chosen|eat ate eaten|win won|teach taught|catch caught|fight fought|throw threw thrown|sell sold|fly flew flown|show showed shown|understand understood|become became|sleep slept|steal stole stolen|hide hid hidden|forget forgot forgotten|ring rang rung|sing sang sung|swim swam swum|drink drank drunk|bite bit bitten|shake shook shaken|wake woke woken|ride rode ridden|lend lent|deal dealt|dig dug|hang hung|bend bent|burn burned burnt|learn learned learnt|this these|that those|man men|woman women|child children|foot feet|tooth teeth|mouse mice|person people|good better best|bad worse worst|a an').split('|').forEach(l => { const ws = l.split(' '); ws.forEach(w => { IRV[w] = ws[0]; }); });
 const lemC = new Map(), lem = w => { let x = lemC.get(w); if (x === undefined) { x = IRV[w] || EI.lemma(w) || w.replace(/(ies|ied)$/, 'y').replace(/(?<=[a-z]{3})(es|ed|ing|s)$/, ''); lemC.set(w, x); } return x; };
+/* The meaning of any word: an entry of the word list, a basic word, or a word that is explained in one of the stories.
+   Gives { e } or { vi, base }, or null. Endings (-s, -ed, -er, ’s) and irregular forms are taken off when needed. */
+let GL = null;
+const glAll = () => { if (GL) return GL; const g = {}; EI.R.forEach(r => { if (EI.has(r.id)) for (const k in r.gloss || {}) { const v = r.gloss[k]; if (!/^\(/.test(v)) (g[k.toLowerCase()] = g[k.toLowerCase()] || []).push(v); } }); for (const k in g) g[k] = g[k].sort((a, b) => a.length - b.length)[0]; if (EI.allIn) GL = g; return g; };
+EI.look = w0 => {
+  const w = String(w0).toLowerCase().replace(/’/g, "'"), W = EI.W, G = glAll(), B = EI.BA;
+  const one = x => { if (B[x] && !W[x]) return { vi: B[x], base: x, basic: 1 }; const k = W[x] ? x : EI.lem1(x); if (k && W[k]) return { e: W[k], base: W[k].hw, alt: B[k] || B[x] }; const y = IRV[x]; if (y && y !== x) { if (B[y]) return { vi: B[y], base: y, basic: 1 }; if (W[y]) return { e: W[y], base: y }; } return null; };
+  let r = one(w); if (r) return r; if (G[w]) return { vi: G[w], base: w };
+  const c = []; if (/'s?$/.test(w)) c.push(w.replace(/'s?$/, '')); if (/ies$|ied$|ier$|iest$|ily$/.test(w)) c.push(w.replace(/(ies|ied|ier|iest|ily)$/, 'y'));
+  [/s$/, /es$/, /ed$/, /ing$/, /er$/, /est$/, /ly$/, /r$/, /st$/, /d$/].forEach(q => { if (q.test(w) && w.length > 3) { const x = w.replace(q, ''); c.push(x); if (/ing$|ed$/.test(w)) c.push(x + 'e'); if (/(.)\1$/.test(x)) c.push(x.slice(0, -1)); } });
+  for (const x of c) if (x.length > 1 && ((r = one(x)) || (G[x] && (r = { vi: G[x], base: x })))) return r;
+  if (/^[a-z]+-[a-z]/.test(w)) { const ps = w.split('-').map(x => EI.look(x)); if (ps.every(Boolean)) return { vi: ps.map((x, i) => w.split('-')[i] + ': ' + (x.e ? x.e.vi : x.vi)).join(' · '), base: w }; }
+  return null;
+};
+/* "Read an email": a pasted text as paragraphs of sentences, each a row of pieces { t, w (a word), p (an expression of data/mail.js), d (a date or deadline) }.
+   ask: sentences that want something from the reader; when: dates and deadlines in the text. Found from signs in the text, not understood. */
+let MLR = null;
+const mlRx = () => { if (MLR) return MLR; const cs = {}, ci = {}; EI.ML.forEach(x => x.fs.forEach(f => { (/[A-Z&].*[A-Z&]|\d[A-Z]/.test(f.replace(/\bI\b/g, '')) ? cs : ci)[f.replace(/’/g, "'")] = x; }));
+  const mk = (o, fl) => new RegExp("(?<![\\p{L}\\d'-])(?:" + Object.keys(o).sort((a, b) => b.length - a.length).map(k => k.replace(/[.*+?^${}()|[\]\\\/]/g, '\\$&').replace(/ /g, '\\s+')).join('|') + ")(?![\\p{L}\\d]|'\\p{L}|-\\p{L})", fl);
+  const lc = {}; for (const k in ci) lc[k.toLowerCase()] = ci[k]; return (MLR = { cs, lc, a: mk(cs, 'gu'), b: mk(ci, 'giu') }); };
+const MON = '(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\\.?', WD = '(?:monday|tuesday|wednesday|thursday|friday|saturday|sunday)', DAYX = '(?:(?:this |next |on )?' + WD + '(?: (?:morning|afternoon|evening|noon))?|' + MON + ' \\d{1,2}(?:st|nd|rd|th)?(?:, ?\\d{4})?|\\d{1,2}(?:st|nd|rd|th)? (?:of )?' + MON + '(?:,? \\d{4})?|\\d{1,2}[/.-]\\d{1,2}[/.-]\\d{2,4}|\\d{4}-\\d\\d-\\d\\d|today|tonight|tomorrow(?: morning| afternoon| evening)?|(?:this|next) (?:week|month)|(?:the )?end of (?:the |this |next )?(?:day|week|month|year)|EOD|COB|EOW|noon)';
+const WHEN = new RegExp('\\b(?:(?:by|before|until|till|no later than|not later than|due(?: on| by)?|on|after|from) )?(?:' + DAYX + '|\\d{1,2}(?::\\d\\d)? ?(?:a\\.m\\.|p\\.m\\.|am|pm)|\\d{1,2}:\\d\\d)(?:,? (?:at )?(?:' + DAYX + '|\\d{1,2}(?::\\d\\d)? ?(?:a\\.m\\.|p\\.m\\.|am|pm)))*(?![\\p{L}\\d])|\\bwithin (?:the next )?(?:\\d+|one|two|three|four|five|six|seven|ten|a) (?:business |working )?(?:hours?|days?|weeks?)|\\bin (?:\\d+|two|three|four|five) (?:business |working )?(?:hours|days|weeks)\\b|\\bASAP\\b|\\bas soon as possible\\b', 'giu');
+const POLITE = /do(?: not|n't) hesitate|feel free|please (?:see|find) (?:attached|enclosed)|no action|any (?:further |other )?(?:questions|concerns)|questions or concerns|accept (?:our|my) apolog|please (?:note|be advised|be informed)|kindly note|thank you|thanks for|keep you posted/i;
+const ASK = /\b(?:please|pls|kindly|could you|can you|would you|will you|are you able|would it be possible|is it possible|let (?:me|us) know|we (?:still )?(?:need|require|would like|would appreciate|expect)|i (?:still )?(?:need|would like|would appreciate)|we'd like|i'd like|you (?:need|have) to|you must|is required|are required|must be|is due|are due|waiting for)\b|\?\s*$/i;
+EI.mailRead = src => {
+  const M = mlRx(), ps = [], ask = [], when = []; let n = 0; const words = new Map();
+  String(src).replace(/\r/g, '').replace(/[’‘]/g, "'").replace(/\u00a0/g, ' ').split(/\n+/).map(x => x.trim()).filter(Boolean).forEach(line => {
+    const ss = line.replace(/([.!?]["”)]?)\s+(?=["“(]?[\p{Lu}\d])/gu, (m, a, i, all) => /(?:\b(?:Mr|Mrs|Ms|Dr|No|St|vs|approx|e\.g|i\.e|etc|a\.m|p\.m|Inc|Ltd|Co|[A-Z]))\.$/.test(all.slice(0, i + 1)) && !/(?:a\.m|p\.m|etc|Inc|Ltd)\.$|(?:^|\s)[a-z]+ [A-Z]\.$/.test(all.slice(0, i + 1)) ? m : a + '\u0001').split('\u0001');
+    ps.push(ss.map(s => {
+      const marks = []; let m; const free = (a, b) => !marks.some(x => a < x.b && b > x.a);
+      [M.a, M.b].forEach((re, k) => { re.lastIndex = 0; while ((m = re.exec(s))) { const f = m[0].replace(/\s+/g, ' '), x = k ? M.lc[f.toLowerCase()] : M.cs[f]; if (!x || (/^lot$/i.test(f) && /\ba\s*$/i.test(s.slice(0, m.index))) || !free(m.index, m.index + m[0].length)) continue; marks.push({ a: m.index, b: m.index + m[0].length, p: x }); } });
+      const ds = []; WHEN.lastIndex = 0; while ((m = WHEN.exec(s))) { if (/^(?:on|from|may|march|mar|dec|sun|sat|jan)$/i.test(m[0])) continue; ds.push([m.index, m.index + m[0].length]); }
+      const asks = ASK.test(s) && !(POLITE.test(s) && !/\?\s*$/.test(s)), o = { t: s, tk: [], ask: asks, ds: ds.map(x => s.slice(x[0], x[1])) };
+      let i = 0; const inD = k => ds.some(x => k >= x[0] && k < x[1]);
+      while (i < s.length) { const mk = marks.find(x => x.a === i); if (mk) { o.tk.push({ t: s.slice(mk.a, mk.b), p: mk.p, d: inD(i) }); n += s.slice(mk.a, mk.b).split(/\s+/).length; i = mk.b; continue; }
+        const lim = Math.min(s.length, ...marks.filter(x => x.a > i).map(x => x.a)), rest = s.slice(i, lim), w = rest.match(/^\p{L}+(?:['-]\p{L}+)*/u), g = w ? w[0] : rest.match(/^(?:\d[\d.,:/]*|[^\p{L}\d]+)/u)[0]; o.tk.push({ t: g, w: w ? 1 : 0, d: inD(i) }); if (w) { n++; words.set(g.toLowerCase(), g); } i += g.length; }
+      if (asks) ask.push(o); if (o.ds.length) when.push(o); return o;
+    }));
+  });
+  return { ps, ask, when, n, words: [...words.values()] };
+};
 let SENTS = null;
 EI.sentAll = () => {
   if (SENTS) return SENTS; const out = [], seen = new Set(), add = (en, vi, r, src) => { if (!en || !vi || seen.has(en)) return; seen.add(en); out.push({ en, vi, r, src, lo: low(en) }); };
   EI.R.forEach(r => { if (EI.has(r.id)) r.S.forEach(o => add(o.plain, o.vi, r, null)); });   // on the site the stories arrive in parts
-  Object.values(EI.W).forEach(e => add(e.exPlain, e.exVi, null, 'Example · ' + e.hw)); EI.PH.forEach(g => g.ls.forEach(l => add(l[0].replace(/[[\]]/g, ''), l[1].replace(/[[\]]/g, ''), null, 'Work email'))); EI.MX.forEach(g => g.items.forEach(x => add(x.ex, x.vi, null, 'Mix-ups')));
+  Object.values(EI.W).forEach(e => add(e.exPlain, e.exVi, null, 'Example · ' + e.hw)); EI.PH.forEach(g => g.ls.forEach(l => add(l[0].replace(/[[\]]/g, ''), l[1].replace(/[[\]]/g, ''), null, 'Work email'))); EI.MS2.forEach(m => m.ps.forEach(p => p.forEach(l => { if (/[.?]$/.test(l[0])) add(l[0], l[1], null, 'Work email'); }))); EI.MX.forEach(g => g.items.forEach(x => add(x.ex, x.vi, null, 'Mix-ups')));
   return (SENTS = EI.allIn ? out : null) || out;
 };
 const SWORD = /[\p{L}\p{N}]+(?:['’-][\p{L}\p{N}]+)*/gu;

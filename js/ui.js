@@ -93,16 +93,16 @@ function render() {
   document.querySelectorAll('.qcard[data-q] [data-cz]').forEach(x => { const r = runs.get(x.closest('.qcard').dataset.q); if (r && !r.done) r.fill[+x.dataset.cz] = x.value; });
   const c = S.cur, v = c.v;
   applyTheme();
-  const sec = v === 'reading' && c.level === CAR ? 'career' : { review: 'today', scan: 'vocab', listen: 'reading', desk: 'progress', back: 'progress', themes: 'vocab', sounds: 'vocab', mix: 'vocab', nums: 'vocab', sents: 'vocab' }[v] || v;
-  const noList = ['review', 'scan', 'listen', 'progress', 'desk', 'back', 'themes', 'sounds', 'mix', 'nums', 'sents'].includes(v) || (v === 'reading' && !c.rid);
+  const sec = v === 'reading' && c.level === CAR ? 'career' : { review: 'today', scan: 'vocab', listen: 'reading', desk: 'progress', back: 'progress', themes: 'vocab', sounds: 'vocab', mix: 'vocab', nums: 'vocab', sents: 'vocab', mail: 'career' }[v] || v;
+  const noList = ['review', 'scan', 'listen', 'progress', 'desk', 'back', 'themes', 'sounds', 'mix', 'nums', 'sents', 'mail'].includes(v) || (v === 'reading' && !c.rid);
   const detail = !((v === 'vocab' && !c.w) || (v === 'grammar' && !c.gid) || (v === 'reading' && !c.rid));
   const focus = v === 'reading' && c.rid && c.focus;
-  const canBack = (v === 'vocab' && c.w) || (v === 'grammar' && c.gid) || (v === 'reading' && (c.rid || c.tid)) || v === 'listen' || v === 'scan' || v === 'desk' || v === 'back' || v === 'themes' || v === 'sounds' || v === 'mix' || v === 'nums' || v === 'sents' || v === 'settings' || v === 'info';
+  const canBack = (v === 'vocab' && c.w) || (v === 'grammar' && c.gid) || (v === 'reading' && (c.rid || c.tid)) || v === 'listen' || v === 'scan' || v === 'desk' || v === 'back' || v === 'themes' || v === 'sounds' || v === 'mix' || v === 'nums' || v === 'sents' || v === 'mail' || v === 'settings' || v === 'info';
   let wait = null; const soft = f => { try { return f(); } catch (e) { if (e !== EI.WAIT) throw e; wait = EI.waitId; return '<div class="page">' + (partErr ? '<p class="vi">Không tải được nội dung chuyện này. Kiểm tra mạng rồi thử lại.</p><div><button class="btn primary" data-a="again">Try again</button></div>' : '<p class="vi">Loading the story…</p>') + '</div>'; } };
   const listH = noList ? '' : soft(listHTML), mainH = soft(mainHTML);
   $('#app').innerHTML =
     '<div class="shell s-' + sec + (noList ? ' no-list' : '') + (detail ? ' detail' : '') + (focus ? ' focus' : '') + '">' +
-    '<header class="topbar">' + (canBack ? '<button class="btn ghost small" data-a="back" aria-label="Back">' + (['desk', 'back', 'themes', 'sounds', 'mix', 'nums', 'sents'].includes(v) ? 'Back' : 'List') + '</button>' : '') +
+    '<header class="topbar">' + (canBack ? '<button class="btn ghost small" data-a="back" aria-label="Back">' + (['desk', 'back', 'themes', 'sounds', 'mix', 'nums', 'sents', 'mail'].includes(v) ? 'Back' : 'List') + '</button>' : '') +
       '<div class="brand">English <span>Improve</span></div>' + navHTML() +
       '<button class="btn icon ghost" data-a="search" aria-label="Search">' + ic('search') + '</button><button class="btn icon ghost" data-a="go" data-v="settings" aria-label="Settings">' + ic('gear') + '</button>' +
       '<button class="btn icon ghost" data-a="go" data-v="info" aria-label="Info">' + ic('info') + '</button><span class="ver" title="Version of the app">' + EI.VERSION + '</span></header>' +
@@ -147,6 +147,7 @@ function mainHTML() {
     case 'mix': return vMix();
     case 'nums': return vNums();
     case 'sents': return vSents();
+    case 'mail': return vMail();
     case 'back': return EI.rById(c.rid) ? vBack() : vDesk();
     case 'vocab': return c.w && EI.W[c.w] ? vWord(EI.W[c.w]) : page('<div class="ph"><h1>Vocabulary</h1></div><p class="vi">Chọn một từ ở cột bên trái để xem chi tiết.</p>' + wordsHTML());
     case 'scan': return vScan();
@@ -1202,11 +1203,11 @@ function drawSheet() {
   const { r, o, t } = sh; let h = '';
   const close = '<div class="rowg"><span class="grow" style="flex:1"></span><button class="btn icon ghost" data-a="closeSheet" aria-label="Close">' + ic('x') + '</button></div>';
   if (t) {
-    const lem = t.lem || EI.lemma(t.t), e = lem && EI.W[lem], g0 = !t.tg && glossOf(r, t.t), gl = !e && g0, ctx = e && g0;   // ctx: untagged word whose meaning in this story differs from the list entry (World’s Fair vs fair = công bằng)
+    const lem = t.lem || EI.lem1(t.t), e = lem && EI.W[lem], g0 = !t.tg && glossOf(r, t.t), gl = !e && (g0 || (EI.look(t.t) || {}).vi), ctx = e && g0;   // ctx: untagged word whose meaning in this story differs from the list entry (World’s Fair vs fair = công bằng)
     h += '<div class="rowg"><span class="sw">' + esc(t.t) + '</span>' + (e ? '<span class="ipa">' + esc(e.ipa) + '</span>' : '') + '<button class="btn icon" data-a="say" data-t="' + esc(e ? e.hw : t.t) + '" aria-label="Hear the word">' + ic('phones') + '</button></div>';
     if (ctx) h += '<p class="small muted">Nghĩa trong câu này:</p><p class="vibox">' + esc(ctx) + '</p>';
     if (e) h += (e.hw !== t.t.toLowerCase() ? '<p class="small muted">form of <b>' + esc(e.hw) + '</b> · ' + esc(e.pos) + '</p>' : '<p class="small muted">' + esc(e.pos) + '</p>') + (ctx ? '' : picH(e)) + '<p class="def">' + esc(e.def) + '</p>' +
-      viT(sh.viW, e.vi, 'shViW') + (t.tg ? metSheet(e, r) : '') +
+      viT(sh.viW, e.vi, 'shViW') + (sh.viW && !t.tg && !ctx && (EI.look(t.t) || {}).alt ? '<p class="vi">Nghĩa hay gặp khác: ' + esc(EI.look(t.t).alt) + '</p>' : '') + (t.tg ? metSheet(e, r) : '') +
       (t.tg ? '' : '<p class="small muted">' + (ctx ? 'Trên đây là nghĩa thường gặp của <b>' + esc(e.hw) + '</b>; trong câu này từ mang nghĩa khác (xem ô phía trên).' : 'Nghĩa trong từ điển của từ này; trong câu có thể khác đôi chút — xem bản dịch câu.') + '</p>');
     else h += gl ? '<p class="vibox">' + esc(gl) + '</p>' : '<p class="vi">Chưa có mục cho từ này. Xem bản dịch cả câu bên dưới, hoặc mở từ điển.</p>';
     h += '<p class="small">' + cambA(e ? e.w : t.t) + (e ? ' · <a href="#" data-a="word" data-w="' + esc(e.w) + '">full entry</a>' : '') + '</p>';
@@ -1238,7 +1239,7 @@ window.addEventListener('resize', () => { if (sh) drawSheet(); });   // side pan
 A.navBack = () => history.back();
 A.navFwd = () => history.forward();
 A.closeSheet = closeSheet;
-A.shAdd = () => { const lem = sh.t.lem || EI.lemma(sh.t.t), e = lem && EI.W[lem]; if (e) EI.enroll(e.w, EI.today()); else EI.addMine(sh.r, sh.o.i, sh.j); EI.save(); drawSheet(); toast('Added. You will meet this word again in your reviews, inside this sentence.'); };
+A.shAdd = () => { const lem = sh.t.lem || EI.lem1(sh.t.t), e = lem && EI.W[lem]; if (e) EI.enroll(e.w, EI.today()); else EI.addMine(sh.r, sh.o.i, sh.j); EI.save(); drawSheet(); toast('Added. You will meet this word again in your reviews, inside this sentence.'); };
 A.shRm = () => { delete S.mine[sh.t.t.toLowerCase()]; EI.save(); drawSheet(); };
 A.mineRm = d => { delete S.mine[d.k]; EI.save(); render(); };
 /* ----- the story in six pictures: words of the story in the order they appear, as cues for retelling ----- */
@@ -1377,7 +1378,7 @@ function vSents() {
   return page('<div class="ph"><h1>How do people say it?</h1></div><p class="vi">Tìm trong mọi câu của web: gõ một từ hoặc cụm từ tiếng Anh để xem người ta dùng nó với từ nào, hoặc gõ tiếng Việt để xem câu tiếng Anh tương ứng.</p><label class="fq">' + ic('search') + '<input type="search" id="ssq" placeholder="depend on, chờ, …" autocomplete="off" autocapitalize="off" aria-label="Find sentences" value="' + esc(S.cur.q || '') + '"></label><div id="ssrows">' + sentRows() + '</div>');
 }
 const ssPaint = () => { const b = $('#ssrows'); if (b) b.innerHTML = sentRows(); };
-A.ssq = d => { const from = S.cur.v === 'sents' ? S.cur.from : d.from === 'desk' ? { v: 'desk' } : null; A.closeModal(); sentN = 20; go(Object.assign({ v: 'sents', q: d.q || '' }, from ? { from } : {})); if (!d.q) { const x = $('#ssq'); if (x) x.focus(); } };
+A.ssq = d => { const from = S.cur.v === 'sents' ? S.cur.from : d.from === 'desk' || d.from === 'mail' ? { v: d.from } : null; closeSheet(); A.closeModal(); sentN = 20; go(Object.assign({ v: 'sents', q: d.q || '' }, from ? { from } : {})); if (!d.q) { const x = $('#ssq'); if (x) x.focus(); } };
 A.ssMore = () => { sentN += 30; ssPaint(); };
 
 /* ================= writing: check my text, writing desk, write it back ================= */
@@ -1415,13 +1416,64 @@ A.ckLesson = d => { A.closeModal(); A.gram(d); };
 let deskT = ''; const deskO = new Set();
 document.addEventListener('toggle', e => { const d = e.target; if (d.dataset && d.dataset.phr != null) { if (d.open) deskO.add(+d.dataset.phr); else deskO.delete(+d.dataset.phr); } }, true);
 A.deskAdd = d => { const t = $('#deskt'), p = t.selectionEnd == null ? t.value.length : document.activeElement === t || t.dataset.used ? t.selectionEnd : t.value.length, a = t.value.slice(0, p), b = t.value.slice(p), sep = !a || /\n$/.test(a) ? '' : /^(Dear|Best)/.test(d.t) || /,$/.test(a) ? '\n' : ' ', add = sep + d.t; t.value = a + add + b; t.dataset.used = 1; t.selectionStart = t.selectionEnd = (a + add).length; deskT = t.value; toast('Added.'); };
+/* ================= read an email: a pasted text with meanings for words and expressions, what it asks for, and its dates (DECISIONS §79) ================= */
+let mlT = '', mlX = null, mlS = null, mlV = false;   // the text, what was found in it, the practice email it came from; memory only, never saved
+const mlTok = (o, i, j) => o.tk.map((t, k) => t.p || t.w ? '<span class="' + (t.p ? 'mp' : 'mw') + (t.d ? ' md' : '') + '" role="button" tabindex="0" data-a="mlW" data-i="' + i + '" data-j="' + j + '" data-k="' + k + '">' + esc(t.t) + '</span>' : t.d ? '<span class="md">' + esc(t.t) + '</span>' : esc(t.t)).join('');
+const mlAt = d => mlX.ps[+d.i][+d.j];
+const mlVi = o => { if (!mlS) return ''; for (const p of mlS.ps) for (const l of p) if (l[0].replace(/’/g, "'") === o.t) return l[1]; return ''; };
+function vMail() {
+  let h = '<div class="ph"><h1>Read an email</h1></div>';
+  if (!mlX) return page(h + '<p class="vi">Dán một email hoặc đoạn văn tiếng Anh bạn nhận được. Trang sẽ chỉ ra người ta nhờ bạn làm gì, hạn chót là khi nào, và nghĩa của từng từ, từng cụm hay dùng trong email. Mọi thứ chạy trên máy này: không gửi đi đâu, không lưu lại.</p><textarea id="mailt" rows="9" aria-label="The email" placeholder="Hi Kai, please find attached …">' + esc(mlT) + '</textarea><div class="rowg"><button class="btn primary" data-a="mlGo">Read it</button></div>' +
+    '<section class="plain"><h2>Practice emails</h2><p class="vi">Email mẫu tự soạn, giống email công việc thường gặp. Thử đọc trước khi dán email thật.</p>' + EI.MS2.map((m, i) => '<button class="li" data-a="mlSample" data-i="' + i + '"><span class="t">' + esc(m.title) + '</span><span class="m"><span class="vi">' + esc(m.vi) + '</span></span></button>').join('') + '</section>');
+  const x = mlX, li = o => '<li><p class="exq">' + mlTok(o, o.i, o.j) + '</p></li>', only = x.when.filter(o => !o.ask);
+  x.ps.forEach((p, i) => p.forEach((o, j) => { o.i = i; o.j = j; }));
+  h += '<section class="card mla"><h2>What they want from you</h2>' + (x.ask.length ? '<ol>' + x.ask.map(li).join('') + '</ol>' : '<p class="vi">Không thấy câu nào nhờ bạn làm gì.</p>') + (only.length ? '<h3>Other dates</h3><ul>' + only.map(li).join('') + '</ul>' : '') +
+    '<p class="small muted vi">Máy tìm theo dấu hiệu như please, could you, need, ngày giờ; nó không hiểu nội dung, nên vẫn hãy đọc cả email.</p></section>';
+  h += '<div class="rowg"><button class="btn icon" data-a="mlSay" aria-label="Hear the whole text">' + ic('phones') + '</button>' + (mlS ? '<button class="btn' + (mlV ? ' on' : '') + '" data-a="mlVi">Tiếng Việt</button>' : '') + '<button class="btn" data-a="mlReply">Write a reply</button><button class="btn ghost" data-a="mlNew">Another text</button></div>' +
+    '<p class="vi small">Bấm vào từ để xem nghĩa. Cụm <span class="mp">gạch chân</span> có nghĩa riêng; <span class="md">nền vàng</span> là ngày giờ, hạn chót.</p><section class="mltext">' + x.ps.map((p, i) => '<p>' + p.map((o, j) => '<span class="mls' + (o.ask ? ' ask' : '') + '">' + mlTok(o, i, j) + '</span>' + (mlV && mlVi(o) ? ' <span class="viline">' + esc(mlVi(o)) + '</span>' : '')).join(' ') + '</p>').join('') + '</section>';
+  const ph = [...new Set(x.ps.flat().flatMap(o => o.tk.filter(t => t.p).map(t => t.p)))], nw = [], seen = new Set();
+  x.words.forEach(w => { const l = EI.look(w); if (!l || l.basic || !/^[a-z]/.test(w) || seen.has(l.base)) return; seen.add(l.base); const st = l.e ? EI.status(l.e.w) : 'New'; if (st === 'New' && !(l.e && l.alt)) nw.push([l, w]); });
+  const row = (a, b, n, say) => '<div class="phl"><div class="pht"><b>' + esc(a) + '</b><span class="vi">' + esc(b) + (n ? '<br><small>' + esc(n) + '</small>' : '') + '</span></div><button class="btn icon ghost wsay" data-a="say" data-t="' + esc(say || a) + '" aria-label="Hear it">' + ic('phones') + '</button></div>';
+  if (ph.length) h += '<section class="plain"><h2>Expressions in this text</h2>' + ph.map(p => row(p.w, p.vi, p.note)).join('') + '</section>';
+  if (nw.length) h += '<section class="plain"><h2>Words you have not learned here yet</h2><div class="rowg">' + nw.slice(0, 24).map(([l, w]) => '<button class="chip" data-a="mlWord" data-w="' + esc(w) + '">' + esc(l.base) + '</button>').join('') + '</div>' + (nw.length > 24 ? '<p class="small muted">and ' + (nw.length - 24) + ' more in the text</p>' : '') + '</section>';
+  return page(h);
+}
+const mlOpen = (t, s) => { mlT = t; mlS = s || null; mlV = false; mlX = EI.mailRead(t); };
+A.mail = () => go({ v: 'mail', from: S.cur.v });
+A.mlGo = () => { const t = $('#mailt').value; if (!t.trim()) { toast('Paste a text first.'); return; } mlOpen(t); render(); $('#main').scrollTop = 0; };
+A.mlSample = d => { const m = EI.MS2[+d.i]; mlOpen(m.ps.map(p => p.map(l => l[0] + (/,$/.test(l[0]) ? '\n' : ' ')).join('')).join('\n'), m); render(); $('#main').scrollTop = 0; };
+A.mlNew = () => { mlT = ''; mlX = mlS = null; render(); $('#main').scrollTop = 0; };
+A.mlVi = () => { mlV = !mlV; keep(); };
+A.mlSay = () => { const xs = mlX.ps.flat().map(o => o.t); let i = 0; const nx = () => { if (S.cur.v === 'mail' && i < xs.length) EI.audio.say(xs[i++], { onend: ok => { if (ok) nx(); } }); }; nx(); };
+// the reply starts with a greeting to the sender (a short last line such as “Sarah”) and one line for each thing that was asked
+A.mlReply = () => { const ls = mlX.ps.map(p => p.map(o => o.t).join(' ')), nm = ls.slice(-3).reverse().map(l => (l.match(/^(?:[^,]{3,30}, )?([A-Z][a-z]+(?: [A-Z][a-z]+)?)$/) || [])[1]).find(Boolean), short = t => t.length > 110 ? t.slice(0, 107) + '…' : t;
+  const t = 'Dear ' + (nm || '[Name]') + ',\n\nThank you for your email.\n\n' + mlX.ask.map((o, i) => (mlX.ask.length > 1 ? i + 1 + '. ' : '') + '“' + short(o.t) + '”\n[Your answer]\n').join('\n') + (mlX.ask.length ? '\n' : '[Your text]\n\n') + 'Please let me know if you have any questions.\n\nBest regards,\n[Your name]';
+  deskT = deskT.trim() ? deskT.trimEnd() + '\n\n-----\n\n' + t : t; CK = null; go({ v: 'desk', from: 'mail' }); };
+let mlQ = null;   // the word or expression in the panel
+function mlSheet() {
+  const { o, t, w } = mlQ, close = '<div class="rowg"><span style="flex:1"></span><button class="btn icon ghost" data-a="closeSheet" aria-label="Close">' + ic('x') + '</button></div>'; let h = '';
+  if (t && t.p) h = '<div class="rowg"><span class="sw">' + esc(t.t) + '</span><button class="btn icon" data-a="say" data-t="' + esc(t.t) + '" aria-label="Hear it">' + ic('phones') + '</button></div><p class="vibox">' + esc(t.p.vi) + '</p>' + (t.p.note ? '<p class="vi">' + esc(t.p.note) + '</p>' : '') + '<div class="rowg">' + t.t.split(/\s+/).filter(z => /^[A-Za-z][a-z'-]{2,}$/.test(z) && EI.look(z)).map(z => '<button class="chip" data-a="mlWord" data-w="' + esc(z) + '">' + esc(z) + '</button>').join('') + '</div>';
+  else { const l = EI.look(w), e = l && l.e;
+    h = '<div class="rowg"><span class="sw">' + esc(w) + '</span>' + (e ? '<span class="ipa">' + esc(e.ipa) + '</span>' : '') + '<button class="btn icon" data-a="say" data-t="' + esc(w) + '" aria-label="Hear the word">' + ic('phones') + '</button></div>' + (l && l.base !== w.toLowerCase() ? '<p class="small muted">form of <b>' + esc(l.base) + '</b></p>' : '');
+    if (e) h += '<p class="vibox">' + esc(e.vi) + '</p>' + (l.alt ? '<p class="vi">Nghĩa hay gặp khác: ' + esc(l.alt) + '</p>' : '') + '<p class="def">' + esc(e.def) + '</p>'; else h += l ? '<p class="vibox">' + esc(l.vi) + '</p>' : '<p class="vi">Có thể là tên riêng, hoặc từ chưa có trong web.</p>';
+    h += '<p class="small">' + cambA(e ? e.w : l ? l.base : w) + (e ? ' · <a href="#" data-a="word" data-w="' + esc(e.w) + '">full entry</a>' : '') + '</p>';
+    if (e) { const st = EI.status(e.w); h += st === 'New' ? '<div><button class="btn" data-a="mlAdd" data-w="' + esc(e.w) + '">' + ic('star') + 'Add to my review</button></div>' : '<p class="small muted"><i class="st ' + st + '"></i> ' + (st === 'Known' ? 'Marked as Known' : 'In your review plan · ' + st) + '</p>'; }
+  }
+  if (o) h += '<p class="exq">' + esc(o.t) + '</p>' + (mlVi(o) ? '<p class="viline">' + esc(mlVi(o)) + '</p>' : '') + '<div class="rowg"><button class="btn icon" data-a="say" data-t="' + esc(o.t) + '" aria-label="Hear this sentence">' + ic('phones') + '</button></div>';
+  h += '<div class="rowg"><button class="btn ghost small" data-a="ssq" data-q="' + esc(t ? t.t : w) + '" data-from="mail">' + ic('search') + 'More sentences with it</button></div>';
+  const s = $('#sheet'); s.innerHTML = '<div class="sheet" role="dialog" aria-label="Meaning">' + close + h + '</div>'; s.hidden = false;
+}
+A.mlW = d => { const o = mlAt(d), t = o.tk[+d.k]; mlQ = t.p ? { o, t } : { o, w: t.t }; mlSheet(); };
+A.mlWord = d => { mlQ = { o: mlQ && !$('#sheet').hidden ? mlQ.o : null, w: d.w }; mlSheet(); };
+A.mlAdd = d => { EI.enroll(d.w, EI.today()); EI.save(); mlSheet(); toast('Added to your review plan.'); };
+const mailCard = () => '<section class="card"><h2>Read an email</h2><p class="vi">Dán email tiếng Anh bạn nhận được: xem người ta nhờ gì, hạn chót khi nào, nghĩa của từng từ và từng cụm.</p><div><button class="btn primary" data-a="mail">Read an email</button></div></section>';
 function vCareer() {
   const rs = EI.R.filter(r => r.level === CAR);
-  return '<div class="page wide"><div class="ph"><h1>Career</h1></div><p class="vi">' + rs.length + ' bài đọc cho công việc đo lường và phỏng vấn, đọc theo thứ tự nào cũng được. Mỗi bài có từ vựng đo lường mới.</p>' + deskCard() + '<div class="covs">' + rs.map(r => cover(r)).join('') + '</div></div>';
+  return '<div class="page wide"><div class="ph"><h1>Career</h1></div><p class="vi">' + rs.length + ' bài đọc cho công việc đo lường và phỏng vấn, đọc theo thứ tự nào cũng được. Mỗi bài có từ vựng đo lường mới.</p><div class="two">' + mailCard() + deskCard() + '</div>' + '<div class="covs">' + rs.map(r => cover(r)).join('') + '</div></div>';
 }
 function vDesk() {
   return page('<div class="ph"><h1>Writing desk</h1></div><p class="vi">Dán hoặc viết một email, một đoạn báo cáo. Máy tìm các lỗi người Việt hay mắc và lỗi chính tả ngay trên thiết bị này: không gửi đi đâu, không lưu lại, không chấm điểm.</p><textarea id="deskt" rows="10" aria-label="Your text" placeholder="Dear Ms. Lee, …">' + esc(deskT) + '</textarea>' + ckBtn('deskt') +
-    '<div class="rowg"><button class="btn" data-a="deskCopy">Copy the text</button><button class="btn ghost" data-a="deskClear">Clear</button><button class="btn ghost" data-a="ssq" data-from="desk">' + ic('search') + 'How do people say it?</button></div>' +
+    '<div class="rowg"><button class="btn" data-a="deskCopy">Copy the text</button><button class="btn ghost" data-a="deskClear">Clear</button><button class="btn ghost" data-a="ssq" data-from="desk">' + ic('search') + 'How do people say it?</button><button class="btn ghost" data-a="mail">Read an email</button></div>' +
     '<section class="plain"><h2>Lines for work emails</h2><p class="vi">Bấm một câu để đưa vào chỗ con trỏ trong bài; phần trong [ngoặc vuông] thay bằng số liệu của bạn.</p>' + EI.PH.map((g, i) => '<details class="card phr"' + (deskO.has(i) ? ' open' : '') + ' data-phr="' + i + '"><summary><b>' + esc(g.title) + '</b> <span class="vi">' + esc(g.vi) + '</span></summary>' + g.ls.map(l => '<div class="phl"><button data-a="deskAdd" data-t="' + esc(l[0]) + '"><b>' + esc(l[0]) + '</b><span class="vi">' + esc(l[1]) + '</span></button><button class="btn icon ghost wsay" data-a="say" data-t="' + esc(l[0].replace(/[[\]]/g, '')) + '" aria-label="Hear the sentence">' + ic('phones') + '</button></div>').join('') + '</details>').join('') + '</section>' + backShelf());
 }
 A.deskCopy = () => { const t = $('#deskt').value; if (navigator.clipboard) navigator.clipboard.writeText(t).then(() => toast('Copied.'), () => toast('Copy was blocked. Select the text and copy it yourself.')); };
@@ -1624,7 +1676,7 @@ A.sGo = d => { A.closeModal(); if (d.k === 'r') A.openR({ id: d.id }); else if (
 /* ================= events ================= */
 const vLv = () => ((S.cur.v === 'vocab' || S.cur.v === 'scan') && S.cur.lv) || lastLv || 'A2';
 A.go = d => go(d.v === 'vocab' ? { v: 'vocab', lv: vLv(), per: 20, pg: 1 } : d.v === 'scan' ? { v: 'scan', lv: vLv() } : d.v === 'career' ? { v: 'reading', level: CAR } : d.v === 'reading' ? { v: 'reading' } : { v: d.v });
-A.back = () => { const c = S.cur; if (c.v === 'vocab') go(Object.assign({}, c, { w: null })); else if (c.v === 'grammar') go({ v: 'grammar' }); else if (c.v === 'reading') c.level === CAR ? go({ v: 'reading', level: CAR }) : c.tr && c.rid ? A.trail({ id: c.tr }) : c.tid ? A.libTab({ t: 'trails' }) : (go({ v: 'reading', tab: c.from || 'stories' }), ($('#main').scrollTop = libPos[c.from || 'stories'] || 0)); else if (c.v === 'listen' && c.tr) A.trail({ id: c.tr }); else if (c.v === 'sounds') go(c.s ? { v: 'sounds' } : { v: 'vocab', lv: vLv(), per: 20, pg: 1 }); else if (c.v === 'sents' && c.from) go(c.from); else if (c.v === 'nums' || c.v === 'sents') go({ v: 'vocab', lv: vLv(), per: 20, pg: 1 }); else if (c.v === 'mix') go(c.g ? { v: 'mix' } : { v: 'vocab', lv: vLv(), per: 20, pg: 1 }); else if (c.v === 'themes') go(c.t ? { v: 'themes' } : { v: 'vocab', lv: vLv(), per: 20, pg: 1 }); else if (c.v === 'desk') go({ v: 'progress', tab: 'writing' }); else if (c.v === 'back') go(c.from === 'reading' ? { v: 'reading', level: EI.rById(c.rid).level, rid: c.rid } : c.from === 'desk' ? { v: 'desk' } : { v: 'progress', tab: 'writing' }); else if (c.v === 'scan') go({ v: 'vocab', lv: vLv(), per: 20, pg: 1 }); else go({ v: 'today' }); };
+A.back = () => { const c = S.cur; if (c.v === 'vocab') go(Object.assign({}, c, { w: null })); else if (c.v === 'grammar') go({ v: 'grammar' }); else if (c.v === 'reading') c.level === CAR ? go({ v: 'reading', level: CAR }) : c.tr && c.rid ? A.trail({ id: c.tr }) : c.tid ? A.libTab({ t: 'trails' }) : (go({ v: 'reading', tab: c.from || 'stories' }), ($('#main').scrollTop = libPos[c.from || 'stories'] || 0)); else if (c.v === 'listen' && c.tr) A.trail({ id: c.tr }); else if (c.v === 'sounds') go(c.s ? { v: 'sounds' } : { v: 'vocab', lv: vLv(), per: 20, pg: 1 }); else if (c.v === 'sents' && c.from) go(c.from); else if (c.v === 'mail') { if (mlX) { mlX = mlS = null; render(); $('#main').scrollTop = 0; } else go(c.from === 'desk' ? { v: 'desk' } : { v: 'reading', level: CAR }); } else if (c.v === 'desk' && c.from === 'mail') go({ v: 'mail' }); else if (c.v === 'nums' || c.v === 'sents') go({ v: 'vocab', lv: vLv(), per: 20, pg: 1 }); else if (c.v === 'mix') go(c.g ? { v: 'mix' } : { v: 'vocab', lv: vLv(), per: 20, pg: 1 }); else if (c.v === 'themes') go(c.t ? { v: 'themes' } : { v: 'vocab', lv: vLv(), per: 20, pg: 1 }); else if (c.v === 'desk') go({ v: 'progress', tab: 'writing' }); else if (c.v === 'back') go(c.from === 'reading' ? { v: 'reading', level: EI.rById(c.rid).level, rid: c.rid } : c.from === 'desk' ? { v: 'desk' } : { v: 'progress', tab: 'writing' }); else if (c.v === 'scan') go({ v: 'vocab', lv: vLv(), per: 20, pg: 1 }); else go({ v: 'today' }); };
 const runOf = el => { const qc = el.closest && el.closest('.qcard[data-q]'); return qc ? runs.get(qc.dataset.q) || null : null; };
 document.addEventListener('click', e => {
   if (lp.fired) { lp.fired = false; e.preventDefault(); return; }
@@ -1648,7 +1700,7 @@ document.addEventListener('contextmenu', e => { if (e.target.closest && e.target
 document.addEventListener('input', e => {
   const t = e.target;
   if (t.id === 'lq') { lib().q = t.value; libN = LIBN; $('#libg').innerHTML = libGrid(); EI.save(); }
-  else if (t.id === 'deskt') deskT = t.value;
+  else if (t.id === 'deskt') deskT = t.value; else if (t.id === 'mailt') mlT = t.value;
   else if (t.dataset.bk != null) bkRead();
   else if (t.id === 'sq') paintSearch(t.value);
   else if (t.id === 'ssq') { S.cur.q = t.value; sentN = 20; clearTimeout(ssT); ssT = setTimeout(ssPaint, 220); }

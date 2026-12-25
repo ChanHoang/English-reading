@@ -36,6 +36,7 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 | v0.24 | Dùng cho đúng | Mix-ups (từ hay nhầm), Numbers (đọc và nghe số), loại lỗi hay lặp lại khi viết, tải trước giọng đọc (`DECISIONS.md` §71) | Xong (2026-12-25) |
 | v0.25 | Viết cho tự nhiên | Tìm câu: từ này đi với từ nào, câu tiếng Việt này nói sao bằng tiếng Anh, trong 26.000 câu của web (`DECISIONS.md` §74) | Xong (2026-12-25) |
 | v0.26 | Máy đọc kỹ hơn | Check my text: thêm khoảng 215 luật cho lỗi người Việt hay mắc, 202 câu kiểm thử (`DECISIONS.md` §76) | Xong (2026-12-25) |
+| v0.27 | Đọc email thật | Read an email: việc được nhờ, hạn chót, cụm từ email và nghề; nghĩa cho hơn 1.000 từ cơ bản khi bấm trong bài (`DECISIONS.md` §79) | Xong (2026-12-25) |
 
 **Pass 3** (chủ dự án, 2026-11-29): giữ nguyên số từ của mỗi bài Pass 1; thay vì giảm từ, thêm một lượt chuyện mới chỉ dùng từ đã học, chọn chuyện lạ và có ích để đọc thấy hứng thú. Quy định ở `tasks/v0.11.md`.
 
@@ -157,3 +158,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.26** (2026-12-25): **Check my text** đọc kỹ hơn: thêm khoảng 215 luật cho giới từ, be + động từ, to, câu hỏi trong câu, số ít số nhiều và câu email công việc (`DECISIONS.md` §76).
 - **v0.26.1** (2026-12-25): Check my text: nút Real sentences cho xem câu thật dùng cụm đã sửa (`DECISIONS.md` §77).
 - **v0.26.2** (2026-12-25): Check my text: thêm khoảng 30 luật nữa (thì quá khứ có mốc thời gian, will be + động từ, these + số ít…) (`DECISIONS.md` §78).
+- **v0.27** (2026-12-25): **Read an email**: dán email nhận được để xem người ta nhờ gì, hạn chót khi nào, nghĩa từng từ và cụm từ; mở sẵn thư trả lời. Mọi từ cơ bản trong bài đọc nay bấm vào đều có nghĩa; sửa lỗi asked hiện nghĩa của as (`DECISIONS.md` §79).

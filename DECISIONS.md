@@ -921,3 +921,11 @@ Yêu cầu của chủ dự án và cách làm:
 
 - Viết thêm hai đoạn văn mới (40 câu công việc rời và 15 câu nhật ký), xem máy bỏ sót gì rồi thêm khoảng 30 luật: thì quá khứ có mốc thời gian, will be + động từ, be + often, these + số ít, because of + mệnh đề. Trước khi thêm luật, máy bắt được khoảng 40% trong hai đoạn này.
 - `tools/test-check.js` nay có 249 câu.
+
+## 79. v0.27: đọc email nhận được, và nghĩa cho mọi từ (2026-12-25)
+
+- **Read an email** (Career, Writing desk): dán một email tiếng Anh. Trang liệt kê các câu nhờ người đọc làm gì, tô ngày giờ và hạn chót, gạch chân 229 cụm hay dùng trong email và trong nghề (`data/mail.js`), bấm từ nào cũng có nghĩa. **Write a reply** mở Writing desk với lời chào đúng tên và một chỗ trả lời cho từng câu hỏi. Sáu email mẫu tự soạn có bản dịch.
+- Riêng tư: văn bản dán vào chỉ nằm trong bộ nhớ của trang, không lưu, không đồng bộ, không gửi đi.
+- Máy tìm theo dấu hiệu (please, could you, need, ngày giờ), không hiểu nội dung; trang nói rõ điều này.
+- **Nghĩa cho từ cơ bản** (`data/basic.js`, hơn 1.000 từ): trước đây bấm also, however, enough… trong bài đọc thì hiện “Chưa có mục cho từ này”. `EI.look(từ)` tìm lần lượt: bộ từ, từ cơ bản, chú giải của mọi bài; bỏ đuôi và dạng bất quy tắc khi cần.
+- Sửa lỗi cũ: bấm **asked** hiện nghĩa của *as*, **added** hiện *ad*, **painted** hiện *pain* (hơn 400 chỗ trong các bài). Nay chỉ bỏ phụ âm đôi khi đúng là phụ âm đôi (stopped → stop).

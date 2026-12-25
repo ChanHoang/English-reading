@@ -477,3 +477,8 @@ details.note summary{cursor:pointer;font-weight:600}
 .qcard:has(.spotr)~.qcard:has(.spotr)>.eyebrow{display:none}
 /* sentence search */
 .ssr{display:grid;gap:1.1rem;margin-top:.6rem} .ssr p{margin:0} .ssr .vi{margin-top:.2rem}
+
+/* read an email */
+.mltext{font-family:var(--font-read);font-size:1.06em;line-height:1.75;display:grid;gap:.7rem} .mltext p{margin:0;overflow-wrap:anywhere} .mltext .viline{display:block;font-family:var(--font-ui);font-size:.88em;line-height:1.5;margin:.1rem 0 .5rem}
+.mw,.mp{cursor:pointer;border-radius:.2rem} .mw:hover,.mp:hover{background:var(--sel,rgba(0,120,110,.14))} .mp{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.22em;text-decoration-color:var(--accent)} .md{background:var(--hl,#ffe08a);color:var(--hl-ink,#1d1d1d)} .mla ol,.mla ul{margin:0;padding-left:1.3rem;display:grid;gap:.5rem} .mla li .exq{margin:0} .mla h3{margin:.4rem 0 0;font-size:1em}
+.pht{flex:1;min-width:0;padding:.5rem 0} .pht .vi{display:block}

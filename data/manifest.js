@@ -585,5 +585,7 @@ EI.files = [
   'data/phrases.js',
   'data/mixups.js',
   'data/numbers.js',
+  'data/basic.js',
+  'data/mail.js',
   'audio/index.js'
 ];

@@ -1141,4 +1141,26 @@ chat: Diệu
 - Keep it short: “Something is strange somewhere.” They’ll understand. | Sai: quá mơ hồ.
 - Write only that you’re not responsible, so nobody can blame you afterwards. | Sai: mục đích là ngăn tai nạn.
 = Done. I sent it, and I put a note in my calendar for Monday.
+# b2-p2-36
+fix: The Silver Bridge opened in 1928. It hung from two [cables|chains|ropes|arches|Cầu treo trên hai sợi xích.], and each link had only two steel bars. The steel was new and very [weak|strong|heavy|cheap|Thép mới bền gấp khoảng hai lần.], so the designers thought that two bars were enough.
+On December 15, 1967, the bridge fell into the river. It was not overloaded: the load was less than [twice|half|ten times|a tenth of|Chưa tới một nửa mức thiết kế.] of what it could carry. The cause was a crack in one bar, only about three [centimeters|millimeters|meters|inches|Vết nứt sâu khoảng 3 mm.] deep. It was impossible to see it without taking the joint apart. After that, the United States made national rules for [building|inspecting|painting|selling|Tiêu chuẩn quốc gia về kiểm tra cầu.] bridges.
+# b2-p2-37
+ev: A drug company needs a cream that is always equally strong. / The peppers are dried and left in alcohol. / Sugar water is added until most of the tasters feel nothing. / A machine takes over the measuring. / Growers begin to break one record after another.
+chat: Thảo
+> We have to decide which lemon tea is sweeter. Everybody in the team gives a different score from 1 to 10!
+- Then take the highest score. The person who gives it has the best tongue in the team. | Sai: không có cơ sở.
++ Stop asking for scores. Add water step by step, and ask only: “Can you still taste sugar?” | Đúng: câu hỏi có/không như Scoville.
+- Ask them again every five minutes. The tongue becomes more exact when it is tired. | Sai: thần kinh mệt thì thôi báo cáo.
+> Good idea! Can one person do all the tests?
++ Better use five people, and give them a break. A tired mouth stops reporting. | Đúng: năm người nếm, và lưỡi mệt dần.
+- Yes, because all people feel exactly the same thing when they eat or drink. | Sai: mỗi người cảm nhận khác nhau.
+- Yes, but only someone who eats very hot food every day, because he feels more. | Sai ngược: người ăn cay hằng ngày cảm nhận ít hơn.
+> My boss says that a machine could do it. Then our numbers would be useless, right?
+- Right. When machines came, everybody stopped using Scoville’s units at once. | Sai: đơn vị vẫn được dùng.
+- Machines can’t measure food, so tell your boss to forget it. | Sai: từ thập niên 1980 máy đo được capsaicin.
++ Not at all. Machines measure peppers today, but the results are still given in the old units. | Đúng: kết quả máy đổi sang đơn vị Scoville.
+= Perfect. I’ll name the unit after myself.
+# b2-p2-38
+fix: Earl Tupper’s plastic bowls were excellent, but they did not sell well in [homes|stores|schools|hotels|Chúng nằm trên kệ cửa hàng.]. The problem was the lid: you had to let a little [water|air|soup|light|Phải cho một chút không khí thoát ra.] out before it worked. Brownie Wise showed people how to do this at parties in their own homes.
+In 1951, Tupper took the bowls out of the shops and made her [his secretary|vice president|his driver|a model|Bà thành phó chủ tịch.]. She was the first woman on the cover of Business Week. But in 1958 she [left happily|was dismissed|bought the company|retired early|Bà bị sa thải.]. She had no contract, and she owned [half|no part|all|most|Bà không có cổ phần nào.] of the company.
 `);

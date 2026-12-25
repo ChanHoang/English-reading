@@ -62,7 +62,8 @@ EI.reading({
     [
       ["And what did he do with his secret?", "Và ông làm gì với bí quyết của mình?"],
       ["He gave it away.", "Ông cho không nó."],
-      ["Two times a year, he held a big market on his land, and farmers from more than 100 villages brought seeds and talked about what worked.", "Mỗi năm hai lần, ông mở một phiên chợ lớn trên đất của mình, và nông dân từ hơn 100 ngôi làng mang hạt giống tới và nói chuyện về cách nào có hiệu quả."],
+      ["Two times a year, he held a big market on his land.", "Mỗi năm hai lần, ông mở một phiên chợ lớn trên đất của mình."],
+      ["Farmers from more than 100 villages brought seeds and talked about what worked.", "Nông dân từ hơn 100 ngôi làng mang hạt giống tới và nói chuyện về cách nào có hiệu quả."],
       ["He also rode from village to village on his motorcycle and showed people how to dig.", "Ông còn đi xe máy từ làng này sang làng khác và chỉ mọi người cách đào hố."],
       ["Even the president of the country came and asked him about his work.", "Ngay cả tổng thống cũng tới và hỏi ông về công việc của ông."],
       ["{Finally=finally}, the world heard about him.", "Cuối cùng, thế giới cũng biết tới ông."],

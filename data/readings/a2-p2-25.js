@@ -40,7 +40,8 @@ EI.reading({
       ["At that time, the big {baseball} teams had only white players.", "Thời đó, các đội bóng chày lớn chỉ có cầu thủ da trắng."],
       ["Black players had their own teams, and Robinson played for one of them, the Kansas City Monarchs.", "Cầu thủ da đen có đội riêng, và Robinson chơi cho một đội trong số đó, Kansas City Monarchs."],
       ["Branch Rickey, the {president} of the Brooklyn Dodgers, had a {goal}: he wanted to bring a Black player into the major leagues.", "Branch Rickey, chủ tịch đội Brooklyn Dodgers, có một mục tiêu: ông muốn đưa một cầu thủ da đen vào các giải đấu lớn."],
-      ["He knew that people would {shout} at the player and treat him {badly}, so he wanted a man who would not answer with his fists.", "Ông biết người ta sẽ la hét và đối xử tệ với cầu thủ đó, nên ông muốn một người sẽ không đáp trả bằng nắm đấm."],
+      ["He knew that people would {shout} at the player and treat him {badly}.", "Ông biết người ta sẽ la hét và đối xử tệ với cầu thủ đó."],
+      ["So he wanted a man who would not answer with his fists.", "Vì vậy ông muốn một người sẽ không đáp trả bằng nắm đấm."],
       ["In October 1945, the {president} of the Dodgers signed Robinson, first for the team’s club in Montreal.", "Tháng 10 năm 1945, chủ tịch đội Dodgers ký hợp đồng với Robinson, đầu tiên cho câu lạc bộ của đội ở Montreal."]
     ],
     [

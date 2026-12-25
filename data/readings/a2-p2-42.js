@@ -69,7 +69,8 @@ EI.reading({
     [
       ["The package shows something about the internet, too.", "Gói này cũng cho thấy một điều về internet."],
       ["We think that the internet is made of cables and machines.", "Ta nghĩ internet được làm từ dây cáp và máy móc."],
-      ["In Cuba, it was made of people: one chose the films, one made the {copies=copy}, and one walked to your door and asked, “What would you like next week?”", "Ở Cuba, nó được làm từ con người: một người chọn phim, một người sao chép, và một người đi bộ tới cửa nhà bạn và hỏi: “Tuần sau anh chị muốn gì?”"]
+      ["In Cuba, it was made of people: one chose the films, and one made the {copies=copy}.", "Ở Cuba, nó được làm từ con người: một người chọn phim, và một người sao chép."],
+      ["One walked to your door and asked, “What would you like next week?”", "Một người đi bộ tới cửa nhà bạn và hỏi: “Tuần sau anh chị muốn gì?”"]
     ]
   ],
   gloss: { 'don’t': 'không', 'messages': 'tin nhắn', 'policeman': 'cảnh sát', 'makers': 'người làm ra', 'folders': 'thư mục', 'drive': 'ổ đĩa', 'drives': 'ổ đĩa', 'files': 'tệp', 'wi-fi': 'mạng không dây', 'advertisements': 'quảng cáo', 'rope': 'dây thừng', 'balcony': 'ban công', 'stairs': 'cầu thang', 'cables': 'dây cáp', 'religion': 'tôn giáo', 'politics': 'chính trị', 'package': 'gói hàng', 'law': 'luật', 'reporter': 'phóng viên', 'television': 'ti vi', 'boats': 'thuyền', 'dreams': 'giấc mơ', 'motorcycles': 'xe máy', 'customers': 'khách hàng', 'villages': 'làng' },

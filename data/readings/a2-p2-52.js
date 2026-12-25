@@ -17,7 +17,8 @@ EI.reading({
     ],
     [
       ["Who had this strange idea?", "Ai nghĩ ra ý tưởng lạ này?"],
-      ["The railway line from Bergen to Oslo was 100 years old that year, and people at the TV station wanted to do something for its birthday.", "Năm đó, tuyến đường sắt từ Bergen tới Oslo tròn 100 tuổi, và những người ở đài truyền hình muốn làm gì đó cho sinh nhật của nó."],
+      ["The railway line from Bergen to Oslo was 100 years old that year.", "Năm đó, tuyến đường sắt từ Bergen tới Oslo tròn 100 tuổi."],
+      ["People at the TV station wanted to do something for its birthday.", "Những người ở đài truyền hình muốn làm gì đó cho sinh nhật của nó."],
       ["They were talking about it over lunch.", "Họ nói về chuyện đó trong bữa trưa."],
       ["Somebody asked: why not show the trip?", "Có người hỏi: sao ta không chiếu chuyến đi?"],
       ["Not the best ten minutes, but all of it, minute by minute.", "Không phải mười phút hay nhất, mà là tất cả, từng phút một."],

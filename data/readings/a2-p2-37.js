@@ -28,7 +28,8 @@ EI.reading({
       ["A young man who had breathed the gas hit his leg hard on a wooden bench, and his leg was bleeding.", "Một chàng trai đã hít khí đập mạnh chân vào một chiếc ghế dài bằng gỗ, và chân anh ta chảy máu."],
       ["But he did not seem to feel any pain.", "Nhưng anh ta dường như không thấy đau chút nào."],
       ["Wells had an idea.", "Wells nảy ra một ý tưởng."],
-      ["After the show, he asked Colton a question: why can a man not have a tooth taken out with this gas and not feel it?", "Sau buổi diễn, ông hỏi Colton một câu: tại sao một người không thể được nhổ răng với khí này mà không thấy đau?"],
+      ["After the show, he asked Colton a question.", "Sau buổi diễn, ông hỏi Colton một câu."],
+      ["Why can a man not have a tooth taken out with this gas and not feel it?", "Tại sao một người không thể được nhổ răng với khí này mà không thấy đau?"],
       ["Colton did not know the answer, because he had never thought about it.", "Colton không biết câu trả lời, vì ông chưa bao giờ nghĩ đến điều đó."]
     ],
     [
@@ -75,7 +76,7 @@ EI.reading({
   practiceNote: 'Bài kể chuyện có thật về Horace Wells, nha sĩ ở Hartford (Mỹ): ngày 10/12/1844 ông xem buổi biểu diễn khí gây cười của Gardner Colton, thấy một người bị thương mà không đau; hôm sau ông tự thử, được John Riggs nhổ răng khôn mà không đau. Buổi trình diễn ở Boston tháng 1/1845 thất bại vì bệnh nhân kêu lên; năm 1846 William Morton thành công với ê-te. Từ ôn lại: dentist (gặp lại nhẹ: cry). Ngữ pháp: quá khứ đơn, mệnh đề quan hệ who, bị động, as … as, so.',
   practice: [
     { t: 'mc', k: 'c:main', q: 'What is the story mainly about?', o: [['A dentist who tried to use laughing gas to stop pain', 'Đúng: Horace Wells và khí gây cười.'], ['The history of Boston', 'Sai: Boston chỉ là nơi diễn ra buổi trình diễn.'], ['How to become a showman', 'Sai: Colton chỉ là người làm trò.']], a: 0, why: 'Ý chính: Wells và khí gây cười.', ref: 'One young dentist in America wanted to change this.' },
-    { t: 'mc', k: 'c:idea', q: 'What gave Wells his idea?', o: [['A young man hit his leg and was bleeding, but he did not seem to feel pain.', 'Đúng: đoạn 3.'], ['A patient asked him for the gas.', 'Sai.'], ['He read about it in a book.', 'Sai: bài không nói vậy.']], a: 0, why: 'Thấy người bị thương mà không đau.', ref: 'But he did not seem to feel any pain.' },
+    { t: 'mc', k: 'c:idea', q: 'What gave Wells his idea?', o: [['A young man hit his leg and was bleeding, but he did not seem to feel pain.', 'Đúng: đoạn 3.'], ['A patient asked him for the gas.', 'Sai.'], ['He read about the gas in a book that his teacher had given him many years before.', 'Sai: bài không nói vậy.']], a: 0, why: 'Thấy người bị thương mà không đau.', ref: 'But he did not seem to feel any pain.' },
     { t: 'mc', k: 'c:test', q: 'Who was the first patient in Wells’s test?', o: [['Wells himself', 'Đúng: Riggs nhổ răng khôn của Wells.'], ['Gardner Colton', 'Sai: Colton mang khí đến.'], ['A medical student', 'Sai: đó là ở Boston sau này.']], a: 0, why: 'Tự thử trên mình.', ref: 'Wells decided to test the idea on himself.' },
     { t: 'mc', k: 'c:boston', q: 'Why did the students shout “Humbug!”?', o: [['The patient cried out, so they thought the gas did not work.', 'Đúng: đoạn 5.'], ['Wells forgot the gas.', 'Sai.'], ['The patient laughed too much.', 'Sai.']], a: 0, why: 'Bệnh nhân kêu lên.', ref: 'But the patient cried out loudly.' },
     { t: 'mc', k: 'c:tf', q: 'True or false? “The patient in Boston later said that he really felt a lot of pain.”', o: [['True', 'Sai: anh ta nói thật ra không thấy đau.'], ['False', 'Đúng: nhưng không ai nghe.']], a: 1, why: 'Lời kể sau đó của bệnh nhân.', ref: 'the patient said that he did not really feel pain' },

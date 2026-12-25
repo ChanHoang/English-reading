@@ -29,7 +29,8 @@ EI.reading({
       ["Abel Cruz knows this life.", "Abel Cruz hiểu cuộc sống này."],
       ["As a boy, he lived in the mountains near Cusco.", "Hồi nhỏ, ông sống ở vùng núi gần Cusco."],
       ["He had to walk for more than an hour every day to the nearest {source} of water.", "Mỗi ngày ông phải đi bộ hơn một tiếng tới nguồn nước gần nhất."],
-      ["Later, he became an engineer, but when he moved to Lima, he lived on a dry hill, and he had to buy water from a truck.", "Sau này ông thành kỹ sư, nhưng khi chuyển tới Lima, ông sống trên một ngọn đồi khô, và phải mua nước từ xe tải."],
+      ["Later, he became an engineer.", "Sau này ông thành kỹ sư."],
+      ["But when he moved to Lima, he lived on a dry hill, and he had to buy water from a truck.", "Nhưng khi chuyển tới Lima, ông sống trên một ngọn đồi khô, và phải mua nước từ xe tải."],
       ["He looked at the {empty} buckets, and he looked at the gray air around them.", "Ông nhìn những chiếc xô cạn, rồi nhìn làn không khí xám quanh chúng."],
       ["There was the water.", "Nước ở ngay đó."],
       ["“We must learn how to take it,” he says.", "“Chúng ta phải học cách lấy nó”, ông nói."]

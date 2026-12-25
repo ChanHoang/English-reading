@@ -34,7 +34,8 @@ EI.reading({
       ["It is short, everybody understands it, and nobody has to explain it.", "Nó ngắn, ai cũng hiểu, và không ai phải giải thích."],
       ["But the {government} could rent them.", "Nhưng chính phủ có thể cho thuê."],
       ["One adviser says that it is just like land: you keep it, and other people pay to use it.", "Một nhà tư vấn nói nó giống hệt đất đai: bạn giữ nó, và người khác trả tiền để dùng."],
-      ["And you do not have to live in Tuvalu or even know where it is; a company in London or Hanoi can use the letters, too.", "Và bạn không cần sống ở Tuvalu hay thậm chí không cần biết nó ở đâu; một công ty ở London hay Hà Nội cũng có thể dùng hai chữ ấy."]
+      ["And you do not have to live in Tuvalu or even know where it is.", "Và bạn không cần sống ở Tuvalu hay thậm chí không cần biết nó ở đâu."],
+      ["A company in London or Hanoi can use the letters, too.", "Một công ty ở London hay Hà Nội cũng có thể dùng hai chữ ấy."]
     ],
     [
       ["In 1998, the {government} made its first agreement with a company from another country.", "Năm 1998, chính phủ ký thỏa thuận đầu tiên với một công ty nước ngoài."],
@@ -77,8 +78,8 @@ EI.reading({
   practice: [
     { t: 'mc', k: 'c:main', q: 'What is the main idea of the story?', o: [['A small country earns money from its internet letters.', 'Đúng: .tv.'], ['A small country makes television programs.', 'Sai: họ chỉ cho thuê hai chữ cái.'], ['A small country sold its islands to a company.', 'Sai: không có chuyện bán đảo.']], a: 0, why: 'Ý chính.', ref: 'the two letters were like a ticket that wins' },
     { t: 'mc', k: 'c:detail', q: 'Where do the letters “tv” in .tv come from?', o: [['From the name of the country', 'Đúng: Tuvalu.'], ['From the word “television”', 'Sai: đó chỉ là trùng hợp.'], ['From the name of a company', 'Sai: bài không nói vậy.']], a: 0, why: 'Đoạn 2.', ref: 'They come from the name of the country' },
-    { t: 'mc', k: 'c:why', q: 'Why did the government rent the letters and not sell them?', o: [['The letters belong to the country.', 'Đúng: giống như đất, giữ lại và cho dùng.'], ['Nobody wanted to buy them.', 'Sai: rất nhiều công ty muốn.'], ['The letters were too cheap.', 'Sai: bài không nói vậy.']], a: 0, why: 'Đoạn 3.', ref: 'because they belong to the country' },
-    { t: 'mc', k: 'c:infer', q: 'Why did .tv become more valuable after 2011?', o: [['More people watched video on the internet.', 'Đúng: ví dụ Twitch.'], ['More people moved to Tuvalu.', 'Sai: bài không nói vậy.'], ['Televisions became cheaper.', 'Sai: bài không nói về giá ti vi.']], a: 0, why: 'Đoạn 5.', ref: 'people started to watch video online' },
+    { t: 'mc', k: 'c:why', q: 'Why did the government rent the letters and not sell them?', o: [['The letters belong to the country.', 'Đúng: giống như đất, giữ lại và cho dùng.'], ['Nobody wanted to buy them.', 'Sai: rất nhiều công ty muốn.'], ['The letters were too cheap to sell.', 'Sai: bài không nói vậy.']], a: 0, why: 'Đoạn 3.', ref: 'because they belong to the country' },
+    { t: 'mc', k: 'c:infer', q: 'Why did .tv become more valuable after 2011?', o: [['More people watched video on the internet.', 'Đúng: ví dụ Twitch.'], ['A lot of new people moved to Tuvalu from other places.', 'Sai: bài không nói vậy.'], ['Televisions became cheaper.', 'Sai: bài không nói về giá ti vi.']], a: 0, why: 'Đoạn 5.', ref: 'people started to watch video online' },
     { t: 'mc', k: 'c:tf1', q: 'True or false? “Most people who use twitch.tv know about Tuvalu.”', o: [['True', 'Sai: phần lớn không biết.'], ['False', 'Đúng: “most of them do not know”.']], a: 1, why: 'Đoạn 5.' },
     { t: 'mc', k: 'c:tf2', q: 'True or false? “We do not know exactly how much Tuvalu gets now.”', o: [['True', 'Đúng: con số là bí mật.'], ['False', 'Sai: “The exact number is a secret”.']], a: 0, why: 'Đoạn 6.' },
     { t: 'dict', k: 'c:listen', a: 'They think of television.', why: 'think of = nghĩ tới.' },

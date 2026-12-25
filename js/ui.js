@@ -893,10 +893,12 @@ function heroHTML(r) {
 }
 // "Before you read" stays available after the first guess: the question, the options and the learner's guess.
 // No right answer is stored (it is a quick guess, not scored); the learner checks it against the story.
+// the three guesses in an order of their own for every story: the writer always puts the right one first
+const guessOrd = r => r.predict.o.map((o, i) => [o, i]).sort((a, b) => EI.hash(r.id + a[0]) - EI.hash(r.id + b[0]));
 function predictRev(r, L, open) {
   const g = L.guess, has = g != null && r.predict.o[g] != null;
   return '<details class="card prev"' + (open ? ' open' : '') + '><summary><b>Before you read</b> <span class="small muted">· ' + (has ? 'your guess: ' + esc(r.predict.o[g]) : 'no guess yet') + '</span></summary><p>' + esc(r.predict.q) + '</p><div class="opts">' +
-    r.predict.o.map((o, i) => '<button class="btn opt' + (i === g ? ' picked' : '') + '" aria-pressed="' + (i === g) + '" data-a="reguess" data-i="' + i + '">' + esc(o) + (i === g ? '<small>Your guess</small>' : '') + '</button>').join('') +
+    guessOrd(r).map(([o, i]) => '<button class="btn opt' + (i === g ? ' picked' : '') + '" aria-pressed="' + (i === g) + '" data-a="reguess" data-i="' + i + '">' + esc(o) + (i === g ? '<small>Your guess</small>' : '') + '</button>').join('') +
     '</div><p class="vi">Đây là câu đoán trước khi đọc, không tính điểm. Đọc xong, xem lại dự đoán của mình có đúng không; muốn đổi lựa chọn thì bấm vào phương án khác.</p></details>';
 }
 const TAPS = 'Bấm vào một từ để xem nghĩa và nghe; bấm vào một câu để nghe và xem bản dịch. Khi đang phát, bấm vào câu nào thì đọc ngay từ câu đó. Bấm giữ một câu để hiện bản dịch ngay dưới câu.';   // shown in full for the first three stories, then behind one line
@@ -938,7 +940,7 @@ function vLesson(r) {
   let h = '<div class="ph"><p class="eyebrow">' + (r.level === CAR ? 'Career · ' + r.n : r.level + ' · Pass ' + r.pass) + ' · ' + EI.TOPICS[r.topic] + ' · ' + esc(r.era) + '</p><h1>' + esc(r.title) + '</h1>' +
     '<div class="stages" role="tablist" aria-label="Lesson steps">' + STAGES.map(s => '<button role="tab" aria-selected="' + (s[0] === sKey) + '" class="' + (s[0] === sKey ? 'on' : '') + '" data-a="stage" data-s="' + s[0] + '">' + s[1] + '</button>').join('') + '</div></div>';
   if (L.stage === 'predict') {
-    h += heroHTML(r) + '<section class="card"><h2>Before you read</h2><p>' + esc(r.predict.q) + '</p><div class="opts">' + r.predict.o.map((o, i) => '<button class="btn opt" data-a="guess" data-i="' + i + '">' + esc(o) + '</button>').join('') + '</div><p class="vi">Đoán nhanh thôi, không tính đúng sai. Đoán trước giúp bạn đọc có mục đích. Bạn có thể dừng ở bất kỳ bước nào và quay lại sau.</p>' + (r.level === CAR || L.doneDay ? '' : '<div class="rowg"><button class="btn ghost small" data-a="known" data-id="' + r.id + '">' + (EI.skipped(r.id) ? 'Marked as known · undo' : 'Tôi biết chuyện này rồi') + '</button></div>') + '</section>';
+    h += heroHTML(r) + '<section class="card"><h2>Before you read</h2><p>' + esc(r.predict.q) + '</p><div class="opts">' + guessOrd(r).map(([o, i]) => '<button class="btn opt" data-a="guess" data-i="' + i + '">' + esc(o) + '</button>').join('') + '</div><p class="vi">Đoán nhanh thôi, không tính đúng sai. Đoán trước giúp bạn đọc có mục đích. Bạn có thể dừng ở bất kỳ bước nào và quay lại sau.</p>' + (r.level === CAR || L.doneDay ? '' : '<div class="rowg"><button class="btn ghost small" data-a="known" data-id="' + r.id + '">' + (EI.skipped(r.id) ? 'Marked as known · undo' : 'Tôi biết chuyện này rồi') + '</button></div>') + '</section>';
   } else if (L.stage === 'learn' || L.stage === 'drill') {
     L.stage = 'learn'; h += learnHTML(r, L) + predictRev(r, L, !!L.prevOpen);
   } else if (L.stage === 'read') {

@@ -31,7 +31,8 @@ EI.reading({
       ["Jakob Kolletschka, a {professor} and a friend of Semmelweis, was cutting a {dead} body with students.", "Jakob Kolletschka, một giáo sư và là bạn của Semmelweis, đang mổ một xác chết cùng các sinh viên."],
       ["A student’s {knife} cut his finger by accident.", "Con dao của một sinh viên vô tình cứa vào ngón tay ông."],
       ["Soon the {professor} became very ill, and he died.", "Ít lâu sau, vị giáo sư lâm bệnh nặng và qua đời."],
-      ["When Semmelweis learned how his friend had died, he saw that the illness looked like the fever of the mothers who died in his clinic.", "Khi Semmelweis biết bạn mình đã chết như thế nào, ông thấy căn bệnh ấy giống cơn sốt của những bà mẹ đã chết trong khoa của ông."],
+      ["Then Semmelweis learned how his friend had died.", "Rồi Semmelweis biết bạn mình đã chết như thế nào."],
+      ["The illness looked like the fever of the mothers who died in his clinic.", "Căn bệnh ấy giống cơn sốt của những bà mẹ đã chết trong khoa của ông."],
       ["He began to {connect} the two deaths.", "Ông bắt đầu liên hệ hai cái chết với nhau."],
       ["Could something on the {knife} also be on the doctors’ hands?", "Liệu thứ gì đó trên con dao cũng có trên tay các bác sĩ?"],
       ["His idea was simple: doctors carried something from the {dead} bodies to the mothers on their hands.", "Ý tưởng của ông rất đơn giản: các bác sĩ mang một thứ gì đó từ xác chết sang các bà mẹ qua đôi tay của mình."]

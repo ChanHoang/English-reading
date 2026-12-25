@@ -32,7 +32,8 @@ EI.reading({
       ["Samoa moved to the other side of the line.", "Samoa chuyển sang bên kia đường đổi ngày."],
       ["To do that, it needed one day more, not one day less.", "Để làm vậy, nước này cần thêm một ngày, chứ không phải bớt một ngày."],
       ["So Samoa had Monday, July 4, two times.", "Thế là Samoa có hai lần thứ Hai, ngày 4 tháng 7."],
-      ["In this way, the calendar {suddenly} had 367 days that year; July 4 is the national holiday of the United States, and the Americans could celebrate it twice.", "Theo cách đó, tờ lịch năm ấy bỗng có 367 ngày; 4 tháng 7 là ngày quốc khánh của Mỹ, và người Mỹ được ăn mừng hai lần."]
+      ["In this way, the calendar {suddenly} had 367 days that year.", "Theo cách đó, tờ lịch năm ấy bỗng có 367 ngày."],
+      ["July 4 is the national holiday of the United States, and the Americans could celebrate it twice.", "4 tháng 7 là ngày quốc khánh của Mỹ, và người Mỹ được ăn mừng hai lần."]
     ],
     [
       ["More than a hundred years later, the world was different.", "Hơn một trăm năm sau, thế giới đã khác."],
@@ -77,9 +78,9 @@ EI.reading({
   grammar: [['past-simple', 'people in Samoa went to bed'], ['linking', 'because in Sydney it was Monday morning'], ['comparatives', 'it would be easier to have the same day'], ['modals-obligation', 'you had to choose the day before or the day after'], ['first-conditional', 'If you fly there after your birthday party'], ['purpose-and-patterns', 'To do that, it needed one day more']],
   practiceNote: 'Chuyện một ngày biến mất. Ngữ pháp: quá khứ đơn, if + hiện tại.',
   practice: [
-    { t: 'mc', k: 'c:main', q: 'Why did Samoa lose a Friday?', o: [['The country moved to the other side of the date line.', 'Đúng: để cùng ngày với Úc và New Zealand.'], ['The country’s clocks stopped working.', 'Sai: đồng hồ vẫn chạy.'], ['The country had a long holiday.', 'Sai: đó không phải ngày nghỉ.']], a: 0, why: 'Ý chính.', ref: 'the country decided to go back over the line' },
+    { t: 'mc', k: 'c:main', q: 'Why did Samoa lose a Friday?', o: [['The country moved to the other side of the date line.', 'Đúng: để cùng ngày với Úc và New Zealand.'], ['All the clocks in the country stopped working for one day.', 'Sai: đồng hồ vẫn chạy.'], ['The country had a long holiday.', 'Sai: đó không phải ngày nghỉ.']], a: 0, why: 'Ý chính.', ref: 'the country decided to go back over the line' },
     { t: 'mc', k: 'c:detail', q: 'What happened in 1892?', o: [['Samoa had the same day two times.', 'Đúng: ngày 4 tháng 7.'], ['Samoa lost a day for the first time.', 'Sai ngược: khi đó cần thêm một ngày.'], ['Samoa bought ships in California.', 'Sai: bài không nói vậy.']], a: 0, why: 'Đoạn 3.', ref: 'Samoa had Monday, July 4, two times' },
-    { t: 'mc', k: 'c:why', q: 'Why was the old date bad for business?', o: [['The two sides had only a few working days together.', 'Đúng: mất hai ngày mỗi tuần.'], ['People in Samoa worked on Sundays.', 'Sai: Chủ nhật họ ở nhà thờ.'], ['The banks in Sydney were closed on Monday.', 'Sai: ở Sydney sáng thứ Hai người ta gọi điện.']], a: 0, why: 'Đoạn 4.', ref: 'losing out on two working days a week' },
+    { t: 'mc', k: 'c:why', q: 'Why was the old date bad for business?', o: [['The two sides had only a few working days together.', 'Đúng: mất hai ngày mỗi tuần.'], ['People in Samoa worked on Sundays.', 'Sai: Chủ nhật họ ở nhà thờ.'], ['The banks in Sydney were closed on Monday, Tuesday and Friday.', 'Sai: ở Sydney sáng thứ Hai người ta gọi điện.']], a: 0, why: 'Đoạn 4.', ref: 'losing out on two working days a week' },
     { t: 'mc', k: 'c:infer', q: 'What can you do with a short flight to American Samoa?', o: [['Have the same date again', 'Đúng: nó vẫn ở phía bên kia.'], ['See the new year first', 'Sai: nơi đó đón ngày mới sau.'], ['Lose a Friday', 'Sai ngược.']], a: 0, why: 'Đoạn 7.', ref: 'takes you back to yesterday' },
     { t: 'mc', k: 'c:tf1', q: 'True or false? “Workers got no money for the lost Friday.”', o: [['True', 'Sai: ai cũng được trả.'], ['False', 'Đúng: chính phủ yêu cầu trả lương cho ngày đó.']], a: 1, why: 'Đoạn 5.' },
     { t: 'mc', k: 'c:tf2', q: 'True or false? “After the change, Samoa was one of the first countries to see the new year.”', o: [['True', 'Đúng: đoạn 6.'], ['False', 'Sai: “one of the first”.']], a: 0, why: 'Đoạn 6.' },

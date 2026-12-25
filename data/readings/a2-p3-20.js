@@ -12,9 +12,11 @@ EI.reading({
       ["In Vietnam, many people use it every day too, even when they do not speak English.", "Ở Việt Nam, nhiều người cũng dùng nó hằng ngày, ngay cả khi họ không nói tiếng Anh."],
       ["The word is OK.", "Từ đó là OK."],
       ["A large part of the world’s {population} knows it, and many languages have {borrowed=borrow} it.", "Một phần lớn dân số thế giới biết nó, và nhiều ngôn ngữ đã vay mượn nó."],
-      ["In 1839, when the word was born, the {population} of the United States was much smaller than today, and nobody could guess the word’s future.", "Năm 1839, khi từ này ra đời, dân số Hoa Kỳ nhỏ hơn bây giờ rất nhiều, và không ai đoán được tương lai của nó."],
+      ["In 1839, when the word was born, the {population} of the United States was much smaller than today.", "Năm 1839, khi từ này ra đời, dân số Hoa Kỳ nhỏ hơn bây giờ rất nhiều."],
+      ["Nobody could guess the word’s future.", "Không ai đoán được tương lai của nó."],
       ["But where does it come from?", "Nhưng nó đến từ đâu?"],
-      ["For more than a hundred years, nobody really knew, and the true answer is more surprising than most people think: OK started as a joke in a newspaper.", "Hơn một trăm năm, chẳng ai thật sự biết, và câu trả lời thật bất ngờ hơn hầu hết mọi người nghĩ: OK bắt đầu là một câu đùa trên báo."]
+      ["For more than a hundred years, nobody really knew.", "Hơn một trăm năm, chẳng ai thật sự biết."],
+      ["The true answer is more surprising than most people think: OK started as a joke in a newspaper.", "Câu trả lời thật bất ngờ hơn hầu hết mọi người nghĩ: OK bắt đầu là một câu đùa trên báo."]
     ],
     [
       ["The answer was found by a kind of word {detective}.", "Câu trả lời được tìm ra bởi một kiểu “thám tử ngôn từ”."],
@@ -26,8 +28,10 @@ EI.reading({
     ],
     [
       ["Here is what he found.", "Đây là điều ông tìm thấy."],
-      ["On 23 March 1839, a Boston newspaper called the Morning Post printed the letters “O.K.” in an article on page two, in the second {column}.", "Ngày 23 tháng 3 năm 1839, một tờ báo ở Boston tên Morning Post in hai chữ “O.K.” trong một bài viết ở trang hai, cột thứ hai."],
-      ["The editor, Charles Gordon Greene, was making fun of a group called the Anti-Bell-Ringing Society, which wanted to stop the noise of dinner bells in the city.", "Biên tập viên Charles Gordon Greene đang chế giễu một nhóm tên Hội Chống Rung Chuông, muốn dẹp tiếng chuông báo bữa ăn trong thành phố."],
+      ["On 23 March 1839, a Boston newspaper called the Morning Post printed the letters “O.K.” in an article.", "Ngày 23 tháng 3 năm 1839, một tờ báo ở Boston tên Morning Post in hai chữ “O.K.” trong một bài viết."],
+      ["It was on page two, in the second {column}.", "Bài ở trang hai, cột thứ hai."],
+      ["The editor was Charles Gordon Greene.", "Biên tập viên là Charles Gordon Greene."],
+      ["He was making fun of a group called the Anti-Bell-Ringing Society, which wanted to stop the noise of dinner bells in the city.", "Ông đang chế giễu một nhóm tên Hội Chống Rung Chuông, muốn dẹp tiếng chuông báo bữa ăn trong thành phố."],
       ["The article was also a friendly joke about another newspaper in the city of Providence.", "Bài viết cũng là một câu đùa thân thiện về một tờ báo khác ở thành phố Providence."],
       ["And in the middle of it, Greene wrote “O.K.” and put the words “all correct” right after it.", "Và ở giữa bài, Greene viết “O.K.” và đặt ngay sau nó hai chữ “all correct” (tất cả đều đúng)."],
       ["But “all correct” does not start with O and K.", "Nhưng “all correct” không bắt đầu bằng O và K."],
@@ -59,7 +63,8 @@ EI.reading({
       ["An {invitation} with OK on it was short, funny and easy to remember.", "Một lời mời có chữ OK vừa ngắn, vừa vui, vừa dễ nhớ."],
       ["It was the perfect short word to {advertise} a candidate.", "Đó là từ ngắn hoàn hảo để quảng bá một ứng viên."],
       ["Harrison’s supporters answered with their own jokes.", "Những người ủng hộ Harrison đáp lại bằng những câu đùa của riêng họ."],
-      ["They said that OK really meant “Out of Kash,” a wrong spelling of “out of {cash},” or “Orful Kalamity,” a silly spelling of “awful calamity.”", "Họ nói OK thực ra nghĩa là “Out of Kash”, cách viết sai của “out of cash” (hết tiền), hay “Orful Kalamity”, cách viết ngớ ngẩn của “awful calamity” (tai họa khủng khiếp)."],
+      ["They said that OK really meant “Out of Kash,” a wrong spelling of “out of {cash}.”", "Họ nói OK thực ra nghĩa là “Out of Kash”, cách viết sai của “out of cash” (hết tiền)."],
+      ["Another one was “Orful Kalamity,” a silly spelling of “awful calamity.”", "Một cách khác là “Orful Kalamity”, cách viết ngớ ngẩn của “awful calamity” (tai họa khủng khiếp)."],
       ["The joke about {cash} worked because many Americans had money problems at that time.", "Câu đùa về tiền có tác dụng vì nhiều người Mỹ thời đó đang gặp khó khăn về tiền bạc."]
     ],
     [
@@ -69,7 +74,8 @@ EI.reading({
       ["It also started a mistake that is still alive today.", "Nó cũng khởi đầu một sự nhầm lẫn đến nay vẫn còn."],
       ["Even today, many people believe that OK comes from “Old Kinderhook.”", "Đến nay, nhiều người vẫn tin OK đến từ “Old Kinderhook”."],
       ["Read showed that this is not the origin, but it is an important part of the word’s story.", "Read chỉ ra rằng đó không phải là nguồn gốc, nhưng là một phần quan trọng trong câu chuyện của từ này."],
-      ["Over the years, people have suggested many other origins, from other languages and from famous people, but none of them has old written evidence like the 1839 newspaper.", "Qua nhiều năm, người ta đề xuất nhiều nguồn gốc khác, từ các ngôn ngữ khác và từ những người nổi tiếng, nhưng không cái nào có bằng chứng viết cũ như tờ báo năm 1839."]
+      ["Over the years, people have suggested many other origins, from other languages and from famous people.", "Qua nhiều năm, người ta đề xuất nhiều nguồn gốc khác, từ các ngôn ngữ khác và từ những người nổi tiếng."],
+      ["But none of them has old written evidence like the 1839 newspaper.", "Nhưng không cái nào có bằng chứng viết cũ như tờ báo năm 1839."]
     ],
     [
       ["Later, the word grew in a new way.", "Về sau, từ này phát triển theo một cách mới."],
@@ -83,7 +89,8 @@ EI.reading({
     [
       ["Why did this one joke live when thousands of others died?", "Vì sao câu đùa này sống sót trong khi hàng nghìn câu khác chết đi?"],
       ["One reason is its shape.", "Một lý do là hình dạng của nó."],
-      ["O and K are easy to say in many languages, and the two letters look different from normal words, so they are easy to notice.", "O và K dễ phát âm trong nhiều ngôn ngữ, và hai chữ cái trông khác với từ thông thường, nên dễ được để ý."],
+      ["O and K are easy to say in many languages.", "O và K dễ phát âm trong nhiều ngôn ngữ."],
+      ["The two letters look different from normal words, so they are easy to notice.", "Hai chữ cái trông khác với từ thông thường, nên dễ được để ý."],
       ["Another reason is that people needed it: a short, simple way to say “yes,” “fine” or “I understand.”", "Một lý do khác là người ta cần nó: một cách ngắn, đơn giản để nói “có”, “được” hay “tôi hiểu”."],
       ["English likes to {borrow} words from other languages, but with OK, English decided to {lend} one to the world.", "Tiếng Anh thích vay mượn từ của các ngôn ngữ khác, nhưng với OK, tiếng Anh quyết định cho cả thế giới mượn một từ."],
       ["Languages often {lend} each other words for new things, and OK has travelled further than almost any of them.", "Các ngôn ngữ thường cho nhau mượn từ cho những thứ mới, và OK đã đi xa hơn gần như mọi từ khác."]
@@ -94,9 +101,11 @@ EI.reading({
       ["Now you know that OK began as “all correct,” which is exactly what it should mean on a report.", "Giờ bạn biết OK bắt đầu từ “all correct”, đúng là nghĩa nó nên có trên một báo cáo."],
       ["But remember the lesson from Allen Walker Read: do not trust a popular story; look for the evidence.", "Nhưng hãy nhớ bài học từ Allen Walker Read: đừng tin câu chuyện phổ biến; hãy tìm bằng chứng."],
       ["An “OK” on a report is only as good as the measurement behind it.", "Một chữ “OK” trên báo cáo chỉ tốt bằng phép đo đằng sau nó."],
-      ["Keep a simple {diary} of your measurements, with dates, tools and conditions, so that someone can check your OK later, like a {detective} checking an old newspaper.", "Hãy giữ một cuốn nhật ký đơn giản về các phép đo, có ngày, dụng cụ và điều kiện, để ai đó có thể kiểm tra chữ OK của bạn sau này, như một thám tử kiểm tra một tờ báo cũ."],
+      ["Keep a simple {diary} of your measurements, with dates, tools and conditions.", "Hãy giữ một cuốn nhật ký đơn giản về các phép đo, có ngày, dụng cụ và điều kiện."],
+      ["Then someone can check your OK later, like a {detective} checking an old newspaper.", "Khi đó ai đó có thể kiểm tra chữ OK của bạn sau này, như một thám tử kiểm tra một tờ báo cũ."],
       ["That {diary} is your evidence, just as the old newspaper was Read’s evidence.", "Cuốn nhật ký đó là bằng chứng của bạn, cũng như tờ báo cũ là bằng chứng của Read."],
-      ["A word that started as a joke now carries serious meaning, and that is maybe the best joke of all: it brought {laughter} in 1839 and trust today.", "Một từ bắt đầu là câu đùa giờ mang ý nghĩa nghiêm túc, và có lẽ đó là câu đùa hay nhất: năm 1839 nó mang lại tiếng cười, và hôm nay nó mang lại niềm tin."],
+      ["A word that started as a joke now carries serious meaning.", "Một từ bắt đầu là câu đùa giờ mang ý nghĩa nghiêm túc."],
+      ["Maybe that is the best joke of all: it brought {laughter} in 1839 and trust today.", "Có lẽ đó là câu đùa hay nhất: năm 1839 nó mang lại tiếng cười, và hôm nay nó mang lại niềm tin."],
       ["The {adventure} of this little word is not over yet.", "Cuộc phiêu lưu của từ nhỏ bé này vẫn chưa kết thúc."]
     ]
   ],
@@ -105,18 +114,18 @@ EI.reading({
   practiceNote: 'Bài Pass 3: không có từ mới, ôn 16 từ A2 lấy ngẫu nhiên trong cả cấp. Câu hiểu bài hỏi OK xuất hiện lần đầu ở đâu, vì sao “oll korrect” buồn cười (trào lưu viết tắt sai cố ý), vai trò của cuộc bầu cử 1840 và vì sao “Old Kinderhook” không phải nguồn gốc; câu từ vựng hỏi borrow/lend, compete against, out of cash.',
   practice: [
     { t: 'mc', k: 'c:first', q: 'Where did OK first appear in print?', o: [['In the Boston Morning Post on 23 March 1839', 'Đúng: “On 23 March 1839, a Boston newspaper called the Morning Post printed the letters ‘O.K.’”'], ['In a speech by Martin Van Buren', 'Sai: Van Buren chỉ giúp từ này nổi tiếng năm 1840.'], ['In a book by Allan Metcalf', 'Sai thì: sách của Metcalf ra năm 2010.']], a: 0, why: 'Bằng chứng viết sớm nhất mà Read tìm được.', ref: 'On 23 March 1839, a Boston newspaper' },
-    { t: 'mc', k: 'c:joke', q: 'Why was “O.K.” a joke?', o: [['It stood for “oll korrect,” a silly wrong spelling of “all correct.”', 'Đúng: “That was the joke: O.K. stood for ‘oll korrect’”.'], ['It was the name of a funny editor.', 'Sai: bài không nói vậy.'], ['It meant “Old Kinderhook.”', 'Sai thì: nghĩa này đến năm 1840.']], a: 0, why: 'all correct không bắt đầu bằng O và K.', ref: 'O.K. stood for “oll korrect,”' },
+    { t: 'mc', k: 'c:joke', q: 'Why was “O.K.” a joke?', o: [['It stood for “oll korrect,” a silly wrong spelling of “all correct.”', 'Đúng: “That was the joke: O.K. stood for ‘oll korrect’”.'], ['It was the name of a funny editor.', 'Sai: bài không nói vậy.'], ['It meant “Old Kinderhook,” the funny name of a small town in New York.', 'Sai thì: nghĩa này đến năm 1840.']], a: 0, why: 'all correct không bắt đầu bằng O và K.', ref: 'O.K. stood for “oll korrect,”' },
     { t: 'mc', k: 'c:fashion', q: 'What was the strange new game in newspapers at that time?', o: [['Short forms from first letters, often spelled wrongly on purpose', 'Đúng: đoạn 4 mô tả trào lưu này.'], ['Printing every word in capital letters', 'Sai: bài không nói vậy.'], ['Writing in Latin', 'Sai: bài không nói vậy.']], a: 0, why: 'Bối cảnh để hiểu câu đùa.', ref: 'they spelled the words wrongly on purpose' },
-    { t: 'mc', k: 'c:election', q: 'How did the 1840 election help OK?', o: [['Van Buren’s supporters used it, because his nickname was “Old Kinderhook.”', 'Đúng: họ lập “O.K. Clubs” và dùng OK để quảng bá.'], ['Harrison invented the word.', 'Sai: Harrison bên kia chỉ chế lại nghĩa của nó.'], ['The election made OK illegal.', 'Sai: bài không nói vậy.']], a: 0, why: 'Hai nghĩa cùng lúc.', ref: 'it meant two things at once' },
+    { t: 'mc', k: 'c:election', q: 'How did the 1840 election help OK?', o: [['Van Buren’s supporters used it, because his nickname was “Old Kinderhook.”', 'Đúng: họ lập “O.K. Clubs” và dùng OK để quảng bá.'], ['Harrison invented the word for his own party, and the newspapers liked it.', 'Sai: Harrison bên kia chỉ chế lại nghĩa của nó.'], ['The election made OK illegal.', 'Sai: bài không nói vậy.']], a: 0, why: 'Hai nghĩa cùng lúc.', ref: 'it meant two things at once' },
     { t: 'mc', k: 'c:tf', q: 'True or false? “OK comes from Van Buren’s nickname, Old Kinderhook.”', o: [['True', 'Sai: “Read showed that this is not the origin”.'], ['False', 'Đúng: biệt danh chỉ giúp từ đã có trở nên nổi tiếng.']], a: 1, why: 'Nhầm lẫn phổ biến mà bài sửa lại.', ref: 'Read showed that this is not the origin' },
-    { t: 'mc', k: 'c:report', q: 'What does the writer say about “OK” on a measurement report?', o: [['It is only as good as the measurement behind it.', 'Đúng: “An ‘OK’ on a report is only as good as the measurement behind it.”'], ['It should never be used.', 'Sai: bài không nói vậy.'], ['It means the same as NG.', 'Sai ngược.']], a: 0, why: 'Bài học về bằng chứng.', ref: 'is only as good as the measurement behind it' },
+    { t: 'mc', k: 'c:report', q: 'What does the writer say about “OK” on a measurement report?', o: [['It is only as good as the measurement behind it.', 'Đúng: “An ‘OK’ on a report is only as good as the measurement behind it.”'], ['It should never be used, because it started as a joke.', 'Sai: bài không nói vậy.'], ['It means the same as NG.', 'Sai ngược.']], a: 0, why: 'Bài học về bằng chứng.', ref: 'is only as good as the measurement behind it' },
     { t: 'order', k: 'c:sequence', a: 'OK almost disappeared too.', why: 'almost đứng trước động từ; too ở cuối câu.', ref: 'OK almost disappeared too' },
     { t: 'dict', k: 'c:listen', a: 'Van Buren lost the election.', why: 'lose → lost (bất quy tắc).' }
   ],
   extra: [
     { t: 'mc', k: 'w:lend', q: 'English likes to borrow words, but with OK, English decided to ______ one to the world.', o: [['lend', 'Đúng: lend = cho mượn; borrow = mượn (của người khác).'], ['borrow', 'Sai ngược: borrow là nhận về, không phải cho đi.'], ['give back', 'Chưa đúng ở đây: give back = trả lại.']], a: 0, why: 'lend something to someone / borrow something from someone.', ref: 'English decided to lend one to the world' },
     { t: 'mc', k: 'w:compete', q: 'Van Buren had to ______ against William Henry Harrison.', o: [['compete', 'Đúng: compete against/with = cạnh tranh với.'], ['competition', 'Sai từ loại: competition là danh từ.'], ['complete', 'Sai nghĩa: complete = hoàn thành (dễ nhầm chính tả).']], a: 0, why: 'compete (v) ≠ complete (v).', ref: 'Van Buren had to compete against William Henry Harrison' },
-    { t: 'mc', k: 'w:cash', q: '“Out of ______” means that you have no money.', o: [['cash', 'Đúng: out of cash = hết tiền mặt, hết tiền.'], ['cost', 'Sai nghĩa: cost = chi phí.'], ['change', 'Chưa đúng ở đây: out of change = hết tiền lẻ.']], a: 0, why: 'out of + danh từ = hết …', ref: 'a wrong spelling of “out of cash,”' },
+    { t: 'mc', k: 'w:cash', q: '“Out of ______” means that you have no money.', o: [['cash', 'Đúng: out of cash = hết tiền mặt, hết tiền.'], ['cost', 'Sai nghĩa: cost = chi phí.'], ['change', 'Chưa đúng ở đây: out of change = hết tiền lẻ.']], a: 0, why: 'out of + danh từ = hết …', ref: 'a wrong spelling of “out of cash.”' },
     { t: 'gap', k: 'w:author', q: 'In 2010, the ______ Allan Metcalf wrote a whole book about it. (a person who writes a book)', a: ['author'], why: 'author = tác giả.', ref: 'the author Allan Metcalf wrote a whole book' },
     { t: 'match', k: 'w:set-p3-20', q: 'Match the words with their meanings.', pairs: [['column', 'a narrow part of a newspaper page'], ['diary', 'a book where you write what happens each day'], ['advertise', 'to tell people about something to make it popular'], ['population', 'all the people who live in a place']], why: 'column = cột báo; diary = nhật ký; advertise = quảng bá; population = dân số.' },
     { t: 'mc', k: 'g:passive', q: 'The answer ______ by a kind of word detective.', o: [['was found', 'Đúng: bị động quá khứ: was + V3.'], ['found', 'Sai: câu trả lời không tự tìm; cần bị động.'], ['was find', 'Sai dạng: sau was cần V3 (found).']], a: 0, why: 'be + V3.', ref: 'The answer was found by a kind of word detective' },

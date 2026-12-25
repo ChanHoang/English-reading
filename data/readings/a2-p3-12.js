@@ -21,7 +21,8 @@ EI.reading({
       ["Nobody can check that story today, but the business grew quickly.", "Ngày nay không ai kiểm chứng được câu chuyện đó, nhưng công việc phát triển rất nhanh."],
       ["The white clothes and white cap that many dabbawalas wear are a {tradition} from those early years.", "Bộ quần áo trắng và chiếc mũ trắng mà nhiều dabbawala mặc là một truyền thống từ những năm đầu ấy."],
       ["Another {tradition} is how people join: many dabbawalas, like Bachche himself, got the job through a friend.", "Một truyền thống khác là cách người ta gia nhập: nhiều dabbawala, như chính Bachche, có được việc nhờ một người bạn."],
-      ["For more than 130 years, they have {served=serve} the city six days a week, in the hot season and in the season of heavy rain.", "Hơn 130 năm, họ đã phục vụ thành phố sáu ngày một tuần, trong mùa nóng lẫn mùa mưa lớn."]
+      ["For more than 130 years, they have {served=serve} the city six days a week.", "Hơn 130 năm, họ đã phục vụ thành phố sáu ngày một tuần."],
+      ["They work in the hot season and in the season of heavy rain.", "Họ làm việc trong mùa nóng lẫn mùa mưa lớn."]
     ],
     [
       ["How does it work?", "Nó hoạt động thế nào?"],
@@ -46,7 +47,8 @@ EI.reading({
     [
       ["The real secret is the {code}.", "Bí mật thật sự là mã ký hiệu."],
       ["Each box has a short {code} written on the top: letters, numbers and colors.", "Mỗi hộp có một mã ngắn viết trên nắp: chữ, số và màu."],
-      ["One part shows the area where the box was picked up, a color shows the starting station, and a number shows the office building at the end.", "Một phần cho biết khu vực nơi hộp được gom, một màu cho biết ga xuất phát, và một con số cho biết tòa nhà văn phòng ở điểm cuối."],
+      ["One part shows the area where the box was picked up, and a color shows the starting station.", "Một phần cho biết khu vực nơi hộp được gom, và một màu cho biết ga xuất phát."],
+      ["A number shows the office building at the end.", "Một con số cho biết tòa nhà văn phòng ở điểm cuối."],
       ["The {code} {guides=guide} each box through every step, like a road sign.", "Mã ký hiệu dẫn đường cho từng hộp qua mọi bước, như một biển chỉ đường."],
       ["Many dabbawalas did not go to school for long, and some cannot read well.", "Nhiều dabbawala không đi học được lâu, và một số không đọc thạo."],
       ["That is why the system uses colors and simple letters: {anybody} who has learned them can read the {code} {correctly}.", "Đó là lý do hệ thống dùng màu và chữ cái đơn giản: bất kỳ ai đã học chúng đều có thể đọc mã chính xác."],
@@ -55,7 +57,8 @@ EI.reading({
     [
       ["The lunches come in a huge {variety}.", "Các bữa trưa vô cùng đa dạng."],
       ["Every family cooks its own food, so there is a great {variety} of food in the boxes.", "Mỗi gia đình nấu món riêng, nên trong các hộp có rất nhiều món khác nhau."],
-      ["It must arrive at the right desk, because a wrong box is a real problem for a worker who eats only some kinds of food.", "Nó phải đến đúng bàn, vì một hộp nhầm là vấn đề thật sự với người chỉ ăn một số loại đồ ăn."],
+      ["It must arrive at the right desk.", "Nó phải đến đúng bàn."],
+      ["A wrong box is a real problem for a worker who eats only some kinds of food.", "Một hộp nhầm là vấn đề thật sự với người chỉ ăn một số loại đồ ăn."],
       ["Dabbawalas work for themselves, not for a big company.", "Dabbawala tự làm chủ, không làm cho một công ty lớn."],
       ["In 2014, each one got around 8,000 rupees {per} month, about 130 US dollars.", "Năm 2014, mỗi người kiếm khoảng 8.000 rupee mỗi tháng, khoảng 130 đô la Mỹ."],
       ["Together, they move between 175,000 and 200,000 boxes {per} day.", "Cùng nhau, họ chuyển từ 175.000 đến 200.000 hộp mỗi ngày."]
@@ -63,14 +66,17 @@ EI.reading({
     [
       ["The dabbawalas became famous outside India.", "Các dabbawala trở nên nổi tiếng bên ngoài Ấn Độ."],
       ["They got {international} attention when business magazines and business schools began to study them.", "Họ được quốc tế chú ý khi các tạp chí kinh doanh và trường kinh doanh bắt đầu nghiên cứu họ."],
-      ["In 2005, Richard Branson, the head of the {international} company Virgin, spent a day with them and brought lunches to his own workers in Mumbai.", "Năm 2005, Richard Branson, người đứng đầu tập đoàn quốc tế Virgin, dành một ngày với họ và giao cơm trưa cho chính nhân viên của mình ở Mumbai."],
-      ["A popular Indian film from 2013, The Lunchbox, tells a love story that starts with a very rare thing: a lunch box that goes to the wrong person.", "Bộ phim Ấn Độ nổi tiếng năm 2013, The Lunchbox, kể một câu chuyện tình bắt đầu từ một chuyện rất hiếm: một hộp cơm đến nhầm người."]
+      ["In 2005, Richard Branson, the head of the {international} company Virgin, spent a day with them.", "Năm 2005, Richard Branson, người đứng đầu tập đoàn quốc tế Virgin, dành một ngày với họ."],
+      ["He brought lunches to his own workers in Mumbai.", "Ông giao cơm trưa cho chính nhân viên của mình ở Mumbai."],
+      ["A popular Indian film from 2013, The Lunchbox, tells a love story.", "Bộ phim Ấn Độ nổi tiếng năm 2013, The Lunchbox, kể một câu chuyện tình."],
+      ["It starts with a very rare thing: a lunch box that goes to the wrong person.", "Nó bắt đầu từ một chuyện rất hiếm: một hộp cơm đến nhầm người."]
     ],
     [
       ["How rare is a mistake?", "Một sai sót hiếm đến mức nào?"],
       ["Here, the story becomes interesting for a quality engineer.", "Đến đây, câu chuyện trở nên thú vị với một kỹ sư chất lượng."],
       ["Many articles {mention} that dabbawalas make only one mistake in 16 million deliveries.", "Nhiều bài báo nhắc rằng dabbawala chỉ mắc một lỗi trên 16 triệu lần giao."],
-      ["Some say that in 2001 the magazine Forbes Global gave them a Six Sigma level; in other words, it {scored=score} them at the level of the best factories in the world.", "Một số nguồn nói rằng năm 2001 tạp chí Forbes Global xếp họ đạt chuẩn Six Sigma; nói cách khác, tạp chí chấm họ ngang các nhà máy tốt nhất thế giới."],
+      ["Some say that in 2001 the magazine Forbes Global gave them a Six Sigma level.", "Một số nguồn nói rằng năm 2001 tạp chí Forbes Global xếp họ đạt chuẩn Six Sigma."],
+      ["In other words, it {scored=score} them at the level of the best factories in the world.", "Nói cách khác, tạp chí chấm họ ngang các nhà máy tốt nhất thế giới."],
       ["Other sources {mention} a different number: one mistake in six million.", "Các nguồn khác nhắc một con số khác: một lỗi trên sáu triệu."],
       ["So which number is correct?", "Vậy con số nào đúng?"]
     ],
@@ -109,9 +115,9 @@ EI.reading({
   grammar: [['passive', 'The people who do this are called dabbawalas'], ['present-perfect', 'For more than 130 years, they have served the city'], ['relative-clauses', 'a lunch box that goes to the wrong person'], ['past-simple', 'spent a day with them'], ['first-conditional', 'Before you believe it, ask to see the data']],
   practiceNote: 'Bài Pass 3: không có từ mới, ôn 21 từ A2 lấy ngẫu nhiên trong cả cấp. Câu hiểu bài hỏi cách chuyền hộp kiểu tiếp sức, vai trò tàu hỏa và mã ký hiệu, và điểm mấu chốt: con số “1 lỗi / 16 triệu” đến từ ước tính, không từ khảo sát; câu từ vựng hỏi per, anybody, direct.',
   practice: [
-    { t: 'mc', k: 'c:relay', q: 'How does a lunch box travel from home to office?', o: [['It passes from one dabbawala to another, like a relay race.', 'Đúng: “the box moves like the stick in a relay race, from hand to hand.”'], ['One person carries it all the way.', 'Sai ngược: “It is not a direct delivery.”'], ['It goes by car.', 'Sai: bài nói hộp đi bằng tàu, không phụ thuộc xe trên đường.']], a: 0, why: 'Hệ thống chuyền tay qua nhiều chặng.', ref: 'like the stick in a relay race, from hand to hand' },
-    { t: 'mc', k: 'c:trains', q: 'Why are the local trains so important?', o: [['They run on time and reach every part of the city.', 'Đúng: “because they run on time and they reach every part of the city.”'], ['They are free for dabbawalas.', 'Sai: bài không nói vậy.'], ['They carry the cooks.', 'Sai: tàu chở hộp cơm.']], a: 0, why: 'Tàu tránh được kẹt xe.', ref: 'they run on time and they reach every part of the city' },
-    { t: 'mc', k: 'c:code', q: 'Why does the code use colors and symbols?', o: [['So that people who cannot read well can still use it', 'Đúng: “anybody who has learned them can read the code correctly.”'], ['Because the boxes are too small for words', 'Sai: bài không nói vậy.'], ['To make the boxes look nice', 'Sai: lý do là dễ đọc.']], a: 0, why: 'Nhiều dabbawala ít đi học.', ref: 'anybody who has learned them can read the code correctly' },
+    { t: 'mc', k: 'c:relay', q: 'How does a lunch box travel from home to office?', o: [['It passes from one dabbawala to another, like a relay race.', 'Đúng: “the box moves like the stick in a relay race, from hand to hand.”'], ['One person carries it all the way, first by train and then by bicycle.', 'Sai ngược: “It is not a direct delivery.”'], ['It goes by car.', 'Sai: bài nói hộp đi bằng tàu, không phụ thuộc xe trên đường.']], a: 0, why: 'Hệ thống chuyền tay qua nhiều chặng.', ref: 'like the stick in a relay race, from hand to hand' },
+    { t: 'mc', k: 'c:trains', q: 'Why are the local trains so important?', o: [['They run on time and reach every part of the city.', 'Đúng: “because they run on time and they reach every part of the city.”'], ['They are free for dabbawalas.', 'Sai: bài không nói vậy.'], ['They carry the cooks and the vegetables to the city.', 'Sai: tàu chở hộp cơm.']], a: 0, why: 'Tàu tránh được kẹt xe.', ref: 'they run on time and they reach every part of the city' },
+    { t: 'mc', k: 'c:code', q: 'Why does the code use colors and symbols?', o: [['So that people who cannot read well can still use it', 'Đúng: “anybody who has learned them can read the code correctly.”'], ['Because the lunch boxes are too small for words and names', 'Sai: bài không nói vậy.'], ['To make the boxes look nice', 'Sai: lý do là dễ đọc.']], a: 0, why: 'Nhiều dabbawala ít đi học.', ref: 'anybody who has learned them can read the code correctly' },
     { t: 'mc', k: 'c:number', q: 'What is the problem with the number “one mistake in 16 million”?', o: [['It comes from an estimate, not from a careful survey.', 'Đúng: “It did not come from a careful survey of real deliveries.”'], ['It is too low; the real number is one in ten.', 'Sai: bài nói lỗi “very rare”.'], ['Forbes said it was false.', 'Sai: bài không nói vậy.']], a: 0, why: 'Điểm mấu chốt của bài.', ref: 'It did not come from a careful survey of real deliveries' },
     { t: 'mc', k: 'c:tf', q: 'True or false? “The writer thinks the dabbawala system does not work.”', o: [['True', 'Sai: “the system clearly works.”'], ['False', 'Đúng: bài chỉ phê bình con số, không phê bình hệ thống.']], a: 1, why: 'Phân biệt “hệ thống tốt” với “con số đã được đo”.', ref: 'the system clearly works' },
     { t: 'mc', k: 'c:supplier', q: 'What should you do when a supplier says “Our parts are 99.99 percent good”?', o: [['Ask to see the data before you believe it', 'Đúng: “Before you believe it, ask to see the data”.'], ['Believe it, because suppliers know best', 'Sai ngược.'], ['Tell them they are rude', 'Sai: bài nói hỏi dữ liệu “is not rude”.']], a: 0, why: 'Bài học áp dụng vào công việc.', ref: 'ask to see the data' },

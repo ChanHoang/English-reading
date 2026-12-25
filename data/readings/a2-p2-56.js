@@ -26,7 +26,8 @@ EI.reading({
       ["Only the Swedes drove on the left.", "Chỉ người Thụy Điển lái bên trái."],
       ["So every trip to Norway or Finland began with a change of {side}, and that was dangerous.", "Vì vậy mỗi chuyến đi sang Na Uy hay Phần Lan đều bắt đầu bằng việc đổi bên, và điều đó nguy hiểm."],
       ["And there was one more problem.", "Và còn một vấn đề nữa."],
-      ["In most Swedish cars, the driver was sitting on the left, too, so he could not see the cars that were coming toward him very well.", "Trong phần lớn xe ở Thụy Điển, tài xế cũng ngồi bên trái, nên không nhìn rõ xe đang chạy ngược chiều."]
+      ["In most Swedish cars, the driver was sitting on the left, too.", "Trong phần lớn xe ở Thụy Điển, tài xế cũng ngồi bên trái."],
+      ["So he could not see the cars that were coming toward him very well.", "Vì vậy tài xế không nhìn rõ xe đang chạy ngược chiều."]
     ],
     [
       ["But the people did not want to change.", "Nhưng người dân không muốn đổi."],
@@ -80,10 +81,10 @@ EI.reading({
   grammar: [['comparatives', 'there were even fewer accidents than on normal days'], ['past-simple', 'the parliament decided to do it anyway'], ['modals-obligation', 'normal cars had to stay at home'], ['past-continuous', 'the driver was sitting on the left, too'], ['relative-clauses', 'the cars that were coming toward him'], ['quantifiers', 'how many people died on the roads']],
   practiceNote: 'Chuyện Thụy Điển đổi bên đường trong một đêm. Ngữ pháp: had to, quá khứ đơn, so sánh.',
   practice: [
-    { t: 'mc', k: 'c:main', q: 'Why were there few accidents on the first day?', o: [['People drove slowly because the change was new.', 'Đúng: không chắc nên ai cũng cẩn thận.'], ['There were no cars in Sweden that week.', 'Sai: xe chỉ bị cấm trong đêm.'], ['All drivers had passed a new test.', 'Sai: bài không nói vậy.']], a: 0, why: 'Ý chính.', ref: 'so they drove slowly and carefully' },
+    { t: 'mc', k: 'c:main', q: 'Why were there few accidents on the first day?', o: [['People drove slowly because the change was new.', 'Đúng: không chắc nên ai cũng cẩn thận.'], ['There were no cars in Sweden that week.', 'Sai: xe chỉ bị cấm trong đêm.'], ['All drivers had passed a new and difficult test.', 'Sai: bài không nói vậy.']], a: 0, why: 'Ý chính.', ref: 'so they drove slowly and carefully' },
     { t: 'mc', k: 'c:detail', q: 'What did the workers do with the new traffic lights?', o: [['They covered them with black plastic.', 'Đúng: chờ tới đúng ngày mới gỡ.'], ['They painted a big H on them.', 'Sai: chữ H ở hộp sữa, kính xe…'], ['They kept them at home until 1968.', 'Sai: bài không nói vậy.']], a: 0, why: 'Đoạn 6.', ref: 'covered them with black plastic' },
-    { t: 'mc', k: 'c:why', q: 'Why was it hard to see other cars before 1967?', o: [['The driver sat far from the middle of the road.', 'Đúng: lái bên trái mà ngồi cũng bên trái.'], ['The streets had no lights at night.', 'Sai: bài không nói vậy.'], ['The signs were too big.', 'Sai: bài không nói vậy.']], a: 0, why: 'Đoạn 3.', ref: 'he could not see the cars that were coming toward him' },
-    { t: 'mc', k: 'c:infer', q: 'When is a new way of working most dangerous?', o: [['When people think that they know it well', 'Đúng: đoạn cuối.'], ['On the very first morning', 'Sai: lúc đó ai cũng tỉnh táo.'], ['When there is a song about it', 'Vô lý.']], a: 0, why: 'Đoạn cuối.', ref: 'when you think that you know it' },
+    { t: 'mc', k: 'c:why', q: 'Why was it hard to see other cars before 1967?', o: [['The driver sat far from the middle of the road.', 'Đúng: lái bên trái mà ngồi cũng bên trái.'], ['The streets in the towns had no lights at night.', 'Sai: bài không nói vậy.'], ['The signs were too big.', 'Sai: bài không nói vậy.']], a: 0, why: 'Đoạn 3.', ref: 'he could not see the cars that were coming toward him' },
+    { t: 'mc', k: 'c:infer', q: 'When is a new way of working most dangerous?', o: [['When people think that they know it well', 'Đúng: đoạn cuối.'], ['On the very first morning', 'Sai: lúc đó ai cũng tỉnh táo.'], ['When there is a funny song about it on the radio', 'Vô lý.']], a: 0, why: 'Đoạn cuối.', ref: 'when you think that you know it' },
     { t: 'mc', k: 'c:tf1', q: 'True or false? “Most Swedes wanted the change in 1955.”', o: [['True', 'Sai: 83 trên 100 người nói không.'], ['False', 'Đúng: phần lớn nói không.']], a: 1, why: 'Đoạn 4.' },
     { t: 'mc', k: 'c:tf2', q: 'True or false? “Nobody died on the roads on that day.”', o: [['True', 'Đúng.'], ['False', 'Sai: xem lại đoạn 8.']], a: 0, why: 'Đoạn 8.' },
     { t: 'dict', k: 'c:listen', a: 'They drove slowly and carefully.', why: 'Trạng từ -ly bổ nghĩa cho drove.' },

@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.44.1';
+EI.VERSION = 'v0.45';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -334,7 +334,17 @@ EI.sentsOf = w => {
 };
 // Build one review item. Types get harder: A story sentence · B new sentence · C listening · D meaning in context · E write.
 /* ---------- my words: any word the learner picked while reading, reviewed inside the story sentence it came from ---------- */
-EI.mineSent = m => { const r = EI.rById(m.rid), o = r && r.S[m.si]; return o && o.tk[m.j] && o.tk[m.j].t.toLowerCase() === m.surf.toLowerCase() ? { r, o } : null; };
+// A story's sentences can be cut or joined later: look for the word again, in the nearest sentence that still has it.
+EI.mineSent = m => {
+  const r = EI.rById(m.rid); if (!r) return null;
+  const w = m.surf.toLowerCase(), is = (o, j) => o && o.tk[j] && o.tk[j].t.toLowerCase() === w;
+  if (is(r.S[m.si], m.j)) return { r, o: r.S[m.si] };
+  let best = null;
+  r.S.forEach((o, si) => { const j = o.tk.findIndex((t, k) => is(o, k)); if (j >= 0 && (!best || Math.abs(si - m.si) < Math.abs(best.si - m.si))) best = { si, j, o }; });
+  if (!best) return null;
+  m.si = best.si; m.j = best.j;
+  return { r, o: best.o };
+};
 EI.addMine = (r, si, j) => {
   const o = r.S[si], t = o.tk[j], key = t.t.toLowerCase(), S = EI.S;
   if (!S.mine[key]) { const g = r.gloss || {}; S.mine[key] = { surf: t.t, rid: r.id, si, j, vi: g[key] || g[key.replace(/(es|s|ed|d|ing)$/, '')] || (EI.look(t.t) || {}).vi || '', step: 0, due: EI.today(), m: 1, lap: 0, lt: '', h: [], first: EI.today() }; }

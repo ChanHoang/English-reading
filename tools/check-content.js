@@ -160,6 +160,7 @@ function checkItem(where, it, r, grammar) {
     if (it.ref && !r.S.some(o => o.plain.includes(it.ref))) E(where, 'ref not found in the text: ' + it.ref);
     if (it.k && it.k.startsWith('g:') && !EI.gById(it.k.slice(2))) E(where, 'unknown grammar id ' + it.k);
     if (!it.why && it.t !== 'write') Wn(where, 'no explanation (why)');
+    if (/[{}]/.test([it.q, it.a, it.ref, ...(it.o || []).map(o => o[0])].join(' '))) E(where, 'a word mark {…} is left in a question or an option');
     if (it.t === 'dict' && !r.S.some(o => o.plain.toLowerCase().includes(it.a.toLowerCase().replace(/[.?!]$/, '')))) E(where, 'dictation text is not taken from the story');
   }
 }
@@ -177,6 +178,7 @@ for (const r of EI.R) {
   const occ = {}, sents = {};
   let tgTok = 0; const above = {}, unknown = {}; let aboveN = 0, wordsN = 0; const glossCount = {};
   r.S.forEach(o => {
+    { const n = o.plain.split(/\s+/).filter(w => /[\p{L}\d]/u.test(w)).length, mx = { A2: 24, B1: 33 }[r.level]; if (mx && n > mx) Wn(r.id, 'a sentence of ' + n + ' words is too long for ' + r.level + ' (at most ' + mx + '): ' + o.plain.slice(0, 60) + '…'); }
     if (!o.vi) E(r.id, 'sentence without Vietnamese: ' + o.plain);
     if (o.vi && /[{}|]/.test(o.vi)) E(r.id, 'mark-up left in the Vietnamese: ' + o.vi);
     if (o.vi) { const V = (o.vi.match(/\d[\d.,]*\d|\d/g) || []).map(v => +v.replace(/\.(?=\d{3}(\D|$))/g, '').replace(',', '.')), yr = n => /^\d{2}00$/.test(n) && o.plain.includes(n + 's'), miss = (o.plain.match(/\d[\d,.]*\d|\d/g) || []).map(n => n.replace(/,/g, '')).filter(n => +n > 12 && !yr(n) && !V.includes(+n)); if (miss.length && !/mươi|mười|trăm|nghìn|ngàn/.test(o.vi)) Wn(r.id, 'number missing in the Vietnamese (' + miss.join(', ') + '): ' + o.plain); }

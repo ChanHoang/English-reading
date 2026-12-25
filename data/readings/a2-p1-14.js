@@ -46,7 +46,8 @@ EI.reading({
       ["The British Parliament made a {law} for the change.", "Nghị viện Anh ra một đạo luật cho việc thay đổi này."],
       ["Under this {law}, in 1752, Wednesday, September 2, was followed by Thursday, September 14.", "Theo đạo luật này, năm 1752, sau thứ Tư ngày 2 tháng 9 là thứ Năm ngày 14 tháng 9."],
       ["This happened in Britain and in its colonies in America too.", "Chuyện này xảy ra ở Anh và cả ở các thuộc địa của Anh tại châu Mỹ."],
-      ["Benjamin Franklin, who lived in America, made a {joke} about it: people who love sleep could go to bed on September 2 and stay in bed until September 14.", "Benjamin Franklin, người sống ở châu Mỹ, đã đùa về chuyện này: ai thích ngủ có thể lên giường ngày 2 tháng 9 và nằm đến tận ngày 14 tháng 9."],
+      ["Benjamin Franklin, who lived in America, made a {joke} about it.", "Benjamin Franklin, người sống ở châu Mỹ, đã đùa về chuyện này."],
+      ["People who love sleep, he said, could go to bed on September 2 and get up on September 14.", "Ông nói ai thích ngủ có thể lên giường ngày 2 tháng 9 và dậy ngày 14 tháng 9."],
       ["There was another change too: before 1752, the year in England began on March 25, but the year 1752 began on January 1.", "Còn một thay đổi khác nữa: trước năm 1752, năm mới ở Anh bắt đầu vào ngày 25 tháng 3, nhưng năm 1752 bắt đầu vào ngày 1 tháng 1."]
     ],
     [

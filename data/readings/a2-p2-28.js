@@ -10,12 +10,14 @@ EI.reading({
       ["On February 6, 1971, a man stood on the Moon and hit a {golf} ball.", "Ngày 6 tháng 2 năm 1971, một người đứng trên Mặt Trăng và đánh một quả bóng golf."],
       ["His name was Alan Shepard, and he was the commander of Apollo 14.", "Tên ông là Alan Shepard, và ông là chỉ huy của tàu Apollo 14."],
       ["He was already a {celebrity}: in 1961, he was the first American in space.", "Ông đã là người nổi tiếng: năm 1961, ông là người Mỹ đầu tiên bay vào không gian."],
-      ["Ten years later, the {celebrity} astronaut walked on the Moon, and at the end of his work there, he did something that nobody had planned.", "Mười năm sau, phi hành gia nổi tiếng ấy đi bộ trên Mặt Trăng, và cuối buổi làm việc ở đó, ông làm một việc không có trong kế hoạch."]
+      ["Ten years later, the {celebrity} astronaut walked on the Moon.", "Mười năm sau, phi hành gia nổi tiếng ấy đi bộ trên Mặt Trăng."],
+      ["At the end of his work there, he did something that nobody had planned.", "Cuối buổi làm việc ở đó, ông làm một việc không có trong kế hoạch."]
     ],
     [
       ["Shepard loved {golf}.", "Shepard rất mê golf."],
       ["Before the trip, he asked Jack Harden, the {golf} professional at a club in Houston, for help.", "Trước chuyến bay, ông nhờ Jack Harden, huấn luyện viên golf chuyên nghiệp ở một câu lạc bộ tại Houston, giúp đỡ."],
-      ["Harden took the head of a real {golf} club, a number six, and put it on the handle of a {tool} for {collecting=collect} Moon {rocks=rock}.", "Harden lấy đầu của một cây gậy golf thật, gậy số sáu, và gắn nó vào cán của một dụng cụ nhặt đá Mặt Trăng."],
+      ["Harden took the head of a real {golf} club, a number six.", "Harden lấy đầu của một cây gậy golf thật, gậy số sáu."],
+      ["He put it on the handle of a {tool} for {collecting=collect} Moon {rocks=rock}.", "Ông gắn nó vào cán của một dụng cụ nhặt đá Mặt Trăng."],
       ["The {tool} could get longer or shorter, so it looked like a {normal} piece of space {equipment}.", "Dụng cụ có thể dài ra hoặc ngắn lại, nên nó trông như một món đồ không gian bình thường."],
       ["Shepard also took two {golf} balls.", "Shepard cũng mang theo hai quả bóng golf."],
       ["He hid the club head and the balls in his {socks=sock} and took them with him.", "Ông giấu đầu gậy và bóng trong tất và mang theo."]
@@ -27,7 +29,8 @@ EI.reading({
       ["Shepard was the {boss} of the mission, but he still needed to ask for {permission}.", "Shepard là người chỉ huy chuyến bay, nhưng ông vẫn cần xin phép."],
       ["Shepard talked to Bob Gilruth, the {director} of the space center in Houston.", "Shepard nói chuyện với Bob Gilruth, giám đốc trung tâm vũ trụ ở Houston."],
       ["At first, Gilruth said no.", "Lúc đầu, Gilruth nói không."],
-      ["Shepard said that the club and the balls would not cost the American people {any} money, and that he would hit the balls only at the very end, and only if everything went well.", "Shepard nói rằng gậy và bóng sẽ không tốn của người dân Mỹ đồng nào, và ông sẽ chỉ đánh bóng vào lúc cuối cùng, và chỉ khi mọi việc đều suôn sẻ."],
+      ["Shepard said that the club and the balls would not cost the American people {any} money.", "Shepard nói rằng gậy và bóng sẽ không tốn của người dân Mỹ đồng nào."],
+      ["He would hit the balls only at the very end, and only if everything went well.", "Ông sẽ chỉ đánh bóng vào lúc cuối cùng, và chỉ khi mọi việc đều suôn sẻ."],
       ["After that, there was no problem.", "Sau đó thì không còn vấn đề gì."]
     ],
     [
@@ -56,8 +59,10 @@ EI.reading({
     ],
     [
       ["The two balls are still on the Moon today.", "Hai quả bóng vẫn còn trên Mặt Trăng đến ngày nay."],
-      ["The club came back to Earth, and in 1974, Shepard gave it as a {gift} to the museum of the United States Golf Association, in New Jersey.", "Cây gậy trở về Trái Đất, và năm 1974, Shepard tặng nó cho bảo tàng của Hiệp hội Golf Hoa Kỳ, ở New Jersey."],
-      ["Later, NASA wanted the club for the Smithsonian museum in Washington, but it was too late: the {gift} was already in New Jersey, so the Smithsonian got a copy.", "Sau này, NASA muốn có cây gậy cho bảo tàng Smithsonian ở Washington, nhưng đã quá muộn: món quà đã ở New Jersey, nên Smithsonian nhận một bản sao."],
+      ["The club came back to Earth.", "Cây gậy trở về Trái Đất."],
+      ["In 1974, Shepard gave it as a {gift} to the museum of the United States Golf Association, in New Jersey.", "Năm 1974, Shepard tặng nó cho bảo tàng của Hiệp hội Golf Hoa Kỳ, ở New Jersey."],
+      ["Later, NASA wanted the club for the Smithsonian museum in Washington, but it was too late.", "Sau này, NASA muốn có cây gậy cho bảo tàng Smithsonian ở Washington, nhưng đã quá muộn."],
+      ["The {gift} was already in New Jersey, so the Smithsonian got a copy.", "Món quà đã ở New Jersey, nên Smithsonian nhận một bản sao."],
       ["Many years later, Shepard said that his Moon {golf} was planned as a {fun} thing, and that it was still a {fun} thing.", "Nhiều năm sau, Shepard nói rằng trận golf trên Mặt Trăng của ông được nghĩ ra như một trò vui, và nó vẫn là một trò vui."],
       ["Next time you put on your {socks=sock}, remember: two of them once went to the Moon with a {secret} inside.", "Lần tới khi đi tất, hãy nhớ: từng có một đôi tất lên Mặt Trăng với một bí mật bên trong."]
     ]
@@ -73,9 +78,9 @@ EI.reading({
   ],
   practiceNote: 'Bài kể chuyện Alan Shepard đánh golf trên Mặt Trăng (Apollo 14, 6/2/1971): đầu gậy số sáu gắn vào dụng cụ nhặt đá, giấu trong tất, vung một tay vì bộ đồ vũ trụ. Năm 2021, chuyên gia Andy Saunders tính lại: 24 và 40 yard, không phải “hàng dặm”. Các từ đã gặp một lần ở Pass 1; câu từ vựng dành cho golf, sock, physics, gift, celebrity, any (not any longer).',
   practice: [
-    { t: 'mc', k: 'c:main', q: 'What is the story mainly about?', o: [['An astronaut who hit golf balls on the Moon', 'Đúng: năm 1971, Alan Shepard đánh hai quả bóng golf trên Mặt Trăng.'], ['The first American in space', 'Sai vì chỉ là một chi tiết: chuyến bay năm 1961 chỉ giải thích vì sao Shepard đã nổi tiếng.'], ['How to make a space suit', 'Sai: bộ đồ chỉ là lý do ông phải đánh bằng một tay.']], a: 0, why: 'Shepard đánh hai quả bóng golf trên Mặt Trăng năm 1971.', ref: 'a man stood on the Moon and hit a golf ball' },
-    { t: 'mc', k: 'c:club', q: 'How did Jack Harden make the club?', o: [['He put a six-iron head on a tool for collecting Moon rocks.', 'Đúng: đầu gậy số sáu thật được gắn vào cán dụng cụ nhặt đá.'], ['He bought a new club.', 'Sai: Harden dùng đầu của một gậy thật, gắn vào cán dụng cụ để nó trông như thiết bị bình thường.'], ['He made it from a rock.', 'Sai: dụng cụ dùng để NHẶT đá; gậy không làm từ đá.']], a: 0, why: 'Đầu gậy số sáu gắn vào cán dụng cụ nhặt đá.', ref: 'put it on the handle of a tool for collecting Moon rocks' },
-    { t: 'mc', k: 'c:nasa', q: 'What did Shepard promise Gilruth?', o: [['He would hit the balls only at the end, and only if everything went well.', 'Đúng: “only at the very end, and only if everything went well”, và không tốn tiền của người dân.'], ['He would bring the balls back.', 'Sai: hai quả bóng vẫn còn trên Mặt Trăng đến nay.'], ['He would not talk on TV.', 'Sai: ông còn nói chuyện trên truyền hình trực tiếp.']], a: 0, why: 'Chỉ đánh lúc cuối và chỉ khi mọi việc suôn sẻ; không tốn tiền của người dân.', ref: 'only if everything went well' },
+    { t: 'mc', k: 'c:main', q: 'What is the story mainly about?', o: [['An astronaut who hit golf balls on the Moon', 'Đúng: năm 1971, Alan Shepard đánh hai quả bóng golf trên Mặt Trăng.'], ['The first American who went into space, in 1961', 'Sai vì chỉ là một chi tiết: chuyến bay năm 1961 chỉ giải thích vì sao Shepard đã nổi tiếng.'], ['How to make a space suit', 'Sai: bộ đồ chỉ là lý do ông phải đánh bằng một tay.']], a: 0, why: 'Shepard đánh hai quả bóng golf trên Mặt Trăng năm 1971.', ref: 'a man stood on the Moon and hit a golf ball' },
+    { t: 'mc', k: 'c:club', q: 'How did Jack Harden make the club?', o: [['He put a six-iron head on a tool for collecting Moon rocks.', 'Đúng: đầu gậy số sáu thật được gắn vào cán dụng cụ nhặt đá.'], ['He bought a new club.', 'Sai: Harden dùng đầu của một gậy thật, gắn vào cán dụng cụ để nó trông như thiết bị bình thường.'], ['He made it from a Moon rock that an earlier astronaut had found.', 'Sai: dụng cụ dùng để NHẶT đá; gậy không làm từ đá.']], a: 0, why: 'Đầu gậy số sáu gắn vào cán dụng cụ nhặt đá.', ref: 'put it on the handle of a tool for collecting Moon rocks' },
+    { t: 'mc', k: 'c:nasa', q: 'What did Shepard promise Gilruth?', o: [['He would hit the balls only at the end, and only if everything went well.', 'Đúng: “only at the very end, and only if everything went well”, và không tốn tiền của người dân.'], ['He would bring both of the balls back to Earth and give them to a museum.', 'Sai: hai quả bóng vẫn còn trên Mặt Trăng đến nay.'], ['He would not talk on TV.', 'Sai: ông còn nói chuyện trên truyền hình trực tiếp.']], a: 0, why: 'Chỉ đánh lúc cuối và chỉ khi mọi việc suôn sẻ; không tốn tiền của người dân.', ref: 'only if everything went well' },
     { t: 'mc', k: 'c:physics', q: 'Why can a golf ball fly farther on the Moon?', o: [['The Moon pulls less and there is no air.', 'Đúng: lực hút chỉ bằng một phần sáu, và không có không khí làm bóng chậm lại.'], ['The balls are lighter there.', 'Sai: đó là bóng golf bình thường; điều khác là lực hút và không khí.'], ['The suit helps the swing.', 'Sai: ngược lại — bộ đồ nặng và cứng làm ông khó đánh.']], a: 0, why: 'Lực hút chỉ bằng 1/6 và không có không khí cản.', ref: 'there is no air' },
     { t: 'mc', k: 'c:infer', q: 'Why did Shepard swing with one hand?', o: [['His heavy, stiff suit did not let him use two hands.', 'Đúng: bộ đồ “heavy and stiff”, nên ông “could not hold the club with two hands”.'], ['The Moon’s gravity was too weak.', 'Sai: bài nêu lý do là bộ đồ “heavy and stiff”, khiến ông không cầm gậy bằng hai tay được.'], ['He had only one hand free because he held a camera.', 'Sai: bài không nhắc máy ảnh; lý do là bộ đồ.']], a: 0, why: 'Bộ đồ nặng và cứng.', ref: 'so he swung with one hand' },
     { t: 'mc', k: 'c:tf', q: 'True or false? “The second ball went miles and miles.”', o: [['True', 'Sai: Shepard nói vậy trên TV, nhưng Saunders đo được quả thứ hai chỉ khoảng 40 yard (37 m).'], ['False', 'Đúng: quả xa nhất chỉ khoảng 37 mét.']], a: 1, why: 'Phân biệt điều một người nói (miles and miles) với điều được đo lại bằng ảnh (about 40 yards).', ref: 'the second about 40 yards' },

@@ -33,7 +33,8 @@ EI.reading({
       ["The student had to feel the water under his back and say where he was.", "Người học phải cảm nhận nước dưới lưng mình và nói mình đang ở đâu."],
       ["It took years to learn.", "Phải mất nhiều năm mới học được."],
       ["There was no paper, and there was no exam with questions; the test was the sea.", "Không có giấy, và không có bài thi với câu hỏi; bài thi là biển cả."],
-      ["They learned songs as well, because a song is easy to keep in your {memory} and helps you to measure time on a long trip.", "Họ học cả các bài hát, vì bài hát dễ giữ trong trí nhớ và giúp đo thời gian trên một chuyến đi dài."]
+      ["They learned songs as well, because a song is easy to keep in your {memory}.", "Họ học cả các bài hát, vì bài hát dễ giữ trong trí nhớ."],
+      ["A song also helps you to measure time on a long trip.", "Bài hát còn giúp đo thời gian trên một chuyến đi dài."]
     ],
     [
       ["For their lessons, the sailors also made something that looks like modern art.", "Để học, người đi biển còn làm ra một thứ trông như nghệ thuật hiện đại."],

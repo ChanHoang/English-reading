@@ -20,7 +20,8 @@ EI.reading({
       ["It was built at the Kaiser shipyards in only six months, from start to {finish}.", "Nó được đóng ở xưởng tàu Kaiser chỉ trong sáu tháng, từ đầu đến cuối."],
       ["It was ready two and a half months early, something that people would normally {celebrate}.", "Nó sẵn sàng sớm hai tháng rưỡi, điều mà người ta thường sẽ ăn mừng."],
       ["During the Second World War, the United States needed ships very quickly, to carry {oil}, food and other things across the sea.", "Trong Thế chiến thứ hai, nước Mỹ cần tàu rất nhanh, để chở dầu, thực phẩm và những thứ khác qua biển."],
-      ["American shipyards built thousands of them, and they had to {employ} huge numbers of new workers, and many of them had never built a ship before.", "Các xưởng tàu Mỹ đóng hàng nghìn chiếc, và họ phải thuê một số lượng rất lớn công nhân mới, nhiều người chưa từng đóng tàu."],
+      ["American shipyards built thousands of them, and they had to {employ} huge numbers of new workers.", "Các xưởng tàu Mỹ đóng hàng nghìn chiếc, và họ phải thuê một số lượng rất lớn công nhân mới."],
+      ["Many of them had never built a ship before.", "Nhiều người chưa từng đóng tàu."],
       ["The shipyards were {noisy} places, full of the sound of welding day and night.", "Các xưởng tàu là những nơi ồn ào, đầy tiếng hàn cả ngày lẫn đêm."],
       ["The most famous of these ships were the Liberty ships: 2,710 ships for carrying goods, built in 18 shipyards.", "Nổi tiếng nhất trong số này là tàu Liberty: 2.710 tàu chở hàng, được đóng ở 18 xưởng."],
       ["They were a {symbol} of how fast American factories could work.", "Chúng là biểu tượng cho việc các nhà máy Mỹ có thể làm việc nhanh đến đâu."]
@@ -32,11 +33,13 @@ EI.reading({
       ["Welding is faster than using rivets, and it makes the whole ship into one single piece of steel.", "Hàn nhanh hơn tán đinh, và nó biến cả con tàu thành một khối thép duy nhất."],
       ["That sounds like a good thing.", "Nghe có vẻ là điều tốt."],
       ["But it also means that if a crack starts, there is nothing to stop it.", "Nhưng nó cũng có nghĩa là nếu một vết nứt bắt đầu, chẳng có gì chặn nó lại."],
-      ["In a riveted ship, a crack often stops at the edge of a {plate}; in a welded ship, it can run from one side to the other.", "Ở tàu tán đinh, vết nứt thường dừng ở mép một tấm thép; ở tàu hàn, nó có thể chạy từ bên này sang bên kia."]
+      ["In a riveted ship, a crack often stops at the edge of a {plate}.", "Ở tàu tán đinh, vết nứt thường dừng ở mép một tấm thép."],
+      ["In a welded ship, it can run from one side to the other.", "Ở tàu hàn, nó có thể chạy từ bên này sang bên kia."]
     ],
     [
       ["The Schenectady was not the only one.", "Schenectady không phải chiếc duy nhất."],
-      ["In March 1943, its {twin}, a sister ship of the same design called the Esso Manhattan, broke in two as it came into New York harbor, in a sea that was quite calm.", "Tháng 3 năm 1943, con tàu “song sinh” của nó, một tàu cùng thiết kế tên Esso Manhattan, gãy làm đôi khi đang vào cảng New York, trên mặt biển khá lặng."],
+      ["In March 1943, the same thing happened to its {twin}, a sister ship of the same design called the Esso Manhattan.", "Tháng 3 năm 1943, chuyện tương tự xảy ra với con tàu “song sinh” của nó, một tàu cùng thiết kế tên Esso Manhattan."],
+      ["It broke in two as it came into New York harbor, in a sea that was quite calm.", "Nó gãy làm đôi khi đang vào cảng New York, trên mặt biển khá lặng."],
       ["Two {twin} ships, built to the same plan, had broken in the same strange way.", "Hai con tàu song sinh, đóng theo cùng một bản vẽ, đã gãy theo cùng một cách kỳ lạ."],
       ["Liberty ships cracked too.", "Tàu Liberty cũng nứt."],
       ["In 1943, the Liberty ship John P. Gaines broke in two in the cold waters near the Aleutian Islands, off Alaska.", "Năm 1943, tàu Liberty John P. Gaines gãy làm đôi ở vùng biển lạnh gần quần đảo Aleut, ngoài khơi Alaska."],
@@ -46,7 +49,8 @@ EI.reading({
     ],
     [
       ["The newspapers found out.", "Báo chí đã biết chuyện."],
-      ["Even in the war, when much news was secret, {reporters=reporter} wrote about the broken Schenectady, and a famous photo showed it lying in two parts.", "Ngay cả trong chiến tranh, khi nhiều tin tức là bí mật, các phóng viên vẫn viết về con tàu Schenectady gãy, và một bức ảnh nổi tiếng cho thấy nó nằm thành hai nửa."],
+      ["Even in the war, when much news was secret, {reporters=reporter} wrote about the broken Schenectady.", "Ngay cả trong chiến tranh, khi nhiều tin tức là bí mật, các phóng viên vẫn viết về con tàu Schenectady gãy."],
+      ["A famous photo showed it lying in two parts.", "Một bức ảnh nổi tiếng cho thấy nó nằm thành hai nửa."],
       ["One {reporter} after another asked the same question: how can a new ship break in calm water?", "Hết phóng viên này đến phóng viên khác hỏi cùng một câu: làm sao một con tàu mới lại gãy trong nước lặng?"],
       ["In April 1943, the government started a special group of experts to study the problem.", "Tháng 4 năm 1943, chính phủ lập một nhóm chuyên gia đặc biệt để nghiên cứu vấn đề."],
       ["The group’s last report came in 1946.", "Báo cáo cuối cùng của nhóm ra năm 1946."],
@@ -76,7 +80,8 @@ EI.reading({
       ["These are called crack arrestors, and later rules said that welded ships must have them.", "Chúng được gọi là bộ chặn vết nứt, và các quy định sau này nói tàu hàn bắt buộc phải có chúng."],
       ["They also made their welding better and chose steel with better {chemistry}.", "Họ cũng làm việc hàn tốt hơn và chọn thép có thành phần hóa học tốt hơn."],
       ["The {rate} of serious cracks went down a lot.", "Tỷ lệ nứt nghiêm trọng giảm đi nhiều."],
-      ["According to one source, about 30 {per cent} of early Liberty ships had serious cracks, and later design changes brought that {rate} down to about 5 {per cent}.", "Theo một nguồn, khoảng 30% tàu Liberty đời đầu bị gãy nứt nghiêm trọng, và các thay đổi thiết kế sau đó đưa tỷ lệ này xuống khoảng 5%."],
+      ["According to one source, about 30 {per cent} of early Liberty ships had serious cracks.", "Theo một nguồn, khoảng 30% tàu Liberty đời đầu bị gãy nứt nghiêm trọng."],
+      ["Later design changes brought that {rate} down to about 5 {per cent}.", "Các thay đổi thiết kế sau đó đưa tỷ lệ này xuống khoảng 5%."],
       ["The Schenectady itself was repaired and was used again from April 1943.", "Chính Schenectady được sửa và được dùng lại từ tháng 4 năm 1943."]
     ],
     [
@@ -94,7 +99,8 @@ EI.reading({
       ["A plastic clip that bends nicely in a warm factory can break in a cold car in winter.", "Một cái kẹp nhựa uốn cong ngon lành trong nhà máy ấm có thể gãy trong chiếc xe lạnh vào mùa đông."],
       ["That is why some customers ask for impact tests at low temperatures, not only at room temperature.", "Đó là lý do một số khách hàng yêu cầu thử va đập ở nhiệt độ thấp, không chỉ ở nhiệt độ phòng."],
       ["A company that has to {employ} many new workers quickly must also teach them why these tests matter.", "Một công ty phải tuyển nhiều công nhân mới nhanh chóng cũng phải dạy họ vì sao những phép thử này quan trọng."],
-      ["A part is not good just because it passed one test on one day; it is good if it works in all the conditions where people will use it.", "Một chi tiết không tốt chỉ vì nó qua một phép thử vào một ngày; nó tốt nếu nó hoạt động trong mọi điều kiện mà người ta sẽ dùng nó."],
+      ["A part is not good just because it passed one test on one day.", "Một chi tiết không tốt chỉ vì nó qua một phép thử vào một ngày."],
+      ["It is good if it works in all the conditions where people will use it.", "Nó tốt nếu nó hoạt động trong mọi điều kiện mà người ta sẽ dùng nó."],
       ["The {physics} of materials does not care about our plans.", "Vật lý của vật liệu chẳng quan tâm đến kế hoạch của chúng ta."],
       ["Being early is good, but only if the part is right from start to {finish}.", "Xong sớm là tốt, nhưng chỉ khi chi tiết đúng từ đầu đến cuối."],
       ["If not, speed today can become a big {headache} tomorrow.", "Nếu không, tốc độ hôm nay có thể thành cơn đau đầu lớn ngày mai."]
@@ -105,12 +111,12 @@ EI.reading({
   practiceNote: 'Bài Pass 3: không có từ mới, ôn 17 từ A2 lấy ngẫu nhiên trong cả cấp. Câu hiểu bài hỏi vì sao tàu hàn gãy dễ hơn tàu tán đinh, phát hiện của Constance Tipper (dẻo – giòn theo nhiệt độ), các cách khắc phục và bài học thử ở nhiệt độ thấp với chi tiết nhựa; câu từ vựng hỏi from start to finish, per cent, rate.',
   practice: [
     { t: 'mc', k: 'c:where', q: 'Where was the Schenectady when it broke?', o: [['Sitting at a dock in calm water', 'Đúng: “while it was sitting still in the harbor.”'], ['In a storm in the Atlantic', 'Sai: thời tiết lặng, nó đang ở bến.'], ['In a battle', 'Sai: bài không nói vậy.']], a: 0, why: 'Điều làm vụ việc gây sốc.', ref: 'while it was sitting still in the harbor' },
-    { t: 'mc', k: 'c:weld', q: 'Why could a crack be more dangerous in a welded ship than in a riveted ship?', o: [['The welded ship is one continuous piece, so a crack can run from one side to the other.', 'Đúng: “in a welded ship, it can run from one side to the other.”'], ['Welds are always weak.', 'Chưa đúng ở đây: bài không nói mối hàn luôn yếu; vấn đề là không có gì chặn vết nứt.'], ['Rivets make ships heavier.', 'Sai: bài không nói vậy.']], a: 0, why: 'Tấm thép tán đinh có mép chặn vết nứt.', ref: 'it can run from one side to the other' },
-    { t: 'mc', k: 'c:tipper', q: 'What did Constance Tipper show about steel?', o: [['Below a certain temperature, it becomes brittle and breaks suddenly.', 'Đúng: “Below that temperature, it becomes ‘brittle’”.'], ['Steel is always ductile.', 'Sai ngược.'], ['Steel melts in cold water.', 'Sai: bài không nói vậy.']], a: 0, why: 'Chuyển tiếp dẻo – giòn theo nhiệt độ.', ref: 'Below that temperature, it becomes' },
-    { t: 'mc', k: 'c:causes', q: 'Which things together could start a crack on a cold night?', o: [['Low temperature, a small mistake in a weld and the ship’s own weight', 'Đúng: đoạn 7 liệt kê ba yếu tố này.'], ['A bomb and a storm', 'Sai: bài không nói vậy.'], ['Too many rivets', 'Sai: tàu gần như hoàn toàn hàn.']], a: 0, why: 'Nhiều yếu tố kết hợp.', ref: 'a small mistake in a weld' },
+    { t: 'mc', k: 'c:weld', q: 'Why could a crack be more dangerous in a welded ship than in a riveted ship?', o: [['The welded ship is one continuous piece, so a crack can run from one side to the other.', 'Đúng: “in a welded ship, it can run from one side to the other.”'], ['Welds are always weak.', 'Chưa đúng ở đây: bài không nói mối hàn luôn yếu; vấn đề là không có gì chặn vết nứt.'], ['Rivets make a ship much heavier, so the waves cannot move it and the steel never breaks.', 'Sai: bài không nói vậy.']], a: 0, why: 'Tấm thép tán đinh có mép chặn vết nứt.', ref: 'it can run from one side to the other' },
+    { t: 'mc', k: 'c:tipper', q: 'What did Constance Tipper show about steel?', o: [['Below a certain temperature, it becomes brittle and breaks suddenly.', 'Đúng: “Below that temperature, it becomes ‘brittle’”.'], ['Steel is always ductile, so it bends first and gives people time.', 'Sai ngược.'], ['Steel melts in cold water.', 'Sai: bài không nói vậy.']], a: 0, why: 'Chuyển tiếp dẻo – giòn theo nhiệt độ.', ref: 'Below that temperature, it becomes' },
+    { t: 'mc', k: 'c:causes', q: 'Which things together could start a crack on a cold night?', o: [['Low temperature, a small mistake in a weld and the ship’s own weight', 'Đúng: đoạn 7 liệt kê ba yếu tố này.'], ['A bomb and a storm', 'Sai: bài không nói vậy.'], ['Too many rivets in one place, warm water and a crew with too little sleep', 'Sai: tàu gần như hoàn toàn hàn.']], a: 0, why: 'Nhiều yếu tố kết hợp.', ref: 'a small mistake in a weld' },
     { t: 'mc', k: 'c:fix', q: 'What is a “crack arrestor”?', o: [['A strip of tougher steel or a riveted joint that can stop a running crack', 'Đúng: “strips of tougher steel, or riveted joints, that could stop a running crack.”'], ['A person who checks ships for cracks', 'Sai: đó là bộ phận của tàu.'], ['A kind of paint', 'Sai: bài không nói vậy.']], a: 0, why: 'arrest = chặn lại.', ref: 'that could stop a running crack' },
     { t: 'mc', k: 'c:tf', q: 'True or false? “The Schenectady was thrown away after it broke.”', o: [['True', 'Sai: “The Schenectady itself was repaired and was used again from April 1943.”'], ['False', 'Đúng: nó được sửa và đưa vào hoạt động.']], a: 1, why: 'Chi tiết cuối đoạn 8.', ref: 'was repaired and was used again from April 1943' },
-    { t: 'mc', k: 'c:plastic', q: 'What lesson does the writer give for plastic parts?', o: [['Test them in all the conditions where people will use them, including cold.', 'Đúng: “it is good if it works in all the conditions where people will use it.”'], ['Plastic never becomes brittle.', 'Sai ngược: “Many plastics behave like that steel.”'], ['Only room-temperature tests matter.', 'Sai ngược.']], a: 0, why: 'Thử ở điều kiện sử dụng thật.', ref: 'it is good if it works in all the conditions' },
+    { t: 'mc', k: 'c:plastic', q: 'What lesson does the writer give for plastic parts?', o: [['Test them in all the conditions where people will use them, including cold.', 'Đúng: “it is good if it works in all the conditions where people will use it.”'], ['Plastic never becomes brittle.', 'Sai ngược: “Many plastics behave like that steel.”'], ['Only room-temperature tests matter.', 'Sai ngược.']], a: 0, why: 'Thử ở điều kiện sử dụng thật.', ref: 'It is good if it works in all the conditions' },
     { t: 'order', k: 'c:sequence', a: 'The Schenectady was not the only one.', why: 'not the only one = không phải chiếc duy nhất.', ref: 'The Schenectady was not the only one' },
     { t: 'dict', k: 'c:listen', a: 'The newspapers found out.', why: 'find out (found out) = phát hiện, biết được.' }
   ],

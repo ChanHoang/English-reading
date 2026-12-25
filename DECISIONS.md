@@ -1115,3 +1115,11 @@ Yêu cầu của chủ dự án và cách làm:
 
 - 139 bài B2 có thêm 272 nhiệm vụ (Ask the guide, Numbers and names, From notes to sentences). Giờ cả 410 bài đều có. Mỗi chi tiết và con số được đối chiếu với câu của chính bài đó.
 - Máy chấm câu viết từ ghi chú nhận thêm các dạng quá khứ đều (guessed, closed…).
+
+## 110. v0.45: cắt câu dài (2026-12-26)
+
+- Đo lại 410 bài: 274 câu của các bài A2 dài từ 25 từ trở lên, và 69 câu của các bài B1 dài từ 34 từ trở lên. Người A2 mất ý chính ở những câu như vậy, và câu dài cũng khó nghe chép. 273 câu A2 và 69 câu B1 đó đã được cắt thành hai (vài câu thành ba), mỗi phần có bản dịch riêng. Câu còn lại là phép tính của số 1729.
+- Chỉ sắp xếp lại lời, không thêm chi tiết mới. Từ mục tiêu, câu ngữ pháp và câu dẫn của bài tập vẫn khớp với chuyện. B2 giữ nguyên vì câu dài là một phần của cấp đó.
+- Mức nên giữ khi viết mới: A2 không quá 24 từ một câu, B1 không quá 33 từ.
+- Từ người học đã lưu từ một câu bị cắt được tìm lại trong câu mới (`EI.mineSent`).
+- “Before you read”: đáp án đúng luôn được viết đầu tiên, nên ba phương án giờ xếp theo thứ tự riêng của từng bài.

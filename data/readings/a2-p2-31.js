@@ -19,7 +19,8 @@ EI.reading({
       ["One person drove, and one person looked after the fire for the engine.", "Một người lái, và một người lo lửa cho động cơ."],
       ["One of them had to walk at least 60 yards in front of it, and he had to carry a red flag.", "Một người trong số đó phải đi bộ cách phía trước ít nhất 60 yard, và phải cầm một lá cờ đỏ."],
       ["His job was to warn people with horses.", "Việc của anh ta là cảnh báo những người có ngựa."],
-      ["The law did not {allow} the machines to go faster than 4 miles per hour in the country, and in towns the limit was only 2 miles per hour.", "Luật không cho phép các cỗ máy chạy nhanh hơn 4 dặm một giờ ở vùng quê, còn trong thị trấn giới hạn chỉ là 2 dặm một giờ."],
+      ["The law did not {allow} the machines to go faster than 4 miles per hour in the country.", "Luật không cho phép các cỗ máy chạy nhanh hơn 4 dặm một giờ ở vùng quê."],
+      ["In towns, the limit was only 2 miles per hour.", "Trong thị trấn, giới hạn chỉ là 2 dặm một giờ."],
       ["That is about as fast as a person walks.", "Tốc độ đó chỉ ngang người đi bộ."],
       ["People still call it the “Red Flag Act.”", "Người ta vẫn gọi nó là “Luật Cờ đỏ”."]
     ],
@@ -27,7 +28,8 @@ EI.reading({
       ["Then the first cars arrived, and the old law was used for them too.", "Rồi những chiếc ô tô đầu tiên xuất hiện, và luật cũ cũng được áp dụng cho chúng."],
       ["Many people believe that a man with a red flag walked in front of every car until 1896, but that is not quite true.", "Nhiều người tin rằng một người cầm cờ đỏ đi trước mọi chiếc xe cho đến năm 1896, nhưng điều đó không hoàn toàn đúng."],
       ["A new law in 1878 stopped the red flag.", "Một luật mới năm 1878 đã bỏ lá cờ đỏ."],
-      ["After that, a person still had to walk in front of the machine, but only 20 yards in front, and he did not need a flag.", "Sau đó, vẫn phải có một người đi bộ phía trước cỗ máy, nhưng chỉ cách 20 yard, và không cần cờ."],
+      ["After that, a person still had to walk in front of the machine, but only 20 yards in front.", "Sau đó, vẫn phải có một người đi bộ phía trước cỗ máy, nhưng chỉ cách 20 yard."],
+      ["And he did not need a flag.", "Và người đó không cần cờ."],
       ["The speed limits did not change.", "Giới hạn tốc độ thì không đổi."],
       ["For an early car, the rules were very slow.", "Với một chiếc ô tô đời đầu, những quy định ấy quá chậm."]
     ],
@@ -43,10 +45,12 @@ EI.reading({
     [
       ["Later that year, things changed.", "Cuối năm đó, mọi thứ thay đổi."],
       ["A new law started on November 14, 1896.", "Một luật mới có hiệu lực từ ngày 14 tháng 11 năm 1896."],
-      ["Now nobody had to walk in front of a light motor car, and the law {allowed=allow} light cars to go at up to about 14 miles per hour.", "Giờ không ai phải đi bộ trước một chiếc ô tô nhẹ nữa, và luật cho phép xe nhẹ chạy đến khoảng 14 dặm một giờ."],
+      ["Now nobody had to walk in front of a light motor car.", "Giờ không ai phải đi bộ trước một chiếc ô tô nhẹ nữa."],
+      ["The law {allowed=allow} light cars to go at up to about 14 miles per hour.", "Luật cho phép xe nhẹ chạy đến khoảng 14 dặm một giờ."],
       ["Heavier vehicles had lower limits.", "Các xe nặng hơn có giới hạn thấp hơn."],
       ["A man named Harry Lawson and his Motor Car Club wanted to have a big day out.", "Một người tên Harry Lawson và Câu lạc bộ Ô tô của ông muốn có một ngày hội lớn."],
-      ["On the first morning of the new law, a red flag was torn in half, and a group of drivers left London for Brighton, on the south coast, about 60 miles away.", "Vào buổi sáng đầu tiên luật mới có hiệu lực, một lá cờ đỏ bị xé làm đôi, và một nhóm người lái xe rời London đi Brighton, trên bờ biển phía nam, cách khoảng 60 dặm."],
+      ["On the first morning of the new law, a red flag was torn in half.", "Vào buổi sáng đầu tiên luật mới có hiệu lực, một lá cờ đỏ bị xé làm đôi."],
+      ["Then a group of drivers left London for Brighton, on the south coast, about 60 miles away.", "Rồi một nhóm người lái xe rời London đi Brighton, trên bờ biển phía nam, cách khoảng 60 dặm."],
       ["They called it the “Emancipation Run,” because the cars were now free.", "Họ gọi đó là “Cuộc chạy Giải phóng”, vì giờ những chiếc xe đã được tự do."]
     ],
     [
@@ -77,10 +81,10 @@ EI.reading({
   ],
   practiceNote: 'Bài kể chuyện có thật về Luật Cờ đỏ ở Anh (1865): xe chạy bằng máy cần ba người, một người cầm cờ đỏ đi trước 60 yard, giới hạn 4 dặm/giờ (2 dặm/giờ trong thị trấn). Năm 1878 bỏ lá cờ, người đi trước chỉ cách 20 yard. Năm 1896 Walter Arnold bị phạt vì chạy 8 dặm/giờ; ngày 14/11/1896 luật mới bỏ người đi trước, có “Cuộc chạy Giải phóng” London – Brighton, nay là Cuộc chạy Xe Cổ. Từ ôn lại: allow, lorry (Anh-Anh: xe tải), motorcycle, hill. Ngữ pháp: had to, bị động, quá khứ đơn, hiện tại hoàn thành với since, so sánh hơn.',
   practice: [
-    { t: 'mc', k: 'c:main', q: 'What is the story mainly about?', o: [['An old British law that made machines on the road very slow, and the day it changed', 'Đúng: từ Luật Cờ đỏ 1865 đến Cuộc chạy Giải phóng 1896.'], ['How to build a steam engine', 'Sai: bài không nói về cách chế tạo.'], ['The history of Brighton', 'Sai: Brighton chỉ là điểm đến.']], a: 0, why: 'Ý chính: luật cũ và ngày luật thay đổi.', ref: 'People still call it the “Red Flag Act.”' },
+    { t: 'mc', k: 'c:main', q: 'What is the story mainly about?', o: [['An old British law that made machines on the road very slow, and the day it changed', 'Đúng: từ Luật Cờ đỏ 1865 đến Cuộc chạy Giải phóng 1896.'], ['How to build a steam engine', 'Sai: bài không nói về cách chế tạo.'], ['The history of Brighton, a town on the south coast, and why people like to go there', 'Sai: Brighton chỉ là điểm đến.']], a: 0, why: 'Ý chính: luật cũ và ngày luật thay đổi.', ref: 'People still call it the “Red Flag Act.”' },
     { t: 'mc', k: 'c:why', q: 'Why did a person walk in front of the machines?', o: [['To warn people with horses', 'Đúng: máy ồn làm ngựa sợ.'], ['To show the way to Brighton', 'Sai.'], ['To push the machine', 'Sai.']], a: 0, why: 'Cảnh báo người cưỡi ngựa.', ref: 'His job was to warn people with horses.' },
     { t: 'mc', k: 'c:1878', q: 'What changed in 1878?', o: [['The red flag stopped, and the person walked only 20 yards in front.', 'Đúng: đoạn 3.'], ['Nobody had to walk in front any more.', 'Sai: điều đó xảy ra năm 1896.'], ['The speed limit went up to 14 miles per hour.', 'Sai: đó là năm 1896.']], a: 0, why: 'Bỏ cờ, còn 20 yard.', ref: 'A new law in 1878 stopped the red flag.' },
-    { t: 'mc', k: 'c:arnold', q: 'Why did Walter Arnold go to court?', o: [['He drove at about 8 miles per hour in a village with a 2-mile limit.', 'Đúng: đoạn 4.'], ['He had no red flag on his car.', 'Sai: lý do được nêu là tốc độ.'], ['He hit a horse.', 'Sai: bài không nói vậy.']], a: 0, why: 'Chạy gấp bốn lần giới hạn.', ref: 'He was going at about 8 miles per hour' },
+    { t: 'mc', k: 'c:arnold', q: 'Why did Walter Arnold go to court?', o: [['He drove at about 8 miles per hour in a village with a 2-mile limit.', 'Đúng: đoạn 4.'], ['He had no red flag on his car, and nobody was walking in front of it.', 'Sai: lý do được nêu là tốc độ.'], ['He hit a horse.', 'Sai: bài không nói vậy.']], a: 0, why: 'Chạy gấp bốn lần giới hạn.', ref: 'He was going at about 8 miles per hour' },
     { t: 'mc', k: 'c:run', q: 'What happened on November 14, 1896?', o: [['A new law started, and drivers went from London to Brighton to celebrate.', 'Đúng: Cuộc chạy Giải phóng.'], ['The first car arrived in Britain.', 'Sai.'], ['Walter Arnold paid his fine.', 'Sai: chuyện đó vào tháng 1.']], a: 0, why: 'Luật mới và cuộc chạy.', ref: 'A new law started on November 14, 1896.' },
     { t: 'mc', k: 'c:tf', q: 'True or false? “Today, a motorcycle can take part in the Veteran Car Run.”', o: [['True', 'Sai: xe phải có ba hoặc bốn bánh.'], ['False', 'Đúng: xe máy chỉ có hai bánh.']], a: 1, why: 'Quy định: 3 hoặc 4 bánh, trước 1905.', ref: 'A motorcycle, with only two wheels, cannot take part.' },
     { t: 'order', k: 'c:order', a: 'Later that year, things changed.', why: 'Trạng ngữ thời gian đứng đầu câu, có dấu phẩy.', ref: 'Later that year, things changed.' },

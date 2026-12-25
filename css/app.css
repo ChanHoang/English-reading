@@ -449,7 +449,7 @@ details.note summary{cursor:pointer;font-weight:600}
 .mzo{position:absolute;right:.6rem;top:.6rem}
 .mbar:has(+.wide){max-width:78rem}
 @media (max-width:820px){ .topbar{gap:.15rem} .topbar .brand{white-space:nowrap} .topbar .btn.icon{min-width:2.3rem;padding:.4rem} .topbar>[data-a=back]~.brand,.topbar>[data-a=back]~.ver{display:none} .topbar>[data-a=back]{margin-right:auto} } @media (max-width:820px){ .topbar .ver{flex:0 1 auto;min-width:0;overflow:hidden;white-space:nowrap} .topbar .brand{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis} }
-@media (max-width:385px){ .topbar .ver{display:none} }
+@media (max-width:440px){ .topbar .ver{display:none} }
 @media (max-width:560px){ .flt select{flex:1 1 9rem} }
 .wq .blank{color:var(--ink)}
 .cue .pic{border:0;background:none;padding:.2rem;min-height:2.6rem;gap:.2rem;justify-content:center} .cue .pic img{width:1.9rem;height:1.9rem} [data-theme=dark] .cue .pic{background:#f4f6f8}

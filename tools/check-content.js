@@ -70,6 +70,12 @@ EI.R.forEach(r => { if (!EI.MS[r.id]) E(r.id, 'no practice task: add a block to 
   console.log('MAP\n  ' + EI.PL.length + ' places');
 }
 
+/* ---------- picture dictionary: data/themes.js ---------- */
+{
+  const at = {}; EI.TH.forEach(t => t.ws.forEach(w => { if (!EI.W[w]) E('theme ' + t.id, 'unknown word ' + w); if (at[w]) E('theme ' + t.id, w + ' is also in ' + at[w]); at[w] = t.id; }));
+  console.log('THEMES\n  ' + EI.TH.length + ' themes, ' + Object.keys(at).length + ' words');
+}
+
 /* ---------- story trails: data/trails.js ---------- */
 { const seen = {}; EI.T.forEach(t => {
   const w = 'trail ' + t.id;

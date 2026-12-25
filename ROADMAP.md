@@ -31,6 +31,7 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 | v0.19 | B1 · Pass 2, đợt 2 | 15 bài (b1-p2-16 … 30, 800–1.000 từ); còn khoảng 45 từ B1 mới gặp ở một bài, sẽ gặp lại trong B2 (`tasks/v0.18.md`) | Xong |
 | v0.20 | B2 · Pass 2, đợt 3 | 22 bài (b2-p2-31 … 52, 1.000–1.100 từ, 12–20 từ ôn/bài); còn khoảng 100 từ B2 mới gặp ở một bài (`tasks/v0.18.md`) | Xong |
 | v0.21 | Khám phá chuyện và cách học từ | Không thêm bài: thư viện có ảnh, bản đồ chuyện, học từ theo nhóm nhỏ, kể lại theo hình, tìm kiếm toàn trang, Progress theo tab (`DECISIONS.md` §63) | Xong (2026-12-25) |
+| v0.22 | Viết | Không thêm bài: Check my text, Writing desk, Write it back, từ điển hình theo chủ đề (`DECISIONS.md` §66) | Xong (2026-12-25) |
 
 **Pass 3** (chủ dự án, 2026-11-29): giữ nguyên số từ của mỗi bài Pass 1; thay vì giảm từ, thêm một lượt chuyện mới chỉ dùng từ đã học, chọn chuyện lạ và có ích để đọc thấy hứng thú. Quy định ở `tasks/v0.11.md`.
 
@@ -137,3 +138,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.21.1** (2026-12-25): sửa lỗi của v0.21: tìm kiếm chuyện làm hỏng phần “Listen and compare” trong Practice.
 - **v0.21.2** (2026-12-25): web mở nhanh hơn nhiều (tải lần đầu 0,9 MB thay vì 4 MB; phần chữ của các bài tải sau, từng phần). **Say six lines**: nói sáu câu của chuyện, thu giọng và so nhịp nói với mẫu. Bài ngữ pháp có câu lấy từ chuyện đã đọc (`DECISIONS.md` §64).
 - **v0.21.3** (2026-12-25): Review theo trang, mỗi trang tối đa năm câu; từ khó thì chọn hình đúng nghĩa; cuối lượt có danh sách từ quay lại ngày mai. Sửa lỗi “Fix the email” dán ba email thành một (`DECISIONS.md` §65).
+- **v0.22** (2026-12-25): **Check my text** ở mọi chỗ viết: tìm lỗi người Việt hay mắc và lỗi chính tả ngay trên máy. **Writing desk** để dán email công việc. **Write it back**: dịch ngược một đoạn đã học rồi so với câu gốc. **Picture dictionary**: 2.250 từ xếp theo 32 chủ đề, có hình (`DECISIONS.md` §66).

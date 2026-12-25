@@ -564,5 +564,6 @@ EI.files = [
   'data/trails.js',
   'data/places.js',
   'data/map.js',
+  'data/themes.js',
   'audio/index.js'
 ];

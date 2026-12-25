@@ -840,3 +840,13 @@ Yêu cầu của chủ dự án và cách làm:
 - **Review**: 15 từ không còn là 15 trang. Câu điền từ gom tối đa năm câu một trang, kiểm tra một lần; từ từng sai nhiều lần thì chọn hình đúng nghĩa trong câu. Không đặt hai câu cạnh nhau nếu câu này lộ đáp án câu kia. Lịch ôn và dạng hỏi của từng từ giữ nguyên.
 - Câu lấy từ chuyện có kèm bản dịch cả câu. Lý do: “So ___ used it” có nhiều từ điền đúng, chấm sai là oan.
 - Cuối lượt ôn: số từ nhớ được không cần gợi ý và các từ quay lại ngày mai (hình, nghĩa, câu ví dụ).
+
+## 66. v0.22: viết và từ điển hình (2026-12-25)
+
+- Lý do: web có ba chỗ viết (kể lại chuyện, câu hỏi lớn của mạch, câu của mình) nhưng không chỗ nào phản hồi; muốn sửa phải chép sang Claude. Chủ dự án viết email và báo cáo tiếng Anh hằng ngày.
+- **Check my text** (`js/check.js`): khoảng 90 quy tắc về lỗi người Việt hay mắc (sau did / modal / be, thêm s, a / an, số nhiều, although…but, giới từ, email công việc) và kiểm tra chính tả bằng danh sách 62.000 từ (SCOWL và mọi từ trong bài). Chạy trong trình duyệt, không gửi chữ đi đâu. Chỉ lên tiếng khi gần như chắc chắn: `tools/test-check.js` chạy trên 25.728 câu đúng của web, chỉ 3 câu bị nhắc oan; trên 143 câu sai của các bài ngữ pháp bắt được 93, trên các lỗi trong email mẫu bắt được 138/432 (phần còn lại là lỗi nghĩa hoặc thì, máy không đoán được). Vì vậy khi không thấy lỗi, trang nói rõ là đoạn văn vẫn có thể sai.
+- Sửa quy tắc thì phải chạy `node tools/test-check.js` (CI cũng chạy): câu đúng bị nhắc quá 0,5% là không đạt. Thêm bài mới thì chạy lại `tools/make-forms.js`.
+- **Writing desk**: ô viết tự do, chữ chỉ ở trong bộ nhớ của trang, không lưu và không đồng bộ, vì có thể là email công việc.
+- **Write it back** (dịch ngược): đọc bản dịch từng câu của một đoạn đã học, tự viết tiếng Anh, so với câu gốc. Không chấm điểm. Bài viết lưu ở `lessons[id].back`.
+- **Picture dictionary** (`data/themes.js`): 31 chủ đề, 1.950 từ, thêm một chủ đề là 300 từ Career. Từ trừu tượng không rõ chủ đề thì để ngoài. Đây là từ điển để xem, không phải flashcard: nghĩa luôn hiện sẵn, không có lượt hỏi.
+- Bài kiểm tra dài: bỏ dòng tiêu đề lặp và dòng “Answer:” lặp lại phương án đã tô xanh.

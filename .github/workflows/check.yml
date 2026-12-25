@@ -15,6 +15,7 @@ jobs:
         with:
           node-version: 22
       - run: node tools/check-content.js
+      - run: node tools/test-check.js
       - run: node tools/sync-test.mjs
 
   e2e:

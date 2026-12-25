@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.21.3';
+EI.VERSION = 'v0.22';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -66,6 +66,10 @@ EI.trails = txt => blocks(txt).forEach(([hd, ls]) => {
 EI.PL = [];
 EI.places = txt => txt.trim().split('\n').forEach(l => { const [name, la, lo, ids] = l.split('|').map(x => x.trim()); EI.PL.push({ name, la: la === '' ? null : +la, lo: lo === '' ? null : +lo, ids: ids.split(/\s+/) }); });
 EI.map = m => { EI.MAP = m; };
+/* Picture dictionary: data/themes.js. The CAREER words are one more theme. */
+EI.TH = [];
+EI.themes = txt => { txt.trim().split('\n').forEach(l => { const [id, title, vi, ws] = l.split(' | '); EI.TH.push({ id, title, vi, ws: ws.trim().split(/\s+/) }); }); };
+EI.theme = id => id === 'career' ? { id, title: 'Measuring parts', vi: 'nghề đo lường', ws: Object.values(EI.W).filter(e => e.level === 'CAREER').map(e => e.w) } : EI.TH.find(t => t.id === id);
 EI.placeOf = rid => EI.PL.find(p => p.ids.includes(rid));
 EI.xy = p => { const M = EI.MAP, k = M.w / (2 * Math.PI), y = (M.top - 1.25 * Math.log(Math.tan(Math.PI / 4 + 0.4 * p.la * Math.PI / 180))) * k; return [(p.lo + 180) / 360 * M.w, Math.min(M.h - 6, y)]; };
 EI.tById = id => EI.T.find(t => t.id === id);

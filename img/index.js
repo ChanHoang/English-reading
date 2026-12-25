@@ -3914,15 +3914,15 @@ EI.imgIndex = {
 },
 "b2-p2-44": {
 "f": "b2-p2-44.webp",
-"v": "d7d419f6",
+"v": "5956bd93",
 "w": 960,
-"h": 720,
-"t": "20261031 양재시민의숲 쿠키몬 5.jpg",
-"by": "쿠키몬스터",
-"lic": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:20261031_%EC%96%91%EC%9E%AC%EC%8B%9C%EB%AF%BC%EC%9D%98%EC%88%B2_%EC%BF%A0%ED%82%A4%EB%AA%AC_5.jpg",
-"q": "Sampoong Department Store memorial | Seoul Gangnam street"
+"h": 1280,
+"t": "강남대로 Gangnam-daero 江南アベニュー - panoramio.jpg",
+"by": "Bohao Zhao",
+"lic": "CC BY 3.0",
+"lu": "https://creativecommons.org/licenses/by/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:%EA%B0%95%EB%82%A8%EB%8C%80%EB%A1%9C_Gangnam-daero_%E6%B1%9F%E5%8D%97%E3%82%A2%E3%83%99%E3%83%8B%E3%83%A5%E3%83%BC_-_panoramio.jpg",
+"q": "Gangnam-daero | Gangnam Seoul"
 },
 "b2-p2-45": {
 "f": "b2-p2-45.webp",
@@ -3938,27 +3938,39 @@ EI.imgIndex = {
 },
 "b2-p2-46": {
 "f": "b2-p2-46.webp",
-"v": "7addac3a",
+"v": "79669874",
 "w": 960,
-"h": 560,
-"t": "Boeing 737-700 and 737-500 Rudder Trim SW and Door Lock Selector.png",
-"by": "JTSB",
-"lic": "CC BY 4.0",
-"lu": "https://creativecommons.org/licenses/by/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Boeing_737-700_and_737-500_Rudder_Trim_SW_and_Door_Lock_Selector.png",
-"q": "Boeing 737 rudder | Boeing 737 tail"
+"h": 622,
+"t": "Boeing 737-3B7 USAir N360AU 7283623.jpg",
+"by": "Joseph Vallowe",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Boeing_737-3B7_USAir_N360AU_7283623.jpg",
+"q": "USAir 737 | USAir Boeing 737-300"
 },
 "b2-p2-47": {
 "f": "b2-p2-47.webp",
-"v": "1f2b0530",
+"v": "0faabed1",
 "w": 960,
-"h": 1573,
-"t": "Armand Hippolyte Louis Fizeau by Eugène Pirou - Original.jpg",
-"by": "Eugène Pirou (1841-1909)",
+"h": 684,
+"t": "ARAGO Francois Astronomie Populaire T2 djvu 0201 Fig163.png",
+"by": "François Arago",
 "lic": "Public domain",
 "lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:Armand_Hippolyte_Louis_Fizeau_by_Eug%C3%A8ne_Pirou_-_Original.jpg",
-"q": "Hippolyte Fizeau | Fizeau speed of light apparatus | Montmartre 19th century"
+"src": "https://commons.wikimedia.org/wiki/File:ARAGO_Francois_Astronomie_Populaire_T2_djvu_0201_Fig163.png",
+"q": "Fizeau wheel | Fizeau toothed wheel | Suresnes"
+},
+"b2-p2-48": {
+"f": "b2-p2-48.webp",
+"v": "2deae7a7",
+"w": 960,
+"h": 636,
+"t": "Six Shirtwaist Strike women 1909.jpg",
+"by": "Kheel Center",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Six_Shirtwaist_Strike_women_1909.jpg",
+"q": "shirtwaist strike | Brown Building New York University | Asch Building"
 },
 "b2-p2-49": {
 "f": "b2-p2-49.webp",

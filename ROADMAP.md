@@ -35,6 +35,7 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 | v0.23 | A2 · Pass 2, đợt 3 | 10 chuyện (a2-p2-40 … 49, khoảng 600 từ) từ những nơi còn trống trên bản đồ, không thêm từ mới; học khi không có mạng (`DECISIONS.md` §68–70) | Xong (2026-12-25) |
 | v0.24 | Dùng cho đúng | Mix-ups (từ hay nhầm), Numbers (đọc và nghe số), loại lỗi hay lặp lại khi viết, tải trước giọng đọc (`DECISIONS.md` §71) | Xong (2026-12-25) |
 | v0.25 | Viết cho tự nhiên | Tìm câu: từ này đi với từ nào, câu tiếng Việt này nói sao bằng tiếng Anh, trong 26.000 câu của web (`DECISIONS.md` §74) | Xong (2026-12-25) |
+| v0.26 | Máy đọc kỹ hơn | Check my text: thêm khoảng 215 luật cho lỗi người Việt hay mắc, 202 câu kiểm thử (`DECISIONS.md` §76) | Xong (2026-12-25) |
 
 **Pass 3** (chủ dự án, 2026-11-29): giữ nguyên số từ của mỗi bài Pass 1; thay vì giảm từ, thêm một lượt chuyện mới chỉ dùng từ đã học, chọn chuyện lạ và có ích để đọc thấy hứng thú. Quy định ở `tasks/v0.11.md`.
 
@@ -153,3 +154,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.24.2** (2026-12-25): các bước học gọn hơn trên điện thoại; sửa thứ tự câu ở bài Magawa (`DECISIONS.md` §73).
 - **v0.25** (2026-12-25): **How do people say it?**: tìm trong 26.000 câu của web bằng tiếng Anh hoặc tiếng Việt, kèm các từ hay đứng trước và sau (`DECISIONS.md` §74).
 - **v0.25.1** (2026-12-25): hai bài A2 mới: đàn vịt nhựa ngoài đại dương, và hòn đảo nói chuyện bằng tiếng huýt sáo (`DECISIONS.md` §75).
+- **v0.26** (2026-12-25): **Check my text** đọc kỹ hơn: thêm khoảng 215 luật cho giới từ, be + động từ, to, câu hỏi trong câu, số ít số nhiều và câu email công việc (`DECISIONS.md` §76).

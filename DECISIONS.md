@@ -905,3 +905,10 @@ Yêu cầu của chủ dự án và cách làm:
 
 - a2-p2-50 (đồ chơi nhựa trôi khắp Thái Bình Dương) và a2-p2-51 (Silbo, ngôn ngữ huýt sáo ở La Gomera). Từ mục tiêu là từ A2 chưa xuất hiện trong Pass 2. Hai nguồn nói khác nhau về việc vịt có tới châu Âu hay chưa: bài ghi rõ là khó biết chính xác.
 - Đổi từ khóa ảnh cho b1-p2-31 và b1-p2-33 vì lần đầu không tìm được ảnh.
+
+## 76. v0.26: Check my text đọc kỹ hơn (2026-12-25)
+
+- Thêm khoảng 215 luật cho lỗi người Việt hay mắc: giới từ sau tính từ và động từ (responsible of, wait to, focus in), be + động từ thường (is depend on, are apologize), thiếu to / thừa to, câu hỏi nằm trong câu, thừa vế (Although … but, Because … so), số ít / số nhiều, mạo từ trong câu công việc.
+- `tools/test-check.js` có thêm 202 câu sai điển hình: gợi ý đầu tiên phải ra đúng câu mong đợi. Với câu viết đúng, máy phải im lặng: 1 nhắc nhở trên 26.656 câu đúng của web.
+- Giới hạn, ghi lại cho trung thực: 202 câu kia là câu đã dùng để viết luật. Trên các câu sai mới hoàn toàn, máy chỉ bắt được khoảng một phần ba. Vì vậy giao diện giữ câu “không có nhắc nhở không có nghĩa là bài đã đúng”.
+- Luật mới tìm ra một lỗi thật trong bài mẫu của b1-p1-34 (“a new software”): đã sửa.

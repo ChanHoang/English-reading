@@ -4953,6 +4953,45 @@ EI.imgIndex = {
 "q": "1936 election Roosevelt Landon campaign | old postcards pile | mail sacks post office 1930s",
 "tv": "07fde157"
 },
+"b2-p2-59": {
+"f": "b2-p2-59.webp",
+"v": "47e690ad",
+"w": 960,
+"h": 640,
+"t": "大津波記念碑.JPG",
+"by": "T.KISHIMOTO",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E6%B4%A5%E6%B3%A2%E8%A8%98%E5%BF%B5%E7%A2%91.JPG",
+"q": "tsunami stone Aneyoshi | tsunami stone Japan | tsunami monument Japan",
+"tv": "47e690ad"
+},
+"b2-p2-60": {
+"f": "b2-p2-60.webp",
+"v": "425b81ed",
+"w": 960,
+"h": 759,
+"t": "US Navy aircraft carriers passing under the Golden Gate Bridge in November 1936.jpg",
+"by": "U.S. Navy",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:US_Navy_aircraft_carriers_passing_under_the_Golden_Gate_Bridge_in_November_1936.jpg",
+"q": "Golden Gate Bridge construction 1936 | Golden Gate Bridge construction | Golden Gate Bridge fog",
+"tv": "425b81ed"
+},
+"b2-p2-61": {
+"f": "b2-p2-61.webp",
+"v": "9158b9ee",
+"w": 960,
+"h": 640,
+"t": "Curb cut for wheelchair ramp (DSC 3500).jpg",
+"by": "Nick-philly",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Curb_cut_for_wheelchair_ramp_(DSC_3500).jpg",
+"q": "curb cut ramp sidewalk | curb ramp street corner | sidewalk ramp wheelchair",
+"tv": "9158b9ee"
+},
 "b2-p3-01": {
 "f": "b2-p3-01.webp",
 "v": "e3e35eec",

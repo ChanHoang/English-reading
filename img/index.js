@@ -639,16 +639,16 @@ EI.imgIndex = {
 },
 "a2-p1-50": {
 "f": "a2-p1-50.webp",
-"v": "8d6c8ed3",
+"v": "759be228",
 "w": 960,
-"h": 629,
-"t": "Köln - Rudolfplatz Opernhaus, Postkarte um 1910, RBA.jpg",
-"by": "unknown, postcard around 1911",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln_-_Rudolfplatz_Opernhaus,_Postkarte_um_1910,_RBA.jpg",
-"q": "Cologne Opera House | Oper Köln | grand piano keys",
-"tv": "8d6c8ed3"
+"h": 640,
+"t": "2026-09-26-Oper Köln und Offenbachplatz-65581.jpg",
+"by": "Superbass",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:2026-09-26-Oper_K%C3%B6ln_und_Offenbachplatz-65581.jpg",
+"q": "Oper Köln Offenbachplatz | Opernhaus Köln Riphahn | grand piano keys",
+"tv": "759be228"
 },
 "a2-p1-51": {
 "f": "a2-p1-51.webp",
@@ -2433,16 +2433,16 @@ EI.imgIndex = {
 },
 "b1-p1-52": {
 "f": "b1-p1-52.webp",
-"v": "d357cc4a",
+"v": "ce0d170e",
 "w": 960,
-"h": 427,
-"t": "Reflex hammer.jpg",
-"by": "Samir at English Wikipedia",
-"lic": "CC BY-SA 3.0",
-"lu": "http://creativecommons.org/licenses/by-sa/3.0/",
-"src": "https://commons.wikimedia.org/wiki/File:Reflex_hammer.jpg",
-"q": "reflex hammer",
-"tv": "d357cc4a"
+"h": 556,
+"t": "Quinta Avenida, Dawson City, Yukón, Canadá, 2017-08-27, DD 30.jpg",
+"by": "Diego Delso",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Quinta_Avenida,_Dawson_City,_Yuk%C3%B3n,_Canad%C3%A1,_2017-08-27,_DD_30.jpg",
+"q": "Dawson City Yukon | Downtown Hotel Dawson City | Dawson City street",
+"tv": "ce0d170e"
 },
 "b1-p2-01": {
 "f": "b1-p2-01.webp",
@@ -4046,16 +4046,16 @@ EI.imgIndex = {
 },
 "b2-p1-58": {
 "f": "b2-p1-58.webp",
-"v": "2563ba52",
+"v": "a5ae186a",
 "w": 960,
-"h": 657,
-"t": "Compact Oxford English Dictionary 2.jpg",
-"by": "Cullen328",
+"h": 648,
+"t": "Ribat de Monastir 111.jpg",
+"by": "IssamBarhoumi",
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Compact_Oxford_English_Dictionary_2.jpg",
-"q": "Oxford English Dictionary | dictionary book",
-"tv": "2563ba52"
+"src": "https://commons.wikimedia.org/wiki/File:Ribat_de_Monastir_111.jpg",
+"q": "Monastir Ribat Tunisia | Ribat of Monastir | Aberystwyth seafront",
+"tv": "a5ae186a"
 },
 "b2-p1-59": {
 "f": "b2-p1-59.webp",

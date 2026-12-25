@@ -401,6 +401,7 @@ with sync_playwright() as pw:
     sp.click('.stages [data-s=read]'); sp.click('.tools [data-a=spk]')
     ok('Say six lines: opens the first of six short sentences', 'Line 1 of 6' in sp.inner_text('.spk') and sp.locator('.sheet .viline').count() == 1)
     sp.click('.spk [data-a=recToggle]'); sp.wait_for_timeout(1500); sp.click('.spk [data-a=recToggle]'); sp.wait_for_selector('.rhy', timeout=8000)
+    ok('Long sentences in pieces: the words are all there, breaks at the comma and before because', sp.evaluate("()=>{const f=s=>EI.pieces(s),a=f('During the space race, NASA discovered that ordinary pens did not work in space, because there was no gravity to pull the ink down to the ball.');return a.length>=4&&a.join(' ').endsWith('down to the ball.')&&a.some(x=>x.startsWith('because'))&&EI.R.every(r=>r.S.every(o=>f(o.plain).join(' ')===o.plain.split(/\\s+/).filter(Boolean).join(' ')))}"))
     ok('Say six lines: after recording, the rhythm of the model and mine are drawn one above the other', sp.locator('.rhy svg').count() == 2 and 'Mẫu' in sp.inner_text('.spk') and sp.locator('[data-a=recCompare]').count() == 1)
     sp.click('[data-a=spkGo][data-d="1"]'); ok('Say six lines: the next line starts without the old recording', 'Line 2 of 6' in sp.inner_text('.spk') and sp.locator('.rhy').count() == 0)
     sp.evaluate("() => EIui.go({v:'grammar', gid:'past-simple'})"); ok('Grammar lesson: sentences with this grammar from finished stories', sp.locator('#gmet .met').count() == 2)

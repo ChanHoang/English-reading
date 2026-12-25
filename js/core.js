@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.28.1';
+EI.VERSION = 'v0.29';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -561,6 +561,48 @@ EI.look = w0 => {
   for (const x of c) if (x.length > 1 && ((r = one(x)) || (G[x] && (r = { vi: G[x], base: x })))) return r;
   if (/^[a-z]+-[a-z]/.test(w)) { const ps = w.split('-').map(x => EI.look(x)); if (ps.every(Boolean)) return { vi: ps.map((x, i) => w.split('-')[i] + ': ' + (x.e ? x.e.vi : x.vi)).join(' · '), base: w }; }
   return null;
+};
+/* A long sentence in the pieces a reader takes it in (v0.29): the breaks a voice makes, found by the small words that open a phrase.
+   Every way to cut is given a cost (a bad place to stop, a piece too short or too long) and the cheapest one is taken. */
+const PC = (() => {
+  const S = s => new Set(s.split(' ')), c1 = S('because although though when while if who which whose where until unless whether why how'), c2 = S('and but or before after since that what so than nor yet'),
+    pre = S('in on at from for with by into onto through during without between under over behind near across around against along among above below inside outside toward towards like about beyond despite within instead next except besides until upon as to'),
+    glue = S('used led filled covered made put full afraid proud sure ready kind have has had going able want wanted wants need needed needs ought started began tried try trying seemed seem like liked due according close next similar thanks listen listened belong belongs belonged up out down back off away because such as more less rather other far long soon much many'),
+    det = S('the a an my your his her its our their this these those some any no every each two three four five'), pro = S('i you he she it we they there');
+  const cost = (a, b, c, punct) => {   // to stop between the words a and b (c comes after b)
+    if (punct) return punct;
+    if (a === 'of' || a === 'the' || a === 'a') return 16;
+    if (a === 'not' || a === 'only' || a === 'even' || a === 'just') return 12;
+    if (pre.has(a) && !/^(before|after|since|until|as|to|like|about|over|around|near|inside|outside|behind|below|above|along|through|across|under)$/.test(a)) return 16;
+    if (c1.has(b)) return c1.has(a) || c2.has(a) || pre.has(a) || a === 'even' || a === 'exactly' || a === 'know' ? 9 : /^(why|how)$/.test(b) ? 3 : 1;
+    if (b === 'and' || b === 'but' || b === 'or') return det.has(c) || pro.has(c) ? 1.5 : 3.5;
+    if (b === 'that') return pre.has(a) || c2.has(a) || a === 'so' ? 14 : a === 'all' || a === 'everything' || a === 'is' || a === 'was' ? 5 : 2;
+    if (b === 'before' || b === 'after' || b === 'since') return /^(years?|days?|weeks?|months?|minutes?|hours?|long|just|soon|shortly|right|ever|even|look|looked|looking|named|the)$/.test(a) ? 7 : 1.5;
+    if (b === 'than') return /^(more|less|other|rather)$/.test(a) ? 10 : 4;
+    if (b === 'so' || b === 'what' || b === 'yet' || b === 'nor') return b === 'what' && !pre.has(a) ? 4 : 12;
+    if (b === 'of') return 11;
+    if (b === 'to') return glue.has(a) ? 9 : 3;
+    if (b === 'as') return a === 'such' || a === 'well' || a === 'same' ? 8 : c === 'well' || c === 'far' ? 6 : /^(as|if)$/.test(a) ? 14 : 5;
+    if (b === 'like' || b === 'about' || b === 'over' || b === 'around' || b === 'up') return pre.has(a) || det.has(a) || pro.has(a) || a === 'would' ? 14 : 5;
+    if (pre.has(b)) return pre.has(a) || det.has(a) || c2.has(a) || glue.has(a) || pro.has(a) ? 8 : /^(is|are|was|were|be|been|am)$/.test(a) ? 5 : 3;
+    if (b === 'it' || b === 'you') return 13;
+    if (pro.has(b) && !c1.has(a) && !c2.has(a) && !pre.has(a) && !/^(is|are|was|were|did|do|does|can|could|will|would|had|has|have|should|must)$/.test(a)) return 5;
+    if (/^(is|are|was|were|will|would|can|cannot|could|should|must|may|might|did|does|do)$/.test(b) && !pro.has(a) && !/^(who|which|that|what|and|but|not|also|never|always|often|then|still)$/.test(a)) return 6;
+    return 15;
+  };
+  const len = n => n === 1 ? 7 : n === 2 ? 2.5 : n <= 7 ? 0 : n === 8 ? 2 : 2 + (n - 8) * 3;
+  return { cost, len };
+})();
+EI.pieces = text => {
+  const ps = String(text).split(/\s+/).filter(Boolean), raw = [];   // words with their marks; a lone dash stays with the word before it
+  ps.forEach(p => /[A-Za-z0-9]/.test(p) || !raw.length ? raw.push(p) : raw[raw.length - 1] += ' ' + p);
+  const w = raw.map(p => p.toLowerCase().replace(/[’]/g, "'").replace(/^[^a-z0-9]+|[^a-z0-9%]+$/g, '')), n = raw.length;
+  if (n < 4) return [text];
+  const best = [0], from = [0];
+  for (let i = 1; i <= n; i++) { best[i] = 1e9; for (let j = Math.max(0, i - 14); j < i; j++) {
+    const e = raw[i - 1], p = i === n ? 0 : /[;:—–]$/.test(e) || /[.!?]["”']?$/.test(e) && !/^(mr|mrs|ms|dr|st|no|vs|u\.s|a\.m|p\.m|[a-z])$/.test(w[i - 1]) ? 0.01 : /,["”']?$/.test(e) ? (/^[A-Z]?[a-z]+,$/.test(e) && i - j <= 2 && !/^(and|but|or|which|who|so)$/.test(w[i]) ? 1.5 : 0.01) : 0;
+    const in1 = raw.slice(j, i - 1).reduce((t, q, k) => t + (!/[,;:]$/.test(q) ? 0 : /^(because|although|but|who|which|when|where|so|if|while)$/.test(w[j + k + 1]) ? 6 : k > 1 ? 3 : 0), 0), x = best[j] + in1 + PC.len(i - j) + (i === n ? 0 : PC.cost(w[i - 1], w[i], w[i + 1] || '', p) + 1.2); if (x < best[i]) { best[i] = x; from[i] = j; } } }
+  const out = []; for (let i = n; i > 0; i = from[i]) out.unshift(raw.slice(from[i], i).join(' ')); return out;
 };
 /* "Read an email": a pasted text as paragraphs of sentences, each a row of pieces { t, w (a word), p (an expression of data/mail.js), d (a date or deadline) }.
    ask: sentences that want something from the reader; when: dates and deadlines in the text. Found from signs in the text, not understood. */

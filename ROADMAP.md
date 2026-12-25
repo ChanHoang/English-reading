@@ -165,3 +165,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.27.3** (2026-12-25): 30 câu mẫu để viết MSOP và ghi chú trong báo cáo FAI; Read an email đọc được thư bị ngắt dòng và thư có lịch sử trả lời; Check my text thêm luật (`DECISIONS.md` §82).
 - **v0.28** (2026-12-25): Check my text thêm khoảng 90 luật, đo trên bốn đoạn văn mới (`DECISIONS.md` §83).
 - **v0.28.1** (2026-12-25): bốn chuyện mới: thị trấn chỉ có một người, năm mì Ý mọc trên cây, nhà thờ đi bộ năm ki-lô-mét, căn phòng yên tĩnh nhất thế giới (`DECISIONS.md` §84).
+- **v0.29** (2026-12-25): **In pieces** chia câu dài thành từng cụm khi đọc và khi thu giọng; Check my text thêm khoảng 80 luật (`DECISIONS.md` §85).

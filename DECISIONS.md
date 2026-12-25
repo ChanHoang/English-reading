@@ -954,3 +954,9 @@ Yêu cầu của chủ dự án và cách làm:
 
 - a2-p2-54 (thị trấn một người dân, Monowi), a2-p2-55 (cây mì Ý của BBC, 1957), b1-p2-37 (dời nhà thờ Kiruna, 2025), b1-p2-38 (căn phòng yên tĩnh nhất thế giới và lời đồn “45 phút”). Không thêm từ mới. Có nói rõ chỗ các nguồn khác nhau hoặc chỗ chỉ đọc được trích đoạn.
 - Career: gộp hai thẻ email thành một thẻ **Work emails**.
+
+## 85. v0.29: câu dài chia thành cụm; thêm luật cho Check my text (2026-12-25)
+
+- **In pieces**: ô câu trong bài đọc có nút chia câu dài thành từng cụm, mỗi cụm một dòng (`EI.pieces` trong `js/core.js`). Khi thu giọng (Speak along, Say six lines) câu luôn hiện theo cụm để biết chỗ ngắt. Máy chọn chỗ ngắt bằng các từ mở đầu cụm (because, that, in, and…), dấu phẩy và độ dài cụm; đọc thử hai mẫu 40 và 60 câu, khoảng 5–8% chỗ ngắt chưa tự nhiên. Cài đặt nhớ lựa chọn; mặc định tắt.
+- **Check my text**: khoảng 80 luật mới từ ba bộ câu tự viết. Lần đo đầu (trước khi viết luật): 50/62 câu lỗi kinh điển, 21/56 câu email công việc, 23/57 câu thuyết trình và chuyện hằng ngày. Sau khi thêm luật, 525/525 cặp câu mẫu đúng; 1 báo nhầm trong 27.116 câu đúng của web; 0 báo nhầm trong 70 câu đúng viết riêng để thử.
+- Mọi gợi ý thay cho chữ mở đầu câu giữ chữ hoa.

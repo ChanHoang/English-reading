@@ -353,7 +353,7 @@ I suggest we should wait 24 hours before measure.|I suggest we should wait 24 ho
 All the data is in the file which I attached it.|All the data is in the file which I attached.
 There is a different between two report.|There is a difference between two report.
 Could you explain more clearly for me?|Could you explain it to me more clearly?
-We are not understand the note number 3.|We don't understand the note number 3.
+We are not understand the note number 3.|We do not understand the note number 3.
 Is the tolerance apply for all holes?|Does the tolerance apply for all holes?
 The surface has many scratch and it look not good.|The surface has many scratch and it looks not good.
 Please remind the operator wear gloves.|Please remind the operator to wear gloves.
@@ -387,9 +387,156 @@ My phone was stolen in last night.|My phone was stolen last night.
 I was very angry and don't know what to do.|I was very angry and didn't know what to do.
 The police asked me many question.|The police asked me many questions.
 They said they will call me when they will find it.|They said they will call me when they find it.
-I am waiting since two weeks.|I am waiting for two weeks.
+I am waiting since two weeks.|I have been waiting for two weeks.
 Life is not easy as we think.|Life is not as easy as we think.
-Anyway, thank you for listening me.|Anyway, thank you for listening to me.`.split('\n').map(l => l.split('|')); let miss = 0;
+Anyway, thank you for listening me.|Anyway, thank you for listening to me.
+I very like this movie.|I really like this movie.
+Yesterday I go to the hospital with my mother.|Yesterday I went to the hospital with my mother.
+We must to finish it today.|We must finish it today.
+Please explain me this drawing.|Please explain this drawing to me.
+I am working here for two years.|I have been working here for two years.
+The parts is not meet the requirement.|The parts do not meet the requirement.
+There are many burr on the edge.|There are many burrs on the edge.
+I will contact with the supplier tomorrow.|I will contact the supplier tomorrow.
+The hole is more bigger than the pin.|The hole is bigger than the pin.
+We need discuss about the schedule.|We need to discuss the schedule.
+My company have 200 workers.|My company has 200 workers.
+I am agree with your opinion.|I agree with your opinion.
+She is good in math.|She is good at math.
+He said me that the mold was ready.|He told me that the mold was ready.
+The result depend on the temperature.|The result depends on the temperature.
+I have not receive your email.|I have not received your email.
+Which day do you can come?|Which day can you come?
+We are lack of time.|We lack time.
+This is the first time I see this problem.|This is the first time I have seen this problem.
+If I will have time, I will call you.|If I have time, I will call you.
+I look forward to hear from you.|I look forward to hearing from you.
+The report was sent yesterday by I.|The report was sent yesterday by me.
+She don't know how to use the gauge.|She doesn't know how to use the gauge.
+I did not went to work.|I did not go to work.
+There is two ways to measure it.|There are two ways to measure it.
+He has a experience of five years.|He has an experience of five years.
+The surface is very smooth, but it have a scratch.|The surface is very smooth, but it has a scratch.
+The information are not correct.|The information is not correct.
+We received the goods in Friday.|We received the goods on Friday.
+Please reply me soon.|Please reply to me soon.
+I used to working at night.|I used to work at night.
+It is easy for understand.|It is easy to understand.
+I want that you check it again.|I want you to check it again.
+The customer complain about the color.|The customer complains about the color.
+Despite of the rain, we went out.|Despite the rain, we went out.
+I am sure he will comes.|I am sure he will come.
+What does this word means?|What does this word mean?
+He is the most tall person in our team.|He is the tallest person in our team.
+We can not found the root cause.|We cannot find the root cause.
+My English is not good enough for join the meeting.|My English is not good enough to join the meeting.
+After finish the test, please send me the data.|After finishing the test, please send me the data.
+All of parts are passed.|All parts are passed.
+How to solve this problem?|How do I solve this problem?
+The size is increased 0.05 mm compare with last time.|The size is increased 0.05 mm compared with last time.
+We have many works to do this week.|We have a lot of work to do this week.
+The operator forgot to turned off the machine.|The operator forgot to turn off the machine.
+I will send you the report when I will finish it.|I will send you the report when I finish it.
+Because the mold is old, so we need to repair it.|Because the mold is old, we need to repair it.
+She told that the parts were good.|She said that the parts were good.
+I have worked here since three years.|I have worked here for three years.
+Could you please to confirm the date?|Could you please confirm the date?
+The box is weight 12 kg.|The box weighs 12 kg.
+The new gauge cost is too much expensive.|The new gauge cost is too expensive.
+Dear Mr. Smith, I am write to inform you about the delay.|Dear Mr. Smith, I am writing to inform you about the delay.
+They said that the lid can not close tight.|They said that the lid cannot close tight.
+All of them has the same problem.|All of them have the same problem.
+The gap is bigger than drawing 0.15 mm.|The gap is 0.15 mm bigger than the drawing.
+We think the reason is come from the cooling time.|We think the reason comes from the cooling time.
+Our mold team will repair the mold in next Monday.|Our mold team will repair the mold next Monday.
+During this time, we will stop to ship the goods.|During this time, we will stop shipping the goods.
+We are very sorry about make you inconvenient.|We are very sorry for the inconvenience.
+Please let us know if you need more informations.|Please let us know if you need more information.
+The new sample will be send to you before 5 January.|The new sample will be sent to you before 5 January.
+Could you tell me what is your opinion?|Could you tell me what your opinion is?
+I hope you can understand for us.|I hope you can understand.
+Who will responsible for this action?|Who will be responsible for this action?
+We should make a training for all operators.|We should do some training for all operators.
+I think this plan is reasonable, how do you think?|I think this plan is reasonable, what do you think?
+The tolerance is so tight, it make the mold very expensive.|The tolerance is so tight, it makes the mold very expensive.
+If you agree, please sign on the drawing and send back us.|If you agree, please sign on the drawing and send it back to us.
+We don't have any CMM report from supplier, only have the photo.|We don't have any CMM report from the supplier, only have the photo.
+The photo is not clear enough to seeing the crack.|The photo is not clear enough to see the crack.
+The hotel is near from the factory.|The hotel is near the factory.
+Every morning I walked to there with my coworker.|Every morning I walked there with my coworker.
+The food was delicious but quite expensive than Vietnam.|The food was delicious but more expensive than Vietnam.
+People there is very friendly and helpful.|People there are very friendly and helpful.
+They always smile to me.|They always smile at me.
+I tried to speak English with them, but my pronounce is bad.|I tried to speak English with them, but my pronunciation is bad.
+Sometimes they did not understand what do I mean.|Sometimes they did not understand what I mean.
+After three days, I can hear more better.|After three days, I can hear better.
+I want to improve my English for have a better job.|I want to improve my English to have a better job.
+My teacher advised me read a short story every day.|My teacher advised me to read a short story every day.
+I hope that next year I can speaking confident.|I hope that next year I can speak confident.
+The customer asked how many percent of parts are NG.|The customer asked what percentage of parts are NG.
+I answered that about 2 percents.|I answered that about 2 percent.
+He was not satisfy with this number.|He was not satisfied with this number.
+He asked us must reduce it to under 0.5%.|He asked us to reduce it to under 0.5%.
+So we have to find out solution as soon as possible.|So we have to find a solution as soon as possible.
+My boss suggest to use a new material.|My boss suggest using a new material.
+But the price of it is higher two times.|But the price of it is twice as high.
+We are still consider about this.|We are still considering this.
+The deadline is coming, so everybody is very stress.|The deadline is coming, so everybody is very stressed.
+I didn't sleep enough in three days.|I didn't sleep enough for three days.
+But the last result make us very happy.|But the last result makes us very happy.
+It is one of the best project I have ever joined.|It is one of the best projects I have ever joined.
+I learned a lot of thing from my colleagues.|I learned a lot of things from my colleagues.
+Beside that, I also learned how to work under pressure.|Besides that, I also learned how to work under pressure.
+To do that, I must to study harder.|To do that, I must study harder.
+Thank you for read my story.|Thank you for reading my story.
+I wish you have a nice day.|Have a nice day.
+We found this problem when we measuring the first shot.|We found this problem when we were measuring the first shot.
+The mold maker said it because of the core was bent.|The mold maker said it because the core was bent.
+Do you have any question until now?|Do you have any question so far?
+Next, I will present about our plan.|Next, I will present our plan.
+First, we will stop the production until have new core.|First, we will stop the production until we have new core.
+There have 5000 parts in total.|There are 5000 parts in total.
+It will takes about 8 hours with four people.|It will take about 8 hours with four people.
+Who can support us to sort the parts?|Who can help us sort the parts?
+From now on, each mold must be check every 10,000 shots.|From now on, each mold must be checked every 10,000 shots.
+I also propose buy a new thickness gauge.|I also propose buying a new thickness gauge.
+The old one is not accuracy anymore.|The old one is not accurate anymore.
+Its price is around 2,000 dollar.|Its price is around 2,000 dollars.
+They will answer me in the afternoon today.|They will answer me this afternoon.
+If you don't agree, please let me know your reason why.|If you don't agree, please let me know why.
+Before I worked for a Japanese company.|Before that, I worked for a Japanese company.
+Working there was hard but I learned many knowledge.|Working there was hard but I learned a lot of knowledge.
+One time I made a mistake, he didn't angry with me.|One time I made a mistake, he was not angry with me.
+He just told me fix it and don't repeat.|He just told me to fix it and don't repeat.
+I graduated university in 2018.|I graduated from university in 2018.
+My major is mechanical engineer.|My major is mechanical engineering.
+After graduated, I found a job very quickly.|After graduating, I found a job very quickly.
+I am interesting in measuring machines.|I am interested in measuring machines.
+Every weekend I am going to school to study more.|Every weekend I go to school to study more.
+We married since 2020.|We have been married since 2020.
+We have a son, he is three years olds.|We have a son, he is three years old.
+I hope my English will better in the next year.|I hope my English will be better in the next year.
+Could you speak more slow, please?|Could you speak more slowly, please?
+Sorry, I can't hear you clear.|Sorry, I can't hear you clearly.
+Can you repeat again the last sentence?|Can you repeat the last sentence?
+What does it mean "flash"?|What does “flash” mean?
+How to say this word in English?|How do I say this word in English?
+I am not sure that I understand correct.|I am not sure that I understand correctly.
+Let me repeat to make sure I am understand.|Let me repeat to make sure I understand.
+You mean the part should measure at three points, right?|You mean the part should be measured at three points, right?
+OK, I will do it follow your instruction.|OK, I will do it according to your instruction.
+If any problem, I will tell you immediately.|If there is any problem, I will tell you immediately.
+Thank for your help today.|Thank you for your help today.
+See you in next meeting.|See you at the next meeting.
+The invoice is not match with the order.|The invoice does not match the order.
+We ordered 500 pieces but only receive 450.|We ordered 500 pieces but only received 450.
+Please check and reply for us early.|Please check and reply to us early.
+The box was damage when it arrived.|The box was damaged when it arrived.
+Some parts inside was broken.|Some parts inside were broken.
+I attached some photo for your reference.|I attached some photos for your reference.
+We want to return back these parts.|We want to return these parts.
+Please advise how can we do that.|Please advise how we can do that.
+Many thank and best regard.|Many thanks and best regards.`.split('\n').map(l => l.split('|')); let miss = 0;
 PAIRS.forEach(([w, r]) => { const x = EI.check(w).filter(q => q.n), got = x.length ? EI.checkFix(w, x[0]) : ''; if (got !== r) { miss++; console.log('PAIR ' + w + ' -> ' + (got || '(no remark)') + ' ; expected ' + (r || '(no remark)')); } });
 console.log(PAIRS.length - miss + ' of ' + PAIRS.length + ' typical sentences');
 console.log('false alarms ' + bad + ' in ' + n + ' correct sentences (' + (bad / n * 100).toFixed(2) + '%), hits ' + hit + ' of ' + all + ' wrong sentences');

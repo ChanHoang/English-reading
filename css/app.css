@@ -169,6 +169,9 @@ label.f{display:flex;flex-direction:column;gap:.25rem;font-size:.9em;font-weight
 @media (max-width:560px){ .pctl{flex-wrap:wrap;row-gap:.1rem} .pctl>.ic{display:none} }
 .reader p{margin:0 0 1.1em}
 .sn{border-radius:.2rem;cursor:pointer;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.exq.pcs{border-left:0;padding-left:0}
+.pcs span{display:block;border-left:2px solid color-mix(in srgb,var(--accent) 45%,transparent);padding:.1rem 0 .1rem .7rem}
+.pcs span+span{margin-top:.15rem}
 .sn.now{background:color-mix(in srgb,var(--accent) 16%,transparent)}
 .reader.hl .tk.tg{background:var(--mark);color:var(--mark-ink);border-radius:.15rem;padding:0 .08em}
 .reader.gr .tk.g{border-bottom:2px solid var(--gram)}

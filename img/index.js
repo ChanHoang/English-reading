@@ -2836,16 +2836,16 @@ EI.imgIndex = {
 },
 "b1-p2-38": {
 "f": "b1-p2-38.webp",
-"v": "485331f7",
+"v": "4efac1ea",
 "w": 960,
-"h": 720,
-"t": "Voyager Technologies’ Griffin-1 Completes Environmental Testing at NASA JPL (PIA26708 figB).jpg",
-"by": "NASA/JPL-Caltech",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:Voyager_Technologies%E2%80%99_Griffin-1_Completes_Environmental_Testing_at_NASA_JPL_(PIA26708_figB).jpg",
-"q": "anechoic chamber acoustic microphone | anechoic chamber loudspeaker | acoustic anechoic room",
-"tv": "485331f7"
+"h": 640,
+"t": "Consumer Reports - product testing - headphones in anechoic chamber.tif",
+"by": "Consumer Reports",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Consumer_Reports_-_product_testing_-_headphones_in_anechoic_chamber.tif",
+"q": "headphones in anechoic chamber Consumer Reports | anechoic chamber headphones | anechoic chamber speaker testing | anechoic chamber sound",
+"tv": "4efac1ea"
 },
 "b1-p3-01": {
 "f": "b1-p3-01.webp",

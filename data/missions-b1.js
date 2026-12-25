@@ -964,4 +964,68 @@ chat: Rudo
 # b1-p2-30
 fix: The Fantasticks opened in 1960 in a theater with only 153 [doors|seats|actors|pianos|Nhà hát có 153 ghế.]. After the first night, many people told the producer to close the show, but he used his own [house|savings|costumes|children|Ông bỏ tiền tiết kiệm của mình.] to keep it open.
 For nine weeks, the show [made|lost|found|borrowed|Chín tuần đầu vở diễn bị lỗ.] money. Then people began to talk about it. It was cheap to run, because it had [many|no|two hundred|new|Vở không có trang phục đắt tiền.] expensive costumes. It finally closed in 2002, after almost 42 [weeks|years|months|days|Vở diễn kéo dài gần 42 năm.].
+# b1-p2-31
+ev: The citizens choose an unusual mayor. / Twenty mimes appear at the street corners. / Four hundred more people become mimes. / The city gives people cards with a thumb. / Other cities copy the idea.
+chat: Long
+> Nobody stops at the red light near our school. I want to shout at all of them!
+- Shout louder. Drivers always listen to angry people. | Trái với câu chuyện.
++ In Bogotá, the mayor sent mimes, and they never said a word. | Đúng: nghệ sĩ kịch câm.
+- In Bogotá, the mayor closed the schools. | Sai: bài không nói vậy.
+> Mimes? What can a mime do to a driver?
+- Take his car away. | Sai: họ không có quyền phạt.
+- Write down his number for the police. | Sai: bài không nói vậy.
++ Copy him, so that everybody laughs and he feels embarrassed. | Đúng: người ta sợ xấu hổ hơn sợ phạt.
+> And that really made the streets safer?
++ It helped, but better roads and buses helped, too. | Đúng: nhiều nguyên nhân cùng lúc.
+- Yes, twenty mimes did it all alone. | Sai: bài nói rõ là không.
+- No, nothing changed at all. | Sai: số người chết giảm hơn một nửa.
+= I have a white shirt and some face paint. See you at the red light tomorrow!
+# b1-p2-32
+ev: The parents ask Chávez to teach their children. / Some guitars and violins are broken. / Gómez builds a violin from a paint can. / A short video goes around the world. / The orchestra plays with a famous band.
+chat: My
+> I want to learn the guitar, but a good one is so expensive.
+- Then forget it. Music is only for rich people. | Trái với câu chuyện.
++ In Paraguay, children learned to play on instruments made from garbage. | Đúng: dàn nhạc Cateura.
+- Then steal one. Many children do that. | Không!
+> From garbage? That must sound terrible.
+- Yes, nobody ever wanted to hear them. | Sai: họ được mời tới nhiều nước.
++ The first one did. But then a carpenter measured a real violin and built a good one. | Đúng: Nicolás Gómez.
+- No, because they only pretend to play. | Sai.
+> Did they stop using them when they got real ones?
++ No. They practice on normal instruments, but they still play the cans at concerts. | Đúng.
+- Yes, they threw them back into the dump. | Sai.
+- Yes, they sold them to a museum. | Sai: bài không nói vậy.
+= My mother has an old cooking oil can. I’ll ask her tonight.
+# b1-p2-33
+ev: Magawa is born in Tanzania. / He passes the last exam without a mistake. / He moves to Cambodia and starts his work. / He gets a gold medal. / He retires.
+chat: Phúc
+> There is a rat in my kitchen! I hate rats. They are completely useless.
++ Not all of them. One rat in Cambodia got a gold medal. | Đúng: Magawa.
+- Not all of them. One rat in Cambodia can cook. | Vô lý.
+- You are right. No rat ever did anything good. | Trái với câu chuyện.
+> A medal? For what?
+- For running faster than a horse. | Sai.
++ For finding mines. He smelled the chemical in them. | Đúng: TNT có mùi.
+- For guarding a bank at night. | Sai.
+> Isn’t that dangerous for a small animal?
+- Yes, he was hurt many times. | Sai: chuột quá nhẹ để làm mìn nổ.
+- No, because the mines were not real. | Sai: đó là mìn thật.
++ He was too light to set one off. | Đúng.
+= OK, I will give the rat in my kitchen a piece of banana. And then a new home, far away!
+# b1-p2-34
+ev: Soriano takes a donkey and some books to his students. / He buys a second donkey. / A journalist reads his letter on the radio. / People from many countries send books. / Soriano walks in front of the donkeys with a metal leg.
+chat: Yến
+> The nearest library is an hour away. My little brother never reads.
+- Then he should walk there every day. | Không thực tế.
++ In Colombia, a teacher brings the library to the children on two donkeys. | Đúng: Biblioburro.
+- In Colombia, children don’t need books. | Trái với câu chuyện.
+> On donkeys! How many books can they carry?
++ He started with only seventy. The idea was more important than the number. | Đúng: 70 quyển của chính ông.
+- Seven thousand on each trip. | Sai: 7.000 là cả bộ sưu tập.
+- None. The donkeys carry the children. | Sai.
+> Does he get rich with it?
+- Yes, each book costs ten dollars. | Sai: ông cho mượn.
+- Yes, thieves pay him. | Vô lý.
++ No, he volunteers his weekends. | Đúng: làm tình nguyện cuối tuần.
+= I have no donkey, but I have a motorbike. I’ll bring my brother some books on Saturday.
 `);

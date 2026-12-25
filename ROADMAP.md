@@ -148,3 +148,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.23.3** (2026-12-25): thanh nghe trên điện thoại còn hai hàng thay vì ba, thêm chỗ cho bài đọc.
 - **v0.23.4** (2026-12-25): rà lại bốn chuyện mới, sửa một chi tiết ở bài cây Ténéré (tấm bản đồ vẽ hai cái cây, không phải một); ảnh cho bài đồng hồ La Paz.
 - **v0.24** (2026-12-25): **Mix-ups** (46 nhóm từ hay nhầm), **Numbers** (đọc và nghe con số, gồm dung sai), loại lỗi hay lặp lại khi viết ở Progress, tải trước ba câu kế tiếp khi nghe (`DECISIONS.md` §71).
+- **v0.24.1** (2026-12-25): bốn chuyện B1: nghệ sĩ kịch câm ở Bogotá, dàn nhạc từ rác ở Paraguay, chuột tìm mìn ở Campuchia, thư viện trên lưng lừa ở Colombia (`DECISIONS.md` §72).

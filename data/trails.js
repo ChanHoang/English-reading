@@ -223,6 +223,8 @@ a2-p2-42 | Không có internet ở nhà? Internet tự đi bộ tới cửa.
 a2-p2-41 | Một nước rất nhỏ nhìn ra mình đang có gì trong tay.
 a2-p2-49 | Đất chết, một cái cuốc, và loài côn trùng ai cũng ghét.
 a2-p2-06 | 42 người, và món nợ chung chỉ 27 đô.
+b1-p2-32 | Cây vĩ cầm từ hộp sơn cũ.
+b1-p2-34 | Bảy mươi quyển sách và một con lừa.
 ? They had no money, but they had … ; Instead of buying …, they used … ; In my town, we could …
 ! In Brazil, a mechanic used an old bottle and some water to bring sunlight into his workshop. In Lima, families catch water from the fog with a plastic net. In Zimbabwe, a doctor had no money for more experts, so he asked grandmothers to listen. All of them first looked at the things and people that were already there. I think that is the secret: do not only ask what is missing, ask what you have.
 `);

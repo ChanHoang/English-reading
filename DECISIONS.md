@@ -884,3 +884,9 @@ Yêu cầu của chủ dự án và cách làm:
 - **Numbers** (Vocabulary, `data/numbers.js`): cách nói số thập phân, dung sai, số lớn, năm, ngày, giờ, tiền, mã số; phần đầu là các câu có con số trong chuyện đã học, số được che để nghe trước. Không chấm điểm, không phải bài kiểm tra rời.
 - **Mistakes in my own writing** (Progress → My writing): Check my text đếm loại lỗi tìm thấy (`S.slips`), kèm quy tắc. Chỉ lưu loại lỗi và số lần, không lưu câu, vì Writing desk đã hứa không lưu.
 - **Giọng đọc:** ba câu kế tiếp được tải trong lúc câu hiện tại đang phát (trước đây câu sau chỉ bắt đầu tải khi câu trước đã xong). Đây cũng là bước chuẩn bị nếu sau này chuyển giọng đọc sang Cloudflare R2.
+
+## 72. v0.24.1: bốn chuyện B1 từ Mỹ Latin và Đông Nam Á (2026-12-25)
+
+- b1-p2-31 nghệ sĩ kịch câm ở Bogotá, 32 dàn nhạc từ rác ở Cateura, 33 chuột tìm mìn Magawa, 34 thư viện trên lưng lừa. Không từ mới; 25 từ B1 trước nay chưa là mục tiêu ở Pass 2 (reliable, effective, educate, talent, poverty…) nay được gặp lại. Mỗi bài 5–7 từ mục tiêu, ít hơn bài Pass 2 cũ, vì các từ còn lại không hợp chuyện.
+- Bài 31 nói về một chính trị gia: chỉ kể việc làm và số liệu, nói rõ có nhiều nguyên nhân khác, không khen chê. Bài 33 không mô tả thương tích.
+- Mạch **A Lot From Very Little** có thêm bài 32 và 34.

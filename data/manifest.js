@@ -561,5 +561,6 @@ EI.files = [
   'data/missions-career.js',
   'data/emails.js',
   'data/emails-b.js',
+  'data/trails.js',
   'audio/index.js'
 ];

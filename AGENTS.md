@@ -14,6 +14,7 @@ data/readings/<level>-p<pass>-<nn>.js             mỗi bài đọc một file
 data/ex-vi-<level>.js                             bản dịch tiếng Việt của câu ví dụ mỗi từ
 data/pics.js, img/w/                              hình minh họa của mỗi từ
 data/missions-<level>.js, data/emails*.js         nhiệm vụ của bước Practice (CONTENT_GUIDE.md mục 4b)
+data/trails.js                                    mạch chuyện: nhóm bài theo một câu hỏi (CONTENT_GUIDE.md mục 4c)
 tools/check-content.js                            kiểm tra nội dung — phải 0 error
 tools/tag-targets.js                              tìm từ mục tiêu chưa đánh dấu
 tools/mc-review.js                                rà và sửa giải thích từng phương án trắc nghiệm (status, dump, apply)

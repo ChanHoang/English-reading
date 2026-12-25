@@ -183,6 +183,12 @@ fix: Đoạn kể lại 60–100 từ, có 3–4 chỗ sai viết [chữ sai|ch�
 - Câu trả lời đúng **không được luôn là câu dài nhất** (người học sẽ đoán theo độ dài). Trong ba lượt, ít nhất một lượt có câu sai dài bằng hoặc dài hơn câu đúng. Câu sai phải nghe hợp lý, thường lấy một chi tiết của bài rồi nói ngược; hạn chế câu vô lý.
 - `EI.emails`: `# <mã chủ điểm>`, dòng `@ người gửi | tiêu đề`, rồi nội dung. Mỗi chủ điểm có 3 email, các bài có cùng chủ điểm chính dùng lần lượt.
 
+## 4c. Mạch chuyện (`data/trails.js`)
+
+- Một mạch = một câu hỏi mà nhiều chuyện trả lời khác nhau, 6–9 chuyện, xếp A2 → B1 → B2. Mỗi chuyện chỉ thuộc một mạch. Bài mới hợp mạch nào thì thêm vào mạch đó (không bắt buộc).
+- Dòng tiếng Việt của mỗi chuyện (tối đa 95 ký tự) nói vì sao nó nằm trong mạch, gợi tò mò, **không kể kết quả**.
+- Câu trả lời mẫu 45–95 từ, tiếng Anh dễ, so sánh ít nhất hai chuyện, chỉ dùng chi tiết có trong bài.
+
 ## 5. File ngữ pháp — `data/grammar-<level>.js`
 
 ```js

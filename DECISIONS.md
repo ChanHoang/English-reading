@@ -793,3 +793,12 @@ Yêu cầu của chủ dự án và cách làm:
 - Số từ ôn mỗi bài giảm còn 12–20 (kế hoạch 20): nhiều từ không hợp chuyện nếu ép vào. Vì vậy còn khoảng 100 từ B2 mới gặp ở một bài (phần nhiều thuộc nhóm nhạy cảm hoặc từ lẻ: terrorism, racism, breast, tsunami…). Không viết thêm bài chỉ để đếm đủ; dùng lại khi có bài mới.
 - b2-p2-49 … 52 dựa chủ yếu vào nội dung các trang trong kết quả tìm kiếm, chưa mở toàn trang mọi nguồn; trường `note` của từng bài ghi rõ chi tiết nào là kiến thức phổ thông.
 - b2-p2-52 không nêu tên người viết virus: chuyện không cần tên, và anh ta không phải người của công chúng.
+
+## 61. v0.20.2: mạch chuyện (Trails) và Listen again (2026-12-25)
+
+- Yêu cầu của chủ dự án: sáng tạo, thêm tính năng nhưng không thừa. Hai chỗ thiếu thật: 371 bài chỉ có danh sách theo cấp và lượt nên khó chọn; bài đã học xong gần như không được gặp lại trọn vẹn.
+- **Trails** (`data/trails.js`): 16 mạch, 7–9 chuyện mỗi mạch, từ dễ tới khó, mỗi chuyện chỉ thuộc một mạch. Mỗi mạch đi quanh một câu hỏi; đọc xong ba chuyện (`EI.TRAIL_OPEN`) thì câu hỏi mở để viết 4–6 câu so sánh. Không điểm, không huy hiệu, không khóa bài. Không dùng để thay gợi ý hằng ngày: Today chỉ hiện mạch mà người học đã bắt đầu.
+- **Listen again**: phát nối tiếp năm chuyện đã học mà lâu nhất chưa gặp lại (hoặc các chuyện đã đọc của một mạch). Cả chuyện được ghép thành một track mp3 trong bộ nhớ (bỏ thẻ ID3 và khung Info của từng file) để phát được khi khóa màn hình; điều khiển qua Media Session. Chỉ dùng giọng thu sẵn. Mới kiểm thử trên Chromium máy tính, chưa thử trên điện thoại thật.
+- Dữ liệu mới được đồng bộ: `trail` (câu trả lời, bản lưu sau thắng) và `heard` (số lần nghe, ngày nghe cuối).
+- Bỏ nút C1 trong Reading vì không có bài nào.
+- b2-p2-49, 50, 52: đã mở nguồn và đối chiếu (§60 ghi là chưa). Sửa: Selfridge và hải quân, thứ tự thuê lâu đài; lý do rời New York; bản đầu của virus gửi cho người ở Philippines.

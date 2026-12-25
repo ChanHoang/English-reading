@@ -17,7 +17,7 @@ EI.reading({
     ],
     [
       ["He was born in 1858 in a small town in Wisconsin.", "Ông sinh năm 1858 ở một thị trấn nhỏ của bang Wisconsin."],
-      ["He wanted to join the navy, but he was too short, so he found a job in a store in Chicago instead.", "Ông muốn vào hải quân nhưng quá thấp, nên tìm được việc trong một cửa hàng ở Chicago."],
+      ["He wanted to join the navy, but it did not take him, so at eighteen he found a job in a store in Chicago instead.", "Ông muốn vào hải quân nhưng không được nhận, nên năm mười tám tuổi ông vào làm trong một cửa hàng ở Chicago."],
       ["In twenty-five years, he rose from the bottom almost to the top.", "Trong hai mươi lăm năm, ông đi từ dưới cùng lên gần tới đỉnh."],
       ["He was full of ideas and always in a hurry, and other people called him “Mile-a-minute Harry.”", "Ông đầy ý tưởng và lúc nào cũng vội, và người khác gọi ông là “Harry một dặm mỗi phút”."],
       ["In 1906, he took some {leave=leave~n}, traveled to London with his wife and went shopping.", "Năm 1906, ông nghỉ phép, đi London cùng vợ và đi mua sắm."],
@@ -63,7 +63,7 @@ EI.reading({
       ["Then his private life began to change.", "Rồi đời tư của ông bắt đầu thay đổi."],
       ["His wife Rose died in 1918, and some years later he lost his mother, who had lived with him all his life.", "Vợ ông, bà Rose, mất năm 1918, và vài năm sau ông mất mẹ, người đã sống cùng ông suốt đời."],
       ["They were the two people who could say no to him.", "Đó là hai người có thể nói không với ông."],
-      ["He rented a palace in London and a castle by the sea, and he planned an even larger castle, which was never built.", "Ông thuê một dinh thự ở London và một lâu đài bên biển, và dự định xây lâu đài còn lớn hơn, nhưng chưa bao giờ xây."],
+      ["For years he had rented a castle by the sea; now he added a palace in London and bought land for an even larger castle, which was never built.", "Nhiều năm ông đã thuê một lâu đài bên biển; giờ ông thuê thêm dinh thự ở London và mua đất để xây lâu đài còn lớn hơn, nhưng chưa bao giờ xây."],
       ["Ordinary people worry about a {mortgage}; Selfridge did not seem to worry about anything.", "Người thường lo về khoản vay mua nhà; Selfridge dường như chẳng lo gì cả."],
       ["He never needed a {mortgage}, because he never bought: he rented, and he rented big.", "Ông không bao giờ cần vay mua nhà, vì ông không mua: ông thuê, và thuê thật lớn."],
       ["One {affair} followed another, and the newspapers wrote about them.", "Hết chuyện tình này đến chuyện tình khác, và báo chí viết về chúng."],
@@ -139,6 +139,6 @@ EI.reading({
     { t: 'Londonist — Secrets of Selfridges', u: 'https://londonist.com/2016/01/secrets-of-selfridges' },
     { t: 'Time (archive) — Retail Trade: Deal for Selfridge’s', u: 'https://time.com/archive/6825285/retail-trade-deal-for-selfridges' }
   ],
-  note: 'Các nguồn được đọc qua kết quả tìm kiếm trong phiên này. London Museum: 90.000 người ngày đầu, một triệu trong tuần đầu. Selfridges và Londonist: máy bay của Blériot, 150.000 người trong bốn ngày, nước hoa ở cửa, cửa kính sáng ban đêm, nhà vệ sinh nữ, máy đo động đất. Wikipedia: sinh năm 1858, đi London năm 1906 cùng vợ, vợ mất 1918, rời công ty 1941, mất 1947 ở Putney. London Remembers: quá thấp để vào hải quân. American Aristocracy: nợ 250.000 bảng tiền thuế. Time: lợi nhuận giảm 50% đến 1938, lương hưu. British Heritage và một blog trích sách tiểu sử: lâu đài không xây, sòng bạc, 5.000 bảng năm 1921, chuyến xe buýt, bị tưởng là người ăn xin (giai thoại). Chữ viết trên bụi, biệt danh, nhớ tên nhân viên, bài báo mỗi sáng (ký tên Callisthenes): kiến thức phổ thông từ các tiểu sử. “Mũ của người khác”: hình ảnh của người viết.',
+  note: 'Wikipedia đã mở và đối chiếu ngày 25/12/2026; các nguồn khác đọc qua kết quả tìm kiếm. London Museum: 90.000 người ngày đầu, một triệu trong tuần đầu. Selfridges và Londonist: máy bay của Blériot, 150.000 người trong bốn ngày, nước hoa ở cửa, cửa kính sáng ban đêm, nhà vệ sinh nữ, máy đo động đất. Wikipedia: sinh năm 1858, đi London năm 1906 cùng vợ, vợ mất 1918, rời công ty 1941, mất 1947 ở Putney. Hải quân: Wikipedia ghi ông trượt kỳ thi vào Học viện Hải quân, London Remembers ghi ông quá thấp; bài chỉ viết “không được nhận”. Wikipedia: vào làm năm 1876, thuê lâu đài Highcliffe tới 1922, thuê Lansdowne House 1921–1929, mua Hengistbury Head, nợ cửa hàng 150.000 bảng, mẹ mất 1924. American Aristocracy: nợ 250.000 bảng tiền thuế. Time: lợi nhuận giảm 50% đến 1938, lương hưu. British Heritage và một blog trích sách tiểu sử: lâu đài không xây, sòng bạc, 5.000 bảng năm 1921, chuyến xe buýt, bị tưởng là người ăn xin (giai thoại). Chữ viết trên bụi, biệt danh, nhớ tên nhân viên, bài báo mỗi sáng (ký tên Callisthenes): kiến thức phổ thông từ các tiểu sử. “Mũ của người khác”: hình ảnh của người viết.',
   verified: '2026-12-25'
 });

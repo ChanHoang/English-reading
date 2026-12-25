@@ -59,6 +59,20 @@ Object.entries(EI.MS).forEach(([id, M]) => {
     M.chat.turns.forEach((t, i) => { if (t.o.length !== 3 || t.a == null || t.o.some(o => !o[0] || !o[1])) E(id, 'chat turn ' + (i + 1) + ' needs three replies, one with +, each with a reason'); }); }
 });
 EI.R.forEach(r => { if (!EI.MS[r.id]) E(r.id, 'no practice task: add a block to data/missions-<level>.js (CONTENT_GUIDE.md 4b)'); });
+/* ---------- story trails: data/trails.js ---------- */
+{ const seen = {}; EI.T.forEach(t => {
+  const w = 'trail ' + t.id;
+  if (!t.title || !t.q || !t.qvi || !t.intro || !t.model) E(w, 'needs title, question, Vietnamese question, "=" introduction and "!" model answer');
+  if (t.S.length < 6 || t.S.length > 9) E(w, 'needs 6–9 stories, has ' + t.S.length);
+  if (t.start.length < 3) E(w, 'needs three sentence starters');
+  const n = t.model.split(/\s+/).length; if (n < 45 || n > 95) E(w, 'model answer has ' + n + ' words (45–95)');
+  let last = 0; t.S.forEach(([id, hook]) => {
+    const r = EI.rById(id); if (!r) { E(w, 'no such story: ' + id); return; }
+    if (seen[id]) E(w, id + ' is already on the trail ' + seen[id]); seen[id] = t.id;
+    if (!hook) E(w, id + ' has no line about why it is on the trail'); else if (hook.length > 95) E(w, id + ': line too long (' + hook.length + ')');
+    const l = ['A2', 'B1', 'B2'].indexOf(r.level); if (l < last) E(w, id + ': stories go from easier to harder levels'); last = l;
+  });
+}); }
 Object.entries(EI.EM).forEach(([g, es]) => { if (!EI.gById(g)) E(g, 'data/emails.js: no such grammar lesson'); es.forEach((m, i) => { if (!m.who || !m.subj) E(g, 'email ' + (i + 1) + ' needs "@ sender | subject"'); segCheck(g + ' email ' + (i + 1), m.ps, 3); }); });
 console.log('TASKS  ' + Object.keys(EI.MS).length + ' of ' + EI.R.length + ' stories, emails for ' + Object.keys(EI.EM).length + ' of ' + EI.G.length + ' grammar points');
 

@@ -21,7 +21,7 @@ EI.words = (l, t, m) => { if (grab) grab.push('EI.words(' + [l, t, m].filter(x =
 EI.missions = txt => { txt.split(/^# /m).slice(1).forEach(b => { const id = b.slice(0, b.indexOf('\n')).trim(); ms[id] = (ms[id] ? ms[id] + '\n' : '') + '# ' + b.trim(); }); missions(txt); };
 const files = EI.files.filter(f => !f.startsWith('audio/'));
 for (const f of files) {
-  const story = f.startsWith('data/readings/'), task = /data\/(missions|tasks)-/.test(f);
+  const story = f.startsWith('data/readings/'), task = /data\/(missions|tasks|tells)-/.test(f);
   grab = story ? [] : null; run(f);
   if (story) app.push(...grab); else if (!task) app.push('/* ' + f + ' */\n' + rd(f));
 }

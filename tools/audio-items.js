@@ -21,4 +21,5 @@ ctx.EI.NU.forEach(g => g.ls.forEach(l => add(l[1], 'h', 'number')));
 Object.values(ctx.EI.FA).forEach(f => ctx.EI.famPairs(f.id).forEach(q => [q.a, q.b].forEach(z => add(z.w, 'h', 'word family'))));
 ctx.EI.CL.forEach(c => { c.ts.forEach(t => { add(t.en, 'h', 'call'); t.as.forEach(a => add(a[0], 'h', 'call')); }); add(c.end.en, 'h', 'call'); });
 ctx.EI.R.forEach(r => { const M = ctx.EI.ms(r); if (M.ask) M.ask.qs.forEach(q => { add(q.q, 'h', 'ask ' + r.id); add(q.a, 'h', 'ask ' + r.id); }); if (M.note) M.note.ls.forEach(l => l.m.forEach(m => add(m, 'h', 'note ' + r.id))); });
+ctx.EI.R.forEach(r => { const L = ctx.EI.ms(r).tell; if (L) { const v = voiceOf('tell:' + r.id); L.forEach(o => add(o.plain, v, 'retelling ' + r.id)); } });
 process.stdout.write(JSON.stringify(out));

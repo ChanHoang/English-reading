@@ -176,6 +176,8 @@ fix: Đoạn kể lại 60–100 từ, có 3–4 chỗ sai viết [chữ sai|ch�
 Đoạn thứ hai (nếu cần) viết ở dòng mới.
 ```
 
+**Chữ sai đứng trước, chữ đúng đứng thứ hai.** Viết ngược thì ứng dụng chấm câu trả lời đúng là sai. `check-content.js` báo lỗi khi một bài có từ bốn chỗ trông như viết ngược.
+
 **Ba kiểu nữa, ở `data/tasks-<cấp>.js`** (từ v0.42; một bài có thể có khối ở cả hai file):
 
 ```
@@ -200,6 +202,18 @@ n: 1776 · David Bushnell · build · small boat = In 1776, David Bushnell built
 - Bạn trong `chat` nói chuyện đời thường, câu trả lời dùng từ dễ của cấp đó. Tên bạn là tên Việt hoặc tên thường gặp, không phải người thật.
 - Câu trả lời đúng **không được luôn là câu dài nhất** (người học sẽ đoán theo độ dài). Trong ba lượt, ít nhất một lượt có câu sai dài bằng hoặc dài hơn câu đúng. Câu sai phải nghe hợp lý, thường lấy một chi tiết của bài rồi nói ngược; hạn chế câu vô lý.
 - `EI.emails`: `# <mã chủ điểm>`, dòng `@ người gửi | tiêu đề`, rồi nội dung. Mỗi chủ điểm có 3 email, các bài có cùng chủ điểm chính dùng lần lượt.
+
+### Kể lại trong một phút — `data/tells-<cấp>.js` (từ v0.47)
+
+```
+# a2-p1-36
+~ A man went to the post office and bought a hundred stamps. | Một người ra bưu điện mua một trăm con tem.
+~ …
+```
+
+- Bắt buộc với mọi bài ngoài Career: 4–8 câu, 40–95 từ, mỗi câu tối đa 24 từ, có dịch.
+- Là lời **kể miệng** cho một người bạn, không phải tóm tắt: câu ngắn, từ dễ (cả với bài B2), giữ một thì từ đầu tới cuối, kết bằng điều đáng nhớ. Chỉ dùng chi tiết có trong bài.
+- Dùng ở ba chỗ: lời kể mẫu sau Practice, bản dễ trước bài B1/B2, và One-minute stories.
 
 ## 4c. Mạch chuyện (`data/trails.js`)
 

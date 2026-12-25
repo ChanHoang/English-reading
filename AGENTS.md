@@ -29,6 +29,7 @@ data/basic.js, data/mail.js                       nghĩa của từ cơ bản; c
 js/check.js, data/forms.js                        Check my text: quy tắc tìm lỗi và danh sách từ (DECISIONS.md §66)
 tools/test-check.js, tools/make-forms.js          đo chất lượng của js/check.js; tạo lại data/forms.js
 tools/make-map.mjs                                tạo lại data/map.js khi cần
+data/tells-*.js                                   chuyện kể lại trong một phút, tiếng Anh dễ (bắt buộc với bài ngoài Career)
 tools/check-content.js                            kiểm tra nội dung — phải 0 error
 tools/tag-targets.js                              tìm từ mục tiêu chưa đánh dấu
 tools/mc-review.js                                rà và sửa giải thích từng phương án trắc nghiệm (status, dump, apply)

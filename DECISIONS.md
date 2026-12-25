@@ -1183,3 +1183,11 @@ Yêu cầu của chủ dự án và cách làm:
 - a2-p1-42 (thị trấn 45 loại rác) thành chuyện Afroz Shah dọn bãi biển Versova; a2-p1-44 (khách sạn con nhộng) thành chuyện Nikola Tesla ở khách sạn New Yorker. Cùng mã bài và từ mục tiêu.
 - Chuyện mười tám chiếc khăn của Tesla chỉ có trong các bài kể lại, nên bài viết “People also say …” và ghi rõ trong phần chú thích.
 - Đến đây 12 bài A2 · Pass 1 từng là bài liệt kê đã có nhân vật và diễn biến.
+
+## 120. v0.47: kể lại trong một phút (2026-12-26)
+
+- **Vì sao:** sau Practice có mục tự kể chuyện, nhưng nút “Hear the model” lại đọc bài viết mẫu về bản thân, không phải lời kể câu chuyện, nên người học không có gì để so. Người học A2 cũng thiếu bước đệm khi sang bài B1, B2 dài.
+- **Làm gì:** viết lời kể mẫu bằng tiếng Anh dễ cho cả 400 bài ngoài Career (khoảng 27.000 từ, có dịch từng câu). Dùng ở ba chỗ: lời kể mẫu sau Practice; bản dễ đóng sẵn trước bài B1/B2, có cảnh báo là kể luôn phần kết; One-minute stories trong Reading, chỉ gồm chuyện đã đọc, hiện khi đã xong ba chuyện.
+- Không phải bài tập, không chấm điểm, không tính vào lịch ôn.
+- **Lỗi đã sửa:** nhiệm vụ “Sửa lời kể” của b2-p2-32, 42, 46, 48, 50, 52 có 24 chỗ viết ngược chữ sai và chữ đúng, nên chấm sai câu trả lời đúng. Công cụ kiểm tra nay phát hiện được lỗi này.
+- Âm thanh thêm khoảng 2.370 câu; cả trang sau khi nén ước tính 951 MB, vẫn dưới 1 GB.

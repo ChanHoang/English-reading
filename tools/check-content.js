@@ -53,8 +53,17 @@ const segCheck = (id, ps, min) => {
 Object.entries(EI.MS).forEach(([id, M]) => {
   if (!EI.rById(id)) { E(id, 'data/missions-*.js has a task for a story that does not exist'); return; }
   if (!M.fix && !M.chat) E(id, 'task without chat: or fix:');
+  if (M.tell) {   // the one-minute retelling: short, easy, every line translated
+    const n = M.tell.map(o => o.plain).join(' ').split(/\s+/).length; if (M.tell.length < 4 || M.tell.length > 8 || n < 40 || n > 95) E(id, 'retelling: needs 4–8 sentences and 40–95 words, has ' + M.tell.length + ' and ' + n);
+    M.tell.forEach(o => { if (!o.vi) E(id, 'retelling: line without Vietnamese: ' + o.plain); else if (o.plain.split(/\s+/).length > 24) E(id, 'retelling: sentence too long: ' + o.plain); else if (!/[.?!…]”?$/.test(o.plain)) E(id, 'retelling: no full stop: ' + o.plain); });
+  } else if (!id.startsWith('car-')) E(id, 'no one-minute retelling (data/tells-<level>.js)');
   if (M.ev && (M.ev.length < 4 || new Set(M.ev).size !== M.ev.length)) E(id, 'ev: needs 4–6 different events');
   if (M.fix) segCheck(id, M.fix, 3);
+  if (M.fix && EI.rById(id)) {   // [wrong|right|…]: in most pairs the story itself says the right word more often; the other way round in many = the order is swapped
+    const T = ' ' + EI.rById(id).S.map(o => o.plain).join(' ').toLowerCase().replace(/[^a-z0-9 ]/g, ' ') + ' ';
+    const cnt = w => { const p = w.toLowerCase().replace(/[^a-z0-9 ]/g, '').split(' ').filter(Boolean).map(x => x.replace(/(ing|ed|es|s|e)$/, '')); return p.length ? Math.min(...p.map(x => T.split(' ' + x).length - 1)) : 0; };
+    const sw = M.fix.flat().filter(x => typeof x !== 'string' && cnt(x.w) > cnt(x.r)); if (sw.length > 3) E(id, 'fix: wrong word comes first, right word second; these look swapped: ' + sw.map(x => x.w + '|' + x.r).join(', '));
+  }
   if (M.chat) { if (M.chat.turns.length < 2 || !M.chat.end) E(id, 'chat needs 2+ turns and a last message (=)');
     M.chat.turns.forEach((t, i) => { if (t.o.length !== 3 || t.a == null || t.o.some(o => !o[0] || !o[1])) E(id, 'chat turn ' + (i + 1) + ' needs three replies, one with +, each with a reason'); }); }
 });

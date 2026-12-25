@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.46.7';
+EI.VERSION = 'v0.47';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -47,6 +47,7 @@ EI.pics = (v, map) => { EI.picV = v; Object.assign(EI.PIC, map); };
    EI.missions: one block per story, '# <reading id>', with  ev: a / b / c / d / e   (five events in order)
      chat: Name, then '> message', '+ best reply | why', '- other reply | why', '= last message'
      fix: a short retelling with mistakes written [wrong|right|other|other|why]
+     ~ English | Vietnamese   one sentence of the one-minute retelling (data/tells-*.js)
    EI.emails: one block per email, '# <grammar id>', '@ sender | subject', then the text with the same [ … ] mistakes. */
 const segs = txt => txt.split(/(\[[^\]]+\])/).filter(Boolean).map(x => { if (x[0] !== '[') return x; const p = x.slice(1, -1).split('|').map(y => y.trim()); return { w: p[0], r: p[1], d: p.slice(2, -1), y: p[p.length - 1] }; });
 const blocks = txt => txt.split(/^# /m).slice(1).map(b => { const i = b.indexOf('\n'); return [b.slice(0, i).trim(), b.slice(i + 1).trim().split('\n').map(l => l.trim()).filter(Boolean)]; });
@@ -112,6 +113,7 @@ EI.missions = txt => blocks(txt).forEach(([id, ls]) => {
     else if (l.startsWith('num:')) { fx = null; M.num = cut(l.slice(4)).map(x => { const i = x.indexOf(' = '); return [x.slice(0, i).trim(), x.slice(i + 3).trim()]; }); }
     else if (l.startsWith('note:')) { M.note = { to: l.slice(5).trim(), ls: [] }; fx = null; }
     else if (l.startsWith('n:')) { const [n, ...m] = l.slice(2).split(' = ').map(x => x.trim()); M.note.ls.push({ n: n.split(' · '), m }); }
+    else if (l[0] === '~') { const [en, vi] = cut(l.slice(1)); (M.tell || (M.tell = [])).push({ plain: en, vi }); fx = null; }
     else if (l.startsWith('ev:')) M.ev = l.slice(3).split(' / ').map(x => x.trim());
     else if (l.startsWith('chat:')) M.chat = { who: l.slice(5).trim(), turns: [], end: '' };
     else if (l.startsWith('fix:')) { fx = [l.slice(4).trim()]; M.fix = fx; }
@@ -1078,10 +1080,11 @@ EI.mp3Frames = u => {
 const xing = (n, bytes) => { const u = new Uint8Array(192); u.set([255, 243, 132, 192]); u.set([88, 105, 110, 103, 0, 0, 0, 3], 13); const v = new DataView(u.buffer); v.setUint32(21, n); v.setUint32(25, bytes + 192); return u; };
 const R = EI.radio = { on: false, q: [], i: 0, base: 0, T: null, onchange: null, dur: () => (rel ? rel.duration : 0) };
 let rel = null, rurl = null, rseq = 0, t0 = 0; const built = new Map();
-R.can = r => A.rec() && r.S.every(o => A.fileFor(o.plain));
+R.lines = r => R.mode === 'tell' ? EI.ms(r).tell || [] : r.S;   // the whole story, or its one-minute retelling
+R.can = r => { const L = R.lines(r); return A.rec() && !!L.length && L.every(o => A.fileFor(o.plain)); };
 const build = id => {
   if (built.has(id)) return built.get(id);
-  const r = EI.rById(id), urls = r.S.map(o => (A.fileFor(o.plain) || {}).url), out = new Array(urls.length); let k = 0;
+  const r = EI.rById(id), urls = R.lines(r).map(o => (A.fileFor(o.plain) || {}).url), out = new Array(urls.length); let k = 0;
   const work = async () => { while (k < urls.length) { const i = k++; if (!urls[i]) throw new Error('no voice file'); const x = await grab(urls[i]); out[i] = EI.mp3Frames(new Uint8Array(await x.arrayBuffer())); } };
   const p = Promise.all([1, 2, 3, 4, 5, 6].map(work)).then(() => { let t = 0; const at = out.map(x => { const a = t; t += x.d; return a; }); return { id, parts: out.map(x => x.b), n: out.map(x => x.n), at, total: t }; });
   built.set(id, p); p.catch(() => built.delete(id));
@@ -1127,5 +1130,5 @@ R.pause = () => { if (!R.on) return; if (R.load) { rseq++; R.load = false; } R.o
 R.go = d => { if (d < 0 && R.pos() > 5) { R.start(R.i, 0); return; } R.start(R.i + d, 0); };
 R.step = d => { if (!R.T) return; const n = Math.max(0, Math.min(R.T.at.length - 1, R.si() + d)); R.start(R.i, n); };
 R.setRate = () => { if (rel) rel.playbackRate = rel.defaultPlaybackRate = EI.S.settings.rate || 1; };
-R.set = q => { R.pause(); rseq++; R.q = q; R.i = 0; R.T = null; R.end = false; R.err = ''; };
+R.set = (q, mode) => { R.pause(); rseq++; if (R.mode !== mode) { built.clear(); R.mode = mode; } R.q = q; R.i = 0; R.T = null; R.end = false; R.err = ''; };
 })();

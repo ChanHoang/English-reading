@@ -216,3 +216,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.46.5** (2026-12-26): năm bài A2 dạng liệt kê nữa được viết lại thành chuyện: con tem máy bay in ngược, cây đàn tồi ở Cologne, ngày làm sáu tiếng ở nhà máy Kellogg, cuốn sách nhỏ của lính Mỹ ở Anh, năm mà ai cũng mặc màu xanh lá.
 - **v0.46.6** (2026-12-26): hai bài A2 nữa được viết lại thành chuyện: buổi hẹn với biển ở Mumbai, và vị khách xin mười tám chiếc khăn mỗi ngày.
 - **v0.46.7** (2026-12-26): sửa đáp án sai ở chín chỗ trong nhiệm vụ “Sửa lời kể” của sáu bài A2 vừa viết lại.
+- **v0.47** (2026-12-26): mỗi chuyện có một bản kể trong nửa phút bằng tiếng Anh dễ: lời kể mẫu sau Practice, bản dễ trước bài B1/B2, và One-minute stories để nghe lại các chuyện đã đọc; sửa 24 đáp án sai ở sáu bài B2.

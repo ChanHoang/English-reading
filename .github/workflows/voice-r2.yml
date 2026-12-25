@@ -1,0 +1,29 @@
+name: Fill the voice store (R2)
+
+# Run by hand once after the Worker is set up (media/README.md). It asks the Worker for every voice file; the Worker stores each one in R2.
+# No secret is needed. New stories do not need this: a new file is stored the first time somebody listens to it.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['media/address.txt']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: voice-r2
+
+jobs:
+  fill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: |
+          curl -fsS "$(cat media/address.txt)/health"; echo
+          node tools/fill-voice.mjs "$(cat media/address.txt)"

@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.40.2';
+EI.VERSION = 'v0.40.3';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -893,9 +893,12 @@ EI.audioKey = str => {   // cyrb53 hash, base 36
 /* ---------- audio (browser speech; label it honestly) ---------- */
 const A = EI.audio = { tts: typeof speechSynthesis !== 'undefined' && typeof SpeechSynthesisUtterance !== 'undefined', voices: [] };
 // Recorded AI voice: audio/<EI.audioKey(text)>.mp3 made by tools/make-audio.py; audio/index.js lists them (key -> 'h:xxxx').
+// EI.AUDIO_URL: the Worker in front of Cloudflare R2 (media/README.md); empty = the files published with the site.
+EI.AUDIO_URL = '';
+A.base = () => { let u = EI.AUDIO_URL; try { u = localStorage.getItem('ei.audioUrl') || u; } catch (e) { /* no storage */ } return u ? u.replace(/\/+$/, '') + '/' : ''; };   // ei.audioUrl: override for tests
 const VNAME = { h: 'Heart', b: 'Bella' };
 A.rec = () => !EI.inlined && EI.S.settings.vsrc !== 'browser' && typeof fetch === 'function' && typeof Audio !== 'undefined' && !!EI.audioIndex && Object.keys(EI.audioIndex).length > 0;
-A.fileFor = text => { if (!A.rec()) return null; const k = EI.audioKey(String(text || '').trim()), v = EI.audioIndex[k]; if (!v) return null; const p = v.split(':'); return { url: 'audio/' + k + '.mp3?v=' + p[1], voice: p[0], dur: p[2] ? +p[2] / 10 : null }; };
+A.fileFor = text => { if (!A.rec()) return null; const k = EI.audioKey(String(text || '').trim()), v = EI.audioIndex[k]; if (!v) return null; const p = v.split(':'); return { url: A.base() + 'audio/' + k + '.mp3?v=' + p[1], voice: p[0], dur: p[2] ? +p[2] / 10 : null }; };
 // length in seconds at 1×: from the file list when there is a file, otherwise a guess for the browser voice (about 2.6 words a second)
 A.dur = text => { const f = A.fileFor(text); if (f && f.dur) return { s: f.dur, est: false }; const n = String(text || '').split(/\s+/).filter(Boolean).length; return { s: 0.5 + n / 2.6, est: true }; };
 Object.defineProperty(A, 'ok', { get: () => A.tts || A.rec() });
@@ -914,7 +917,9 @@ A.label = text => {
 let el = null, seq = 0, blobUrl = null;
 // Files of the next sentences are fetched while this one plays, so there is no wait between two sentences on a slow network.
 const pre = new Map();
-const getFile = url => { let p = pre.get(url); if (!p) { p = fetch(url).then(r => { if (!r.ok) throw new Error('audio ' + r.status); return r.blob(); }); p.catch(() => pre.delete(url)); pre.set(url, p); if (pre.size > 10) pre.delete(pre.keys().next().value); } return p; };
+// When the voice comes from R2 and cannot be reached, the file published with the site is tried before the browser voice.
+const grab = url => { const ask = u => fetch(u).then(r => { if (!r.ok) throw new Error('audio ' + r.status); return r; }); return /^https?:/.test(url) ? ask(url).catch(() => ask(url.replace(/^.*?(?=audio\/)/, ''))) : ask(url); };
+const getFile = url => { let p = pre.get(url); if (!p) { p = grab(url).then(r => r.blob()); p.catch(() => pre.delete(url)); pre.set(url, p); if (pre.size > 10) pre.delete(pre.keys().next().value); } return p; };
 A.ahead = texts => texts.forEach(t => { const f = t && A.fileFor(t); if (f) getFile(f.url); });
 const SILENT = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
 const speak = (text, opt, done) => {
@@ -986,7 +991,7 @@ R.can = r => A.rec() && r.S.every(o => A.fileFor(o.plain));
 const build = id => {
   if (built.has(id)) return built.get(id);
   const r = EI.rById(id), urls = r.S.map(o => (A.fileFor(o.plain) || {}).url), out = new Array(urls.length); let k = 0;
-  const work = async () => { while (k < urls.length) { const i = k++; if (!urls[i]) throw new Error('no voice file'); const x = await fetch(urls[i]); if (!x.ok) throw new Error('audio ' + x.status); out[i] = EI.mp3Frames(new Uint8Array(await x.arrayBuffer())); } };
+  const work = async () => { while (k < urls.length) { const i = k++; if (!urls[i]) throw new Error('no voice file'); const x = await grab(urls[i]); out[i] = EI.mp3Frames(new Uint8Array(await x.arrayBuffer())); } };
   const p = Promise.all([1, 2, 3, 4, 5, 6].map(work)).then(() => { let t = 0; const at = out.map(x => { const a = t; t += x.d; return a; }); return { id, parts: out.map(x => x.b), n: out.map(x => x.n), at, total: t }; });
   built.set(id, p); p.catch(() => built.delete(id));
   for (const k2 of built.keys()) if (built.size > 3 && k2 !== id) built.delete(k2);

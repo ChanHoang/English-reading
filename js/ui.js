@@ -218,7 +218,7 @@ function offHTML() {
 async function paintOff() {   // which of the stories are complete on this device
   const b = $('#offb'); if (!b || !offOK()) return;
   const have = new Set((await (await caches.open(VOICES)).keys()).map(r => r.url)), full = u => new URL(u, location.href).href; let miss = 0, sec = 0;
-  document.querySelectorAll('[data-off]').forEach(li => { let m = 0; try { offFiles(li.dataset.off).voice.forEach(u => { if (!have.has(full(u))) { m++; const v = EI.audioIndex[u.slice(6).split('.')[0]].split(':'); sec += (+v[2] || 40) / 10; } }); } catch (e) { if (e !== EI.WAIT) throw e; m = 1; sec = 0; setTimeout(paintOff, 700); } li.classList.toggle('ok', !m); miss += m; });
+  document.querySelectorAll('[data-off]').forEach(li => { let m = 0; try { offFiles(li.dataset.off).voice.forEach(u => { if (!have.has(full(u))) { m++; const v = EI.audioIndex[u.match(/audio\/([0-9a-z]+)\./)[1]].split(':'); sec += (+v[2] || 40) / 10; } }); } catch (e) { if (e !== EI.WAIT) throw e; m = 1; sec = 0; setTimeout(paintOff, 700); } li.classList.toggle('ok', !m); miss += m; });
   if (OFF.on || !b.isConnected) return; b.disabled = !miss; b.textContent = miss ? 'Save for offline' : 'Saved';
   $('#offp').textContent = OFF.bad ? OFF.bad + ' file chưa tải được. Kiểm tra mạng rồi bấm lại.' : miss ? (sec ? 'about ' + Math.max(1, Math.round(sec * 5 / 1000)) + ' MB' : '') : 'Học được cả khi không có mạng.';
 }

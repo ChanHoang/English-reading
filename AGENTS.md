@@ -37,6 +37,7 @@ tools/bundle.js                                   khi đăng web: một file chu
 tools/pack-mp3.c                                  khi đăng web: thu nhỏ file giọng đọc, âm thanh giữ nguyên từng mẫu
 tools/sync-test.mjs, tools/sync-dev-server.mjs   kiểm thử và chạy thử máy chủ đồng bộ
 sync/worker.js, sync/README.md                    máy chủ đồng bộ (Cloudflare Worker + KV) và cách cài
+media/worker.js, media/README.md                   kho giọng đọc trên Cloudflare R2 và cách chuyển (§102); tools/voice-worker-test.mjs, tools/fill-voice.mjs
 CONTENT_GUIDE.md, DECISIONS.md                    chuẩn nội dung, nhật ký quyết định
 ROADMAP.md                                        lộ trình và số phiên bản (EI.VERSION trong js/core.js)
 ```

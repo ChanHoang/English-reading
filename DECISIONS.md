@@ -1060,3 +1060,9 @@ Yêu cầu của chủ dự án và cách làm:
 - `data/phrasal.js`: khoảng 470 cụm (động từ + tiểu từ, cụm cố định) kèm nghĩa ngắn do quản lý viết. Bấm bất kỳ từ nào trong cụm thì nghĩa của cả cụm hiện trước, rồi mới tới nghĩa của riêng từ đó. Tân ngữ có thể đứng giữa (turned the light off). Hiện có khoảng 5.600 chỗ trong các bài khớp với một cụm.
 - Kiểm tra: liệt kê các chỗ khớp mà bản dịch không có chữ nào của nghĩa cụm, đọc lại từng cụm; bỏ hoặc viết lại nghĩa cho những cụm hay khớp nhầm (hand in, step in, check in, stand for, results in…). Vẫn có thể có chỗ khớp nhầm; bản dịch cả câu là căn cứ cuối cùng.
 - Check my text khi không thấy lỗi nay nói rõ: trên bài viết mới, máy thường chỉ tìm ra khoảng một nửa số câu có lỗi.
+
+## 102. v0.40.3: chuẩn bị chuyển giọng đọc sang Cloudflare R2 (2026-12-26)
+
+- Chủ dự án quyết định chuyển. Mã đã sẵn, nhưng `EI.AUDIO_URL` còn trống nên trang chạy như cũ cho tới khi kho có đủ file.
+- Worker tự lấy file còn thiếu từ trang hoặc repo rồi cất vào R2, nên không tạo khóa API và không có gì bí mật trong GitHub. Chỉ cất file có trong `audio/index.js`, nên người lạ không làm đầy kho được.
+- Chuyển theo từng bước, giữ giọng đọc trong bản đăng tới khi dùng ổn (`media/README.md`).

@@ -3,7 +3,7 @@
 Run:  python3 -m http.server 8765 --directory .   (in another terminal, from the project folder)
       python3 tools/e2e-test.py [http://localhost:8765/] [folder-for-screenshots]
 Walks the acceptance list and prints PASS/FAIL per check."""
-import sys, re, datetime
+import sys, re, datetime, time
 from playwright.sync_api import sync_playwright
 URL = sys.argv[1] if len(sys.argv) > 1 else 'http://localhost:8765/'
 SHOTS = sys.argv[2] if len(sys.argv) > 2 else None
@@ -554,6 +554,21 @@ with sync_playwright() as pw:
     shot(wd, '16-wide-reader-centered')
     ok('No JavaScript errors on the wide screen', not werr, werr[:3])
     cx.close()
+
+    # ---- the voice from another address (Cloudflare R2, media/README.md)
+    import subprocess, os
+    vs = subprocess.Popen(['node', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'voice-worker-test.mjs'), '8788']); time.sleep(1)
+    try:
+        vc = b.new_context(viewport={'width': 390, 'height': 844}, service_workers='block'); v = vc.new_page(); got = []; v.on('response', lambda r: got.append((r.url, r.status)) if '.mp3' in r.url else None)
+        v.add_init_script("localStorage.setItem('ei.audioUrl', 'http://localhost:8788')"); v.goto(URL); v.wait_for_selector('.shell'); v.wait_for_function("() => !!EI.audioIndex")
+        SAY = "() => new Promise(r => { const t = EI.R[0].S[0].plain; EI.audio.say(t, {}); setTimeout(() => r(EI.audio.playing ? EI.audio.playing.url : ''), 1500); })"
+        ok('Voice from R2: played from the other address', v.evaluate(SAY).startswith('http://localhost:8788/audio/') and got and all(u.startswith('http://localhost:8788/') and s == 200 for u, s in got), got[:3])
+        ok('Voice from R2: a whole story can be joined for listening', v.evaluate("async () => { const r = EI.R[0]; return EI.radio.can(r); }"))
+        vs.kill(); vs.wait(); vc.close(); vc = b.new_context(viewport={'width': 390, 'height': 844}, service_workers='block'); v = vc.new_page(); got = []; v.on('response', lambda r: got.append((r.url, r.status)) if '.mp3' in r.url else None)
+        v.add_init_script("localStorage.setItem('ei.audioUrl', 'http://localhost:8788')"); v.goto(URL); v.wait_for_selector('.shell'); v.wait_for_function("() => !!EI.audioIndex")
+        ok('Voice from R2: when it cannot be reached, the file of the site is used', v.evaluate(SAY) != '' and any('localhost:8788' not in u and s == 200 for u, s in got), got[:3]); vc.close()
+    finally:
+        vs.kill()
 
     # ---- mix-ups, numbers, kinds of mistakes, next sentences fetched early
     mc = b.new_context(viewport={'width': 390, 'height': 844}); m = mc.new_page(); me = []; m.on('pageerror', lambda e: me.append(str(e)))

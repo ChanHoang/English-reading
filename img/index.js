@@ -2665,6 +2665,27 @@ EI.imgIndex = {
 "q": "Sullivan Street Greenwich Village New York",
 "tv": "527120f5"
 },
+"b1-p2-31": {
+"q": "Bogotá street traffic crosswalk",
+"f": ""
+},
+"b1-p2-33": {
+"q": "APOPO HeroRAT African giant pouched rat",
+"f": ""
+},
+"b1-p2-34": {
+"f": "b1-p2-34.webp",
+"v": "e00256aa",
+"w": 960,
+"h": 540,
+"t": "Biblioburro.jpg",
+"by": "Acción Visual/Diana Arias",
+"lic": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Biblioburro.jpg",
+"q": "Biblioburro",
+"tv": "e00256aa"
+},
 "b1-p3-01": {
 "f": "b1-p3-01.webp",
 "v": "84e761d0",

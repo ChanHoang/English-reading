@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.23.4';
+EI.VERSION = 'v0.24';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -71,6 +71,12 @@ EI.map = m => { EI.MAP = m; };
 EI.PH = []; EI.phrases = txt => blocks(txt).forEach(([hd, ls]) => { const [title, vi] = hd.split('|').map(x => x.trim()); EI.PH.push({ title, vi, ls: ls.map(l => l.split('|').map(x => x.trim())) }); });
 /* Sounds: data/sounds.js */
 EI.SO = []; EI.sounds = xs => { EI.SO = xs; };
+/* Mix-ups: data/mixups.js; Numbers: data/numbers.js */
+const cells = l => l.split('|').map(x => x.trim());
+EI.MX = []; EI.mixups = txt => blocks(txt).forEach(([hd, ls]) => { const ws = hd.split(' · '), g = { id: ws.join('-').replace(/[^a-z]+/g, '-'), title: hd, ws, vi: '', items: [], x: null };
+  ls.forEach(l => { if (l[0] === '!') g.vi = l.slice(1).trim(); else if (/^x /.test(l)) g.x = cells(l.slice(2)); else { const [f, use, ex, vi, no] = cells(l), fs = f.split(',').map(x => x.trim()); g.items.push({ w: fs[0], fs, use, ex, vi, no: no === '-' }); } }); EI.MX.push(g); });
+EI.mixOf = id => EI.MX.find(g => g.id === id); EI.mixFor = hw => EI.MX.filter(g => g.ws.includes(hw));
+EI.NU = []; EI.numbers = txt => blocks(txt).forEach(([hd, ls]) => { const [title, vi] = cells(hd), g = { title, vi: vi || '', note: '', ls: [] }; ls.forEach(l => { if (l[0] === '!') g.note = l.slice(1).trim(); else g.ls.push(cells(l)); }); EI.NU.push(g); });
 EI.byHw = h => EI.W[h] || Object.values(EI.W).find(e => e.hw === EI.hw(h));   // a word by its headword, whatever its sense key
 EI.soundOf = id => EI.SO.find(x => x.id === id);
 EI.ipaOf = w => { const e = EI.W[w] || EI.W[EI.lemma(w)]; return e ? e.ipa : ''; };
@@ -200,7 +206,7 @@ EI.blank = () => ({
   v: 1, created: EI.today(), lastExport: null, lastKind: null,
   settings: { theme: 'system', fs: 1, cap: 15, replayKey: 'Alt+R', keys: null, seek: 5, voice: '', vsrc: 'ai', rate: 1, hl: true,
     topics: { history: 2, science: 1, engineering: 1, nature: 1, body: 1, space: 1, life: 1, work: 1, travel: 1, food: 1, culture: 1, sport: 1, language: 1 } },
-  words: {}, gq: {}, lessons: {}, gram: {}, days: {}, errors: [], facts: [], sentences: [], scanned: {}, scores: {}, mine: {}, gstat: {}, skip: {}, trail: {},
+  words: {}, gq: {}, lessons: {}, gram: {}, days: {}, errors: [], facts: [], sentences: [], scanned: {}, scores: {}, mine: {}, gstat: {}, skip: {}, trail: {}, slips: {},
   cur: { v: 'today' }
 });
 EI.load = () => {
@@ -584,6 +590,7 @@ EI.importState = (o, mode) => {
   S.skip = S.skip || {}; for (const k in inc.skip || {}) { const a = S.skip[k], b = inc.skip[k]; if (!a || b[1] > a[1]) S.skip[k] = b; }
   S.gstat = S.gstat || {}; for (const k in inc.gstat || {}) { const a = S.gstat[k], b = inc.gstat[k]; if (!a || b.n > a.n) S.gstat[k] = b; }
   S.trail = S.trail || {}; for (const k in inc.trail || {}) { const a = S.trail[k], b = inc.trail[k]; if (!a || b.at > a.at) S.trail[k] = b; }   // answers to the big questions: the later text wins
+  S.slips = S.slips || {}; for (const k in inc.slips || {}) { const a = S.slips[k], b = inc.slips[k]; if (!a || b[0] > a[0]) S.slips[k] = b; }   // how often each kind of mistake was found in the learner's own writing
   S.created = Math.min(S.created, inc.created || S.created);
 };
 
@@ -594,7 +601,7 @@ EI.importState = (o, mode) => {
 EI.SYNC_URL = 'https://ei-sync.chanhoang226.workers.dev';   // the deployed Worker (empty = sync hidden)
 (function () {
   const Y = EI.sync = {}, CK = 'ei.sync', AL = '0123456789ABCDEFGHJKMNPQRSTVWXYZ';
-  const FIELDS = ['created', 'words', 'gq', 'lessons', 'scores', 'gram', 'days', 'facts', 'sentences', 'errors', 'scanned', 'mine', 'gstat', 'skip', 'trail'];
+  const FIELDS = ['created', 'words', 'gq', 'lessons', 'scores', 'gram', 'days', 'facts', 'sentences', 'errors', 'scanned', 'mine', 'gstat', 'skip', 'trail', 'slips'];
   const ls = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { /* storage blocked */ } return null; };
   Y.url = () => (ls('ei.syncUrl') || EI.SYNC_URL || '').replace(/\/+$/, '');   // ei.syncUrl: override for tests
   Y.available = () => !EI.inlined && !!Y.url() && typeof fetch === 'function' && !!(window.crypto && crypto.getRandomValues);
@@ -713,6 +720,10 @@ A.label = text => {
   return !A.tts ? 'No speech voice on this device' : 'Machine voice (browser, en-US)' + (A.voice() ? ' · ' + A.voice().name : '');
 };
 let el = null, seq = 0, blobUrl = null;
+// Files of the next sentences are fetched while this one plays, so there is no wait between two sentences on a slow network.
+const pre = new Map();
+const getFile = url => { let p = pre.get(url); if (!p) { p = fetch(url).then(r => { if (!r.ok) throw new Error('audio ' + r.status); return r.blob(); }); p.catch(() => pre.delete(url)); pre.set(url, p); if (pre.size > 10) pre.delete(pre.keys().next().value); } return p; };
+A.ahead = texts => texts.forEach(t => { const f = t && A.fileFor(t); if (f) getFile(f.url); });
 const SILENT = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
 const speak = (text, opt, done) => {
   if (!A.tts) { done(false); return; }
@@ -736,7 +747,7 @@ A.say = (text, opt) => {
   if (!el) el = new Audio();
   try { el.pause(); } catch (e) { /* ignore */ }
   if (!el.dataset || !el.dataset.unlocked) { el.src = SILENT; el.play().then(() => { el.dataset.unlocked = '1'; }).catch(() => {}); }
-  fetch(f.url).then(r => { if (!r.ok) throw new Error('audio ' + r.status); return r.blob(); }).then(b => {
+  getFile(f.url).then(b => {
     if (my !== seq) return;
     if (blobUrl) URL.revokeObjectURL(blobUrl);
     blobUrl = URL.createObjectURL(b);
@@ -745,7 +756,7 @@ A.say = (text, opt) => {
     el.src = blobUrl; el.playbackRate = opt.rate || EI.S.settings.rate || 1;
     if (opt.start > 0) el.addEventListener('loadedmetadata', () => { if (my === seq) try { el.currentTime = Math.min(opt.start, (el.duration || opt.start + 1) - 0.05); } catch (e) { /* ignore */ } }, { once: true });
     try { el.preservesPitch = true; el.webkitPreservesPitch = true; } catch (e) { /* ignore */ }
-    A.playing = f;
+    A.playing = f; if (opt.next) A.ahead(opt.next);
     return el.play();
   }).catch(() => { if (my === seq) speak(text, opt, done); });
 };

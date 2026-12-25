@@ -577,5 +577,7 @@ EI.files = [
   'data/themes.js',
   'data/sounds.js',
   'data/phrases.js',
+  'data/mixups.js',
+  'data/numbers.js',
   'audio/index.js'
 ];

@@ -33,6 +33,7 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 | v0.21 | Khám phá chuyện và cách học từ | Không thêm bài: thư viện có ảnh, bản đồ chuyện, học từ theo nhóm nhỏ, kể lại theo hình, tìm kiếm toàn trang, Progress theo tab (`DECISIONS.md` §63) | Xong (2026-12-25) |
 | v0.22 | Viết | Không thêm bài: Check my text, Writing desk, Write it back, từ điển hình theo chủ đề (`DECISIONS.md` §66) | Xong (2026-12-25) |
 | v0.23 | A2 · Pass 2, đợt 3 | 10 chuyện (a2-p2-40 … 49, khoảng 600 từ) từ những nơi còn trống trên bản đồ, không thêm từ mới; học khi không có mạng (`DECISIONS.md` §68–70) | Xong (2026-12-25) |
+| v0.24 | Dùng cho đúng | Mix-ups (từ hay nhầm), Numbers (đọc và nghe số), loại lỗi hay lặp lại khi viết, tải trước giọng đọc (`DECISIONS.md` §71) | Xong (2026-12-25) |
 
 **Pass 3** (chủ dự án, 2026-11-29): giữ nguyên số từ của mỗi bài Pass 1; thay vì giảm từ, thêm một lượt chuyện mới chỉ dùng từ đã học, chọn chuyện lạ và có ích để đọc thấy hứng thú. Quy định ở `tasks/v0.11.md`.
 
@@ -146,3 +147,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.23.2** (2026-12-25): bốn chuyện A2: cái cây cô đơn nhất thế giới (Niger), đồng hồ quay ngược (Bolivia), ngày thứ Sáu biến mất (Samoa), người nông dân và loài mối (Burkina Faso) (`DECISIONS.md` §70).
 - **v0.23.3** (2026-12-25): thanh nghe trên điện thoại còn hai hàng thay vì ba, thêm chỗ cho bài đọc.
 - **v0.23.4** (2026-12-25): rà lại bốn chuyện mới, sửa một chi tiết ở bài cây Ténéré (tấm bản đồ vẽ hai cái cây, không phải một); ảnh cho bài đồng hồ La Paz.
+- **v0.24** (2026-12-25): **Mix-ups** (46 nhóm từ hay nhầm), **Numbers** (đọc và nghe con số, gồm dung sai), loại lỗi hay lặp lại khi viết ở Progress, tải trước ba câu kế tiếp khi nghe (`DECISIONS.md` §71).

@@ -877,3 +877,10 @@ Yêu cầu của chủ dự án và cách làm:
 - a2-p2-46 cây Ténéré (Niger), 47 đồng hồ quay ngược (La Paz), 48 ngày thứ Sáu biến mất (Samoa), 49 Yacouba Sawadogo và loài mối (Burkina Faso). Không từ mới, 18 từ A2 được gặp lại. Làm được vì `tools/pack-mp3.c` đã giải phóng khoảng 180 MB.
 - Mạch **A Lot From Very Little** có thêm bài 49; mạch **The Rules That Make Things Fit** có thêm bài 47.
 - Việc bài 49 không nhắc: những năm cuối ông Sawadogo mất một phần đất vì dự án nhà ở (ghi trong `note`).
+
+## 71. v0.24: từ hay nhầm, con số, loại lỗi hay lặp lại (2026-12-25)
+
+- **Mix-ups** (Vocabulary, `data/mixups.js`): 46 nhóm từ người Việt hay dùng nhầm. Mỗi nhóm: chỗ khác nhau, câu ví dụ có dịch và giọng đọc, một câu sai hay gặp, và câu thật trong các chuyện đã học. Từ có nhiều cách dùng khác (by, for, so…) thì không tìm trong chuyện, để khỏi đưa ví dụ lạc. Trang của từng từ có liên kết tới nhóm.
+- **Numbers** (Vocabulary, `data/numbers.js`): cách nói số thập phân, dung sai, số lớn, năm, ngày, giờ, tiền, mã số; phần đầu là các câu có con số trong chuyện đã học, số được che để nghe trước. Không chấm điểm, không phải bài kiểm tra rời.
+- **Mistakes in my own writing** (Progress → My writing): Check my text đếm loại lỗi tìm thấy (`S.slips`), kèm quy tắc. Chỉ lưu loại lỗi và số lần, không lưu câu, vì Writing desk đã hứa không lưu.
+- **Giọng đọc:** ba câu kế tiếp được tải trong lúc câu hiện tại đang phát (trước đây câu sau chỉ bắt đầu tải khi câu trước đã xong). Đây cũng là bước chuẩn bị nếu sau này chuyển giọng đọc sang Cloudflare R2.

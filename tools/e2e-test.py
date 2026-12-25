@@ -553,6 +553,22 @@ with sync_playwright() as pw:
     ok('No JavaScript errors on the wide screen', not werr, werr[:3])
     cx.close()
 
+    # ---- mix-ups, numbers, kinds of mistakes, next sentences fetched early
+    mc = b.new_context(viewport={'width': 390, 'height': 844}); m = mc.new_page(); me = []; m.on('pageerror', lambda e: me.append(str(e)))
+    m.goto(URL); m.wait_for_selector('.shell'); m.wait_for_function("() => !!EI.audioIndex")
+    m.evaluate("() => { const t = EI.today(); EI.R.filter(r => r.level === 'A2').slice(0, 40).forEach(r => { EI.S.lessons[r.id] = { stage: 'done', doneDay: t, added: {}, miss: {} }; }); EI.save(); }")
+    m.evaluate("() => EIui.go({ v: 'mix' })"); ok('Mix-ups: every group has a card', m.locator('.th').count() == m.evaluate("() => EI.MX.length"))
+    m.evaluate("() => EIui.go({ v: 'mix', g: 'find-find-out-look-for' })"); m.wait_for_selector('.mxi')
+    ok('Mix-ups: sentences from finished stories; “find” never shows “find out”', m.evaluate("() => { const x = [...document.querySelectorAll('.mxi')].find(e => /^find( |$)/.test(e.querySelector('h2').textContent) && !/^find out/.test(e.querySelector('h2').textContent)); const p = [...x.querySelectorAll('.mxs .exq')]; return p.length > 0 && p.every(e => !/f(i|ou)nds? out/i.test(e.textContent)); }"))
+    m.evaluate("() => EIui.go({ v: 'nums' })"); m.wait_for_selector('.nub'); n0 = m.locator('.nub').count(); m.locator('.nub').first.click(); m.wait_for_timeout(150)
+    ok('Numbers: a covered number is shown when it is tapped', m.locator('.nub').count() == n0 - 1 and n0 >= 6, n0)
+    m.evaluate("() => EIui.go({ v: 'desk' })"); m.fill('#deskt', 'I have finish the report. Please recieve it.'); m.click('[data-a=ck]'); m.wait_for_selector('.ck .fb'); m.click('[data-a=ck]'); m.wait_for_timeout(200)
+    ok('Kinds of mistakes are counted once for the same text, and no text is stored', m.evaluate("() => { const s = EI.S.slips; return s['present-perfect'][0] === 1 && s.spelling[0] === 1 && !/finish the|recieve/.test(localStorage.getItem('ei.state') || JSON.stringify(EI.S)); }"), m.evaluate("() => EI.S.slips"))
+    m.evaluate("() => EIui.go({ v: 'progress', tab: 'writing' })"); ok('Progress: kinds of mistakes with their rules', m.locator('#p-slips .gm').count() == 2)
+    got = []; m.on('request', lambda q: got.append(q.url) if '/audio/' in q.url and q.url.split('?')[0].endswith('.mp3') else None)
+    m.evaluate("() => { EI.S.lessons['a2-p2-46'] = { stage: 'read', guess: 0, added: {}, miss: {} }; EIui.go({ v: 'reading', level: 'A2', rid: 'a2-p2-46' }); }"); m.evaluate("() => EIui.A.pPlay()"); m.wait_for_timeout(1500)
+    ok('Listening: the next sentences are fetched while the first one plays', len(set(got)) >= 4, len(set(got))); m.evaluate("() => EI.audio.stop()")
+    ok('Mix-ups and numbers: no JavaScript errors', not me, me[:2]); mc.close()
     # ---- take it with you: stories stored on the device
     oc = b.new_context(viewport={'width': 390, 'height': 844}); o = oc.new_page(); oe = []; o.on('pageerror', lambda e: oe.append(str(e)))
     o.goto(URL); o.wait_for_selector('#t-off', timeout=20000); o.wait_for_selector('.card.today img', timeout=20000)

@@ -14,4 +14,6 @@ const add = (text, voice, src) => { text = String(text || '').trim(); if (!text 
 ctx.EI.R.forEach(r => { const v = voiceOf('r:' + r.id); r.S.forEach(o => add(o.plain, v, r.id + ' ' + o.p + '-' + o.s)); });
 Object.values(ctx.EI.W).forEach(e => { const v = voiceOf('w:' + e.w); add(e.hw, v, 'word ' + e.w); add(e.exPlain, v, 'example ' + e.w); });
 ctx.EI.PH.forEach(g => g.ls.forEach(l => add(l[0].replace(/[[\]]/g, ''), 'h', 'email line')));
+ctx.EI.MX.forEach(g => g.items.forEach(x => add(x.ex, 'h', 'mix-up')));
+ctx.EI.NU.forEach(g => g.ls.forEach(l => add(l[1], 'h', 'number')));
 process.stdout.write(JSON.stringify(out));

@@ -195,3 +195,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.38.1** (2026-12-25): thêm nghĩa cho 139 tên nước, quốc tịch, thành phố hay gặp, và nghĩa thứ hai cho 22 từ (`DECISIONS.md` §99).
 - **v0.39** (2026-12-25): Check my text thêm khoảng 35 luật cho lời giới thiệu công ty và tin nhắn; mười đoạn mới trong buổi tối, lần đo đầu 44% (`DECISIONS.md` §100).
 - **v0.40** (2026-12-25): bấm một từ nằm trong một cụm (gave up, in front of) thì nghĩa của cả cụm hiện trước; khoảng 470 cụm (`DECISIONS.md` §101).
+- **v0.40.1** (2026-12-25): chỉnh nghĩa hai cụm từ sau khi đọc lại 110 chỗ khớp ngẫu nhiên.

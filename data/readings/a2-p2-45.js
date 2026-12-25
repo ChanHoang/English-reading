@@ -1,7 +1,7 @@
 EI.reading({
   id: 'a2-p2-45', level: 'A2', pass: 2, n: 45,
   title: 'A Bench and a Grandmother',
-  image: { q: 'Harare Zimbabwe wooden bench', auto: true },
+  image: { q: 'Harare street', auto: true },
   topic: 'body', era: '2006–2018', year: 2006, region: 'Harare, Zimbabwe',
   predict: { q: 'Zimbabwe có quá ít bác sĩ tâm thần. Một bác sĩ đã nhờ ai giúp?', o: ['Các bà nội, bà ngoại', 'Các cầu thủ bóng đá', 'Các sinh viên nước ngoài'] },
   targets: ['care', 'expert', 'medical', 'respond', 'seem'],

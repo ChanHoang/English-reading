@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.23';
+EI.VERSION = 'v0.23.1';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -772,16 +772,19 @@ EI.mp3Frames = u => {
     if (p + len > u.length) break;
     p += len; n++;
   }
-  return { b: u.slice(Math.max(0, start), p), d: n * spf / sr };
+  return { b: u.slice(Math.max(0, start), p), d: n * spf / sr, n };
 };
-const R = EI.radio = { on: false, q: [], i: 0, base: 0, T: null, onchange: null };
+// The information frame in front of the joined file: it tells the player how many frames and bytes follow. The published voice files
+// have a variable bitrate (tools/pack-mp3.c); without this frame a player would guess the length from the first frames.
+const xing = (n, bytes) => { const u = new Uint8Array(192); u.set([255, 243, 132, 192]); u.set([88, 105, 110, 103, 0, 0, 0, 3], 13); const v = new DataView(u.buffer); v.setUint32(21, n); v.setUint32(25, bytes + 192); return u; };
+const R = EI.radio = { on: false, q: [], i: 0, base: 0, T: null, onchange: null, dur: () => (rel ? rel.duration : 0) };
 let rel = null, rurl = null, rseq = 0, t0 = 0; const built = new Map();
 R.can = r => A.rec() && r.S.every(o => A.fileFor(o.plain));
 const build = id => {
   if (built.has(id)) return built.get(id);
   const r = EI.rById(id), urls = r.S.map(o => (A.fileFor(o.plain) || {}).url), out = new Array(urls.length); let k = 0;
   const work = async () => { while (k < urls.length) { const i = k++; if (!urls[i]) throw new Error('no voice file'); const x = await fetch(urls[i]); if (!x.ok) throw new Error('audio ' + x.status); out[i] = EI.mp3Frames(new Uint8Array(await x.arrayBuffer())); } };
-  const p = Promise.all([1, 2, 3, 4, 5, 6].map(work)).then(() => { let t = 0; const at = out.map(x => { const a = t; t += x.d; return a; }); return { id, parts: out.map(x => x.b), at, total: t }; });
+  const p = Promise.all([1, 2, 3, 4, 5, 6].map(work)).then(() => { let t = 0; const at = out.map(x => { const a = t; t += x.d; return a; }); return { id, parts: out.map(x => x.b), n: out.map(x => x.n), at, total: t }; });
   built.set(id, p); p.catch(() => built.delete(id));
   for (const k2 of built.keys()) if (built.size > 3 && k2 !== id) built.delete(k2);
   return p;
@@ -799,7 +802,7 @@ const media = () => {
 };
 const run = (si, my) => {
   if (rurl) URL.revokeObjectURL(rurl);
-  R.base = R.T.at[si]; rurl = URL.createObjectURL(new Blob(R.T.parts.slice(si), { type: 'audio/mpeg' }));
+  R.base = R.T.at[si]; const ps = R.T.parts.slice(si); rurl = URL.createObjectURL(new Blob([xing(R.T.n.slice(si).reduce((a, b) => a + b, 0), ps.reduce((a, b) => a + b.length, 0)), ...ps], { type: 'audio/mpeg' }));
   rel.onended = () => {
     if (my !== rseq) return; flush();
     if (R.i + 1 < R.q.length) R.go(1); else { R.on = false; R.end = true; tell(); }

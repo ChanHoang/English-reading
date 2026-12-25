@@ -31,6 +31,12 @@ jobs:
         run: |
           mkdir _site
           cp -r index.html sw.js manifest.webmanifest css js data icons audio img _site/
+      - name: Make the voice files smaller (same sound, see tools/pack-mp3.c)
+        run: |
+          rm -f _site/audio/manifest.json
+          cc -O2 -o /tmp/pack-mp3 tools/pack-mp3.c
+          find _site/audio -name '*.mp3' -print0 | xargs -0 -n 4000 /tmp/pack-mp3
+          du -sm _site
       - name: Join the content files into one file (faster first load)
         run: node tools/bundle.js _site
       - uses: actions/configure-pages@v5

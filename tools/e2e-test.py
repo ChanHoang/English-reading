@@ -553,6 +553,17 @@ with sync_playwright() as pw:
     ok('No JavaScript errors on the wide screen', not werr, werr[:3])
     cx.close()
 
+    # ---- take it with you: stories stored on the device
+    oc = b.new_context(viewport={'width': 390, 'height': 844}); o = oc.new_page(); oe = []; o.on('pageerror', lambda e: oe.append(str(e)))
+    o.goto(URL); o.wait_for_selector('#t-off', timeout=20000); o.wait_for_selector('.card.today img', timeout=20000)
+    ok('Today: pictures appear on the first visit, without another click', o.locator('.cov img').count() >= 1)
+    o.wait_for_function("() => /MB/.test(document.querySelector('#offp').textContent)", timeout=20000)
+    o.click('#offb'); o.wait_for_function("() => document.querySelector('#offb').textContent === 'Saved'", timeout=90000)
+    ok('Take it with you: every story of the list is marked as saved', o.locator('[data-off].ok').count() == o.locator('[data-off]').count() == 3)
+    ok('Take it with you: every sentence of the story is stored on the device', o.evaluate("""async () => { const c = await caches.open('ei-audio-v1'), r = EI.rById(document.querySelector('[data-off]').dataset.off); for (const s of r.S) if (!(await c.match(EI.audio.fileFor(s.plain).url))) return false; return true; }"""))
+    o.evaluate("() => EIui.go({ v: 'settings' })"); o.wait_for_function("() => /voice files on this device/.test(document.querySelector('#vsaved').textContent)")
+    o.click('#vdel'); o.wait_for_function("() => /^No voice/.test(document.querySelector('#vsaved').textContent)")
+    ok('Settings: stored voice files can be removed; no JavaScript errors', not oe, oe[:2]); oc.close()
     # ---- sync between two devices (local copy of sync/worker.js on port 8787)
     import subprocess, os, time, urllib.request, urllib.error
     # ---- story trails (v0.20.2)
@@ -582,6 +593,8 @@ with sync_playwright() as pw:
     q.click('#lplay'); q.wait_for_function("() => EI.radio.T && !EI.radio.load", timeout=20000)
     a = q.evaluate("() => { const T = EI.radio.T, r = EI.rById(T.id), s = r.S.reduce((x, o) => x + EI.audio.dur(o.plain).s, 0); return [T.parts.length === r.S.length, Math.abs(T.total - s) / s, EI.radio.on]; }")
     ok('Listen to a trail: one audio track with every sentence, as long as its files', a[0] and a[1] < 0.03 and a[2], a)
+    q.wait_for_function("() => EI.radio.dur() > 0", timeout=20000)
+    ok('Listen to a trail: the player knows the exact length of the joined file', q.evaluate("() => Math.abs(EI.radio.dur() - EI.radio.T.total) < 0.1"), q.evaluate("() => [EI.radio.dur(), EI.radio.T.total]"))
     q.click('[data-a=lStep][data-d="1"]'); q.wait_for_timeout(300)
     ok('Listen to a trail: the next sentence starts and its text is shown', q.evaluate("() => EI.radio.si() === 1 && document.querySelector('#lline').innerText.trim() === EI.rById(EI.radio.T.id).S[1].plain"))
     q.click('[data-a=lText][data-n="0"]'); ok('Listen to a trail: the text can be hidden', q.locator('#lline .reader').count() == 0)

@@ -864,4 +864,10 @@ Yêu cầu của chủ dự án và cách làm:
 - Không từ mới. 26 từ A2 trước nay chỉ là mục tiêu ở Pass 1 (electricity, government, ocean, source, care…) nay là mục tiêu lần hai.
 - a2-p2-45 nói về sức khỏe tâm thần: chỉ kể cách làm và kết quả nghiên cứu; lý do trực tiếp khiến bác sĩ bắt đầu (một bệnh nhân qua đời) để trong `note`, không đưa vào bài.
 - Mạch mới **A Lot From Very Little** (6 chuyện).
-- Trang đã đăng khoảng 960 MB, giới hạn của GitHub Pages khoảng 1 GB: mỗi chuyện thêm khoảng 2 MB âm thanh, nên không thêm đợt lớn khi chưa giảm dung lượng âm thanh.
+- **Dung lượng trang** đã sát giới hạn khoảng 1 GB của GitHub Pages (gần 1.000 MB, trong đó 952 MB là giọng đọc). File trong `audio/` có tốc độ bit cố định nên khoảng lặng tốn chỗ như tiếng nói. Khi đăng web, `tools/pack-mp3.c` xếp lại các khung sang cỡ nhỏ nhất chứa được dữ liệu, không nén lại: âm thanh giải mã giống hệt từng mẫu (đã so 500 file bằng ffmpeg, 40 file bằng Chromium; chương trình tự đọc lại và so mọi file trước khi thay). Giảm còn khoảng 774 MB. File trong repo giữ nguyên, để lịch sử git không phình thêm.
+
+## 69. v0.23.1: học khi không có mạng; ảnh ở Today (2026-12-25)
+
+- **Lỗi từ v0.21:** danh sách ảnh tải sau khi trang đầu đã hiện, nhưng chỉ trang Reading được vẽ lại, nên mở web lên thì Today không có ảnh cho tới khi bấm đi chỗ khác. Ảnh chụp kiểm tra trước đó luôn vẽ lại trang rồi mới chụp nên không thấy. Nay kiểm thử giao diện mở trang như lần đầu và đòi phải có ảnh.
+- **Take it with you** (Today): lưu sẵn ba chuyện tiếp theo lên máy (chữ, giọng đọc của mọi câu, từ và ví dụ, hình) để học khi không có mạng. Trước đây chỉ câu đã nghe mới được giữ lại. Settings → Audio cho biết đang giữ bao nhiêu file và có nút xóa.
+- **Listen to the trail** ghép các câu thành một file: nay thêm khung thông tin ở đầu để máy nào cũng biết đúng độ dài, vì giọng đọc đăng lên web giờ có tốc độ bit thay đổi (`tools/pack-mp3.c`).

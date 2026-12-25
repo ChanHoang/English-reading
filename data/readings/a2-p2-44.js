@@ -1,7 +1,7 @@
 EI.reading({
   id: 'a2-p2-44', level: 'A2', pass: 2, n: 44,
   title: 'Catching the Clouds',
-  image: { q: 'atrapanieblas fog collection net Peru', auto: true },
+  image: { q: 'fog collection net', auto: true },
   topic: 'nature', era: '2003–2023', year: 2003, region: 'Lima, Peru',
   predict: { q: 'Thành phố Lima gần như không có mưa. Người dân trên đồi cao lấy nước từ đâu?', o: ['Từ sương mù, bằng lưới', 'Từ tuyết trên mái nhà', 'Từ nước biển, bằng xô'] },
   targets: ['source', 'amount', 'thick', 'empty'],

@@ -119,6 +119,7 @@ function render() {
   if (v === 'reading' && !c.rid && c.level !== CAR) afterLib();
   if (L && L.stage === 'read') { const m = $('#main'); if (L.scroll) m.scrollTop = L.scroll; m.onscroll = () => { L.scroll = m.scrollTop; paintRead(); }; paintRead(); paintPlayer(); if (sh) drawSheet(); }
   if (v === 'listen') paintListen();
+  if (v === 'today') paintOff(); if (v === 'settings') paintVoices();
   const tb = $('.ltabs'), to = $('.ltabs .on'); if (tb && to && to.offsetLeft + to.offsetWidth > tb.offsetLeft + tb.clientWidth) tb.scrollLeft = to.offsetLeft - tb.offsetLeft - 40;
   const inp = $('#ans'); if (inp && !inp.disabled && !matchMedia('(max-width:820px)').matches) inp.focus();
 }
@@ -190,11 +191,42 @@ function vToday() {
     const rs = EI.nextReadings().filter(r => !trailState(r)), a = ls.resume ? { topic: EI.rById(ls.id).topic } : rs[0], b = rs.find(r => r.topic !== a.topic) || rs.find(r => r !== a), c = rs.find(r => r !== a && r !== b && (!b || r.topic !== b.topic) && r.topic !== a.topic) || rs.find(r => r !== a && r !== b);
     if (b || c) h += '<section class="shelf"><h2>Or choose another one</h2><div class="two">' + [b, c].filter(Boolean).map(r => '<div class="alt">' + cover(r) + '<button class="btn ghost small" data-a="known" data-id="' + r.id + '">Biết rồi</button></div>').join('') + '</div><div class="rowg"><button class="btn" data-a="go" data-v="reading">See all stories</button><button class="btn" data-a="libTab" data-t="map">Story map</button><button class="btn" data-a="dice">' + ic('dice') + 'Surprise me</button></div></section>';
   }
+  h += offHTML();
   h += '<p class="tline">' + (st.n ? '<b>' + st.n + '</b> ' + (st.n > 1 ? 'days' : 'day') + ' in a row · ' : '') + '<b>' + Object.keys(S.lessons).filter(EI.lessonDone).length + '</b> of ' + EI.R.length + ' stories finished · <b>' + Object.values(S.words).filter(r => r.s === 'srs').length + '</b> words in your memory plan</p>';
   if (!st.today && st.total) h += '<p class="vi">Nghỉ một vài ngày không sao cả: không có gì bị trừ. Các từ đến hạn chỉ chờ bạn và được chia nhỏ ra mỗi ngày.</p>';
   if (needBackup) h += '<section class="card"><h3>Back up your progress</h3><p class="vi">Đã ' + (t - lastX) + ' ngày bạn chưa xuất file sao lưu. Tiến độ chỉ nằm trong trình duyệt này.</p><div class="rowg"><button class="btn" data-a="export">Export progress</button></div></section>';
   return page(h);
 }
+/* ----- take it with you: text, voice and pictures of the next stories are stored on the device, to study without internet ----- */
+const OFF = { on: 0, n: 0, all: 0, bad: 0 }, VOICES = 'ei-audio-v1';   // the same cache as in sw.js
+const offIds = () => { const ls = EI.plan().lesson, a = ls && ls.kind === 'reading' ? [ls.id] : []; EI.nextReadings().forEach(r => { if (a.length < 3 && !a.includes(r.id)) a.push(r.id); }); return a; };
+const offFiles = id => { const r = EI.rById(id), v = t => (EI.audio.fileFor(t) || {}).url, im = EI.imgIndex && EI.imgIndex[id];
+  return { voice: [...new Set([...r.S.map(o => v(o.plain)), ...r.targets.flatMap(w => [v(EI.W[w].hw), v(EI.W[w].exPlain)])].filter(Boolean))], pics: im && im.f ? ['img/' + im.f + '?v=' + im.v, 'img/t/' + id + '.webp?v=' + im.v] : [], words: r.targets.flatMap(w => (EI.PIC[w] || '').split('|').filter(x => x && x[0] !== '"').map(x => 'img/w/' + x.replace(/^[+~-]/, '') + '.svg?v=' + EI.picV)) }; };
+const offOK = () => !EI.inlined && 'caches' in window && EI.audioIndex && EI.audio.rec();
+function offHTML() {
+  if (!offOK()) return ''; const ids = offIds(); if (!ids.length) return '';
+  return '<section class="plain" id="t-off"><h2>Take it with you</h2><p class="vi">Lưu sẵn ' + ids.length + ' chuyện tiếp theo lên máy này (chữ, giọng đọc, hình) để học khi không có mạng.</p><ul class="offl">' + ids.map(id => '<li data-off="' + id + '"><span>' + esc(EI.rById(id).title) + '</span></li>').join('') + '</ul><div class="rowg"><button class="btn" data-a="offSave" id="offb">Save for offline</button><span class="small muted num" id="offp" role="status"></span></div></section>';
+}
+async function paintOff() {   // which of the stories are complete on this device
+  const b = $('#offb'); if (!b || !offOK()) return;
+  const have = new Set((await (await caches.open(VOICES)).keys()).map(r => r.url)), full = u => new URL(u, location.href).href; let miss = 0, sec = 0;
+  document.querySelectorAll('[data-off]').forEach(li => { let m = 0; try { offFiles(li.dataset.off).voice.forEach(u => { if (!have.has(full(u))) { m++; const v = EI.audioIndex[u.slice(6).split('.')[0]].split(':'); sec += (+v[2] || 40) / 10; } }); } catch (e) { if (e !== EI.WAIT) throw e; m = 1; sec = 0; setTimeout(paintOff, 700); } li.classList.toggle('ok', !m); miss += m; });
+  if (OFF.on || !b.isConnected) return; b.disabled = !miss; b.textContent = miss ? 'Save for offline' : 'Saved';
+  $('#offp').textContent = OFF.bad ? OFF.bad + ' file chưa tải được. Kiểm tra mạng rồi bấm lại.' : miss ? (sec ? 'about ' + Math.max(1, Math.round(sec * 5 / 1000)) + ' MB' : '') : 'Học được cả khi không có mạng.';
+}
+A.offSave = async () => {
+  if (OFF.on) return; OFF.on = 1; OFF.bad = 0; OFF.n = 0;
+  try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => 0); } catch (e) { /* the browser decides */ }
+  const c = await caches.open(VOICES), fs = offIds().map(offFiles), todo = [...fs.flatMap(f => f.voice.map(u => [u, 1])), ...[...new Set(fs.flatMap(f => [...f.pics, ...f.words]))].map(u => [u, 0])]; OFF.all = todo.length;
+  const show = () => { const p = $('#offp'), b = $('#offb'); if (p) p.textContent = OFF.n + ' / ' + OFF.all; if (b) { b.disabled = true; b.textContent = 'Saving…'; } }; show();
+  const one = async () => { let x; while ((x = todo.shift())) { try { if (x[1]) { if (!(await c.match(x[0]))) { const r = await fetch(x[0]); if (!r.ok) throw 0; if (!(await c.match(x[0]))) await c.put(x[0], r); } } else await fetch(x[0]); } catch (e) { if (x[1]) OFF.bad++; } OFF.n++; show(); } };
+  await Promise.all([1, 2, 3, 4, 5, 6].map(one)); OFF.on = 0; paintOff();
+};
+async function paintVoices() {   // Settings: how much is stored on this device
+  const x = $('#vsaved'); if (!x) return; const ks = (await (await caches.open(VOICES)).keys()).map(r => ((r.url.match(/audio\/([0-9a-z]+)\.mp3/) || [])[1])), sec = ks.reduce((n, k) => n + (EI.audioIndex && EI.audioIndex[k] ? (+EI.audioIndex[k].split(':')[2] || 40) / 10 : 4), 0);
+  if (!x.isConnected) return; x.textContent = ks.length ? ks.length.toLocaleString('en-US') + ' voice files on this device, about ' + Math.max(1, Math.round(sec * 5 / 1000)) + ' MB' : 'No voice files on this device yet'; $('#vdel').hidden = !ks.length;
+}
+A.voiceDel = async () => { await caches.delete(VOICES); paintVoices(); };
 A.start = () => { const ls = EI.plan().lesson; if (ls) openLesson(ls); };
 A.startLesson = A.start;
 A.review = () => { const p = EI.plan(); if (p.rev.length) go({ v: 'review', q: p.rev, i: 0 }); };
@@ -1425,7 +1457,7 @@ function vSettings() {
   let h = '<div class="ph"><h1>Settings</h1></div>';
   h += '<section class="card" id="s-look"><h2>Display</h2><label class="f">Theme' + sel('set-theme', [['system', 'Follow the device'], ['light', 'Light'], ['sepia', 'Paper (sepia)'], ['dark', 'Dark']], st.theme) + '</label><label class="f">Text size' + sel('set-fs', [[0.9, 'Small'], [1, 'Normal'], [1.15, 'Large'], [1.3, 'Extra large']], st.fs) + '</label><p class="vi">Chế độ đọc tập trung (Focus) bật ngay trong bài đọc.</p></section>';
   h += '<section class="card" id="s-study"><h2>Study</h2><label class="f">Reviews per day, at most' + sel('set-cap', [[8, '8 (about 2 min)'], [15, '15 (about 5 min)'], [25, '25 (about 8 min)'], [40, '40 (about 12 min)'], [9999, 'No limit']], st.cap) + '</label><p class="vi">Giới hạn này giữ cho lượt ôn không lấn bài học. Khi nghỉ lâu, lượng ôn dồn lại được chia ra nhiều ngày, ưu tiên từ sắp quên nhất.</p></section>';
-  h += '<section class="card" id="s-audio"><h2>Audio</h2><p class="audiolabel">Current source: ' + esc(EI.audio.label()) + '</p>' + (EI.audioIndex && !EI.inlined ? '<label class="f">Voice source' + sel('set-vsrc', [['ai', 'AI voice: Kokoro Heart & Bella (recommended)'], ['browser', 'Browser voice of this device']], st.vsrc || 'ai') + '</label><p class="vi">Giọng AI là file âm thanh tạo sẵn bằng mô hình Kokoro-82M, giống nhau trên mọi máy và nghe được khi mất mạng sau lần nghe đầu. Đây là giọng máy, không phải người thật. Câu bạn tự viết vẫn dùng giọng của trình duyệt.</p>' : '') + '<label class="f">Browser voice (en-US voices on this device)' + sel('set-voice', [['', 'Automatic'], ...EI.audio.voices.map(v => [v.name, v.name])], st.voice) + '</label><h3>Keyboard shortcuts (while reading)</h3><p class="vi">Bấm “Set key” rồi nhấn phím bạn muốn (có thể kèm Ctrl, Alt, Shift). Esc để hủy. Phím chỉ có tác dụng ở bước Read &amp; listen, khi bạn không gõ chữ vào ô nào. Số giây lùi/tiến chọn ngay trên thanh phát.</p>' +
+  h += '<section class="card" id="s-audio"><h2>Audio</h2><p class="audiolabel">Current source: ' + esc(EI.audio.label()) + '</p>' + (EI.audioIndex && !EI.inlined ? '<label class="f">Voice source' + sel('set-vsrc', [['ai', 'AI voice: Kokoro Heart & Bella (recommended)'], ['browser', 'Browser voice of this device']], st.vsrc || 'ai') + '</label><p class="vi">Giọng AI là file âm thanh tạo sẵn bằng mô hình Kokoro-82M, giống nhau trên mọi máy và nghe được khi mất mạng sau lần nghe đầu. Đây là giọng máy, không phải người thật. Câu bạn tự viết vẫn dùng giọng của trình duyệt.</p>' : '') + '<label class="f">Browser voice (en-US voices on this device)' + sel('set-voice', [['', 'Automatic'], ...EI.audio.voices.map(v => [v.name, v.name])], st.voice) + '</label>' + (EI.inlined || !('caches' in window) ? '' : '<h3>Saved for offline</h3><div class="rowg"><span class="num" id="vsaved"></span><button class="btn small" id="vdel" data-a="voiceDel" hidden>Remove them</button></div><p class="vi">Mỗi câu đã nghe được giữ lại trên máy. Xóa đi thì lần sau tải lại; tiến độ học không bị ảnh hưởng.</p>') + '<h3>Keyboard shortcuts (while reading)</h3><p class="vi">Bấm “Set key” rồi nhấn phím bạn muốn (có thể kèm Ctrl, Alt, Shift). Esc để hủy. Phím chỉ có tác dụng ở bước Read &amp; listen, khi bạn không gõ chữ vào ô nào. Số giây lùi/tiến chọn ngay trên thanh phát.</p>' +
     KEYACT.map(([k, t]) => { const v = (st.keys || {})[k]; return '<div class="mrow keyrow"><span>' + esc(t) + '</span><span class="rowg"><span class="chip num">' + (keyCap === k ? 'Press a key…' : v ? esc(v.label) : 'none') + '</span><button class="btn small' + (keyCap === k ? ' on' : '') + '" data-a="keySet" data-k="' + k + '">Set key</button>' + (v ? '<button class="btn ghost small" data-a="keyClear" data-k="' + k + '">Clear</button>' : '') + '</span></div>'; }).join('') + '<div class="rowg"><button class="btn" data-a="say" data-t="This is the voice you will hear in English Improve.">' + ic('phones') + 'Test the voice</button></div></section>';
   h += '<section class="card" id="s-topics"><h2>Topic mix</h2><p class="vi">Số càng lớn, chủ đề đó càng được gợi ý nhiều. Mặc định: lịch sử 2, mỗi chủ đề khác 1 (lịch sử nhỉnh hơn một chút). Đặt 0 để tạm không gợi ý một chủ đề.</p>' + Object.keys(EI.TOPICS).map(k => '<div class="mrow"><span>' + EI.TOPICS[k] + '</span><input type="number" min="0" max="10" data-topic="' + k + '" value="' + st.topics[k] + '" aria-label="' + EI.TOPICS[k] + ' weight"></div>').join('') + '</section>';
   if (EI.sync.available()) h += syncCard();
@@ -1637,8 +1669,9 @@ function boot() {
   EI.sync.start(r => { if (r.ok && r.changed && ['today', 'progress'].includes(S.cur.v)) keep(); else if (S.cur.v === 'settings') keep(); },
     () => { const L = S.cur.v === 'reading' && S.cur.rid && S.lessons[S.cur.rid]; return !!(L && !L.doneDay) || !!run; });
   setTimeout(() => { if (EI.audio.ok && $('#s-audio')) keep(); }, 700);   // voices load late in some browsers; keep() so the page does not jump to the top
-  if (!EI.inlined) loadScripts([AUDIO_LIST]).then(() => { if (EI.audioIndex && ($('#s-audio, #i-audio') || S.cur.v === 'listen')) { if (S.cur.v === 'listen' && !EI.radio.q.length) A.listen({ tr: S.cur.tr }); else keep(); } });
-  if (!EI.inlined) loadScripts([IMG_LIST]).then(() => { if (EI.imgIndex && S.cur.v === 'reading' && !$('figure.hero')) keep(); });   // pictures for readings (Wikimedia Commons); optional   // the list of recorded voice files (about 240 KB) is not needed to show the first page
+  const typing = () => { const a = document.activeElement; return !!(a && /^(INPUT|TEXTAREA)$/.test(a.tagName) && a.value); };   // never draw the page again under somebody's hands
+  if (!EI.inlined) loadScripts([AUDIO_LIST]).then(() => { if (EI.audioIndex && ($('#s-audio, #i-audio') || /^(listen|today)$/.test(S.cur.v))) { if (S.cur.v === 'listen' && !EI.radio.q.length) A.listen({ tr: S.cur.tr }); else if (!typing()) keep(); } });
+  if (!EI.inlined) loadScripts([IMG_LIST]).then(() => { if (EI.imgIndex && /^(today|reading|career|progress|trail|listen)$/.test(S.cur.v) && !$('figure.hero') && !typing()) keep(); });   // pictures for readings (Wikimedia Commons); optional; the list arrives after the first page is shown
   if (!EI.inlined && 'serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
     navigator.serviceWorker.register('sw.js').then(() => navigator.serviceWorker.ready).then(reg => {
       const urls = ['./', 'index.html', 'css/app.css', 'js/core.js', 'js/ui.js', 'js/check.js', 'data/forms.js', 'data/manifest.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', ...dataFiles(), ...(EI.parts || []).map(x => x.f), AUDIO_LIST, IMG_LIST];

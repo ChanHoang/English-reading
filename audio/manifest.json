@@ -21227,12 +21227,6 @@
 "t": "Then, in 1969, the company IBM asked a team to work on a code for supermarkets.",
 "v": "h"
 },
-"1aord6d0a04": {
-"d": 7.96,
-"h": "40adc03285",
-"t": "He rented a palace in London and a castle by the sea, and he planned an even larger castle, which was never built.",
-"v": "h"
-},
 "1ap29v4kfi4": {
 "d": 7.51,
 "h": "68c5282384",
@@ -26667,6 +26661,12 @@
 "h": "81569f788c",
 "t": "She is very independent and lives alone.",
 "v": "b"
+},
+"1da3rl96zj3": {
+"d": 10.05,
+"h": "3a73a8fa42",
+"t": "In 2005, the games were meant to be in New York, but nobody could promise that the players would get a visa, and the whole event moved to Edinburgh.",
+"v": "h"
 },
 "1dadwwt1149": {
 "d": 0.86,
@@ -49102,6 +49102,12 @@
 "d": 3.27,
 "h": "b49bf6c6ba",
 "t": "Somehow, the file was deleted.",
+"v": "h"
+},
+"1on0mkd3qbi": {
+"d": 9.73,
+"h": "36b1016c6e",
+"t": "For years he had rented a castle by the sea; now he added a palace in London and bought land for an even larger castle, which was never built.",
 "v": "h"
 },
 "1on7sfzf6v7": {
@@ -105367,6 +105373,12 @@
 "t": "From 1950, Deming taught Shewhart’s methods in Japan, and he called the cycle of planning, doing, studying and acting the Shewhart cycle; today it is known as PDSA, or PDCA.",
 "v": "h"
 },
+"2gg824fnidd": {
+"d": 8.02,
+"h": "fdd0a1f5ef",
+"t": "He wanted to join the navy, but it did not take him, so at eighteen he found a job in a store in Chicago instead.",
+"v": "h"
+},
 "2gg91w1ujzm": {
 "d": 8.17,
 "h": "55979ea080",
@@ -108149,12 +108161,6 @@
 "d": 5.49,
 "h": "fc89a938eb",
 "t": "A wider engine can have bigger wheels, and it does not lean so much in a curve.",
-"v": "h"
-},
-"3nek09u984": {
-"d": 9.16,
-"h": "07dcff3aa2",
-"t": "In 2005, the games were meant to be in New York, but too many players could not get a visa, and the whole event moved to Edinburgh.",
 "v": "h"
 },
 "3nfyppgd4n": {
@@ -127519,6 +127525,12 @@
 "t": "Many people felt that bad luck and the officials had robbed Pietri of a victory that he deserved.",
 "v": "h"
 },
+"d93a4mqo5l": {
+"d": 6.42,
+"h": "d4eb348f7e",
+"t": "Years later, he explained that he had sent a first version only to people in the Philippines.",
+"v": "h"
+},
 "d9ddi71mo3": {
 "d": 9.12,
 "h": "82297c33a5",
@@ -135709,12 +135721,6 @@
 "s": "The song was an excellent success: it was number one in Britain for five weeks and made 8 million pounds for charity.",
 "t": "The song was an excellent success: it was number one in Britain for five weeks and made £8 million for charity.",
 "v": "b"
-},
-"hhatic7nfy": {
-"d": 5.21,
-"h": "91a237280f",
-"t": "Years later, he explained that a first version had worked only in Manila.",
-"v": "h"
 },
 "hhaxmmarxe": {
 "d": 11.43,
@@ -155273,12 +155279,6 @@
 "d": 8.12,
 "h": "cbc0e9cddd",
 "t": "Banting, who had a quick temper, felt that Macleod did not respect him, and his anger towards the professor grew.",
-"v": "h"
-},
-"rj7qykzfwx": {
-"d": 7.04,
-"h": "581bff2800",
-"t": "He wanted to join the navy, but he was too short, so he found a job in a store in Chicago instead.",
 "v": "h"
 },
 "rj9n053ysm": {

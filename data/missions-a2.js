@@ -1298,4 +1298,36 @@ chat: Dũng
 - You have to pay before they look at it | Sai: góp tiền tùy ý.
 + Nothing, but you can give a little money if you want to | Đúng.
 = Great, and I will bring a cake for the coffee.
+# a2-p2-54
+ev: Elsie meets Rudy at a school with one room. / The shops of the town close one by one. / Only Rudy and Elsie live in the town. / Elsie opens a library for her husband. / Her family gives her a party in the bar.
+chat: Thảo
+> There are too many people in this city! I want to live alone.
++ Then you will like Monowi. Only one person lives there. | Đúng: bà Elsie Eiler.
+- Then you will like Monowi. Nobody lives there. | Sai: vẫn có một người.
+- Then you will like Monowi. It is bigger than our city. | Sai: rộng khoảng nửa ki-lô-mét vuông.
+> Who does the work of the town?
+- The state sends a new mayor every week. | Sai: bài không nói vậy.
++ She does everything: letters, money, street lights and coffee. | Đúng.
+- Nobody, so the street lights do not work. | Sai: bà trả tiền điện cho bốn ngọn đèn.
+> Poor woman. She must be lonely.
+- Yes, nobody has visited her since 2004. | Sai: khách từ hơn sáu mươi nước đã tới.
++ Not really. Her bar is full of friends and travelers. | Đúng.
+- Yes, so she is moving to her children. | Sai: bà muốn ở lại.
+= Hmm, then it is not quiet enough for me!
+# a2-p2-55
+ev: A teacher says something funny about spaghetti. / Charles de Jaeger gets £100 for his film. / He finds a hotel by a lake. / Millions of people see the film. / The head of the BBC looks for a word in his books.
+chat: Phúc
+> Look at this video! Farmers are picking spaghetti from trees!
+- Great, let's buy some trees tomorrow. | Khoan đã: đây là trò đùa.
++ That is an old joke of the BBC, from April 1, 1957. | Đúng.
+- I know, my uncle has a farm like that. | Vô lý.
+> But the man sounds so serious!
++ That was the best part. He read it without a smile. | Đúng: giọng của Richard Dimbleby.
+- He was a farmer, so he knew it well. | Sai: ông là người dẫn chương trình nổi tiếng.
+- He did not know that it was on TV. | Sai: bài không nói vậy.
+> Did people really believe it?
+- Nobody did. Everybody in Britain ate spaghetti every day. | Sai: thời đó ít nhà ăn mì Ý.
+- Only children under five | Sai: cả người đứng đầu BBC cũng không chắc.
++ Yes, and some asked where they could buy a tree. | Đúng.
+= OK, I will not send it to my mother. Or perhaps I will…
 `);

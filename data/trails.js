@@ -23,6 +23,7 @@ b2-p2-06 | Một xưởng cơ khí học cách bày hàng của siêu thị.
 = Trong mọi chuyện ở đây, đã có người biết trước. Điều khó không phải là biết, mà là được nghe.
 a2-p1-12 | Ông có số liệu, và số liệu đúng. Vậy còn thiếu gì?
 a2-p3-16 | Người phát hiện ra lỗi chính là người thiết kế. Ông sẽ nói hay im lặng?
+b1-p2-37 | Lần này người ta tin vào những vết nứt nhỏ.
 b1-p3-10 | Khi chính hệ thống báo động hỏng mà không báo gì.
 b2-p1-43 | Đêm trước giờ phóng, các kỹ sư nói “trời quá lạnh”.
 b2-p2-35 | Lá thư đã gửi, tấm bản đồ đã vẽ. Không ai ghép hai thứ lại.
@@ -62,6 +63,7 @@ b2-p2-32 | Thử làm giấy dán tường, rồi thử cách nhiệt nhà kính
 = Đo trí nhớ, đo gió, đo độ cay, đo ánh sáng. Mỗi người phải tự nghĩ ra thước, và cái thước nào cũng có chỗ yếu.
 a2-p3-02 | Muốn đo sự quên, ông phải học những thứ vô nghĩa.
 b1-p2-02 | Trước khi bay, ông đo gió bằng một cánh tay quay.
+b1-p2-38 | Đo sự im lặng, và một con số “45 phút” không ai đo.
 b2-p2-12 | Một cây gậy, một cái bóng, và chu vi Trái Đất.
 b2-p2-37 | Dụng cụ đo là năm cái lưỡi.
 b2-p2-41 | Số 10 cứng hơn số 9 bao nhiêu? Thang đo không nói.
@@ -152,6 +154,7 @@ b2-p3-12 | Số liệu thử nghiệm được sửa cho đẹp trong nhiều n�
 
 # false | The Story Is Too Good | Why do wrong stories live so long? | Vì sao chuyện sai lại sống dai như vậy?
 = Con bò, cây bút triệu đô, chú chó trung thành. Đọc xong, bạn sẽ nghi ngờ vài điều mình vẫn hay kể.
+a2-p2-55 | Ba phút phim, một giọng nói nghiêm túc, và cả nước tin.
 a2-p3-17 | “Bàn phím được xếp để bạn gõ chậm lại.” Có thật không?
 b1-p1-08 | Mười bốn năm bên một ngôi mộ, hay còn cách giải thích khác?
 b1-p1-17 | Báo viết cả nước hoảng loạn. Bao nhiêu người đang nghe đài?

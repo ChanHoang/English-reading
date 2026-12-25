@@ -1060,4 +1060,36 @@ chat: Lan
 - No, the vote was started again from the beginning. | Sai: không có lần bỏ phiếu thứ hai.
 + No, but its little submarine did. | Đúng: tàu mang tên Sir David Attenborough.
 = Perfect. Our machine will be Measury McMeasureface.
+# b1-p2-37
+ev: The mining company gives the town a church. / Cracks appear in roads and walls. / The town decides to walk away from the hole. / Engineers make the road much wider. / The church arrives next to the cemetery.
+chat: Hải
+> Our company is moving to a new building. It is so much work!
++ In Sweden, a town moved a whole church, in one piece. | Đúng: nhà thờ Kiruna, 672 tấn.
+- In Sweden, they cut a church into small pieces and sold it. | Sai: nó được chở nguyên vẹn.
+- In Sweden, moving is not allowed in summer. | Sai: chuyến đi vào tháng 8.
+> A whole church? Why?
+- Because the roof was too old | Sai: vì mặt đất.
+- Because the king wanted to see it from his window | Sai: vua chỉ tới xem chuyến đi.
++ Because a mine is making the ground sink | Đúng: mỏ sắt dưới lòng đất.
+> And how fast can a church go?
++ About half a kilometer an hour, for about twelve hours in two days | Đúng.
+- As fast as a bike | Sai: một đứa trẻ đi xe đạp cũng thắng.
+- It took twenty years to go five kilometers | Sai: hai mươi năm là thời gian lên kế hoạch.
+= OK, I will stop complaining about my three boxes.
+# b1-p2-38
+ev: Two laboratories try to build the quietest room. / Orfield tells a reporter about a visitor who stayed for 45 minutes. / Newspapers write that nobody can stay longer. / A visitor in London stays for 67 minutes.
+chat: Vy
+> I cannot sleep. My room is too noisy!
+- Then buy a louder fan. | Đùa thôi: không giúp gì cho Vy.
++ In the quietest room in the world, you would hear your own heart. | Đúng: chính cơ thể bạn thành âm thanh.
+- In the quietest room in the world, you hear absolutely nothing. | Sai: bạn nghe thấy chính mình.
+> Really? I read that people go crazy there after 45 minutes.
++ That is very unlikely. A man in London stayed for 67 minutes. | Đúng: trong một căn phòng tương tự.
+- Yes, that is the official record. | Sai: không có kỷ lục chính thức.
+- Yes, Microsoft measured it in 2015. | Sai: năm 2015 người ta đo độ ồn.
+> So who told that story?
+- A visitor who had lost his way | Sai: bài không nói vậy.
+- Doctors at a university | Sai: bài không nói vậy.
++ Newspapers, after an interview about one visitor | Đúng: mỗi bài lại làm chuyện mạnh hơn.
+= Thank you. Now I hear my heart, my fridge and my neighbor. Good night.
 `);

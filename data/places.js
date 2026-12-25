@@ -72,6 +72,10 @@ Gourga, Burkina Faso | 13.6 | -2.45 | a2-p2-49
 Sitka, Alaska | 57.05 | -135.33 | a2-p2-50
 La Gomera, Canary Islands | 28.1 | -17.22 | a2-p2-51
 Bergen, Norway | 60.39 | 5.32 | a2-p2-52
+Monowi, Nebraska | 42.83 | -98.33 | a2-p2-54
+Lake Lugano, Switzerland | 45.99 | 8.97 | a2-p2-55
+Kiruna, Sweden | 67.86 | 20.23 | b1-p2-37
+Minneapolis, Minnesota | 44.98 | -93.27 | b1-p2-38
 Halifax, England | 53.73 | -1.86 | b1-p2-35
 Bogotá, Colombia | 4.71 | -74.07 | b1-p2-31
 Asunción, Paraguay | -25.31 | -57.64 | b1-p2-32

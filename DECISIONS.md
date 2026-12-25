@@ -949,3 +949,8 @@ Yêu cầu của chủ dự án và cách làm:
 
 - Viết lần lượt bốn đoạn văn mới (email, báo cáo, nhật ký; 155 câu), mỗi đoạn đo trước rồi mới thêm luật. Tỉ lệ câu sai mà máy bắt được ngay ở lần đo đầu của từng đoạn: khoảng 26%, 25%, 34%, 50%. Mẫu nhỏ nên chỉ là ước lượng, nhưng cho thấy luật mới giúp cả với câu chưa gặp.
 - `tools/test-check.js` giữ các câu này làm kiểm thử. Trên 26.903 câu đúng, máy nhắc nhầm 1–3 câu.
+
+## 84. v0.28.1: bốn chuyện mới (2026-12-25)
+
+- a2-p2-54 (thị trấn một người dân, Monowi), a2-p2-55 (cây mì Ý của BBC, 1957), b1-p2-37 (dời nhà thờ Kiruna, 2025), b1-p2-38 (căn phòng yên tĩnh nhất thế giới và lời đồn “45 phút”). Không thêm từ mới. Có nói rõ chỗ các nguồn khác nhau hoặc chỗ chỉ đọc được trích đoạn.
+- Career: gộp hai thẻ email thành một thẻ **Work emails**.

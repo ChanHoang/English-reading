@@ -177,3 +177,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.32.2** (2026-12-25): Check my text có luật chung cho động từ thiếu -s; Word families lấy nghĩa đúng loại từ (`DECISIONS.md` §90).
 - **v0.32.3** (2026-12-25): Check my text thêm khoảng 30 luật cho email gửi khách (`DECISIONS.md` §91).
 - **v0.32.4** (2026-12-25): Check my text thêm luật cho biên bản họp (`DECISIONS.md` §92).
+- **v0.32.5** (2026-12-25): sửa bốn chuyện mới: bỏ các chi tiết không đối chiếu được với nguồn (`DECISIONS.md` §93).

@@ -999,3 +999,8 @@ Yêu cầu của chủ dự án và cách làm:
 
 - Đoạn viết thứ bảy, một biên bản họp ngắn (20 câu, 20 câu có lỗi): lần đo đầu 10/20. Thêm 17 luật (minutes of the meeting, attendees, must be recorded, think of a solution, a 0.5 mm radius…).
 - Bảy đoạn mới trong ngày, lần đo đầu cộng lại: 82/230 câu có lỗi (khoảng 36%), thấp nhất 17%, cao nhất 50%.
+
+## 93. v0.32.5: bỏ chi tiết không đối chiếu được trong bốn chuyện mới (2026-12-25)
+
+- Khi kéo dài bốn chuyện của §84, vài câu thêm vào không có trong ghi chép nguồn (lý do chọn tháng 8 và tên chương trình truyền hình ở Kiruna, ống nước của phòng Microsoft, chuyện nội bộ BBC, chắt của bà Elsie). Đã bỏ hoặc viết lại; phần còn là kiến thức phổ thông được ghi trong `note`.
+- Bài ngắn hơn mức gợi ý một chút; giữ vậy, không kéo dài bằng chi tiết chưa có nguồn.

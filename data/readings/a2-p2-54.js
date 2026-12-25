@@ -54,7 +54,7 @@ EI.reading({
       ["Rudy loved books, and he wanted to open a library.", "Rudy yêu sách, và ông muốn mở một thư viện."],
       ["He died before he could do it, so Elsie did it for him.", "Ông mất trước khi kịp làm, nên Elsie làm thay ông."],
       ["Rudy's Library has about 5,000 books.", "Thư viện của Rudy có khoảng 5.000 quyển sách."],
-      ["All of them were his own, because he had read all his life.", "Tất cả đều là sách của ông, vì ông đọc sách cả đời."],
+      ["They were his own books.", "Đó là sách của chính ông."],
       ["The house for the books is smaller than many garages.", "Căn nhà để sách còn nhỏ hơn nhiều cái ga-ra."],
       ["Nobody sits there to {serve} you, but you can take a book home and bring it back later.", "Không có ai ngồi đó phục vụ bạn, nhưng bạn có thể mang sách về và trả lại sau."]
     ],
@@ -62,8 +62,8 @@ EI.reading({
       ["People often ask her why she does not move.", "Người ta hay hỏi sao bà không chuyển đi."],
       ["Her children live in other places, and life would be easier there.", "Các con bà sống ở nơi khác, và ở đó cuộc sống sẽ dễ hơn."],
       ["But all her friends are around here, she says, and this is her home.", "Nhưng bà nói mọi người bạn của bà đều ở quanh đây, và đây là nhà của bà."],
-      ["In 2021, she had worked in the bar for fifty years, and her family gave her a big party there.", "Năm 2021, bà đã làm ở quán được năm mươi năm, và gia đình tổ chức cho bà một bữa tiệc lớn ở đó."],
-      ["Even some great-grandchildren were there, so for one day the town was full.", "Có cả mấy đứa chắt tới dự, nên trong một ngày thị trấn đông kín người."],
+      ["In 2021, she had worked in the bar for fifty years, and there was a big party.", "Năm 2021, bà đã làm ở quán được năm mươi năm, và có một bữa tiệc lớn."],
+      ["For one day, the town was full.", "Trong một ngày, thị trấn đông kín người."],
       ["Why would she want to leave?", "Sao bà lại muốn đi chứ?"],
       ["What will happen to the town after her?", "Thị trấn sẽ ra sao sau khi bà không còn?"],
       ["She does not know, but she would like it to go on.", "Bà không biết, nhưng bà muốn nó tiếp tục."],
@@ -99,6 +99,6 @@ EI.reading({
     { t: 'Atlas Obscura — Monowi, Nebraska', u: 'https://atlasobscura.com/places/monowi-nebraska' },
     { t: 'Wikipedia — Elsie Eiler', u: 'https://en.wikipedia.org/wiki/Elsie_Eiler' }
   ],
-  note: 'Nhà để sách khoảng 320 foot vuông (30 m²): Fox News; so với ga-ra là cách ví của bài viết. Diện tích 0,21 dặm vuông, từng chuyển đi rồi quay về, tiệc 50 năm mở quán (2021), không thấy mình đặc biệt: Guinness. Guinness World Records (5/2025): trường một phòng học, các chức vụ, bốn đèn đường, tự cấp và ký giấy phép bán rượu, 12 tiếng một ngày và sáu ngày một tuần, giá bánh 3,50 đô “năm ngoái”, khách từ 50 bang và hơn 60 nước, khoảng 5.000 quyển sách, câu “The bar is the town, and I\'m the town”, lý do ở lại, mong thị trấn tiếp tục. Atlas Obscura, AJC: kế hoạch đường sá gửi bang, tiền điện cho đèn. Wikipedia: sinh năm 1933, dân số từng khoảng 100 người, hai người theo điều tra năm 2000, Rudy mất năm 2004. Có báo viết bà “tự đóng thuế cho mình”; bà nói với người làm phim là không đúng như vậy (Upworthy), nên bài không nhắc. Cửa hàng và tàu hỏa ngày trước: kiến thức phổ thông về các thị trấn vùng này. “Suy nghĩ một chút rồi đồng ý” là cách nói đùa của bài viết. Bà nay đã ngoài 90 tuổi: thông tin tính tới tháng 5/2025.',
+  note: 'Nhà để sách khoảng 320 foot vuông (30 m²): Fox News; so với ga-ra là cách ví của bài viết. Diện tích 0,21 dặm vuông, tiệc 50 năm mở quán (2021): Guinness. Từng chuyển đi rồi quay về, sách là của Rudy, báo và truyền hình tới quay, bà không thấy mình đặc biệt: kiến thức phổ thông, chưa đối chiếu lại nguồn. Guinness World Records (5/2025): trường một phòng học, các chức vụ, bốn đèn đường, tự cấp và ký giấy phép bán rượu, 12 tiếng một ngày và sáu ngày một tuần, giá bánh 3,50 đô “năm ngoái”, khách từ 50 bang và hơn 60 nước, khoảng 5.000 quyển sách, câu “The bar is the town, and I\'m the town”, lý do ở lại, mong thị trấn tiếp tục. Atlas Obscura, AJC: kế hoạch đường sá gửi bang, tiền điện cho đèn. Wikipedia: sinh năm 1933, dân số từng khoảng 100 người, hai người theo điều tra năm 2000, Rudy mất năm 2004. Có báo viết bà “tự đóng thuế cho mình”; bà nói với người làm phim là không đúng như vậy (Upworthy), nên bài không nhắc. Cửa hàng và tàu hỏa ngày trước: kiến thức phổ thông về các thị trấn vùng này. “Suy nghĩ một chút rồi đồng ý” là cách nói đùa của bài viết. Bà nay đã ngoài 90 tuổi: thông tin tính tới tháng 5/2025.',
   verified: '2026-12-25'
 });

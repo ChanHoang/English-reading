@@ -19,7 +19,6 @@ EI.reading({
     [
       ["One of them is in a Microsoft building near Seattle.", "Một phòng như vậy nằm trong một tòa nhà của Microsoft gần Seattle."],
       ["It took more than a year and a half to plan and build.", "Mất hơn một năm rưỡi để thiết kế và xây dựng."],
-      ["Even the pipes for water and air had to be cut off from the walls, because a pipe carries sound like a telephone line.", "Ngay cả ống nước và ống gió cũng phải tách khỏi tường, vì đường ống truyền âm thanh như dây điện thoại."],
       ["Think of an onion: the room sits inside six {layers=layer} of concrete and steel, one inside the other.", "Hãy nghĩ tới củ hành: căn phòng nằm trong sáu lớp bê tông và thép, lớp này lồng trong lớp kia."],
       ["The inner box does not touch the building; it stands on springs, so that a truck outside cannot shake it.", "Chiếc hộp trong cùng không chạm vào tòa nhà; nó đứng trên lò xo, để xe tải ngoài kia không làm nó rung."],
       ["Then comes the strangest part, because there is no normal floor.", "Rồi tới phần lạ nhất, vì ở đó không có sàn nhà bình thường."],
@@ -46,7 +45,7 @@ EI.reading({
     ],
     [
       ["Many people also lose their balance, above all when the light is off.", "Nhiều người còn mất thăng bằng, nhất là khi tắt đèn."],
-      ["That is why most visitors sit on a chair.", "Vì vậy phần lớn khách ngồi trên ghế."],
+      ["So it is a good idea to sit down.", "Vì vậy nên ngồi xuống."],
       ["Normally, small echoes tell your brain where the walls are.", "Bình thường, những tiếng vọng nhỏ cho não biết tường ở đâu."],
       ["Without them, the brain has to guess, and it is not {necessarily} good at it.", "Không có chúng, não phải đoán, và nó không nhất thiết giỏi việc đó."]
     ],
@@ -62,7 +61,7 @@ EI.reading({
       ["Today, Orfield's laboratory even offers visits of one hour.", "Ngày nay, phòng thí nghiệm của Orfield còn nhận khách ở một tiếng."],
       ["There is no official record for time in the silence, and nobody dangerous is waiting inside.", "Không có kỷ lục chính thức nào về thời gian ở trong im lặng, và chẳng có gì nguy hiểm chờ bên trong."],
       ["Some guests want to leave after a few seconds; others say that they have never felt so calm.", "Có khách muốn ra sau vài giây; người khác nói họ chưa bao giờ thấy bình yên như thế."],
-      ["Orfield has noticed that people who are often nervous in noisy places like it best of all.", "Orfield nhận thấy những người hay căng thẳng ở nơi ồn ào lại thích nó nhất."]
+      ["Even some nervous people feel better in there.", "Ngay cả vài người hay lo lắng cũng thấy dễ chịu hơn ở trong đó."]
     ],
     [
       ["And why do companies pay so much money for silence?", "Vậy sao các công ty trả nhiều tiền đến thế cho sự im lặng?"],

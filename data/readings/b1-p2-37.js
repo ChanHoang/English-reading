@@ -49,7 +49,7 @@ EI.reading({
       ["The church was the most difficult of them all.", "Nhà thờ là công trình khó nhất."],
       ["The Swedes had once voted for it as the best old building in the country, and nobody wanted to cut it into pieces.", "Người Thụy Điển từng bầu nó là công trình cổ đẹp nhất nước, và không ai muốn cắt nó thành từng mảnh."],
       ["So the engineers did not change the church; they changed the road.", "Vì thế các kỹ sư không thay đổi nhà thờ; họ thay đổi con đường."],
-      ["They planned for years, and they chose August, because the weather in the far north is kindest then.", "Họ lên kế hoạch nhiều năm, và chọn tháng 8, vì lúc đó thời tiết ở miền cực bắc dễ chịu nhất."],
+      ["They planned for years before the first wheel {moved=move}.", "Họ lên kế hoạch nhiều năm trước khi bánh xe đầu tiên lăn."],
       ["Nine meters of road became twenty-four, and one bridge was taken away.", "Con đường chín mét trở thành hai mươi bốn mét, và một cây cầu bị dỡ đi."],
       ["Inside, the big picture behind the altar and the pipes of the organ were packed like glass.", "Bên trong, bức tranh lớn sau bàn thờ và những ống của cây đàn organ được gói kỹ như thủy tinh."],
       ["“We don't have a margin of error,” said the man who led the project.", "“Chúng tôi không được phép sai sót”, người đứng đầu dự án nói."]
@@ -57,7 +57,6 @@ EI.reading({
     [
       ["The trip took about twelve hours over two days, with a night's rest in between.", "Chuyến đi mất khoảng mười hai tiếng trong hai ngày, ở giữa có một đêm nghỉ."],
       ["Swedish television showed all of it, minute by minute.", "Truyền hình Thụy Điển chiếu toàn bộ, từng phút một."],
-      ["The program was called The Great Church Walk.", "Chương trình có tên The Great Church Walk (Cuộc đi bộ vĩ đại của nhà thờ)."],
       ["There was music, and even the king came to watch.", "Có âm nhạc, và cả nhà vua cũng tới xem."],
       ["On the afternoon of the second day, the church arrived at its new {location}, next to the cemetery.", "Chiều ngày thứ hai, nhà thờ tới địa điểm mới, cạnh nghĩa trang."],
       ["Everything had gone according to plan.", "Mọi việc đã diễn ra đúng kế hoạch."],
@@ -103,12 +102,12 @@ EI.reading({
   ],
   write: { vi: 'Nơi bạn sống đã thay đổi thế nào so với hồi bạn còn nhỏ? Viết 4–5 câu tiếng Anh. Cố dùng các từ dưới đây.', use: ['expand', 'location', 'move', 'throughout'], model: 'When I was a child, there were rice fields around my house. Then the city expanded, and a factory was built there. The old market moved to a new location near the highway. My mother was sad about the move. But throughout those years, our neighbors stayed the same.' },
   fact: { card: 'Ngày 19–20/8/2025, nhà thờ gỗ Kiruna (1912, 672 tấn, rộng 40 m) được chở nguyên vẹn khoảng 5 km tới trung tâm mới, vì mỏ sắt lớn nhất thế giới dưới lòng đất làm thị trấn cũ lún dần. Cuộc dời thị trấn được quyết định từ năm 2004 và do công ty mỏ LKAB trả tiền.',
-    bonus: 'The company has taken about two billion tons of iron rock out of the ground since the 1890s.', bonusSrc: 'Al Jazeera' },
+    bonus: 'The company plans to take the mine down to 1,365 meters.', bonusSrc: 'Euronews' },
   sources: [
     { t: 'Euronews (AP) — Historic Swedish church transported on trailers', u: 'https://www.euronews.com/2025/08/19/historic-swedish-church-transported-on-trailers-to-avoid-being-swallowed-by-mine' },
     { t: 'LKAB — The moving of Kiruna Church', u: 'https://lkab.com/en/events/the-moving-of-kiruna-church/' },
     { t: 'Dezeen — Swedish city of Kiruna wheels entire 672-tonne church intact to new location', u: 'https://www.dezeen.com/2025/08/20/kiruna-church-relocation-sweden/' }
   ],
-  note: 'Chọn tháng 8 vì thời tiết ít rủi ro: Interesting Engineering, Designboom. Bồi thường tiền hoặc nhà mới: kiến thức phổ thông về dự án Kiruna. Luật cấm khai thác dưới công trình, 23.000 dân, tên chương trình: Euronews. Euronews/AP (19/8/2025): 113 năm tuổi, rộng 40 m, 672 tấn, 5 km, 0,5–1,5 km/giờ, khoảng 12 tiếng trong hai ngày, đường mở từ 9 lên 24 m, một cầu vượt bị dỡ, người vận hành cầm hộp điều khiển, mỏ mở rộng tới 1.365 m, vết nứt, quy hoạch từ 2004, 25 công trình đã dời, chi phí hơn 10 tỷ krona (gần 900 triệu euro), “We don\'t have a margin of error”, vua Thụy Điển dự, SVT phát trực tiếp, ý kiến của người chăn tuần lộc Sami, quà của công ty mỏ, cuộc bầu chọn năm 2001. LKAB: hoàn tất đúng kế hoạch, không trục trặc, địa điểm mới giữa nghĩa trang và trung tâm. Dezeen: dầm thép, xe chuyên dụng. Đóng gói tranh và đàn organ, mái đỏ sẫm: kiến thức phổ thông từ tin tức lúc đó. “Như một chú chó già”, “những con phố nơi họ học đi xe đạp” và đoạn cuối là cách nói của bài viết.',
+  note: 'Nhiều tuần không có mặt trời vào mùa đông: kiến thức phổ thông. Bồi thường tiền hoặc nhà mới: kiến thức phổ thông về dự án Kiruna. Luật cấm khai thác dưới công trình, 23.000 dân: Euronews. Euronews/AP (19/8/2025): 113 năm tuổi, rộng 40 m, 672 tấn, 5 km, 0,5–1,5 km/giờ, khoảng 12 tiếng trong hai ngày, đường mở từ 9 lên 24 m, một cầu vượt bị dỡ, người vận hành cầm hộp điều khiển, mỏ mở rộng tới 1.365 m, vết nứt, quy hoạch từ 2004, 25 công trình đã dời, chi phí hơn 10 tỷ krona (gần 900 triệu euro), “We don\'t have a margin of error”, vua Thụy Điển dự, SVT phát trực tiếp, ý kiến của người chăn tuần lộc Sami, quà của công ty mỏ, cuộc bầu chọn năm 2001. LKAB: hoàn tất đúng kế hoạch, không trục trặc, địa điểm mới giữa nghĩa trang và trung tâm. Dezeen: dầm thép, xe chuyên dụng. Đóng gói tranh và đàn organ, mái đỏ sẫm: kiến thức phổ thông từ tin tức lúc đó. “Như một chú chó già”, “những con phố nơi họ học đi xe đạp” và đoạn cuối là cách nói của bài viết.',
   verified: '2026-12-25'
 });

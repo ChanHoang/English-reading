@@ -25,7 +25,6 @@ EI.reading({
       ["The idea came from Charles de Jaeger, a cameraman who was born in Vienna.", "Ý tưởng là của Charles de Jaeger, một người quay phim sinh ở Vienna."],
       ["When he was a boy, a teacher used to say to the class: you would even believe that spaghetti grows on trees!", "Khi ông còn nhỏ, một thầy giáo hay nói với cả lớp: các em còn tin cả chuyện mì Ý mọc trên cây ấy chứ!"],
       ["He never forgot it.", "Ông không bao giờ quên câu đó."],
-      ["For years, he wanted to make a film about it, but his bosses said no.", "Suốt nhiều năm, ông muốn làm một bộ phim về chuyện đó, nhưng các sếp không đồng ý."],
       ["In 1957, he finally got £100 from the BBC to make his joke.", "Năm 1957, cuối cùng ông được BBC cho 100 bảng để làm trò đùa của mình."],
       ["April 1 was a Monday that year, and Monday was the day of Panorama.", "Năm đó ngày 1 tháng 4 rơi vào thứ Hai, và thứ Hai là ngày của Panorama."]
     ],
@@ -36,14 +35,13 @@ EI.reading({
       ["But the spaghetti became dry and broke.", "Nhưng mì bị khô và gãy."],
       ["So they cooked it first, and then it was so wet that it fell off the trees.", "Thế là họ luộc trước, và rồi nó ướt tới mức rơi khỏi cây."],
       ["The answer was simple in the end: keep it between wet cloths until the last minute.", "Cuối cùng, lời giải thật đơn giản: giữ mì giữa những tấm vải ướt cho tới phút chót."],
-      ["Then local girls in old Swiss clothes climbed up and hung hundreds of pieces on the trees.", "Rồi các cô gái địa phương mặc trang phục Thụy Sĩ xưa trèo lên và treo hàng trăm sợi lên cây."]
+      ["Then local girls in old Swiss clothes went up to the branches with it.", "Rồi các cô gái địa phương mặc trang phục Thụy Sĩ xưa đem mì lên các cành cây."]
     ],
     [
       ["One more thing made the joke perfect: the voice.", "Còn một thứ làm trò đùa hoàn hảo: giọng đọc."],
       ["It belonged to Richard Dimbleby.", "Đó là giọng của Richard Dimbleby."],
       ["He was one of the most serious men on British TV, and people believed every word he said.", "Ông là một trong những người nghiêm nghị nhất trên truyền hình Anh, và người ta tin từng lời ông nói."],
-      ["He read the story without a {smile}.", "Ông đọc câu chuyện mà không hề mỉm cười."],
-      ["The head of the program was afraid that somebody would stop the joke, so he told his own boss only at the last minute.", "Người phụ trách chương trình sợ có ai chặn trò đùa lại, nên tới phút chót ông mới báo cho sếp mình."]
+      ["He read the story without a {smile}.", "Ông đọc câu chuyện mà không hề mỉm cười."]
     ],
     [
       ["The telephones at the BBC started to ring.", "Điện thoại ở BBC bắt đầu reo."],
@@ -52,7 +50,7 @@ EI.reading({
       ["And: where can we buy a spaghetti tree?", "Và: chúng tôi mua cây mì Ý ở đâu?"],
       ["The BBC had a lovely answer: put a piece of spaghetti in a tin of tomato sauce, and hope.", "BBC có một câu trả lời thật dễ thương: hãy cắm một cọng mì vào hộp sốt cà chua, rồi hy vọng."],
       ["The same evening, the BBC told everybody that it had been a joke.", "Ngay tối đó, BBC cho mọi người biết đó là một trò đùa."],
-      ["A big newspaper was not happy, and some people said that you should not play with trust.", "Một tờ báo lớn không vui, và vài người nói không nên đùa với lòng tin."]
+      ["The newspapers wrote about it, too.", "Báo chí cũng viết về chuyện đó."]
     ],
     [
       ["Were these people stupid?", "Những người này có ngốc không?"],
@@ -93,7 +91,7 @@ EI.reading({
   ],
   write: { vi: 'Bạn từng tin một tin giả hoặc một câu đùa nào chưa? Viết 3–4 câu tiếng Anh. Cố dùng các từ dưới đây.', use: ['surprise', 'smile', 'search', 'believe'], model: 'Last year, a friend told me that our factory would have a swimming pool. He said it without a smile, so I believed him. I made a search on the company website, but there was nothing. To my surprise, the date was April 1.' },
   fact: { card: 'Ngày 1/4/1957, chương trình Panorama của BBC chiếu ba phút phim về “mùa thu hoạch mì Ý” ở miền nam Thụy Sĩ. Người quay phim Charles de Jaeger làm với 100 bảng; Richard Dimbleby đọc lời. Hàng trăm người gọi tới hỏi, có người muốn mua cây mì Ý.',
-    bonus: 'Some people complained for another reason: an April joke, they said, must be made before noon.', bonusSrc: 'The Museum of Hoaxes' },
+    bonus: 'A man from the Swiss tourist office helped with the idea for the film.', bonusSrc: 'swissinfo.ch' },
   sources: [
     { t: 'The Museum of Hoaxes — The Swiss Spaghetti Harvest', u: 'https://hoaxes.org/archive/permalink/the_swiss_spaghetti_harvest/' },
     { t: 'SWI swissinfo.ch — Swiss spaghetti hoax still tops the ratings', u: 'https://www.swissinfo.ch/eng/april-fool-s-day_swiss-spaghetti-hoax-still-tops-the-ratings/43062642' },

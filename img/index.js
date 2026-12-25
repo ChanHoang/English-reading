@@ -530,15 +530,15 @@ EI.imgIndex = {
 },
 "a2-p1-45": {
 "f": "a2-p1-45.webp",
-"v": "3d7bc68b",
-"w": 746,
-"h": 1119,
-"t": "Prince Harry greeting people 2.jpg",
-"by": "John Pannell",
-"lic": "CC BY 2.0",
-"lu": "https://creativecommons.org/licenses/by/2.0",
-"src": "https://commons.wikimedia.org/wiki/File:Prince_Harry_greeting_people_2.jpg",
-"q": "people shaking hands greeting"
+"v": "575f3df9",
+"w": 960,
+"h": 695,
+"t": "Hermandad - friendship.jpg",
+"by": "Rufino",
+"lic": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Hermandad_-_friendship.jpg",
+"q": "handshake"
 },
 "a2-p1-46": {
 "f": "a2-p1-46.webp",
@@ -1081,8 +1081,16 @@ EI.imgIndex = {
 "q": "Volvo PV544 1959"
 },
 "a2-p2-37": {
-"q": "Horace Wells memorial Bushnell Park Hartford",
-"f": ""
+"f": "a2-p2-37.webp",
+"v": "2c7ac1e9",
+"w": 960,
+"h": 692,
+"t": "Generating nitrous oxide;Dental review (1901).jpg",
+"by": "Internet Archive Book Images",
+"lic": "No restrictions",
+"lu": "https://www.flickr.com/commons/usage/",
+"src": "https://commons.wikimedia.org/wiki/File:Generating_nitrous_oxide;Dental_review_(1901).jpg",
+"q": "nitrous oxide dentistry | dental chair antique | dentist chair"
 },
 "a2-p2-38": {
 "f": "a2-p2-38.webp",
@@ -2189,12 +2197,28 @@ EI.imgIndex = {
 "q": "manual typewriter | typewriter"
 },
 "b1-p2-19": {
-"q": "1888 match factory workers strike London",
-"f": ""
+"f": "b1-p2-19.webp",
+"v": "b9d1c867",
+"w": 960,
+"h": 720,
+"t": "Bryant & May Factory, from Church Street, Richmond.jpg",
+"by": "Rohanstorey",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Bryant_%26_May_Factory,_from_Church_Street,_Richmond.jpg",
+"q": "Bryant and May | matchbox"
 },
 "b1-p2-20": {
-"q": "vintage baking powder tin Rumford",
-"f": ""
+"f": "b1-p2-20.webp",
+"v": "d221a7a0",
+"w": 960,
+"h": 727,
+"t": "Backpulver RZ.jpg",
+"by": "Rainer Z ...",
+"lic": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Backpulver_RZ.jpg",
+"q": "baking powder"
 },
 "b1-p2-21": {
 "f": "b1-p2-21.webp",
@@ -2293,8 +2317,16 @@ EI.imgIndex = {
 "q": "Woodhorn colliery | Ashington colliery"
 },
 "b1-p2-29": {
-"q": "beehive fence elephants Kenya",
-"f": ""
+"f": "b1-p2-29.webp",
+"v": "1b9a63ad",
+"w": 640,
+"h": 480,
+"t": "The Beehive Flash - geograph.org.uk - 714340.jpg",
+"by": "Christine Westerback",
+"lic": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:The_Beehive_Flash_-_geograph.org.uk_-_714340.jpg",
+"q": "beehive fence | African bush elephant Tsavo"
 },
 "b1-p2-30": {
 "f": "b1-p2-30.webp",
@@ -2442,15 +2474,15 @@ EI.imgIndex = {
 },
 "b1-p3-12": {
 "f": "b1-p3-12.webp",
-"v": "381f2169",
+"v": "73f2f9a2",
 "w": 960,
-"h": 340,
-"t": "Frise âge de la Terre.png",
-"by": "T. Le Berre",
-"lic": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Frise_%C3%A2ge_de_la_Terre.png",
-"q": "Clair Cameron Patterson"
+"h": 1280,
+"t": "Gasoline in mason jar.jpg",
+"by": "Burger",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Gasoline_in_mason_jar.jpg",
+"q": "leaded gasoline | gasoline pump antique"
 },
 "b1-p3-13": {
 "f": "b1-p3-13.webp",
@@ -3413,8 +3445,16 @@ EI.imgIndex = {
 "q": "Leviathan of Parsonstown telescope Birr Castle"
 },
 "b2-p2-05": {
-"q": "Genichi Taguchi loss function graph",
-"f": ""
+"f": "b2-p2-05.webp",
+"v": "2809906b",
+"w": 800,
+"h": 1778,
+"t": "SONY Trinitron (Showa) at Namba Walk.jpg",
+"by": "Mr.ちゅらさん",
+"lic": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:SONY_Trinitron_(Showa)_at_Namba_Walk.jpg",
+"q": "Sony Trinitron television | Sony Trinitron"
 },
 "b2-p2-06": {
 "f": "b2-p2-06.webp",
@@ -3740,6 +3780,102 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Square-shaped_bubble_wrap_(126wiki).jpg",
 "q": "bubble wrap texture | bubble wrap macro | bubble wrap roll"
 },
+"b2-p2-33": {
+"f": "b2-p2-33.webp",
+"v": "1cc4067a",
+"w": 960,
+"h": 960,
+"t": "Io highest resolution true color.jpg",
+"by": "NASA / JPL / University of Arizona",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Io_highest_resolution_true_color.jpg",
+"q": "Jupiter Io moon | Io Jupiter"
+},
+"b2-p2-34": {
+"f": "b2-p2-34.webp",
+"v": "ba4c3c15",
+"w": 960,
+"h": 1183,
+"t": "Nominet-2021-egm-members-list-on-paper-575-pages.jpg",
+"by": "Simon Blackler (Krystal Hosting t/a PublicBenefit.uk)",
+"lic": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Nominet-2021-egm-members-list-on-paper-575-pages.jpg",
+"q": "paper sheets stack | A4 paper"
+},
+"b2-p2-35": {
+"f": "b2-p2-35.webp",
+"v": "79bd1c45",
+"w": 640,
+"h": 480,
+"t": "Aberfan Memorial Garden 3031760 6dc3d0ac.jpg",
+"by": "Jaggery",
+"lic": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Aberfan_Memorial_Garden_3031760_6dc3d0ac.jpg",
+"q": "Aberfan memorial garden | Aberfan cemetery | Aberfan"
+},
+"b2-p2-36": {
+"f": "b2-p2-36.webp",
+"v": "e3e76b7e",
+"w": 960,
+"h": 720,
+"t": "Silver and Point Pleasant Bridges aerial 2019.jpg",
+"by": "Antony-22",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Silver_and_Point_Pleasant_Bridges_aerial_2019.jpg",
+"q": "Silver Bridge Point Pleasant | Silver Memorial Bridge"
+},
+"b2-p2-37": {
+"f": "b2-p2-37.webp",
+"v": "7ea66f90",
+"w": 800,
+"h": 523,
+"t": "Man turns drying chili peppers, Turkey.jpg",
+"by": "Rotadefterim",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Man_turns_drying_chili_peppers,_Turkey.jpg",
+"q": "red chili peppers | chili pepper"
+},
+"b2-p2-38": {
+"f": "b2-p2-38.webp",
+"v": "bba45c58",
+"w": 960,
+"h": 632,
+"t": "Cat in Tupperware container.jpg",
+"by": "gerriet",
+"lic": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Cat_in_Tupperware_container.jpg",
+"q": "Tupperware bowls | Tupperware"
+},
+"b2-p2-39": {
+"f": "b2-p2-39.webp",
+"v": "df225988",
+"w": 960,
+"h": 241,
+"t": "Oriental flintlock musket 1b.jpg",
+"by": "Armémuseum",
+"lic": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Oriental_flintlock_musket_1b.jpg",
+"q": "flintlock musket lock | flintlock"
+},
+"b2-p2-40": {
+"f": "b2-p2-40.webp",
+"v": "93356cdd",
+"w": 800,
+"h": 600,
+"t": "GWR ‘Hercules’ Class Broad Gauge Locomotive ‘Tityos’ Drawing.jpg",
+"by": "Unknown author",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:GWR_%E2%80%98Hercules%E2%80%99_Class_Broad_Gauge_Locomotive_%E2%80%98Tityos%E2%80%99_Drawing.jpg",
+"q": "broad gauge locomotive Great Western Railway | broad gauge railway Didcot"
+},
 "b2-p3-01": {
 "f": "b2-p3-01.webp",
 "v": "e3e35eec",
@@ -3862,15 +3998,15 @@ EI.imgIndex = {
 },
 "b2-p3-11": {
 "f": "b2-p3-11.webp",
-"v": "64255c65",
+"v": "f831fcb9",
 "w": 960,
-"h": 720,
-"t": "Piano Tuning Hammer and Mutes.jpg",
-"by": "Onascout",
-"lic": "CC BY-SA 3.0",
-"lu": "https://creativecommons.org/licenses/by-sa/3.0",
-"src": "https://commons.wikimedia.org/wiki/File:Piano_Tuning_Hammer_and_Mutes.jpg",
-"q": "piano tuning hammer"
+"h": 647,
+"t": "Trinity Test Fireball 16ms.jpg",
+"by": "Berlyn Brixner / Los Alamos National Laboratory",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Trinity_Test_Fireball_16ms.jpg",
+"q": "Trinity test 1945 | Trinity test"
 },
 "b2-p3-12": {
 "f": "b2-p3-12.webp",
@@ -3934,27 +4070,27 @@ EI.imgIndex = {
 },
 "car-02": {
 "f": "car-02.webp",
-"v": "029c7bf3",
-"w": 640,
-"h": 426,
-"t": "The apprentice workshop - geograph.org.uk - 1341846.jpg",
-"by": "Bill Nicholls",
-"lic": "CC BY-SA 2.0",
-"lu": "https://creativecommons.org/licenses/by-sa/2.0",
-"src": "https://commons.wikimedia.org/wiki/File:The_apprentice_workshop_-_geograph.org.uk_-_1341846.jpg",
-"q": "lathe apprentice"
+"v": "b51766aa",
+"w": 960,
+"h": 784,
+"t": "Caliper machinist tool.jpg",
+"by": "Gerardolagunes",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Caliper_machinist_tool.jpg",
+"q": "machinist lathe | lathe operator"
 },
 "car-03": {
 "f": "car-03.webp",
-"v": "f61180fa",
+"v": "7a644d94",
 "w": 960,
-"h": 1286,
-"t": "Example of a Cylindrical Coordinate Measuring Machine.jpg",
-"by": "Turbonut",
+"h": 720,
+"t": "5 Axis Scanning Coordinate Measurement Machine (CMM).png",
+"by": "AB Technology (Newark) Ltd .",
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Example_of_a_Cylindrical_Coordinate_Measuring_Machine.jpg",
-"q": "coordinate measuring machine probe"
+"src": "https://commons.wikimedia.org/wiki/File:5_Axis_Scanning_Coordinate_Measurement_Machine_(CMM).png",
+"q": "coordinate measuring machine"
 },
 "car-04": {
 "f": "car-04.webp",
@@ -3994,14 +4130,15 @@ EI.imgIndex = {
 },
 "car-07": {
 "f": "car-07.webp",
-"v": "53b62bc3",
+"v": "9e0842a0",
 "w": 960,
-"h": 451,
-"t": "ControlChart.svg",
-"by": "Original uploader was DanielPenfield at en.wikipedia",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:ControlChart.svg"
+"h": 450,
+"t": "Control Chart (tr).png",
+"by": "ControlChart.svg : The original uploader was DanielPenfield at English Wikipedia . derivative work : DeeMusil ( talk ) - ControlChart cz.svg derivative work: An",
+"lic": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Control_Chart_(tr).png",
+"q": "control chart"
 },
 "car-08": {
 "f": "car-08.webp",

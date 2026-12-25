@@ -1391,6 +1391,32 @@ EI.imgIndex = {
 "q": "Repair Café volunteers repairing",
 "tv": "bd376a23"
 },
+"a2-p2-54": {
+"f": "a2-p2-54.webp",
+"v": "7a9b5d53",
+"w": 960,
+"h": 720,
+"t": "Population sign, Monowi, Nebraska, USA.jpg",
+"by": "Bkell",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Population_sign,_Monowi,_Nebraska,_USA.jpg",
+"q": "Monowi Nebraska sign",
+"tv": "7a9b5d53"
+},
+"a2-p2-55": {
+"f": "a2-p2-55.webp",
+"v": "8307f87a",
+"w": 960,
+"h": 696,
+"t": "ETH-BIB-Castagnola, Hangar, Lugano-Inlandflüge-LBS MH01-001980.tif",
+"by": "Walter Mittelholzer",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Castagnola,_Hangar,_Lugano-Inlandfl%C3%BCge-LBS_MH01-001980.tif",
+"q": "Castagnola Lake Lugano",
+"tv": "8307f87a"
+},
 "a2-p3-01": {
 "f": "a2-p3-01.webp",
 "v": "e4d71b28",
@@ -2794,6 +2820,23 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:RRS_Sir_David_Attenborough_at_Liverpool_Cruise_Terminal_3.jpg",
 "q": "RRS Sir David Attenborough",
 "tv": "e6d327b9"
+},
+"b1-p2-37": {
+"q": "Kiruna Church move 2025",
+"f": ""
+},
+"b1-p2-38": {
+"f": "b1-p2-38.webp",
+"v": "d5fb75d8",
+"w": 960,
+"h": 720,
+"t": "Radio-frequency-anechoic-chamber-HDR-0a.jpg",
+"by": "Adamantios",
+"lic": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Radio-frequency-anechoic-chamber-HDR-0a.jpg",
+"q": "anechoic chamber",
+"tv": "d5fb75d8"
 },
 "b1-p3-01": {
 "f": "b1-p3-01.webp",

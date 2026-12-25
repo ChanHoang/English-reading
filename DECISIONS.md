@@ -1123,3 +1123,10 @@ Yêu cầu của chủ dự án và cách làm:
 - Mức nên giữ khi viết mới: A2 không quá 24 từ một câu, B1 không quá 33 từ.
 - Từ người học đã lưu từ một câu bị cắt được tìm lại trong câu mới (`EI.mineSent`).
 - “Before you read”: đáp án đúng luôn được viết đầu tiên, nên ba phương án giờ xếp theo thứ tự riêng của từng bài.
+
+## 111. v0.45.1: bài tập không còn đoán được bằng hình thức (2026-12-26)
+
+- Đo 2.525 câu hỏi hiểu bài: ở 76–93% câu, đáp án đúng là câu dài nhất. 431 câu True or false thì khoảng 80% là False. Người học có thể đúng mà không cần đọc, nên điểm và lịch ôn đều sai theo.
+- Đã viết lại một phương án sai cho khoảng 1.710 câu (thêm chi tiết cụ thể, vẫn sai theo bài, giải thích cũ vẫn đúng), và 253 lượt chọn trong các cuộc trò chuyện của nhiệm vụ. Đáp án đúng nay là câu dài nhất ở khoảng 40% số câu, và không câu nào dài hơn hẳn.
+- 119 câu False được viết lại thành câu True, nên hai loại gần bằng nhau.
+- `tools/check-content.js` cảnh báo khi đáp án đúng dài hơn 1,4 lần các câu còn lại, khi một câu A2 quá 24 từ hoặc B1 quá 33 từ, và báo lỗi khi dấu {…} sót lại trong câu hỏi (đã tìm thấy và sửa 6 chỗ).

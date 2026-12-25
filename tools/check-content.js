@@ -160,6 +160,7 @@ function checkItem(where, it, r, grammar) {
     if (it.ref && !r.S.some(o => o.plain.includes(it.ref))) E(where, 'ref not found in the text: ' + it.ref);
     if (it.k && it.k.startsWith('g:') && !EI.gById(it.k.slice(2))) E(where, 'unknown grammar id ' + it.k);
     if (!it.why && it.t !== 'write') Wn(where, 'no explanation (why)');
+    if (it.t === 'mc' && !/^[gw]:/.test(it.k) && it.o.length > 2) { const L = it.o.map(o => o[0].length), mx = Math.max(...L.filter((x, j) => j !== it.a)); if (L[it.a] > 1.4 * mx && L[it.a] > 22) Wn(where, 'the right answer is much longer than the others (' + L[it.a] + ' and ' + mx + ' letters), so it can be guessed'); }
     if (/[{}]/.test([it.q, it.a, it.ref, ...(it.o || []).map(o => o[0])].join(' '))) E(where, 'a word mark {…} is left in a question or an option');
     if (it.t === 'dict' && !r.S.some(o => o.plain.toLowerCase().includes(it.a.toLowerCase().replace(/[.?!]$/, '')))) E(where, 'dictation text is not taken from the story');
   }

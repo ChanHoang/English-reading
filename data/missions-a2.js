@@ -12,7 +12,7 @@ chat: Minh
 + Not at first. An oven got too hot by accident. | Đúng: lò lên 900 độ thay vì 600.
 - No, a cook found it in a restaurant. | Sai: chuyện xảy ra trong phòng thí nghiệm.
 > Ha! I would throw a burned plate away.
-- Me too. That is what he did. | Sai: ông giữ lại và nghiên cứu tấm kính.
+- Me too. He threw it away and bought a new one for the lab. | Sai: ông giữ lại và nghiên cứu tấm kính.
 + He looked at it carefully first, and that made the difference. | Đúng: bài học của câu chuyện.
 - You are right, ovens are dangerous. | Lạc ý: bạn ấy đang nói về việc vứt tấm kính đi.
 = Good point. I will look twice before I throw things away.
@@ -31,7 +31,7 @@ chat: Lan
 + Five people pushed and pulled it through a narrow gap. | Đúng: đoạn 4.
 - They used a big ship. | Sai: họ làm việc trên bờ.
 > And why did they need drink bottles?
-- They were thirsty after the work. | Vui, nhưng bài không nói vậy.
+- They were very thirsty after a long day of work. | Vui, nhưng bài không nói vậy.
 - They kept the blood in them. | Sai: trong tim không còn máu.
 + They closed the holes in the heart with them. | Đúng: chai, xô và thụt bồn cầu bịt các lỗ.
 = That is clever. I want to see it one day!
@@ -51,7 +51,7 @@ chat: Hà
 - Yes, people with thick skin on their feet can. | Sai: chi tiết này nói về bàn chân, không phải cách chặn đỏ mặt.
 > Then what is it good for?
 - It keeps your face warm in winter. | Bài không nói vậy.
-- It helps you to run from danger. | Sai: tim đập nhanh giúp chạy, mặt đỏ thì không.
+- It helps you to run away fast from danger. | Sai: tim đập nhanh giúp chạy, mặt đỏ thì không.
 + Perhaps it shows other people that you are sorry. | Đúng: một ý tưởng trong bài: lời xin lỗi không cần nói.
 = That makes me feel better. Thanks!
 # a2-p1-06
@@ -70,7 +70,7 @@ chat: Tuấn
 - The engine was too small. | Sai: động cơ hoạt động tốt.
 > So they opened it and took the ball out?
 - Yes, with a tool from the shop. | Sai: họ không có dụng cụ cho việc đó.
-- Yes, after they landed. | Sai: không ai từng sửa cái nút.
+- Yes, after they landed, when they had more time for it. | Sai: không ai từng sửa cái nút.
 + No, they changed the program so it did not look at the button. | Đúng: đoạn 5.
 = Smart! I will ask our programmer.
 # a2-p1-08
@@ -89,7 +89,7 @@ chat: Phong
 - You are right, glass never moves. | Sai: kính luôn dịch chuyển một chút.
 > What did they do with the good old windows?
 - They put them back on the tower. | Sai: thay toàn bộ.
-- They broke all of them. | Bài nói gần 5.000 cái vẫn tốt và được bán.
+- They broke all of them in one afternoon. | Bài nói gần 5.000 cái vẫn tốt và được bán.
 + They sold them, and some became tables. | Đúng: 100 đô la một cái.
 = A window as a table! I like that.
 # a2-p1-10
@@ -127,7 +127,7 @@ chat: Bình
 - It was 100 kilometers long. | Sai: khoảng 40 km.
 > And the man who slept? Was that a joke?
 - Yes, nobody slept in that race. | Sai: Carvajal nằm ngủ một lúc.
-- He slept because he was drunk. | Bài không nói vậy.
+- He slept because he was drunk and tired of the race. | Bài không nói vậy.
 + No. Carvajal ate bad apples and got stomach cramps. | Đúng: táo hỏng làm ông đau bụng.
 = Poor man! OK, I will run slowly, with water.
 # a2-p1-14
@@ -145,7 +145,7 @@ chat: Thảo
 - It carries the cactus back to America. | Sai: nó ăn cây tại chỗ.
 - It lays its eggs in the ground, and the cactus gets no water. | Bài không nói vậy.
 > Great! Let’s bring foreign insects here to clean our garden.
-- Yes, all foreign insects are helpful. | Nguy hiểm: côn trùng lạ có thể phá mùa màng.
+- Yes, all foreign insects are helpful in a garden. | Nguy hiểm: côn trùng lạ có thể phá mùa màng.
 - No, insects never eat plants. | Sai: chính con bướm này ăn xương rồng.
 + Careful! The scientists tested each insect first. | Đúng: phải kiểm tra kỹ để không gây thêm rắc rối.
 = You are right. I will clean it myself.
@@ -180,7 +180,7 @@ chat: Quang
 - Then you should break it with a hammer. | Lạc ý: chi tiết cái búa nói về nhựa hắc ín.
 > Nine drops of what? Water?
 - Yes, very cold water. | Sai: đó là hắc ín.
-- Honey from Dublin. | Sai: mật ong chỉ dùng để so sánh.
+- Honey from Dublin. It moves slowly when the room is cold. | Sai: mật ong chỉ dùng để so sánh.
 + Pitch. It looks like black rock, but it is a very thick liquid. | Đúng: bẻ được bằng búa nhưng vẫn chảy.
 > Did the professor enjoy watching it fall?
 - Yes, he was very lucky and saw all nine drops with his own eyes. | Sai: Mainstone trông 52 năm mà không thấy giọt nào rơi.
@@ -217,7 +217,7 @@ chat: Đạt
 - No, the first game finished 100–99. | Sai: tỉ số là 1–0.
 - Yes, all games had that score before the Olympics in 1936. | Bài không nói vậy.
 > How did they stop the game after a point?
-- The ball fell through the basket. | Sai: lúc đầu rổ có đáy.
+- The ball fell through a hole in the basket. | Sai: lúc đầu rổ có đáy.
 - They bought a new ball. | Bài không nói vậy.
 + Somebody climbed a ladder to get the ball. | Đúng: rổ đào có đáy.
 > Who made the rules? A big sports company?
@@ -240,7 +240,7 @@ chat: Nga
 + It means “I say.” | Đúng: trong mọi tiếng Manding.
 - It means “bird song.” | Sai: câu so sánh với tiếng chim là của cuốn sách kia.
 > Do people still use it?
-- No, it ended in 1987. | Sai: Kanté mất năm 1987, học trò tiếp tục.
+- No, it ended in 1987 with the death of its maker. | Sai: Kanté mất năm 1987, học trò tiếp tục.
 - Only in old newspapers. | Sai: còn trường học, sách và điện thoại.
 + Yes, some people even text in it. | Đúng: N’Ko có trong Unicode từ năm 2006.
 = One man and a whole alphabet. Wow!
@@ -293,7 +293,7 @@ chat: Vy
 - Phil Collins tried that in 1985, but he missed the second concert. | Sai: ông chơi cả hai nơi.
 - Queen played in both cities. | Sai: Phil Collins mới là người chơi cả hai nơi.
 > How much did they pay him?
-- One million pounds. | Sai: đó là món quà lớn nhất từ Dubai.
+- One million pounds for each big name. | Sai: đó là món quà lớn nhất từ Dubai.
 + Nothing. All the artists played free. | Đúng: buổi diễn vì từ thiện.
 - £5, the price of a ticket. | Sai: đó là giá vé ở London.
 > And how did Geldof get so many stars?
@@ -317,7 +317,7 @@ chat: Hải
 + No. The navy took the idea from the British navy. | Đúng: thịt và rau trong nước sốt đặc ăn với cơm.
 > And what was wrong with the sailors before?
 + They ate mostly white rice, and it made them weak. | Đúng: bệnh beriberi do thiếu vitamin B1.
-- They drank too much milk. | Sai: sữa được thêm vào để ăn tốt hơn.
+- They drank too much milk and beer on the ships. | Sai: sữa được thêm vào để ăn tốt hơn.
 - The ships were too cold. | Bài không nói vậy.
 = I will take vegetables with my curry, then.
 # a2-p1-34
@@ -335,7 +335,7 @@ chat: Dũng
 + Perhaps his tattoos. Many are on his knees and ankles. | Đúng: có thể để chữa đau như châm cứu.
 - No, he had no pain at all. | Sai: có lẽ ông đau nhiều.
 > How did he die? From the cold?
-- Yes, he had no socks. | Sai: ông lót cỏ vào giày.
+- Yes, he had no socks and no warm coat. | Sai: ông lót cỏ vào giày.
 - From old age. | Sai: ông khoảng 40 tuổi.
 + No, somebody shot him with an arrow. | Đúng: mũi tên ở vai trái.
 = A crime in the mountains! That is a real detective story.
@@ -347,7 +347,7 @@ ev: George came late to the lecture. / He copied two problems from the blackboar
 chat: Linh
 > I am late for class again. The teacher will be angry!
 + George Dantzig came late too, and it changed his life. | Đúng: vì đến muộn, ông tưởng hai bài toán là bài tập về nhà.
-- George Dantzig was never late. | Sai: ông đến lớp muộn.
+- George Dantzig was never late, so he became a famous man. | Sai: ông đến lớp muộn.
 - Being late is always lucky. | Quá mức: bài nói nên đến đúng giờ.
 > What happened to him?
 - The professor closed the door, and he had to go home. | Bài không nói vậy.
@@ -464,7 +464,7 @@ chat: Uyên
 > Who was she? A famous writer?
 - Yes, she wrote about parties. | Sai: nhật ký của bà là danh sách công việc.
 + A maid who kept a diary for almost twenty years. | Đúng: từ 1854 đến 1873.
-- A rich lady from Shropshire. | Sai: đó là người đưa bà đến London.
+- A rich lady from Shropshire who had many servants. | Sai: đó là người đưa bà đến London.
 > Did she have a better life after her wedding?
 - Yes, she lived upstairs, wore nice dresses and had many parties. | Sai.
 - She never married. | Sai: họ cưới năm 1873.
@@ -483,7 +483,7 @@ chat: Hùng
 > One passenger? Then how long was the trip?
 - About 20 hours. | Sai: đó là đi bằng ô tô.
 + Only 23 minutes, across a bay in Florida. | Đúng: bay từ St. Petersburg đến Tampa.
-- About two hours. | Sai: đó là đi bằng thuyền.
+- About two hours, but with lunch on the plane. | Sai: đó là đi bằng thuyền.
 > And a ticket was free?
 - Yes, everybody flew free. | Sai: vé thường 5 đô la.
 + No. The first ticket cost $400, and later tickets cost $5. | Đúng.
@@ -500,7 +500,7 @@ chat: Tùng
 - In 1888, Bertha Benz waited two days until Karl came to help. | Sai: bà tự giải quyết.
 - Put water in it. | Sai: nước dùng để làm mát máy.
 > Ha! And if the fuel pipe is blocked?
-- Call your mother in Pforzheim. | Vui, nhưng không giúp được.
+- Call your mother in Pforzheim and wait for her. | Vui, nhưng không giúp được.
 + Clean it with a thin pin, like she did. | Đúng: bà dùng ghim cài mũ.
 - Sit on it until it is hot. | Sai: ghế nóng là chuyện của Paul Daimler.
 > She drove alone the whole way?
@@ -523,7 +523,7 @@ chat: Long
 + He ran 42 kilometers with no shoes, and he won. | Đúng: với kỷ lục thế giới mới.
 - He asked Rhadi for his shoes. | Bài không nói vậy.
 > Incredible! Did he win again after that?
-- No, that was his only marathon. | Sai: ông thắng 12 trong 13 cuộc đua đã hoàn thành.
+- No, that was his only marathon. After that he was a farmer. | Sai: ông thắng 12 trong 13 cuộc đua đã hoàn thành.
 - Yes, in Rome, with no shoes again. | Sai: lần sau ở Tokyo, có đi giày.
 + Yes, in Tokyo, about 40 days after an operation. | Đúng: ông về trước người thứ hai hơn bốn phút.
 = My race is only 5 kilometers. I will wear my old shoes!
@@ -559,7 +559,7 @@ chat: Thảo
 > The nurse with the lamp? What did she draw?
 - A picture of her lamp. | Sai.
 + The number of deaths each month, and why the soldiers died. | Đúng: kích thước mỗi phần cho biết số người chết.
-- A map of Russia. | Bài không nói vậy.
+- A big map of Russia, with all the hospitals and roads on it. | Bài không nói vậy.
 > And what did it show?
 - Most soldiers died in battle, so the hospitals were not the problem. | Sai: phần lớn chết vì bệnh.
 - Hospitals do not need water. | Sai.
@@ -599,7 +599,7 @@ chat: Ngân
 + No, a man named Sequoyah. He could not read or write any language. | Đúng: ông làm nghề bạc.
 - A printer from Philadelphia. | Sai.
 > How many signs must I learn?
-- One for each word. | Sai: ông đã bỏ cách này.
+- One for each word, so there are more than 5,000. | Sai: ông đã bỏ cách này.
 - Only 26. | Sai: đó là số chữ cái tiếng Anh.
 + 86. Many Cherokee learned them in a short time. | Đúng.
 = Only 86? OK, but first I will finish English.
@@ -616,7 +616,7 @@ chat: Quân
 > Ha! Did other countries say yes to it?
 - Yes, all of them. | Sai.
 + No, no real country has said yes yet. | Đúng: chưa nước nào công nhận.
-- Only the United Kingdom did. | Sai: phần lớn cho rằng tháp thuộc Anh.
+- Only the United Kingdom did, in 1968. | Sai: phần lớn cho rằng tháp thuộc Anh.
 > Was life there quiet?
 - Yes, for fifty years nothing happened there, and no visitors came. | Sai.
 - Yes, it was a big hotel. | Sai: khách sạn chỉ là ý muốn của Achenbach.
@@ -633,7 +633,7 @@ chat: Trang
 - Nicolas Appert put his soup in the sun until it was dry. | Sai.
 - Put a lot of flowers in it. | Vô lý.
 > Interesting! Was he a scientist?
-- Yes, a famous professor. | Sai.
+- Yes, he was a famous professor from Paris. | Sai.
 + No, he was a chef, but he knew food very well. | Đúng: ông không học trường lâu.
 - No, he was a soldier. | Sai: quân đội cần thức ăn, ông là đầu bếp.
 > Did he know why it worked?
@@ -676,7 +676,7 @@ chat: Vy
 - Because they lost every match and moved to America in 1921. | Sai: họ chỉ sang đó thi đấu năm 1922.
 > Did they stop playing?
 - Yes, the next day. | Sai.
-- Yes, all of them were hurt. | Sai.
+- Yes, all of them were hurt, so there was no team any more. | Sai.
 + No, they went to the United States and played against men. | Đúng: năm 1922.
 = I love them. I am going to make a team at work!
 # a2-p2-18
@@ -707,7 +707,7 @@ chat: Sơn
 > We are going up a mountain, but the weather is terrible. My friends still want to go!
 + Amundsen turned back when it was too cold. | Đúng: tháng 9/1911 họ quay về trại.
 - Amundsen never turned back. | Sai: ông đã quay lại một lần.
-- Go! Bad weather is not a problem. | Nguy hiểm.
+- Go! Bad weather is not a problem for strong people. | Nguy hiểm.
 > But then he lost time, right?
 - Yes, and he never reached the Pole. | Sai.
 + Yes, but he was still the first at the South Pole. | Đúng: ngày 14/12/1911.
@@ -753,7 +753,7 @@ chat: Huy
 > Was everybody nice to him?
 + No, some players threw the ball at his head. | Đúng: ông trả lời bằng lối chơi của mình.
 - Yes, he got only warm letters. | Sai: có người gửi thư giận dữ.
-- No, so he left after one game. | Sai: ông chơi mười năm.
+- No, so he left after one game and never came back. | Sai: ông chơi mười năm.
 = A brave man. Now I understand the shirts.
 # a2-p2-26
 fix: On December 28, 1895, about thirty people sat in a dark [church|basement|train|factory|Buổi chiếu ở phòng dưới tầng hầm của Grand Café.] room in Paris. Each person paid one franc and saw ten short movies. The whole show took only about ten [hours|minutes|seconds|days|Cả buổi chỉ khoảng mười phút.]. One movie showed workers who were leaving a [school|factory|hospital|station|Công nhân rời nhà máy Lumière.].
@@ -766,7 +766,7 @@ chat: Thu
 - Yes, antibiotics kill every virus in one or two days. | Sai.
 - Yes, take them with a ferret. | Vô lý.
 > How do they know that it is a virus?
-- They saw it with a simple microscope in 1918. | Sai: lúc đó chưa ai nhìn thấy vi-rút.
+- They saw it with a simple microscope in 1918, after the war. | Sai: lúc đó chưa ai nhìn thấy vi-rút.
 + In 1933, it passed through a filter that stops bacteria. | Đúng: thí nghiệm với chồn sương ở London.
 - A dog told them. | Vô lý.
 > I had a vaccine last year. Why do I need a new one?
@@ -790,7 +790,7 @@ chat: Diệp
 - No, she walked behind the train. | Sai.
 > Can I still do that today?
 - Yes, but only on Sundays. | Sai.
-- Yes, if she is under 50 pounds. | Sai: đó là quy định thời ấy.
+- Yes, if she is small and under 50 pounds. | Sai: đó là quy định thời ấy.
 + No, the post office does not take people. | Đúng: quy định đổi sau chuyến đi của May.
 = Sorry, my girl. We will buy the ticket.
 # a2-p2-30
@@ -809,7 +809,7 @@ chat: Tuấn
 - His car was too old, and it had no lights. | Sai.
 > Did he pay a lot?
 - He paid 1,000 pounds. | Sai.
-- No, the court agreed with him. | Sai: tòa không đồng ý.
+- No, the court agreed with him and said sorry. | Sai: tòa không đồng ý.
 + Five shillings, and some more money too. | Đúng.
 = I want to pay five shillings too!
 # a2-p2-32
@@ -843,7 +843,7 @@ chat: My
 - Only two. | Không phải kiểu tóc này.
 > Why the same number every time?
 - Because 56 was her age. | Sai: lúc đó cô còn nhỏ.
-- Because she had only 56 pins. | Bài không nói vậy.
+- Because her mother had only 56 pins at home. | Bài không nói vậy.
 + So that she looked the same in every film. | Đúng.
 > Did she act all her life?
 + No, later she worked for her country as an ambassador. | Đúng: ở Ghana và Tiệp Khắc.
@@ -866,7 +866,7 @@ chat: Hạnh
 - A showman who was a famous doctor. | Sai: Colton chỉ học y một thời gian ngắn.
 > Did he try it on somebody else first?
 - Yes, on his wife. | Bài không nói vậy.
-- Yes, on a horse. | Bài không nói vậy.
+- Yes, on a horse. It slept for more than two days. | Bài không nói vậy.
 + No, on himself. He had a bad wisdom tooth. | Đúng: và ông rất vui khi tỉnh dậy.
 = Brave man. OK, I will go tomorrow.
 # a2-p2-38
@@ -908,7 +908,7 @@ chat: Minh
 ev: Tuvalu gets the letters .tv. / The government makes its first agreement. / Twitch opens on the internet. / Tuvalu chooses a new company.
 chat: Vy
 > Why does this video site end with .tv? Does it mean television?
-- Yes, it is an old word for a film. | Sai.
+- Yes, it is an old word for a film that you watch at home. | Sai.
 + No, .tv belongs to Tuvalu, a small country in the Pacific. | Đúng: hai chữ lấy từ tên nước.
 - No, it means “too many videos.” | Vô lý.
 > Really? Did they sell the letters?
@@ -916,7 +916,7 @@ chat: Vy
 - Yes, they sold them for one dollar. | Sai.
 - Yes, and now they have no internet. | Sai.
 > Do they get much money?
-- No, only enough for one new boat. | Sai.
+- No, only enough money for one new boat every ten years. | Sai.
 + Yes, millions of dollars a year, for only about 12,000 people. | Đúng: khoảng 5 triệu, có thể tới 10 triệu.
 - Yes, more than any other country in the world. | Sai: bài không nói vậy.
 = I want two lucky letters, too!
@@ -926,9 +926,9 @@ chat: Quân
 > The internet is down, and I wanted to watch a film tonight. My life is over!
 + In Cuba, people got their films on a hard drive once a week. | Đúng: El Paquete Semanal.
 - In Cuba, people watched only one film a year. | Sai.
-- In Cuba, everybody had fast internet at home. | Sai: chỉ ít người có.
+- In Cuba, everybody had fast internet at home and in the bus. | Sai: chỉ ít người có.
 > On a hard drive? Who brought it?
-- The government sent it by plane. | Sai.
+- The government sent it by plane every Monday. | Sai.
 + A man walked from house to house with a bag. | Đúng.
 - It came in a box with the milk. | Sai.
 > Could they keep it?
@@ -942,13 +942,13 @@ chat: Hà
 > My phone died, and I got lost on the way home. I need a map!
 - Sailors in the Marshall Islands had a better phone. | Vô lý.
 + Sailors in the Marshall Islands had maps, but they left them at home. | Đúng: họ học thuộc trên đất liền.
-- Sailors in the Marshall Islands never got a lesson. | Sai: họ học nhiều năm.
+- Sailors in the Marshall Islands never got a lesson about maps. | Sai: họ học nhiều năm.
 > At home? How did they find the islands, then?
 + They felt how the waves changed near an island. | Đúng.
-- They followed the shells in the water. | Sai: vỏ ốc nằm trên hải đồ.
+- They followed the big shells on the ground under the water. | Sai: vỏ ốc nằm trên hải đồ.
 - They asked other boats. | Sai: bài không nói vậy.
 > Is anybody still able to do that?
-- No, it disappeared in 1862. | Sai: đó là năm có người viết về hải đồ.
+- No, it disappeared in 1862, when the first engines came. | Sai: đó là năm có người viết về hải đồ.
 - Yes, every child in the world. | Sai.
 + Yes, Korent Joel learned it from old people and taught it again. | Đúng.
 = OK, but I will still buy a new battery.
@@ -957,14 +957,14 @@ ev: Thick fog moves over the hill. / The wind pushes it through the net. / Small
 chat: Bảo
 > It is so gray and wet outside, but there is no rain for my garden!
 + In Lima, people catch water from air like that. | Đúng: bằng lưới bắt sương.
-- In Lima, it rains every day. | Sai: gần như không bao giờ mưa.
+- In Lima, it rains every day, so gardens are always green. | Sai: gần như không bao giờ mưa.
 - In Lima, nobody has a garden. | Sai: Mercedes trồng rau trên đồi.
 > How can you catch water from the air?
-- With a big engine and a lot of electricity. | Sai: không cần điện.
+- With a big engine that uses a lot of electricity every night. | Sai: không cần điện.
 + With a big net. Small drops stay on it and run into a tank. | Đúng.
 - With an empty bucket on your head. | Vô lý.
 > Can I drink it, too?
-- Yes, it is cleaner than water from a bottle. | Sai.
+- Yes, it is much cleaner than the water that you buy in a bottle. | Sai.
 + Not like that. But it is good for washing and for plants. | Đúng: nếu đun sôi thì nấu ăn được.
 - No, and plants die from it. | Sai.
 = Then my tomatoes will be happy!
@@ -977,12 +977,12 @@ chat: Thảo
 + In Zimbabwe, there is a word for that: “thinking too much.” | Đúng: kufungisisa.
 > What do people there do about it?
 + They sit on a bench with a grandmother, and she listens. | Đúng: Friendship Bench.
-- They sit on a bench alone until it is dark. | Sai.
+- They sit on a bench alone and wait there until it is dark. | Sai.
 - They write a letter to the hospital. | Sai.
 > And then all ten problems are gone?
 - Yes, after one hour. | Sai.
 + No, but they choose one and make a small plan for it. | Đúng: mỗi lần một vấn đề.
-- No, she sends them to New York. | Vô lý.
+- No, she writes them down and sends them to New York. | Vô lý.
 = One problem, one plan. I can do that. Do you have time to listen?
 # a2-p2-46
 ev: Soldiers dig a well near the tree. / A truck breaks off a big branch. / A driver hits the tree, and it breaks. / The tree goes to a museum. / Somebody puts up a metal tree.
@@ -990,9 +990,9 @@ chat: Khoa
 > I am looking for your house, but there is only one big tree here!
 + That is good. In Niger, people crossed a desert with the help of one tree. | Đúng: cây Ténéré là mốc đường.
 - That is good. In Niger, everybody lives in a tree. | Vô lý.
-- That is bad. Trees never help you to find your way. | Sai: cây Ténéré thì có.
+- That is bad. Trees never help you to find your way, only a phone can do that. | Sai: cây Ténéré thì có.
 > Only one tree in a desert? How did it live?
-- Travelers gave it their last water. | Sai: bài không nói vậy.
+- Travelers gave it a little of their last water every day. | Sai: bài không nói vậy.
 + Its roots went more than 30 meters down to water. | Đúng.
 - It rained there every evening. | Sai: ở đó rất khô.
 > Can I visit it?
@@ -1009,10 +1009,10 @@ chat: Linh
 - Yes, somebody broke it. | Sai.
 > To the left? Why?
 + In the south of the world, the shadow of the sun goes that way. | Đúng: đó là Đồng hồ phương Nam.
-- The workers put it on the wall from behind. | Sai: người ta cố ý.
+- The workers put it on the wall from behind and did not see it. | Sai: người ta cố ý.
 - It is cheaper like that. | Sai: bài không nói vậy.
 > So why do all our clocks turn to the right?
-- Because the right hand is stronger. | Sai.
+- Because most people are right-handed, and the right hand is stronger. | Sai.
 - Because of a law from La Paz. | Sai.
 + Because the first ones came from the north and copied the shadow there. | Đúng.
 = Now I don’t know which one is strange!
@@ -1026,11 +1026,11 @@ chat: Tuấn
 > Great! Did they get more time?
 - Yes, everybody slept for 30 hours. | Sai.
 + No, they lost a day. In 1892, they got one more. | Đúng: hai lần ngày 4 tháng 7.
-- No, they had to work on Sunday. | Sai: bài không nói vậy.
+- No, they had to work on Sunday to finish everything. | Sai: bài không nói vậy.
 > But why did they want to lose a day?
 + To have the same working days as Australia and New Zealand. | Đúng: trước đó mất hai ngày mỗi tuần.
 - To have a shorter winter. | Vô lý.
-- To forget a bad Friday. | Sai.
+- To forget a very bad Friday that nobody wanted to remember. | Sai.
 = OK, then I will move to 1892 and finish my report.
 # a2-p2-49
 ev: Sawadogo comes back to his village. / He digs holes in the dry season. / Termites make tunnels in the ground. / Small trees grow between his plants. / Farmers from many villages come to learn.
@@ -1038,13 +1038,13 @@ chat: Ngọc
 > Nothing grows in my garden. The ground is as hard as a stone!
 - Then wait for rain and do nothing. | Không ổn: Sawadogo làm ngược lại.
 + A farmer in Burkina Faso dug holes and put animal waste into them. | Đúng: cách zaï cải tiến.
-- A farmer in Burkina Faso put stones into his soup. | Vô lý.
+- A farmer in Burkina Faso watered his garden four times every day. | Vô lý.
 > And that helped?
 + Yes, termites came and opened the ground for the rain. | Đúng: đường hầm của mối giúp nước thấm.
 - Yes, the holes were full of cold water from a shop. | Sai.
 - No, his plants all died. | Sai: cánh đồng xanh trở lại.
 > Termites? What did his neighbors say?
-- They helped him from the first day. | Sai: họ cười ông.
+- They liked the idea and helped him from the very first day. | Sai: họ cười ông.
 + They thought he was mad, but later many farmers did the same. | Đúng.
 - They sold him more termites. | Sai.
 = I will dig tomorrow. But please, no termites in my kitchen!
@@ -1060,7 +1060,7 @@ chat: Nam
 + In a test, people made nearly 85 percent fewer mistakes. | Đúng: từ 2,38 xuống 0,38 lỗi trên 100 thao tác.
 - Only when nobody can hear you. | Sai: bạn cần nghe được giọng mình.
 > But why? He can just look.
-- The machine can hear him, so it stops before there is a mistake. | Vô lý.
+- The machine can hear him, so it stops before he makes a mistake with his hands. | Vô lý.
 - Looking is bad for your eyes. | Sai.
 + When you do a job many times, your eyes look, but your brain is somewhere else. | Đúng: chỉ và nói buộc bạn phải chú ý.
 = OK, tomorrow I will talk to my machine, too.
@@ -1094,7 +1094,7 @@ chat: Đạt
 - The driver is angry. | Vô lý.
 > Can somebody fix that?
 - No, trains must go slowly. | Sai.
-- Yes, with a bigger engine. | Sai: tàu nhanh hơn thì tiếng nổ to hơn.
+- Yes, with a bigger engine and a longer train. | Sai: tàu nhanh hơn thì tiếng nổ to hơn.
 + In Japan, an engineer copied the beak of a kingfisher. | Đúng: mũi tàu dài và nhọn khoảng 15 mét.
 > A bird? How did he get that idea?
 + He loved watching birds on weekends. | Đúng: ông là hội viên hội chim hoang dã.
@@ -1113,7 +1113,7 @@ chat: Ngọc
 > Holes? What are you talking about?
 - The inspector eats too much cheese. | Vui, nhưng sai.
 + Each check is like a slice of Swiss cheese. No slice is perfect. | Đúng: tai nạn xảy ra khi các lỗ thẳng hàng.
-- The part has holes in it. | Sai: “lỗ” ở đây là điểm yếu của mỗi lớp kiểm tra.
+- The part has holes in it, so we must send all of them back. | Sai: “lỗ” ở đây là điểm yếu của mỗi lớp kiểm tra.
 > So what should we do now?
 - Find the person who did it and tell him to go home. | Sai: cái lỗ vẫn còn đó cho người sau.
 - Hide the report. | Sai: đó là điều tệ nhất.
@@ -1135,7 +1135,7 @@ chat: Hưng
 + They pecked at a target on a screen to keep the bomb on track. | Đúng.
 > Why did he need three birds?
 + The system followed two birds that pecked the same way. | Đúng: một con sai thì hai con kia vẫn giữ hướng.
-- One bird was always asleep. | Sai.
+- One bird was always asleep during the test. | Sai.
 - They were a family. | Vô lý.
 = OK. I will test my idea first and then show the numbers.
 # a2-p3-10
@@ -1166,7 +1166,7 @@ chat: Bích
 - His hands are too cold. | Sai.
 - He is too young. Only adults can tickle themselves. | Sai: ai cũng vậy.
 > So nobody can do it?
-- Only the Greeks could. | Sai: Aristotle chỉ thắc mắc về nó.
+- Only the old Greeks could do it, and they left no notes. | Sai: Aristotle chỉ thắc mắc về nó.
 + Scientists did it with robots that waited a little. | Đúng: chậm 100–300 phần nghìn giây.
 - You can if you laugh first. | Bài không nói vậy.
 > Funny! Is this useful for anything?
@@ -1240,22 +1240,22 @@ chat: Minh
 > My son lost his plastic duck in the sea. He is crying!
 + Tell him it can travel for years. In 1992, almost 29,000 toys did. | Đúng: 28.800 món đồ chơi.
 - Tell him plastic disappears in a week. | Sai: nhựa ở lại trong biển rất lâu.
-- Tell him the paper box will keep it safe. | Sai: hộp giấy rã ra rất nhanh.
+- Tell him the paper box will keep it safe until it comes home. | Sai: hộp giấy rã ra rất nhanh.
 > Really? Did anybody find them again?
 - No, nobody ever saw them again. | Sai: khoảng 400 con chỉ riêng ở vùng Alaska.
 + Yes, people found the first ones in Alaska ten months later. | Đúng: tháng 11 năm 1992, gần Sitka.
-- Yes, they were all in Hong Kong. | Sai: đó là nơi tàu xuất phát.
+- Yes, all of them came back to Hong Kong after one week. | Sai: đó là nơi tàu xuất phát.
 > And who was interested in old bath toys?
 - A bus company | Vô lý: xe buýt chỉ là cách ví.
 + Two scientists who studied how the ocean moves | Đúng: Ebbesmeyer và Ingraham.
-- The captain, who wanted them back | Sai: bài không nói vậy.
+- The captain, who wanted to have them back | Sai: bài không nói vậy.
 = Good! Then his duck is not lost. It is working for science.
 # a2-p2-51
 ev: People on the island whistle about danger from the sea. / Many whistlers move away to find work. / Silbo becomes a school subject. / UNESCO puts Silbo on its list.
 chat: Hương
 > The machines are so loud here. Nobody hears me when I shout!
 + On La Gomera, people whistle, and you can hear them three kilometers away. | Đúng: xa hơn hẳn tiếng hét.
-- On La Gomera, people shout louder. | Sai: tiếng hét yếu và không rõ.
+- On La Gomera, people just shout louder and wave with both hands. | Sai: tiếng hét yếu và không rõ.
 - On La Gomera, there is no work. | Sai, và không liên quan.
 > Whistle? Like for a dog?
 - Yes, it only means “come here.” | Sai: Silbo nói được mọi thứ.
@@ -1263,7 +1263,7 @@ chat: Hương
 - No, they whistle songs for tourists only. | Sai: đó là ngôn ngữ thật.
 > That must be difficult. Who can do it?
 + More than 20,000 people. Children learn it at school. | Đúng: bắt buộc từ năm 1999.
-- Only a few old farmers | Sai: học sinh đều học.
+- Only a few old farmers who live high in the hills | Sai: học sinh đều học.
 - Only the police | Sai: bài không nói vậy.
 = My first lesson starts now. Where do I put my finger?
 # a2-p2-52
@@ -1272,7 +1272,7 @@ chat: Hà
 > My TV programs are too fast. I get a headache!
 + Try slow TV from Norway. One program shows a train for more than seven hours. | Đúng: chuyến tàu Bergen–Oslo.
 - Try the news. It changes the picture every few seconds. | Không giúp được gì: Hà đang mệt vì nhanh.
-- Try a program with a murder on a train in Norway. | Sai: chương trình này không có vụ án nào.
+- Try a program with a murder on a train in Norway. It has a new story every day. | Sai: chương trình này không có vụ án nào.
 > Seven hours! And what happens?
 - A famous actor gets on the train in the last hour. | Sai: không có diễn viên.
 + Nothing. You see mountains, lakes and small red houses. | Đúng: và đó chính là cái hay.
@@ -1295,7 +1295,7 @@ chat: Dũng
 - At a Repair Café, you leave it there and get it back in a month. | Sai: bạn ở lại cùng sửa.
 > How much does it cost?
 - The same as a new machine | Sai: miễn phí.
-- You have to pay before they look at it | Sai: góp tiền tùy ý.
+- You have to pay before they look at your broken things | Sai: góp tiền tùy ý.
 + Nothing, but you can give a little money if you want to | Đúng.
 = Great, and I will bring a cake for the coffee.
 # a2-p2-54
@@ -1306,13 +1306,13 @@ chat: Thảo
 - Then you will like Monowi. Nobody lives there. | Sai: vẫn có một người.
 - Then you will like Monowi. It is bigger than our city. | Sai: rộng khoảng nửa ki-lô-mét vuông.
 > Who does the work of the town?
-- The state sends a new mayor every week. | Sai: bài không nói vậy.
+- The state sends a new mayor there every week. | Sai: bài không nói vậy.
 + She does everything: letters, money, street lights and coffee. | Đúng.
 - Nobody, so the street lights do not work. | Sai: bà trả tiền điện cho bốn ngọn đèn.
 > Poor woman. She must be lonely.
 - Yes, nobody has visited her since 2004. | Sai: khách từ hơn sáu mươi nước đã tới.
 + Not really. Her bar is full of friends and travelers. | Đúng.
-- Yes, so she is moving to her children. | Sai: bà muốn ở lại.
+- Yes, so she is moving to her children in the city. | Sai: bà muốn ở lại.
 = Hmm, then it is not quiet enough for me!
 # a2-p2-55
 ev: A teacher says something funny about spaghetti. / Charles de Jaeger gets £100 for his film. / He finds a hotel by a lake. / Millions of people see the film. / The head of the BBC looks for a word in his books.
@@ -1320,10 +1320,10 @@ chat: Phúc
 > Look at this video! Farmers are picking spaghetti from trees!
 - Great, let's buy some trees tomorrow. | Khoan đã: đây là trò đùa.
 + That is an old joke of the BBC, from April 1, 1957. | Đúng.
-- I know, my uncle has a farm like that. | Vô lý.
+- I know, my uncle in Italy has a big farm like that. | Vô lý.
 > But the man sounds so serious!
 + That was the best part. He read it without a smile. | Đúng: giọng của Richard Dimbleby.
-- He was a farmer, so he knew it well. | Sai: ông là người dẫn chương trình nổi tiếng.
+- He was a farmer himself, so he knew the trees very well. | Sai: ông là người dẫn chương trình nổi tiếng.
 - He did not know that it was on TV. | Sai: bài không nói vậy.
 > Did people really believe it?
 - Nobody did. Everybody in Britain ate spaghetti every day. | Sai: thời đó ít nhà ăn mì Ý.
@@ -1340,10 +1340,10 @@ chat: Quân
 > Wow. There were a lot of accidents, right?
 + No, there were fewer than usual, and nobody died that day. | Đúng: ai cũng lái cẩn thận.
 - Yes, more than on any other day. | Sai: ít hơn ngày thường.
-- Yes, but only in the first five minutes. | Sai: bài không nói vậy.
+- Yes, but only in the first five minutes after the change. | Sai: bài không nói vậy.
 > So a change is not dangerous?
 - Not at all. You can close your eyes. | Đùa thôi, đừng làm vậy.
-- It is dangerous only on the first day. | Sai: ngày đầu ai cũng tỉnh táo.
+- It is dangerous only on the first day, never later. | Sai: ngày đầu ai cũng tỉnh táo.
 + Be careful after a few weeks, when it feels easy. | Đúng: sau khoảng sáu tuần.
 = OK, I will put it in my calendar: “In six weeks, wake up!”
 # a2-p2-57
@@ -1351,15 +1351,15 @@ ev: Some shops want more customers for Christmas. / The first goat burns on the 
 chat: Ngọc
 > I saw a photo of a giant goat. Is it real?
 + Yes, but it is made of straw. It stands in Gävle, in Sweden. | Đúng.
-- Yes, it is the biggest animal in Sweden. | Sai: nó làm bằng rơm.
+- Yes, it is the biggest animal in Sweden, and it eats a lot of straw. | Sai: nó làm bằng rơm.
 - No, somebody made it on a computer. | Sai: năm nào người ta cũng dựng thật.
 > Why is everybody talking about it?
-- Because people eat it at Christmas | Sai: chỉ có chim ăn hạt trong rơm.
+- Because people cook it and eat it on Christmas Day | Sai: chỉ có chim ăn hạt trong rơm.
 + Because nobody knows if it will still be there at Christmas | Đúng: nhiều năm nó bị đốt.
 - Because it can walk | Vô lý.
 > Poor goat! Can't they protect it?
 - They have never tried. | Sai: họ canh, phun chất chống cháy, gắn camera.
-- They keep it in a museum now. | Sai: nó vẫn đứng ở quảng trường.
+- They took it away and keep it in a museum all year now. | Sai: nó vẫn đứng ở quảng trường.
 + They try every year. Sometimes it works, and sometimes it doesn't. | Đúng.
 = I will look at the camera tonight. Good luck, goat!
 # a2-p2-58
@@ -1370,11 +1370,11 @@ chat: Tâm
 - A young bird flew for eleven hours without a stop. | Sai: mười một ngày.
 - A young bird slept on the water for eleven days. | Sai: nó không đậu được trên nước.
 > Eleven days? What did it eat?
-- Fish from the ocean | Sai: nó không ăn gì trên đường.
+- Small fish that it caught in the ocean | Sai: nó không ăn gì trên đường.
 + Nothing. It ate a lot before the trip. | Đúng: khoảng sáu tuần.
 - Food from the scientists | Sai: bài không nói vậy.
 > And who showed it the way?
-- The other birds in its family | Sai: không có chim lớn nào dẫn.
+- The older birds in its family, who flew in front | Sai: không có chim lớn nào dẫn.
 - The small radio on its back | Sai: máy chỉ cho biết nó ở đâu.
 + Nobody. Scientists still don't know how it does that. | Đúng.
 = OK, I will take a big breakfast and stop crying.
@@ -1383,30 +1383,30 @@ ev: A cat walks across a book in Dubrovnik. / A cat ruins a page in Deventer. / 
 chat: Lan
 > My cat walked on my keyboard and sent an email to my boss!
 + That is an old problem. A cat walked over a book in 1445. | Đúng: dấu chân trong sổ ở Dubrovnik.
-- That is a new problem. Old books had no cats. | Sai: có ít nhất hai cuốn.
+- That is a new problem. In the past, nobody had cats at home. | Sai: có ít nhất hai cuốn.
 - A cat wrote a book in 1445. | Vô lý.
 > Really? Was the writer angry?
-- Yes, he put the cat in prison. | Sai: bài không nói vậy.
+- Yes, he was so angry that he put the cat in prison for a week. | Sai: bài không nói vậy.
 + We don't know. But a man in Deventer wrote rude words about his cat. | Đúng: khoảng năm 1420.
 - No, he laughed and took a photo. | Sai: người chụp ảnh là Filipović, năm 2011.
 > So why did they keep cats near the books?
 - To keep the writers warm | Sai: bài không nói vậy.
 + To protect the books from mice | Đúng.
-- To sell them to visitors | Sai: bài không nói vậy.
+- To sell them to rich visitors | Sai: bài không nói vậy.
 = Good. I will tell my boss that my cat is protecting our emails.
 # a2-p2-60
 ev: Lorenzo gives Michelangelo a room in the palace. / Lorenzo dies, and Michelangelo goes home. / It snows in Florence for twenty-four hours. / Michelangelo makes a figure of snow. / The Medici family has to run away.
 chat: Minh
 > I worked all day on a cake, and my friends ate it in five minutes.
 + Michelangelo made a snowman for a rich man, and it was gone after a few warm days. | Đúng.
-- Michelangelo made a cake for a rich man. | Sai: ông làm hình bằng tuyết.
+- Michelangelo made a very big cake for a rich man, and all of Florence ate it. | Sai: ông làm hình bằng tuyết.
 - Michelangelo ate a snowman. | Vô lý.
 > The Michelangelo? How old was he?
-- He was fifty and very famous. | Sai: ông mới mười tám.
+- He was fifty and already very famous. | Sai: ông mới mười tám.
 + He was eighteen, and nobody knew him yet. | Đúng.
 - He was a child of eight. | Sai: ông mười tám tuổi.
 > What did his snowman look like?
-- It was a big white lion. | Sai: không ai biết.
+- It was a big white lion with an open mouth. | Sai: không ai biết.
 - It looked like David. | Sai: David là mười năm sau.
 + Nobody knows. There is no drawing of it. | Đúng.
 = Then I am lucky. I have eleven photos of my cake.
@@ -1414,16 +1414,16 @@ chat: Minh
 ev: The Duke of Wellington wins at Waterloo. / Glasgow puts the Duke and his horse in the center. / Somebody puts the first cone on his head. / The city wants to make the stone higher. / A big Duke with a cone is in a show for the whole world.
 chat: Hà
 > I'm in Glasgow! Why is there a cone on that man's head?
-- It keeps the birds away. | Sai: bài không nói vậy.
+- It keeps the birds away, so the stone stays clean all year long. | Sai: bài không nói vậy.
 + It is an old joke. People have put cones there for about forty years. | Đúng.
 - He was a road worker. | Sai: ông là người lính và thủ tướng.
 > Ha! Can I climb up and take a photo with it?
-- Yes, everybody does it. | Sai: nguy hiểm và phạm luật.
+- Yes, everybody does it, and the police help you up. | Sai: nguy hiểm và phạm luật.
 + No, that is against the law, and it is dangerous. | Đúng: cảnh sát đã nói.
 - Yes, but only at night. | Sai: lúc nào cũng phạm luật.
 > OK. Why doesn't the city just stop it?
 + It tried in 2013, but the people said no in one day. | Đúng: gần 11.000 chữ ký.
-- It has no money for a new cone. | Sai: thành phố đâu mua cọc tiêu.
+- It has no money, because one cone costs 10,000 pounds. | Sai: thành phố đâu mua cọc tiêu.
 - Nobody at the city has seen it. | Sai: thành phố vẫn gỡ nó xuống.
 = Then I will take my photo from down here, with both feet on the ground.
 `);

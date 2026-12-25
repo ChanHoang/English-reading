@@ -206,3 +206,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.44** (2026-12-26): **How it sounds**: bấm một câu để xem câu đó nghe ra sao khi nói liền; Sounds có thêm nhóm When words meet, tám điểm giải thích vì sao đọc thì hiểu mà nghe không ra; ba kiểu nhiệm vụ Practice mới cho 55 bài B2 đầu tiên (`DECISIONS.md` §108).
 - **v0.44.1** (2026-12-26): ba kiểu nhiệm vụ Practice mới cho toàn bộ 139 bài B2; giờ mọi bài đều có (`DECISIONS.md` §109).
 - **v0.45** (2026-12-26): 342 câu dài nhất của các bài A2 và B1 được cắt thành câu ngắn, mỗi câu có bản dịch riêng; câu trắc nghiệm của A2, B1 và Career không còn đoán được bằng cách chọn câu dài nhất; tên trang không bị che trên điện thoại.
+- **v0.45.1** (2026-12-26): khoảng 1.710 câu hỏi hiểu bài và 253 lượt trò chuyện được viết lại phương án sai, 119 câu True or false đổi thành True, để không đoán được đáp án bằng độ dài hay thói quen (`DECISIONS.md` §110–111).

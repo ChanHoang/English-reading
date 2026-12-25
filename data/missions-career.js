@@ -7,7 +7,7 @@ chat: Karen
 - Sure. I was born in a small town, I have two brothers, and in my free time I like fishing. | Không liên quan tới công việc.
 - It’s all on my resume. Please read it. | Thiếu lịch sự, mất cơ hội.
 > And what do you do in your job now?
-- I help with many different things, and I’m always very busy. | Quá chung chung.
+- I help with many different things in the company, and I’m always very busy, every day. | Quá chung chung.
 + I write programs for the CMM, and I manage the first article inspection of new molds. | Đúng: động từ mạnh, việc cụ thể.
 - I can’t explain it. It’s too technical. | Không nên từ chối trả lời.
 > Why are you looking for a new job?
@@ -27,7 +27,7 @@ chat: Tín
 - Yes, but close your eyes. | Vô lý.
 > OK. And why are all my positions wrong by the same amount?
 - The part is too beautiful. | Vô lý.
-- That’s normal. Change the numbers in the report. | Không trung thực.
+- That’s normal. Change the numbers in the report until they fit. | Không trung thực.
 + Check the alignment. One mistake there moves every result. | Đúng: sai hệ tọa độ làm sai toàn bộ.
 > Found it! I used the wrong hole for the origin. Can I give the program to the operators now?
 - Yes. The program ran once without a crash, so it’s ready for everybody. | Chưa đủ.
@@ -77,12 +77,12 @@ Shiny metal is difficult, because it creates glare. In that case, [more|less|no|
 chat: Ms. Miller
 > We’d prefer six years of experience, and you have about three. Why should we choose you?
 + That’s true. But I’ve used measuring tools since 2019, I know CALYPSO well, and I learn new software quickly. | Đúng: thừa nhận khoảng cách rồi đưa bằng chứng.
-- I have more than ten years, really. There must be a mistake in the resume. | Không trung thực.
+- I have more than ten years, really. There must be a mistake in the resume. I’ll send you a better one tomorrow. | Không trung thực.
 - Then you should choose somebody else. | Tự bỏ cuộc.
 > Tell me about a time when you had a measurement problem.
 - I’ve never had a problem. | Khó tin và bỏ lỡ cơ hội.
 + A dimension was out of tolerance. I checked the alignment, measured it again, and compared our method with the customer’s. | Đúng: tình huống, hành động, kết quả.
-- Yes, once an operator measured everything wrong. It wasn’t my fault, so I told my boss. | Đổ lỗi.
+- Yes, once an operator measured everything wrong. It wasn’t my fault, so I told my boss and went back to my own work. | Đổ lỗi.
 > Do you have any questions for us?
 - No, not really. | Luôn nên có câu hỏi.
 - Yes. How long is lunch, and how soon can I take a long holiday? | Không phải câu hỏi đầu tiên nên hỏi.
@@ -98,7 +98,7 @@ chat: Ms. Carter
 - Oh, that’s a very long story. It all began when I was a student, and my uncle told me… | Quá dài cho ba mươi giây.
 - Nothing special. | Bỏ lỡ cơ hội.
 > Interesting! What kind of parts?
-- All kinds of parts, really. I’m very good at my job, everybody says so. | Không trả lời câu hỏi, không kiểm chứng được.
+- All kinds of parts, really. I’m very good at my job, everybody says so, and my boss says it too. | Không trả lời câu hỏi, không kiểm chứng được.
 + Car parts for the first few years, and now plastic parts. I check the first ones from every new mold. | Đúng: chi tiết cụ thể, đáng tin.
 - CMM, VMM, GD&T, MSA, FAI, PPAP. | Chỉ là một danh sách chữ viết tắt.
 > We have a lab here. This is my floor…
@@ -116,7 +116,7 @@ chat: Emily
 - Good evening! You said “good morning,” but it’s 8 p.m. here. | Không cần sửa lời khách.
 - (You say nothing. Your microphone is off.) | Nhớ bật micro trước khi nói.
 > Nice to meet you. What will you be responsible for?
-- Everything, I think. Just write to our office, and somebody will answer you. | Quá mơ hồ.
+- Everything, I think. Just write to our office, and somebody there will answer you in a few days. | Quá mơ hồ.
 + I’ll write the CMM programs, run the FAI after each trial, and answer your measurement questions. | Đúng: ba việc cụ thể.
 - Please ask my manager. | Không tự giới thiệu được việc của mình.
 > Great. When can we have the … drawing?
@@ -134,12 +134,12 @@ chat: Mr. Harris
 - Well, on Monday we put the mold on the machine, then we waited for the material, and then… | Đừng kể theo thứ tự thời gian.
 - Here are all 2,400 numbers. | Quá nhiều dữ liệu.
 > Three dimensions. Is it one problem or three?
-- I don’t know yet. The table has more than two thousand numbers. | Người trình bày phải tóm tắt được.
+- I don’t know yet. The table has more than two thousand numbers, and I haven’t read all of them. | Người trình bày phải tóm tắt được.
 + Two of them are on the same boss, so we should look at that area of the mold first. | Đúng: biểu đồ Pareto chỉ ra điều này.
 - It’s not a problem. Let’s hide it on the last slide. | Không trung thực.
 > Are you sure that you measured it correctly?
 - Of course! Don’t you trust me? | Đừng coi đó là chuyện cá nhân.
-- Of course! I’ve been doing this job for years. Don’t you trust my work? | Thiếu trách nhiệm.
+- Of course! I’ve been doing this job for years, and nobody has ever asked me that. Don’t you trust my work? | Thiếu trách nhiệm.
 + That’s a fair question. Here are the alignment and the Gage R&R, and we can measure one part again together. | Đúng: trả lời bằng dữ liệu.
 = Good. That’s all I needed. Send me the plan for T2, please.
 # car-16
@@ -149,7 +149,7 @@ A pin gauge doesn’t give you a number, only a decision: the go pin must enter 
 chat: Hà
 > I saw the first parts from the new mold. Some aren’t even full! The project is a disaster!
 + Calm down, that’s normal. A new mold almost never makes perfect parts on the first day. | Đúng: thử khuôn là để tìm lỗi.
-- Yes, it is. If the first parts are bad, the mold will never be good. | Quá vội.
+- Yes, it is. If the first parts are bad, the mold will never be good, so we should stop here. | Quá vội.
 - Then let’s throw the mold away. | Vô lý.
 > And there’s a thin layer of plastic all along the edge. What do you call that in English?
 - A short shot. It means that there was too much plastic in the mold. | Sai: short shot là chi tiết thiếu nhựa.

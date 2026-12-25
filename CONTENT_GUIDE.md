@@ -107,6 +107,7 @@ EI.reading({
 > - Mọi từ mục tiêu của bài đều được học, hỏi và đưa vào lịch ôn (v0.10.6 bỏ cơ chế 10–12 từ trọng tâm của v0.10.5).
 > - Learn words chia từ của bài thành nhóm 5–6 từ (không chấm điểm): nhìn (hình, nghĩa, câu ví dụ), nghe rồi chọn đúng nghĩa, viết từ vào câu ví dụ; từ viết sai quay lại ở nhóm sau. Vì câu ví dụ của từ (`ex`) nay là bài viết, câu phải đủ rõ để đoán được từ khi biết nghĩa tiếng Việt và chữ cái đầu.
 > - Practice 11–18 câu: 4 câu hiểu bài (bỏ bớt câu đúng/sai trước) + 1 câu nghe chép; “The story with gaps” chỉ gồm các câu có chỗ trống, khoảng 4 chỗ mỗi câu hỏi, **gõ từ nhớ** (có chữ cái đầu, không có khung từ; đúng từ sai dạng được nửa điểm); tối đa 2 câu từ vựng; 4 câu về **chủ điểm ngữ pháp chính** của bài (`EI.mainGram`), ưu tiên câu phải gõ (gap, error, order) từ bài ngữ pháp đó.
+> - **Không để lộ đáp án bằng hình thức**: câu trả lời đúng không được dài hơn hẳn các câu sai (công cụ cảnh báo từ 1,4 lần); câu sai có một chi tiết cụ thể, nghe hợp lý, và sai theo bài. Trong các câu True or false của một cấp, khoảng một nửa phải là True.
 > - Khi trả lời chưa đúng, phần giải thích hiện thêm bản dịch câu trong bài, thẻ từ (nghĩa, phát âm, cụm từ, ghi chú) và công thức của chủ điểm ngữ pháp kèm một lỗi người Việt hay mắc.
 > Người viết bài mới vẫn viết `practice` đầy đủ như dưới đây; app chọn câu.
 

@@ -752,7 +752,7 @@ const TABS = [['stories', 'Stories'], ['trails', 'Trails'], ['map', 'Map']];
 function vLibrary() {
   const c = S.cur, tab = c.tab || 'stories', f = lib();
   let h = '<div class="ph"><h1>Reading</h1></div><div class="ltabs" role="tablist">' + TABS.map(x => '<button role="tab" aria-selected="' + (tab === x[0]) + '" class="' + (tab === x[0] ? 'on' : '') + '" data-a="libTab" data-t="' + x[0] + '">' + x[1] + '</button>').join('') + '</div>';
-  if (tab === 'trails') h += '<p class="vi">' + TRAILVI + '</p><div class="trs">' + EI.T.map(t => { const n = EI.trailDone(t), a = (S.trail || {})[t.id], ps = t.S.slice().sort((x, y) => EI.lessonDone(y[0]) - EI.lessonDone(x[0])).slice(0, 4);
+  if (tab === 'trails') h += '<p class="vi">' + TRAILVI + '</p><div class="trs">' + EI.T.map((t, i) => [t, i, EI.trailDone(t) && EI.trailDone(t) < t.S.length ? 0 : EI.trailDone(t) ? 2 : 1]).sort((a, b) => a[2] - b[2] || a[1] - b[1]).map(([t]) => { const n = EI.trailDone(t), a = (S.trail || {})[t.id], ps = t.S.slice().sort((x, y) => EI.lessonDone(y[0]) - EI.lessonDone(x[0])).slice(0, 4);
     return '<button class="trc" data-a="trail" data-id="' + t.id + '"><span class="tps">' + ps.map(x => thumb(EI.rById(x[0]))).join('') + '</span><span class="ct"><b>' + esc(t.title) + '</b><span class="tq">' + esc(t.q) + '</span><span class="vi">' + esc(t.qvi) + '</span><small><i class="tbar"><i style="width:' + Math.round(n / t.S.length * 100) + '%"></i></i>' + n + ' / ' + t.S.length + (a ? ' · answered ✓' : n >= EI.TRAIL_OPEN ? ' · question open' : '') + '</small></span></button>'; }).join('') + '</div>';
   else if (tab === 'map') h += mapHTML();
   else {

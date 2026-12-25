@@ -874,4 +874,20 @@ n: Ed Roberts · use · wheelchair · and · every curb · stop · him = Ed Robe
 n: in 1971 · city · agree · to · build · ramps · on · fifteen corners = In 1971, the city agreed to build ramps on fifteen corners.
 n: today · almost · everybody · use · them = Today, almost everybody uses them.
 num: 14 = the age when Ed became ill | 2 = the fingers that he could move | 1971 = the year of the meeting | 15 = the corners in the first plan, and the height of a curb in centimeters | 19 = the years until the national law
+# b2-p2-62
+ask: A ranger on Codfish Island
+q: Why does he not like other kakapo? | He grew up alone with people, so he thinks that he is one of them. | did
+q: How many people have watched the video? | More than thirty million. | much
+q: Why did you give the mothers less food? | Fat mothers had too many sons, and we needed daughters. | gave
+num: 51 = the kakapo that were left in 1995 | 2009 = the year of the famous video | 2010 = the year when he got his job | 150 = the kakapo that were alive in 2018, more or less
+# b2-p2-63
+note: You are in a karaoke room with a foreign customer. Tell him where the machine came from.
+n: Inoue · play · drum · but · could not · read · music = Inoue played the drum, but he could not read music.
+n: first · eleven · machines · go · into · bars · in 1971 = The first eleven machines went into bars in 1971.
+n: he · never · register · invention = He never registered the invention.
+# b2-p2-64
+ask: A builder in Djenné
+q: How long does the mud stay in the holes? | About twenty days. After that, it is soft and smooth. | is
+q: Why are there wooden sticks in the walls? | We climb on them. They are our ladder. | have
+q: Who carries the water from the river? | The women and girls, with buckets on their heads. | does
 `);

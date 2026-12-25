@@ -171,7 +171,7 @@ Montreal, Canada | 45.50 | -73.57 | b1-p3-14
 Edwards, California | 34.9 | -117.9 | b1-p3-15
 Manila, Philippines | 14.60 | 120.98 | b1-p3-16 b2-p2-52
 Atlanta | 33.75 | -84.39 | b1-p3-17
-Kobe, Japan | 34.69 | 135.20 | b1-p3-20
+Kobe, Japan | 34.69 | 135.20 | b1-p3-20 b2-p2-63
 Winchester, England | 51.06 | -1.31 | b2-p1-02
 Dubrovnik, Croatia | 42.65 | 18.09 | b2-p1-05
 Lake Nyos, Cameroon | 6.44 | 10.30 | b2-p1-06
@@ -181,6 +181,8 @@ Warsaw, Poland | 52.23 | 21.01 | b2-p1-11
 Dawson City, Canada | 64.06 | -139.43 | b1-p1-52
 Aberystwyth, Wales | 52.42 | -4.08 | b2-p1-58
 Oyster Bay, New York | 40.87 | -73.53 | b2-p1-55
+Codfish Island, New Zealand | -46.77 | 167.63 | b2-p2-62
+Djenné, Mali | 13.91 | -4.56 | b2-p2-64
 Gimli, Canada | 50.63 | -96.99 | b2-p1-14
 Halifax, Canada | 44.65 | -63.57 | b2-p1-15
 Hanoi, Vietnam | 21.03 | 105.85 | b2-p1-16

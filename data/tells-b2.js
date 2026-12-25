@@ -1012,4 +1012,25 @@ EI.missions(`
 ~ Did he make a mistake? | Ông ấy đo sai chăng?
 ~ Maybe not. | Có lẽ không.
 ~ Scientists looked at old numbers from America, and it seems that we are really getting a bit cooler. | Các nhà khoa học xem lại số liệu cũ ở Mỹ, và có vẻ ta thật sự đang mát hơn một chút.
+# b2-p2-62
+~ There is a big green bird in New Zealand that cannot fly, and he loves people. | Ở New Zealand có một con chim to màu xanh lá không biết bay, và nó yêu con người.
+~ I mean, he really loves them! | Ý mình là, yêu thật sự!
+~ When he was a baby, he was very ill, and only people looked after him. | Hồi còn nhỏ, nó ốm nặng, và chỉ có con người chăm nó.
+~ So he thinks that he is one of us. | Nên nó nghĩ nó là một người trong chúng ta.
+~ One day, he climbed onto a man’s head, and thirty million people watched the video. | Một hôm, nó trèo lên đầu một người đàn ông, và ba mươi triệu người đã xem đoạn phim.
+~ He will never be a father, but now children everywhere know his name, and that helps all the other birds. | Nó sẽ không bao giờ làm bố, nhưng giờ trẻ con khắp nơi biết tên nó, và điều đó giúp tất cả những con chim khác.
+# b2-p2-63
+~ The man who made the karaoke machine could not read music. | Người làm ra máy karaoke không biết đọc nhạc.
+~ He played the drum in bars, and he waited for people who sang badly. | Ông chơi trống trong quán bar, và chờ những người hát dở.
+~ Then he put a tape player, a microphone and a coin box together, and at first nobody wanted to sing. | Rồi ông lắp một máy phát băng, một micro và một hộp nhận xu lại với nhau, và lúc đầu không ai muốn hát.
+~ He asked a young woman to go first, and after that, nobody wanted to stop! | Ông nhờ một cô gái hát trước, và sau đó không ai muốn dừng!
+~ The big companies copied his idea, and he got nothing for it. | Các công ty lớn làm theo ý tưởng của ông, và ông không được đồng nào.
+~ But he says that he is happy, because the whole world is singing. | Nhưng ông nói ông vui, vì cả thế giới đang hát.
+# b2-p2-64
+~ There is a very big building in Africa, and it is made of mud. | Ở châu Phi có một công trình rất lớn, và nó làm bằng bùn.
+~ Every year, the rain takes a little of it away. | Mỗi năm, mưa lấy đi của nó một ít.
+~ So one morning a year, the whole town comes and puts new mud on the walls by hand. | Nên mỗi năm một buổi sáng, cả thị trấn tới và dùng tay đắp bùn mới lên tường.
+~ The boys run with the mud, the girls run with the water, and it is a race! | Con trai chạy chở bùn, con gái chạy chở nước, và đó là một cuộc đua!
+~ They could build a strong new wall, and then nobody would have to work. | Họ có thể xây một bức tường mới thật chắc, và sẽ không ai phải làm nữa.
+~ But then nobody would have that morning, either. | Nhưng khi đó cũng sẽ không ai còn buổi sáng ấy.
 `);

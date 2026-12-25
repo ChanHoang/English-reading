@@ -1202,3 +1202,10 @@ Yêu cầu của chủ dự án và cách làm:
 
 - b2-p1-55 vốn là danh sách khác biệt chính tả. Thay bằng chuyện Theodore Roosevelt ra lệnh viết “thru”, “altho” năm 1906. Giữ mã bài, 22 từ mục tiêu, và phần chọn một chuẩn cho báo cáo ở cuối bài.
 - Đánh dấu lần gặp thứ hai cho sáu từ A2, vì chuyện chứa lần gặp cũ đã bị thay (laptop, rubbish, bin, queen, furniture, towel).
+
+## 123. v0.48: ba chuyện mới và tám mạch chuyện mới (2026-12-26)
+
+- Ba chuyện B2 · Pass 2 (62–64): vẹt kakapo Sirocco, người làm ra máy karaoke, thị trấn Djenné trát lại thánh đường. Không có từ mới; mỗi chuyện gặp lại sáu, bảy từ B2 mới chỉ có ở một bài.
+- Chuyện Djenné kể quy định nam nữ và chuyện khủng bố như nguồn ghi, không phán xét.
+- Mạch chuyện từ 20 lên 28: thêm All Alone, Who Really Won?, Why Things Fall Down, Why Do We Sing?, You Have Mail, Try It on Yourself, It Looked So Real, Many Hands. Trước đó hơn một nửa số chuyện chưa thuộc mạch nào.
+- Trên điện thoại, danh sách mạch chuyện hiện gọn (ảnh nhỏ bên trái), mạch đang đọc dở lên đầu.

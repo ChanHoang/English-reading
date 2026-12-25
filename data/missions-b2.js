@@ -1401,4 +1401,26 @@ chat: Quân
 - No, a television company did it. | Sai: bài không nói vậy.
 + That is mostly a legend. The city council voted for the first fifteen corners in 1971. | Đúng.
 = OK. I will give my page to the newest person in the team and watch what happens.
+# b2-p2-62
+fix: Sirocco is a kakapo, the heaviest [penguin|parrot|horse|fish|Kakapo là loài vẹt nặng nhất.] in the world. When he was three weeks old, he could hardly breathe, so he was cared for by hand. Because he saw only human faces, he later fell in love with [dogs|people|trees|cats|Nó chỉ yêu con người.]. In 2009, he climbed onto the [boat|head|car|table|Nó leo lên đầu ông.] of a zoologist, and millions of people watched the video.
+The next year, the prime minister gave him a job: he became the official spokesbird for [schools|nature|sport|music|Phát ngôn viên của thiên nhiên.].
+# b2-p2-63
+ev: Inoue gets the big drum in the school band. / He records a tape for the president of a small company. / Nobody wants to sing to the machines in the bars. / About two hundred places in Kobe have a machine. / He gets a funny prize for peace in America.
+chat: Quốc
+> We made a small tool for our gauge, and now two other teams have copied it! Should I be angry?
++ In 1971, a drummer made a karaoke machine and never got a patent. Today he says that he has no regrets. | Đúng: Inoue nghĩ có bằng sáng chế thì ý tưởng không đi xa như vậy.
+- Yes. The inventor of karaoke stopped all the copies in court, and that is why the machine is so cheap today. | Sai: ông không kiện ai.
+- No. Nobody has ever copied a good idea, so you must be wrong. | Vô lý.
+> Did he at least get rich?
+- Yes, every company in the world still pays him for each song. | Sai: họ không phải trả ông một yên nào.
++ Not from the invention. The big companies did not have to pay him a single yen. | Đúng.
+- No, because the machine never worked, and all the bars in Kobe sent it back to him. | Sai: một năm sau đã có hai trăm quán dùng.
+> At first nobody wants to use our tool, either.
+- Then throw it away. A good tool needs no help. | Sai: chuyện cho thấy điều ngược lại.
+- Pay people to use it every day, as he did in the bars. | Sai: bài không nói ông trả tiền cho khách.
++ He asked a young woman to sing first. Let somebody show it, and the others will try. | Đúng: sau cô, ai cũng muốn thử.
+= Good idea. I will ask Hoa to use it in front of everybody tomorrow.
+# b2-p2-64
+fix: The Great Mosque of Djenné is the largest building of [glass|mud-brick|wood|steel|Công trình gạch bùn lớn nhất thế giới.] in the world. Every year, the [wind|rain|sun|river|Mưa làm trôi lớp bùn bên ngoài.] washes away a little of its skin, so the whole town puts it back by hand. The men and boys carry the mud, and the women and girls carry the [food|water|wood|sand|Phụ nữ và con gái chở nước từ sông.].
+In 2018, there was danger near the town, but the people did not [start|cancel|pay for|enjoy|Họ không hủy lễ hội.] the festival, and the work was finished in one day.
 `);

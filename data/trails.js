@@ -281,4 +281,104 @@ b2-p2-55 | Tin cuối cùng từ Greenland là một đám cưới.
 b2-p2-59 | Một câu khắc trên đá, và những đứa trẻ thuộc lòng nó.
 ? The people were gone, but … was still there ; Nobody wrote it down, so … ; In a thousand years, people will find …
 ! A cat walked across a book in 1445, and we can still see its feet. Michelangelo made a snowman in 1494, and nothing is left of it but a few words. The Norse people of Greenland disappeared, and their last news is about a wedding. It is strange: we do not choose what stays. Perhaps in a thousand years, somebody will find my measuring reports and wonder who I was.
+
+# alone | All Alone | Is it always bad to be alone? | Ở một mình có phải lúc nào cũng buồn?
+= Một cái cây, một con rùa, một con vẹt, một bà thị trưởng không có dân. Người thì buồn, người thì không hề.
+a2-p1-44 | Ông khách sống nhiều năm trong khách sạn, và luôn mở cửa sổ.
+a2-p2-46 | Cái cây gần nhất cách nó bốn trăm ki-lô-mét.
+a2-p2-54 | Bà là thị trưởng, và cũng là toàn bộ dân số.
+b1-p2-21 | Mùa đông nào ông cũng đứng một mình trong kho với cái lông vũ.
+b2-p1-05 | Muốn vào thành phố thì phải đợi ngoài đảo trước đã.
+b2-p1-31 | Con cuối cùng của loài mình, và một người chăm nó bốn mươi năm.
+b2-p2-62 | Nó không cô đơn, chỉ là yêu nhầm loài.
+? He / She was alone because … ; It does not feel lonely when … ; I like to be alone when …
+! Elsie is the only person in her town, but she is not sad. She has a bar, visitors and five thousand books. George the tortoise was the last one of his kind, and nobody could change that. The farmer in Vermont was alone with his snowflakes, and he loved it. So I think that it is not bad to be alone when you have chosen it, or when you have something to take care of.
+
+# win | Who Really Won? | What does it mean to win? | Thắng nghĩa là gì?
+= Có người về đầu mà bị gạch tên, có người về cuối mà cả thế giới nhớ. Bảng kết quả không kể hết chuyện.
+a2-p1-13 | Người về đích đầu tiên trông không mệt chút nào.
+a2-p2-01 | Giày hỏng ngay trước cuộc đua marathon.
+b1-p1-27 | Ai cũng nói không người nào chạy được một dặm dưới bốn phút.
+b1-p1-42 | Huấn luyện viên hét: lên thuyền đi! Cô hét lại: để làm gì?
+b1-p2-10 | Năm 1936, ai là người đầu tiên tới chúc mừng Jesse Owens?
+b1-p2-47 | Anh bơi một mình, và cả khán đài đứng dậy.
+b2-p1-12 | Nhanh nhất từ trước tới nay, mà không được tính là kỷ lục.
+b2-p1-24 | Ông mất huy chương, rồi hoàng hậu gửi cho ông một món quà.
+b2-p1-44 | Đặt một bảng, thắng năm nghìn. Không ai dám tin.
+? He came first, but … ; Nobody remembers who won, because … ; For me, winning means …
+! In 1904, the first man at the finish had come in a car, so he won nothing. In 1908, Dorando Pietri lost because people had helped him, but the queen gave him a cup. Eric from Equatorial Guinea was the slowest swimmer in Sydney, and everybody remembers him. A result is only a number. I think that you win when you do something that you could not do last year.
+
+# fall | Why Things Fall Down | What does a fall teach a builder? | Một cú sập dạy người xây dựng điều gì?
+= Gió, bước chân, một bếp ga, một ít nước. Công trình nào sập cũng để lại một quy định mới.
+a2-p1-09 | Tòa tháp kính mới tinh, và những ô cửa sổ rơi xuống.
+b1-p3-06 | Người ta lái xe tới chỉ để cảm thấy cây cầu nhún.
+b2-p1-04 | Cây cầu mới mở hai ngày đã phải đóng.
+b2-p1-08 | Cứu cái tháp, nhưng đừng làm nó thẳng.
+b2-p1-40 | Có người đã thấy thép cong từ nhiều tuần trước.
+b2-p2-24 | Cây cầu dài nhất thế giới và một đêm bão.
+b2-p2-43 | Một vụ nổ nhỏ trong bếp, và cả góc tòa nhà.
+b2-p2-60 | Trước đó, người ta tính sẵn số thợ sẽ chết.
+b2-p3-06 | Bức tượng nổi tiếng tự ăn mình từ bên trong.
+? The builders had forgotten … ; After the accident, the rule was … ; Before we start, we should ask …
+! The engineer of the Tay Bridge had not thought enough about the wind. In Quebec, they made the bridge longer, but nobody counted the weight again. In London, a small explosion in one kitchen took down a whole corner of a tower. In each story, something changed or something was missing, and nobody checked. A fall teaches builders to ask one more question: what happens if this part fails?
+
+# music | Why Do We Sing? | Why do people need music? | Vì sao con người cần âm nhạc?
+= Một cây đàn hỏng, một cái sàn rung, một đêm Giáng sinh giữa chiến tranh, và một người hát dở.
+a2-p1-31 | Hai buổi hòa nhạc trong một ngày, để cứu người đói.
+a2-p1-50 | Nghệ sĩ nổi tiếng, và cây đàn piano không ai muốn chơi.
+a2-p2-20 | Cô chơi trống giỏi nhất nhì thế giới, và cô không nghe được.
+b1-p1-43 | Gia đình thật không trốn qua núi như trong phim.
+b1-p1-44 | Bài hát ra đời khi cây đàn trong nhà thờ bị hỏng.
+b2-p1-65 | Một tầng hầm không cửa sổ, nóng như lò.
+b2-p2-63 | Tay trống không biết đọc nhạc nghĩ ra một chiếc hộp.
+? People sang because … ; The music helped them to … ; When I hear music, I …
+! At Christmas in a war, soldiers on two sides sang the same song and came out to meet each other. Evelyn Glennie cannot hear, but she feels music through the floor. In Japan, a drummer built a machine for people who sing badly, and now the whole world uses it. Music does not have to be perfect. I think that we need it because it lets us feel something together, even with strangers.
+
+# post | You Have Mail | What is the strangest thing that you can send? | Thứ lạ nhất có thể gửi đi là gì?
+= Một trái tim cá voi, một đứa bé, viên kim cương lớn nhất, và chính mình.
+a2-p1-03 | Trái tim nặng 180 ki-lô-gam cần vé máy bay riêng.
+a2-p1-36 | Ông mua một trăm con tem và thấy có gì đó sai sai.
+a2-p2-29 | Vé tàu đắt quá, nên bố mẹ dán tem cho con gái.
+b1-p1-23 | Cảnh sát canh một chiếc hộp trên tàu. Viên thật ở đâu?
+b1-p2-46 | Vé máy bay đắt quá, còn thùng gỗ thì rẻ.
+b2-p2-52 | Lá thư tình mà bốn mươi lăm triệu máy tính nhận được.
+? They sent it by post because … ; Nobody checked the box, so … ; I would never send …
+! In 1914, a little girl traveled by mail, with stamps on her coat, because it was cheaper than a train ticket. An Australian sent himself home in a wooden box. The biggest diamond in the world went to London in a simple package, and nobody knew. In every story, the post office did its job very well. The strangest thing that I have ever sent is much smaller: a letter to a friend who lives next door.
+
+# lab | Try It on Yourself | How far may a scientist go? | Nhà khoa học được phép đi xa tới đâu?
+= Uống một ly vi khuẩn, hít thử khí cười, hỏi sáu người tù. Ngày nay nhiều thí nghiệm trong số này bị cấm.
+a2-p2-27 | Bác sĩ, con chồn, và một cái hắt hơi.
+a2-p2-37 | Nha sĩ tự hít khí rồi nhờ bạn nhổ răng mình.
+b1-p1-03 | Một tấm bản đồ, một máy bơm, và một yêu cầu lạ.
+b1-p2-06 | Sáu người tù được đề nghị một cuộc trao đổi.
+b2-p1-03 | Không ai tin anh, nên anh cầm ly lên và uống.
+b2-p1-23 | Bốn người cứu được cậu bé, rồi giận nhau cả đời.
+b2-p1-49 | Mười hai thủy thủ ốm, sáu cặp, và một quả chanh.
+b2-p2-27 | Sống trong hộp đồng để đo từng chút nhiệt của cơ thể.
+? The doctor wanted to prove that … ; Today, this would not be allowed, because … ; It was brave, but …
+! Barry Marshall drank a glass of bacteria because nobody believed him. A dentist tried laughing gas on himself before he used it on his patients. That was dangerous, but it was their own choice. The six prisoners in London did not have a free choice: they could take part or die. I think that a scientist may take a risk with his own body, but he must always ask other people, and they must be able to say no.
+
+# fake | It Looked So Real | Why do clever people believe a fake? | Vì sao người thông minh vẫn tin đồ giả?
+= Máy cờ có người trong bụng, nhà hàng không có bếp, đội quân bơm hơi. Ai cũng thấy, và ai cũng tin.
+b1-p1-29 | Chiếc máy thắng cờ gần như tất cả mọi người.
+b1-p2-16 | Tiếng cười trên TV tới từ một cái hộp có phím.
+b1-p2-45 | Nhà hàng số một London, và một cái nhà kho.
+b2-p1-07 | Muốn khỏi tội, ông phải chứng minh mình là kẻ làm giả.
+b2-p2-19 | Xe tăng, pháo, và mấy cái máy bơm hơi.
+b2-p2-22 | Hóa thạch mà các nhà khoa học mong chờ từ lâu.
+? They believed it because … ; Nobody asked … ; The fake was found when …
+! People looked inside the chess machine and saw wheels, so they believed that it could think. In London, guests wanted a table in a restaurant that did not exist. Scientists had waited for a bone like the one from Piltdown, so they did not look at it closely. I think that clever people believe a fake when it gives them exactly what they want. So when something is too perfect, I look twice.
+
+# together | Many Hands | What can people do only together? | Việc gì chỉ làm được khi có nhiều người?
+= Sáu trăm người cùng vặn một vòng ốc, cả làng cùng ở lại, cả thị trấn cùng trát một bức tường.
+a2-p1-42 | Ngày đầu chỉ có hai người, và một bãi biển ngập nhựa.
+a2-p2-14 | Cả một đất nước bỏ túi nhựa cùng một ngày.
+b1-p1-25 | Hai trăm người đi bộ ba trăm dặm với một chiếc hộp gỗ.
+b2-p1-34 | Dịch tới làng, và cả làng quyết định ở lại.
+b2-p1-62 | Mỗi người chỉ gửi mười xu tới Nhà Trắng.
+b2-p2-17 | Dung nham đi về phía bến cảng. Họ mang máy bơm ra.
+b2-p2-28 | Nâng cả thành phố lên mà cửa hàng vẫn mở cửa.
+b2-p2-64 | Mỗi năm một buổi sáng, ai cũng dính bùn.
+? One person could not … , but together they … ; Everybody did a small part: … ; In my team, we …
+! In Chicago, six hundred men turned big screws at the same time, and a whole building went up. In America, millions of people sent ten cents each, and the money helped to pay for a vaccine. In Djenné, everybody repairs the mosque in one morning. Each person did only a small thing. But the small things had to happen together, at the right time. I think that this is true in a factory, too: one careful worker is not enough.
 `);

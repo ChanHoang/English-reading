@@ -240,6 +240,70 @@ as far as I know | theo tôi biết
 make sense, makes sense | hợp lý
 no worries | không sao đâu
 by the way, BTW | nhân tiện
+# Everyday words in work emails | cách nói thường ngày trong email
+quick one, quick question, quick note | việc nhỏ / câu hỏi nhanh | Người viết báo trước là việc này ngắn.
+dig out, dig it out, dig up | lục tìm lại
+copy me on, copy me in, please copy, cc me on, CC me | thêm vào danh sách nhận email (cc)
+as they are, as it is, as is | nguyên như hiện nay, không sửa gì
+what went wrong, went wrong, go wrong | đã xảy ra lỗi gì, trục trặc
+happening again, happen again | lặp lại lần nữa
+quick turnaround, turnaround time, turnaround | thời gian xử lý xong và trả lại
+much appreciated | rất cảm ơn
+on our end, on our side, from our side, from our end | về phía chúng tôi
+on your end, on your side, from your side, from your end | về phía anh/chị
+no further action needed, no further action required, no further action, no action needed, no action required | không cần làm gì thêm
+reach out, reached out, reaching out | liên lạc
+looks good, look good, looks good to me, LGTM | trông ổn, không có ý kiến gì
+following our call, following up on our call, following our meeting | tiếp theo cuộc gọi / cuộc họp vừa rồi
+any objections, if there are no objections | có ai phản đối không
+action items, action item | việc cần làm, đã phân cho từng người
+heads up, heads-up | báo trước để anh/chị biết
+FYI, for your information | để anh/chị biết | Thường không cần trả lời.
+TBD, to be determined, TBC, to be confirmed | sẽ xác định / xác nhận sau
+ETA | thời gian dự kiến đến hoặc xong
+AOB | việc khác (mục cuối của buổi họp)
+WIP, work in progress | đang làm dở
+N/A | không áp dụng, không có
+re: | về việc
+attn, attn: | gửi tới (người nhận)
+in advance | trước
+sooner rather than later | càng sớm càng tốt
+at this point, at this stage | ở thời điểm này
+for now, for the time being | tạm thời, lúc này
+down the road | về sau này
+last minute, last-minute, at the last minute | vào phút chót
+short notice, on short notice, at short notice | báo gấp, không báo trước lâu
+bandwidth | thời gian và sức để nhận thêm việc
+on track, on schedule | đúng tiến độ
+off track | lệch tiến độ
+bottleneck | chỗ nghẽn làm chậm cả quá trình
+workaround | cách làm tạm để tránh vấn đề
+double check, double-check | kiểm tra lại lần nữa
+walk me through, walk us through, walk you through | giải thích từng bước cho
+clear up, cleared up | làm rõ
+wrap up, wrapped up | kết thúc, làm nốt
+kick off, kick-off, kickoff | khởi động (dự án)
+ramp up, ramp-up | tăng dần sản lượng
+green light, go-ahead, give the go-ahead | sự cho phép bắt đầu
+ballpark figure, ballpark | con số ước chừng
+rule of thumb | quy tắc ước chừng theo kinh nghiệm
+trade-off, tradeoff | được cái này mất cái kia
+worst case, in the worst case | trường hợp xấu nhất
+in a nutshell, in short | nói ngắn gọn
+if so | nếu vậy, nếu có
+if not | nếu không
+if possible, if at all possible | nếu có thể
+if needed, if necessary, as needed | nếu cần
+not urgent, no rush, there is no rush | không gấp
+my bad | lỗi của tôi (thân mật)
+fair enough | có lý, tôi chấp nhận
+sounds good, sounds great | được đấy, tôi đồng ý
+will do | tôi sẽ làm (trả lời một lời nhờ)
+that said, having said that | dù vậy
+either way | cách nào cũng vậy
+on top of that | thêm vào đó
+as far as, as far as I can tell | theo như tôi thấy
+keep in mind, bear in mind, keep in mind that | nhớ rằng
 `);
 
 /* Practice emails, all invented (people, part numbers and companies do not exist): '# subject | what it is about', then one sentence per line 'English | Vietnamese'; '-' starts a new paragraph. */

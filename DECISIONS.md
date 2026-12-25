@@ -973,3 +973,10 @@ Yêu cầu của chủ dự án và cách làm:
 - Không chấm điểm, không giới hạn giờ. Máy không nghe hay đánh giá giọng nói; bản thu không lưu.
 - Người, công ty và con số là tưởng tượng (`data/calls.js` ghi rõ, trang cũng ghi rõ). Cuộc nào đã xong được đánh dấu và đồng bộ.
 - Vocabulary trên điện thoại: hàng nút công cụ kéo ngang, để danh sách từ không bị đẩy xuống.
+
+## 88. v0.32: Check my text cho bài viết ngắn về chuyện đã đọc; Read an email nhận thêm lời nhờ (2026-12-25)
+
+- Bốn đoạn viết mới theo đúng kiểu người học viết sau khi đọc chuyện, kể một chuyến đi, giới thiệu bản thân (169 câu, 160 câu có lỗi). Lần đo đầu, trước khi viết luật: 9/42, 18/44, 15/36, 19/38 câu có lỗi được nhận ra. Sau đó thêm khoảng 130 luật.
+- Kiểm tra báo nhầm: 27.116 câu đúng của web (1–2 báo nhầm) và 112 câu đúng viết riêng (0 báo nhầm).
+- Kết luận không đổi: máy tìm được khoảng một phần ba tới một nửa số câu sai trong một bài hoàn toàn mới. Trang vẫn ghi “Không thấy lỗi” không có nghĩa là không có lỗi.
+- **Read an email**: thêm 65 cách nói thường ngày (turnaround, on our end, heads-up, no rush…); nhận ra việc được giao trong danh sách (“Nam to re-measure…”), câu mệnh lệnh ở đầu câu và “it would be good to…”.

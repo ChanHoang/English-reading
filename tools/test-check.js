@@ -249,7 +249,7 @@ Each cavity have five samples.|Each cavity has five samples.
 The parts which made in China are cheaper.|The parts made in China are cheaper.
 We have a lots of problems.|We have a lot of problems.
 I am a quality engineer, and my work is measure plastic part.|I am a quality engineer, and my work is to measure plastic part.
-In my free time, I am often read book.|In my free time, I often read book.
+In my free time, I am often read book.|In my free time, I am often read books.
 My company is in a industrial zone near Hanoi.|My company is in an industrial zone near Hanoi.
 I called to the mold maker and he told that he will fix it.|I called the mold maker and he told that he will fix it.
 He come to our factory in the afternoon.|He comes to our factory in the afternoon.
@@ -431,7 +431,7 @@ He is the most tall person in our team.|He is the tallest person in our team.
 We can not found the root cause.|We cannot find the root cause.
 My English is not good enough for join the meeting.|My English is not good enough to join the meeting.
 After finish the test, please send me the data.|After finishing the test, please send me the data.
-All of parts are passed.|All parts are passed.
+All of parts are passed.|All the parts are passed.
 How to solve this problem?|How do I solve this problem?
 The size is increased 0.05 mm compare with last time.|The size is increased 0.05 mm compared with last time.
 We have many works to do this week.|We have a lot of work to do this week.
@@ -551,7 +551,115 @@ The explain in this email is not clear.|The explanation in this email is not cle
 He gave me a good advise.|He gave me some good advice.
 This job is very stress.|This job is very stressful.
 We need to make a decide today.|We need to make a decision today.
-The compare between two methods is in the table.|The comparison between two methods is in the table.`.split('\n').map(l => l.split('|')); let miss = 0;
+The compare between two methods is in the table.|The comparison between two methods is in the table.
+I like this story because it is very meaning.|I like this story because it is very meaningful.
+If I was her, I will move to a big city.|If I were her, I would move to a big city.
+I never heard about this town before.|I have never heard of this town before.
+Her husband was died in 2004.|Her husband died in 2004.
+She opened a library for remember him.|She opened a library to remember him.
+Many tourist come to visit her every year.|Many tourists come to visit her every year.
+I learned that we don't need many thing to be happy.|I learned that we don't need many things to be happy.
+Many people believed it and called to the BBC.|Many people believed it and called the BBC.
+They asked where can they buy the tree.|They asked where they could buy the tree.
+I was laughed a lot when I read this story.|I laughed a lot when I read this story.
+It is a lesson that we should not believe everything in television.|It is a lesson that we should not believe everything on television.
+People should to check before share.|People should check before share.
+The church was moved because the ground is sink.|The church was moved because the ground is sinking.
+It weight 672 tons.|It weighs 672 tons.
+All people in the town came out for watching.|All people in the town came out to watch.
+Even the king also came there.|Even the king came there.
+If the mine closed, many people will lose their job.|If the mine closed, many people would lose their job.
+So they decided move the town.|So they decided to move the town.
+The quiet room is a room where have no sound.|The quiet room is a room where there is no sound.
+Someone said nobody can stay there more 45 minutes.|Someone said nobody can stay there more than 45 minutes.
+But it is not truth.|But it is not true.
+At night, I have to close all of window to sleep.|At night, I have to close all the windows to sleep.
+After read this story, I love the silence more.|After reading this story, I love the silence more.
+I recommend this story for who like science.|I recommend this story for people who like science.
+It teached me many new words.|It taught me many new words.
+This story is talk about a man who invented a new plate.|This story talks about a man who invented a new plate.
+He is work in a glass company in America.|He is working in a glass company in America.
+One day, the oven too hot and he worried so much.|One day, the oven is too hot and he worried so much.
+He was very surprise with the result.|He was very surprised with the result.
+Then the company used this material for make plates.|Then the company used this material to make plates.
+Now many families in the world use it for cook.|Now many families in the world use it to cook.
+I think lucky is also important in science.|I think luck is also important in science.
+The elephant can call each other by name.|The elephants can call each other by name.
+It is so amazing thing that I ever read.|It is such an amazing thing that I ever read.
+I wonder is my dog know my name or not.|I wonder if my dog knows my name or not.
+My grandmother had a dog, it lived with her since ten years.|My grandmother had a dog, it lived with her for ten years.
+In the past, people didn't had the internet.|In the past, people didn't have the internet.
+But sometimes I feel miss the old time.|But sometimes I miss the old time.
+The story make me think of my father.|The story makes me think of my father.
+I grew up in a village which very far from the city.|I grew up in a village which is very far from the city.
+There didn't have electricity until 1995.|There wasn't any electricity until 1995.
+At night we often sat together and telling stories.|At night we often sat together and told stories.
+Those day was poor but happy.|Those days was poor but happy.
+I hope my son can understands that.|I hope my son can understand that.
+The man in the story didn't give up although he failed many time.|The man in the story didn't give up although he failed many times.
+If he gave up, we will not have this machine today.|If he gave up, we would not have this machine today.
+I should learn from him the patient.|I should learn patience from him.
+Last year I failed my exam and I felt very disappointed about myself.|Last year I failed my exam and I felt very disappointed with myself.
+My friend encourage me to try again.|My friend encourages me to try again.
+This year I am study harder than before.|This year I am studying harder than before.
+I set a goal is reading one story each day.|I set a goal: reading one story each day.
+Sometime I am too tired to read it.|Sometimes I am too tired to read it.
+However, I still try open the book.|However, I still try to open the book.
+It is not matter if I read slowly.|It does not matter if I read slowly.
+The importance is do it every day.|The important thing is to do it every day.
+My vocabulary is increase day by day.|My vocabulary is increasing day by day.
+I feel more confident when speak with foreigners.|I feel more confident when speaking with foreigners.
+I am looking forward to read the next story.|I am looking forward to reading the next story.
+Thank you for write these stories.|Thank you for writing these stories.
+The end is very surprising, I can't believe my eye.|The end is very surprising, I can't believe my eyes.
+My wife was very tire but she didn't complained.|My wife was very tired but she didn't complained.
+The receptionist was friendly, she gave to us a map.|The receptionist was friendly, she gave us a map.
+We could to see the sea from the window.|We could see the sea from the window.
+It was the most beautiful sunrise what I have ever seen.|It was the most beautiful sunrise that I have ever seen.
+My son was exciting because he saw a crab.|My son was excited because he saw a crab.
+We ate many seafood and it was not so expensive.|We ate a lot of seafood and it was not so expensive.
+I took more than hundred photos.|I took more than a hundred photos.
+The seller was honest, she returned the money to me when I paid too many.|The seller was honest, she returned the money to me when I paid too much.
+I was forgot my hat in the taxi.|I forgot my hat in the taxi.
+He didn't want take any money.|He didn't want to take any money.
+I hope I can come back there again in the future.|I hope I can come back there in the future.
+If I have more money, I would stay longer.|If I had more money, I would stay longer.
+It was a trip which I will remember it forever.|It was a trip which I will remember forever.
+Now I must work hard to save the money for next trip.|Now I must work hard to save the money for the next trip.
+Do you ever been there?|Have you ever been there?
+Please tell to me about your trip too.|Please tell me about your trip too.
+I am waiting your answer.|I am waiting for your answer.
+Yesterday I was had a job interview.|Yesterday I had a job interview.
+The interviewer asked me why did I leave my old job.|The interviewer asked me why I left my old job.
+I said that I want find a new challenge.|I said that I want to find a new challenge.
+I answered since 3 years.|I answered: for 3 years.
+Then she gave me a drawing and asked me explain the tolerance.|Then she gave me a drawing and asked me to explain the tolerance.
+She smiled and said that it is a good answer.|She smiled and said that it was a good answer.
+I hope I will be pass the interview.|I hope I will pass the interview.
+I have 28 years old.|I am 28 years old.
+I am working like an accountant in a big company.|I am working as an accountant in a big company.
+Everyday I wake up at 6 o'clock and go to work by bus.|Every day I wake up at 6 o'clock and go to work by bus.
+The bus is always crowd in the morning.|The bus is always crowded in the morning.
+Sometime I have to stand all the way.|Sometimes I have to stand all the way.
+I like my job because my coworkers is friendly.|I like my job because my coworkers are friendly.
+My boss expects from us a lot.|My boss expects a lot from us.
+Last month I must work until 9 pm for a week.|Last month I had to work until 9 pm for a week.
+I was so exhausted that I sleep in the bus.|I was so exhausted that I slept in the bus.
+My husband angry with me because I came home late.|My husband was angry with me because I came home late.
+He cooks dinner for our children everyday.|He cooks dinner for our children every day.
+Our daughter is learn in grade 3.|Our daughter is learning in grade 3.
+The water is very clean and cold in there.|The water is very clean and cold there.
+I want to learn English because I want to traveling around the world.|I want to learn English because I want to travel around the world.
+I can not remember the new words.|I cannot remember the new words.
+Then a friend introduced me this website.|Then a friend introduced this website to me.
+My listening is still not good, I must listen many time.|My listening is still not good, I must listen many times.
+I think the most important is we don't give up.|I think the most important thing is that we don't give up.
+I make mistakes about verb very often.|I make mistakes with verbs very often.
+For example, I forget add s.|For example, I forget to add s.
+I wish I can visit London.|I wish I could visit London.
+Do you have any advice to me?|Do you have any advice for me?
+What should I do for improving my speaking?|What should I do to improve my speaking?
+Thank you very much for your listening.|Thank you very much for listening.`.split('\n').map(l => l.split('|')); let miss = 0;
 PAIRS.forEach(([w, r]) => { const x = EI.check(w).filter(q => q.n), got = x.length ? EI.checkFix(w, x[0]) : ''; if (got !== r) { miss++; console.log('PAIR ' + w + ' -> ' + (got || '(no remark)') + ' ; expected ' + (r || '(no remark)')); } });
 console.log(PAIRS.length - miss + ' of ' + PAIRS.length + ' typical sentences');
 console.log('false alarms ' + bad + ' in ' + n + ' correct sentences (' + (bad / n * 100).toFixed(2) + '%), hits ' + hit + ' of ' + all + ' wrong sentences');

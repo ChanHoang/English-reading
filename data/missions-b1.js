@@ -1207,4 +1207,20 @@ chat: Long
 - No, the box went to Tokyo. | Sai: anh tới Perth.
 - Yes, and he paid the airline the next day. | Sai: anh không trả tiền.
 = OK, I will take the slow bus. And I will send my mother a message at every stop.
+# b1-p2-47
+ev: Eric breaks his arm in a basketball game. / A fisherman shows him how to use his legs. / He sees a fifty-meter pool for the first time. / The other two swimmers are sent away. / He touches the wall, and the whole place stands up.
+chat: Trang
+> I have to give a talk in English next week. I am not ready. I will tell them that I am ill.
++ Go anyway! Eric Moussambani was not ready for the Olympic Games, and people still love him. | Đúng: anh vẫn xuống nước và bơi tới đích.
+- Good idea. Eric Moussambani told them that he was ill, and he won. | Sai: anh có bơi.
+- Then go to Sydney first. The pools there are better. | Vô lý.
+> Did he win?
+- Yes, he was the fastest swimmer of the Games. | Sai: anh chậm nhất.
++ He was the only one left in his race, and he was very slow. But he finished. | Đúng: hai người kia xuất phát quá sớm.
+- No, a judge stopped him after fifty meters. | Sai: anh bơi hết một trăm mét.
+> And did anybody help him?
++ Yes. A coach from another team gave him goggles and showed him how to turn. | Đúng: một huấn luyện viên Nam Phi.
+- No, everybody laughed until the end. | Sai: sau đó cả khán đài hò reo.
+- Yes, the judges pushed him to the wall. | Sai: bài không nói vậy.
+= OK, I will do it. But you must sit in the first row and shout.
 `);

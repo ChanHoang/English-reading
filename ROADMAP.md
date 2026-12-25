@@ -211,3 +211,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.46** (2026-12-26): năm bài A2 dạng danh sách thay bằng năm chuyện thật (Everts ở Yellowstone, hai du khách và Nữ hoàng, nửa tờ vé số, đội một người, Liquid Paper); Check my text thêm khoảng 25 luật, bớt báo nhầm.
 - **v0.46.1** (2026-12-26): ba chuyện mới (mèo trưởng ga Tama, nhà hàng không có thật, người tự gửi mình về nhà); đánh dấu thêm lần gặp thứ hai cho khoảng 75 từ; sửa hai bản dịch.
 - **v0.46.2** (2026-12-26): ví dụ và câu hỏi ngữ pháp A2 lấy từ các chuyện hiện có (trước đây vẫn nói về mười chuyện đã thay); xem lại 410 ảnh, đổi 12 ảnh sai chủ đề, thẻ chuyện không còn cắt mất đầu người.
+- **v0.46.3** (2026-12-26): bốn chuyện mới: người bơi chậm nhất Thế vận hội, bộ phim biến mất, tín hiệu từ nhà bếp, hai triệu câu trả lời sai.

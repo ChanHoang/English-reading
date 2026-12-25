@@ -29,6 +29,7 @@ b2-p1-43 | Đêm trước giờ phóng, các kỹ sư nói “trời quá lạnh
 b2-p2-35 | Lá thư đã gửi, tấm bản đồ đã vẽ. Không ai ghép hai thứ lại.
 b2-p2-44 | Vết nứt rộng bằng bàn tay, và một cuộc họp vào buổi chiều.
 b2-p2-45 | Một hành khách thấy vết nứt cạnh cửa rồi tự nhủ: chắc họ biết rồi.
+b2-p2-56 | Danh sách lỗi trống trơn, và đó chính là lời cảnh báo.
 ? People did not listen because … ; In one story …, but in the other … ; If I saw a problem at work, I would …
 ! In Vienna, a doctor asked other doctors to wash their hands. He had good numbers, but most of them did not believe him. In New York, an engineer found a mistake in his own tall building. He told people, and workers fixed it at night. I think the difference is fear. People ignore a warning when it says that they were wrong. If I find a problem, I will show a picture and a number, not only my opinion.
 
@@ -152,6 +153,7 @@ b1-p3-20 | Tờ chứng nhận nói “đạt”. Tấm kim loại thì không.
 b2-p1-68 | Công thức cân nặng nổi tiếng không phải do bác sĩ nghĩ ra.
 b2-p3-04 | Thí nghiệm ai cũng trích dẫn, và dữ liệu gốc nằm trong thư viện.
 b2-p3-12 | Số liệu thử nghiệm được sửa cho đẹp trong nhiều năm.
+b2-p2-58 | Hai triệu câu trả lời thật thà, một kết luận sai.
 ? The number was true, but … ; I would ask who … ; Before I believe a report, I want to see …
 ! Florence Nightingale counted the soldiers who died and showed why. Two researchers asked doctors about smoking for fifty years, and they found a clear answer. These numbers are strong because the people counted carefully and showed how they did it. I do not believe a number when nobody can tell me where it comes from. In a report, I always want to see the date, the tool and the name.
 

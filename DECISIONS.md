@@ -1158,3 +1158,9 @@ Yêu cầu của chủ dự án và cách làm:
 - Ảnh được lấy tự động từ kết quả tìm kiếm đầu tiên, nên đã xem lại cả 410 ảnh một lượt: 12 ảnh không đúng chuyện (bàn làm việc, Balmoral, máy chữ, mèo trên sách…) có từ khóa tìm mới.
 - Ảnh dọc bị cắt mất đầu người trong thẻ chuyện: khoảng 30 ảnh nay giữ phần trên (danh sách `TOP` trong `tools/fetch-images.py`).
 - “Publish site” hỏng hai lần trong đêm vì GitHub không thấy gói vừa tải lên; quy trình nay tự thử lại sau 45 giây.
+
+## 116. v0.46.3: bốn chuyện mới cho các từ ít gặp (2026-12-26)
+
+- b1-p2-47 (Eric Moussambani, Sydney 2000), b2-p2-56 (Toy Story 2 bị xóa, bản sao lưu hỏng), b2-p2-57 (tín hiệu lạ ở Parkes là lò vi sóng), b2-p2-58 (thăm dò Literary Digest 1936). Ba bài B2 đều nói về đo lường, mẫu và kiểm chứng, gần với công việc của người học.
+- Bài Literary Digest nói rõ lời giải thích quen thuộc (danh bạ điện thoại) chỉ đúng một nửa, theo nghiên cứu năm 2012.
+- Bài B2 Pass 2 mới dài khoảng 900–980 từ, ngắn hơn hướng dẫn cũ (1.000–1.300), để học xong trong một lần ngồi.

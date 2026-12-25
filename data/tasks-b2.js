@@ -834,4 +834,22 @@ q: Where did the number 37 come from? | From a German physician who worked in Le
 q: What is the average today? | It is a little lower, about 36.6 degrees. | does
 q: Did he simply measure badly? | Perhaps not. Our bodies may really be cooler now. | was
 num: 1868 = the year of the German book | 36.8 = the mean temperature in the study from 1992 | 677,423 = the measurements that the Stanford team used | 157 = the years of measurement | 0.5 = the change between morning and evening in degrees, more or less
+# b2-p2-56
+note: Your team wants to trust a new backup. Tell this story in the meeting.
+n: one command · remove · 90 percent · of · film = One command removed 90 percent of the film.
+n: tapes · be · full · but · nobody · notice = The tapes were full, but nobody noticed.
+n: only · good copy · be · in · house · of · Galyn Susman = The only good copy was in the house of Galyn Susman.
+num: 150 = the people who worked on the film | 2,000 = the pictures that the team tested first | 70,000 = the files that a program could compare | 30,000 = the files for human eyes | 9 = the months for the new version
+# b2-p2-57
+ask: An astronomer at Parkes
+q: How did you know that the source was close? | All thirteen receivers saw it at the same time. A star is seen by one or two. | does
+q: Why didn't the first tests work? | We waited until the oven had finished. Hungry people don't wait. | was
+q: Were you looking for aliens? | No, that was only in the newspapers. We knew that the signals came from nearby. | did
+num: 64 = the width of the dish in meters | 13 = the receivers of the telescope | 11 = the perytons in the old recordings, more or less | 2.4 = the gigahertz of a microwave oven | 2015 = the year when the answer was found
+# b2-p2-58
+ask: A teacher of statistics
+q: How could two million people be wrong? | They were not wrong. They were just not like the rest of the country. | was
+q: Did the telephone book cause the mistake? | Only a part of it. The people who didn't answer were a bigger problem. | was
+q: What did Gallup do better? | He asked fewer people, but he chose them so that they looked like the country. | was
+num: 10 million = the cards that were sent | 57 = the percent that the magazine gave to Landon | 61 = the percent that Roosevelt got, almost | 50,000 = the people that Gallup asked | 46 = the states that Roosevelt won
 `);

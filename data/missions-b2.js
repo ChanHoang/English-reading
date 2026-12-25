@@ -1344,4 +1344,26 @@ chat: Vy
 - No, they all moved to America. | Sai: bài không nói vậy.
 + Nobody knows. Perhaps many of them simply left, a few on every ship. | Đúng: một trong các giả thuyết.
 = OK, I will get the certificate. In six hundred years, a historian may thank me.
+# b2-p2-56
+ev: A short command removes most of the film. / The backup tapes bring back a version with old files. / Susman remembers the computer in her house. / A dozen people compare thirty thousand files by hand. / The studio decides to make most of the film again.
+chat: Hoàng
+> Our backup system has been green for two years. We can relax.
++ Has anyone ever restored a file from it? At Pixar, the list of errors was empty too, because the disk was full. | Đúng: danh sách lỗi trống không có nghĩa là không có lỗi.
+- Great. If the light is green, the files are always there. | Sai: ở Pixar mọi thứ cũng có vẻ ổn.
+- Then buy a bigger green light. | Vô lý.
+> What did they lose?
+- One picture of a hat, and nothing else. | Sai: khoảng chín mươi phần trăm bộ phim.
+- The names of the actors, but the film was safe. | Sai: bài không nói vậy.
++ About ninety percent of a film, until somebody remembered a computer at home. | Đúng: máy của Galyn Susman.
+> I hope they found the person who typed the command and fired him.
+- They did, on Monday morning. | Sai: không ai mất việc.
++ They didn't look for him. They asked why one command could do so much. | Đúng: họ sửa hệ thống.
+- They couldn't, because he had left with the tapes. | Sai: bài không nói vậy.
+= Right. On Friday I will delete a test file, and we will see who can bring it back.
+# b2-p2-57
+fix: For years, the big telescope at Parkes recorded strange signals. All thirteen receivers saw them at once, so the source had to be [far away|near|broken|a star|Sao thật chỉ được một hay hai bộ thu nhìn thấy.]. A second instrument showed strong waves at the same moment, and their frequency was that of a [car radio|microwave oven|police light|telephone|Khoảng 2,4 gigahertz.].
+The first tests found nothing, because the team let the ovens [explode|finish|cool down|disappear|Người ta thật ra hay mở cửa sớm.]. In March 2015, they opened the door too [slowly|early|loudly|wide|Cửa mở khi lò còn chạy thì một chút năng lượng thoát ra.], and the signals came back. The scientists had never believed in messages from [farmers|aliens|students|pilots|Đó là chuyện báo chí viết.], but many newspapers said so.
+# b2-p2-58
+fix: In 1936, a magazine sent a questionnaire to ten million people, and more than two million [disappeared|answered|voted twice|complained|Hơn hai triệu tấm thẻ quay về.]. It said that [Roosevelt|Landon|Gallup|Kansas|Tạp chí đoán Landon thắng với 57 phần trăm.] would win easily, but it was wrong. Its addresses came from telephone books, car registers and clubs, so [poor|rich|old|tall|Người nghèo không có điện thoại, ô tô hay thẻ hội viên.] people were missing.
+Even more important, the people who were [happy|angry|busy|young|Người muốn thay đổi thì đi tìm cây bút.] with the government answered more often than the others. George Gallup asked only about 50,000 people, but he chose them [quickly|carefully|by telephone|at night|Đúng tỉ lệ giàu nghèo, nam nữ, nghề nghiệp.], and he had the right winner.
 `);

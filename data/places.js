@@ -3,7 +3,7 @@
    Checked by tools/check-content.js: every story except Career is on the map exactly once. */
 EI.places(`
 Corning, New York | 42.14 | -77.05 | a2-p1-01
-New York | 40.71 | -74.01 | a2-p1-02 b1-p1-26 b1-p1-42 b1-p2-08 a2-p2-15 a2-p3-16 b1-p1-11 b1-p1-17 b1-p2-03 b1-p2-30 a2-p2-32 b2-p1-52 b2-p2-09 b2-p2-48
+New York | 40.71 | -74.01 | a2-p1-02 b2-p2-58 b1-p1-26 b1-p1-42 b1-p2-08 a2-p2-15 a2-p3-16 b1-p1-11 b1-p1-17 b1-p2-03 b1-p2-30 a2-p2-32 b2-p1-52 b2-p2-09 b2-p2-48
 Newfoundland, Canada | 49.5 | -57.8 | a2-p1-03 a2-p1-18
 New Jersey | 40.49 | -74.44 | a2-p1-04 b2-p1-35 b2-p1-54 b2-p2-32 b1-p2-23 b1-p3-08
 Amsterdam | 52.37 | 4.90 | a2-p1-05 b2-p1-07 a2-p2-53
@@ -142,7 +142,9 @@ Salzburg, Austria | 47.80 | 13.04 | b1-p1-43 b1-p1-44
 Troy, Ohio | 40.04 | -84.20 | b1-p1-46
 Pueblo, Colorado | 38.25 | -104.61 | b1-p1-47
 Monaco | 43.74 | 7.42 | b1-p1-48
-Sydney, Australia | -33.87 | 151.21 | b1-p1-49 b1-p2-18
+Sydney, Australia | -33.87 | 151.21 | b1-p1-49 b1-p2-18 b1-p2-47
+Parkes, Australia | -33.00 | 148.26 | b2-p2-57
+Richmond, California | 37.93 | -122.35 | b2-p2-56
 Seattle | 47.61 | -122.33 | b1-p1-50
 New Orleans | 29.95 | -90.07 | b1-p1-51
 Lascaux, France | 45.05 | 1.17 | b1-p2-05

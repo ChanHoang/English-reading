@@ -708,4 +708,10 @@ n: Reg · not have · money · for · ticket = Reg did not have the money for a 
 n: his friend · build · box · with · holes · and · belts = His friend built a box with holes and belts.
 n: he · sit · in · fog · for · 24 hours · before · plane · leave = He sat in the fog for 24 hours before the plane left.
 num: 350 = the price of a ticket in pounds | 24 = the hours that he waited in the fog | 4 = the hours in the sun in Bombay | 60 = the hours of the whole trip in the box | 75 = the height of the box in centimeters
+# b1-p2-47
+ask: A guide at the pool in Sydney
+q: How long did he train before the Games? | Only a few months, in a small hotel pool and in the river. | was
+q: Why was he alone in the water? | The other two swimmers started too early, so the judges sent them away. | did
+q: What does he do now? | He works for an oil company and coaches the young swimmers of his country. | is
+num: 22 = his age in Sydney | 50 = the length of the pool in meters | 17,000 = the people who watched him | 52.72 = the seconds after the first minute | 57 = the seconds that he needed four years later, or a little less
 `);

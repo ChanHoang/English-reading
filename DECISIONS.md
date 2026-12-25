@@ -990,3 +990,7 @@ Yêu cầu của chủ dự án và cách làm:
 
 - Một đoạn viết thứ năm (30 câu, 23 câu có lỗi) lần đo đầu chỉ được 4/23. Vì vậy con số trung thực cho một bài hoàn toàn mới là từ khoảng một phần sáu tới một nửa, tùy đề tài. Đã thêm hơn 20 luật, trong đó có luật chung “the / my + danh từ số ít + động từ thiếu -s”.
 - Word families lấy nghĩa theo đúng loại từ (fly động từ = bay, không phải con ruồi) và ưu tiên câu dùng -ed, -ing như tính từ.
+
+## 91. v0.32.3: Check my text cho email gửi khách (2026-12-25)
+
+- Đoạn viết thứ sáu, một email dài gửi khách (30 câu, 27 câu có lỗi): lần đo đầu 7/27. Đã thêm khoảng 30 luật (update on, still have not received, would like to, suggest + V-ing, thiếu be sau because / if, đơn vị tăng giảm…).

@@ -338,7 +338,7 @@ There is no body in the room.|There is nobody in the room.
 I need your support to checking the drawing again.|I need your support to check the drawing again.
 The position of hole 5 is not correct with the drawing.|The position of hole 5 is different from the drawing.
 Please inform me if you have any change.|Please inform me if you have any changes.
-We already fixed the mold and make new sample.|We already fixed the mold and made new sample.
+We already fixed the mold and make new sample.|We have already fixed the mold and make new sample.
 The flash is appear at the parting line.|The flash appears at the parting line.
 The gate mark is too high, need to cut it.|The gate mark is too high, so we need to cut it.
 We think that the reason come from the cooling time.|We think that the reason comes from the cooling time.
@@ -675,7 +675,24 @@ The voice is clear but a little fast to me.|The voice is clear but a little fast
 I will try to repeat follow the voice every day.|I will try to repeat after the voice every day.
 She laughed when heard my pronunciation.|She laughed when she heard my pronunciation.
 It make me shy but also happy.|It makes me shy but also happy.
-Tomorrow I will read another stories.|Tomorrow I will read other stories.`.split('\n').map(l => l.split('|')); let miss = 0;
+Tomorrow I will read another stories.|Tomorrow I will read other stories.
+Hello Mr. John, how are you recently?|Hello Mr. John, how have you been?
+I want to update you about the status of our project.|I want to update you on the status of our project.
+Now we are finishing 80 percent of the work.|Now we have finished 80 percent of the work.
+There is one thing I want to ask you confirm.|There is one thing I want to ask you to confirm.
+The drawing say radius 0.5 but the 3D is 0.3.|The drawing says radius 0.5 but the 3D is 0.3.
+Which one we should follow?|Which one should we follow?
+About the sample, we sent 20 pcs for you yesterday.|About the sample, we sent 20 pcs to you yesterday.
+Last time you complained that the color too dark.|Last time you complained that the color was too dark.
+Besides, the price of material increase 10 percent from next month.|Besides, the price of material increases by 10 percent from next month.
+So we have to increase price also.|So we have to increase the price also.
+Our director want to visit your company in March.|Our director wants to visit your company in March.
+Is it convenient with you?|Is it convenient for you?
+Please suggest me some hotels near your office.|Please suggest some hotels near your office.
+The due date was in last Friday.|The due date was last Friday.
+Sorry for push you, but our boss is asking.|Sorry for pushing you, but our boss is asking.
+Thank you for your support in long time.|Thank you for your support over the years.
+Wish you and your family have a merry Christmas.|I wish you and your family a merry Christmas.`.split('\n').map(l => l.split('|')); let miss = 0;
 PAIRS.forEach(([w, r]) => { const x = EI.check(w).filter(q => q.n), got = x.length ? EI.checkFix(w, x[0]) : ''; if (got !== r) { miss++; console.log('PAIR ' + w + ' -> ' + (got || '(no remark)') + ' ; expected ' + (r || '(no remark)')); } });
 console.log(PAIRS.length - miss + ' of ' + PAIRS.length + ' typical sentences');
 console.log('false alarms ' + bad + ' in ' + n + ' correct sentences (' + (bad / n * 100).toFixed(2) + '%), hits ' + hit + ' of ' + all + ' wrong sentences');

@@ -1086,4 +1086,24 @@ chat: Nhàn
 - No, everybody agrees with him today. | Sai.
 + Perhaps not. One team thinks that people have really become a little cooler since then. | Đúng: khoảng 0,03 độ mỗi thập niên sinh.
 = OK, I feel better already. And if I really feel ill, I’ll ask a doctor.
+# b2-p2-31
+ev: Weiffenbach and Guier hear Sputnik with a short piece of wire. / They notice that the sound is getting lower and plot the numbers. / The laboratory’s computer helps them to calculate the orbit. / McClure asks them to turn the problem around. / The first working Transit satellite is launched. / GPS takes over, and Transit is switched off.
+chat: Vinh
+> Big satellite news today, and we have the right equipment! But I guess another team is already on it, right?
+- Of course they are. In 1957, every radio expert in the building spent the weekend listening. | Sai: không ai trong tòa nhà thử nghe cả cuối tuần.
++ Don’t guess, ask. In 1957, everybody thought that, so nobody listened for three days. | Đúng: ai cũng tưởng người khác đã làm.
+- It doesn’t matter. You need a huge antenna before you can hear anything at all from space. | Sai: họ chỉ dùng mẩu dây khoảng 60 cm.
+> OK, I’m recording it. The sound is slowly dropping. Is my receiver broken?
+- Yes, it must be. A signal from space can only get higher, so stop the tape and repair it. | Sai: âm thanh trầm dần là hiệu ứng Doppler.
+- No, the satellite’s batteries are dying, and that always makes the sound lower at the end. | Sai: chuyển động làm âm thanh thay đổi, không phải pin.
++ No, it’s flying past you, like an ambulance. Plot it, and you’ll learn about its path. | Đúng: đường cong chứa thông tin về đường bay.
+> Nice curve! So from one place I can find the satellite. What else could I use this for?
++ Turn it around: if you know its orbit, you can find out where you are. | Đúng: câu hỏi của McClure, dẫn tới Transit.
+- Nothing, I’m afraid. A measurement can only answer the question that you had at the start. | Sai: ý chính của bài là ngược lại.
+- You could measure how much the satellite weighs from the time station’s signal. | Sai: đài phát giờ chỉ giúp ghi thời gian.
+= Turn it around… I like that. I’m going to try it on my boss’s questions, too.
+# b2-p2-32
+fix: In 1957, Alfred Fielding and Marc Chavannes joined two shower curtains with heat, because they wanted to make a new kind of [packaging|wallpaper|raincoat|computer|Họ muốn làm giấy dán tường.]. Nobody wanted it. Instead of giving up, they wrote down more than four [hundred|thousand|million|dozen|Hơn 400 ý tưởng.] possible uses.
+One of these was to keep greenhouses warm, but the test was a [success|failure|joke|secret|Vật liệu giữ nhiệt không đủ tốt.]. The first important customer was IBM, which needed to protect its new [glasses|computers|curtains|trucks|IBM cần bảo vệ máy tính 1401.] on the road. Before that, workers had filled the boxes with old [newspapers|bubbles|pillows|carpets|Trước đó người ta nhét báo cũ, mùn cưa.].
+In 2015, the company showed a new version that is delivered flat. Fans were unhappy, because it does not [pop|burn|bend|float|Khí chuyển sang bong bóng bên cạnh nên không nổ.].
 `);

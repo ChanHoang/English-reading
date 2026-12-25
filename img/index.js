@@ -1082,15 +1082,15 @@ EI.imgIndex = {
 },
 "a2-p2-37": {
 "f": "a2-p2-37.webp",
-"v": "2c7ac1e9",
+"v": "7748b451",
 "w": 960,
-"h": 692,
-"t": "Generating nitrous oxide;Dental review (1901).jpg",
-"by": "Internet Archive Book Images",
-"lic": "No restrictions",
-"lu": "https://www.flickr.com/commons/usage/",
-"src": "https://commons.wikimedia.org/wiki/File:Generating_nitrous_oxide;Dental_review_(1901).jpg",
-"q": "nitrous oxide dentistry | dental chair antique | dentist chair"
+"h": 720,
+"t": "A dental chair in a dentist clinic in North Carolina, United States.jpg",
+"by": "Harrison Keely",
+"lic": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:A_dental_chair_in_a_dentist_clinic_in_North_Carolina,_United_States.jpg",
+"q": "dentist chair | dentist"
 },
 "a2-p2-38": {
 "f": "a2-p2-38.webp",
@@ -2162,15 +2162,15 @@ EI.imgIndex = {
 },
 "b1-p2-16": {
 "f": "b1-p2-16.webp",
-"v": "1a928de4",
-"w": 960,
-"h": 1280,
-"t": "Japanese audio engineer at mixing console.jpg",
-"by": "Sgroey",
-"lic": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Japanese_audio_engineer_at_mixing_console.jpg",
-"q": "audio mixing console | mixing console"
+"v": "d90118ec",
+"w": 686,
+"h": 695,
+"t": "Vintage Television Collection- Motorola Porthole \"Suitcase\" 7-Inch Television Set, Uses Electrostatic Deflection, Missing Antenna Housed in Cover (Typical of These Sets), Very Good Condition, Circa 1949 (8607935946).jpg",
+"by": "Joe Haupt from USA",
+"lic": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Vintage_Television_Collection-_Motorola_Porthole_%22Suitcase%22_7-Inch_Television_Set,_Uses_Electrostatic_Deflection,_Missing_Antenna_Housed_in_Cover_(Typical_of_These_Sets),_Very_Good_Condition,_Circa_1949_(8607935946).jpg",
+"q": "vintage television set | old television"
 },
 "b1-p2-17": {
 "f": "b1-p2-17.webp",
@@ -2198,27 +2198,27 @@ EI.imgIndex = {
 },
 "b1-p2-19": {
 "f": "b1-p2-19.webp",
-"v": "b9d1c867",
+"v": "ad3b6d7c",
 "w": 960,
-"h": 720,
-"t": "Bryant & May Factory, from Church Street, Richmond.jpg",
-"by": "Rohanstorey",
-"lic": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Bryant_%26_May_Factory,_from_Church_Street,_Richmond.jpg",
-"q": "Bryant and May | matchbox"
+"h": 1440,
+"t": "Streichholz.jpg",
+"by": "Sebastian Ritter ( Rise0011 )",
+"lic": "CC BY-SA 2.5",
+"lu": "https://creativecommons.org/licenses/by-sa/2.5",
+"src": "https://commons.wikimedia.org/wiki/File:Streichholz.jpg",
+"q": "matches | matchbox"
 },
 "b1-p2-20": {
 "f": "b1-p2-20.webp",
-"v": "d221a7a0",
+"v": "301e3c7f",
 "w": 960,
-"h": 727,
-"t": "Backpulver RZ.jpg",
-"by": "Rainer Z ...",
-"lic": "CC BY-SA 3.0",
-"lu": "https://creativecommons.org/licenses/by-sa/3.0",
-"src": "https://commons.wikimedia.org/wiki/File:Backpulver_RZ.jpg",
-"q": "baking powder"
+"h": 666,
+"t": "Industries of War - Baking Powder - MANUFACTUING K.C. BAKING POWDER. K.C. Baking power manufactured by the Jacques Manufacturing Company, CHICAGO, Illinois. No 1 can used principally by the A.E.F - NARA - 31485967.jpg",
+"by": "Unknown author Unknown author or not provided",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Industries_of_War_-_Baking_Powder_-_MANUFACTUING_K.C._BAKING_POWDER._K.C._Baking_power_manufactured_by_the_Jacques_Manufacturing_Company,_CHICAGO,_Illinois._No_1_can_used_principally_by_the_A.E.F_-_NARA_-_31485967.jpg",
+"q": "baking powder can | baking soda | muffins"
 },
 "b1-p2-21": {
 "f": "b1-p2-21.webp",
@@ -2282,15 +2282,15 @@ EI.imgIndex = {
 },
 "b1-p2-26": {
 "f": "b1-p2-26.webp",
-"v": "ea5d3bf9",
-"w": 742,
-"h": 557,
-"t": "Mohr2002 triptychon fingerprints part oldwoman ink on wood 60x100cm.jpg",
-"by": "Vagabundus",
-"lic": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Mohr2002_triptychon_fingerprints_part_oldwoman_ink_on_wood_60x100cm.jpg",
-"q": "fingerprint ink | fingerprint"
+"v": "291f9964",
+"w": 960,
+"h": 681,
+"t": "Altered Fingerprints of Alvin Karpis.jpg",
+"by": "FBI",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Altered_Fingerprints_of_Alvin_Karpis.jpg",
+"q": "fingerprints | fingerprint"
 },
 "b1-p2-27": {
 "f": "b1-p2-27.webp",
@@ -3255,15 +3255,15 @@ EI.imgIndex = {
 },
 "b2-p1-58": {
 "f": "b2-p1-58.webp",
-"v": "51ff54a4",
+"v": "2563ba52",
 "w": 960,
-"h": 650,
-"t": "Dictionary indents headon.jpg",
-"by": "Till Niermann",
-"lic": "CC BY-SA 3.0",
-"lu": "https://creativecommons.org/licenses/by-sa/3.0",
-"src": "https://commons.wikimedia.org/wiki/File:Dictionary_indents_headon.jpg",
-"q": "dictionary page | dictionary"
+"h": 657,
+"t": "Compact Oxford English Dictionary 2.jpg",
+"by": "Cullen328",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Compact_Oxford_English_Dictionary_2.jpg",
+"q": "Oxford English Dictionary | dictionary book"
 },
 "b2-p1-59": {
 "f": "b2-p1-59.webp",
@@ -3446,15 +3446,15 @@ EI.imgIndex = {
 },
 "b2-p2-05": {
 "f": "b2-p2-05.webp",
-"v": "2809906b",
-"w": 800,
-"h": 1778,
-"t": "SONY Trinitron (Showa) at Namba Walk.jpg",
-"by": "Mr.ちゅらさん",
-"lic": "CC BY 4.0",
-"lu": "https://creativecommons.org/licenses/by/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:SONY_Trinitron_(Showa)_at_Namba_Walk.jpg",
-"q": "Sony Trinitron television | Sony Trinitron"
+"v": "bba4d23c",
+"w": 960,
+"h": 643,
+"t": "Sony television camera with DIGI SUPER 86II xs 20120211a.jpg",
+"by": "ArildV",
+"lic": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Sony_television_camera_with_DIGI_SUPER_86II_xs_20120211a.jpg",
+"q": "Sony television | color television"
 },
 "b2-p2-06": {
 "f": "b2-p2-06.webp",
@@ -3876,6 +3876,30 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:GWR_%E2%80%98Hercules%E2%80%99_Class_Broad_Gauge_Locomotive_%E2%80%98Tityos%E2%80%99_Drawing.jpg",
 "q": "broad gauge locomotive Great Western Railway | broad gauge railway Didcot"
 },
+"b2-p2-41": {
+"f": "b2-p2-41.webp",
+"v": "88308a2d",
+"w": 960,
+"h": 1269,
+"t": "Mohssche-haerteskala hg.jpg",
+"by": "Hannes Grobe",
+"lic": "CC BY 3.0",
+"lu": "https://creativecommons.org/licenses/by/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Mohssche-haerteskala_hg.jpg",
+"q": "Mohs hardness scale minerals | Mohs scale | quartz crystal"
+},
+"b2-p2-42": {
+"f": "b2-p2-42.webp",
+"v": "16e87336",
+"w": 960,
+"h": 899,
+"t": "The Pringles Salt & Vinegar chips.jpg",
+"by": "Doctorine Dark",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:The_Pringles_Salt_%26_Vinegar_chips.jpg",
+"q": "Pringles chips | potato chips stack"
+},
 "b2-p3-01": {
 "f": "b2-p3-01.webp",
 "v": "e3e35eec",
@@ -3902,15 +3926,15 @@ EI.imgIndex = {
 },
 "b2-p3-03": {
 "f": "b2-p3-03.webp",
-"v": "0dcf3a88",
+"v": "f789a0f6",
 "w": 960,
-"h": 700,
-"t": "Student reading in the Shaw Library, 1964.jpg",
-"by": "",
-"lic": "No restrictions",
-"lu": "https://www.flickr.com/commons/usage/",
-"src": "https://commons.wikimedia.org/wiki/File:Student_reading_in_the_Shaw_Library,_1964.jpg",
-"q": "student reading library | library reading room"
+"h": 576,
+"t": "African student studying at dormitory from tablet computer,.jpg",
+"by": "Tinsae Belay",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:African_student_studying_at_dormitory_from_tablet_computer,.jpg",
+"q": "student studying | study desk books"
 },
 "b2-p3-04": {
 "f": "b2-p3-04.webp",
@@ -4178,15 +4202,15 @@ EI.imgIndex = {
 },
 "car-11": {
 "f": "car-11.webp",
-"v": "f8919cd7",
-"w": 800,
-"h": 1321,
-"t": "Ascensor del Monte de San Pedro, La Coruña, España, 2015-09-25, DD 113.JPG",
-"by": "Diego Delso",
-"lic": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Ascensor_del_Monte_de_San_Pedro,_La_Coru%C3%B1a,_Espa%C3%B1a,_2015-09-25,_DD_113.JPG",
-"q": "elevator buttons"
+"v": "4db62d89",
+"w": 960,
+"h": 1958,
+"t": "Elevator doors, Marines' Memorial Hotel.JPG",
+"by": "Wmpearl",
+"lic": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"src": "https://commons.wikimedia.org/wiki/File:Elevator_doors,_Marines%27_Memorial_Hotel.JPG",
+"q": "elevator doors | elevator lobby"
 },
 "car-12": {
 "f": "car-12.webp",

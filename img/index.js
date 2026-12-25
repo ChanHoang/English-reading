@@ -3972,6 +3972,42 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Selfridges_Oxford_Street_store_Mars_2014_01.jpg",
 "q": "Selfridges Oxford Street | Selfridges"
 },
+"b2-p2-50": {
+"f": "b2-p2-50.webp",
+"v": "c2f1d012",
+"w": 960,
+"h": 540,
+"t": "Homeless World Cup 2016-07-10-130730.jpg",
+"by": "Viggosway",
+"lic": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"src": "https://commons.wikimedia.org/wiki/File:Homeless_World_Cup_2016-07-10-130730.jpg",
+"q": "Homeless World Cup | street football tournament"
+},
+"b2-p2-51": {
+"f": "b2-p2-51.webp",
+"v": "4a788ac6",
+"w": 960,
+"h": 652,
+"t": "Święto wiosny, choreografia Maurice Béjart, Polski Balet Narodowy, fot. Ewa Krasucka TW-ON.jpg",
+"by": "Ewa Krasucka TW-ON",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:%C5%9Awi%C4%99to_wiosny,_choreografia_Maurice_B%C3%A9jart,_Polski_Balet_Narodowy,_fot._Ewa_Krasucka_TW-ON.jpg",
+"q": "The Rite of Spring ballet | Théâtre des Champs-Élysées"
+},
+"b2-p2-52": {
+"f": "b2-p2-52.webp",
+"v": "26e7070a",
+"w": 960,
+"h": 720,
+"t": "Divers 2000 Dreamcast keyboard.jpg",
+"by": "Chris Ainsworth from Las Vegas, USA",
+"lic": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Divers_2000_Dreamcast_keyboard.jpg",
+"q": "ILOVEYOU computer worm | computer keyboard 2000 | Manila 2000"
+},
 "b2-p3-01": {
 "f": "b2-p3-01.webp",
 "v": "e3e35eec",

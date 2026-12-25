@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.27.1';
+EI.VERSION = 'v0.27.2';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -137,6 +137,15 @@ EI.ms = r => (r.S, EI.MS[r.id] || {});
 EI.BA = {}; EI.basic = txt => txt.trim().split(/(?:; |\n)(?=[a-z0-9'-]+=)/).forEach(x => { const i = x.indexOf('='); EI.BA[x.slice(0, i).trim()] = x.slice(i + 1).trim(); });
 EI.ML = []; EI.mail = txt => blocks(txt).forEach(([hd, ls]) => { const [title, vi] = cells(hd); ls.forEach(l => { const [f, m, note] = cells(l), fs = f.split(/, /).map(x => x.trim()); EI.ML.push({ w: fs[0], fs, vi: m, note: note || '', title, tvi: vi }); }); });
 EI.MS2 = []; EI.mailSamples = txt => blocks(txt).forEach(([hd, ls]) => { const [title, vi] = cells(hd), ps = [[]]; ls.forEach(l => { if (l === '-') ps.push([]); else ps[ps.length - 1].push(cells(l)); }); EI.MS2.push({ title, vi, ps }); });
+EI.RP = []; EI.mailReplies = txt => blocks(txt).forEach(([hd, ls]) => EI.RP.push({ ks: hd === '*' ? null : hd.split(/, /).map(x => x.trim()), ls: ls.map(cells) }));
+// answers that fit a question of an email: the blocks whose words stand in it; an expression counts more than a word, a word near the start more than a later one, and words like "send" least
+const RGEN = /^(send|provide|share|submit|missing|file|document|call|can the|think|when|possible|data|update)$/;
+EI.replyFor = t => {
+  const l = ' ' + String(t).toLowerCase().replace(/[^\p{L}\d'&]+/gu, ' ') + ' ', xs = [];
+  EI.RP.forEach(b => { let n = 0; (b.ks || []).forEach(k => { let i = l.indexOf(' ' + k + ' '); if (i < 0) i = l.indexOf(' ' + k + 's '); if (i >= 0) n = Math.max(n, (RGEN.test(k) ? 10 : k.includes(' ') ? 200 : 100) + 50 * (1 - i / l.length)); }); if (n) xs.push([n, b]); });
+  xs.sort((a, b) => b[0] - a[0]); if (!xs.length) return EI.RP.find(b => !b.ks).ls;
+  return xs[0][1].ls.concat(xs.slice(1).filter(x => x[0] >= 100).slice(0, 1).map(x => x[1].ls[0]));
+};
 EI.grammar = g => EI.G.push(g);
 EI.rById = id => EI.R.find(r => r.id === id);
 EI.gById = id => EI.G.find(g => g.id === id);
@@ -585,7 +594,7 @@ EI.sentAll = () => {
   if (SENTS) return SENTS; const out = [], seen = new Set(), add = (en, vi, r, src) => { if (!en || !vi || seen.has(en)) return; seen.add(en); out.push({ en, vi, r, src, lo: low(en) }); };
   EI.R.forEach(r => { if (EI.has(r.id)) r.S.forEach(o => add(o.plain, o.vi, r, null)); });   // on the site the stories arrive in parts
   Object.values(EI.W).forEach(e => add(e.exPlain, e.exVi, null, 'Example · ' + e.hw)); EI.PH.forEach(g => g.ls.forEach(l => add(l[0].replace(/[[\]]/g, ''), l[1].replace(/[[\]]/g, ''), null, 'Work email'))); EI.MS2.forEach(m => m.ps.forEach(p => p.forEach(l => { if (/[.?]$/.test(l[0])) add(l[0], l[1], null, 'Work email'); }))); EI.MX.forEach(g => g.items.forEach(x => add(x.ex, x.vi, null, 'Mix-ups')));
-  return (SENTS = EI.allIn ? out : null) || out;
+  EI.RP.forEach(b => b.ls.forEach(l => add(l[0].replace(/[[\]]/g, ''), l[1].replace(/[[\]]/g, ''), null, 'Work email'))); return (SENTS = EI.allIn ? out : null) || out;
 };
 const SWORD = /[\p{L}\p{N}]+(?:['’-][\p{L}\p{N}]+)*/gu;
 EI.sentFind = q => {

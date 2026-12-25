@@ -319,3 +319,50 @@ We apologize for any inconvenience. | Chúng tôi xin lỗi vì sự bất tiệ
 Sincerely, | Trân trọng,
 Anna | Anna
 `);
+
+/* Answers for "Write a reply": 'words in the question, … ' then 'English | Vietnamese' lines. The first block with a matching word gives the suggestions. Parts in [ ] are to be replaced. */
+EI.mailReplies(`
+# root cause, 8d, corrective, why did, why is, why are, reason for, what caused
+We found the root cause: [the gate insert was worn]. | Chúng tôi đã tìm ra nguyên nhân gốc: [lõi cổng phun bị mòn].
+We are still looking into the cause. We will send you a first report by [date]. | Chúng tôi vẫn đang tìm nguyên nhân. Chúng tôi sẽ gửi báo cáo ban đầu trước [ngày].
+To prevent this, we will [check the insert every 10,000 shots]. | Để ngăn lỗi này, chúng tôi sẽ [kiểm tra lõi sau mỗi 10.000 lần ép].
+# containment, quarantine, sort
+We have stopped shipping these parts and are checking all the stock. | Chúng tôi đã ngừng gửi các chi tiết này và đang kiểm tra toàn bộ hàng tồn.
+We will sort [500] parts by hand and send you the result by [date]. | Chúng tôi sẽ kiểm tay [500] chi tiết và gửi kết quả trước [ngày].
+# available, call, meeting, meet, join, invite
+Yes, I am available on [Tuesday] at [10 a.m.], Vietnam time. | Vâng, tôi rảnh vào [thứ Ba] lúc [10 giờ sáng], giờ Việt Nam.
+I am sorry, I am not available then. Could we talk on [Wednesday] at [2 p.m.] instead? | Rất tiếc, lúc đó tôi không rảnh. Ta nói chuyện vào [thứ Tư] lúc [2 giờ chiều] được không?
+Could you please send me a meeting invitation? | Anh/chị gửi giúp tôi lời mời họp được không?
+# replacement, ship, shipment, deliver, delivery, send parts, samples
+We will ship [30] parts on [date]. The tracking number will follow. | Chúng tôi sẽ gửi [30] chi tiết vào [ngày]. Mã theo dõi sẽ gửi sau.
+The parts will be ready by [date]. | Hàng sẽ sẵn sàng trước [ngày].
+We need [two] more days because [the mold is being repaired]. | Chúng tôi cần thêm [hai] ngày vì [khuôn đang được sửa].
+# datum, points did you, how did you measure, measurement method, method, setup, align
+We used [surface A] as the primary datum and took [eight] points. | Chúng tôi dùng [mặt A] làm chuẩn chính và lấy [tám] điểm.
+We measured the part [on the CMM, free state, at 20 °C]. | Chúng tôi đo chi tiết [trên máy CMM, trạng thái tự do, ở 20 °C].
+Could you tell me how you measured it? Then we can compare the two methods. | Anh/chị cho tôi biết bên mình đo thế nào được không? Khi đó ta có thể so hai phương pháp.
+# price, quotation, quote, cost, lead time, moq
+Please find our quotation attached. The unit price is [$1.20]. | Báo giá của chúng tôi ở file đính kèm. Đơn giá là [1,20 đô].
+The lead time is [four weeks] after we receive the order. | Thời gian giao hàng là [bốn tuần] sau khi nhận đơn.
+I have asked our sales team. They will answer you by [date]. | Tôi đã hỏi bộ phận kinh doanh. Họ sẽ trả lời anh/chị trước [ngày].
+# control plan, certificate, ppap, msop, fai, report, data, photo, drawing, file, document, send, provide, share, submit, missing
+Please find [the FAI report] attached. | [Báo cáo FAI] ở file đính kèm.
+We will send it to you by [Thursday]. | Chúng tôi sẽ gửi cho anh/chị trước [thứ Năm].
+I do not have this file yet. I will ask [our supplier] and let you know. | Tôi chưa có file này. Tôi sẽ hỏi [nhà cung cấp] và báo lại.
+# confirm, hold this, able to, can the, possible, capable
+Yes, we confirm that [the current mold can hold this tolerance]. | Vâng, chúng tôi xác nhận [khuôn hiện tại giữ được dung sai này].
+We need to check this with our mold team. We will let you know by [date]. | Chúng tôi cần kiểm tra việc này với nhóm khuôn. Chúng tôi sẽ báo trước [ngày].
+I am afraid that this is not possible because [the Cpk is only 1.0]. | Tôi e là không được vì [Cpk chỉ đạt 1,0].
+# feedback, review, advise, opinion, comment, think
+I have reviewed [the drawing]. I have two comments: | Tôi đã xem [bản vẽ]. Tôi có hai góp ý:
+Yes, [the MSOP] needs a small change: [the number of points for dimension 14]. | Có, [MSOP] cần sửa một chút: [số điểm đo của kích thước 14].
+We agree with this change. | Chúng tôi đồng ý với thay đổi này.
+# delay, late, due, deadline, by eod, asap, as soon as possible, update, when
+We will finish it by [date]. | Chúng tôi sẽ hoàn thành trước [ngày].
+We are working on it. You will have an update by [Friday]. | Chúng tôi đang làm. Anh/chị sẽ có tin mới trước [thứ Sáu].
+I am sorry for the delay. We need until [date] because [the machine was down]. | Xin lỗi vì chậm trễ. Chúng tôi cần tới [ngày] vì [máy bị dừng].
+# *
+Yes, we can do that. | Vâng, chúng tôi làm được.
+Let me check and get back to you by [date]. | Để tôi kiểm tra rồi trả lời anh/chị trước [ngày].
+Could you explain this in a little more detail? | Anh/chị giải thích kỹ hơn một chút được không?
+`);

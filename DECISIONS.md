@@ -934,3 +934,8 @@ Yêu cầu của chủ dự án và cách làm:
 
 - a2-p2-52 (truyền hình chậm ở Na Uy), a2-p2-53 (Repair Café), b1-p2-35 (mắt mèo trên đường, nói rõ ba phiên bản nguồn gốc ý tưởng), b1-p2-36 (cuộc bầu tên Boaty McBoatface). Từ mục tiêu là từ chưa xuất hiện trong Pass 2.
 - Mạch thứ 18: **Things You Never Notice** – điều gì làm nên một thiết kế hay (6 chuyện).
+
+## 81. v0.27.2: gợi ý câu trả lời, nghĩa hay gặp đứng trước (2026-12-25)
+
+- Dưới mỗi câu người gửi nhờ có **How to answer**: ba tới bốn câu trả lời mẫu (có tiếng và bản dịch), chọn theo từ khóa trong câu hỏi (báo cáo, nguyên nhân gốc, giao hàng, họp, giá, chuẩn đo, xác nhận…). Chọn xong, **Write a reply** ghép chúng thành thư. Dữ liệu ở cuối `data/mail.js`.
+- Bấm một từ như *can, will, still, last* không được đánh dấu trong bài: nghĩa hay gặp (có thể, sẽ, vẫn, trước) đứng đầu, nghĩa trong bộ từ (lon, ý chí…) chỉ còn một dòng.

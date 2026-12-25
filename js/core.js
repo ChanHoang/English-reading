@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.39';
+EI.VERSION = 'v0.40';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -577,6 +577,22 @@ EI.famPairs = id => {
           } })); }); });
   }
   return FP[id] || [];
+};
+/* A phrase around the word j of a sentence: gave … up, in front of (data/phrasal.js). Gives { en, vi, at: [token numbers] } for the longest one, or null. */
+EI.PHR = {}; EI.phrasal = txt => txt.trim().split(/(?:; |\n)(?=[a-z][a-z'* ]*=)/).forEach(x => { const i = x.indexOf('='), k = x.slice(0, i).trim(), gap = k.includes('*'), ws = k.replace('*', '').split(' '); (EI.PHR[ws[0]] = EI.PHR[ws[0]] || []).push({ ws, gap, en: ws.join(' '), vi: x.slice(i + 1).trim() }); });
+const PART = new Set('up down in out on off away back over into for after of to with from by apart together around at'.split(' ')), NOUNB = /^(the|a|an|my|your|his|her|its|our|their|this|that|no|any|some|each|every|first|last|good|best|main|new|two|three)$/;
+const POSS = new Set("my your his her its our their one's".split(' '));
+EI.phraseAt = (o, j) => {
+  const tk = o.tk, ix = []; tk.forEach((t, k) => { if (t.w) ix.push(k); }); const p = ix.indexOf(j); if (p < 0) return null; const w = k => tk[ix[k]].t.toLowerCase().replace(/’/g, "'"), clear = k => { for (let q = ix[k - 1] + 1; q < ix[k]; q++) if (/[^\s]/.test(tk[q].t)) return false; return true; }; let best = null;
+  for (let s = Math.max(0, p - 7); s <= p; s++) for (const ph of EI.PHR[w(s)] || EI.PHR[lem(w(s))] || []) {
+    const at = [s]; let k = s + 1, ok = true;
+    for (let q = 1; q < ph.ws.length && ok; q++) { const x = ph.ws[q], hit = k2 => k2 < ix.length && (x === "one's" ? POSS.has(w(k2)) : w(k2) === x); let g = q === 1 && ph.gap ? 3 : 0; while (g > 0 && k < ix.length && !hit(k) && clear(k)) { k++; g--; } if (hit(k) && clear(k)) at.push(k++); else ok = false; }
+    if (ok && /^(in|on|at)$/.test(ph.ws[0]) && ph.ws[ph.ws.length - 1] !== 'of' && k < ix.length && w(k) === 'of') ok = false;   // in pieces of glass
+    if (ok && ph.ws.length === 2 && PART.has(ph.ws[1]) && s > 0 && clear(s) && NOUNB.test(w(s - 1))) ok = false;   // your results in …
+    if (ok && ph.en === 'result in' && w(s) === 'results' && !(s > 0 && /^(it|this|that|which|often|also|usually)$/.test(w(s - 1)))) ok = false;
+    if (ok && at.includes(p) && (!best || ph.ws.length > best.n)) best = { en: ph.en, vi: ph.vi, n: ph.ws.length, at: at.map(k => ix[k]) };
+  }
+  return best;
 };
 EI.look = w0 => {
   const w = String(w0).toLowerCase().replace(/’/g, "'"), W = EI.W, G = glAll(), B = EI.BA;

@@ -23,6 +23,7 @@ data/family.js                                    kiểu đổi từ (decide →
 data/calls.js                                     Practice a call: các cuộc nói chuyện tưởng tượng (§87)
 data/msop.js                                      Build an MSOP step: câu mẫu theo kích thước và thiết bị (§95)
 data/fai.js                                       Write up FAI results: số đo thành câu nhận xét (§96)
+data/phrasal.js                                   cụm từ (give up, in front of) hiện ra khi bấm một từ trong cụm (§101)
 data/basic.js, data/mail.js                       nghĩa của từ cơ bản; cụm từ và email mẫu cho Read an email (DECISIONS.md §79)
 js/check.js, data/forms.js                        Check my text: quy tắc tìm lỗi và danh sách từ (DECISIONS.md §66)
 tools/test-check.js, tools/make-forms.js          đo chất lượng của js/check.js; tạo lại data/forms.js

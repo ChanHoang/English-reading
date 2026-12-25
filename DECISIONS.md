@@ -1054,3 +1054,9 @@ Yêu cầu của chủ dự án và cách làm:
 - Thêm khoảng 35 luật: danh từ số ít + động từ sau Sometimes, So, But…; câu thiếu be (the dimension out of tolerance); in charge of; from … to; everyone + động từ -s; one week before Tet; come to Vietnam…
 - Sửa một chỗ báo sai: “before use” là đúng, không đổi thành “before using”. Tên món ăn Việt Nam (banh chung, pho…) không bị coi là sai chính tả.
 - 0 báo nhầm trên 250 câu đúng viết riêng; bộ kiểm tra có 1.186 câu.
+
+## 101. v0.40: nghĩa của cả cụm khi bấm một từ (2026-12-25)
+
+- `data/phrasal.js`: khoảng 470 cụm (động từ + tiểu từ, cụm cố định) kèm nghĩa ngắn do quản lý viết. Bấm bất kỳ từ nào trong cụm thì nghĩa của cả cụm hiện trước, rồi mới tới nghĩa của riêng từ đó. Tân ngữ có thể đứng giữa (turned the light off). Hiện có khoảng 5.600 chỗ trong các bài khớp với một cụm.
+- Kiểm tra: liệt kê các chỗ khớp mà bản dịch không có chữ nào của nghĩa cụm, đọc lại từng cụm; bỏ hoặc viết lại nghĩa cho những cụm hay khớp nhầm (hand in, step in, check in, stand for, results in…). Vẫn có thể có chỗ khớp nhầm; bản dịch cả câu là căn cứ cuối cùng.
+- Check my text khi không thấy lỗi nay nói rõ: trên bài viết mới, máy thường chỉ tìm ra khoảng một nửa số câu có lỗi.

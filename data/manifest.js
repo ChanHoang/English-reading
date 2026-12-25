@@ -599,7 +599,7 @@ EI.files = [
   'data/sounds.js',
   'data/phrases.js',
   'data/family.js', 'data/msop.js',
-  'data/fai.js', 'data/calls.js', 'data/mixups.js',
+  'data/fai.js', 'data/phrasal.js', 'data/calls.js', 'data/mixups.js',
   'data/numbers.js',
   'data/basic.js',
   'data/mail.js',

@@ -4008,16 +4008,16 @@ EI.imgIndex = {
 },
 "b2-p1-55": {
 "f": "b2-p1-55.webp",
-"v": "ba4244de",
-"w": 960,
-"h": 599,
-"t": "American Dictionary of the English Language 1828.jpg",
-"by": "Cullen328",
-"lic": "CC BY-SA 3.0",
-"lu": "https://creativecommons.org/licenses/by-sa/3.0",
-"src": "https://commons.wikimedia.org/wiki/File:American_Dictionary_of_the_English_Language_1828.jpg",
-"q": "Noah Webster dictionary 1828",
-"tv": "ba4244de"
+"v": "0746ccc9",
+"w": 707,
+"h": 757,
+"t": "A few shots at the king's English. Theodore Roosevelt spelling reform cartoon.JPG",
+"by": "Collier's",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:A_few_shots_at_the_king%27s_English._Theodore_Roosevelt_spelling_reform_cartoon.JPG",
+"q": "Theodore Roosevelt simplified spelling cartoon 1906 | Government Printing Office Washington 1900s | Sagamore Hill Oyster Bay",
+"tv": "0746ccc9"
 },
 "b2-p1-56": {
 "f": "b2-p1-56.webp",

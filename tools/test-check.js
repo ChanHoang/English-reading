@@ -1197,7 +1197,13 @@ The glass broke when it fell.|
 The process takes two hours.|
 This class starts at seven.|
 Dry the material for four hours before use.|
-Clean the gauge before use.|`.split('\n').map(l => l.split('|')); let miss = 0;
+Clean the gauge before use.|
+The wet material make bubbles in the part.|The wet material makes bubbles in the part.
+The new machine make a loud noise.|The new machine makes a loud noise.
+The hot plate make the part soft.|The hot plate makes the part soft.
+The material make bubbles.|The material makes bubbles.
+My new boss want a report every week.|My new boss wants a report every week.
+The new operator forget to clean the mold.|The new operator forgets to clean the mold.`.split('\n').map(l => l.split('|')); let miss = 0;
 PAIRS.forEach(([w, r]) => { const x = EI.check(w).filter(q => q.n), got = x.length ? EI.checkFix(w, x[0]) : ''; if (got !== r) { miss++; console.log('PAIR ' + w + ' -> ' + (got || '(no remark)') + ' ; expected ' + (r || '(no remark)')); } });
 console.log(PAIRS.length - miss + ' of ' + PAIRS.length + ' typical sentences');
 console.log('false alarms ' + bad + ' in ' + n + ' correct sentences (' + (bad / n * 100).toFixed(2) + '%), hits ' + hit + ' of ' + all + ' wrong sentences');

@@ -55,7 +55,7 @@ EI.reading({
       ["“People thought I was mad when I started planting these trees,” he told a reporter in 2011.", "“Người ta nghĩ tôi điên khi tôi bắt đầu trồng những cái cây này”, ông kể với một phóng viên năm 2011."],
       ["Once, somebody even set fire to his forest.", "Có lần, thậm chí có người châm lửa đốt rừng của ông."],
       ["He started again.", "Ông bắt đầu lại."],
-      ["Trees do not grow in a month, so you need a lot of time to be a man like him.", "Cây không lớn trong một tháng, nên phải có nhiều thời gian mới làm được như ông."],
+      ["Trees do not grow in a month, so he needed a lot of time.", "Cây không lớn trong một tháng, nên ông cần rất nhiều thời gian."],
       ["In the end, he had a forest of {nearly} 40 hectares, with more than 60 kinds of trees and bushes.", "Cuối cùng, ông có một khu rừng gần 40 héc-ta, với hơn 60 loại cây và bụi."],
       ["There was shade, there were birds, and people came to look for plants that are used as medicine.", "Ở đó có bóng mát, có chim, và người ta tới tìm cây thuốc."]
     ],

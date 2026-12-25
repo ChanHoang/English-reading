@@ -39,7 +39,7 @@ EI.reading({
       ["Without it, they could easily go the wrong way, and in the desert a mistake like that is very dangerous.", "Không có nó, họ dễ đi sai hướng, và trong sa mạc một lỗi như vậy rất nguy hiểm."],
       ["Every traveler could use it, and everybody left it in peace.", "Ai đi qua cũng nhờ được nó, và ai cũng để nó yên."],
       ["It was so important that it was on the maps.", "Nó quan trọng tới mức có mặt trên bản đồ."],
-      ["Maps show cities, rivers and mountains; this map of a very large area showed one single tree.", "Bản đồ thường vẽ thành phố, sông và núi; tấm bản đồ của một vùng rất rộng này vẽ đúng một cái cây."]
+      ["Maps show cities, rivers and mountains; this map of a very large area showed only two trees, and this was one of them.", "Bản đồ thường vẽ thành phố, sông và núi; tấm bản đồ của một vùng rất rộng này chỉ vẽ hai cái cây, và đây là một trong hai."]
     ],
     [
       ["Then came trucks.", "Rồi xe tải xuất hiện."],
@@ -74,7 +74,7 @@ EI.reading({
       ["The old tree in the Ténéré was {alone}, but it was never useless.", "Cái cây già ở Ténéré cô độc, nhưng chưa bao giờ vô ích."]
     ]
   ],
-  gloss: { 'farther': 'xa hơn', 'desert': 'sa mạc', 'acacia': 'cây keo', 'sand': 'cát', 'hill': 'đồi', 'roots': 'rễ cây', 'well': 'giếng', 'camels': 'lạc đà', 'salt': 'muối', 'branch': 'cành cây', 'drunk': 'say rượu', 'flat': 'bằng phẳng', 'stamps': 'tem thư', 'capital': 'thủ đô', 'sick': 'ốm', 'single': 'duy nhất', 'dug': 'đào (quá khứ của dig)', 'dig': 'đào', 'title': 'danh hiệu', 'useless': 'vô ích', 'loneliest': 'cô đơn nhất', 'peace': 'yên bình', 'soldiers': 'lính', 'truck': 'xe tải', 'trucks': 'xe tải', 'leaves': 'lá cây', 'national': 'quốc gia', 'floors': 'tầng nhà' },
+  gloss: { 'farther': 'xa hơn', 'desert': 'sa mạc', 'acacia': 'cây keo', 'sand': 'cát', 'hill': 'đồi', 'roots': 'rễ cây', 'well': 'giếng', 'camels': 'lạc đà', 'salt': 'muối', 'branch': 'cành cây', 'drunk': 'say rượu', 'flat': 'bằng phẳng', 'stamps': 'tem thư', 'capital': 'thủ đô', 'sick': 'ốm', 'dug': 'đào (quá khứ của dig)', 'dig': 'đào', 'title': 'danh hiệu', 'useless': 'vô ích', 'loneliest': 'cô đơn nhất', 'peace': 'yên bình', 'soldiers': 'lính', 'truck': 'xe tải', 'trucks': 'xe tải', 'leaves': 'lá cây', 'national': 'quốc gia', 'floors': 'tầng nhà' },
   grammar: [['so-such', 'It was so important that it was on the maps'], ['modals-obligation', 'They had to dig very deep'], ['relative-clauses', 'the people who crossed the desert'], ['past-simple', 'The tree broke'], ['passive', 'It is made of metal'], ['linking', 'because travelers needed water']],
   practiceNote: 'Chuyện một cái cây. Ngữ pháp: had to, mệnh đề với who / that, bị động.',
   practice: [
@@ -97,7 +97,7 @@ EI.reading({
   ],
   write: { vi: 'Ở nơi bạn sống có vật mốc nào (cây, tòa nhà, quán) mà ai cũng dùng để chỉ đường không? Viết 3–4 câu tiếng Anh. Cố dùng các từ dưới đây.', use: ['alone', 'symbol', 'metal'], model: 'There is an old metal bridge near my house. It stands alone, because the road is somewhere else now. Everybody says, “Turn left at the bridge.” For me, it is a symbol of my town.' },
   fact: { card: 'Cây Ténéré ở Niger từng được coi là cái cây cô độc nhất thế giới: không có cây nào khác trong khoảng 400 km. Rễ nó ăn sâu hơn 30 m tới mạch nước. Các đoàn chở muối dùng nó làm mốc, và nó có tên trên bản đồ. Năm 1973 một xe tải đâm gãy nó; nay thân cây nằm trong bảo tàng quốc gia ở Niamey, chỗ cũ có một cái cây bằng kim loại.',
-    bonus: 'The tree was one of only two trees on a map that showed a very large part of Africa.', bonusSrc: 'Wikipedia (bản đồ tỉ lệ 1:4.000.000)' },
+    bonus: 'The other tree on that map was farther north in the same desert, and its name was the Lost Tree.', bonusSrc: 'Wikipedia (bản đồ tỉ lệ 1:4.000.000)' },
   sources: [
     { t: 'Smithsonian Magazine — The Most Isolated Tree in the World Was Killed by a (Probably Drunk) Driver', u: 'https://www.smithsonianmag.com/smart-news/the-most-isolated-tree-in-the-world-was-killed-by-a-probably-drunk-driver-5369329/' },
     { t: 'Wikipedia — Tree of Ténéré', u: 'https://en.wikipedia.org/wiki/Tree_of_T%C3%A9n%C3%A9r%C3%A9' },

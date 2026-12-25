@@ -145,3 +145,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.23.1** (2026-12-25): **Take it with you**: lưu sẵn ba chuyện tiếp theo để học khi không có mạng. Sửa lỗi Today không có ảnh khi vừa mở web. Trang đăng nhẹ đi khoảng 180 MB, giọng đọc giữ nguyên chất lượng (`DECISIONS.md` §68–69).
 - **v0.23.2** (2026-12-25): bốn chuyện A2: cái cây cô đơn nhất thế giới (Niger), đồng hồ quay ngược (Bolivia), ngày thứ Sáu biến mất (Samoa), người nông dân và loài mối (Burkina Faso) (`DECISIONS.md` §70).
 - **v0.23.3** (2026-12-25): thanh nghe trên điện thoại còn hai hàng thay vì ba, thêm chỗ cho bài đọc.
+- **v0.23.4** (2026-12-25): rà lại bốn chuyện mới, sửa một chi tiết ở bài cây Ténéré (tấm bản đồ vẽ hai cái cây, không phải một); ảnh cho bài đồng hồ La Paz.

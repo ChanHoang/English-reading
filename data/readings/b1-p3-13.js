@@ -7,7 +7,7 @@ EI.reading({
   targets: ['tight', 'sharp', 'length', 'heavily', 'suitable', 'attach', 'pour', 'push~n', 'rise~n', 'frightened', 'horrible', 'horror', 'setting', 'mild', 'layer', 'block', 'stick', 'place', 'throughout', 'apart', 'complaint', 'keen', 'injure', 'note', 'point'],
   text: [
     [
-      ["Radiation therapy is one of the main ways to treat cancer.", "Xạ trị là một trong những cách chính để chữa ung thư."],
+      ["Radiation therapy is one of the main ways to treat {cancer}.", "Xạ trị là một trong những cách chính để chữa ung thư."],
       ["A machine called a linear accelerator sends a beam of electrons or X-rays into the body, and the beam destroys the cancer cells.", "Một cỗ máy gọi là máy gia tốc tuyến tính bắn một chùm electron hoặc tia X vào cơ thể, và chùm tia phá hủy tế bào ung thư."],
       ["The dose must be exactly right: too little does not help, and too much can burn and kill healthy tissue.", "Liều phải đúng tuyệt đối: quá ít thì không giúp gì, còn quá nhiều có thể làm bỏng và giết chết mô lành."],
       ["Control over the beam must be very {tight}.", "Việc kiểm soát chùm tia phải rất chặt."],
@@ -31,7 +31,7 @@ EI.reading({
       ["The accidents happened in Georgia, in Ontario, in Washington State and in Texas, some of them months {apart}.", "Các tai nạn xảy ra ở Georgia, Ontario, bang Washington và Texas, có vụ cách nhau nhiều tháng."],
       ["Several patients died, and others were seriously {injured=injure}.", "Vài bệnh nhân đã chết, và những người khác bị thương nặng."],
       ["The machine was meant to heal people, but it {injured=injure} them instead.", "Cỗ máy được làm ra để chữa bệnh cho người ta, nhưng thay vào đó nó lại làm họ bị thương."],
-      ["They have been called the worst series of radiation accidents in the history of medical accelerators.", "Chúng được gọi là chuỗi tai nạn phóng xạ tồi tệ nhất trong lịch sử máy gia tốc y tế."],
+      ["They have been called the worst series of {radiation} accidents in the history of medical accelerators.", "Chúng được gọi là chuỗi tai nạn phóng xạ tồi tệ nhất trong lịch sử máy gia tốc y tế."],
       ["Because the accidents were so far {apart}, nobody saw the pattern at first.", "Vì các tai nạn cách xa nhau như vậy, lúc đầu không ai thấy được quy luật."],
       ["Each hospital thought that its case was strange and alone.", "Mỗi bệnh viện nghĩ trường hợp của mình là lạ và duy nhất."]
     ],

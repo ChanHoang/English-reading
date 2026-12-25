@@ -39,7 +39,7 @@ EI.reading({
     ],
     [
       ["Hara found the answer in an unusual place.", "Hara tìm ra câu trả lời ở một nơi khác thường."],
-      ["According to IEEE Spectrum, which reported on a program by the Japanese broadcaster NHK, he was inspired by the board game Go.", "Theo IEEE Spectrum, trong bài viết về một chương trình của đài truyền hình Nhật NHK, ông đã lấy cảm hứng từ trò chơi cờ vây."],
+      ["According to IEEE Spectrum, which reported on a program by the Japanese {broadcaster} NHK, he was inspired by the board game Go.", "Theo IEEE Spectrum, trong bài viết về một chương trình của đài truyền hình Nhật NHK, ông đã lấy cảm hứng từ trò chơi cờ vây."],
       ["In Go, black and white stones are placed on the points where lines cross, and even if a stone is a little off its point, players still know exactly where it belongs.", "Trong cờ vây, quân đen và quân trắng được đặt lên các điểm giao của các đường kẻ, và dù một quân hơi lệch khỏi điểm, người chơi vẫn biết chính xác nó thuộc về đâu."],
       ["The pattern of black and white on a grid suggested a code made of small squares.", "Hình mẫu đen trắng trên một lưới gợi ý một loại mã làm từ những ô vuông nhỏ."],
       ["The harder question was how to make the corners recognizable.", "Câu hỏi khó hơn là làm sao để các góc có thể nhận ra được."],

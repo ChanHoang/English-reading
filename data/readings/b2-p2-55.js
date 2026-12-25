@@ -83,7 +83,7 @@ EI.reading({
     ],
     [
       ["Europe did not forget the {existence} of the colony completely.", "Châu Âu không quên hẳn vùng định cư."],
-      ["In 1721, a priest named Hans Egede sailed there from Norway with his family, because he was worried about the souls of Christians who had not seen a {holy} book from home for three centuries.", "Năm 1721, một linh mục tên Hans Egede cùng gia đình đi tàu từ Norway tới đó, vì ông lo cho linh hồn của những người theo đạo đã ba thế kỷ không thấy một cuốn sách thánh nào từ quê nhà."],
+      ["In 1721, a priest named Hans Egede sailed there from Norway with his family, because he was worried about the {souls=soul} of Christians who had not seen a {holy} book from home for three centuries.", "Năm 1721, một linh mục tên Hans Egede cùng gia đình đi tàu từ Norway tới đó, vì ông lo cho linh hồn của những người theo đạo đã ba thế kỷ không thấy một cuốn sách thánh nào từ quê nhà."],
       ["He had no doubt about their {existence}; he only wondered how they were.", "Ông không nghi ngờ gì về sự tồn tại của họ; ông chỉ tự hỏi họ sống ra sao."],
       ["His king helped to pay for the trip, partly in the hope of trade.", "Nhà vua góp tiền cho chuyến đi, một phần vì hy vọng buôn bán."],
       ["He asked and searched, and he found only Inuit families, who showed him some old walls.", "Ông hỏi và tìm, và chỉ gặp những gia đình Inuit, họ chỉ cho ông xem vài bức tường cũ."],

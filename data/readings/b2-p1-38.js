@@ -81,7 +81,7 @@ EI.reading({
       ["The Delta Works, as the project was called, {comprise} dams, sluices, locks, dikes and storm surge barriers.", "Công trình Delta, tên gọi của dự án, gồm các con đập, cống, âu thuyền, đê và đập chắn sóng dâng do bão."],
       ["The {core} of the plan was the Oosterschelde, the widest and deepest of the channels.", "Trọng tâm của kế hoạch là Oosterschelde, lạch nước rộng và sâu nhất."],
       ["At first, engineers planned to close it completely with a dam.", "Ban đầu, các kỹ sư định đóng nó hoàn toàn bằng một con đập."],
-      ["But environmental groups warned that a closed dam would turn the salt water behind it into a dirty lake and destroy the oyster and mussel beds, the wildlife and the local beaches.", "Nhưng các nhóm môi trường cảnh báo rằng một con đập kín sẽ biến vùng nước mặn phía sau thành một hồ nước bẩn và phá hủy các bãi hàu, bãi vẹm, động vật hoang dã và các bãi biển địa phương."],
+      ["But environmental groups warned that a closed dam would turn the salt water behind it into a dirty lake and destroy the oyster and mussel beds, the {wildlife} and the local beaches.", "Nhưng các nhóm môi trường cảnh báo rằng một con đập kín sẽ biến vùng nước mặn phía sau thành một hồ nước bẩn và phá hủy các bãi hàu, bãi vẹm, động vật hoang dã và các bãi biển địa phương."],
       ["After four years of study and debate, the plan was changed.", "Sau bốn năm nghiên cứu và tranh luận, kế hoạch đã thay đổi."]
     ],
     [

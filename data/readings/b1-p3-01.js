@@ -10,7 +10,7 @@ EI.reading({
       ["In the autumn of 1973, the University of California, Berkeley, looked at the numbers for its graduate schools and did not like what it saw.", "Mùa thu năm 1973, Đại học California, Berkeley xem số liệu tuyển sinh sau đại học của mình và không thích điều họ thấy."],
       ["That year, 8,442 men and 4,321 women had applied to study for advanced degrees.", "Năm đó, 8.442 nam và 4.321 nữ nộp đơn học các bằng cấp cao."],
       ["About 44 percent of the men were accepted, but only about 35 percent of the women.", "Khoảng 44% nam được nhận, nhưng chỉ khoảng 35% nữ."],
-      ["With so many applicants, a difference of nine points could {hardly} be an accident.", "Với số người nộp đơn lớn như vậy, chênh lệch chín điểm khó có thể là ngẫu nhiên."],
+      ["With so many {applicants=applicant}, a difference of nine points could {hardly} be an accident.", "Với số người nộp đơn lớn như vậy, chênh lệch chín điểm khó có thể là ngẫu nhiên."],
       ["The {obvious} conclusion was that the university treated women unfairly.", "Kết luận hiển nhiên là trường đối xử bất công với phụ nữ."],
       ["If that was true, the university was {guilty} of discrimination, and it could face serious trouble.", "Nếu đúng vậy, trường có lỗi phân biệt đối xử, và có thể gặp rắc rối nghiêm trọng."],
       ["So the university decided to {investigate}.", "Vì vậy trường quyết định điều tra."]

@@ -58,7 +58,7 @@ EI.reading({
     ],
     [
       ["But to study the {bacteria} properly, they needed to grow them in the lab, and that kept failing.", "Nhưng để nghiên cứu vi khuẩn cho đúng cách, họ cần nuôi chúng trong phòng thí nghiệm, và việc đó cứ thất bại."],
-      ["The lab treated the samples like ordinary throat or stool samples: if nothing unusual had grown after 48 hours, the plates were thrown away.", "Phòng thí nghiệm xử lý các mẫu như mẫu họng hay mẫu phân thông thường: nếu sau 48 giờ không có gì bất thường mọc lên, đĩa nuôi cấy bị bỏ đi."],
+      ["The lab treated the samples like ordinary {throat} or stool samples: if nothing unusual had grown after 48 hours, the plates were thrown away.", "Phòng thí nghiệm xử lý các mẫu như mẫu họng hay mẫu phân thông thường: nếu sau 48 giờ không có gì bất thường mọc lên, đĩa nuôi cấy bị bỏ đi."],
       ["Then, over Easter 1982, the plates were {accidentally} left in the incubator during the long holiday weekend, because the busy staff were dealing with an outbreak of another {infection} in the hospital.", "Rồi, vào dịp Phục sinh năm 1982, các đĩa nuôi cấy vô tình bị để quên trong tủ ấm suốt kỳ nghỉ cuối tuần dài, vì nhân viên đang bận xử lý một đợt bùng phát bệnh nhiễm trùng khác trong bệnh viện."],
       ["When the researchers looked again after the holiday, the {bacteria} had grown.", "Khi các nhà nghiên cứu xem lại sau kỳ nghỉ, vi khuẩn đã mọc."],
       ["It turned out that they simply grow very slowly, and the earlier attempts had been stopped too soon.", "Hóa ra chúng chỉ đơn giản là mọc rất chậm, và những lần thử trước đã bị dừng quá sớm."],

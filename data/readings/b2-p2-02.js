@@ -30,7 +30,7 @@ EI.reading({
       ["In 1714, the British Parliament passed the Longitude Act, which offered a {reward} of 20,000 pounds for a method that could find longitude at sea to within half a degree.", "Năm 1714, Quốc hội Anh thông qua Đạo luật Kinh độ, đưa ra phần thưởng 20.000 bảng cho một phương pháp tìm được kinh độ trên biển với sai số trong vòng nửa độ."],
       ["Half a degree equals two minutes of time, so a clock would have to stay accurate to within two minutes on a voyage of many weeks.", "Nửa độ tương đương hai phút, nên một chiếc đồng hồ phải giữ được sai số trong vòng hai phút trong một chuyến đi kéo dài nhiều tuần."],
       ["It was a huge {reward}, worth millions of pounds today.", "Đó là một phần thưởng khổng lồ, ngày nay tương đương hàng triệu bảng."],
-      ["A Board of Longitude was set up to judge the entries.", "Một Ủy ban Kinh độ được lập ra để đánh giá các đề xuất."]
+      ["A Board of Longitude was set up to judge the {entries=entry}.", "Một Ủy ban Kinh độ được lập ra để đánh giá các đề xuất."]
     ],
     [
       ["The man who took up the challenge was not a scientist.", "Người nhận lời thách thức không phải là nhà khoa học."],

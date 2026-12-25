@@ -19,7 +19,7 @@ EI.reading({
       ["This {coach} saw that Abebe was a very good {runner}.", "Vị huấn luyện viên này nhận ra Abebe là một người chạy rất giỏi."],
       ["The {coach} gave him a {careful} {training} plan, and Abebe started to {train} with it.", "Vị huấn luyện viên đưa cho anh một kế hoạch tập luyện cẩn thận, và Abebe bắt đầu tập theo kế hoạch đó."],
       ["At first, he ran shorter {races=race} of 5,000 and 10,000 meters.", "Lúc đầu, anh chạy những cuộc đua ngắn hơn: 5.000 và 10.000 mét."],
-      ["Then he ran his first marathon in 1959.", "Rồi anh chạy marathon lần đầu tiên vào năm 1959."],
+      ["Then he ran his first {marathon} in 1959.", "Rồi anh chạy marathon lần đầu tiên vào năm 1959."],
       ["A marathon is a very long {race}: the {distance} from the start to the {finish} is 42.195 kilometers.", "Marathon là một cuộc đua rất dài: quãng đường từ điểm xuất phát đến đích là 42,195 km."]
     ],
     [

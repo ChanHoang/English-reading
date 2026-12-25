@@ -63,7 +63,7 @@ EI.reading({
       ["Each of them had to {bear=bear~v} about 23 to 27 kilograms of steel armor.", "Mỗi người phải mang khoảng 23 đến 27 ki-lô-gam áo giáp thép."],
       ["They {battled=battle~v} through the deep mud, and men who fell could hardly stand up again.", "Họ vật lộn qua lớp bùn sâu, và người nào ngã xuống thì khó mà đứng dậy được nữa."],
       ["Good plate armor could stop most {arrows=arrow}, and historians still argue about how many knights a single {shot=shot~n} could really kill.", "Áo giáp tấm tốt có thể chặn phần lớn mũi tên, và các nhà sử học vẫn tranh cãi một phát bắn thật sự giết được bao nhiêu hiệp sĩ."],
-      ["But a {shot=shot~n} through the eye-holes of a helmet was deadly, and the {arrows=arrow} forced the knights to keep their heads down.", "Nhưng một phát bắn xuyên qua lỗ mắt của mũ giáp là chết người, và mũi tên buộc các hiệp sĩ phải cúi đầu."],
+      ["But a {shot=shot~n} through the eye-holes of a {helmet} was deadly, and the {arrows=arrow} forced the knights to keep their heads down.", "Nhưng một phát bắn xuyên qua lỗ mắt của mũ giáp là chết người, và mũi tên buộc các hiệp sĩ phải cúi đầu."],
       ["When the tired, crowded knights reached the English line, the archers left their bows and {battled=battle~v} them with swords, axes and hammers.", "Khi các hiệp sĩ mệt mỏi, chen chúc đến được hàng quân Anh, các cung thủ bỏ cung và đánh họ bằng gươm, rìu và búa."],
       ["The attack of the second French line was another {failed=failed~adj} attempt.", "Đợt tấn công của hàng quân Pháp thứ hai lại là một nỗ lực thất bại."]
     ],

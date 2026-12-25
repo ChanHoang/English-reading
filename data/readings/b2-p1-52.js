@@ -77,7 +77,7 @@ EI.reading({
       ["The mouse is one of the clearest examples of cultural {globalization}: a character from one small studio in California became known all over the world.", "Chú chuột là một trong những ví dụ rõ nhất về toàn cầu hóa văn hóa: một nhân vật từ một xưởng phim nhỏ ở California đã được cả thế giới biết đến."]
     ],
     [
-      ["There is one more chapter in the story.", "Câu chuyện còn một chương nữa."],
+      ["There is one more {chapter} in the story.", "Câu chuyện còn một chương nữa."],
       ["In the United States, the copyright on a film made in 1928 lasts 95 years.", "Ở Mỹ, bản quyền của một bộ phim làm năm 1928 kéo dài 95 năm."],
       ["On January 1, 2024, Steamboat Willie entered the public domain, which means that anyone can now copy and use that film.", "Ngày 1 tháng 1 năm 2024, Steamboat Willie bước vào phạm vi công cộng, nghĩa là giờ ai cũng có thể sao chép và sử dụng bộ phim đó."],
       ["Only the 1928 version of the character is free, however.", "Tuy nhiên, chỉ có phiên bản năm 1928 của nhân vật là tự do sử dụng."],

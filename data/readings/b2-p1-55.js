@@ -103,7 +103,7 @@ EI.reading({
       ["Consistency matters {way=way~adv} more than which standard you choose.", "Sự nhất quán quan trọng hơn rất nhiều so với việc bạn chọn chuẩn nào."],
       ["{Academics=academic~n} who write for international journals are usually asked to follow one standard from the first page to the last.", "Các nhà nghiên cứu viết cho tạp chí quốc tế thường được yêu cầu theo một chuẩn từ trang đầu đến trang cuối."],
       ["Many {academics=academic~n} use the spell checker in their software to {fulfill} this rule.", "Nhiều nhà nghiên cứu dùng trình kiểm tra chính tả trong phần mềm để thực hiện quy tắc này."],
-      ["Many style guides also have chapters {titled=title~v} “British and American spelling”.", "Nhiều cẩm nang văn phong cũng có những chương mang tên “Chính tả Anh và Mỹ”."],
+      ["Many style guides also have {chapters=chapter} {titled=title~v} “British and American spelling”.", "Nhiều cẩm nang văn phong cũng có những chương mang tên “Chính tả Anh và Mỹ”."],
       ["Mixing the two in one report looks careless, and readers may question your {judgment}.", "Trộn lẫn hai kiểu trong một báo cáo trông cẩu thả, và người đọc có thể nghi ngờ óc phán đoán của bạn."],
       ["Writing “{colorful}” in one paragraph and “{colourful=colorful}” in the next is a small {offense}, but people notice it.", "Viết “colorful” ở đoạn này và “colourful” ở đoạn sau là một lỗi nhỏ, nhưng người ta vẫn nhận ra."],
       ["If your customer is American, use American spelling; if your customer is British, it is an {honor} to them, in a small way, if you use theirs.", "Nếu khách hàng của bạn là người Mỹ, hãy dùng chính tả Mỹ; nếu khách hàng là người Anh, việc bạn dùng chính tả của họ là một sự tôn trọng nhỏ."],

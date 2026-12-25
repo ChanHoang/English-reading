@@ -27,7 +27,7 @@ EI.reading({
     [
       ["The most famous person with polio was the president himself.", "Người mắc bại liệt nổi tiếng nhất chính là tổng thống."],
       ["Franklin D. Roosevelt had caught the disease as an adult, in 1921, and could not walk without help.", "Franklin D. Roosevelt mắc bệnh khi đã trưởng thành, năm 1921, và không thể đi lại nếu không có người giúp."],
-      ["He hid his disability from the public as much as he could, and he spent long periods at Warm Springs, in Georgia, where warm water helped him exercise his legs.", "Ông giấu khuyết tật của mình với công chúng nhiều nhất có thể, và ông thường ở lâu tại Warm Springs, bang Georgia, nơi nước ấm giúp ông tập luyện đôi chân."],
+      ["He hid his {disability} from the public as much as he could, and he spent long periods at Warm Springs, in Georgia, where warm water helped him exercise his legs.", "Ông giấu khuyết tật của mình với công chúng nhiều nhất có thể, và ông thường ở lâu tại Warm Springs, bang Georgia, nơi nước ấm giúp ông tập luyện đôi chân."],
       ["He became president in 1933, during the Great {Depression=depression}, when millions of Americans had no work.", "Ông trở thành tổng thống năm 1933, giữa thời Đại Suy thoái, khi hàng triệu người Mỹ không có việc làm."],
       ["Even during the {depression}, he believed that ordinary people would give a little money to fight polio.", "Ngay cả trong thời suy thoái, ông tin rằng người dân bình thường sẽ góp một ít tiền để chống bại liệt."],
       ["From 1934, dances called the President’s Birthday Balls raised money for this work every year on his birthday, 30 January.", "Từ năm 1934, những buổi khiêu vũ gọi là Dạ hội Sinh nhật Tổng thống quyên tiền cho việc này mỗi năm vào ngày sinh của ông, 30 tháng 1."],

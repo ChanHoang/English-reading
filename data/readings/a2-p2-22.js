@@ -14,7 +14,7 @@ EI.reading({
     [
       ["Two British scientists, Richard Doll and Austin Bradford Hill, started to look for the answer.", "Hai nhà khoa học người Anh, Richard Doll và Austin Bradford Hill, bắt đầu tìm câu trả lời."],
       ["In their first {research}, they talked to about 700 people with lung cancer in hospitals.", "Trong nghiên cứu đầu tiên, họ nói chuyện với khoảng 700 người bị ung thư phổi trong bệnh viện."],
-      ["In 1950, they wrote that {smoking} was “a {cause}, and a {major} {cause}” of lung cancer.", "Năm 1950, họ viết rằng hút thuốc là “một nguyên nhân, và là nguyên nhân chính” gây ung thư phổi."],
+      ["In 1950, they wrote that {smoking} was “a {cause}, and a {major} {cause}” of {lung} cancer.", "Năm 1950, họ viết rằng hút thuốc là “một nguyên nhân, và là nguyên nhân chính” gây ung thư phổi."],
       ["Doll himself {smoked=smoke} for 19 years, but he stopped at the age of 37, when he saw the results.", "Chính Doll đã hút thuốc 19 năm, nhưng ông bỏ năm 37 tuổi, khi ông thấy kết quả."],
       ["Many people did not believe them, so they planned a bigger study.", "Nhiều người không tin họ, nên họ lên kế hoạch một nghiên cứu lớn hơn."]
     ],

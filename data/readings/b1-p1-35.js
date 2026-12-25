@@ -39,7 +39,7 @@ EI.reading({
     ],
     [
       ["At that time, each school had its own {customs=custom} for football, and there were no written rules.", "Thời đó, mỗi trường có lệ chơi bóng đá riêng, và chưa có luật thành văn."],
-      ["At Rugby School, it was a {custom} that a player could catch the ball, but he {ought} to move {backwards} before he kicked it.", "Ở trường Rugby, theo lệ, người chơi được bắt bóng, nhưng phải lùi về phía sau rồi mới đá."],
+      ["At Rugby School, it was a {custom} that a player could catch the ball, but he {ought} to move {backwards} before he {kicked=kick} it.", "Ở trường Rugby, theo lệ, người chơi được bắt bóng, nhưng phải lùi về phía sau rồi mới đá."],
       ["Running forward with the ball in your hands was not allowed.", "Ôm bóng chạy lên phía trước là không được phép."],
       ["According to the story, one day in 1823 Webb Ellis caught the ball, but instead of moving {backwards}, he ran toward the other team’s goal.", "Theo câu chuyện, một ngày năm 1823, Webb Ellis bắt được bóng, nhưng thay vì lùi lại, cậu chạy thẳng về phía khung thành đội kia."]
     ],

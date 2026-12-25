@@ -9,7 +9,7 @@ EI.reading({
     [
       ["Today the Liberty Bell stands on {display} in a glass hall in Philadelphia, and millions of people have come to see it.", "Ngày nay Chuông Tự do được trưng bày trong một sảnh kính ở Philadelphia, và hàng triệu người đã đến xem nó."],
       ["It is an {icon} of American {freedom}, and it is famous for one thing above all: its long crack.", "Nó là biểu tượng của tự do nước Mỹ, và nó nổi tiếng nhất vì một điều: vết nứt dài của nó."],
-      ["Few visitors know that the bell had problems from the very beginning.", "Ít du khách biết rằng chiếc chuông đã gặp vấn đề ngay từ đầu."],
+      ["Few visitors know that the {bell} had problems from the very beginning.", "Ít du khách biết rằng chiếc chuông đã gặp vấn đề ngay từ đầu."],
       ["Its story is not only about history; it is also about metal, sound and the difficult {craft} of making a good bell.", "Câu chuyện của nó không chỉ về lịch sử; nó còn về kim loại, âm thanh và nghề khó làm ra một chiếc chuông tốt."]
     ],
     [

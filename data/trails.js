@@ -258,10 +258,12 @@ b2-p2-53 | Vì sao khuôn cũ bị chôn dưới sàn nhà?
 a2-p2-52 | Hơn một triệu người ngồi xem một chuyến tàu chạy, từ đầu tới cuối.
 a2-p2-57 | Mỗi tháng 12, cả thành phố hỏi: năm nay nó có sống không?
 a2-p2-61 | Kế hoạch 65.000 bảng để chống lại một cái mũ.
+a2-p2-62 | Ga tàu vắng khách tuyển một trưởng ga bốn chân.
 b1-p2-18 | Một buổi chiều đùa nghịch, và một nhà thơ lớn ra đời.
 b1-p2-27 | Bỏ đồng xu vào máy giặt cũ, và cả góc phố nhảy.
 b1-p2-31 | Thị trưởng thuê diễn viên kịch câm để dạy người ta đi đường.
 b1-p2-42 | Sáu trang giấy nghiêm túc về một tách trà.
+b1-p2-46 | Vé máy bay đắt quá, còn thùng gỗ thì rẻ.
 ? At first, people laughed because … ; The idea was silly, but … ; In my town, we could try …
 ! In Christchurch, somebody put music into an old washing machine, and people danced on an empty corner. In Glasgow, a cone on a serious duke became the picture of the whole city. These ideas cost almost nothing, so nobody was afraid to try them. A silly idea is good when it hurts nobody and gives people a reason to meet. I think that a serious plan often forgets that.
 

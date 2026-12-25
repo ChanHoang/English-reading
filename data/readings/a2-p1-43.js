@@ -55,7 +55,7 @@ EI.reading({
     [
       ["In 1940, Chaplin made his first film with talking, The Great Dictator, a {comedy} about Hitler.", "Năm 1940, Chaplin làm bộ phim có lời thoại đầu tiên, Nhà độc tài vĩ đại, một phim hài về Hitler."],
       ["He played two people: a cruel leader and a poor barber who looks just like him.", "Ông đóng hai vai: một nhà lãnh đạo tàn ác và một anh thợ cắt tóc nghèo trông giống hệt hắn."],
-      ["At the end, the barber gives a long {speech} to the world against war and hate.", "Ở cuối phim, anh thợ cắt tóc có một bài phát biểu dài gửi tới thế giới, chống lại chiến tranh và lòng hận thù."],
+      ["At the end, the barber gives a long {speech} to the world against war and {hate=hate~n}.", "Ở cuối phim, anh thợ cắt tóc có một bài phát biểu dài gửi tới thế giới, chống lại chiến tranh và lòng hận thù."],
       ["In the {speech}, Chaplin seems to speak as himself, not as a character.", "Trong bài phát biểu, Chaplin dường như nói với tư cách chính mình, chứ không phải một nhân vật."],
       ["Today, it is one of the most famous {speeches=speech} in film history.", "Ngày nay, đó là một trong những bài phát biểu nổi tiếng nhất lịch sử điện ảnh."]
     ],

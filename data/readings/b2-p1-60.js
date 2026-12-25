@@ -39,7 +39,7 @@ EI.reading({
       ["Each sleeping car was divided into small {cabins=cabin}, with doors that opened onto a {corridor} along one side of the car.", "Mỗi toa giường nằm được chia thành những buồng nhỏ, với cửa mở ra một hành lang chạy dọc một bên toa."],
       ["During the day, the beds were made into comfortable sofas, so each {cabin} was a small sitting room.", "Ban ngày, giường được chuyển thành ghế sô-pha êm ái, nên mỗi buồng là một phòng khách nhỏ."],
       ["In the evening, an attendant {lowered=lower~v} the upper bed and prepared the lower one.", "Buổi tối, một nhân viên hạ giường trên xuống và dọn giường dưới."],
-      ["The beds had silk sheets and warm wool {blankets=blanket}, and the walls were covered with fine wood.", "Giường có ga lụa và chăn len ấm, và tường được ốp gỗ đẹp."],
+      ["The beds had silk sheets and warm {wool} {blankets=blanket}, and the walls were covered with fine wood.", "Giường có ga lụa và chăn len ấm, và tường được ốp gỗ đẹp."],
       ["On a cold night in the mountains, the {blankets=blanket} were as important as the decoration.", "Vào một đêm lạnh trên núi, những chiếc chăn quan trọng không kém đồ trang trí."]
     ],
     [

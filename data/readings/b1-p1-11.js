@@ -70,7 +70,7 @@ EI.reading({
     ],
     [
       ["The water was about 5 °C, and most people were not {dressed} for it.", "Nước khoảng 5 °C, và phần lớn mọi người không mặc đủ ấm cho cái lạnh đó."],
-      ["The back of the plane was damaged, and water began to {flood} the cabin from the back.", "Phần đuôi máy bay bị hư hại, và nước bắt đầu tràn vào khoang từ phía sau."],
+      ["The back of the plane was damaged, and water began to {flood} the {cabin} from the back.", "Phần đuôi máy bay bị hư hại, và nước bắt đầu tràn vào khoang từ phía sau."],
       ["The passengers in the back {rows=row} felt the cold water first, and for them it was {frightening}.", "Hành khách ở những hàng ghế sau cảm nhận làn nước băng giá đầu tiên, và với họ điều đó thật đáng sợ."],
       ["People left the plane in a {hurry}, but most of them helped each other.", "Mọi người vội vã rời máy bay, nhưng phần lớn đã giúp đỡ nhau."],
       ["So people left through the front doors and the doors over the {wings=wing}.", "Vì vậy mọi người thoát ra qua các cửa phía trước và các cửa trên cánh."],

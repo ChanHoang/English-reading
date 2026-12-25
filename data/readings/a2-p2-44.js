@@ -37,7 +37,7 @@ EI.reading({
     ],
     [
       ["The answer is a net.", "Câu trả lời là một tấm lưới."],
-      ["You put two poles in the ground and hang a large plastic net between them.", "Bạn cắm hai cây cột xuống đất và căng một tấm lưới nhựa lớn ở giữa."],
+      ["You put two poles in the ground and hang a large plastic {net} between them.", "Bạn cắm hai cây cột xuống đất và căng một tấm lưới nhựa lớn ở giữa."],
       ["The wind pushes the fog through the net.", "Gió đẩy sương mù qua lưới."],
       ["Very small drops stay on it, like the drops on a shower curtain.", "Những giọt rất nhỏ bám lại, giống như giọt nước trên rèm phòng tắm."],
       ["They meet other drops, become heavy and run down into a pipe.", "Chúng gặp những giọt khác, nặng dần và chảy xuống một cái ống."],

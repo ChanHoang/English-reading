@@ -69,8 +69,8 @@ EI.reading({
     [
       ["But BMI has clear limits.", "Nhưng BMI có những giới hạn rõ ràng."],
       ["It cannot tell the difference between fat, muscle and bone, so it says nothing about the {make-up} of the body.", "Nó không phân biệt được mỡ, cơ và xương, nên nó không nói gì về thành phần cơ thể."],
-      ["A rugby player with a lot of heavy muscle can have the same BMI as a person with much more fat.", "Một cầu thủ bóng bầu dục có nhiều cơ bắp nặng có thể có cùng BMI với một người nhiều mỡ hơn hẳn."],
-      ["It also does not show where the fat is, and doctors now know that fat around the waist is more closely linked with some diseases than fat on the hips.", "Nó cũng không cho biết mỡ ở đâu, và bác sĩ nay biết rằng mỡ quanh eo liên quan chặt chẽ với một số bệnh hơn mỡ ở hông."],
+      ["A {rugby} player with a lot of heavy muscle can have the same BMI as a person with much more fat.", "Một cầu thủ bóng bầu dục có nhiều cơ bắp nặng có thể có cùng BMI với một người nhiều mỡ hơn hẳn."],
+      ["It also does not show where the fat is, and doctors now know that fat around the waist is more closely linked with some diseases than fat on the {hips=hip}.", "Nó cũng không cho biết mỡ ở đâu, và bác sĩ nay biết rằng mỡ quanh eo liên quan chặt chẽ với một số bệnh hơn mỡ ở hông."],
       ["For this reason, many doctors also measure the waist, or use modern scans that show the body’s {make-up} directly.", "Vì lý do này, nhiều bác sĩ còn đo vòng eo, hoặc dùng các phương pháp chụp hiện đại cho thấy trực tiếp thành phần cơ thể."],
       ["Some health systems also use different BMI limits for people of different origins, because the link between BMI and disease is not the same everywhere.", "Một số hệ thống y tế còn dùng các ngưỡng BMI khác nhau cho người có nguồn gốc khác nhau, vì mối liên hệ giữa BMI và bệnh tật không giống nhau ở mọi nơi."]
     ],

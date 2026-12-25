@@ -85,7 +85,7 @@ EI.reading({
       ["Even a member of the British Parliament {defended=defend} them, calling the sentences vindictive.", "Thậm chí một nghị sĩ Anh đã bênh vực họ, gọi các bản án là mang tính trả thù."]
     ],
     [
-      ["The British could not {justify} shooting unarmed protesters, and the news traveled across India.", "Người Anh không thể biện minh cho việc bắn những người biểu tình không vũ trang, và tin tức lan khắp Ấn Độ."],
+      ["The British could not {justify} {shooting=shoot} unarmed protesters, and the news traveled across India.", "Người Anh không thể biện minh cho việc bắn những người biểu tình không vũ trang, và tin tức lan khắp Ấn Độ."],
       ["Instead of destroying the movement, the massacre {strengthened=strengthen} it, and the number of Red Shirts grew {considerably}.", "Thay vì tiêu diệt phong trào, vụ thảm sát lại củng cố nó, và số Áo Đỏ tăng lên đáng kể."],
       ["At its peak, the movement is said to have had about 100,000 members.", "Ở thời kỳ đỉnh cao, phong trào được cho là có khoảng 100.000 thành viên."],
       ["By 1931, about 5,000 of them had been arrested.", "Đến năm 1931, khoảng 5.000 người trong số họ đã bị bắt."],

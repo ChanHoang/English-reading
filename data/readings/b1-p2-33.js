@@ -9,7 +9,7 @@ EI.reading({
     [
       ["In September 2020, a British animal charity gave a gold medal for bravery.", "Tháng 9 năm 2020, một tổ chức từ thiện vì động vật ở Anh trao huy chương vàng cho lòng dũng cảm."],
       ["In its 77-year history, it had honored dogs, horses and pigeons.", "Trong lịch sử 77 năm, tổ chức này từng vinh danh chó, ngựa và bồ câu."],
-      ["This time, the medal was very small, because the winner was a rat.", "Lần này, tấm huy chương rất nhỏ, vì người thắng là một con chuột."],
+      ["This time, the medal was very small, because the winner was a {rat}.", "Lần này, tấm huy chương rất nhỏ, vì người thắng là một con chuột."],
       ["People had made it so that it fitted {perfectly} on his small working jacket.", "Người ta làm nó sao cho vừa khít trên chiếc áo làm việc nhỏ của nó."],
       ["His name was Magawa, and he lived in Cambodia.", "Tên nó là Magawa, và nó sống ở Campuchia."]
     ],

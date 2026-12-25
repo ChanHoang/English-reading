@@ -90,7 +90,7 @@ EI.reading({
       ["They hear that voice every day, and to them it is just your normal voice.", "Họ nghe giọng đó mỗi ngày, và với họ đó chỉ là giọng bình thường của bạn."],
       ["Most people around you have never heard the “inside” version of your voice.", "Hầu hết những người quanh bạn chưa từng nghe phiên bản “bên trong” của giọng bạn."],
       ["When your colleagues say that your English {speech} was fine, they are probably not just being {polite}.", "Khi đồng nghiệp nói bài nói tiếng Anh của bạn ổn, có lẽ họ không chỉ đang lịch sự."],
-      ["And if someone laughs at your accent, that person is being {rude}; it is not a problem with your voice.", "Và nếu ai đó cười giọng của bạn, người đó đang thô lỗ; đó không phải vấn đề của giọng bạn."],
+      ["And if someone laughs at your {accent}, that person is being {rude}; it is not a problem with your voice.", "Và nếu ai đó cười giọng của bạn, người đó đang thô lỗ; đó không phải vấn đề của giọng bạn."],
       ["A {polite} {listener} cares about your ideas, not about how high or low your voice is.", "Một người nghe lịch sự quan tâm đến ý tưởng của bạn, chứ không phải giọng bạn cao hay thấp."]
     ],
     [

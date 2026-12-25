@@ -48,7 +48,7 @@ EI.reading({
       ["For the rest of the year, Ruby was the only student in the class, and neither she nor her teacher missed a single day.", "Suốt phần còn lại của năm học, Ruby là học sinh duy nhất trong lớp, và cả em lẫn cô giáo không nghỉ một ngày nào."],
       ["She could not eat with the other children or play with them outside, and the marshals even walked her to the bathroom.", "Em không được ăn cùng các bạn hay ra ngoài chơi với các bạn, và cảnh sát còn đi cùng em tới nhà vệ sinh."],
       ["After a woman threatened her, she ate only food from home.", "Sau khi một phụ nữ đe dọa em, em chỉ ăn đồ mang từ nhà."],
-      ["Every morning, her mother told her to pray on the way to school, and Ruby said that it gave her courage.", "Mỗi sáng, mẹ dặn em cầu nguyện trên đường đến trường, và Ruby nói điều đó cho em can đảm."],
+      ["Every morning, her mother told her to {pray} on the way to school, and Ruby said that it gave her courage.", "Mỗi sáng, mẹ dặn em cầu nguyện trên đường đến trường, và Ruby nói điều đó cho em can đảm."],
       ["It was hard for a small child: she began to have bad dreams, and sometimes she hid the sandwiches that her mother made for her.", "Điều đó thật khó với một đứa trẻ nhỏ: em bắt đầu gặp ác mộng, và đôi khi em giấu những chiếc bánh mì kẹp mẹ làm cho em."],
       ["A doctor, Robert Coles, came to talk with her every week, and he mostly let her talk.", "Một bác sĩ, Robert Coles, đến trò chuyện với em mỗi tuần, và ông chủ yếu để em nói."],
       ["Later, in 1995, he wrote a children’s book about her, The Story of Ruby Bridges.", "Sau này, năm 1995, ông viết một cuốn sách thiếu nhi về em, The Story of Ruby Bridges."]
@@ -68,7 +68,7 @@ EI.reading({
       ["In 2020, she wrote another book, This Is Your Time, as a letter to young people about 1960 and about the work that is still not finished.", "Năm 2020, bà viết một cuốn sách khác, This Is Your Time, như một bức thư gửi người trẻ về năm 1960 và về công việc vẫn chưa xong."],
       ["In 2000, she was made an honorary deputy marshal, and she said, “I am so proud to have received such an honor.”", "Năm 2000, bà được phong làm phó cảnh sát tư pháp liên bang danh dự, và bà nói: “Tôi rất tự hào được nhận vinh dự như vậy.”"],
       ["She believes that children are not born with {hate=hate~n} for other people.", "Bà tin rằng trẻ em sinh ra không mang lòng căm ghét người khác."],
-      ["“Racism is something that we, as adults, have kept alive,” she has said.", "Bà từng nói: “Phân biệt chủng tộc là thứ mà chính người lớn chúng ta đã giữ cho nó sống.”"],
+      ["“{Racism=racism} is something that we, as adults, have kept alive,” she has said.", "Bà từng nói: “Phân biệt chủng tộc là thứ mà chính người lớn chúng ta đã giữ cho nó sống.”"],
       ["As her foundation says, “Racism is a grown-up disease, and we must stop using our children to spread it.”", "Như quỹ của bà viết: “Phân biệt chủng tộc là căn bệnh của người lớn, và chúng ta phải thôi dùng con trẻ để lây lan nó.”"]
     ]
   ],

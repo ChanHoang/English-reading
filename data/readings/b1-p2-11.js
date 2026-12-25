@@ -11,7 +11,7 @@ EI.reading({
       ["They lived there for thousands of years, long before the park existed.", "Chúng sống ở đó hàng nghìn năm, từ rất lâu trước khi có công viên."],
       ["But in the late 1800s and the early 1900s, people saw them as a danger to cows and sheep.", "Nhưng vào cuối thế kỷ 19 và đầu thế kỷ 20, người ta coi chúng là mối nguy cho bò và cừu."],
       ["From 1914, the U.S. Army, which looked after the park at that time, had a plan to kill wolves, and the killing went on for many years.", "Từ năm 1914, Quân đội Mỹ, khi đó quản lý công viên, có kế hoạch giết sói, và việc giết sói kéo dài nhiều năm."],
-      ["Farmers and the government wanted to get rid of them, so wolves were shot, trapped and {poisoned=poison}, even inside the park.", "Nông dân và chính phủ muốn diệt chúng, nên sói bị bắn, bị bẫy và bị đầu độc, ngay cả trong công viên."],
+      ["Farmers and the government wanted to get {rid} of them, so wolves were shot, trapped and {poisoned=poison}, even inside the park.", "Nông dân và chính phủ muốn diệt chúng, nên sói bị bắn, bị bẫy và bị đầu độc, ngay cả trong công viên."],
       ["{Poison} was put in dead animals, and the wolves that ate them died.", "Người ta bỏ thuốc độc vào xác động vật, và những con sói ăn phải đã chết."],
       ["In 1926, park rangers killed two young wolves near Soda Butte Creek, and these were the last wolves that were officially killed in Yellowstone.", "Năm 1926, kiểm lâm công viên giết hai con sói con gần suối Soda Butte, và đó là những con sói cuối cùng bị giết chính thức ở Yellowstone."],
       ["After that, there were no more groups of wolves in the park.", "Sau đó, trong công viên không còn đàn sói nào nữa."]
@@ -31,7 +31,7 @@ EI.reading({
       ["Many farmers had a different {reaction}: they were afraid for their animals.", "Nhiều nông dân có phản ứng khác: họ lo sợ cho đàn gia súc của mình."]
     ],
     [
-      ["In January 1995, wildlife workers caught 14 wolves near the town of Hinton, in Alberta, Canada.", "Tháng 1 năm 1995, nhân viên bảo tồn động vật hoang dã bắt 14 con sói gần thị trấn Hinton, ở Alberta, Canada."],
+      ["In January 1995, {wildlife} workers caught 14 wolves near the town of Hinton, in Alberta, Canada.", "Tháng 1 năm 1995, nhân viên bảo tồn động vật hoang dã bắt 14 con sói gần thị trấn Hinton, ở Alberta, Canada."],
       ["They were the same kind of wolf as the {native} wolves of Yellowstone.", "Chúng cùng loài với những con sói bản địa của Yellowstone."],
       ["Eight wolves arrived in Yellowstone on January 12, and six more came on January 20.", "Tám con sói đến Yellowstone ngày 12 tháng 1, và sáu con nữa đến ngày 20 tháng 1."],
       ["{Previously}, there had been no groups of wolves in the park for about 70 years.", "Trước đó, trong công viên đã không có đàn sói nào suốt khoảng 70 năm."],

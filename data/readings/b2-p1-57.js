@@ -107,7 +107,7 @@ EI.reading({
       ["Fans in the {stands=stand~n} can read that board from far away, just like the cards.", "Người hâm mộ trên khán đài có thể đọc tấm bảng đó từ xa, giống như các tấm thẻ."],
       ["Later, he taught {referees=referee} in the United States for many years, and in 1997 he received an honor from the Queen, the MBE.", "Sau này, ông dạy trọng tài ở Mỹ trong nhiều năm, và năm 1997 ông nhận một vinh dự từ Nữ hoàng, huân chương MBE."],
       ["He died in 2001, at the age of 86.", "Ông mất năm 2001, ở tuổi 86."],
-      ["Other sports, such as rugby and water polo, now use cards too.", "Các môn thể thao khác, như bóng bầu dục và bóng nước, nay cũng dùng thẻ."],
+      ["Other sports, such as {rugby} and water polo, now use cards too.", "Các môn thể thao khác, như bóng bầu dục và bóng nước, nay cũng dùng thẻ."],
       ["The idea works because a color needs no translation: a yellow card says the same thing to a player from any country, when a player {trips=trip~v} an opponent, makes a {dive} or says an angry word.", "Ý tưởng có hiệu quả vì màu sắc không cần dịch: một tấm thẻ vàng nói cùng một điều với cầu thủ đến từ bất cứ nước nào, sau một pha ngáng chân, một pha ngã vờ hay một lời giận dữ."]
     ]
   ],

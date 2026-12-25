@@ -64,7 +64,7 @@ EI.reading({
     ],
     [
       ["The tablets are not {literature}; there are no poems or stories on them.", "Các tấm đất sét không phải là văn học; trên đó không có thơ hay truyện."],
-      ["They are lists that the {royal} palaces kept of sheep, wool, grain, workers and weapons.", "Đó là những danh sách mà các cung điện hoàng gia lập về cừu, len, ngũ cốc, người lao động và vũ khí."],
+      ["They are lists that the {royal} palaces kept of sheep, {wool}, grain, workers and weapons.", "Đó là những danh sách mà các cung điện hoàng gia lập về cừu, len, ngũ cốc, người lao động và vũ khí."],
       ["The oldest Greek {literature}, the poems of Homer, came centuries later.", "Văn học Hy Lạp cổ nhất, thơ của Homer, ra đời nhiều thế kỷ sau đó."],
       ["Still, the lists tell us a lot about {religion}: they name gods such as Zeus and Poseidon, and they record gifts for them.", "Dù vậy, các danh sách cho ta biết nhiều về tôn giáo: chúng nhắc đến các vị thần như Zeus và Poseidon, và ghi lại lễ vật dâng lên họ."],
       ["One tablet from Pylos even shows a {religious} leader, a priestess named Eritha, in a dispute about the taxes on her land.", "Một tấm đất sét từ Pylos thậm chí cho thấy một người lãnh đạo tôn giáo, nữ tư tế tên Eritha, trong một cuộc tranh chấp về thuế trên đất của bà."],

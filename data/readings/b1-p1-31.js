@@ -22,7 +22,7 @@ EI.reading({
     [
       ["Helen Beatrix Potter was born in London on July 28, 1866, into a rich family.", "Helen Beatrix Potter sinh ở London ngày 28 tháng 7 năm 1866, trong một gia đình giàu có."],
       ["She did not go to school; a governess taught her at home, and she had few friends.", "Bà không đi học ở trường; một cô gia sư dạy bà ở nhà, và bà có ít bạn bè."],
-      ["In her {leisure} time, she drew plants and animals, and she kept many pets in the room where she had her lessons: mice, rabbits, birds and even a lizard.", "Trong thời gian rảnh, bà vẽ cây cối và con vật, và nuôi rất nhiều thú cưng trong phòng học: chuột, thỏ, chim và cả một con thằn lằn."],
+      ["In her {leisure} time, she drew plants and animals, and she kept many {pets=pet} in the room where she had her lessons: mice, rabbits, birds and even a lizard.", "Trong thời gian rảnh, bà vẽ cây cối và con vật, và nuôi rất nhiều thú cưng trong phòng học: chuột, thỏ, chim và cả một con thằn lằn."],
       ["Every year, the family took long holidays in Scotland and in the Lake District, in the north-west of England.", "Năm nào gia đình cũng đi nghỉ dài ngày ở Scotland và ở vùng Lake District, tây bắc nước Anh."],
       ["There, the young Beatrix fell in love with the {countryside}: the lakes, the farms and the green hills.", "Ở đó, cô bé Beatrix đem lòng yêu vùng quê: những hồ nước, trang trại và những ngọn đồi xanh."]
     ],

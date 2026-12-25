@@ -1188,4 +1188,23 @@ chat: Sơn
 - Yes, but they did not tell anybody until the bridge was finished. | Sai: con số có trong bản vẽ.
 + Yes, but they added the number when they should have taken it away. | Đúng: hoặc ngược lại, dấu bị sai.
 = OK. So I will move my shelf back, and then two centimeters the other way.
+# b1-p2-45
+fix: Oobah Butler lived in a [castle|shed|hotel|boat|Anh sống trong một nhà kho ngoài vườn.] in London. He made a page for a restaurant that did not exist, and guests could come by [bus|appointment|bike|accident|Chỉ nhận khách có hẹn trước.] only. The photos did not show real [plates|food|colors|paint|Các đĩa làm từ sơn, bọt cạo râu và xà phòng.], and his friends wrote the first reviews.
+When people called, he always said that the restaurant was [closed|full|cheap|open|Càng từ chối, chỗ này càng hợp mốt.]. In November 2017, it was the [worst|best|oldest|smallest|Đứng số một trong hơn 18.000 nhà hàng.] restaurant in London on the website. He opened for one night, and the guests got [fresh fish|ready meals|nothing|soap|Đồ ăn sẵn từ siêu thị giá rẻ, hâm trong lò vi sóng.].
+# b1-p2-46
+ev: Reg injures himself, and his dream is over. / John builds a box with belts and holes. / The box stands upside down in the sun in Bombay. / Reg puts on a clean suit and shows his passport. / John tells a reporter about the box.
+chat: Long
+> A ticket home for Tet is so expensive! Maybe I will send myself in a box.
+- Good idea. It is safe and very comfortable. | Nguy hiểm: Reg suýt không thở được.
++ Please don't. A man did that in 1964, and he almost could not breathe in the heat. | Đúng: bốn tiếng dưới nắng ở Bombay.
+- You can do that, but only from Vietnam to London. | Sai: việc này nguy hiểm và không được phép.
+> Really? Who built the box?
+- The airline built it for him and charged him 350 pounds. | Sai: 350 bảng là giá vé.
+- Nobody. He traveled in a box for beans. | Sai: đậu là đồ ăn mang theo.
++ His friend John. He was a javelin thrower too. | Đúng.
+> And did he arrive?
++ Yes, but he forgot to tell John, and John was very afraid for him. | Đúng: John nghĩ mình đã giết bạn.
+- No, the box went to Tokyo. | Sai: anh tới Perth.
+- Yes, and he paid the airline the next day. | Sai: anh không trả tiền.
+= OK, I will take the slow bus. And I will send my mother a message at every stop.
 `);

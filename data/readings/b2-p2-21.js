@@ -42,7 +42,7 @@ EI.reading({
       ["When a face is {exposed=expose} to too little light, its details disappear into black.", "Khi một khuôn mặt nhận quá ít ánh sáng, các chi tiết của nó chìm vào màu đen."],
       ["Even with a camera {flash} or careful {lighting}, photographers had to work against the film.", "Ngay cả với đèn flash hay ánh sáng được bố trí cẩn thận, các nhiếp ảnh gia vẫn phải chống chọi với chính loại phim."],
       ["Some photographers added extra {lighting} to bring out detail in darker faces, but a {flash} cannot add range that the film does not have.", "Một số nhiếp ảnh gia thêm đèn chiếu để làm rõ chi tiết trên những khuôn mặt sẫm màu, nhưng đèn flash không thể thêm dải tông mà phim không có."],
-      ["Parents noticed the problem in school photos, and in 1978 the French film director Jean-Luc Godard refused to use Kodak film in Mozambique, calling it racist.", "Các phụ huynh nhận ra vấn đề trong ảnh chụp ở trường, và năm 1978 đạo diễn người Pháp Jean-Luc Godard từ chối dùng phim Kodak ở Mozambique, gọi nó là phân biệt chủng tộc."]
+      ["Parents noticed the problem in school photos, and in 1978 the French film director Jean-Luc Godard refused to use Kodak film in Mozambique, calling it {racist}.", "Các phụ huynh nhận ra vấn đề trong ảnh chụp ở trường, và năm 1978 đạo diễn người Pháp Jean-Luc Godard từ chối dùng phim Kodak ở Mozambique, gọi nó là phân biệt chủng tộc."]
     ],
     [
       ["Surprisingly, it was not complaints about faces that first made Kodak change its film.", "Đáng ngạc nhiên là không phải những lời phàn nàn về khuôn mặt khiến Kodak thay đổi phim lần đầu."],

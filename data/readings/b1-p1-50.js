@@ -41,7 +41,7 @@ EI.reading({
       ["In 1986, Schultz left and started his own coffee company, Il Giornale, and Starbucks put $150,000 into it.", "Năm 1986, Schultz nghỉ việc và lập công ty cà phê riêng, Il Giornale, và Starbucks góp 150.000 đô la vào đó."],
       ["Like the bars in Italy, Il Giornale sold coffee in three sizes: short, tall and grande.", "Giống các quán ở Ý, Il Giornale bán cà phê theo ba cỡ: short, tall và grande."],
       ["In 1987, Bowker sold his part of Starbucks, and Baldwin decided to sell the rest and keep Peet’s, which Starbucks had bought in 1984.", "Năm 1987, Bowker bán phần của mình ở Starbucks, còn Baldwin quyết định bán phần còn lại và giữ Peet’s, công ty mà Starbucks đã mua năm 1984."],
-      ["That same year, Schultz and a group of investors bought Starbucks for $3.8 million, and the Italian names came with him.", "Một năm sau, năm 1987, Schultz và một nhóm nhà đầu tư mua lại Starbucks với giá 3,8 triệu đô la, và những cái tên tiếng Ý đi theo ông."]
+      ["That same year, Schultz and a group of investors bought Starbucks for $3.8 million, and the Italian names came with him.", "Ngay năm đó, Schultz và một nhóm nhà đầu tư mua lại Starbucks với giá 3,8 triệu đô la, và những cái tên tiếng Ý đi theo ông."]
     ],
     [
       ["At first, a short was 8 ounces, a tall was 12 and a grande was 16.", "Lúc đầu, short là 8 ao-xơ, tall là 12 và grande là 16."],

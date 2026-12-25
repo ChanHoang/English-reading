@@ -40,7 +40,7 @@ EI.reading({
       ["The program had left a trail.", "Chương trình để lại dấu vết."],
       ["Before it sent the letters, it tried to collect {passwords=password} and to send them to an address in the Philippines.", "Trước khi gửi thư, nó cố thu thập mật khẩu và gửi về một địa chỉ ở Philippines."],
       ["The police followed the line to an apartment in Manila.", "Cảnh sát lần theo đường dây tới một căn hộ ở Manila."],
-      ["What they found was no {monster} and no gang, but a student of twenty-three.", "Thứ họ thấy không phải quái vật cũng chẳng phải băng nhóm, mà là một sinh viên hai mươi ba tuổi."]
+      ["What they found was no {monster} and no {gang}, but a student of twenty-three.", "Thứ họ thấy không phải quái vật cũng chẳng phải băng nhóm, mà là một sinh viên hai mươi ba tuổi."]
     ],
     [
       ["He had studied at a private computer college.", "Anh từng học ở một trường máy tính tư nhân."],

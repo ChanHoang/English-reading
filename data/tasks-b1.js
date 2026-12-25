@@ -696,4 +696,16 @@ q: What did the company change? | The numbers on the certificates, not the metal
 q: How many foreign companies were affected? | More than 30, including Boeing and Airbus. | much
 q: Why did nobody stop it? | It had become a habit in several places. | stopped
 num: 112 = the years of the company’s history | 2017 = the year they told the truth | 70 = the cases of changed data, or a few more | 30 = the foreign companies that were affected | 8 = the day in October when they admitted it
+# b1-p2-45
+ask: Oobah Butler's neighbor
+q: What did the website ask for? | A phone number, an address and a web page. That was all. | was
+q: What was really on the beautiful plates? | Paint, shaving foam and soap. One picture even showed his foot. | did
+q: What happened when he opened for one night? | Some guests liked the cheap ready meals so much that they wanted to come back. | was
+num: 18,149 = the number of the restaurant at the start | 156 = its number at the end of August | 10 = the pounds that he once got for a false review | 2 = the weeks at the top of the list | 3 = the things that the website asked for
+# b1-p2-46
+note: You work at the airport museum. Tell the visitors about the box.
+n: Reg · not have · money · for · ticket = Reg did not have the money for a ticket.
+n: his friend · build · box · with · holes · and · belts = His friend built a box with holes and belts.
+n: he · sit · in · fog · for · 24 hours · before · plane · leave = He sat in the fog for 24 hours before the plane left.
+num: 350 = the price of a ticket in pounds | 24 = the hours that he waited in the fog | 4 = the hours in the sun in Bombay | 60 = the hours of the whole trip in the box | 75 = the height of the box in centimeters
 `);

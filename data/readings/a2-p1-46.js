@@ -74,7 +74,7 @@ EI.reading({
       ["He also {credited=credit} her with half of the work: she had picked three of the six numbers.", "Ông cũng ghi công bà một nửa: bà đã chọn ba trong sáu số."],
       ["The idea was his, and the luck was theirs.", "Ý tưởng là của ông, còn may mắn là của cả hai."],
       ["His wife agreed with him.", "Vợ ông đồng ý với ông."],
-      ["No waitress had ever been {tipped=tip} {better}.", "Chưa có người phục vụ nào từng được boa hậu hơn."]
+      ["No waitress had ever been {tipped=tip~v} {better}.", "Chưa có người phục vụ nào từng được boa hậu hơn."]
     ],
     [
       ["They did not get a big bag of {cash}.", "Họ không nhận một bao tiền mặt lớn."],

@@ -40,7 +40,7 @@ EI.reading({
       ["What should a miner paint?", "Một thợ mỏ nên vẽ gì?"],
       ["Lyon’s answer was simple: paint what is around you.", "Câu trả lời của Lyon rất đơn giản: hãy vẽ những gì quanh các anh."],
       ["So they did not have to look for a subject, because it was waiting outside the door.", "Vậy là họ không phải đi tìm đề tài, vì nó đang đợi ngoài cửa."],
-      ["So they painted men feeding their birds behind a small {cottage}, women who made carpets from old clothes, and thin dogs at the start of a race.", "Nên họ vẽ những người đàn ông cho chim ăn sau một ngôi nhà nhỏ, phụ nữ làm thảm từ quần áo cũ, và những con chó gầy ở vạch xuất phát."],
+      ["So they painted men {feeding=feed} their birds behind a small {cottage}, women who made carpets from old clothes, and thin dogs at the start of a race.", "Nên họ vẽ những người đàn ông cho chim ăn sau một ngôi nhà nhỏ, phụ nữ làm thảm từ quần áo cũ, và những con chó gầy ở vạch xuất phát."],
       ["Dog {racing} was a big thing in Ashington; Italian saints were not.", "Đua chó là chuyện lớn ở Ashington; còn các vị thánh Ý thì không."],
       ["You can almost hear the shouts when you look at the {racing} pictures.", "Bạn gần như nghe thấy tiếng reo hò khi nhìn những bức tranh đua chó."],
       ["And they painted a place that few artists had ever seen: the dark, narrow space where men cut {coal} by the light of their lamps.", "Và họ vẽ một nơi ít họa sĩ nào từng thấy: khoảng không tối và hẹp nơi người ta đào than dưới ánh đèn mỏ."],

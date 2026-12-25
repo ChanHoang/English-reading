@@ -36,7 +36,7 @@ EI.reading({
     ],
     [
       ["The fourth part was pure theater.", "Phần thứ tư là kịch thuần túy."],
-      ["When the men pretended to be another division, they sewed that division’s badges onto their uniforms and wrote its markings on their trucks with chalk.", "Khi giả làm một sư đoàn khác, họ khâu phù hiệu của sư đoàn đó lên quân phục và viết ký hiệu của nó lên xe tải bằng phấn."],
+      ["When the men pretended to be another division, they sewed that division’s {badges=badge} onto their uniforms and wrote its markings on their trucks with chalk.", "Khi giả làm một sư đoàn khác, họ khâu phù hiệu của sư đoàn đó lên quân phục và viết ký hiệu của nó lên xe tải bằng phấn."],
       ["Off duty, they went into town, sat in bars and had {casual} conversations in which they spoke {openly} about “their” unit, in case spies were listening.", "Ngoài giờ trực, họ vào thị trấn, ngồi trong quán và nói chuyện bâng quơ, trong đó họ nói công khai về đơn vị “của mình”, phòng khi có gián điệp đang nghe."],
       ["A {casual} remark in a café could be as useful as a hundred rubber tanks.", "Một lời nói bâng quơ trong quán cà phê có thể hữu ích như cả trăm chiếc xe tăng cao su."],
       ["Every operation needed {creativity}, careful planning and good timing.", "Mỗi chiến dịch đều cần sự sáng tạo, kế hoạch cẩn thận và đúng thời điểm."]

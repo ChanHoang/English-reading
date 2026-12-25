@@ -29,7 +29,7 @@ EI.reading({
     [
       ["Before time-sharing, a large computer usually did one job at a time.", "Trước khi có chia sẻ thời gian, một máy tính lớn thường làm từng việc một."],
       ["People brought their programs on punched cards, waited in line, and came back hours later for the results.", "Người ta mang chương trình trên thẻ đục lỗ, xếp hàng chờ, và quay lại vài giờ sau để lấy kết quả."],
-      ["CTSS was different: many people could use it at the same time from different terminals, and each person had a private set of files on the machine’s {disk}.", "CTSS thì khác: nhiều người có thể dùng nó cùng lúc từ các thiết bị đầu cuối khác nhau, và mỗi người có một bộ tập tin riêng trên ổ đĩa của máy."],
+      ["CTSS was different: many people could use it at the same time from different {terminals=terminal}, and each person had a private set of files on the machine’s {disk}.", "CTSS thì khác: nhiều người có thể dùng nó cùng lúc từ các thiết bị đầu cuối khác nhau, và mỗi người có một bộ tập tin riêng trên ổ đĩa của máy."],
       ["So the system needed a way to know who was who.", "Vì vậy hệ thống cần một cách để biết ai là ai."],
       ["Without such a lock, any user could open and change the files that other people had saved on the {disk}.", "Không có một cái khóa như vậy, bất kỳ người dùng nào cũng có thể mở và sửa các tập tin người khác đã lưu trên ổ đĩa."],
       ["Corbató later explained that “putting a {password} on for each individual user as a lock seemed like a very straightforward solution”.", "Corbató sau này giải thích rằng “gắn một mật khẩu cho mỗi người dùng như một cái khóa có vẻ là một giải pháp rất đơn giản”."],

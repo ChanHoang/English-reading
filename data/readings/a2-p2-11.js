@@ -49,7 +49,7 @@ EI.reading({
       ["A German {lawyer}, Alexander Achenbach, called himself the “prime minister” of Sealand.", "Một luật sư người Đức, Alexander Achenbach, tự gọi mình là “thủ tướng” của Sealand."],
       ["He and Roy {argued=argue} about the future of Sealand, because he {wished=wish} to turn it into a big hotel.", "Ông ta và Roy tranh cãi về tương lai của Sealand, vì ông ta muốn biến nó thành một khách sạn lớn."],
       ["In August 1978, Achenbach invited Roy and Joan to Austria to talk about the plans.", "Tháng 8 năm 1978, Achenbach mời Roy và Joan sang Áo để bàn về các kế hoạch."],
-      ["{While} Roy and Joan were visiting Austria, a helicopter arrived at Sealand with German and Dutch men.", "Trong khi Roy và Joan đang ở Áo, một chiếc trực thăng đến Sealand cùng những người đàn ông Đức và Hà Lan."],
+      ["{While} Roy and Joan were visiting Austria, a {helicopter} arrived at Sealand with German and Dutch men.", "Trong khi Roy và Joan đang ở Áo, một chiếc trực thăng đến Sealand cùng những người đàn ông Đức và Hà Lan."],
       ["Michael, {whose} parents were far away, was alone on the tower at 26, and the men took him prisoner.", "Michael, người có bố mẹ đang ở xa, chỉ có một mình trên tháp ở tuổi 26, và những người đàn ông đó bắt giữ anh."]
     ],
     [

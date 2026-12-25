@@ -52,7 +52,7 @@ EI.reading({
       ["Kenya is not alone.", "Kenya không đơn độc."],
       ["Small shops often get their goods from a {van}, and the goods often come in {plastic}, too.", "Các cửa hàng nhỏ thường nhận hàng từ xe tải nhỏ, và hàng hóa cũng thường được bọc nhựa."],
       ["Rwanda banned {plastic} bags in 2008, and Bangladesh stopped them after bags blocked drains and {caused=cause} floods.", "Rwanda cấm túi nhựa từ năm 2008, và Bangladesh cấm sau khi túi nhựa làm tắc cống và gây lụt."],
-      ["Denmark started to charge money for bags in 1994, and many cities around the world have rules, too.", "Đan Mạch bắt đầu thu tiền túi nhựa từ năm 1994, và nhiều thành phố trên thế giới cũng có quy định."],
+      ["Denmark started to {charge} money for bags in 1994, and many cities around the world have rules, too.", "Đan Mạch bắt đầu thu tiền túi nhựa từ năm 1994, và nhiều thành phố trên thế giới cũng có quy định."],
       ["A ban alone does not {solve} everything.", "Chỉ riêng lệnh cấm không giải quyết được mọi việc."],
       ["Shops still use {plastic} to wrap food, or a {sheet} of paper.", "Các cửa hàng vẫn dùng nhựa hoặc một tờ giấy để bọc thực phẩm."],
       ["A {truck} or a {van} still carries the waste of a city every day.", "Mỗi ngày vẫn có xe tải lớn hay xe tải nhỏ chở rác của cả thành phố."],

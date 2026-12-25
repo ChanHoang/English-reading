@@ -209,3 +209,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.45.1** (2026-12-26): khoảng 1.710 câu hỏi hiểu bài và 253 lượt trò chuyện được viết lại phương án sai, 119 câu True or false đổi thành True, để không đoán được đáp án bằng độ dài hay thói quen (`DECISIONS.md` §110–111).
 - **v0.45.2** (2026-12-26): bài xếp từ nhận mọi thứ tự đúng; Check my text thêm khoảng 65 luật và chế độ kể chuyện quá khứ (`DECISIONS.md` §112).
 - **v0.46** (2026-12-26): năm bài A2 dạng danh sách thay bằng năm chuyện thật (Everts ở Yellowstone, hai du khách và Nữ hoàng, nửa tờ vé số, đội một người, Liquid Paper); Check my text thêm khoảng 25 luật, bớt báo nhầm.
+- **v0.46.1** (2026-12-26): ba chuyện mới (mèo trưởng ga Tama, nhà hàng không có thật, người tự gửi mình về nhà); đánh dấu thêm lần gặp thứ hai cho khoảng 75 từ; sửa hai bản dịch.

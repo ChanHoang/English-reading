@@ -82,7 +82,7 @@ EI.reading({
     [
       ["Not far away, at Princeton University, a physicist named Robert Dicke had been thinking about the beginning of the {universe}.", "Không xa đó, ở Đại học Princeton, một nhà vật lý tên Robert Dicke đã suy nghĩ từ lâu về sự khởi đầu của vũ trụ."],
       ["Some scientists believed that the {universe} had begun with a huge, hot explosion, which was later called the Big Bang.", "Một số nhà khoa học tin rằng vũ trụ bắt đầu bằng một vụ nổ khổng lồ và nóng, về sau được gọi là Big Bang."],
-      ["If this was true, Dicke reasoned, a faint glow of radiation from that time should still fill all of space.", "Dicke lập luận rằng nếu điều này đúng, một vầng sáng bức xạ mờ từ thời đó vẫn phải lấp đầy toàn bộ không gian."],
+      ["If this was true, Dicke reasoned, a faint glow of {radiation} from that time should still fill all of space.", "Dicke lập luận rằng nếu điều này đúng, một vầng sáng bức xạ mờ từ thời đó vẫn phải lấp đầy toàn bộ không gian."],
       ["It would be very cold by now, only a few degrees above absolute zero, and it would come from every direction.", "Đến nay nó sẽ rất lạnh, chỉ cao hơn độ không tuyệt đối vài độ, và nó sẽ đến từ mọi hướng."],
       ["Dicke and his team were about to build their own instrument to look for it.", "Dicke và nhóm của ông sắp chế tạo thiết bị riêng để tìm nó."]
     ],

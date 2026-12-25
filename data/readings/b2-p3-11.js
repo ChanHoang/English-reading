@@ -7,7 +7,7 @@ EI.reading({
   targets: ['deeply', 'objective', 'interpretation', 'precious', 'modest', 'picture~v', 'prospect', 'roughly', 'screen~v', 'calculate', 'catch~n', 'differ', 'logical', 'confusion', 'derive', 'existence', 'isolate', 'contribute', 'curious', 'forecast', 'widely', 'settle', 'impose', 'inspector', 'output'],
   text: [
     [
-      ["Early in the morning of July 16, 1945, a group of scientists waited in the desert of New Mexico for the first test of a nuclear weapon, which had the code name Trinity.", "Sáng sớm ngày 16/7/1945, một nhóm nhà khoa học chờ đợi giữa sa mạc New Mexico cho lần thử nghiệm đầu tiên của vũ khí hạt nhân, mang mật danh Trinity."],
+      ["Early in the morning of July 16, 1945, a group of scientists waited in the desert of New Mexico for the first test of a {nuclear} weapon, which had the code name Trinity.", "Sáng sớm ngày 16/7/1945, một nhóm nhà khoa học chờ đợi giữa sa mạc New Mexico cho lần thử nghiệm đầu tiên của vũ khí hạt nhân, mang mật danh Trinity."],
       ["One of them was the Italian-born physicist Enrico Fermi.", "Một trong số họ là nhà vật lý gốc Ý Enrico Fermi."],
       ["In a short report that he wrote afterwards, he explained that he was at the base camp, about ten miles from the explosion, with his face protected by a large board that held a piece of dark welding glass.", "Trong một bản báo cáo ngắn viết sau đó, ông giải thích rằng ông ở trại chính, cách vụ nổ khoảng mười dặm, mặt được che bằng một tấm ván lớn có gắn một miếng kính hàn tối màu."],
       ["The explosion took place at about 5:30 a.m.", "Vụ nổ diễn ra vào khoảng 5 giờ 30 sáng."],

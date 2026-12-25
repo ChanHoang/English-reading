@@ -60,7 +60,7 @@ EI.reading({
       ["At first, the numbers looked good.", "Lúc đầu, những con số trông rất khả quan."],
       ["In the last week of April 1902, the workers killed 7,985 rats.", "Trong tuần cuối tháng 4 năm 1902, công nhân giết được 7.985 con chuột."],
       ["In May, they often killed more than 4,000 a day, and on June 21, they killed 20,112 rats in a single day.", "Trong tháng 5, họ thường giết hơn 4.000 con mỗi ngày, và ngày 21 tháng 6, họ giết 20.112 con chỉ trong một ngày."],
-      ["It was a {mass} killing on a scale that the city had never seen.", "Đó là một cuộc giết chóc hàng loạt ở quy mô mà thành phố chưa từng thấy."],
+      ["It was a {mass} {killing=killing~n} on a scale that the city had never seen.", "Đó là một cuộc giết chóc hàng loạt ở quy mô mà thành phố chưa từng thấy."],
       ["Even this {mass} hunt, however, could not keep up with the rats.", "Tuy vậy, ngay cả cuộc săn hàng loạt này cũng không theo kịp lũ chuột."]
     ],
     [
@@ -71,7 +71,7 @@ EI.reading({
       ["Instead of paying higher {wages=wage}, the government decided to change the system.", "Thay vì trả lương cao hơn, chính quyền quyết định thay đổi hệ thống."],
       ["Now anyone in the city could become a rat hunter.", "Giờ đây, bất kỳ ai trong thành phố cũng có thể trở thành người săn chuột."],
       ["The {reward} was one cent for each rat, and to get the {reward}, you only had to bring a rat’s tail to the city offices.", "Tiền thưởng là một xu cho mỗi con chuột, và để nhận thưởng, bạn chỉ cần mang đuôi chuột đến văn phòng thành phố."],
-      ["The officials did not want to deal with thousands of dead rats, so a tail was enough.", "Các quan chức không muốn phải xử lý hàng nghìn xác chuột, nên chỉ cần một cái đuôi là đủ."],
+      ["The officials did not want to deal with thousands of dead {rats=rat}, so a tail was enough.", "Các quan chức không muốn phải xử lý hàng nghìn xác chuột, nên chỉ cần một cái đuôi là đủ."],
       ["“Who is the poor guy counting all these rat tails?” Vann once {remarked=remark}.", "“Ai là anh chàng tội nghiệp phải đếm hết chỗ đuôi chuột này?” Vann từng nhận xét."]
     ],
     [

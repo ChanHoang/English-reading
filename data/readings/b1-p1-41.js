@@ -47,7 +47,7 @@ EI.reading({
     ],
     [
       ["The team used 28 female sharks that had died by accident in fishing nets between 2010 and 2013.", "Nhóm dùng 28 con cá mập cái đã chết do vô tình mắc lưới đánh cá trong khoảng năm 2010 đến 2013."],
-      ["There was a useful time marker in the carbon: the nuclear bomb tests of the 1950s and early 1960s.", "Trong lượng cacbon có một mốc thời gian hữu ích: các vụ thử bom hạt nhân những năm 1950 và đầu 1960."],
+      ["There was a useful time marker in the carbon: the {nuclear} bomb tests of the 1950s and early 1960s.", "Trong lượng cacbon có một mốc thời gian hữu ích: các vụ thử bom hạt nhân những năm 1950 và đầu 1960."],
       ["Those tests had added a special kind of carbon to the air and the sea, and it went into every living thing.", "Những vụ thử đó đã thêm một loại cacbon đặc biệt vào không khí và biển, và nó đi vào mọi sinh vật."],
       ["Only the smallest sharks, up to 2.2 meters long, had this carbon in their eyes, so only they were born after the tests.", "Chỉ những con nhỏ nhất, dài đến 2,2 mét, có loại cacbon này trong mắt, nên chỉ chúng được sinh ra sau các vụ thử."],
       ["Older sharks did not have it.", "Những con già hơn thì không có."],
@@ -75,7 +75,7 @@ EI.reading({
       ["Nobody knows the full answer yet.", "Chưa ai biết câu trả lời đầy đủ."],
       ["Scientists think the cold water is a large part of the answer: in such cold water, the body works far below the {normal=normal~n} for warmer animals.", "Các nhà khoa học cho rằng nước lạnh là một phần lớn của câu trả lời: trong nước lạnh như vậy, cơ thể hoạt động thấp hơn rất nhiều so với mức bình thường của động vật ở nơi ấm hơn."],
       ["Some researchers who study growing old in humans are interested in this shark, because they want to know how a body can {age=age~v} for centuries.", "Một số nhà nghiên cứu về lão hóa ở người quan tâm đến loài cá mập này, vì họ muốn biết làm sao một cơ thể có thể già đi qua nhiều thế kỷ."],
-      ["Nielsen himself has said that he prefers to explore other mysteries, such as how the sharks catch their food and where they mate.", "Bản thân Nielsen nói rằng ông thích khám phá những bí ẩn khác hơn, như cá mập bắt mồi thế nào và giao phối ở đâu."]
+      ["Nielsen himself has said that he prefers to explore other mysteries, such as how the sharks catch their food and where they {mate}.", "Bản thân Nielsen nói rằng ông thích khám phá những bí ẩn khác hơn, như cá mập bắt mồi thế nào và giao phối ở đâu."]
     ],
     [
       ["The shark is not only old but also strange to look at.", "Con cá mập không chỉ già mà còn trông rất lạ."],

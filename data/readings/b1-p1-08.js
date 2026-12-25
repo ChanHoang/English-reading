@@ -98,7 +98,7 @@ EI.reading({
       ["In 2013, the city repaired and repainted the nose, and two days later somebody damaged it again on purpose to make it shiny.", "Năm 2013, thành phố sửa và sơn lại cái mũi, và hai ngày sau có người cố ý làm hỏng nó lần nữa để nó bóng lại."]
     ],
     [
-      ["A council spokeswoman later said that Bobby loved having his photo taken but got upset when people rubbed his nose.", "Một nữ phát ngôn viên hội đồng thành phố sau đó nói rằng Bobby thích được chụp ảnh nhưng buồn khi bị người ta xoa mũi."],
+      ["A council {spokeswoman} later said that Bobby loved having his photo taken but got upset when people rubbed his nose.", "Một nữ phát ngôn viên hội đồng thành phố sau đó nói rằng Bobby thích được chụp ảnh nhưng buồn khi bị người ta xoa mũi."],
       ["She asked visitors to treat the city’s {statues} with {respect}.", "Bà đề nghị du khách đối xử với các bức tượng của thành phố một cách tôn trọng."],
       ["Another council member asked people to be {gentle} if they really wanted to touch the nose.", "Một thành viên hội đồng khác đề nghị mọi người nhẹ tay nếu thật sự muốn chạm vào mũi."],
       ["Local people and tour guides have even started campaigns to save Bobby’s nose.", "Người dân địa phương và hướng dẫn viên du lịch thậm chí đã lập các chiến dịch để cứu mũi Bobby."],

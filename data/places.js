@@ -125,6 +125,9 @@ Tuscumbia, Alabama | 34.73 | -87.70 | b1-p1-28
 Texas | 30.67 | -96.37 | b1-p1-30
 Dallas, Texas | 32.78 | -96.80 | a2-p1-54
 Balmoral, Scotland | 57.04 | -3.23 | a2-p1-45
+Kinokawa, Japan | 34.21 | 135.31 | a2-p2-62
+Perth, Australia | -31.95 | 115.86 | b1-p2-46
+Dulwich, London | 51.45 | -0.07 | b1-p2-45
 Yonkers, New York | 40.93 | -73.90 | a2-p1-46
 Lake District, England | 54.4 | -3.0 | b1-p1-31
 Atlantic Ocean | 49 | -35 | b1-p1-33 b2-p1-49

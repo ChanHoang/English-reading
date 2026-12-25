@@ -42,7 +42,7 @@ EI.reading({
       ["Moser {fixed=fix} that problem, too.", "Moser cũng giải quyết được vấn đề đó."],
       ["He added two caps of bleach, and the water stayed {clear}.", "Ông thêm hai nắp thuốc tẩy, và nước vẫn trong."],
       ["The bottle must be {clear}, too; the cleaner it is, the better it works.", "Chai cũng phải trong; càng sạch thì càng tốt."],
-      ["Then the sun broke the plastic cap, so he put black tape around it.", "Rồi nắng làm nứt cái nắp nhựa, nên ông quấn băng dính đen quanh nó."],
+      ["Then the sun broke the plastic cap, so he put black {tape} around it.", "Rồi nắng làm nứt cái nắp nhựa, nên ông quấn băng dính đen quanh nó."],
       ["After that, there was not much left to improve.", "Sau đó, chẳng còn mấy thứ để cải tiến."]
     ],
     [

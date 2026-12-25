@@ -104,7 +104,7 @@ EI.reading({
       ["The question is still {political}, and local {belief} remains strong.", "Câu hỏi này vẫn mang tính chính trị, và tín ngưỡng địa phương vẫn còn mạnh mẽ."]
     ],
     [
-      ["In Sikkim and Nepal, colorful prayer {flags=flag} {hang} in the wind near temples and on mountain passes.", "Ở Sikkim và Nepal, những lá cờ cầu nguyện nhiều màu sắc treo trong gió gần các ngôi chùa và trên các đèo núi."],
+      ["In Sikkim and Nepal, colorful {prayer} {flags=flag} {hang} in the wind near {temples=temple} and on mountain passes.", "Ở Sikkim và Nepal, những lá cờ cầu nguyện nhiều màu sắc treo trong gió gần các ngôi chùa và trên các đèo núi."],
       ["People {lay} small gifts at holy places, and they believe that the mountains should be treated with care.", "Người dân đặt những món quà nhỏ ở các nơi linh thiêng, và họ tin rằng núi non cần được đối xử cẩn trọng."],
       ["Brown and Band were not {proud} because they stood on the top; they were {proud} because they climbed the mountain and still respected the {religion} of the people who lived below it.", "Brown và Band không tự hào vì đã đứng trên đỉnh; họ tự hào vì đã leo ngọn núi mà vẫn tôn trọng tôn giáo của những người sống dưới chân nó."],
       ["For them, reaching five feet below the top was the real summit.", "Với họ, đến được chỗ cách đỉnh năm feet mới là đỉnh thật sự."]

@@ -64,7 +64,7 @@ EI.reading({
     ,
     [
       ["The company’s own history now admits the main mistake.", "Lịch sử của chính công ty giờ đây thừa nhận sai lầm chính."],
-      ["The taste tests had measured the {content} of the drink, but they had not measured the emotional bond that people had with the original.", "Các phép thử nếm đã đo nội dung của đồ uống, nhưng không đo sợi dây tình cảm mà người ta có với bản gốc."],
+      ["The taste tests had measured the {content} of the drink, but they had not measured the emotional {bond} that people had with the original.", "Các phép thử nếm đã đo nội dung của đồ uống, nhưng không đo sợi dây tình cảm mà người ta có với bản gốc."],
       ["According to one historian, the testers never asked people how they would feel if the new formula replaced the old one.", "Theo một nhà sử học, những người thử nghiệm chưa bao giờ hỏi người ta sẽ cảm thấy thế nào nếu công thức mới thay thế công thức cũ."],
       ["People were asked to choose between two cups, not to give up something they loved.", "Người ta được yêu cầu chọn giữa hai cốc, chứ không phải từ bỏ thứ họ yêu thích."],
       ["Those are two very different questions.", "Đó là hai câu hỏi rất khác nhau."],

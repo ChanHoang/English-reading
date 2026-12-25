@@ -53,7 +53,7 @@ EI.reading({
     [
       ["Ötzi also has 61 tattoos, but they are not pictures.", "Ötzi còn có 61 hình xăm, nhưng chúng không phải là tranh vẽ."],
       ["They are short lines and crosses, and somebody made them by cutting the skin and putting black from a fire into it.", "Chúng là những vạch ngắn và dấu chữ thập, và ai đó đã làm ra chúng bằng cách cắt da và đưa muội đen từ lửa vào."],
-      ["Many of them are on his {knees=knee}, his {ankles=ankle}, his wrists and his lower back.", "Nhiều hình nằm ở đầu gối, mắt cá chân, cổ tay và phần lưng dưới của ông."],
+      ["Many of them are on his {knees=knee}, his {ankles=ankle}, his {wrists=wrist} and his lower back.", "Nhiều hình nằm ở đầu gối, mắt cá chân, cổ tay và phần lưng dưới của ông."],
       ["These are places where people often feel {pain}, and the {ankles=ankle} and {knees=knee} carry the body on long walks.", "Đây là những chỗ người ta hay bị đau, và mắt cá chân cùng đầu gối gánh cả cơ thể trong những chuyến đi bộ dài."],
       ["So many scientists think that the tattoos were not there to make him beautiful, but for health, maybe like a kind of acupuncture.", "Vì vậy nhiều nhà khoa học cho rằng các hình xăm không phải để làm đẹp mà để chữa bệnh, có lẽ giống một kiểu châm cứu."]
     ],

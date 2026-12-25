@@ -8,7 +8,7 @@ EI.reading({
   text: [
     [
       ["In the 1840s, the biggest hospital in Vienna had a strange problem.", "Vào những năm 1840, bệnh viện lớn nhất ở Vienna gặp một vấn đề kỳ lạ."],
-      ["It had two clinics where women came to give {birth}.", "Bệnh viện có hai khoa nơi phụ nữ đến sinh con."],
+      ["It had two {clinics=clinic} where women came to give {birth}.", "Bệnh viện có hai khoa nơi phụ nữ đến sinh con."],
       ["The two clinics were next to each other, and women went to them on different days.", "Hai khoa nằm cạnh nhau, và phụ nữ được đưa vào hai khoa theo những ngày khác nhau."],
       ["But in the first clinic, about one mother in ten died of a fever after {birth}.", "Nhưng ở khoa thứ nhất, cứ khoảng mười người mẹ thì có một người chết vì sốt sau khi sinh."],
       ["In the second clinic, the death {rate} was less than four in a hundred.", "Ở khoa thứ hai, tỷ lệ tử vong chưa đến bốn trên một trăm."],

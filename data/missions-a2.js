@@ -1440,4 +1440,20 @@ chat: Hà
 - It has no money, because one cone costs 10,000 pounds. | Sai: thành phố đâu mua cọc tiêu.
 - Nobody at the city has seen it. | Sai: thành phố vẫn gỡ nó xuống.
 = Then I will take my photo from down here, with both feet on the ground.
+# a2-p2-62
+ev: The old company decides to close the train line. / Mrs. Koyama asks if the cats can live in the station. / Tama gets a hat and a gold name tag. / The station gets a new roof like the face of a cat. / A third cat starts to work at Kishi.
+chat: Hà
+> My boss says that our office cat must go. He says an office is only for workers.
++ Then give the cat a job! A train company in Japan did that with Tama. | Đúng: thú cưng thì không được, nhân viên thì được.
+- Then paint the cat white and put it by the door. | Sai: con mèo trắng cạnh cửa là bằng đất sét.
+- Then buy a train ticket for the cat. | Sai: Tama không cần vé.
+> What job can a cat do?
+- She drove the train on Saturdays. | Vô lý.
++ She sat by the gate and said hello to the passengers. | Đúng: chào đón và tạm biệt hành khách.
+- She cleaned the windows of the station. | Vô lý.
+> And how much did they pay her?
+- Seventeen percent of the tickets. | Sai: 17% là số khách tăng thêm.
+- Nothing, because she was only a pet. | Sai: nó có lương.
++ Cat food for a year. | Đúng.
+= Perfect. I will ask my boss on Monday. The cat already has a better hat than he has.
 `);

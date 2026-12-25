@@ -108,7 +108,7 @@ EI.reading({
     ],
     [
       ["The killer was never found.", "Kẻ giết người chưa bao giờ bị tìm ra."],
-      ["A man sent the company a letter that demanded one million dollars to stop the killings, and he went to prison for this crime, but there was no evidence that he had poisoned anyone.", "Một người đàn ông gửi thư cho công ty đòi một triệu đô la để dừng các vụ giết người, và ông ta vào tù vì tội này, nhưng không có bằng chứng ông ta đã đầu độc ai."],
+      ["A man sent the company a letter that demanded one million dollars to stop the {killings=killing~n}, and he went to prison for this crime, but there was no evidence that he had poisoned anyone.", "Một người đàn ông gửi thư cho công ty đòi một triệu đô la để dừng các vụ giết người, và ông ta vào tù vì tội này, nhưng không có bằng chứng ông ta đã đầu độc ai."],
       ["The {incident} remains one of the great unsolved crimes in American history.", "Vụ việc vẫn là một trong những tội ác lớn chưa có lời giải trong lịch sử nước Mỹ."]
     ],
     [

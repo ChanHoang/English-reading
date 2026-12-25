@@ -799,4 +799,10 @@ n: OK · start · as · joke · newspaper = OK started as a joke in a newspaper.
 n: writers · like · funny · short · letters = Writers liked funny short letters.
 n: other · newspapers · copy · joke = Other newspapers copied the joke.
 num: 1839 = the year OK was born | 2 = the page where it was printed | 3 = the days before it came again | 1840 = the year of Van Buren’s election | 1960s = the years when a word detective found the answer
+# a2-p2-62
+ask: A worker at Kishi station
+q: What was Tama's uniform? | A small hat. The company made it just for her. | did
+q: When did she have a free day? | On Sundays. She worked from Monday to Saturday. | was
+q: How many cats helped her? | Two. They were her assistants. | much
+num: 14 = the kilometers of the train line | 1916 = the year when the line opened | 2007 = the year when Tama got her job | 17 = the percent of extra passengers in the first month | 16 = the age of Tama when she died
 `);

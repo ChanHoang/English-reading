@@ -8,7 +8,7 @@ EI.reading({
   text: [
     [
       ["Ellen Church was born in 1904 in Cresco, a small town in Iowa.", "Ellen Church sinh năm 1904 ở Cresco, một thị trấn nhỏ ở bang Iowa."],
-      ["She studied nursing, and in 1926, she finished her {degree} at the University of Minnesota.", "Bà học ngành điều dưỡng, và năm 1926 tốt nghiệp Đại học Minnesota."],
+      ["She studied {nursing}, and in 1926, she finished her {degree} at the University of Minnesota.", "Bà học ngành điều dưỡng, và năm 1926 tốt nghiệp Đại học Minnesota."],
       ["Then she worked as a nurse at a hospital in San Francisco.", "Sau đó bà làm y tá ở một bệnh viện tại San Francisco."],
       ["But she had another {dream}: she loved planes, so she took lessons and got a {pilot}’s license.", "Nhưng bà còn một ước mơ khác: bà mê máy bay, nên đã đi học và lấy bằng phi công."]
     ],

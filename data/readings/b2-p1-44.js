@@ -90,7 +90,7 @@ EI.reading({
       ["The players rode through the city on open-top buses, and the crowd shouted with {delight} when the first bus appeared.", "Các cầu thủ diễu qua thành phố trên những chiếc xe buýt mui trần, và đám đông reo hò sung sướng khi chiếc xe đầu tiên xuất hiện."],
       ["Before it arrived, Ranieri and Vardy had {delighted=delight} the fans by pretending to ride police motorbikes.", "Trước khi xe đến, Ranieri và Vardy đã làm người hâm mộ thích thú khi giả vờ cưỡi xe máy cảnh sát."],
       ["At the end of the {parade}, Ranieri told the fans: “Keep dreaming, don’t wake up!”", "Cuối buổi diễu hành, Ranieri nói với người hâm mộ: “Hãy cứ mơ, đừng tỉnh dậy!”"],
-      ["He said that people loved the team not only because it had won, but because it had played “with heart and soul”.", "Ông nói người ta yêu đội bóng không chỉ vì đội đã thắng, mà vì đội đã chơi “bằng cả trái tim và tâm hồn”."]
+      ["He said that people loved the team not only because it had won, but because it had played “with heart and {soul}”.", "Ông nói người ta yêu đội bóng không chỉ vì đội đã thắng, mà vì đội đã chơi “bằng cả trái tim và tâm hồn”."]
     ],
     [
       ["The next season, Leicester played in the Champions League, the biggest club {tournament} in Europe, for the first time.", "Mùa sau, Leicester lần đầu tiên chơi ở Champions League, giải đấu cấp câu lạc bộ lớn nhất châu Âu."],

@@ -62,7 +62,7 @@ EI.reading({
     ],
     [
       ["The same idea works {beyond} savings accounts.", "Cùng ý tưởng đó cũng áp dụng được ngoài tài khoản tiết kiệm."],
-      ["To estimate how long it takes for prices to double, divide 72 by the inflation rate.", "Để ước tính bao lâu thì giá cả tăng gấp đôi, hãy lấy 72 chia cho tỷ lệ lạm phát."],
+      ["To estimate how long it takes for prices to double, divide 72 by the {inflation} rate.", "Để ước tính bao lâu thì giá cả tăng gấp đôi, hãy lấy 72 chia cho tỷ lệ lạm phát."],
       ["With inflation of 4 percent a year, prices double in about 18 years, which means that the buying power of money falls by half in the same time.", "Với lạm phát 4% một năm, giá cả tăng gấp đôi sau khoảng 18 năm, nghĩa là sức mua của đồng tiền giảm một nửa trong cùng thời gian đó."],
       ["A {wage} that stays the same for 18 years buys only half as much at the end.", "Một mức lương giữ nguyên suốt 18 năm thì cuối cùng chỉ mua được một nửa."],
       ["This is why people pay close attention to whether their {income} rises as fast as prices.", "Đây là lý do người ta chú ý xem thu nhập của mình có tăng nhanh bằng giá cả hay không."],

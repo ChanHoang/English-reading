@@ -1438,7 +1438,7 @@ EI.check = text => {
       if (mark) ctx = true; if (at(b).e < src.length && /^\s*\n\s*\n/.test(src.slice(at(b).e))) ctx = kid = false;
     } }
   runRX(RX);
-  const last = T[T.length - 1]; if (last && T.length > 4 && !/^[.!?:"')]$/.test(last.s) && !/\n[^\n]{0,30}$/.test(src)) out.push({ i: last.e, n: 0, fix: '.', vi: 'Cuối câu cần dấu chấm.', g: null });
+  const last = T[T.length - 1]; if (last && T.length > 4 && !/^[.!?:"')]$/.test(last.s) && !/\n[^\n]{0,30}$/.test(src) && !/\b(regards|wishes|sincerely|thanks|you),?\s*$/i.test(src.slice(-24))) out.push({ i: last.e, n: 0, fix: '.', vi: 'Cuối câu cần dấu chấm.', g: null });
   // spelling
   const F = forms();
   if (F) T.forEach((t, k) => {

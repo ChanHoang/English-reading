@@ -95,7 +95,7 @@ EI.reading({
       ["Louis XVI, who had {granted=grant} him the land at Sablons, reportedly thanked him with these words: “France will not forget that you found food for the poor.”", "Louis XVI, người đã ban cho ông mảnh đất ở Sablons, được kể là đã cảm ơn ông bằng những lời này: “Nước Pháp sẽ không quên rằng ông đã tìm ra thức ăn cho người nghèo.”"],
       ["In 1789, the French {Revolution} began, and the king later lost his throne and his life.", "Năm 1789, Cách mạng Pháp bùng nổ, và sau đó nhà vua mất cả ngai vàng lẫn mạng sống."],
       ["Because Parmentier had been close to the king, the {revolution} was hard for him: much of his property was taken.", "Vì Parmentier từng gần gũi với nhà vua, cuộc cách mạng là thời kỳ khó khăn với ông: phần lớn tài sản của ông bị tịch thu."],
-      ["But the new government also had to feed the people, so he was soon working again.", "Nhưng chính quyền mới cũng phải nuôi dân, nên chẳng bao lâu ông lại được làm việc."]
+      ["But the new government also had to {feed} the people, so he was soon working again.", "Nhưng chính quyền mới cũng phải nuôi dân, nên chẳng bao lâu ông lại được làm việc."]
     ],
     [
       ["Parmentier never stopped working on food and health.", "Parmentier không bao giờ ngừng làm việc về thực phẩm và sức khỏe."],

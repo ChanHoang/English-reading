@@ -24,7 +24,7 @@ EI.reading({
       ["But one reader saw something more than an {odd} joke in it.", "Nhưng một người đọc đã thấy trong đó điều gì hơn một câu chuyện cười kỳ quặc."]
     ],
     [
-      ["David Dunning was a psychology professor at Cornell University.", "David Dunning là giáo sư tâm lý học ở Đại học Cornell."],
+      ["David Dunning was a {psychology} professor at Cornell University.", "David Dunning là giáo sư tâm lý học ở Đại học Cornell."],
       ["When he read about Wheeler, he asked himself a question about a man who is not clever enough to be a good bank robber.", "Khi đọc về Wheeler, ông tự đặt câu hỏi về một người không đủ khôn để làm một tên cướp ngân hàng giỏi."],
       ["Is he perhaps also not clever enough to know that he is not clever enough?", "Có lẽ nào anh ta cũng không đủ khôn để biết rằng mình không đủ khôn?"],
       ["In other words, can the same lack of skill that makes us fail also stop us from seeing that we are failing?", "Nói cách khác, liệu chính sự thiếu kỹ năng khiến ta thất bại cũng ngăn ta thấy rằng mình đang thất bại?"],
@@ -63,7 +63,7 @@ EI.reading({
       ["Dunning himself has {warned=warn} that people often get the effect wrong.", "Chính Dunning đã cảnh báo rằng người ta thường hiểu sai hiệu ứng này."],
       ["Whatever the {intention} of the people who use it, the name is not a scientific test.", "Dù người dùng nó có ý định gì, cái nhãn đó không phải là một phép thử khoa học."],
       ["Many people are {familiar} with a simple graph that is said to show the effect: a big hill of confidence for beginners, a deep valley, and then a slow climb for experts.", "Nhiều người quen thuộc với một đồ thị đơn giản được cho là thể hiện hiệu ứng: một ngọn đồi tự tin lớn ở người mới, một thung lũng sâu, rồi một con dốc chậm rãi ở chuyên gia."],
-      ["Teachers are {familiar} with a real version of this: the student who is sure that the exam went well, and is surprised by the grade.", "Giáo viên quen với phiên bản thật của điều này: cậu học trò chắc rằng bài thi tốt, rồi bất ngờ vì điểm số."],
+      ["Teachers are {familiar} with a real version of this: the student who is sure that the exam went well, and is surprised by the {grade}.", "Giáo viên quen với phiên bản thật của điều này: cậu học trò chắc rằng bài thi tốt, rồi bất ngờ vì điểm số."],
       ["That graph does not come from the 1999 paper at all; it is an internet invention.", "Đồ thị đó hoàn toàn không có trong bài báo năm 1999; nó là một sáng tác trên mạng."],
       ["When you {examine} the original paper, you see simple lines, not a hill.", "Khi bạn xem kỹ bài báo gốc, bạn thấy những đường đơn giản, không phải một ngọn đồi."],
       ["The real results looked much less exciting.", "Kết quả thật trông kém kịch tính hơn nhiều."]

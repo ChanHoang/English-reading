@@ -25,7 +25,7 @@ EI.reading({
       ["She spoke only English, he said, and a woman would need too many bags and a man to travel with her.", "Ông nói cô chỉ biết tiếng Anh, và một người phụ nữ sẽ cần quá nhiều hành lý và một người đàn ông đi cùng."],
       ["But in the end the {editor} agreed, and there was very little time to get ready.", "Nhưng cuối cùng tổng biên tập đồng ý, và thời gian chuẩn bị rất ít."],
       ["Nellie Bly answered his {doubts=doubt} about bags in a simple way.", "Nellie Bly trả lời mối nghi ngờ của ông về hành lý một cách đơn giản."],
-      ["She took the dress she was wearing, a strong coat, some underwear and one small travel bag.", "Cô mang chiếc váy đang mặc, một chiếc áo khoác chắc chắn, vài bộ đồ lót và một chiếc túi du lịch nhỏ."],
+      ["She took the dress she was wearing, a strong coat, some {underwear} and one small travel bag.", "Cô mang chiếc váy đang mặc, một chiếc áo khoác chắc chắn, vài bộ đồ lót và một chiếc túi du lịch nhỏ."],
       ["She carried most of her money, about 200 English pounds and some American dollars, in a bag around her neck.", "Cô mang phần lớn số tiền, khoảng 200 bảng Anh và một ít đô la Mỹ, trong một chiếc túi đeo quanh cổ."]
     ],
     [

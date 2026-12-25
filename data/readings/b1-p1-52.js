@@ -14,7 +14,7 @@ EI.reading({
   text: [
     [
       ["You sit on the edge of a table, and the doctor gives your knee a small {knock=knock~n} with a rubber hammer.", "Bạn ngồi trên mép bàn, và bác sĩ gõ nhẹ vào đầu gối bạn bằng một chiếc búa cao su."],
-      ["Before you can think about it, your leg kicks out.", "Trước khi bạn kịp nghĩ, chân bạn đã đá ra."],
+      ["Before you can think about it, your leg {kicks=kick} out.", "Trước khi bạn kịp nghĩ, chân bạn đã đá ra."],
       ["This is a reflex: a quick movement that the body makes without thinking.", "Đó là một phản xạ: một cử động nhanh mà cơ thể làm mà không cần suy nghĩ."],
       ["Your body has many reflexes, and doctors test some of them because they show how well your nerves are working.", "Cơ thể bạn có nhiều phản xạ, và bác sĩ kiểm tra một vài phản xạ vì chúng cho thấy hệ thần kinh của bạn hoạt động tốt đến đâu."],
       ["Reflexes protect you and help with balance and movement: for example, blinking protects your eyes, and shaking with cold helps to keep your body warm.", "Phản xạ bảo vệ bạn và giúp giữ thăng bằng, cử động: ví dụ, chớp mắt bảo vệ đôi mắt, còn run lên vì lạnh giúp giữ ấm cơ thể."]
@@ -36,7 +36,7 @@ EI.reading({
       ["Some used small hammers that had been made for listening to the chest, but these were often too light.", "Một số người dùng những chiếc búa nhỏ vốn làm để gõ nghe vùng ngực, nhưng chúng thường quá nhẹ."],
       ["In 1888, John Madison Taylor, a doctor in Philadelphia, designed the first real reflex hammer, with a rubber head in the shape of a triangle, and people called it the “tomahawk.”", "Năm 1888, John Madison Taylor, một bác sĩ ở Philadelphia, thiết kế chiếc búa phản xạ thực sự đầu tiên, có đầu cao su hình tam giác, và người ta gọi nó là “cái rìu tomahawk”."],
       ["Later came many other hammers, and in 1925 a nurse in London, known as “Sister Electrical,” made one from a metal ring on a bamboo stick.", "Sau đó có thêm nhiều loại búa khác, và năm 1925 một y tá ở London, có biệt danh “Sister Electrical”, làm một chiếc búa từ một vòng kim loại gắn trên cây tre."],
-      ["Today, doctors often give each reflex a grade from 0 to 4: 0 means that there is no reflex, and 2 is normal.", "Ngày nay, bác sĩ thường cho mỗi phản xạ một mức từ 0 đến 4: 0 nghĩa là không có phản xạ, còn 2 là bình thường."]
+      ["Today, doctors often give each reflex a {grade} from 0 to 4: 0 means that there is no reflex, and 2 is normal.", "Ngày nay, bác sĩ thường cho mỗi phản xạ một mức từ 0 đến 4: 0 nghĩa là không có phản xạ, còn 2 là bình thường."]
     ],
     [
       ["Some healthy people have reflexes that are hard to find, and after about the age of 60, it is normal to lose the reflex at the back of the foot.", "Một số người khỏe mạnh có phản xạ khó tìm, và sau khoảng 60 tuổi, mất phản xạ ở gót chân là bình thường."],

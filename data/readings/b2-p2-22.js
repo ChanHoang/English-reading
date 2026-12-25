@@ -29,7 +29,7 @@ EI.reading({
     [
       ["More finds followed.", "Những phát hiện khác tiếp nối."],
       ["In August 1913, the young French priest and scientist Pierre Teilhard de Chardin found a canine tooth in the gravel {nearby}, and Woodward said that it fitted the jaw.", "Tháng 8 năm 1913, linh mục kiêm nhà khoa học trẻ người Pháp Pierre Teilhard de Chardin tìm thấy một chiếc răng nanh trong lớp sỏi gần đó, và Woodward nói nó khớp với xương hàm."],
-      ["Later came a piece of elephant bone shaped like a cricket bat, which was accepted as a tool.", "Sau đó là một mẩu xương voi có hình như cây gậy cricket, được chấp nhận là một công cụ."],
+      ["Later came a piece of elephant bone shaped like a cricket {bat}, which was accepted as a tool.", "Sau đó là một mẩu xương voi có hình như cây gậy cricket, được chấp nhận là một công cụ."],
       ["This {so-called} cricket bat later turned out to be part of the trick as well.", "Cái gọi là gậy cricket này sau đó hóa ra cũng là một phần của trò lừa."],
       ["In 1915 Dawson reported a second site with more pieces, Piltdown II, but he never said exactly where it was, and he died in 1916.", "Năm 1915, Dawson báo cáo một địa điểm thứ hai có thêm mảnh xương, Piltdown II, nhưng ông chưa bao giờ nói chính xác nó ở đâu, và ông mất năm 1916."]
     ],

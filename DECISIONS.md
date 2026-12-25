@@ -1144,3 +1144,10 @@ Yêu cầu của chủ dự án và cách làm:
 - Chỗ các nguồn không khớp thì bài không nói (cách Cunningham báo tin cho Penzo) hoặc nói rõ là lời kể của một người (Griffin, biệt danh Babe).
 - Công cụ kiểm tra đọc được số viết bằng chữ (twenty-four, two and a half), nên cảnh báo số liệu trong nhiệm vụ giảm từ khoảng 70 xuống 6, đều là số tính ra từ bài.
 - Thêm một vòng nữa (v0.46): sáu đoạn mới, lần đo đầu 36%, sau khoảng 25 luật 71%. Chế độ kể chuyện hiểu thêm “In 2019 …”, “Three years ago …”, và không bị ngắt bởi một câu có is hoặc every.
+
+## 114. v0.46.1: ba chuyện mới, và lần gặp thứ hai cho các từ chỉ gặp một lần (2026-12-26)
+
+- Đếm lại số bài có đánh dấu mỗi từ: 126 từ (3 A2, 39 B1, 84 B2) mới chỉ có ở một bài. Khoảng 75 từ trong số đó thật ra đã có trong một bài khác đúng nghĩa nhưng chưa được đánh dấu; nay đã đánh dấu, nên người học bấm được và lần gặp được tính.
+- Ba chuyện mới: a2-p2-62 (mèo Tama làm trưởng ga Kishi), b1-p2-45 (nhà hàng số một London không có thật), b1-p2-46 (Reg Spiers gửi mình về Úc trong thùng gỗ). Mỗi bài nhắm vào các từ ít gặp nhất.
+- Còn khoảng 60 từ B1, B2 chỉ gặp ở một bài: ưu tiên khi chọn từ cho bài Pass 2 mới.
+- Hai bản dịch sai được sửa khi đối chiếu số liệu Anh – Việt của toàn bộ câu: “tàu ngầm” trong bài tàu điện ngầm London, “một năm sau” trong bài Starbucks.

@@ -33,7 +33,7 @@ EI.reading({
     ],
     [
       ["The details are {impressive}.", "Các chi tiết thật ấn tượng."],
-      ["The lips are made of copper, which has a pinker color than bronze, and {Statue} A still has silver teeth.", "Đôi môi làm bằng đồng đỏ, có màu hồng hơn đồng thau, và tượng A vẫn còn hàm răng bạc."],
+      ["The {lips=lip} are made of copper, which has a pinker color than bronze, and {Statue} A still has silver teeth.", "Đôi môi làm bằng đồng đỏ, có màu hồng hơn đồng thau, và tượng A vẫn còn hàm răng bạc."],
       ["The eyes have whites of light stone, and even the eyelashes were made separately in copper.", "Đôi mắt có lòng trắng bằng đá màu sáng, và ngay cả lông mi cũng được làm riêng bằng đồng đỏ."],
       ["{Statue} B has lost one of its eyes.", "Tượng B đã mất một con mắt."],
       ["For many visitors, these small details are the most {fascinating} part, because they make the faces look almost alive.", "Với nhiều khách tham quan, những chi tiết nhỏ này là phần thú vị nhất, vì chúng làm khuôn mặt trông gần như sống động."],

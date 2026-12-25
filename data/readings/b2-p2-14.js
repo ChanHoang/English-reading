@@ -60,7 +60,7 @@ EI.reading({
     [
       ["Turning a lucky discovery into a process took years.", "Biến một quan sát may mắn thành một quy trình mất nhiều năm."],
       ["At first, according to the Goodyear company’s own history page, the results were “hit and miss”; by 1841 he could treat rubber the same way every time with heated cast iron.", "Lúc đầu, theo trang lịch sử của chính công ty Goodyear, kết quả lúc được lúc không; đến năm 1841 ông đã xử lý cao su ổn định bằng gang được nung nóng."],
-      ["The Lemelson-MIT program says that he tried several kinds of heating before he found the best one: heating with steam under pressure.", "Chương trình Lemelson-MIT cho biết ông đã thử nhiều cách gia nhiệt trước khi tìm ra cách tốt nhất: gia nhiệt bằng hơi nước có áp suất."],
+      ["The Lemelson-MIT program says that he tried several kinds of {heating} before he found the best one: heating with steam under pressure.", "Chương trình Lemelson-MIT cho biết ông đã thử nhiều cách gia nhiệt trước khi tìm ra cách tốt nhất: gia nhiệt bằng hơi nước có áp suất."],
       ["The process was called vulcanization, after Vulcan, the Roman god of fire.", "Quy trình được gọi là lưu hóa (vulcanization), theo tên Vulcan, thần lửa của La Mã."],
       ["He received his U.S. patent in 1844.", "Ông nhận bằng sáng chế Mỹ năm 1844."],
       ["In Britain, Thomas Hancock received a patent for the same process in 1844 and said that he had found it on his own.", "Ở Anh, Thomas Hancock nhận bằng sáng chế cho cùng quy trình năm 1844 và tuyên bố rằng ông tự tìm ra nó."]

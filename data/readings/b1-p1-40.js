@@ -60,7 +60,7 @@ EI.reading({
     [
       ["The {gloves=glove} were one of the hardest parts.", "Đôi găng tay là một trong những phần khó nhất."],
       ["They had to hold the air pressure, but an astronaut also had to be able to pick up something as small as a coin while wearing the {gloves=glove}.", "Găng tay phải giữ được áp suất không khí, nhưng phi hành gia cũng phải nhặt được một vật nhỏ như đồng xu khi đang đeo găng."],
-      ["When an astronaut was dressed, he was {covered=covered~adj} from head to foot, and only his face could be seen through the helmet.", "Khi mặc xong, phi hành gia được bao kín từ đầu đến chân, và chỉ có thể thấy mặt qua mũ bảo hiểm."],
+      ["When an astronaut was dressed, he was {covered=covered~adj} from head to foot, and only his face could be seen through the {helmet}.", "Khi mặc xong, phi hành gia được bao kín từ đầu đến chân, và chỉ có thể thấy mặt qua mũ bảo hiểm."],
       ["The outside of the suit was {covered=covered~adj} with a special material that could not burn, because in January 1967 a fire had killed three astronauts during a test.", "Mặt ngoài bộ đồ được phủ một vật liệu đặc biệt không cháy, vì tháng 1 năm 1967 một vụ cháy đã làm ba phi hành gia thiệt mạng trong lúc thử nghiệm."],
       ["The women worked very long hours, sometimes more than 80 hours a week.", "Những người phụ nữ làm việc rất nhiều giờ, có khi hơn 80 giờ một tuần."],
       ["One of them said, “I went home on many a night and cried because I knew I couldn’t do it.”", "Một người kể: “Nhiều đêm tôi về nhà và khóc vì biết mình không làm nổi.”"],

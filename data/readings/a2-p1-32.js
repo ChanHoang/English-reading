@@ -28,7 +28,7 @@ EI.reading({
     ],
     [
       ["In November 1902, Andrew Longino, the governor of Mississippi, asked {President=president} Roosevelt to come on a hunting trip.", "Tháng 11 năm 1902, Andrew Longino, thống đốc bang Mississippi, mời Tổng thống Roosevelt đến tham gia một chuyến đi săn."],
-      ["Roosevelt loved hunting, so he was happy to get the {invitation}.", "Roosevelt rất thích đi săn, nên ông vui vẻ nhận lời mời."],
+      ["Roosevelt loved {hunting}, so he was happy to get the {invitation}.", "Roosevelt rất thích đi săn, nên ông vui vẻ nhận lời mời."],
       ["The {invitation} was for a {bear} hunt near a small town called Smedes, in Mississippi.", "Lời mời ấy là cho một chuyến săn gấu gần một thị trấn nhỏ tên Smedes, ở Mississippi."],
       ["The guide on the hunt was Holt Collier, a famous hunter who was born a slave.", "Người dẫn đường trong chuyến săn là Holt Collier, một thợ săn nổi tiếng sinh ra là nô lệ."],
       ["Other hunters killed animals, but the {president} did not.", "Những thợ săn khác săn được thú, nhưng tổng thống thì không."],

@@ -32,7 +32,7 @@ EI.reading({
     ],
     [
       ["Art Fry, another scientist at 3M, went to one of Silver’s seminars.", "Art Fry, một nhà khoa học khác ở 3M, đã dự một buổi hội thảo của Silver."],
-      ["Fry was not a {professional} singer, but he sang in his church choir every week.", "Fry không phải ca sĩ chuyên nghiệp, nhưng tuần nào ông cũng hát trong dàn hợp xướng nhà thờ."],
+      ["Fry was not a {professional} singer, but he sang in his church {choir} every week.", "Fry không phải ca sĩ chuyên nghiệp, nhưng tuần nào ông cũng hát trong dàn hợp xướng nhà thờ."],
       ["He put small pieces of paper in it to mark the songs in his book, and they often fell out.", "Ông kẹp những mẩu giấy nhỏ vào để đánh dấu các bài hát trong cuốn sách, và chúng hay rơi ra."],
       ["In the early 1970s, during a long talk in church, he had an idea.", "Đầu những năm 1970, trong một bài giảng dài ở nhà thờ, ông nảy ra ý tưởng."],
       ["A {bit} of Silver’s glue could keep the papers in the book.", "Một chút keo của Silver có thể giữ những mẩu giấy trong sách."],

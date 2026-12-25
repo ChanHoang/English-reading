@@ -330,4 +330,508 @@ n: choose · one standard · and · use · it · in · whole · report = Choose 
 n: American English · write · color · and · British English · write · colour = American English writes color, and British English writes colour.
 n: mixed · spelling · look · careless = Mixed spelling looks careless.
 num: 1828 = the year of the American dictionary | 1902 = the first year with the spelling Labor in the party's papers | 1912 = the year from which the party wrote Labor again | 2 = the standards of spelling, British and American
+# b2-p1-56
+ask: A librarian who shows the old book to visitors
+q: How old was the author? | He was only 28. | much
+q: How many bones does the human wrist have? | Eight small ones. | much
+q: What happened to the wooden blocks? | Most of them were destroyed in the bombing of Munich. | was
+num: 1543 = the year when the book was printed | 28 = the age of the author | 7 = the books inside the big book | 250 = the pictures, or a few more | 200 = the errors of Galen, by one count, or a few more
+# b2-p1-57
+note: Your son asks who invented the red card. Tell him.
+n: 1966 · referee · send off · player · but · player · not leave · field = In 1966, a referee sent off a player, but the player did not leave the field.
+n: Ken Aston · stop · at · traffic light · and · have · idea = Ken Aston stopped at a traffic light and had an idea.
+n: his wife · cut · two cards · out of · colored paper = His wife cut two cards out of colored paper.
+num: 1970 = the World Cup where the cards were first used | 1974 = the World Cup with the first red card | 35 = the seconds before the first foul in Santiago | 1915 = the year when Aston was born | 86 = his age when he died
+# b2-p1-58
+ask: A woman who writes dictionaries
+q: What did hilarious mean at first? | It simply meant cheerful. | was
+q: Where does the word affair come from? | From a French phrase that means "to do". | did
+q: Why does the word gay need care? | Some uses of it are offensive today. | because
+num: 1300 = the year around which affair came into English | 1605 = the year when Guy Fawkes was caught | 36 = the barrels of gunpowder | 1795 = the year when terrorism first appeared in English | 1905 = the year when sexy was first recorded
+# b2-p1-59
+note: You show a wooden bow in a museum. Write a short text for the card.
+n: boys · start · training · at · about · seven = Boys started training at about seven.
+n: archers · shoot · from · distance · of · about · 270 meters = The archers shot from a distance of about 270 meters.
+n: law · order · Englishmen · to practice · on · Sundays = A law ordered Englishmen to practice on Sundays.
+num: 1415 = the year of the battle | 270 = the distance in meters of the first shots | 1545 = the year when the Mary Rose sank | 1363 = the year of the law about practice | 112 = the English dead in the records, at least
+# b2-p1-60
+ask: A guide at a railway museum
+q: How much did dinner cost? | Six francs. | many
+q: Could you travel all the way by rail in 1883? | No, that was possible only from 1889. | did
+q: How long was the train stuck in the snow? | Five days, near Istanbul. | much
+num: 1883 = the year of the first journey | 6 = the price of dinner in francs | 7 = the price of half a bottle of champagne in francs | 5 = the days in the snow | 1977 = the year of the last direct train from Paris to Istanbul
+# b2-p1-61
+note: A visitor in your factory asks how plastic parts began. Explain it in three sentences.
+n: company · need · new material · for · billiard balls = A company needed a new material for billiard balls.
+n: Hyatt brothers · patent · machine · in · 1872 = The Hyatt brothers patented a machine in 1872.
+n: 1946 · James Hendry · build · first · screw injection machine = In 1946, James Hendry built the first screw injection machine.
+num: 1872 = the year of the first machine | 1946 = the year of the first screw injection machine | 50 = the tusks for one good ball, according to one account | 1863 = the year when people were looking for a better ball
+# b2-p1-62
+ask: A woman who was a Polio Pioneer in 1954
+q: How many children took part? | About 1.8 million. | much
+q: What did you get for your help? | A certificate and a small pin. | was
+q: Was the vaccine safe? | Yes, they announced it in April 1955. | did
+num: 1.8 = the children in the trial in millions | 2,680,000 = the dimes that people sent in one month | 150,000 = the volunteers | 90 = the percent of protection against the worst kind, at most | 3 = the sons of Jonas Salk, or the types of the virus
+# b2-p1-63
+note: A colleague keeps his password on a note under the keyboard. Send him this story.
+n: 1962 · researcher · want · more time · on · computer = In 1962, a researcher wanted more time on the computer.
+n: he · print · file · with · all · the passwords = He printed the file with all the passwords.
+n: about · twenty-five years · later · he · tell · director · truth = About twenty-five years later, he told the director the truth.
+num: 4 = the hours a week that Scherr was given | 1962 = the year of the first stolen passwords | 25 = the years until he told the truth, more or less | 2012 = the year when a magazine wrote about it | 123456 = one of the most common passwords
+# b2-p1-64
+ask: A woman who makes surveys for a living
+q: Who invented this scale? | An American psychologist named Rensis Likert. | whose
+q: How did people measure attitudes with it? | They added the points of all the answers together. | much
+q: Does a 4 mean the same for everybody? | Not exactly. | do
+num: 5 = the points on Likert's scale | 7 = the points on many modern scales | 1932 = the year of his thesis | 1903 = the year when he was born | 1946 = the year when he helped to start the research center
+# b2-p1-65
+note: You are in Liverpool, in front of the Cavern. Write to a friend who loves music.
+n: cellar · be · shelter · during · war = The cellar was a shelter during the war.
+n: Beatles · play · their first gig · here · in · February 1961 = The Beatles played their first gig here in February 1961.
+n: Brian Epstein · come · to · lunchtime show · and · become · their manager = Brian Epstein came to a lunchtime show and became their manager.
+num: 1957 = the year when the club opened | 48 = the nights in a row at the first club in Hamburg | 1961 = the year of the first gig at the Cavern | 1963 = the year of the last gig at the Cavern | 1984 = the year when the new club opened
+# b2-p1-66
+ask: A teacher of legal history
+q: What did her husband do with their sons? | He took them away and barred her from seeing them. | was
+q: What did the law of 1839 change? | A mother could ask a court to let her keep young children. | changed
+q: How many of her family were famous? | Her grandfather was a famous playwright. | much
+num: 1839 = the year of the law about children | 1857 = the year of the law about divorce | 1870 = the year of the law about the money that wives earned | 7 = the age under which a mother could ask to keep a child | 1808 = the year when Caroline was born
+# b2-p1-67
+note: You work at the Louvre in August 1911. Write a report for the director.
+n: painting · be · not · on · wall · and · only · four hooks · be left = The painting is not on the wall, and only four hooks are left.
+n: painter · notice · it · on · Tuesday · morning = A painter noticed it on Tuesday morning.
+n: anyone · who · look like · worker · can · take · it · down = Anyone who looks like a worker can take it down.
+num: 4 = the hooks on the empty wall | 2 = the years that the painting lay in a trunk, more or less | 1913 = the year when the thief was caught | 1914 = the year when the painting went back to the Louvre | 8 = the visitors in millions every year, according to one estimate
+# b2-p1-68
+ask: A doctor who explains BMI to students
+q: Was the inventor a doctor? | No, he was an astronomer and statistician. | did
+q: What do you need to measure it? | Only a scale and a tape measure. | are
+q: What is the problem with this number? | It was never meant to judge the health of one person. | does
+num: 22.9 = the BMI of a person of 70 kilograms and 1.75 meters | 1832 = the year when Quetelet noticed something useful | 18.5 = the BMI below which a person is usually called underweight | 30 = the BMI where obesity begins | 1796 = the year when Quetelet was born
+# b2-p1-69
+note: A tourist at Angkor asks why the kings left. Give a careful answer.
+n: there · be · drought · of · about · thirty years = There was a drought of about thirty years.
+n: scientists · find · it · in · rings · of · old trees · in · Vietnam = Scientists found it in the rings of old trees in Vietnam.
+n: climate · be · one cause · but · not · only one = Climate was one cause, but not the only one.
+num: 5 = the towers of Angkor Wat | 160 = the area of the temple in hectares | 30 = the years of the drought in Buckley's words | 2010 = the year of the study of the tree rings | 2021 = the year since when nets have kept the bats out
+# b2-p2-01
+note: A new worker asks why every nut fits every bolt. Explain it.
+n: before · 1800 · nut · fit · only · one · bolt = Before 1800, a nut fitted only one bolt.
+n: Maudslay · build · machine · that · cut · regular · threads = Maudslay built a machine that cut regular threads.
+n: 1841 · Whitworth · propose · single system · for · all companies = In 1841, Whitworth proposed a single system for all companies.
+num: 1841 = the year of Whitworth's system | 55 = the angle of the thread in degrees | 12 = the threads per inch on a half-inch bolt | 30 = the shillings a week that Maudslay asked for | 0.025 = how flat his surface was in millimeters
+# b2-p2-02
+ask: A guide at Greenwich who looks after the clocks
+q: How long did he work on the third clock? | For 19 years. | much
+q: How big is H4? | About 13 centimeters across, like a large pocket watch. | much
+q: Why did they ask for another test? | They wanted to be sure that it was not just luck. | because
+num: 20,000 = the reward in pounds | 15 = the degrees that equal one hour | 19 = the years for the third clock | 13 = the size of H4 in centimeters | 1707 = the year of the disaster near the Scilly Isles
+# b2-p2-03
+note: You hold a yellow party balloon with helium. Tell your friends where the gas was first seen.
+n: people · see · helium · in · sun · before · they · find · it · on · Earth = People saw helium in the sun before they found it on Earth.
+n: Janssen · see · yellow line · during · eclipse · in · India = Janssen saw a yellow line during an eclipse in India.
+n: twenty-seven · years · later · Ramsay · find · it · in · mineral = Twenty-seven years later, Ramsay found it in a mineral.
+num: 1868 = the year of the eclipse | 7 = the minutes of the eclipse, or a little less | 27 = the years that Lockyer waited | 1895 = the year when it was found on Earth | 1904 = the year of Ramsay's Nobel Prize
+# b2-p2-04
+ask: A guide at Birr Castle
+q: How heavy was the mirror? | Almost three tons. | much
+q: Why did the work stop so soon? | The Great Famine began, and people needed help. | because
+q: Who took the old photographs? | Mary Rosse, the wife of the builder. | whose
+num: 1.83 = the width of the mirror in meters | 16.5 = the length of the tube in meters | 4 = the months that the mirror had to cool | 500 = the men that Mary kept in paid work, or a few more | 1917 = the year when a larger telescope was finished
+# b2-p2-05
+note: Your team is happy because every part is inside the limits. Explain Taguchi's idea.
+n: part · at · edge · of · limits · be · worse · than · part · at · target = A part at the edge of the limits is worse than a part at the target.
+n: loss · grow · quickly · when · part · be · far · from · target = The loss grows quickly when a part is far from the target.
+n: customer · pay · for · loss · too = The customer pays for the loss, too.
+num: 10.00 = the target for the hole in millimeters | 0.05 = the tolerance on each side | 10.04 = a hole that is inside the limits but not good | 4 = how many times larger the loss is at twice the distance
+# b2-p2-06
+ask: A trainer who teaches kanban
+q: When may the workers make more parts? | Only when a card comes back. | what
+q: How long did it take until all the plants used it? | About ten years. | much
+q: Why is a big pile of parts bad? | It costs money and can hide a defect for weeks. | because
+num: 1953 = the year of the first supermarket in the machine shop | 1963 = the year when all the plants used it | 20 = the brackets in the box in the example | 1956 = the year when Ohno visited an American supermarket | 1978 = the year of Ohno's book
+# b2-p2-07
+note: You make food at home and sell it. Why should the bottle be clear? Use this story.
+n: 1860s · buy · food · in · bottle · be · risk = In the 1860s, buying food in a bottle was a risk.
+n: Heinz · use · clear bottles · so that · buyers · can · see · food = Heinz used clear bottles so that buyers could see the food.
+n: he · also · open · his factory · to · visitors = He also opened his factory to visitors.
+num: 1869 = the year of the first small business | 1875 = the year when the business went bankrupt | 57 = the number in the slogan | 1844 = the year when Heinz was born | 1919 = the year when he died
+# b2-p2-08
+ask: A teacher of statistics
+q: How many cards could he read? | He could read 787. | much
+q: Why did people pay to guess? | The small fee stopped them from making jokes. | because
+q: How wrong was the crowd? | By only 9 pounds. | much
+num: 787 = the cards that Galton could read | 1,198 = the real weight in pounds | 1,207 = the estimate in the article | 9 = the pounds that the crowd was wrong | 0.8 = the error in percent
+# b2-p2-09
+note: You explain the first test in a baby's life to young parents.
+n: doctor · check · five signs · one minute · after · birth = The doctor checks five signs one minute after birth.
+n: each sign · get · 0 · 1 · or · 2 · points = Each sign gets 0, 1 or 2 points.
+n: total · of · 7 · or · more · be · normal = A total of 7 or more is normal.
+num: 5 = the signs | 10 = the best possible total | 7 = the total that is seen as normal, or more | 1952 = the year when Apgar presented the method | 15,348 = the babies in the big study
+# b2-p2-10
+ask: An engineer who trains people at JPL
+q: What was missing in the equation? | A short line over the letter R. | did
+q: How long did the rocket fly? | About 293 seconds. | much
+q: Did they try again? | Yes, Mariner 2 was launched only 36 days later. | was
+num: 293 = the seconds until the rocket was destroyed | 5 = the days to find the mistake | 36 = the days until the next launch | 18.5 = the loss in millions of dollars | 1962 = the year of both launches
+# b2-p2-11
+note: You send a postcard from Philadelphia. Write about the bell.
+n: bell · crack · almost at once · when · it · arrive · from · London = The bell cracked almost at once when it arrived from London.
+n: two men · melt · it · and · add · copper = Two men melted it and added copper.
+n: people · laugh · at · new sound · so · they · do · it · again = People laughed at the new sound, so they did it again.
+num: 1752 = the year when the bell arrived | 1753 = the year when it was made again | 2,080 = the weight in pounds | 90 = the years that it rang, or a few less | 1846 = the year when it rang for the last time
+# b2-p2-12
+ask: A geography teacher
+q: What did he measure with the stick? | The angle of the shadow in Alexandria. | was
+q: How far is the way around the Earth? | About 24,900 miles. | long
+q: Did he measure the whole Earth? | No, only one angle and one distance. | was
+num: 7.2 = the angle in degrees | 50 = the part of the circle: one of so many | 5,000 = the distance between the two cities in stadia | 250,000 = his result in stadia | 24,900 = the real distance around the equator in miles
+# b2-p2-13
+note: A colleague wants to throw away a strange sample. Stop him with this story.
+n: Stephanie Kwolek · make · thin · cloudy · liquid = Stephanie Kwolek made a thin, cloudy liquid.
+n: most people · will · throw · it · away · but · she · test · it = Most people would have thrown it away, but she tested it.
+n: fiber · be · five times · stronger · than · steel = The fiber was five times stronger than steel.
+num: 1965 = the year of the cloudy liquid | 5 = how many times stronger than steel | 1973 = the year when it got the name Kevlar | 1971 = the year when somebody thought of vests | 1999 = the year of the award for her whole life
+# b2-p2-14
+ask: A guide at a museum of rubber
+q: What was wrong with early rubber? | It was sticky in summer and cracked in winter. | did
+q: Did he become rich? | No, he left debts of almost 200,000 dollars. | was
+q: Did he start the tire company? | No, it was founded almost forty years after his death. | was
+num: 1839 = the year when the rubber did not melt | 1844 = the year of the patent | 200,000 = the debts in dollars, or a little less | 1898 = the year when the tire company was founded | 1800 = the year when he was born
+# b2-p2-15
+note: Your little daughter wants to see the photo at once. Tell her about Jennifer.
+n: Jennifer · ask · why · she · can · not · see · picture = Jennifer asked why she could not see the picture.
+n: her father · think about · it · on · long walk = Her father thought about it on a long walk.
+n: five years · later · camera · make · print · in · one minute = Five years later, a camera made a print in one minute.
+num: 3 = Jennifer's age | 1943 = the year of the question | 1948 = the year when the first camera was sold | 56 = the cameras that were sold on the first day | 89.75 = the price of the camera in dollars
+# b2-p2-16
+ask: A firefighter who teaches the history of his job
+q: Why did the hoses from other cities not fit? | Every city had its own threads. | because
+q: How long did the fire last? | About 30 hours. | much
+q: Did everybody use the new standard at once? | No, only 700 of 8,000 towns used it after twenty years. | was
+num: 30 = the hours of the fire | 1,500 = the buildings in ruins, or a few more | 1,231 = the firefighters | 600 = the kinds of couplings in the country, or a few more | 1905 = the year of the national standard
+# b2-p2-17
+ask: A guide on the island of Heimaey
+q: How long did the eruption last? | More than five months. | much
+q: What did the men do against the lava? | They sprayed cold seawater onto it, day and night. | was
+q: Did the plan work? | Yes, the lava stopped about 100 meters from the harbor. | was
+num: 1:55 = the time of the night when it began | 5,300 = the people on the island | 6 = the hours until almost everybody was safe | 32 = the pumps from the United States | 400 = the homes that were destroyed, more or less
+# b2-p2-18
+note: You find mold on a melon in your kitchen. Tell your family why it once was a treasure.
+n: scientists · look for · better mold · all over · world = Scientists looked for a better mold all over the world.
+n: 1943 · they · find · best one · on · melon · in · Peoria = In 1943, they found the best one on a melon in Peoria.
+n: nobody · know · for sure · who · bring · melon = Nobody knows for sure who brought the melon.
+num: 1928 = the year when Fleming noticed the mold | 43 = the age of the first patient | 5 = the days until there was no penicillin left | 1943 = the year of the melon | 2021 = the year when the mold became the state microbe
+# b2-p2-19
+ask: The daughter of a man who was in the Ghost Army
+q: How many tanks did they have? | None that were real, only tanks of rubber. | much
+q: How far could people hear the loudspeakers? | About 24 kilometers away. | long
+q: When did he tell you about it? | Only after 1996, when the secret was open. | what
+num: 1,100 = the men in the secret unit | 30,000 = the soldiers that they pretended to be | 600 = the inflatable tanks and guns near the Rhine | 20 = the operations in Europe, or a few more | 24 = the kilometers that the sound traveled
+# b2-p2-20
+note: Your son drops an ice cube and it breaks. Tell him about the strangest ship of the war.
+n: plain ice · be · too weak · so · they · mix · it · with · wood = Plain ice was too weak, so they mixed it with wood.
+n: they · build · small model · on · lake · in · Canada = They built a small model on a lake in Canada.
+n: real ship · be · never · built · because · it · cost · too much = The real ship was never built because it cost too much.
+num: 14 = the percent of wood pulp | 600 = the length of the planned ship in meters | 18 = the length of the model in meters | 150 = the planes that the ship could carry | 16 = the degrees below zero that it needed
+# b2-p2-21
+ask: A woman who worked in a photo lab
+q: What was the card for? | It showed how skin should look in a color photo. | did
+q: Why was that a problem? | Other people's skin did not look right in the pictures. | because
+q: When did the card change? | In 1996, Kodak made one with three women. | what
+num: 1996 = the year of the card with three women | 3 = the women on the newer card | 1950s = the years when Kodak sold almost all the color film in the United States | 2014 = the year when a lab worker held up the old photo
+# b2-p2-22
+note: A friend sends you an amazing discovery from the internet. Tell him about Piltdown.
+n: 1912 · two men · show · skull · with · jaw · like · ape's = In 1912, two men showed a skull with a jaw like an ape's.
+n: experts · believe · it · for · about · forty years = Experts believed it for about forty years.
+n: measurement · show · that · bones · be · not · same · age = A measurement showed that the bones were not the same age.
+num: 1912 = the year of the presentation | 1953 = the year when the truth came out | 1859 = the year of Darwin's theory | 40 = the years that the fake was in the museum, more or less | 38 = the other fakes in Dawson's collection, at least
+# b2-p2-23
+ask: A guide who shows a model of the seed vault
+q: What happens if the electricity fails? | The frozen rock should keep the seeds cold. | did
+q: Who used the vault first? | Scientists who had lost their genebank in Syria. | whose
+q: Why is it so far north? | It is cold and dry there, and the ground stays frozen. | because
+num: 18 = the degrees below zero in the rooms | 4.5 = the samples that fit inside, in millions | 128 = the boxes that were taken out in 2015 | 130 = the height above the sea in meters | 2008 = the year when the vault opened
+# b2-p2-24
+note: Your company wants to use cheap bolts that are a little too thin. Write a warning.
+n: bridge · over · River Tay · fall · in · storm · in · 1879 = The bridge over the River Tay fell in a storm in 1879.
+n: bolts · be · thinner · than · holes · so · they · can · move = The bolts were thinner than the holes, so they could move.
+n: workers · fill · holes · in · metal · with · paste = Workers filled holes in the metal with paste.
+num: 1879 = the year when the bridge fell | 75 = the people on the train, more or less | 130 = the speed of the wind in kilometers per hour, more or less | 1.25 = the width of the holes in inches | 1.125 = the thickness of the bolts in inches
+# b2-p2-25
+ask: A physics teacher
+q: What did people believe about heat? | They thought that it was an invisible fluid. | was
+q: How long did it take until the water boiled? | About two and a half hours. | much
+q: Where did the heat come from? | From the work of the horses. | when
+num: 19 = the pounds of water in the box, more or less | 60 = the temperature of the cold water in °F | 1798 = the year when he published the results | 1753 = the year when he was born | 11 = the years that he served the ruler of Bavaria, more or less
+# b2-p2-26
+note: The weather report says "wind level 12". Explain to a visitor what that means.
+n: scale · start · on · sailing ships · in · 1806 = The scale started on sailing ships in 1806.
+n: officers · look at · sails · instead of · measuring · speed = Officers looked at the sails instead of measuring the speed.
+n: Vietnam · still · use · levels · above · 12 · for · storms = Vietnam still uses levels above 12 for storms.
+num: 13 = the forces in the first scale | 1838 = the year when every ship of the navy had to use it | 1946 = the year when more levels were added | 17 = the highest level of the extension | 44 = the guns on Beaufort's ship
+# b2-p2-27
+ask: A scientist who studies food
+q: How long did people stay in the box? | Sometimes for as long as twelve days. | much
+q: What did they do in there? | They ate, worked, rested and slept. | was
+q: How good was the measurement? | In one test, it was wrong by only half a percent. | much
+num: 7 = the length of the box in feet | 12 = the most days that a person lived in it | 500 = the experiments, or a few less | 4-9-4 = the simple rule for the energy in food | 1885 = the year when somebody asked him about family food
+# b2-p2-28
+note: You guide a group through the center of Chicago. Tell them about the lifted buildings.
+n: ground · be · too low · for · sewers = The ground was too low for sewers.
+n: workers · lift · whole buildings · with · thousands · of · screws = Workers lifted whole buildings with thousands of screws.
+n: shops · stay · open · while · buildings · go up = The shops stayed open while the buildings went up.
+num: 6,000 = the jackscrews under one block | 600 = the workers | 10 = the screws for each man, more or less | 1858 = the year of the first large brick building | 200 = the jackscrews under the first large brick building
+# b2-p2-29
+ask: A guide at a space museum
+q: Who paid for the pen? | Paul Fisher paid with his own money. | whose
+q: How much did NASA pay for one pen? | Only a few dollars. | many
+q: What did the Soviet cosmonauts use? | They bought the same pens. | was
+num: 34 = the mechanical pencils that NASA ordered | 128.89 = the price of one pencil in dollars | 400 = the pens that NASA bought, more or less | 100 = the pens for the Soviet program | 1967 = the year when NASA agreed to use the pens
+# b2-p2-30
+note: A young colleague hides a measurement that does not fit. Tell him about Méchain.
+n: his two · measurements · of · Barcelona · not agree = His two measurements of Barcelona did not agree.
+n: he · tell · nobody · and · suffer · for · years = He told nobody and suffered for years.
+n: everybody · make · errors · but · you · must · show · them = Everybody makes errors, but you must show them.
+num: 1791 = the year when the new unit was proposed | 7 = the years that the work took | 1799 = the year of the platinum bar | 1804 = the year when Méchain died | 3 = the days that he was unconscious
+# b2-p2-31
+ask: A teacher at Johns Hopkins University
+q: How often did the satellite come back? | About every ninety-five minutes. | much
+q: What did McClure ask them? | He asked them to turn the problem around. | asked
+q: What replaced their system? | GPS took over the work. | was
+num: 1957 = the year of Sputnik | 95 = the minutes for one trip around the Earth, more or less | 1,500 = the first note in vibrations per second | 500 = the last note in vibrations per second | 1996 = the year when Transit was switched off
+# b2-p2-32
+note: You open a parcel, and your daughter pops the bubbles. Tell her where they come from.
+n: two men · want · to make · new · wallpaper · first = The two men wanted to make a new wallpaper first.
+n: they · write · list · of · more than · 400 · uses = They wrote a list of more than 400 uses.
+n: company · use · it · to protect · its new · computers = A company used it to protect its new computers.
+num: 1957 = the year of the failed plastic | 400 = the ideas on the list, or a few more | 1960 = the year when the company started | 1401 = the name of the IBM computer | 5 = the age of the inventor's son, more or less
+# b2-p2-33
+ask: A guide at the Paris Observatory
+q: How late was the moon of Jupiter? | About ten minutes, as he had promised. | long
+q: Why was it late? | The light had a longer way to travel. | because
+q: Did his director agree with him? | No, he was not convinced. | was
+num: 42 = the hours that Io needs to go around, or half an hour more | 140 = the eclipses that they watched, more or less | 10 = the minutes that Io was late | 22 = the minutes that light needs to cross the Earth's path, according to Rømer | 1676 = the year of his famous talk
+# b2-p2-34
+note: Your daughter asks why the paper in your printer has such a strange size. Explain it.
+n: cut · A4 · in half · and · shape · stay · same = Cut A4 in half, and the shape stays the same.
+n: only · one · shape · in · world · can · do · this = Only one shape in the world can do this.
+n: Germany · publish · system · in · 1922 = Germany published the system in 1922.
+num: 210 = the short side of A4 in millimeters | 297 = the long side of A4 in millimeters | 1.414 = the long side divided by the short side | 5 = the weight of one sheet in grams | 1786 = the year of the letter about this shape
+# b2-p2-35
+ask: A safety inspector who tells this story to young engineers
+q: Why was the tip in a dangerous place? | It stood on a natural spring. | because
+q: Who had warned the company in 1939? | One of its own engineers. | whose
+q: What did the law of 1969 change? | It made mining companies responsible for their tips. | changed
+num: 1939 = the year of the first clear memorandum | 7 = the number of the tip that moved | 30 = the height of the tip in meters, or a little more | 76 = the days of the public hearings | 1997 = the year when the money was paid back
+# b2-p2-36
+note: Your boss says that a crack of three millimeters is nothing. Answer him.
+n: Silver Bridge · fall · because of · one · small · crack = The Silver Bridge fell because of one small crack.
+n: each link · have · only · two · bars = Each link had only two bars.
+n: when · one · break · nothing · can · carry · load = When one broke, nothing could carry the load.
+num: 3 = the depth of the crack in millimeters, more or less | 39 = the years that the crack had been growing | 330 = the number of the broken bar | 46 = the people who died | 1928 = the year when the bridge was opened
+# b2-p2-37
+ask: A man who grows very hot peppers
+q: How did the first test work? | They added sugar water until the tasters felt nothing. | was
+q: How many people tasted it? | Five, and three of them had to agree. | much
+q: What was the problem with this method? | Two laboratories could get very different results. | did
+num: 1912 = the year of Scoville's test | 5 = the tasters | 50 = the percent by which two laboratories could disagree | 16 = the number that the result of the machine is multiplied by | 577,000 = the record in 1994
+# b2-p2-38
+note: You find an old plastic bowl in your grandmother's kitchen. Tell your children its story.
+n: bowl · be · good · but · nobody · understand · lid = The bowl was good, but nobody understood the lid.
+n: Brownie Wise · show · it · at · parties · in · women's · homes = Brownie Wise showed it at parties in women's homes.
+n: company · dismiss · her · in · 1958 = The company dismissed her in 1958.
+num: 1946 = the year of the first bowl | 1951 = the year when the bowls left the shops | 1954 = the year when she was on the cover of a magazine | 30,000 = the dollars that she received in the end, more or less | 2016 = the year when the company paid for a park with her name
+# b2-p2-39
+ask: A guide at the castle near Paris
+q: What did he do in front of the visitors? | He put a lock together from mixed parts. | made
+q: Which famous American was there? | Thomas Jefferson was one of the visitors. | whose
+q: Why were the gunmakers angry? | They were afraid of losing their work. | because
+num: 1785 = the year of the show in the cellar | 25 = the locks in the box of parts | 6 = the guns that Jefferson bought | 10 = the years of training for the old way | 63 = the gauges for one gun in America
+# b2-p2-40
+note: Two departments in your company use two different file formats. Tell them this story.
+n: at · Gloucester · every box · be moved · from · one train · to · another = At Gloucester, every box was moved from one train to another.
+n: two · railroads · have · different · gauges = The two railroads had different gauges.
+n: country · need · not · best gauge · but · one gauge = The country needed not the best gauge but one gauge.
+num: 1,435 = the width of the narrow gauge in millimeters | 1845 = the year when three experts were appointed | 1846 = the year of the law | 1892 = the year of the last wide train | 4,000 = the men who worked on that weekend, or a few more
+# b2-p2-41
+ask: A guide at a museum of minerals in Graz
+q: What do you need for this test? | Ten stones that can scratch each other. | are
+q: Is diamond a little harder than number nine? | No, it is about four times as hard. | does
+q: Why should I not calculate an average? | The steps between the numbers are not equal. | because
+num: 10 = the number of diamond | 1 = the number of talc | 7 = the number of quartz | 1812 = the year when the list was printed | 1,600 = the pages of the catalog, or a few more
+# b2-p2-42
+note: You open a tube of chips at a party. Entertain your friends with the story.
+n: customers · complain · about · broken · chips · and · too much · air = Customers complained about broken chips and too much air.
+n: chemist · design · chip · with · shape · of · saddle = A chemist designed a chip with the shape of a saddle.
+n: when · he · die · his sons · put · some · of · his ashes · into · tube = When he died, his sons put some of his ashes into a tube.
+num: 1956 = the year when the chemist got the problem | 100 = the chips in one tube, more or less | 1968 = the year when they were first sold | 42 = the percent of potato | 20 = the tax a year in millions of pounds
+# b2-p2-43
+ask: An architect who studied the tower
+q: What caused the explosion? | A leak of gas in the kitchen. | did
+q: Why did so many floors fall? | One wall was missing, and nothing else held the floors. | because
+q: What did the experts find later? | The tower was built even worse than they had expected. | found
+num: 22 = the floors of the tower | 5:45 = the time when she lit the match | 260 = the people who lived there | 4 = the people who were killed at once | 1986 = the year when the council decided to take it down
+# b2-p2-44
+note: Somebody wants to put a heavy machine on your roof. Write three sentences about Seoul.
+n: owner · add · fifth floor · that · be · not · in · plan = The owner added a fifth floor that was not in the plan.
+n: columns · be · thinner · than · engineers · have · calculated = The columns were thinner than the engineers had calculated.
+n: everybody · see · cracks · but · nobody · close · shop = Everybody saw the cracks, but nobody closed the shop.
+num: 1995 = the year when the building fell | 80 = the width of the columns in centimeters in the calculation | 60 = the width of the columns in centimeters in the drawing | 502 = the people who died | 15 = the tons of each air conditioner without water
+# b2-p2-45
+ask: An inspector of old planes
+q: How old was the plane? | It was nineteen years old. | much
+q: What did a passenger see before the flight? | A long crack beside the forward door. | saw
+q: Why did the inspectors miss the cracks? | They worked at night and looked at hundreds of rivets. | because
+num: 19 = the years of the plane in service | 89,680 = the times that it had taken off and landed | 95 = the people on board | 7,000 = the height of the flight in meters, more or less | 3 = the rows of rivets in each joint
+# b2-p2-46
+note: Your part passes every test, but the customer still has a problem. Tell this story.
+n: valve · pass · every · normal · test = The valve passed every normal test.
+n: old engineer · remember · test · with · very cold · valve · and · hot · oil = An old engineer remembered a test with a very cold valve and hot oil.
+n: then · rudder · turn · wrong · way = Then the rudder turned the wrong way.
+num: 1991 = the year of the first crash | 1994 = the year of the second crash | 4.5 = the years of the second investigation | 67 = the age of Ralph Vick | 1999 = the year of the final report
+# b2-p2-47
+ask: A physics teacher in Paris
+q: How far did the light travel to the second telescope? | 8,633 meters. | long
+q: When did the star disappear? | When the wheel turned 12.6 times a second. | what
+q: How good was his result? | It was about five percent too high. | much
+num: 1849 = the year of the experiment | 720 = the teeth of the wheel | 12.6 = the turns a second when the star disappeared | 8,633 = the meters between the two telescopes | 1983 = the year when the meter was made from the speed of light
+# b2-p2-48
+note: Somebody has put boxes in front of the green sign in your factory. Send a message to everybody.
+n: 1911 · one locked door · cost · lives · of · many · workers = In 1911, one locked door cost the lives of many workers.
+n: because of · that · fire · doors · have to · open · outward = Because of that fire, doors have to open outward.
+n: please · take · boxes · away · from · door · now = Please take the boxes away from the door now.
+num: 1911 = the year of the fire | 146 = the people who died | 500 = the people who worked there, more or less | 8 = the floor where the fire started | 20 = the new laws within a few years
+# b2-p2-49
+note: You stand in front of a big store on Oxford Street. Tell a friend about its founder.
+n: Selfridge · open · his store · in · 1909 = Selfridge opened his store in 1909.
+n: he · show · famous airplane · and · 150,000 people · come = He showed a famous airplane, and 150,000 people came.
+n: later · he · lose · everything · and · wait for · bus · like · everybody else = Later he lost everything and waited for the bus like everybody else.
+num: 1858 = the year when he was born | 90,000 = the people on the first day | 4 = the days in which people came to see the airplane | 1941 = the year when he had to leave his company | 1947 = the year when he died
+# b2-p2-50
+ask: A coach of a street football team
+q: How long is a match? | Fourteen minutes, two halves of seven. | much
+q: How many times may one person play? | Only once in his life. | much
+q: Who had the idea? | Two editors of street papers, over a beer. | whose
+num: 2003 = the year of the first cup | 18 = the teams in the first year | 4 = the people of one team on the pitch | 14 = the minutes of a match | 2 = the minutes that a player can be sent off
+# b2-p2-51
+note: A guide in Paris says that people threw vegetables at a ballet. Correct him politely.
+n: people · shout · and · laugh · but · nobody · throw · vegetables = People shouted and laughed, but nobody threw vegetables.
+n: dancers · come out · and · bow · five times = The dancers came out and bowed five times.
+n: word · riot · appear · years · later · to · sell · tickets = The word riot appeared years later to sell tickets.
+num: 1913 = the year of the first evening | 30 = the age of the composer | 5 = the times that the dancers bowed | 130 = the rehearsals of the dancers, more or less | 1987 = the year when the dance was shown again
+# b2-p2-52
+ask: A teacher at a computer college in Manila
+q: How old was the student? | He was twenty-three. | much
+q: Why did he not go to prison? | There was no law about computers in the country. | because
+q: Where did the reporter find him? | In a tiny stall where telephones were repaired. | was
+num: 45 = the machines that caught it, in millions | 23 = the age of the student | 43 = the age of the man in the stall | 2000 = the year of the love letter | 2019 = the year when a reporter found him
+# b2-p2-53
+note: A visitor in your factory asks why you take such good care of a mold. Answer him.
+n: LEGO · clean · every part · of · mold · after · four weeks = LEGO cleans every part of a mold after four weeks.
+n: worn · pieces · be · repaired · before · mold · go back = Worn pieces are repaired before the mold goes back.
+n: good mold · can · give · same shape · again and again = A good mold can give the same shape again and again.
+num: 120 = the old molds under the building | 174 = the weight of a mold in kilos on average | 5 = the accuracy in microns, according to the company | 1963 = the year of the new plastic and the quality department | 18,000 = the repairs in the workshop every year
+# b2-p2-54
+ask: A journalist who wrote about the lottery
+q: How many combinations were possible? | Exactly 7,059,052. | much
+q: Why did they not buy all of them? | Machines broke down, and one chain of shops stopped. | because
+q: Did they break the law? | No, nobody could name a law that was broken. | was
+num: 7,059,052 = the possible combinations | 27 = the prize in millions of dollars | 2,500 = the investors, more or less | 35 = the couriers | 1,400 = the dollars for each investor, more or less
+# b2-p2-55
+note: You are in front of the old church in Greenland. Write a postcard.
+n: couple · from · Iceland · marry · here · in · 1408 = A couple from Iceland married here in 1408.
+n: letters · about · wedding · be · last news · from · colony = The letters about the wedding are the last news from the colony.
+n: walls · still · stand · but · roof · be · gone = The walls still stand, but the roof is gone.
+num: 985 = the year when the first ships arrived | 14 = the ships that arrived | 1408 = the year of the wedding | 1424 = the year of the last letter | 1721 = the year when a priest came to look for them
+# b2-p3-01
+ask: A guide at the office of weights and measures near Paris
+q: What was it made of? | Platinum with a little iridium. | did
+q: What was wrong with it? | It and its copies did not agree any more. | did
+q: What defines the kilogram now? | A constant of nature. | does
+num: 1875 = the year when seventeen countries signed the agreement | 90 = the percent of platinum | 130 = the years that one object was the kilogram | 2019 = the year of the new definition
+# b2-p3-02
+note: The workshop asks for a small change that makes the job easier. Answer with this story.
+n: they · use · two · short rods · instead of · one · long rod = They used two short rods instead of one long rod.
+n: this · small change · double · load · on · connection = This small change doubled the load on the connection.
+n: nobody · calculate · it · again = Nobody calculated it again.
+num: 1981 = the year of the accident | 1,600 = the people in the hotel that evening, more or less | 114 = the people who were killed | 37 = the length of each walkway in meters, more or less | 30 = the percent of the load that the connection could carry, more or less
+# b2-p3-03
+ask: A teacher who tells her students about memory
+q: Which students remembered more after a week? | The ones who had tested themselves. | who
+q: Which students were more confident? | The ones who had read the text four times. | whose
+q: What should I do after I read a story? | Close the page and tell it in a few sentences. | must
+num: 2006 = the year of the study | 120 = the students in the first experiment | 180 = the students in the second experiment | 56 = the percent that the tested group remembered after a week | 42 = the percent that the reading group remembered after a week
+# b2-p3-04
+note: Your boss changed two things on Monday and thinks that one of them helped. Warn him.
+n: when · two things · change · together · you · not know · which · one · help = When two things change together, you do not know which one helped.
+n: at · Hawthorne · light · always · change · on · Monday · and · Mondays · be · good · days = At Hawthorne, the light always changed on a Monday, and Mondays were good days.
+n: so · look at · original numbers · first = So look at the original numbers first.
+num: 1924 = the year when the study of the light began | 3 = the rooms in the study | 2 = the economists who looked at the numbers again | 1982 = the year of a textbook with the famous story
+# b2-p3-05
+ask: An engineer who works at Denso
+q: What are the three squares for? | They tell the camera where the code is. | does
+q: Where did he get the idea? | From the board game Go. | when
+q: How long did it take to find the ratio? | About three months. | much
+num: 1994 = the year of the first QR code | 3 = the large squares in the corners | 5 = the engineers in the group | 2014 = the year when they were finalists for a European award
+# b2-p3-06
+note: You want to join two different metals in a wet place. Your colleague asks about the risk.
+n: iron · and · copper · touch · each other · inside · statue = Iron and copper touched each other inside the statue.
+n: with · water · they · work · like · battery = With water, they worked like a battery.
+n: so · iron · slowly · destroy · itself = So the iron slowly destroyed itself.
+num: 1886 = the year when the statue was finished | 3,000 = the meters of bars that were replaced, more or less | 30,000 = the copper rivets | 1,000 = the workers, more or less | 1986 = the year when the work was finished
+# b2-p3-07
+ask: A nurse who helped with the study
+q: What was in the pills? | A substance that has no effect on the body. | did
+q: Did the patients know that? | Yes, we told them openly. | was
+q: How many of them felt better? | Fifty-nine percent of the group with the pills. | much
+num: 80 = the people in the first trial | 37 = the people who got the pills | 59 = the percent who felt better with the pills | 35 = the percent who felt better without any treatment | 262 = the adults in the bigger study
+# b2-p3-08
+note: A new colleague asks where the number 3.4 comes from. Explain it in three sentences.
+n: center · of · real process · not stay · in · one place = The center of a real process does not stay in one place.
+n: Motorola · allow · shift · of · 1.5 · sigma = Motorola allowed a shift of 1.5 sigma.
+n: with · this shift · you · get · 3.4 · defects · per · million = With this shift, you get 3.4 defects per million.
+num: 3.4 = the defects per million opportunities | 1.5 = the drift in sigma | 1981 = the year of Motorola's first big goal | 1988 = the year of the first Baldrige Award | 170 = the money for education in millions of dollars
+# b2-p3-09
+ask: A battery engineer who gives talks about this case
+q: How many phones were called back at first? | About 2.5 million. | much
+q: Why did the second battery fail, too? | It had a different fault of its own. | because
+q: How many phones did they test? | About 200,000 phones and 30,000 batteries. | much
+num: 2.5 = the phones in the first recall, in millions | 35 = the reports of problems at that time | 700 = the people who tested the phones, more or less | 200,000 = the phones that were tested | 97 = the percent of phones that came back in the United States
+# b2-p3-10
+note: Your boss says that a second look will find every defect. Tell him about the gorilla.
+n: 20 · of · 24 · experts · not see · gorilla = Of 24 experts, 20 did not see the gorilla.
+n: 12 · of · them · look · directly · at · it = Of them, 12 looked directly at it.
+n: people · find · what · they · look for = People find what they look for.
+num: 24 = the experts in the experiment | 20 = the experts who did not report the gorilla | 48 = how many times larger it was than an average nodule | 80 = the percent of defects that inspectors find, according to Juran | 1999 = the year of the basketball video
+# b2-p3-11
+ask: A physics teacher who loves quick estimates
+q: What did he drop? | Some small pieces of paper. | was
+q: How far did they move? | About two and a half meters. | long
+q: Is an estimate like this exact? | No, but it shows the right size of the answer. | does
+num: 2.5 = how far the paper moved in meters | 10,000 = his estimate in tons | 50 = the piano tuners in the example | 1,000 = the tunings that one tuner does in a year | 1945 = the year of the test
+# b2-p3-12
+note: Somebody asks you to make a test report look a little better. Write your answer.
+n: I · can · not · change · result · of · test = I cannot change the result of a test.
+n: Takata · change · its reports · and · people · die = Takata changed its reports, and people died.
+n: in · end · company · not survive = In the end, the company did not survive.
+num: 2008 = the year of the first recall for driver air bags | 33.8 = the air bags in the big recall, in millions | 15 = the years of the scheme, more or less | 1 = the penalties in billions of dollars
+# b2-p3-13
+ask: A woman who works in a bank
+q: How long does it take at 6 percent? | About 12 years. | much
+q: How do I calculate it in my head? | Divide 72 by the rate. | am
+q: Does it work for a debt, too? | Yes, at 24 percent a debt doubles in three years. | is
+num: 72 = the number that you divide | 12 = the years at 6 percent | 9 = the years at 8 percent | 18 = the years in which prices double at 4 percent | 1494 = the year of the first book with the rule
+# b2-p3-14
+note: You write rules for a gauge study. Explain why the operators must not see the old results.
+n: first · number · that · you · see · change · your answer = The first number that you see changes your answer.
+n: people · who · see · 65 · guess · higher · than · people · who · see · 10 = People who saw 65 guessed higher than people who saw 10.
+n: so · hide · earlier · results · and · mix · order · of · parts = So hide the earlier results and mix the order of the parts.
+num: 10 = the low number on the wheel | 65 = the high number on the wheel | 25 = the median answer in percent after the low number | 45 = the median answer in percent after the high number | 40,320 = the correct product of the numbers from 1 to 8
+# b2-p3-15
+ask: A doctor who studies body temperature
+q: Where did the number 37 come from? | From a German physician who worked in Leipzig. | when
+q: What is the average today? | It is a little lower, about 36.6 degrees. | does
+q: Did he simply measure badly? | Perhaps not. Our bodies may really be cooler now. | was
+num: 1868 = the year of the German book | 36.8 = the mean temperature in the study from 1992 | 677,423 = the measurements that the Stanford team used | 157 = the years of measurement | 0.5 = the change between morning and evening in degrees, more or less
 `);

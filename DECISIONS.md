@@ -1110,3 +1110,8 @@ Yêu cầu của chủ dự án và cách làm:
 - Dùng ở ba chỗ: nút **How it sounds** khi bấm một câu; phần phản hồi của câu nghe chép; và nhóm **When words meet** ở Sounds (tám điểm, mỗi điểm có câu thật từ các chuyện đã đọc, điểm đầu có phần đoán từ nhỏ bị che).
 - Đuôi -ed không bao giờ hiện là “bị nuốt”, vì nó mang thì quá khứ. Trang nói rõ giọng đọc của web nói rõ hơn người thật một chút.
 - Không chấm điểm, không thêm bài tập rời: ví dụ luôn là câu của các chuyện.
+
+## 109. v0.44.1: ba kiểu nhiệm vụ mới cho toàn bộ B2 (2026-12-26)
+
+- 139 bài B2 có thêm 272 nhiệm vụ (Ask the guide, Numbers and names, From notes to sentences). Giờ cả 410 bài đều có. Mỗi chi tiết và con số được đối chiếu với câu của chính bài đó.
+- Máy chấm câu viết từ ghi chú nhận thêm các dạng quá khứ đều (guessed, closed…).

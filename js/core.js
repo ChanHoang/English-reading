@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.44';
+EI.VERSION = 'v0.44.1';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -530,7 +530,7 @@ const SMALL = new Set('a an the of to in on at for with and or but by from as th
 
 const NL = { died: 'die', dies: 'die', dying: 'die', tied: 'tie', lied: 'lie', could: 'can', would: 'will', people: 'person', children: 'child', men: 'man', women: 'woman', feet: 'foot', teeth: 'tooth', mice: 'mouse', an: 'a', fixed: 'fix', mixed: 'mix', means: 'mean', repeated: 'repeat', agreed: 'agree', swung: 'swing', shot: 'shoot', stuck: 'stick', dug: 'dig', sank: 'sink', sunk: 'sink', froze: 'freeze', frozen: 'freeze', burnt: 'burn' };
 EI.noteCheck = (text, line) => {
-  const lem = w => (NL[w] || lemOf(w)).replace(/e$/, '').replace(/([bdfgmnprt])\1$/, '$1'), mine = nWords(text), have = new Set(mine), lems = new Set(mine.map(lem)), same = (a, b) => { const A = nWords(b), S = new Set(A); return A.filter(w => have.has(w)).length / Math.max(A.length, mine.length); };
+  const lem = w => (NL[w] || lemOf(w)).replace(/([a-z]{2}[^e])ed$/, '$1').replace(/e$/, '').replace(/([bdfgmnprt])\1$/, '$1'), mine = nWords(text), have = new Set(mine), lems = new Set(mine.map(lem)), same = (a, b) => { const A = nWords(b), S = new Set(A); return A.filter(w => have.has(w)).length / Math.max(A.length, mine.length); };
   const model = line.m.slice().sort((a, b) => same(text, b) - same(text, a))[0], M = nWords(model), keys = line.n.flatMap(nWords).filter(w => !SMALL.has(w));
   const miss = keys.filter(k => !have.has(k) && !lems.has(lem(k)) && !M.some(w => lem(w) === lem(k) && have.has(w)));
   const form = [...new Set(keys.filter(k => !miss.includes(k)).map(k => [k, M.find(w => lem(w) === lem(k))]).filter(x => x[1] && !have.has(x[1])).map(x => mine.find(w => lem(w) === lem(x[0])) + '>' + x[1]))].map(x => x.split('>'));
@@ -586,7 +586,7 @@ EI.search = q => {
    All sentences of the stories, the word examples, the email lines and the mix-ups, with their translations. English words match in every form
    (decide = decided); a Vietnamese phrase is looked up in the translations. Also counts which words stand just before and after. */
 const IRV = {}; ('lay laid|blow blew blown|feed fed|undertake undertook undertaken|spring sprang sprung|seek sought|undergo underwent undergone|swear swore sworn|forbid forbade forbidden|overcome overcame|be am is are was were been|have has had|do does did done|go goes went gone|say said|tell told|speak spoke spoken|see saw seen|take took taken|give gave given|get got gotten|make made|know knew known|think thought|come came|find found|leave left|feel felt|put|bring brought|begin began begun|keep kept|hold held|write wrote written|stand stood|hear heard|let|mean meant|set|meet met|run ran|pay paid|sit sat|lead led|grow grew grown|lose lost|fall fell fallen|send sent|build built|draw drew drawn|break broke broken|spend spent|cut|rise rose risen|drive drove driven|buy bought|wear wore worn|choose chose chosen|eat ate eaten|win won|teach taught|catch caught|fight fought|throw threw thrown|sell sold|fly flew flown|show showed shown|understand understood|become became|sleep slept|steal stole stolen|hide hid hidden|forget forgot forgotten|ring rang rung|sing sang sung|swim swam swum|drink drank drunk|bite bit bitten|shake shook shaken|wake woke woken|ride rode ridden|lend lent|deal dealt|dig dug|hang hung|bend bent|burn burned burnt|learn learned learnt|this these|that those|man men|woman women|child children|foot feet|tooth teeth|mouse mice|person people|good better best|bad worse worst|a an').split('|').forEach(l => { const ws = l.split(' '); ws.forEach(w => { IRV[w] = ws[0]; }); });
-const lemOf = w => lem(w), lemC = new Map(), lem = w => { let x = lemC.get(w); if (x === undefined) { x = IRV[w] || EI.lemma(w) || w.replace(/(ies|ied)$/, 'y').replace(/(?<=[a-z]{3})(es|ed|ing|s)$/, ''); lemC.set(w, x); } return x; };
+const lemOf = w => lem(w), lemC = new Map(), lem = w => { let x = lemC.get(w); if (x === undefined) { x = IRV[w] || EI.lemma(w) || w.replace(/(ies|ied)$/, 'y').replace(/(?<=[a-z]{3})(es|ed|ing|(?<!s)s)$/, ''); lemC.set(w, x); } return x; };
 /* The meaning of any word: an entry of the word list, a basic word, or a word that is explained in one of the stories.
    Gives { e } or { vi, base }, or null. Endings (-s, -ed, -er, ’s) and irregular forms are taken off when needed. */
 let GL = null;

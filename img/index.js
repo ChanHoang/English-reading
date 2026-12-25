@@ -4154,15 +4154,15 @@ EI.imgIndex = {
 },
 "car-07": {
 "f": "car-07.webp",
-"v": "9e0842a0",
+"v": "524c8446",
 "w": 960,
-"h": 450,
-"t": "Control Chart (tr).png",
-"by": "ControlChart.svg : The original uploader was DanielPenfield at English Wikipedia . derivative work : DeeMusil ( talk ) - ControlChart cz.svg derivative work: An",
-"lic": "CC BY-SA 3.0",
-"lu": "https://creativecommons.org/licenses/by-sa/3.0",
-"src": "https://commons.wikimedia.org/wiki/File:Control_Chart_(tr).png",
-"q": "control chart"
+"h": 658,
+"t": "% de aportación al PIB 2003-2014 (23 al 32).jpg",
+"by": "Miguel Vega Hernández",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:%25_de_aportaci%C3%B3n_al_PIB_2003-2014_(23_al_32).jpg",
+"q": "Shewhart control chart | XbarR chart | control chart"
 },
 "car-08": {
 "f": "car-08.webp",
@@ -4178,15 +4178,15 @@ EI.imgIndex = {
 },
 "car-09": {
 "f": "car-09.webp",
-"v": "3a383780",
+"v": "4e3b416e",
 "w": 960,
-"h": 654,
-"t": "Jimmy Carter at his desk in the Oval Office - NARA - 176976.tif",
-"by": "Unknown author Unknown author or not provided",
+"h": 1280,
+"t": "Tinchurin Curriculum Vitae (1935-12-27).jpg",
+"by": "Kärim Tinçurin",
 "lic": "Public domain",
 "lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:Jimmy_Carter_at_his_desk_in_the_Oval_Office_-_NARA_-_176976.tif",
-"q": "interview office desk | office handshake"
+"src": "https://commons.wikimedia.org/wiki/File:Tinchurin_Curriculum_Vitae_(1935-12-27).jpg",
+"q": "curriculum vitae document | job application form | handshake business"
 },
 "car-10": {
 "f": "car-10.webp",

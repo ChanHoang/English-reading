@@ -260,7 +260,136 @@ I learn English because of my job need it.|I learn English because my job needs 
 Everyday I read one story and write three sentence.|Every day I read one story and write three sentence.
 Sometime I don't know how to say a word.|Sometimes I don't know how to say a word.
 My daughter like the story about the ducks.|My daughter likes the story about the ducks.
-I feel happy when I can understand everythings.|I feel happy when I can understand everything.`.split('\n').map(l => l.split('|')); let miss = 0;
+I feel happy when I can understand everythings.|I feel happy when I can understand everything.
+Our boss is not in office today.|Our boss is not in the office today.
+This morning I have a meeting with supplier.|This morning I have a meeting with the supplier.
+The mold is under repairing.|The mold is under repair.
+I have checked it already yesterday.|I checked it already yesterday.
+We will do the FAI after receive the samples.|We will do the FAI after receiving the samples.
+Before send the report, please check it.|Before sending the report, please check it.
+The parts are packed in the box careful.|The parts are packed in the box carefully.
+The result of today is better yesterday.|The result of today is better than yesterday.
+I don't sure about this dimension.|I am not sure about this dimension.
+Are you agree with this method?|Do you agree with this method?
+Do you available tomorrow?|Are you available tomorrow?
+We have not enough samples.|We don't have enough samples.
+The drawing is lack of tolerance.|The drawing lacks tolerance.
+The hole is smaller 0.02 mm than the tolerance.|The hole is 0.02 mm smaller than the tolerance.
+We suggest customer accept this deviation.|We suggest the customer accept this deviation.
+We must wait the parts cool down.|We must wait for the parts to cool down.
+The operator measure wrong.|The operator measure incorrectly.
+He asked me why did I late.|He asked me why I was late.
+I am a man like football.|I am a man who likes football.
+There are some peoples in the office.|There are some people in the office.
+My job is very hardly.|My job is very hard.
+I live with my parent.|I live with my parents.
+It have many error in this file.|It has many error in this file.
+The number of defect is increase.|The number of defect increases.
+We hope receive your order soon.|We hope to receive your order soon.
+Thank you very much for your supporting.|Thank you very much for your support.
+I will try my best for finish it on time.|I will try my best to finish it on time.
+We usually meets on Monday.|We usually meet on Monday.
+The meeting was cancel.|The meeting was canceled.
+You can see it at the picture.|You can see it in the picture.
+I put it on the attached file.|I put it in the attached file.
+We need to discuss more detail.|We need to discuss in more detail.
+All the cavity have the same problem.|All the cavities have the same problem.
+The size is not stable, it is change every shot.|The size is not stable, it changes every shot.
+The tool is not enough hard.|The tool is not hard enough.
+The new one is same to the old one.|The new one is the same as the old one.
+We only have two CMM machine.|We only have two CMM machines.
+I am used to work at night.|I am used to working at night.
+She is good at to speak English.|She is good at speaking English.
+In here we have many trees.|Here, we have many trees.
+Hello Tom, sorry I reply late.|Hello Tom, sorry for the late reply.
+The FAI report is finish but I need my manager sign.|The FAI report is finished but I need my manager sign.
+We measure 32 cavity and all result is pass.|We measure 32 cavities and all result is pass.
+Only cavity 5 is little bigger.|Only cavity 5 is a little bigger.
+I don't know the customer accept it or not.|I don't know if the customer accepts it or not.
+Can you tell me the meaning of this word is what?|Can you tell me what this word means?
+The supplier promise ship on Friday but they did not.|The supplier promise to ship on Friday but they did not.
+Until now we don't receive any part.|Until now, we haven't received any part.
+I must to work overtime for complete the report.|I must work overtime for complete the report.
+The CMM is broke so we use VMM instead of.|The CMM is broken so we use VMM instead of.
+I have experience in measure plastic part 5 years.|I have experience in measuring plastic part 5 years.
+My responsible is check quality of product.|My responsibility is to check quality of product.
+I joined the company from 2021.|I joined the company in 2021.
+I want improve my English for talk with customer.|I want to improve my English for talk with customer.
+After the lunch, I go to workshop.|After lunch, I go to workshop.
+The noise in there is very loud.|The noise there is very loud.
+My colleague he is very friendly.|My colleague is very friendly.
+We often go eat together.|We often go out to eat together.
+In the weekend I stay home with family.|On the weekend I stay home with family.
+My daughter is 5 year old.|My daughter is 5 years old.
+She like watching cartoon very much.|She likes watching cartoon very much.
+Last month we have a trip to beach.|Last month we had a trip to beach.
+The weather was very hot but we feel happy.|The weather was very hot but we felt happy.
+I hope next year I will can speak English better.|I hope next year I will be able to speak English better.
+Please give me an advice how to learn new word.|Please give me some advice how to learn new word.
+I forget many word after one week.|I forget many words after one week.
+Listening is most difficult for me.|Listening is the most difficult for me.
+I never been to other country.|I have never been to other country.
+I dream to visit Japan one time.|I dream of visiting Japan one time.
+If I have money, I will buy new car.|If I have money, I will buy a new car.
+He looks like tired today.|He looks tired today.
+This phone is belong to who?|This phone belongs to who?
+Yesterday was rain all day.|Yesterday it rained all day.
+There is no body in the room.|There is nobody in the room.
+I need your support to checking the drawing again.|I need your support to check the drawing again.
+The position of hole 5 is not correct with the drawing.|The position of hole 5 is different from the drawing.
+Please inform me if you have any change.|Please inform me if you have any changes.
+We already fixed the mold and make new sample.|We already fixed the mold and made new sample.
+The flash is appear at the parting line.|The flash appears at the parting line.
+The gate mark is too high, need to cut it.|The gate mark is too high, so we need to cut it.
+We think that the reason come from the cooling time.|We think that the reason comes from the cooling time.
+Cooling time is not enough so the part shrink a lot.|Cooling time is not enough so the part shrinks a lot.
+How about your opinion?|What is your opinion?
+We can not ship because waiting for your approval.|We cannot ship because waiting for your approval.
+We used pin gauge to checking the hole.|We used a pin gauge to checking the hole.
+After discuss with the mold team, we decided to polishing the core.|After discussing with the mold team, we decided to polishing the core.
+The dimension change from 10.02 to 10.08 after one day.|The dimension changed from 10.02 to 10.08 after one day.
+It is mean the part is still shrinking.|It means the part is still shrinking.
+I suggest we should wait 24 hours before measure.|I suggest we should wait 24 hours before measuring.
+All the data is in the file which I attached it.|All the data is in the file which I attached.
+There is a different between two report.|There is a difference between two report.
+Could you explain more clearly for me?|Could you explain it to me more clearly?
+We are not understand the note number 3.|We don't understand the note number 3.
+Is the tolerance apply for all holes?|Does the tolerance apply for all holes?
+The surface has many scratch and it look not good.|The surface has many scratch and it looks not good.
+Please remind the operator wear gloves.|Please remind the operator to wear gloves.
+The meeting will start on 9 am tomorrow.|The meeting will start at 9 am tomorrow.
+Who is join the meeting?|Who will join the meeting?
+I can't join because I'm busy with other job.|I can't join because I'm busy with another job.
+Let discuss about it next week.|Let discuss it next week.
+During I am away, please contact Mr. Nam.|While I am away, please contact Mr. Nam.
+He will support you instead me.|He will support you instead of me.
+It's my pleasure to working with you.|It's my pleasure to work with you.
+Dear Laura, I got your email and I will reply you detail tomorrow.|Dear Laura, I got your email and I will reply to you detail tomorrow.
+We received 3 box of parts this morning.|We received 3 boxes of parts this morning.
+One box is damage because the shipping company drop it.|One box is damaged because the shipping company drop it.
+I took some photo and attached in this email.|I took some photos and attached in this email.
+Please help me contact to the shipping company.|Please help me contact the shipping company.
+Do we need return the parts to you?|Do we need to return the parts to you?
+I think someone was mixed the labels.|I think someone mixed the labels.
+We will sort all part and report you the quantity.|We will sort all parts and report you the quantity.
+If you need more information, feel free contact me.|If you need more information, feel free to contact me.
+The new inspector is still learn how to use the CMM.|The new inspector is still learning how to use the CMM.
+He make many mistakes when he read the drawing.|He makes many mistakes when he read the drawing.
+I trained him three hour every day.|I trained him three hours every day.
+Next month he will take the exam for get the certificate.|Next month he will take the exam for getting the certificate.
+I am proud about him.|I am proud of him.
+In the meeting, the manager said us that sales is going down.|In the meeting, the manager told us that sales is going down.
+Every department have to save cost.|Every department has to save cost.
+We are not allow to buy new tools this year.|We are not allowed to buy new tools this year.
+Therefore we must careful with the old ones.|Therefore we must be careful with the old ones.
+Can you give me some suggest?|Can you give me some suggestions?
+My phone was stolen in last night.|My phone was stolen last night.
+I was very angry and don't know what to do.|I was very angry and didn't know what to do.
+The police asked me many question.|The police asked me many questions.
+They said they will call me when they will find it.|They said they will call me when they find it.
+I am waiting since two weeks.|I am waiting for two weeks.
+Life is not easy as we think.|Life is not as easy as we think.
+Anyway, thank you for listening me.|Anyway, thank you for listening to me.`.split('\n').map(l => l.split('|')); let miss = 0;
 PAIRS.forEach(([w, r]) => { const x = EI.check(w).filter(q => q.n), got = x.length ? EI.checkFix(w, x[0]) : ''; if (got !== r) { miss++; console.log('PAIR ' + w + ' -> ' + (got || '(no remark)') + ' ; expected ' + (r || '(no remark)')); } });
 console.log(PAIRS.length - miss + ' of ' + PAIRS.length + ' typical sentences');
 console.log('false alarms ' + bad + ' in ' + n + ' correct sentences (' + (bad / n * 100).toFixed(2) + '%), hits ' + hit + ' of ' + all + ' wrong sentences');

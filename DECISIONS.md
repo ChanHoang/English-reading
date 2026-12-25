@@ -944,3 +944,8 @@ Yêu cầu của chủ dự án và cách làm:
 
 - Writing desk có thêm 30 câu mẫu để viết phương pháp đo (gá đặt, chuẩn và hệ tọa độ, cách đo, ghi kết quả) và ghi chú trong báo cáo FAI. Con số trong [ngoặc] chỉ là ví dụ; người viết thay bằng yêu cầu của bản vẽ và quy định của công ty.
 - Read an email: nối lại những dòng bị phần mềm thư ngắt giữa câu, bỏ qua các thư cũ ở dưới, lấy tên người gửi sau câu chào cuối thư.
+
+## 83. v0.28: Check my text, đợt ba (2026-12-25)
+
+- Viết lần lượt bốn đoạn văn mới (email, báo cáo, nhật ký; 155 câu), mỗi đoạn đo trước rồi mới thêm luật. Tỉ lệ câu sai mà máy bắt được ngay ở lần đo đầu của từng đoạn: khoảng 26%, 25%, 34%, 50%. Mẫu nhỏ nên chỉ là ước lượng, nhưng cho thấy luật mới giúp cả với câu chưa gặp.
+- `tools/test-check.js` giữ các câu này làm kiểm thử. Trên 26.903 câu đúng, máy nhắc nhầm 1–3 câu.

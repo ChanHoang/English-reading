@@ -37,6 +37,7 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 | v0.25 | Viết cho tự nhiên | Tìm câu: từ này đi với từ nào, câu tiếng Việt này nói sao bằng tiếng Anh, trong 26.000 câu của web (`DECISIONS.md` §74) | Xong (2026-12-25) |
 | v0.26 | Máy đọc kỹ hơn | Check my text: thêm khoảng 215 luật cho lỗi người Việt hay mắc, 202 câu kiểm thử (`DECISIONS.md` §76) | Xong (2026-12-25) |
 | v0.27 | Đọc email thật | Read an email: việc được nhờ, hạn chót, cụm từ email và nghề; nghĩa cho hơn 1.000 từ cơ bản khi bấm trong bài (`DECISIONS.md` §79) | Xong (2026-12-25) |
+| v0.28 | Máy đọc kỹ hơn, đợt hai | Check my text: thêm khoảng 90 luật, đo trên các đoạn văn mới (`DECISIONS.md` §83) | Xong (2026-12-25) |
 
 **Pass 3** (chủ dự án, 2026-11-29): giữ nguyên số từ của mỗi bài Pass 1; thay vì giảm từ, thêm một lượt chuyện mới chỉ dùng từ đã học, chọn chuyện lạ và có ích để đọc thấy hứng thú. Quy định ở `tasks/v0.11.md`.
 
@@ -162,3 +163,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.27.1** (2026-12-25): bốn chuyện mới: chương trình truyền hình dài bảy tiếng, quán cà phê sửa đồ, mắt mèo trên đường, con tàu suýt mang tên Boaty McBoatface; mạch **Things You Never Notice** (`DECISIONS.md` §80).
 - **v0.27.2** (2026-12-25): Read an email gợi ý câu trả lời cho từng yêu cầu; bấm từ như can, will, still thì nghĩa hay gặp hiện trước (`DECISIONS.md` §81).
 - **v0.27.3** (2026-12-25): 30 câu mẫu để viết MSOP và ghi chú trong báo cáo FAI; Read an email đọc được thư bị ngắt dòng và thư có lịch sử trả lời; Check my text thêm luật (`DECISIONS.md` §82).
+- **v0.28** (2026-12-25): Check my text thêm khoảng 90 luật, đo trên bốn đoạn văn mới (`DECISIONS.md` §83).

@@ -89,6 +89,8 @@ bring up to speed, up to speed | cập nhật cho nắm được tình hình
 noted with thanks, well noted, duly noted | đã ghi nhận, cảm ơn
 bear with me, bear with us, bear with | xin kiên nhẫn chờ
 # Short forms | chữ viết tắt
+pls, plz | please (viết tắt)
+thx, tks | thanks (viết tắt)
 FYI, fyi | để anh/chị biết | for your information; không cần làm gì.
 FYA | để anh/chị xử lý | for your action
 TBD, TBC, TBA | chưa xác định / chờ xác nhận / sẽ báo sau

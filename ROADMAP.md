@@ -161,3 +161,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.27** (2026-12-25): **Read an email**: dán email nhận được để xem người ta nhờ gì, hạn chót khi nào, nghĩa từng từ và cụm từ; mở sẵn thư trả lời. Mọi từ cơ bản trong bài đọc nay bấm vào đều có nghĩa; sửa lỗi asked hiện nghĩa của as (`DECISIONS.md` §79).
 - **v0.27.1** (2026-12-25): bốn chuyện mới: chương trình truyền hình dài bảy tiếng, quán cà phê sửa đồ, mắt mèo trên đường, con tàu suýt mang tên Boaty McBoatface; mạch **Things You Never Notice** (`DECISIONS.md` §80).
 - **v0.27.2** (2026-12-25): Read an email gợi ý câu trả lời cho từng yêu cầu; bấm từ như can, will, still thì nghĩa hay gặp hiện trước (`DECISIONS.md` §81).
+- **v0.27.3** (2026-12-25): 30 câu mẫu để viết MSOP và ghi chú trong báo cáo FAI; Read an email đọc được thư bị ngắt dòng và thư có lịch sử trả lời; Check my text thêm luật (`DECISIONS.md` §82).

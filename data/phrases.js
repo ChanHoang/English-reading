@@ -1,4 +1,4 @@
-/* Useful lines for work emails (Writing desk). One block per purpose: '# title | Vietnamese', then 'English | Vietnamese'.
+/* Useful lines for work emails, and for MSOP and FAI documents (Writing desk; titles that start with MSOP or FAI). One block per purpose: '# title | Vietnamese', then 'English | Vietnamese'.
    Written by Claude for a quality engineer who measures molded parts; the words in [ ] are to be replaced. The page puts a line into the text when it is tapped. */
 EI.phrases(`
 # Open and close | mở đầu, kết thúc
@@ -53,4 +53,39 @@ We are sorry for the trouble this has caused. | Chúng tôi xin lỗi vì nhữn
 We have checked all parts in stock and removed [40] bad ones. | Chúng tôi đã kiểm toàn bộ hàng tồn và loại [40] chi tiết lỗi.
 The cause was a worn insert in cavity [2]. | Nguyên nhân là miếng ghép ở lòng khuôn [2] bị mòn.
 We will send you the full report by [Thursday]. | Chúng tôi sẽ gửi báo cáo đầy đủ trước [thứ Năm].
+# MSOP: set up the part | gá đặt chi tiết
+Clean the part and the fixture with a soft cloth. | Lau sạch chi tiết và đồ gá bằng vải mềm.
+Keep the part at 20 °C for at least [two] hours before you measure it. | Giữ chi tiết ở 20 °C ít nhất [hai] giờ trước khi đo.
+Place the part in the fixture with datum [A] facing down. | Đặt chi tiết vào đồ gá, mặt chuẩn [A] úp xuống.
+Make sure that the part sits flat on all three pads. | Bảo đảm chi tiết tiếp xúc phẳng trên cả ba điểm tì.
+Clamp the part lightly so that it does not bend. | Kẹp nhẹ để chi tiết không bị cong.
+Check the calibration label and set the gauge to zero. | Kiểm tra tem hiệu chuẩn và chỉnh dụng cụ về không.
+# MSOP: datums and coordinate system | chuẩn và hệ tọa độ
+Take [eight] points on surface A to create the primary datum plane. | Lấy [tám] điểm trên mặt A để dựng mặt phẳng chuẩn chính.
+Datum A controls the tilt, datum B controls the rotation, and datum C sets the origin. | Chuẩn A khống chế độ nghiêng, chuẩn B khống chế góc xoay, chuẩn C xác định gốc tọa độ.
+Set the origin at the center of hole [B]. | Đặt gốc tọa độ tại tâm lỗ [B].
+The X axis runs from hole [B] to hole [C]. | Trục X đi từ lỗ [B] tới lỗ [C].
+Run the alignment again after you turn the part over. | Dựng lại hệ tọa độ sau khi lật chi tiết.
+# MSOP: take the measurement | cách đo
+Measure the diameter at three depths: [2], [5] and [8] mm from the top surface. | Đo đường kính ở ba độ sâu: cách mặt trên [2], [5] và [8] mm.
+Take [twelve] points on each circle, evenly spaced. | Lấy [mười hai] điểm trên mỗi vòng tròn, cách đều nhau.
+Stay at least [0.5] mm away from the edge, the gate and the parting line. | Lấy điểm cách mép, cổng phun và đường phân khuôn ít nhất [0,5] mm.
+Do not take points on flash or on ejector pin marks. | Không lấy điểm trên ba via hoặc vết chốt đẩy.
+Focus on the edge again before you take each point. | Lấy nét lại ở cạnh trước khi lấy từng điểm.
+Close the caliper gently; do not squeeze the part. | Khép thước cặp nhẹ nhàng; không bóp chi tiết.
+The go pin must enter the hole without force, and the no-go pin must not enter. | Chốt lọt phải vào lỗ mà không cần ép, và chốt không lọt không được vào.
+# MSOP: report the result | ghi kết quả
+Record the maximum and the minimum value for each cavity. | Ghi giá trị lớn nhất và nhỏ nhất của từng lòng khuôn.
+Report the value that is farthest from the nominal. | Báo cáo giá trị xa kích thước danh nghĩa nhất.
+Repeat the measurement three times without moving the part, and report the average. | Đo lặp lại ba lần, không di chuyển chi tiết, và báo cáo giá trị trung bình.
+Round the result to [three] decimal places. | Làm tròn kết quả tới [ba] chữ số thập phân.
+If a result is out of tolerance, measure the part again before you report it. | Nếu kết quả ngoài dung sai, đo lại chi tiết trước khi báo cáo.
+# FAI: remarks in the report | ghi chú trong báo cáo
+Dimension [12] is over the upper limit by [0.03] mm in all cavities. | Kích thước [12] vượt giới hạn trên [0,03] mm ở mọi lòng khuôn.
+Dimension [7] is within tolerance but close to the lower limit. | Kích thước [7] trong dung sai nhưng sát giới hạn dưới.
+All five samples show the same result, so the cause is probably in the mold. | Cả năm mẫu cho cùng kết quả, nên nguyên nhân có lẽ nằm ở khuôn.
+The difference between the cavities is [0.04] mm. | Chênh lệch giữa các lòng khuôn là [0,04] mm.
+This dimension was measured with [a pin gauge] because [the probe cannot reach it]. | Kích thước này được đo bằng [chốt đo] vì [đầu dò không vào tới được].
+Dimension [9] is for reference only and was not measured. | Kích thước [9] chỉ để tham khảo và không được đo.
+The drawing shows no tolerance for dimension [15]. Please advise. | Bản vẽ không ghi dung sai cho kích thước [15]. Xin cho biết ý kiến.
 `);

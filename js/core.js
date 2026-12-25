@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.27.2';
+EI.VERSION = 'v0.27.3';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -569,13 +569,22 @@ const mlRx = () => { if (MLR) return MLR; const cs = {}, ci = {}; EI.ML.forEach(
   const mk = (o, fl) => new RegExp("(?<![\\p{L}\\d'-])(?:" + Object.keys(o).sort((a, b) => b.length - a.length).map(k => k.replace(/[.*+?^${}()|[\]\\\/]/g, '\\$&').replace(/ /g, '\\s+')).join('|') + ")(?![\\p{L}\\d]|'\\p{L}|-\\p{L})", fl);
   const lc = {}; for (const k in ci) lc[k.toLowerCase()] = ci[k]; return (MLR = { cs, lc, a: mk(cs, 'gu'), b: mk(ci, 'giu') }); };
 const MON = '(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\\.?', WD = '(?:monday|tuesday|wednesday|thursday|friday|saturday|sunday)', DAYX = '(?:(?:this |next |on )?' + WD + '(?: (?:morning|afternoon|evening|noon))?|' + MON + ' \\d{1,2}(?:st|nd|rd|th)?(?:, ?\\d{4})?|\\d{1,2}(?:st|nd|rd|th)? (?:of )?' + MON + '(?:,? \\d{4})?|\\d{1,2}[/.-]\\d{1,2}[/.-]\\d{2,4}|\\d{4}-\\d\\d-\\d\\d|today|tonight|tomorrow(?: morning| afternoon| evening)?|(?:this|next) (?:week|month)|(?:the )?end of (?:the |this |next )?(?:day|week|month|year)|EOD|COB|EOW|noon)';
-const WHEN = new RegExp('\\b(?:(?:by|before|until|till|no later than|not later than|due(?: on| by)?|on|after|from) )?(?:' + DAYX + '|\\d{1,2}(?::\\d\\d)? ?(?:a\\.m\\.|p\\.m\\.|am|pm)|\\d{1,2}:\\d\\d)(?:,? (?:at )?(?:' + DAYX + '|\\d{1,2}(?::\\d\\d)? ?(?:a\\.m\\.|p\\.m\\.|am|pm)))*(?![\\p{L}\\d])|\\bwithin (?:the next )?(?:\\d+|one|two|three|four|five|six|seven|ten|a) (?:business |working )?(?:hours?|days?|weeks?)|\\bin (?:\\d+|two|three|four|five) (?:business |working )?(?:hours|days|weeks)\\b|\\bASAP\\b|\\bas soon as possible\\b', 'giu');
-const POLITE = /do(?: not|n't) hesitate|feel free|please (?:see|find) (?:attached|enclosed)|no action|any (?:further |other )?(?:questions|concerns)|questions or concerns|accept (?:our|my) apolog|please (?:note|be advised|be informed)|kindly note|thank you|thanks for|keep you posted/i;
+const WHEN = new RegExp('\\b(?:(?:by|before|until|till|no later than|not later than|due(?: on| by)?|on|after|from) )?(?:' + DAYX + '|\\d{1,2}(?::\\d\\d)? ?(?:a\\.m\\.|p\\.m\\.|am|pm)|\\d{1,2}:\\d\\d)(?:,? (?:at |on )?(?:' + DAYX + '|\\d{1,2}(?::\\d\\d)? ?(?:a\\.m\\.|p\\.m\\.|am|pm)))*(?![\\p{L}\\d])|\\bwithin (?:the next )?(?:\\d+|one|two|three|four|five|six|seven|ten|a) (?:business |working )?(?:hours?|days?|weeks?)|\\bin (?:\\d+|two|three|four|five) (?:business |working )?(?:hours|days|weeks)\\b|\\bASAP\\b|\\bas soon as possible\\b', 'giu');
+const POLITE = /do(?: not|n't) hesitate|feel free|please (?:see|find) (?:attached|enclosed|below)|no action|any (?:further |other )?(?:questions|concerns)|questions or concerns|accept (?:our|my) apolog|please (?:note|be advised|be informed)|kindly note|thank you|thanks for|keep you posted/i;
 const ASK = /\b(?:please|pls|kindly|could you|can you|would you|will you|are you able|would it be possible|is it possible|let (?:me|us) know|we (?:still )?(?:need|require|would like|would appreciate|expect)|i (?:still )?(?:need|would like|would appreciate)|we'd like|i'd like|you (?:need|have) to|you must|is required|are required|must be|is due|are due|waiting for)\b|\?\s*$/i;
+// the newest message only (older ones below “From: … Sent: …”, “On … wrote:” or “>” are left out), and lines that a mail program broke at a fixed width joined again
+const mlClean = src => {
+  let t = String(src).replace(/\r/g, '').replace(/[’‘]/g, "'").replace(/[\u00a0\t]/g, ' ').replace(/\u200b/g, ''), old = false;
+  const cut = [/\n\s*-{3,} ?(?:Original|Forwarded) message ?-{3,}/i, /\n\s*_{8,}\s*\n\s*From:/, /\n\s*From: [^\n]+\n\s*(?:Sent|Date|To): /, /\n\s*On [^\n]{6,120}(?:\n[^\n]{0,80})? wrote:\s*(?:\n|$)/, /\n(?:\s*>[^\n]*\n?){2,}/].map(q => t.search(q)).filter(i => i > 0);
+  if (cut.length) { t = t.slice(0, Math.min(...cut)); old = true; }
+  const ls = t.split('\n').map(x => x.replace(/^\s*>+ ?/, '').trim()), out = [], w = Math.max(...ls.map(x => x.length));
+  ls.forEach((l, i) => { const p = i && ls[i - 1], bullet = /^(?:[-*•–]|\d+[.)])\s/.test(l); if (l && p && out.length && !bullet && !/[:.!?]$/.test(p) && !(/,$/.test(p) && p.length < 32) && (/^[a-z(]/.test(l) || (w <= 90 && p.length > w * 0.72 && !/,$/.test(p) && ls.length > 3))) out[out.length - 1] += ' ' + l; else if (l) out.push(l); });
+  return { ls: out, old };
+};
 EI.mailRead = src => {
-  const M = mlRx(), ps = [], ask = [], when = []; let n = 0; const words = new Map();
-  String(src).replace(/\r/g, '').replace(/[’‘]/g, "'").replace(/\u00a0/g, ' ').split(/\n+/).map(x => x.trim()).filter(Boolean).forEach(line => {
-    const ss = line.replace(/([.!?]["”)]?)\s+(?=["“(]?[\p{Lu}\d])/gu, (m, a, i, all) => /(?:\b(?:Mr|Mrs|Ms|Dr|No|St|vs|approx|e\.g|i\.e|etc|a\.m|p\.m|Inc|Ltd|Co|[A-Z]))\.$/.test(all.slice(0, i + 1)) && !/(?:a\.m|p\.m|etc|Inc|Ltd)\.$|(?:^|\s)[a-z]+ [A-Z]\.$/.test(all.slice(0, i + 1)) ? m : a + '\u0001').split('\u0001');
+  const M = mlRx(), ps = [], ask = [], when = [], cl = mlClean(src); let n = 0; const words = new Map();
+  cl.ls.forEach(line => {
+    const ss = line.replace(/([.!?]["”)]?)\s+(?=["“(]?[\p{Lu}\d])/gu, (m, a, i, all) => /(?:\b(?:Mr|Mrs|Ms|Dr|No|St|vs|approx|e\.g|i\.e|etc|a\.m|p\.m|Inc|Ltd|Co|[A-Z]|[Rr]ev|max|min|[Dd]ims?|[Ff]ig|[Pp]os))\.$|^\d+\.$/.test(all.slice(0, i + 1)) && !/(?:a\.m|p\.m|etc|Inc|Ltd)\.$|(?:^|\s)[a-z]+ [A-Z]\.$/.test(all.slice(0, i + 1)) ? m : a + '\u0001').split('\u0001');
     ps.push(ss.map(s => {
       const marks = []; let m; const free = (a, b) => !marks.some(x => a < x.b && b > x.a);
       [M.a, M.b].forEach((re, k) => { re.lastIndex = 0; while ((m = re.exec(s))) { const f = m[0].replace(/\s+/g, ' '), x = k ? M.lc[f.toLowerCase()] : M.cs[f]; if (!x || (/^lot$/i.test(f) && /\ba\s*$/i.test(s.slice(0, m.index))) || !free(m.index, m.index + m[0].length)) continue; marks.push({ a: m.index, b: m.index + m[0].length, p: x }); } });
@@ -587,7 +596,7 @@ EI.mailRead = src => {
       if (asks) ask.push(o); if (o.ds.length) when.push(o); return o;
     }));
   });
-  return { ps, ask, when, n, words: [...words.values()] };
+  return { ps, ask, when, n, old: cl.old, words: [...words.values()] };
 };
 let SENTS = null;
 EI.sentAll = () => {

@@ -49,7 +49,7 @@ const an = w => (/^[aeiou]/i.test(w) && !YU.test(w.toLowerCase()) ? 'an ' : 'a '
 const ppAny = v => { v = v.toLowerCase(); return isB(v) && pp(v) !== v && !ADJ.has(v) ? pp(v) : PAST[v] && BASE[PAST[v]] && BASE[PAST[v]][1] !== v && !NN.has(v) && !/^(was|were|got|lay)$/.test(v) ? BASE[PAST[v]][1] : null; };
 const PASSV = 'check|measure|repair|test|change|update|report|move|damage|order|plan|ship|need|drive|run|paint|print|record|design|use|mark|label|load|pack|sign|return|cut|store|control|process';
 const COUNTRY = 'France|Japan|China|Vietnam|Germany|Korea|Taiwan|Thailand|England|Italy|Spain|India|Singapore|Malaysia|Indonesia|America|Australia|Mexico|Canada|Hanoi|Saigon';
-const DET = '(?:the|this|that|my|your|our|his|her|their|its|each|every|one)', COLL = set('team police staff family group number majority lot rest public company government couple variety range series news pair crew audience percent half data people media none kind sort type set will can may it');
+const DET = '(?:the|this|that|my|your|our|his|her|their|its|each|every|one)', COLL = set('team police staff family group number majority lot rest public company government couple variety range series news pair crew audience percent half data people media none kind sort type set will can may it go');
 const sing = w => NN.has(w) && !/s$/.test(w) && !SAMEPL.has(w) && !COLL.has(w) && !ADJ.has(w), plur = w => /s$/.test(w) && !NN.has(w) && !SAMEPL.has(w) && !UNC[w] && NN.has(w.replace(/ies$/, 'y')) | NN.has(w.replace(/s$/, '')) | NN.has(w.replace(/es$/, '')) && !/(ss|us|is)$/.test(w) && !NN.has(w);
 /* read first: sentences that look like something else to the rules below (DECISIONS §76) */
 const RX0 = [

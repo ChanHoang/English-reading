@@ -939,3 +939,8 @@ Yêu cầu của chủ dự án và cách làm:
 
 - Dưới mỗi câu người gửi nhờ có **How to answer**: ba tới bốn câu trả lời mẫu (có tiếng và bản dịch), chọn theo từ khóa trong câu hỏi (báo cáo, nguyên nhân gốc, giao hàng, họp, giá, chuẩn đo, xác nhận…). Chọn xong, **Write a reply** ghép chúng thành thư. Dữ liệu ở cuối `data/mail.js`.
 - Bấm một từ như *can, will, still, last* không được đánh dấu trong bài: nghĩa hay gặp (có thể, sẽ, vẫn, trước) đứng đầu, nghĩa trong bộ từ (lon, ý chí…) chỉ còn một dòng.
+
+## 82. v0.27.3: câu mẫu cho MSOP và báo cáo FAI (2026-12-25)
+
+- Writing desk có thêm 30 câu mẫu để viết phương pháp đo (gá đặt, chuẩn và hệ tọa độ, cách đo, ghi kết quả) và ghi chú trong báo cáo FAI. Con số trong [ngoặc] chỉ là ví dụ; người viết thay bằng yêu cầu của bản vẽ và quy định của công ty.
+- Read an email: nối lại những dòng bị phần mềm thư ngắt giữa câu, bỏ qua các thư cũ ở dưới, lấy tên người gửi sau câu chào cuối thư.

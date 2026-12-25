@@ -1211,7 +1211,7 @@ function drawSheet() {
     const alt = e && !t.tg && !ctx && (EI.look(t.t) || {}).alt;   // can = có thể, before the entry can = lon
     if (alt) h += '<p class="vibox">' + esc(alt) + '</p><p class="vi">Nghĩa khác, có trong bộ từ của web: ' + esc(e.vi) + ' <i>(' + esc(e.pos) + ')</i></p>';
     else if (e) h += (e.hw !== t.t.toLowerCase() ? '<p class="small muted">form of <b>' + esc(e.hw) + '</b> · ' + esc(e.pos) + '</p>' : '<p class="small muted">' + esc(e.pos) + '</p>') + (ctx ? '' : picH(e)) + '<p class="def">' + esc(e.def) + '</p>' +
-      viT(sh.viW, e.vi, 'shViW') + (t.tg ? metSheet(e, r) : '') +
+      viT(sh.viW, e.vi, 'shViW') + (t.tg ? metSheet(e, r) : '') + (e.fam ? '<p class="small"><span class="muted">Word family:</span> ' + esc(e.fam) + '</p>' : '') +
       (t.tg ? '' : '<p class="small muted">' + (ctx ? 'Trên đây là nghĩa thường gặp của <b>' + esc(e.hw) + '</b>; trong câu này từ mang nghĩa khác (xem ô phía trên).' : 'Nghĩa trong từ điển của từ này; trong câu có thể khác đôi chút — xem bản dịch câu.') + '</p>');
     else h += gl ? '<p class="vibox">' + esc(gl) + '</p>' : '<p class="vi">Chưa có mục cho từ này. Xem bản dịch cả câu bên dưới, hoặc mở từ điển.</p>';
     h += '<p class="small">' + cambA(e ? e.w : t.t) + (e ? ' · <a href="#" data-a="word" data-w="' + esc(e.w) + '">full entry</a>' : '') + '</p>';

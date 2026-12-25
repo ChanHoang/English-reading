@@ -980,3 +980,8 @@ Yêu cầu của chủ dự án và cách làm:
 - Kiểm tra báo nhầm: 27.116 câu đúng của web (1–2 báo nhầm) và 112 câu đúng viết riêng (0 báo nhầm).
 - Kết luận không đổi: máy tìm được khoảng một phần ba tới một nửa số câu sai trong một bài hoàn toàn mới. Trang vẫn ghi “Không thấy lỗi” không có nghĩa là không có lỗi.
 - **Read an email**: thêm 65 cách nói thường ngày (turnaround, on our end, heads-up, no rush…); nhận ra việc được giao trong danh sách (“Nam to re-measure…”), câu mệnh lệnh ở đầu câu và “it would be good to…”.
+
+## 89. v0.32.1: thêm bốn cuộc gọi (2026-12-25)
+
+- Practice a call có mười hai cuộc: thêm giải thích cách đo và chuẩn A, B, C cho khách; hỏi nhà cung cấp về hàng trễ; nhà hàng mang nhầm món; hàng xóm mới. Vẫn là tình huống tưởng tượng.
+- Bấm một từ trong bài đọc thì thấy thêm dòng Word family.

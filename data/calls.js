@@ -81,6 +81,44 @@ EI.callsAdd(`
 + Just one thing. I need the latest version of the drawing. | Chỉ một thứ. Tôi cần phiên bản mới nhất của bản vẽ.
 > I'll send it after the meeting. Thank you, Nam. Who is next? | Họp xong tôi gửi. Cảm ơn Nam. Ai tiếp theo nào?
 
+# method | How did you measure it? | Mark, a customer | Kết quả của khách khác với kết quả của bạn. Mark hỏi bạn đã đo thế nào. | work
+> Nam, our result for the hole position is different from yours. How did you measure it? | Nam, kết quả vị trí lỗ của chúng tôi khác của bạn. Bạn đo thế nào?
+? Nói máy đo và cách đặt chi tiết.
++ We used a CMM. The part sat on a fixture, with the flat side down. | Chúng tôi dùng CMM. Chi tiết đặt trên đồ gá, mặt phẳng úp xuống.
++ On the CMM, with the part on our fixture. We did not clamp it. | Trên CMM, chi tiết đặt trên đồ gá. Chúng tôi không kẹp.
+> OK. And which surfaces did you use for the datums? | Được. Bạn dùng những mặt nào làm chuẩn?
+? Trả lời: mặt đáy là A, hai lỗ định vị là B và C.
++ The bottom face is datum A, and the two locating holes are B and C. | Mặt đáy là chuẩn A, hai lỗ định vị là B và C.
++ We followed the drawing: the bottom face first, then the two locating holes. | Chúng tôi theo bản vẽ: mặt đáy trước, rồi hai lỗ định vị.
+> Ah, that is the difference. We used the outside edge for B. | À, khác ở chỗ đó. Chúng tôi dùng cạnh ngoài làm B.
+? Đề nghị hai bên đo lại cùng một cách.
++ Could you measure it again with the hole as B? Then we can compare the numbers. | Anh đo lại với lỗ làm B được không? Khi đó ta so được các con số.
++ Let's both use the holes, as the drawing says, and compare again. | Hai bên cùng dùng các lỗ như bản vẽ ghi, rồi so lại nhé.
+> Good idea. Can you send me the part that you measured? | Ý hay. Bạn gửi tôi chi tiết bạn đã đo được không?
+? Đồng ý, và nói thêm một việc bạn sẽ làm.
++ Sure. I'll send part number three today, together with the raw data. | Được. Hôm nay tôi gửi chi tiết số ba, kèm dữ liệu thô.
++ Yes, of course. I'll mark the points on a photo as well. | Vâng, tất nhiên. Tôi sẽ đánh dấu cả các điểm đo trên ảnh.
+> That will help a lot. Thank you, Nam. | Vậy sẽ giúp rất nhiều. Cảm ơn Nam.
+
+# chase | The parts have not arrived | a supplier | Bạn gọi hỏi nhà cung cấp về lô hàng đã trễ một tuần. | work
+> Good afternoon, customer service. | Chào buổi chiều, dịch vụ khách hàng nghe.
+? Nói bạn là ai và gọi về đơn hàng nào.
++ Good afternoon. This is Nam. I'm calling about order four seven two. | Chào buổi chiều. Tôi là Nam. Tôi gọi về đơn hàng 472.
++ Hello, my name is Nam. I'd like to ask about an order: number four seven two. | Xin chào, tôi tên Nam. Tôi muốn hỏi về một đơn hàng: số 472.
+> One moment, please. Yes, I have it here. What seems to be the problem? | Xin chờ một chút. Vâng, tôi thấy rồi. Có vấn đề gì vậy?
+? Hàng phải tới thứ Hai tuần trước mà chưa thấy. Nói bình tĩnh.
++ It should have arrived last Monday, but we still don't have it. | Đáng lẽ hàng tới thứ Hai tuần trước, nhưng chúng tôi vẫn chưa nhận được.
++ The parts are one week late, and nobody has told us why. | Hàng trễ một tuần, và chưa ai cho chúng tôi biết lý do.
+> I'm very sorry. The truck had a problem. The parts will leave tomorrow. | Tôi rất xin lỗi. Xe tải gặp trục trặc. Ngày mai hàng sẽ đi.
+? Hỏi chính xác ngày nào tới.
++ So when exactly will they be here? | Vậy chính xác khi nào hàng tới đây?
++ Can you give me an exact date, please? Our production is waiting. | Cho tôi một ngày chính xác được không? Sản xuất của chúng tôi đang chờ.
+> By Thursday morning at the latest. | Chậm nhất là sáng thứ Năm.
+? Nhờ họ xác nhận bằng email và gửi mã theo dõi.
++ Could you confirm that by email and send me the tracking number? | Bạn xác nhận qua email và gửi tôi mã theo dõi được không?
++ Thank you. Please send me an email with the date and the tracking number. | Cảm ơn. Nhờ bạn gửi email có ngày giao và mã theo dõi.
+> Of course. You will have it in five minutes. Sorry again. | Tất nhiên. Năm phút nữa bạn sẽ nhận được. Một lần nữa xin lỗi.
+
 # smalltalk | Two minutes before the meeting | Laura, a customer | Bạn vào phòng họp trực tuyến sớm. Chỉ có Laura ở đó. | work
 > Hi Nam! You're early too. How are you today? | Chào Nam! Bạn cũng vào sớm. Hôm nay bạn thế nào?
 ? Trả lời ngắn, rồi hỏi lại.
@@ -156,4 +194,42 @@ EI.callsAdd(`
 + Try the small noodle shop next to it. It's cheap, and it's always full. | Thử quán mì nhỏ bên cạnh. Rẻ, và lúc nào cũng đông.
 + There is a night market behind the post office. My favorite is the grilled fish. | Có chợ đêm sau bưu điện. Món tôi thích nhất là cá nướng.
 > That sounds perfect. Have a nice evening! | Nghe tuyệt quá. Chúc buổi tối vui vẻ!
+
+# dish | This is not what I ordered | a waiter | Trong nhà hàng, người phục vụ mang nhầm món. | life
+> Here you are: the chicken soup. Enjoy your meal! | Món của quý khách đây: súp gà. Chúc ngon miệng!
+? Nói lịch sự rằng đây không phải món bạn gọi.
++ Excuse me, I think there is a mistake. I ordered the fish. | Xin lỗi, hình như có nhầm lẫn. Tôi gọi món cá.
++ Sorry, this isn't mine. I asked for the grilled fish. | Xin lỗi, món này không phải của tôi. Tôi gọi cá nướng.
+> Oh, I'm so sorry! I'll bring your fish right away. It will take about ten minutes. | Ôi, tôi xin lỗi! Tôi mang cá ra ngay. Mất khoảng mười phút.
+? Nói không sao, và gọi thêm một ly nước trong lúc chờ.
++ No problem. Could I have a glass of water while I wait? | Không sao. Cho tôi một ly nước trong lúc chờ nhé?
++ That's OK, I'm not in a hurry. Some water would be nice. | Không sao, tôi không vội. Cho tôi ít nước nhé.
+> Of course. Is there anything you can't eat? | Tất nhiên. Quý khách có kiêng món gì không?
+? Nói bạn không ăn được cay.
++ Yes, I can't eat very spicy food. Is the fish spicy? | Có, tôi không ăn được món quá cay. Cá có cay không?
++ I don't like spicy food. Can you make it mild? | Tôi không thích món cay. Làm nhạt cay được không?
+> Don't worry, it isn't spicy at all. Here is your fish. How is everything? | Đừng lo, không cay chút nào. Cá của quý khách đây. Mọi thứ thế nào ạ?
+? Khen món ăn và xin hóa đơn.
++ It's delicious, thank you. Could I have the bill, please? | Ngon lắm, cảm ơn. Cho tôi xin hóa đơn nhé?
++ Really good! I'd like to pay now, please. | Ngon thật! Cho tôi thanh toán nhé.
+> Certainly. The soup is free, of course. Thank you for being so patient. | Vâng. Món súp dĩ nhiên miễn phí. Cảm ơn quý khách đã kiên nhẫn.
+
+# neighbor | A new neighbor | a new neighbor | Trong thang máy, bạn gặp người hàng xóm nước ngoài mới chuyển tới. | life
+> Hi! I don't think we've met. I'm Emma. I just moved in on the fifth floor. | Chào! Hình như ta chưa gặp nhau. Tôi là Emma. Tôi mới chuyển tới tầng năm.
+? Chào, nói tên và bạn ở tầng nào.
++ Nice to meet you, Emma. I'm Nam. I live on the seventh floor. | Rất vui được gặp chị, Emma. Tôi là Nam. Tôi ở tầng bảy.
++ Welcome! My name is Nam. I live two floors above you. | Chào mừng chị! Tôi tên Nam. Tôi ở trên chị hai tầng.
+> Nice to meet you too. How long have you lived here? | Tôi cũng rất vui được gặp bạn. Bạn ở đây bao lâu rồi?
+? Trả lời: khoảng ba năm. Nói bạn thích điều gì ở đây.
++ For about three years. It's quiet, and the people are friendly. | Khoảng ba năm. Ở đây yên tĩnh, và mọi người thân thiện.
++ Three years now. I like it because my office is close. | Ba năm rồi. Tôi thích vì chỗ làm gần đây.
+> That's good to hear. Do you know where I can buy fresh vegetables? | Nghe vậy thì vui quá. Bạn biết chỗ nào mua rau tươi không?
+? Chỉ một cái chợ gần đó, và nên đi lúc nào.
++ There is a market behind the building. Go early, before seven. | Có một cái chợ sau tòa nhà. Chị đi sớm nhé, trước bảy giờ.
++ Try the market on the next street. The best time is early in the morning. | Chị thử chợ ở phố bên. Đi sáng sớm là tốt nhất.
+> Great, thank you! And is the elevator always this slow? | Tuyệt, cảm ơn bạn! Mà thang máy lúc nào cũng chậm vậy à?
+? Đùa một câu, và nói chị cần gì cứ hỏi.
++ Always! That's why I'm so fit. If you need anything, just knock on my door. | Lúc nào cũng vậy! Nên tôi mới khỏe thế này. Cần gì chị cứ gõ cửa nhé.
++ Yes, but you meet your neighbors this way. Ask me if you need any help. | Vâng, nhưng nhờ vậy mới gặp được hàng xóm. Cần giúp gì chị cứ hỏi tôi.
+> Ha ha, thank you, Nam. See you around! | Ha ha, cảm ơn Nam. Hẹn gặp lại!
 `);

@@ -1088,3 +1088,17 @@ Yêu cầu của chủ dự án và cách làm:
 - Đã sửa khoảng 1.340 câu và từ. Các nhóm lỗi: từ một cách viết hai cách đọc (live, lead kim loại, read quá khứ, use, close, record, resume); chữ A trong FAI, PPAP, DNA bị đọc như mạo từ “a”; chữ viết tắt bị đọc thành từ (AIAG, USL, FMEA); tên Việt có dấu bị đánh vần; mm, cm, km đọc thành chữ cái; micrometer, distribute, versatile đặt sai trọng âm; động từ trên thẻ từ (insert, increase, export) đọc như danh từ, trái với phiên âm ghi trên thẻ.
 - Luật nằm trong `tools/audio-lexicon.json` (có chú thích từng phần). Chỉ các câu đổi luật được tạo lại.
 - Từ có cả hai cách đọc và cả hai đều được dạy (produce, survey, transport…) dùng chung một file nên vẫn đọc theo danh từ.
+
+## 106. v0.43: tám chuyện mới và kiểm tra đường dẫn nguồn (2026-12-26)
+
+- Tám chuyện mới chọn theo hai tiêu chí: không nằm trong sách giáo khoa, và có một chi tiết kể lại được cho đồng nghiệp. Từ mục tiêu lấy từ các từ mới gặp ở Pass 1, nên không thêm từ mới; số từ đã gặp hai lần tăng thêm 49.
+- Bài xổ số nói rõ người chơi thường không có lợi và không khuyến khích đánh bạc. Hai nguồn không khớp về số tổ hợp đã mua, bài nêu cả hai.
+- Hai mạch chuyện mới: Too Silly to Fail, What Is Left Behind.
+- `tools/check-links.py` (chạy trên GitHub Actions, ngày 2 mỗi tháng hoặc bấm tay) mở thử khoảng 2.000 đường dẫn nguồn. Lần đầu: 111 đường dẫn không mở được. Đã đổi 44 sang bản lưu của Internet Archive, sửa 7 địa chỉ, bỏ 21 đường dẫn chết ở các bài còn nguồn khác. Số còn lại chỉ là máy chủ chậm hoặc chặn máy, mở bằng trình duyệt vẫn được.
+- Khoảng 460 trang không cho máy đọc (403, 429); công cụ ghi riêng, không tính là hỏng.
+
+## 107. v0.43.1: Check my text, ba bộ đoạn văn mới (2026-12-26)
+
+- 30 đoạn văn mới kiểu người học A2–B1 viết (cuối tuần, đi chợ, email nhà cung cấp, tai nạn, nấu ăn, chỉ dẫn máy…), đo trước rồi mới thêm luật: bộ 1 đạt 62%, bộ 2 (nhiều lỗi hơn) 35%, bộ 3 đo sau khi đã có luật của hai bộ đầu 46%. Sau khi thêm khoảng 100 luật: 85%, 69%, 66%.
+- Lần đầu ứng dụng nhìn cả đoạn thay vì từng câu: đoạn kể về hôm qua thì “After that we go home” được nhắc đổi thành went; “so I can't understand” thành couldn't.
+- Báo nhầm vẫn là 1 trên 27.988 câu đúng; chạy trên 3.533 đoạn văn của các bài đọc không có nhắc nhầm nào.

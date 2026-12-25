@@ -157,7 +157,6 @@ EI.reading({
   sources: [
     { t: 'Wikipedia — Rule of 72', u: 'https://en.wikipedia.org/wiki/Rule_of_72' },
     { t: 'MacTutor (St Andrews) — A Napierian logarithm before Napier (Giovanni Vacca)', u: 'https://mathshistory.st-andrews.ac.uk/Extras/Pacioli_logarithm/' },
-    { t: 'CHANCE (American Statistical Association) — How the Rule of 72 can provide guidance', u: 'https://chance.amstat.org/?p=7792' },
     { t: 'WTOP — The Rule of 72 (2026)', u: 'https://wtop.com/news/2026/06/the-rule-of-72-how-to-double-your-money-in-7-years/' },
     { t: 'Today I Found Out — The Rule of 72', u: 'https://www.todayifoundout.com/index.php/2011/08/the-rule-of-72/' },
     { t: 'Quote Investigator — The eighth wonder of the world is compound interest (2019)', u: 'https://quoteinvestigator.com/2019/09/09/interest/' },

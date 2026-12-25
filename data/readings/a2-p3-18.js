@@ -128,7 +128,7 @@ EI.reading({
   sources: [
     { t: 'Wikipedia — SS Schenectady', u: 'https://en.wikipedia.org/wiki/SS_Schenectady' },
     { t: 'TWI — Schenectady T2 tanker', u: 'https://www.twi-global.com/media-and-events/insights/schenectady-t2-tanker' },
-    { t: 'University of Cambridge — Fracture: some maritime examples', u: 'https://www-mdp.eng.cam.ac.uk/web/library/enginfo/textbooks_dvd_only/DAN/fracture/maritime/maritime.html' },
+    { t: 'University of Cambridge — Fracture: some maritime examples', u: 'https://web.archive.org/web/20240605130457/http://www-mdp.eng.cam.ac.uk/web/library/enginfo/textbooks_dvd_only/DAN/fracture/maritime/maritime.html' },
     { t: 'Wikipedia — Constance Tipper', u: 'https://en.wikipedia.org/wiki/Constance_Tipper' },
     { t: 'Springer (JOM 2015) — Liberty ships and the John W. Brown', u: 'https://link.springer.com/article/10.1007/s11837-015-1668-1' },
     { t: 'University of Kiel — The Liberty ships', u: 'https://www.tf.uni-kiel.de/matwis/amat/iss/kap_3/illustr/i3_2_1.html' },

@@ -114,7 +114,7 @@ EI.reading({
   fact: { card: 'Thang sức gió Beaufort bắt đầu từ nhật ký của sĩ quan hải quân Anh Francis Beaufort khoảng năm 1805–1806: 13 cấp (0–12), ban đầu mô tả lượng buồm một chiến hạm có thể giương chứ không đo tốc độ. Hải quân Anh bắt buộc dùng từ năm 1838; tốc độ chuẩn được chấp nhận năm 1926; cấp 13–17 thêm năm 1946 cho xoáy thuận nhiệt đới, Việt Nam vẫn dùng.',
     bonus: 'Beaufort helped Robert FitzRoy find a companion for the voyage of HMS Beagle: the young Charles Darwin.', bonusSrc: 'UK Met Office — The Beaufort Scale (archive)' },
   sources: [
-    { t: 'UK Met Office — The Beaufort Scale (Archive hidden treasures)', u: 'https://www.metoffice.gov.uk/learning/library/archive-hidden-treasures/beaufort-scale' },
+    { t: 'UK Met Office — The Beaufort Scale (Archive hidden treasures)', u: 'https://web.archive.org/web/20180623113520/https://www.metoffice.gov.uk/learning/library/archive-hidden-treasures/beaufort-scale' },
     { t: 'NOAA — The Beaufort Wind Force Scale', u: 'https://noaa.gov/node/10167' },
     { t: 'Wikipedia — Beaufort scale', u: 'https://en.wikipedia.org/wiki/Beaufort_scale' },
     { t: 'UK Met Office — Beaufort wind force scale (table)', u: 'https://weather.metoffice.gov.uk/guides/coast-and-sea/beaufort-scale' },

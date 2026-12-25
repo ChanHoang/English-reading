@@ -133,7 +133,7 @@ EI.reading({
   sources: [
     { t: 'Penn State College of Engineering — 30-Second Introduction', u: 'https://career.engr.psu.edu/students/30-second-introduction.aspx' },
     { t: 'Indeed — How to Give an Elevator Pitch', u: 'https://ca.indeed.com/career-advice/interviewing/elevator-pitch' },
-    { t: 'Tufts Career Center — How to Give a Great Elevator Pitch', u: 'https://careers.tufts.edu/blog/2022/08/17/how-to-give-a-great-elevator-pitch-with-examples/' },
+    { t: 'Tufts Career Center — How to Give a Great Elevator Pitch', u: 'https://web.archive.org/web/20260719132821/https://careers.tufts.edu/blog/2022/08/17/how-to-give-a-great-elevator-pitch-with-examples/' },
     { t: 'Kennesaw State University — Elevator Pitch', u: 'https://campus.kennesaw.edu/offices-services/careers/students/interview-preparation/elevator-pitch.php' },
     { t: 'University of Warwick — Nail that elevator pitch', u: 'https://warwick.ac.uk/services/careers/blog/nail_that_elevator_pitch/' }
   ],

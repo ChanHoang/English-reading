@@ -94,7 +94,7 @@ EI.reading({
       ["The church of the wedding is still there.", "Nhà thờ của đám cưới vẫn còn đó."],
       ["It has lost its roof, but the stone walls stand as high as they did in 1408, and the dry, cold air has helped to {preserve} them.", "Nó đã mất mái, nhưng những bức tường đá vẫn cao như năm 1408, và không khí khô lạnh góp phần giữ gìn chúng."],
       ["You can go in by the same door and look out of the same window, over the grass, to the water.", "Bạn có thể vào bằng chính cánh cửa đó và nhìn ra từ chính ô cửa sổ đó, qua bãi cỏ, tới mặt nước."],
-      ["It is a {holy} place without a people.", "Đó là một nơi thiêng liêng không còn dân."],
+      ["It is a {holy} place without its people.", "Đó là một nơi thiêng liêng đã vắng những người của nó."],
       ["We like to believe that when something ends, somebody will notice and write it down.", "Ta thích tin rằng khi điều gì đó kết thúc, sẽ có người nhận ra và ghi lại."],
       ["Mostly, we get a wedding.", "Phần lớn thì ta chỉ có một đám cưới."],
       ["A {historian} can only thank Sigrid for needing a certificate.", "Một nhà sử học chỉ còn biết cảm ơn Sigrid vì đã cần một tờ giấy chứng nhận."]

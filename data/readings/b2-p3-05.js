@@ -135,7 +135,6 @@ EI.reading({
   sources: [
     { t: 'Japan Patent Office — QR Code (DENSO WAVE)', u: 'https://www.jpo.go.jp/e/news/koho/innovation/01_qrcode_e.html' },
     { t: 'IEEE Spectrum — How a board game and skyscrapers inspired the QR code', u: 'https://spectrum.ieee.org/how-a-board-game-and-skyscrapers-inspired-the-development-of-the-qr-code' },
-    { t: 'European Patent Office — Masahiro Hara and team (2014 finalists)', u: 'https://epo.org/learning-events/european-inventor/finalists/2014/hara.html' },
     { t: 'Hara (2019) — Development and popularization of QR code (Synthesiology)', u: 'https://www.aist.go.jp/pdf/aist_e/synthesiology_e/vol12_no1/vol12_01_p19_p28.pdf' },
     { t: 'Wikipedia — QR code', u: 'https://en.wikipedia.org/wiki/QR_code' },
     { t: 'Microsoft 365 Life Hacks — History of QR codes', u: 'https://www.microsoft.com/en-us/microsoft-365-life-hacks/?p=5687' }

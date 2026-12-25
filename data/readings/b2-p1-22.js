@@ -156,7 +156,6 @@ EI.reading({
   fact: { card: 'Từ khoảng năm 1920 đến những năm 1950–1970, nhiều cửa hàng giày ở Mỹ, Anh, Canada và Thụy Sĩ có máy soi huỳnh quang tia X để khách “xem” bàn chân trong giày. Đầu những năm 1950 ước tính có khoảng 10.000 máy ở Mỹ. Liều đo được rất khác nhau giữa các máy; nhân viên bán hàng chịu rủi ro lớn nhất. Pennsylvania là bang đầu tiên cấm (1957); Thụy Sĩ cấm năm 1989.', bonus: 'One story says that a radiology society asked an early Milwaukee builder to stop, because the machine “lowered the dignity of the profession of radiology”.', bonusSrc: 'ORAU Health Physics Museum (câu chuyện dựa trên một lá thư năm 1978)' },
   sources: [
     { t: 'ORAU Health Physics Museum — Shoe-Fitting Fluoroscope (ca. 1930–1940)', u: 'https://www.orau.org/health-physics-museum/collection/shoe-fitting-fluoroscope/' },
-    { t: 'Wisconsin 101 (University of Wisconsin) — The rise and fall of shoe-fitting fluoroscopes', u: 'https://wi101.wisc.edu/the-rise-and-fall-of-shoe-fitting-fluroscopes/' },
     { t: 'Wikipedia — Shoe-fitting fluoroscope', u: 'https://en.wikipedia.org/wiki/Shoe-fitting_fluoroscope' },
     { t: 'Healio — The shoe-fitting fluoroscope: a little known application of the X-ray', u: 'https://www.healio.com/news/hematology-oncology/20120325/the-shoe-fitting-fluoroscope-a-little-known-application-of-the-x-ray' }
   ],

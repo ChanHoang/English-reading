@@ -99,7 +99,7 @@ EI.reading({
   sources: [
     { t: 'Anchorage Daily News — A juvenile shorebird tagged in Alaska flew nonstop for 11 days', u: 'https://adn.com/alaska-news/wildlife/2022/10/30/a-juvenile-shorebird-tagged-in-alaska-flew-nonstop-for-11-days-and-arrived-in-tasmania' },
     { t: 'Guinness World Records — Longest non-stop migration by a bird', u: 'https://www.guinnessworldrecords.com/world-records/86385-longest-non-stop-migration-by-a-bird' },
-    { t: 'USGS — Juvenile bar-tailed godwit B6 sets world record', u: 'https://usgs.gov/centers/alaska-science-center/news/juvenile-bar-tailed-godwit-b6-sets-world-record' }
+    { t: 'USGS — Juvenile bar-tailed godwit B6 sets world record', u: 'https://www.usgs.gov/centers/alaska-science-center/news/juvenile-bar-tailed-godwit-b6-sets-world-record' }
   ],
   note: 'Anchorage Daily News: trứng bằng quả bóng gôn, ba chim non được gắn máy, máy nặng 5 gam chạy pin mặt trời, hai máy kia có lẽ rơi (phỏng đoán của nhà nghiên cứu), khoảng sáu tuần ăn giun, trai và quả mọng, “little butter balls”, đường tiêu hóa teo lại, tim và cơ ngực to ra, không đậu xuống nước và không lượn, đi không có chim lớn, gió mạnh (giả thuyết). Báo này ghi rời đi ngày 12/10 (giờ Alaska); Guinness ghi 13/10, 11 ngày 1 giờ, tới Ansons Bay ngày 24/10, khoảng 13.560 km; bài dùng số của Guinness. USGS nói B6 bốn tháng tuổi, Guinness và Guardian nói năm tháng. Màu lông và mỏ, hai mùa hè một năm, cách ngủ và tìm đường chưa rõ: kiến thức phổ thông. Hình ảnh “để cái bếp ở nhà” là cách ví của bài viết.',
   verified: '2026-12-25'

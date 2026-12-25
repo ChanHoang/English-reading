@@ -165,7 +165,6 @@ EI.reading({
     { t: 'Encyclopedia.com — Vesalius', u: 'https://www.encyclopedia.com/medicine/encyclopedias-almanacs-transcripts-and-maps/vesalius' },
     { t: 'The Conversation — The man who revolutionized our knowledge of the human body', u: 'https://theconversation.com/the-man-who-revolutionized-our-knowledge-of-the-human-body-35819' },
     { t: 'Cambridge University Library — Vesalius exhibition (muscle figures)', u: 'https://exhibitions.lib.cam.ac.uk/vesalius/?p=664' },
-    { t: 'University of Glasgow Library — Vesalius', u: 'https://www.gla.ac.uk/myglasgow/library/files/special/anatomy/vesalius.html' },
     { t: 'The Met — De humani corporis fabrica', u: 'https://www.metmuseum.org/art/collection/search/358129' },
     { t: 'Joffe and Buchanan — The Andreas Vesalius woodblocks (Acta medico-historica adriatica, 2016)', u: 'https://ojs.srce.hr/amha/article/view/19219' },
     { t: 'Wellcome Collection — Icones anatomicae (1934)', u: 'https://wellcomecollection.org/works/uuksdtgd' },

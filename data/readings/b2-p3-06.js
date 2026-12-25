@@ -144,7 +144,7 @@ EI.reading({
     { t: 'NIST — Statue of Liberty Still Stands Tall Thanks to Science', u: 'https://www.nist.gov/nist-time-capsule/fixed-life-nist-help/statue-liberty-still-stands-tall-thanks-science' },
     { t: 'PBS NOVA — Statue of Liberty (restoration)', u: 'https://www.pbs.org/wgbh/nova/pisa/monsta.html' },
     { t: 'ENR — From the archives, July 5, 1984', u: 'https://www.enr.com/articles/63103-from-the-archives-july-5-1984' },
-    { t: 'Copper Development Association — Liberty reclothed', u: 'https://copper.org/education/liberty/liberty_reclothed2.php' },
+    { t: 'Copper Development Association — Liberty reclothed', u: 'https://web.archive.org/web/20250814141640/https://copper.org/education/liberty/liberty_reclothed2.php' },
     { t: 'Architectural Record — Restoring the Statue of Liberty', u: 'https://www.architecturalrecord.com/articles/18277-from-the-record-archives-restoring-the-statue-of-liberty' },
     { t: 'National Park Service — History of the Statue of Liberty', u: 'https://nps.gov/elis/learn/historyculture/history-of-the-statue-of-liberty.htm' },
     { t: 'Reagan Library — Statue of Liberty restoration document', u: 'https://www.reaganlibrary.gov/sites/default/files/2026-03/40-260-7560603-002-010-2026.pdf' }

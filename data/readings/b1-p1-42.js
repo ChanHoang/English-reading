@@ -116,7 +116,7 @@ EI.reading({
   sources: [
     { t: 'Britannica — Gertrude Ederle', u: 'https://www.britannica.com/print/article/179032' },
     { t: 'History.com — Gertrude Ederle becomes first woman to swim English Channel', u: 'https://www.history.com/this-day-in-history/August-6/gertrude-ederle-becomes-first-woman-to-swim-english-channel' },
-    { t: 'Sports Illustrated Vault — The Young Woman and the Sea (1999)', u: 'https://vault.si.com/vault/1999/11/29/the-young-woman-and-the-sea-august-6-1926-gertrude-ederle-crosses-the-english-channel' },
+    { t: 'Sports Illustrated Vault — The Young Woman and the Sea (1999)', u: 'https://web.archive.org/web/20211026044449/https://vault.si.com/vault/1999/11/29/the-young-woman-and-the-sea-august-6-1926-gertrude-ederle-crosses-the-english-channel' },
     { t: 'Downtown Alliance — Marking 100 Years Since Gertrude Ederle’s Ticker-Tape Parade', u: 'https://downtownny.com/?p=174205' },
     { t: 'International Swimming Hall of Fame — Celebrating the 100th Anniversary of Gertrude Ederle', u: 'https://ishof.org/?p=16936' }
   ],

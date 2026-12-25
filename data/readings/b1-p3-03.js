@@ -157,7 +157,6 @@ EI.reading({
   sources: [
     { t: 'Scientific American — Why almost everyone gets the Monty Hall puzzle wrong', u: 'https://scientificamerican.com/article/why-almost-everyone-gets-the-monty-hall-probability-puzzle-wrong/' },
     { t: 'Wikipedia (via UiO PDF) — Monty Hall problem', u: 'https://uio.no/studier/emner/matnat/math/MAT4010/v17/notater/w-monty-hall-problem.pdf' },
-    { t: 'CHANCE (ASA) — Monty Hall and the Leibniz illusion', u: 'https://chance.amstat.org/?p=15899' },
     { t: 'Utah State University — Monty Hall (Statistics history)', u: 'https://usu.edu/math/schneit/StatsHistory/ProbabilityPrompts/MontyHall' },
     { t: 'Science Friday — When “proof” isn’t enough (Kucharski)', u: 'https://www.sciencefriday.com/articles/proof-book-monty-hall-problem/' },
     { t: 'National Geographic — Pigeons outperform humans at the Monty Hall dilemma', u: 'https://www.nationalgeographic.com/science/article/pigeons-outperform-humans-at-the-monty-hall-dilemma' },

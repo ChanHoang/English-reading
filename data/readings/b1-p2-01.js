@@ -117,7 +117,7 @@ EI.reading({
   sources: [
     { t: 'Wikipedia — Helen Sharman', u: 'https://en.wikipedia.org/wiki/Helen_Sharman' },
     { t: 'Royal Society of Chemistry — “Astronauts wanted, no experience required”', u: 'https://edu.rsc.org/feature/astronauts-wanted-no-experience-required/3010749.article' },
-    { t: 'Keele University — Faces of Science: Helen Sharman', u: 'https://www.keele.ac.uk/study/facilities/centralscienceslaboratories/facesofscience/helensharman.php' },
+    { t: 'Keele University — Faces of Science: Helen Sharman', u: 'https://web.archive.org/web/20250807133040/https://www.keele.ac.uk/study/facilities/centralscienceslaboratories/facesofscience/helensharman.php' },
     { t: 'Historical Association — The Girl from Mars', u: 'https://www.history.org.uk/secondary/module/8854/students-local-history-stories/12467/the-girl-from-mars' },
     { t: 'PMC — Interview with Helen Sharman', u: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4999965' },
     { t: 'Yorkshire Post — In 1991, she became the first Briton in space', u: 'https://www.yorkshirepost.co.uk/news/in-1991-she-became-the-first-briton-in-space-but-what-did-helen-sharman-do-next-1809412' }

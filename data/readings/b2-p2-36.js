@@ -129,7 +129,7 @@ EI.reading({
     { t: 'Wikipedia — Silver Bridge', u: 'https://en.wikipedia.org/wiki/Silver_Bridge' },
     { t: 'The Open University — The Silver Bridge disaster: the collapse', u: 'https://www.open.edu/openlearn/science-maths-technology/engineering-and-technology/engineering/the-silver-bridge-disaster-the-collapse' },
     { t: 'Federal Highway Administration — National Bridge Inspection Standards', u: 'https://www.fhwa.dot.gov/highwayhistory/national_bridge_inspection_standards.cfm' },
-    { t: 'West Virginia Department of Transportation — Silver Bridge', u: 'https://transportation.wv.gov/highways/bridge_facts/Modern-Bridges/Pages/Silver.aspx' }
+    { t: 'West Virginia Department of Transportation — Silver Bridge', u: 'https://web.archive.org/web/20260721163212/https://transportation.wv.gov/highways/bridge_facts/Modern-Bridges/Pages/Silver.aspx' }
   ],
   note: 'Wikipedia: khánh thành 30/5/1928, hai thanh mỗi mắt, thép bền gấp khoảng hai lần, các cầu trước dùng bốn thanh trở lên, thanh 330, vết nứt khoảng 2,5 mm, không quá tải (dưới một nửa hoạt tải thiết kế), cầu St. Marys đóng ngay và tháo dỡ năm 1971. Open University: vết nứt khoảng 3 mm, lớn dần 39 năm, nước đọng đáy lỗ, ứng suất dư, gần điểm đóng băng, thép giòn, kiểm tra hai năm một lần và có thể dày hơn. West Virginia DOT và NTSB (kết quả tìm kiếm): năm 1927 chưa biết ăn mòn ứng suất ở loại thép này; không thể phát hiện nếu không tháo mối nối. FHWA: luật 1968, tiêu chuẩn có hiệu lực 27/4/1971. NPR (kết quả tìm kiếm): khảo sát cho thấy nhiều cầu hiếm khi được kiểm tra. “Trong khoảng một phút”, tiếng động lớn, việc xếp các mảnh trên cánh đồng, mua sắm Giáng sinh: kiến thức phổ thông về vụ này. Đoạn cuối là lời người viết.',
   verified: '2026-12-25'

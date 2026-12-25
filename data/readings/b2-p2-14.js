@@ -123,7 +123,7 @@ EI.reading({
     { t: 'Wikipedia — Charles Goodyear', u: 'https://en.wikipedia.org/wiki/Charles_Goodyear' },
     { t: 'American Heritage — Charles Goodyear', u: 'https://americanheritage.com/charles-goodyear' },
     { t: 'Goodyear Corporate — The Charles Goodyear Story', u: 'https://corporate.goodyear.com/us/en/about/history/the-charles-goodyear-story.html' },
-    { t: 'Grace’s Guide — Charles Goodyear (USA)', u: 'https://gracesguide.co.uk/Charles_Goodyear_(USA)' },
+    { t: 'Grace’s Guide — Charles Goodyear (USA)', u: 'https://www.gracesguide.co.uk/Charles_Goodyear_(USA)' },
     { t: 'ConnecticutHistory.org — Charles Goodyear and the Vulcanization of Rubber', u: 'https://connecticuthistory.org/?p=6610' },
     { t: 'The Engineer — Late great engineers: Charles Goodyear', u: 'https://theengineer.co.uk/content/in-depth/late-great-engineers-charles-goodyear' },
     { t: 'Christian Science Monitor — The 20 most fascinating accidental inventions: Vulcanized rubber', u: 'https://www.csmonitor.com/Technology/2012/1005/The-20-most-fascinating-accidental-inventions/Vulcanized-rubber' }

@@ -155,7 +155,7 @@ EI.reading({
   sources: [
     { t: 'Kaptchuk et al. (2010), Placebos without Deception, PLoS ONE (PMC)', u: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3008733' },
     { t: 'Harvard Gazette — Placebos work, even without deception (2010)', u: 'https://news.harvard.edu/gazette/story/2010/12/placebos-work-even-without-deception' },
-    { t: 'EurekAlert — Harvard Medical School press release (2010)', u: 'https://www.eurekalert.org/pub_releases/2010-12/hms-pww121710.php' },
+    { t: 'EurekAlert — Harvard Medical School press release (2010)', u: 'https://web.archive.org/web/20110121040251/http://www.eurekalert.org/pub_releases/2010-12/hms-pww121710.php' },
     { t: 'NPR — Fake pills can work, even if patients know it (2010)', u: 'https://www.npr.org/sections/health-shots/2010/12/23/132281484/fake-pills-can-work-even-if-patients-know-it' },
     { t: 'Lembo et al. (2021), Open-label placebo vs double-blind placebo for IBS, Pain (PubMed)', u: 'https://pubmed.ncbi.nlm.nih.gov/33605656/' },
     { t: 'Lembo et al. (2021), author manuscript (PMC)', u: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8357842' },

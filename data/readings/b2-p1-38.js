@@ -166,7 +166,7 @@ EI.reading({
   fact: { card: 'Đêm 31/1 rạng sáng 1/2/1953, bão kèm triều cường làm vỡ đê ở khoảng 150 chỗ tại tây nam Hà Lan; 1.836 người chết. Chỉ 20 ngày sau, Ủy ban Delta được lập. Công trình Delta (đập, cống, đê và đập chắn) bắt đầu năm 1954; đập chắn Oosterschelde khánh thành năm 1986, cửa chắn Maeslantkering bảo vệ Rotterdam hoàn thành năm 1997.',
     bonus: 'Đập chắn Oosterschelde ban đầu được thiết kế là đập kín; vì lo ngại cho hàu, vẹm và môi trường, nó được đổi thành 63 cửa thép chỉ đóng khi có bão.', bonusSrc: 'ENR — Hydraulic engineering marvel still protects the Dutch delta' },
   sources: [
-    { t: 'Natural Hazards Center (University of Colorado) — The 1953 North Sea Flood in the Netherlands: Impact and Aftermath', u: 'https://hazards.colorado.edu/article/the-1953-north-sea-flood-in-the-netherlands-impact-and-aftermath' },
+    { t: 'Natural Hazards Center (University of Colorado) — The 1953 North Sea Flood in the Netherlands: Impact and Aftermath', u: 'https://web.archive.org/web/20260208080755/https://hazards.colorado.edu/article/the-1953-north-sea-flood-in-the-netherlands-impact-and-aftermath' },
     { t: 'ENR — Hydraulic engineering marvel still protects the Dutch delta', u: 'https://www.enr.com/articles/62377-hydraulic-engineering-marvel-still-protects-the-dutch-delta' },
     { t: 'Britannica — North Sea flood', u: 'https://www.britannica.com/event/North-Sea-flood' },
     { t: 'Canon van Nederland — The great flood', u: 'https://www.canonvannederland.nl/en/watersnood' },

@@ -125,7 +125,7 @@ EI.reading({
   fact: { card: 'Đào tạo nghề kép kiểu Đức ở Việt Nam do AHK Việt Nam điều phối, theo chuẩn DIHK. Ở Bosch TGA (Long Thành, Đồng Nai), cùng LILAMA 2: khoảng 75% thực hành tại trung tâm đào tạo Bosch, 25% lý thuyết tại LILAMA 2; học viên nhận lương, không trả thêm học phí; tốt nghiệp nhận bằng Việt Nam và chứng chỉ nghề theo chuẩn DIHK.', bonus: 'Bosch Vietnam has trained industrial mechanics in the German dual system since 2013.', bonusSrc: 'deutschland.de — An attractive model' },
   sources: [
     { t: 'AHK Vietnam — Dual vocational education in Vietnam', u: 'https://vietnam.ahk.de/en/training-job/dual-vocational-training/dual-vocational-education-in-vietnam' },
-    { t: 'AHK Vietnam — Industrial Mechanic (Bosch TGA, LILAMA 2)', u: 'https://vietnam.ahk.de/en/training-job/dual-vocational-training/dual-vocational-education-in-vietnam/translate-to-english-industriemechaniker-in' },
+    { t: 'AHK Vietnam — Industrial Mechanic (Bosch TGA, LILAMA 2)', u: 'https://web.archive.org/web/20250207071945/https://vietnam.ahk.de/en/training-job/dual-vocational-training/dual-vocational-education-in-vietnam/translate-to-english-industriemechaniker-in' },
     { t: 'AHK Vietnam — Best Practice in Vietnam', u: 'https://www.vietnam.ahk.de/en/training-job/dual-vocational-training/best-practice-in-vietnam' },
     { t: 'deutschland.de — An attractive model (dual training abroad)', u: 'https://www.deutschland.de/en/topic/knowledge/education-learning/attractive-model' },
     { t: 'Samtec — Metrology Programmer job posting (NSBE Career Center)', u: 'https://careers.nsbe.org/job/metrology-programmer/83361864/' },

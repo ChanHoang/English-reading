@@ -93,7 +93,6 @@ EI.reading({
     { t: 'Wikipedia — Dhobi Ghat (Mumbai)', u: 'https://en.wikipedia.org/wiki/Dhobi_Ghat_(Mumbai)' },
     { t: 'Culture Trip — A look inside the world’s largest human-powered laundromat', u: 'https://theculturetrip.com/asia/india/articles/a-look-inside-the-worlds-largest-human-powered-laundromat' },
     { t: 'Culture Trip — Awash with color: a visual tour of Mumbai’s Dhobi Ghat', u: 'https://theculturetrip.com/articles/awash-with-color-a-visual-tour-of-mumbais-dhobi-ghat' },
-    { t: 'The National — Dhobi tradition far from washed up', u: 'https://www.thenationalnews.com/business/industry-insights/economics/dhobi-tradition-far-from-washed-up' },
     { t: 'Lonely Planet — Mahalaxmi Dhobi Ghat', u: 'https://www.lonelyplanet.com/points-of-interest/mahalaxmi-dhobi-ghat/1284817' },
     { t: 'Frommer’s — Mahalaxmi Dhobi Ghat', u: 'https://www.frommers.com/destinations/mumbai/attractions/mahalaxmi-dhobi-ghat' }
   ],

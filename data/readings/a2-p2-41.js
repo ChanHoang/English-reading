@@ -98,7 +98,7 @@ EI.reading({
   sources: [
     { t: 'The World — Tuvalu cashes in on its coveted internet domain name', u: 'https://theworld.org/stories/2022/01/24/tuvalu-cashes-coveted-internet-domain-twitch-tv' },
     { t: 'Marketplace — Tech companies want marketable web addresses. These island nations are selling them', u: 'https://www.marketplace.org/episode/2023/12/12/tech-companies-want-marketable-web-addresses-these-island-nations-are-selling-them' },
-    { t: 'Knowledge Stew — How the island of Tuvalu cashed in on the domain .tv', u: 'https://knowledgestew.com/how-island-tuvalu-cashed-in-domain-tv/' }
+    { t: 'Knowledge Stew — How the island of Tuvalu cashed in on the domain .tv', u: 'https://web.archive.org/web/20240424051758/https://knowledgestew.com/how-island-tuvalu-cashed-in-domain-tv/' }
   ],
   note: 'The World: khoảng 12.000 dân, giữa Hawaii và Úc, sống nhờ đánh cá và kiều hối; mã .tv từ thập niên 1990; cho thuê từ 1998; “first $1 million reportedly” trả phí vào Liên Hợp Quốc (bài ghi People say); hợp đồng 5 triệu/năm bằng khoảng 1/12 thu nhập; hết hạn 2021, chọn GoDaddy, giá trị không công bố, chuyên gia ước tới 10 triệu; 458.195 trang; Twitch 2011, Amazon mua 2014 (khoảng 970 triệu đô, Knowledge Stew); ví như cho thuê đất (George Siosi Samuels). Diện tích khoảng 10 dặm vuông (The Week). Hơn 400 đô mỗi người: phép tính của bài (5 triệu chia 12.000). Trường học, đường sá: ví dụ của bài viết. Kiến thức phổ thông: các đuôi .vn, .jp, .fr. “Phần lớn các nước không nghĩ nhiều”, “phần lớn không biết” và đoạn cuối là nhận xét của bài viết.',
   verified: '2026-12-25'

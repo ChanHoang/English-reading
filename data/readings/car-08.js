@@ -122,7 +122,7 @@ EI.reading({
   sources: [
     { t: 'KEYENCE — What Is an Optical CMM (Vision Measuring Machine)?', u: 'https://www.keyence.com/products/measure-sys/image-measure/resources/image-measure-resources/optical-cmms.jsp' },
     { t: 'Quality Magazine — Video Is Versatile', u: 'https://www.qualitymag.com/articles/83865-video-is-versatile' },
-    { t: 'OGP — Comparator brochure', u: 'https://www.ogpnet.com/wp-content/uploads/Comparator_Brochure_OGP-NA_795096-1124_LR_SECURED-1.pdf' },
+    { t: 'OGP — Comparator brochure', u: 'https://web.archive.org/web/20251009040437/https://www.ogpnet.com/wp-content/uploads/Comparator_Brochure_OGP-NA_795096-1124_LR_SECURED-1.pdf' },
     { t: 'Nikon — Video Measuring Systems', u: 'https://www.nikon.com/about/technology/product/nexiv/' },
     { t: 'Samtec — Metrology Programmer job posting (NSBE Career Center)', u: 'https://careers.nsbe.org/job/metrology-programmer/83361864/' }
   ],

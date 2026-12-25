@@ -98,8 +98,8 @@ EI.reading({
     bonus: 'In court, Walter Arnold said that horseless carriages did not exist in 1865; the court said it was not for the magistrates to think about future laws.', bonusSrc: 'IET Engineering Communities — The not-quite-so fast and the furious' },
   sources: [
     { t: 'Wikipedia — Locomotive Acts', u: 'https://en.wikipedia.org/wiki/Locomotive_Acts' },
-    { t: 'Grace’s Guide — 1865 Locomotive Act', u: 'https://gracesguide.co.uk/1865_Locomotive_Act' },
-    { t: 'Grace’s Guide — 1896 Locomotives on Highways Act', u: 'https://gracesguide.co.uk/1896_Locomotives_on_Highways_Act' },
+    { t: 'Grace’s Guide — 1865 Locomotive Act', u: 'https://www.gracesguide.co.uk/1865_Locomotive_Act' },
+    { t: 'Grace’s Guide — 1896 Locomotives on Highways Act', u: 'https://www.gracesguide.co.uk/1896_Locomotives_on_Highways_Act' },
     { t: 'The Irish Times — A red flag for one of motoring’s most persistent myths', u: 'https://www.irishtimes.com/life-and-style/motors/a-red-flag-for-one-of-motoring-s-most-persistent-myths-1.709361' },
     { t: 'IET Engineering Communities — The not-quite-so fast and the furious (Walter Arnold)', u: 'https://engx.theiet.org/b/blogs/posts/the-not-quite-so-fast-and-the-furious' },
     { t: 'London to Brighton Veteran Car Run — History of the Run', u: 'https://www.veterancarrun.com/history-of-the-run' },

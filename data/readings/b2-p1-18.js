@@ -150,7 +150,7 @@ EI.reading({
     { t: 'APS News — June 30, 1908: The Tunguska Event', u: 'https://aps.org/apsnews/2018/06/tunguska-event' },
     { t: 'Britannica — Tunguska event', u: 'https://www.britannica.com/event/Tunguska-event' },
     { t: 'Wikipedia — Tunguska event', u: 'https://en.wikipedia.org/wiki/Tunguska_event' },
-    { t: 'CBC — The Tunguska event (2008)', u: 'https://www.cbc.ca/technology/story/2008/06/27/f-tunguska.html' },
+    { t: 'CBC — The Tunguska event (2008)', u: 'https://web.archive.org/web/20090318074123/http://www.cbc.ca:80/technology/story/2008/06/27/f-tunguska.html' },
     { t: 'History.com — What Caused Siberia’s Mysterious Tunguska Event?', u: 'https://www.history.com/articles/tunguska-event-cause-asteroid' },
     { t: 'Scientific American (blog) — June 30, 1908: The Tunguska Event', u: 'https://www.scientificamerican.com/blog/history-of-geology/june-30-1908-the-tunguska-event/' }
   ],

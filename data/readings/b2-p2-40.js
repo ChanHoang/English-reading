@@ -129,7 +129,6 @@ EI.reading({
     bonus: 'Brunel had an idea that is close to the modern container: he drew a machine that lifted the whole body of a wagon from one train to another.', bonusSrc: 'Wikipedia — British Gauge War' },
   sources: [
     { t: 'Science Museum Group — Changing Gauge at Gloucester (engraving)', u: 'https://collection.sciencemuseumgroup.org.uk/objects/co419665/coloured-engraving-changing-gauge-at-gloucester-engraved-by-w-j-linton' },
-    { t: 'STEAM Museum — Break of Gauge at Gloucester lithographs', u: 'https://steam-museum.org.uk/?p=2482' },
     { t: 'Wikipedia — Royal Commission on Railway Gauges', u: 'https://en.wikipedia.org/wiki/Royal_Commission_on_Railway_Gauges' },
     { t: 'Network Rail — Why the end of the gauge war didn’t standardise Britain’s railway', u: 'https://www.networkrail.co.uk/stories/why-the-end-of-the-gauge-war-didnt-standardise-britains-railway/' },
     { t: 'Broad Gauge Society — The GWR gauge conversion, May 1892', u: 'https://www.broadgauge.org.uk/history/pops/bg_pic_gauge_conversion.htm' }

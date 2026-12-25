@@ -153,7 +153,6 @@ EI.reading({
     { t: 'Wikipedia — Hyperinflation in Zimbabwe', u: 'https://EN.wikipedia.com/wiki/Hyperinflation_in_Zimbabwe' },
     { t: 'Economics Help — Hyper Inflation in Zimbabwe', u: 'https://www.economicshelp.org/blog/390/inflation/hyper-inflation-in-zimbabwe/' },
     { t: 'Cato Institute — Zimbabwe Inflates Again', u: 'https://www.cato.org/commentary/zimbabwe-inflates-again' },
-    { t: 'Cato Institute (Hanke) — Marginal Revolution PDF', u: 'https://clips.cato.org/sites/default/files/marginalrevolution-hanke_0.pdf' },
     { t: 'Silicon Canals — At the peak of Zimbabwe’s 2008 meltdown, prices doubled roughly every day', u: 'https://siliconcanals.com/m-at-the-peak-of-zimbabwes-2008-meltdown-prices-doubled-roughly-every-day-the-central-bank-answered-by-printing-a-hundred-trillion-dollar-note-worth-only-about-us30-when-it-appeared/' },
     { t: 'Upstox — How Zimbabwe’s hyperinflation led to an economic spiral', u: 'https://upstox.com/news/upstox-originals/investing/how-zimbabwe-s-hyperinflation-led-to-an-economic-spiral/article-177666' },
     { t: 'Onramp — Zimbabwe Hyperinflation: What Happened, Why, and What It Teaches Us About Money', u: 'https://onrampbitcoin.com/knowledge-center/zimbabwe-hyperinflation-what-happened-why-and-what-it-teaches-us-about-money' },

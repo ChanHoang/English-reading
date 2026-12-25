@@ -164,7 +164,7 @@ EI.reading({
   fact: { card: 'Năm 1720, giá cổ phiếu Công ty Biển Nam ở London tăng từ khoảng 128 bảng lên khoảng 1.050 bảng, rồi sụp còn khoảng 124 bảng vào tháng 12. Hàng nghìn gia đình khánh kiệt; điều tra phát hiện hối lộ và giao dịch nội gián. Đây là một trong những “bong bóng” tài chính nổi tiếng nhất lịch sử.',
     bonus: 'Thomas Guy bán cổ phiếu ở khoảng 600 bảng và dùng tiền lập Bệnh viện Guy ở London năm 1721; bệnh viện vẫn còn đến nay.', bonusSrc: 'The National Archives blog — The South Sea Bubble of 1720' },
   sources: [
-    { t: 'The National Archives (UK) blog — The South Sea Bubble of 1720', u: 'https://blog.nationalarchives.gov.uk/the-south-sea-bubble-of-1720' },
+    { t: 'The National Archives (UK) blog — The South Sea Bubble of 1720', u: 'https://web.archive.org/web/20250521050515/https://blog.nationalarchives.gov.uk/the-south-sea-bubble-of-1720/' },
     { t: 'Smithsonian Magazine — The Market Crash That Cost Newton a Fortune', u: 'https://www.smithsonianmag.com/smart-news/market-crash-cost-newton-fortune-180961655/' },
     { t: 'University of Oxford — Newton and the South Sea Bubble', u: 'https://newtonandthemint.history.ox.ac.uk/global-financial-world/newton-and-the-south-sea-bubble' },
     { t: 'Wikipedia — South Sea Company', u: 'https://Www.Wikipedia.org/wiki/South_Sea_Bubble' },

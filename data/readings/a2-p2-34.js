@@ -98,7 +98,7 @@ EI.reading({
   sources: [
     { t: 'Wikipedia — Savoy Hotel', u: 'https://en.wikipedia.org/wiki/Savoy_Hotel' },
     { t: 'The Savoy — The Creation of The Savoy', u: 'https://thesavoylondon.com/savoy-edit/the-creation-of-the-savoy' },
-    { t: 'The Savoy — Inspiring innovation', u: 'https://thesavoylondon.com/history/inspiring-innovation' },
+    { t: 'The Savoy — Inspiring innovation', u: 'https://web.archive.org/web/20251206170449/https://www.thesavoylondon.com/history/inspiring-innovation/' },
     { t: 'Historic Hotels Worldwide — The Savoy history', u: 'https://www.historichotels.org/hotels-resorts/the-savoy-london/history' },
     { t: 'Secret London — The Savoy history', u: 'https://secretldn.com/the-savoy-history/' },
     { t: 'Hospitality Net — The Savoy: One Hundred Firsts', u: 'https://www.hospitalitynet.org/news/4042822.html' },

@@ -137,8 +137,7 @@ EI.reading({
     { t: 'Wikipedia — Mpemba effect', u: 'https://Www.Wikipedia.org/wiki/Mpemba_effect' },
     { t: 'Chemistry World — Why freezing ice cream 50 years ago put science in hot water', u: 'https://chemistryworld.com/podcasts/base-metal-catalysis/3008257.article' },
     { t: 'Jeng (2006), Hot water can freeze faster than cold?!? (arXiv)', u: 'https://arxiv.org/pdf/physics/0512262' },
-    { t: 'arXiv 1205.3858 — Mpemba effect for students', u: 'https://web3.arxiv.org/pdf/1205.3858' },
-    { t: 'University of Sheffield — Cracked cold case', u: 'https://sheffield.ac.uk/cbe/news/cracked-cold-case-why-boiling-water-freezes-faster' },
+    { t: 'University of Sheffield — Cracked cold case', u: 'https://www.sheffield.ac.uk/cbe/news/cracked-cold-case-why-boiling-water-freezes-faster' },
     { t: 'Physics World — On thin ice', u: 'https://physicsworld.com/?p=52999' },
     { t: 'Quanta Magazine — Controversy continues over whether hot water freezes faster', u: 'https://www.quantamagazine.org/does-hot-water-freeze-faster-than-cold-physicists-keep-asking-20220629/' },
     { t: 'London South Bank University — Erasto Mpemba', u: 'https://water.lsbu.ac.uk/water/mpemba_effect.html' }

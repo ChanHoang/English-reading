@@ -103,7 +103,7 @@ EI.reading({
     bonus: 'In her life she received five patents, including one for a way to freeze eggs.', bonusSrc: 'The Pennsylvania Gazette — Ice Woman' },
   sources: [
     { t: 'Science History Institute — Mary Engle Pennington', u: 'https://www.sciencehistory.org/education/scientific-biographies/mary-engle-pennington/' },
-    { t: 'U.S. FDA — Mary Engle Pennington: The “Cold Chain” of Food Safety', u: 'https://www.fda.gov/about-fda/fda-history-exhibits/mary-engle-pennington-cold-chain-food-safety' },
+    { t: 'U.S. FDA — Mary Engle Pennington: The “Cold Chain” of Food Safety', u: 'https://web.archive.org/web/20261008190140/https://www.fda.gov/about-fda/fda-history-exhibits/mary-engle-pennington-cold-chain-food-safety' },
     { t: 'Wikipedia — Mary Engle Pennington', u: 'https://en.wikipedia.org/wiki/Mary_Engle_Pennington' },
     { t: 'The Pennsylvania Gazette — Ice Woman', u: 'https://thepenngazette.com/ice-woman/' },
     { t: 'ChemistryViews — 150th Birthday: Mary Engle Pennington', u: 'https://chemistryviews.org/?p=58709' },

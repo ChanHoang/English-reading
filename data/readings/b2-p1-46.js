@@ -170,7 +170,7 @@ EI.reading({
     { t: 'Smithsonian (National Museum of American History) — Grace Hopper', u: 'https://www.smithsonianmag.com/blogs/national-museum-american-history/2021/03/05/grace-hopper/' },
     { t: 'MacTutor (University of St Andrews) — Grace Brewster Murray Hopper', u: 'https://mathshistory.st-andrews.ac.uk/Biographies/Hopper/' },
     { t: 'Agnes Scott College — Grace Murray Hopper', u: 'https://agnesscott.edu/lriddle/women/hopper.htm' },
-    { t: 'U.S. Navy History — Grace Hopper: Navy to the Core, a Pirate at Heart', u: 'https://usnhistory.navylive.dodlive.mil/Recent/Article-View/Article/2686548/grace-hopper-navy-to-the-core-a-pirate-at-heart' },
+    { t: 'U.S. Navy History — Grace Hopper: Navy to the Core, a Pirate at Heart', u: 'https://web.archive.org/web/20250116235725/https://usnhistory.navylive.dodlive.mil/Recent/Article-View/Article/2686548/grace-hopper-navy-to-the-core-a-pirate-at-heart/' },
     { t: 'HP Tech Takes — Grace Hopper', u: 'https://www.hp.com/us-en/tech-takes/engineering/explainer/computer-scientist-grace-hopper.html' },
     { t: 'Linda Hall Library — Scientist of the Day: Grace Hopper', u: 'https://www.lindahall.org/about/news/scientist-of-the-day/grace-hopper/' },
     { t: 'Vassar Encyclopedia — Grace Murray Hopper', u: 'https://vcencyclopedia.vassar.edu/?p=140' },

@@ -167,7 +167,7 @@ EI.reading({
     { t: 'Wikipedia — Eyam', u: 'https://en.wikipedia.org/wiki/Eyam' },
     { t: 'Wikipedia — William Mompesson', u: 'https://en.wikipedia.org/wiki/William_Mompesson' },
     { t: 'Mental Floss — Eyam: the English village that quarantined itself', u: 'https://www.mentalfloss.com/science/disease/eyam-england-bubonic-plague-village' },
-    { t: 'Patrick Wallis — A Dreadful Heritage: Interpreting Epidemic Disease at Eyam, 1666–2000 (LSE working paper)', u: 'https://www2.lse.ac.uk/Economic-History/Assets/Documents/WorkingPapers/FactsWP/0205-FACTS2-Wallis.pdf' },
+    { t: 'Patrick Wallis — A Dreadful Heritage: Interpreting Epidemic Disease at Eyam, 1666–2000 (LSE working paper)', u: 'https://web.archive.org/web/20241127175911/https://www.lse.ac.uk/Economic-History/Assets/Documents/WorkingPapers/FactsWP/0205-FACTS2-Wallis.pdf' },
     { t: 'Peak District National Park — Eyam plague story cards', u: 'https://www.peakdistrict.gov.uk/__data/assets/pdf_file/0027/94257/Eyam-plague-story-cards.pdf' },
     { t: 'RTÉ Brainstorm — Eyam and the Great Plague (2020)', u: 'https://www.rte.ie/brainstorm/2020/0428/1135297-eyam-great-plague-coronavirus' },
     { t: 'Hektoen International — The bubonic plague in Eyam', u: 'https://hekint.org/2020/03/11/the-bubonic-plague-in-eyam/' },

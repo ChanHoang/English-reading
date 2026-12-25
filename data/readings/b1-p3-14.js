@@ -139,7 +139,6 @@ EI.reading({
   write: { vi: 'Viết 3–5 câu: kể một lần mã chi tiết, số lô hay phiên bản bản vẽ bị đọc hoặc gõ nhầm. Bạn sẽ dùng bảng chữ cái đánh vần thế nào để tránh?', use: ['type', 'channel', 'worry', 'native'], model: 'A supplier read a lot number by phone, and I typed “O” instead of “0”. The parts went to the wrong stock. Now I read every number back: “Bravo, Zero, Seven”. We also send the number by email, so there is one clear channel and less worry.' },
   fact: { card: 'Bảng chữ cái Alfa–Bravo (tên chính thức: International Radiotelephony Spelling Alphabet) do ICAO làm cùng giáo sư Jean-Paul Vinay từ năm 1948, sau hàng trăm nghìn lần thử nghe hiểu với người của 31 quốc tịch. Bản 1951 có Coca, Metro, Nectar, Union, eXtra; năm 1956 năm từ này được thay bằng Charlie, Mike, November, Uniform, X-ray.', bonus: '“Alfa” is spelled with an “f” and “Juliett” with two t’s to help people who do not speak English.', bonusSrc: 'NATS — history of the phonetic alphabet' },
   sources: [
-    { t: 'NATS blog — history of the phonetic alphabet', u: 'https://nats.aero/blog/?p=17079' },
     { t: 'NATO — Declassified: the NATO phonetic alphabet', u: 'https://www.nato.int/cps/en/natohq/declassified_136216.htm' },
     { t: 'Wikipedia — NATO phonetic alphabet', u: 'https://en.wikipedia.org/wiki/NATO_phonetic_alphabet' },
     { t: 'The Week — How was NATO’s phonetic alphabet chosen?', u: 'https://theweek.com/70110/alpha-bravo-charlie-how-was-natos-phonetic-alphabet-chosen' },

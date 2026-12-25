@@ -103,7 +103,7 @@ EI.reading({
     bonus: 'The factory in his home town grew until it covered 20 acres, about eight hectares.', bonusSrc: 'My Learning' },
   sources: [
     { t: 'My Learning — Percy Shaw and the Catseyes', u: 'https://www.mylearning.org/stories/inventors-and-inventions-from-yorkshire/percy-shaw-and-the-catseyes' },
-    { t: 'Calderdale Museums — Percy Shaw', u: 'https://museums.calderdale.gov.uk/percy-shaw' },
+    { t: 'Calderdale Museums — Percy Shaw', u: 'https://web.archive.org/web/20251109001203/https://museums.calderdale.gov.uk/percy-shaw/' },
     { t: 'Wikipedia — Percy Shaw', u: 'https://en.wikipedia.org/wiki/Percy_Shaw' }
   ],
   note: 'My Learning: các nghề đã làm, sáng chế nộp năm 1934, khối cao su trên đế kim loại, tự rửa bằng nước mưa (cải tiến quan trọng nhất), công ty vẫn hoạt động, bản mới dùng năng lượng mặt trời. Calderdale Museums: nghỉ học năm 13, thầu sửa đường, “death drop”, chuyện con mèo trên hàng rào đêm sương mù, đệm cao su như mí mắt, sống ở nhà cũ từ năm hai tuổi. Wikipedia: ba phiên bản nguồn gốc (phỏng vấn Alan Whicker: biển báo phản quang; học sinh thăm nhà máy: đường tàu điện), dựa trên thấu kính của Richard Hollins Murray (1927), bán chậm lúc đầu, lệnh tắt đèn và sự ủng hộ của Bộ Giao thông, hơn một triệu chiếc mỗi năm, OBE năm 1965 vì xuất khẩu, bốn ti vi không tiếng, bỏ thảm và rèm, một chiếc Rolls-Royce. “Hàng đèn”, “không dây, không pin”: kiến thức phổ thông. Đoạn cuối là nhận xét của bài viết.',

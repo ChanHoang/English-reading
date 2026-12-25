@@ -157,7 +157,7 @@ EI.reading({
   sources: [
     { t: 'The Canadian Encyclopedia — Halifax Explosion', u: 'https://thecanadianencyclopedia.ca/en/article/halifax-explosion' },
     { t: 'CBS News — A Christmas tradition, borne of a deadly disaster', u: 'https://cbsnews.com/news/boston-halifax-christmas-tree-nova-scotia-canada-ss-mont-blanc-ship' },
-    { t: 'Maritime Museum of the Atlantic — Halifax Explosion info sheet', u: 'https://maritimemuseum.novascotia.ca/what-see-do/halifax-explosion/halifax-explosion-infosheet' },
+    { t: 'Maritime Museum of the Atlantic — Halifax Explosion info sheet', u: 'https://web.archive.org/web/20251112052851/https://maritimemuseum.novascotia.ca/what-see-do/halifax-explosion/halifax-explosion-infosheet' },
     { t: 'U.S. Naval Institute — Havoc in Halifax (Naval History, Feb 2024)', u: 'https://usni.org/magazines/naval-history-magazine/2024/february/havoc-halifax' },
     { t: 'Yankee Magazine — How Boston Got Its Christmas Tree', u: 'https://newengland.com/yankee-magazine/travel/massachusetts/boston/how-boston-got-its-christmas-tree/' },
     { t: 'Wikipedia — Halifax Explosion', u: 'https://www.wikipedia.org/wiki/Halifax_Explosion' }

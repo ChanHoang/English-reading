@@ -103,7 +103,7 @@ EI.reading({
   sources: [
     { t: 'ECOnews — A Burkina Faso farmer filled zaï pits with manure and grew a nearly 100-acre forest', u: 'https://www.ecoticias.com/en/a-burkina-faso-farmer-filled-zai-pits-with-manure-and-grew-a-nearly-100-acre-forest-on-abandoned-land-and-a-study-found-termite-tunnels-made-rain-soak-in-2-to-4-times-faster/51991/' },
     { t: 'UNEP — Yacouba Sawadogo, Champion of the Earth 2020', u: 'https://www.unep.org/championsofearth/laureates/2020/yacouba-sawadogo' },
-    { t: 'Tree Aid — How one man stopped the desert', u: 'https://www.treeaid.org/blogs-updates/how-one-man-stopped-the-desert' }
+    { t: 'Tree Aid — How one man stopped the desert', u: 'https://web.archive.org/web/20251211212622/https://www.treeaid.org/blogs-updates/how-one-man-stopped-the-desert/' }
   ],
   note: 'ECOnews: về làng khoảng năm 1980 lúc nhiều người bỏ đi; không biết đọc viết; hố lớn và sâu hơn, phân trong mùa khô, hàng đá; bị chê phí phân; mối (nghiên cứu Kaiser 2017): nước thấm nhanh gấp 2–4 lần; cây con từ hạt trong phân; hai câu nói (IPS 2011, UNEP); rừng bị đốt; gần 40 ha, hơn 60 loài (nguồn khác ghi 15–25 ha); chợ zaï hai lần một năm, hơn 100 làng; đi xe máy; tổng thống Thomas Sankara; giải UNEP 2020. UNEP: người dân phụ thuộc vào cây thuốc trong rừng. Phim: Wikipedia, Tree Aid. Ông mất ngày 3/12/2023 và những năm cuối mất một phần đất vì dự án nhà ở: bài không nhắc. “bóng mát, chim”: kiến thức phổ thông. Đoạn cuối là nhận xét của bài viết.',
   verified: '2026-12-25'

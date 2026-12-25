@@ -1203,7 +1203,98 @@ The new machine make a loud noise.|The new machine makes a loud noise.
 The hot plate make the part soft.|The hot plate makes the part soft.
 The material make bubbles.|The material makes bubbles.
 My new boss want a report every week.|My new boss wants a report every week.
-The new operator forget to clean the mold.|The new operator forgets to clean the mold.`.split('\n').map(l => l.split('|')); let miss = 0;
+The new operator forget to clean the mold.|The new operator forgets to clean the mold.
+I was stayed up late.|I stayed up late.
+We had the breakfast at seven.|We had breakfast at seven.
+I went to the supermarket to buying food.|I went to the supermarket to buy food.
+There was many people at the station.|There were many people at the station.
+We waited in a long time.|We waited for a long time.
+I felt sadly after the match.|I felt sad after the match.
+I work in this company for three years.|I have worked in this company for three years.
+She lives here for ten years.|She has lived here for ten years.
+I am use a caliper every day.|I use a caliper every day.
+We have a lot of works today.|We have a lot of work today.
+We will check the part and sending you the report.|We will check the part and send you the report.
+Have one question about the hole in the corner.|I have one question about the hole in the corner.
+We need more times to finish.|We need more time to finish.
+When I was a child, I often swim there.|When I was a child, I often swam there.
+I swam in river with my friends.|I swam in the river with my friends.
+Now the river is more dirty than before.|Now the river is dirtier than before.
+I started learning English before two years.|I started learning English two years ago.
+I am interested in read true stories.|I am interested in reading true stories.
+I know a man which fixed old radios.|I know a man who fixed old radios.
+In the end, he became famous man.|In the end, he became a famous man.
+I hope can meet you soon.|I hope I can meet you soon.
+In yesterday meeting, we talked about the mold.|In yesterday's meeting, we talked about the mold.
+The customer wants change the color.|The customer wants to change the color.
+My boss asked me how long does it take.|My boss asked me how long it takes.
+We need at less two weeks.|We need at least two weeks.
+We will have other meeting next Monday.|We will have another meeting next Monday.
+The camera of it is very good.|Its camera is very good.
+I use it for take photos.|I use it to take photos.
+I have a headache yesterday.|I had a headache yesterday.
+Last week there is an accident in our factory.|Last week there was an accident in our factory.
+On my first day in work, I was nervous.|On my first day at work, I was nervous.
+I sat with a man who name is Tuan.|I sat with a man whose name is Tuan.
+He taught me how use the CMM.|He taught me how to use the CMM.
+Please check again your mold.|Please check your mold again.
+Please check the mold and sent us the report.|Please check the mold and send us the report.
+Please send us the correct action before Friday.|Please send us the corrective action before Friday.
+Best regard, Kai.|Best regards, Kai.
+I play the football on Saturday.|I play football on Saturday.
+After play, we drink some tea.|After playing, we drink some tea.
+I wanted to be football player.|I wanted to be a football player.
+We traveled to Sapa by a bus.|We traveled to Sapa by bus.
+It is most beautiful place in Vietnam.|It is the most beautiful place in Vietnam.
+Wait until it cold.|Wait until it is cold.
+If the part still hot, wait.|If the part is still hot, wait.
+The result will not correct.|The result will not be correct.
+He cut his finger because he not wear gloves.|He cut his finger because he did not wear gloves.
+If have something wrong, ask your leader.|If there is something wrong, ask your leader.
+My neighbor is live alone.|My neighbor lives alone.
+She is seventy years.|She is seventy years old.
+She wakes up early and water her flowers.|She wakes up early and waters her flowers.
+She has two son.|She has two sons.
+She never complain about it.|She never complains about it.
+My son also like this story.|My son also likes this story.
+Nowadays, people uses their phone too much.|Nowadays, people use their phone too much.
+Small children have phone.|Small children have a phone.
+They play in outside.|They play outside.
+They sit at home and watching videos.|They sit at home and watch videos.
+Parents should spend more time to play with their children.|Parents should spend more time playing with their children.
+I was sick since Monday to Wednesday.|I was sick from Monday to Wednesday.
+There is two mistake in the report.|There are two mistakes in the report.
+Attach is the new file.|Attached is the new file.
+Let me know if you have any question.|Let me know if you have any questions.
+I want to improve my skill.|I want to improve my skills.
+I will graduate on 2028.|I will graduate in 2028.
+I hope my dream come true.|I hope my dream comes true.
+My family always support me.|My family always supports me.
+I am boring because I have nothing to do.|I am bored because I have nothing to do.
+What means this word?|What does this word mean?
+The holes are too tightly.|The holes are too tight.
+Cut it into small piece.|Cut it into small pieces.
+It is too much salty.|It is too salty.
+Mr. Dung responsible for the mold.|Mr. Dung is responsible for the mold.
+Each people has a different job.|Each person has a different job.
+We always help together.|We always help each other.
+It name is Apollo.|Its name is Apollo.
+I was very scare when I saw it.|I was very scared when I saw it.
+I will come more early next time.|I will come earlier next time.
+You should wear glove.|You should wear gloves.
+Yesterday we stopped the machine and clean the mold.|Yesterday we stopped the machine and cleaned the mold.
+Yesterday I was very tired. After that we go home.|Yesterday I was very tired. After that we went home.
+Last night he spoke very fast, so I can't understand.|Last night he spoke very fast, so I couldn't understand.
+I called him, and he said that he would come.|
+He asked me to stop the machine and clean the mold.|
+We found the problem and will fix it tomorrow.|
+Last year I moved to Hanoi, and now I live near the office.|
+Yesterday I met a man who works in a bank.|
+The river was dirty, and people fish there every day.|
+The part is still hot, so wait.|
+After work, we drink tea.|
+She made a list of the parts and their weight.|
+We worked on the plan for two hours and then went home.|`.split('\n').map(l => l.split('|')); let miss = 0;
 PAIRS.forEach(([w, r]) => { const x = EI.check(w).filter(q => q.n), got = x.length ? EI.checkFix(w, x[0]) : ''; if (got !== r) { miss++; console.log('PAIR ' + w + ' -> ' + (got || '(no remark)') + ' ; expected ' + (r || '(no remark)')); } });
 console.log(PAIRS.length - miss + ' of ' + PAIRS.length + ' typical sentences');
 console.log('false alarms ' + bad + ' in ' + n + ' correct sentences (' + (bad / n * 100).toFixed(2) + '%), hits ' + hit + ' of ' + all + ' wrong sentences');

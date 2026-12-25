@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.45.1';
+EI.VERSION = 'v0.45.2';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -334,6 +334,10 @@ EI.sentsOf = w => {
 };
 // Build one review item. Types get harder: A story sentence · B new sentence · C listening · D meaning in context · E write.
 /* ---------- my words: any word the learner picked while reading, reviewed inside the story sentence it came from ---------- */
+// Other right orders of an "order" question: EI.ORD[plain sentence] = [plain sentences]
+EI.plainW = s => String(s).toLowerCase().replace(/’/g, "'").replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim();
+EI.ORD = {};
+EI.orders = t => t.trim().split('\n').forEach(l => { const [a, ...b] = l.split(' | ').map(EI.plainW); EI.ORD[a] = b; });
 // A story's sentences can be cut or joined later: look for the word again, in the nearest sentence that still has it.
 EI.mineSent = m => {
   const r = EI.rById(m.rid); if (!r) return null;

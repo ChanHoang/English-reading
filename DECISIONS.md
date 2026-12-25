@@ -1130,3 +1130,10 @@ Yêu cầu của chủ dự án và cách làm:
 - Đã viết lại một phương án sai cho khoảng 1.710 câu (thêm chi tiết cụ thể, vẫn sai theo bài, giải thích cũ vẫn đúng), và 253 lượt chọn trong các cuộc trò chuyện của nhiệm vụ. Đáp án đúng nay là câu dài nhất ở khoảng 40% số câu, và không câu nào dài hơn hẳn.
 - 119 câu False được viết lại thành câu True, nên hai loại gần bằng nhau.
 - `tools/check-content.js` cảnh báo khi đáp án đúng dài hơn 1,4 lần các câu còn lại, khi một câu A2 quá 24 từ hoặc B1 quá 33 từ, và báo lỗi khi dấu {…} sót lại trong câu hỏi (đã tìm thấy và sửa 6 chỗ).
+
+## 112. v0.45.2: nhiều thứ tự đúng, và Check my text hiểu chuyện kể (2026-12-26)
+
+- Bài xếp từ thành câu chỉ nhận đúng một thứ tự, nên “In 1981 Japan paid back the loan” bị chấm sai dù là tiếng Anh tốt. `data/orders.js` ghi các thứ tự đúng khác cho khoảng 135 câu; người học được điểm trọn và thấy “Also right. The usual order: …”. Công cụ kiểm tra bảo đảm mỗi thứ tự dùng đúng các từ của câu gốc.
+- Check my text thêm khoảng 65 luật từ 16 đoạn văn mới. Lần đo đầu, khi chưa sửa gì: 49% và 43% (gần như mọi đoạn mới đều ở mức này, nên con số thật cho một bài bất kỳ là khoảng 45–60%). Sau khi thêm luật: 80% và 72%.
+- Chế độ kể chuyện: sau “When I was a child …” hoặc “I remember a day when …”, các câu tiếp theo được nhắc về quá khứ, kể cả câu có every, often; dừng khi gặp now, today.
+- Báo nhầm: 2 trên 28.336 câu đúng; 0 trên 3.533 đoạn văn của các bài đọc.

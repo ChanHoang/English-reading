@@ -89,6 +89,10 @@ EI.SO.forEach(x => (x.pairs ? x.pairs.split(' ') : []).forEach(p => p.split('/')
   console.log('THEMES\n  ' + EI.TH.length + ' themes, ' + Object.keys(at).length + ' words');
 }
 
+/* ---------- other orders: data/orders.js — the sentence is really asked, and every other order has exactly the same words ---------- */
+{ const asked = new Set([...EI.R.flatMap(r => r.practice || []), ...EI.G.flatMap(g => g.q || [])].filter(it => it.t === 'order').map(it => EI.plainW(it.a))), bag = s => s.split(' ').sort().join(' ');
+  for (const k in EI.ORD) { if (!asked.has(k)) E('orders.js', 'no question asks for: ' + k); EI.ORD[k].forEach(v => { if (bag(v) !== bag(k)) E('orders.js', 'not the same words: ' + v); if (v === k) E('orders.js', 'the same order: ' + v); }); } }
+
 /* ---------- story trails: data/trails.js ---------- */
 { const seen = {}; EI.T.forEach(t => {
   const w = 'trail ' + t.id;

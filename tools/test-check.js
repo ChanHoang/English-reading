@@ -12,7 +12,75 @@ EI.PH.forEach(g => g.ls.forEach(l => { n++; const t = l[0].replace(/[[\]]/g, '')
 console.log(Object.entries(by).sort((a, b) => b[1] - a[1]).map(x => x[1] + ' ' + x[0]).join('\n'));
 let hit = 0, all = 0; EI.G.forEach(g => g.errors.forEach(e => { const s = e[0].replace(/\s*\(.*\)$/, ''); all++; const xs = EI.check(s).filter(x => x.n); if (xs.length) hit++; else if (verb) console.log('MISSED ' + g.id + ' | ' + s); }));
 // common wrong sentences: the first remark must give exactly the right sentence; an empty right side means that the sentence is already correct
-const PAIRS = `It depends of the size.|It depends on the size.
+const PAIRS = `I lost my wallet in the bus.|I lost my wallet on the bus.
+I never forget him.|I will never forget him.
+Everybody looked to me.|Everybody looked at me.
+I was the only person know the machine.|I was the only person who knows the machine.
+If something break in my house, I fix it.|If something breaks in my house, I fix it.
+Everyone do the same job.|Everyone does the same job.
+Something like that happened last year.|
+I learned it from my father when I small.|I learned it from my father when I was small.
+Hanoi and Hue is very different.|Hanoi and Hue are very different.
+Hanoi is colder as Hue in winter.|Hanoi is colder than Hue in winter.
+The gaps get wider as the wind gets stronger.|
+I prefer live in Hanoi.|I prefer living in Hanoi.
+It has many old street.|It has many old streets.
+My head was hurt.|My head hurt.
+He gave me some medicines for my cold.|He gave me some medicine for my cold.
+He told me to drink water and don't work.|He told me to drink water and not to work.
+I stayed at home and watching films.|I stayed at home and watched films.
+My job is first article inspect.|My job is first article inspection.
+When a new mold arrive, we measure five parts.|When a new mold arrives, we measure five parts.
+If one dimension is not pass, I tell him.|If one dimension does not pass, I tell him.
+This work need a lot of time.|This work needs a lot of time.
+The work needs patient.|The work needs patience.
+It is a story about a woman who she lived alone.|It is a story about a woman who lived alone.
+I think her is very strong.|I think she is very strong.
+I will be bore if I live there.|I will be bored if I live there.
+Many traveler visit the town.|Many travelers visit the town.
+I recommend this story for my friend.|I recommend this story to my friend.
+Do you want come?|Do you want to come?
+The party start at 6 p.m.|The party starts at 6 p.m.
+There will have food and music.|There will be food and music.
+My house is opposite with the school.|My house is opposite the school.
+Tell me if you can't coming.|Tell me if you can't come.
+We cannot bring the parts today.|
+When I am a child, I lived in a village.|When I was a child, I lived in a village.
+When I was a child, I live in a small village.|When I was a child, I lived in a small village.
+When I was a child, I lived in a village. Every summer we swim in the river.|When I was a child, I lived in a village. Every summer we swam in the river.
+When I was a child, we lived near a river. We don't have a phone.|When I was a child, we lived near a river. We didn't have a phone.
+When I was a child, I lived in a village. Now I live in the city.|
+I use to climb trees.|I used to climb trees.
+Many year later, he found the book.|Many years later, he found the book.
+He never late.|He is never late.
+The man not angry.|The man is not angry.
+My mother wants me bring some fruit.|My mother wants me to bring some fruit.
+I want ask for a day off.|I want to ask for a day off.
+I write to inform you about a problem.|I am writing to inform you about a problem.
+The hole out of tolerance.|The hole is out of tolerance.
+It is out of tolerance about 0.05 mm.|It is out of tolerance by 0.05 mm.
+In my opinion, learn English is important.|In my opinion, learning English is important.
+It is a well job.|It is a good job.
+Some people says that grammar is boring.|Some people say that grammar is boring.
+The number of people is small.|
+My house near a river.|My house is near a river.
+I am missing the old days.|I miss the old days.
+They asked about the measure method.|They asked about the measurement method.
+We know each other for ten years.|We have known each other for ten years.
+He works like a teacher.|He works as a teacher.
+He always helps other.|He always helps others.
+He has short hair and wear glasses.|He has short hair and wears glasses.
+I am luck to have a friend.|I am lucky to have a friend.
+I am happy to have a friend as him.|I am happy to have a friend like him.
+My son is having a fever.|My son has a fever.
+I already finish the report.|I have already finished the report.
+She will check the rest part.|She will check the rest of the parts.
+I think cats is cute.|I think cats are cute.
+One of the machines is new.|
+Many company need people.|Many companies need people.
+We found 3 NG part in the box.|We found 3 NG parts in the box.
+There is danger in the old mine.|
+It depends of the size.|It depends on the size.
 He is good in math.|He is good at math.
 She is afraid from dogs.|She is afraid of dogs.
 He is afraid for his son.|

@@ -669,6 +669,13 @@ with sync_playwright() as pw:
     ok('Settings: stored voice files can be removed; no JavaScript errors', not oe, oe[:2]); oc.close()
     # ---- sync between two devices (local copy of sync/worker.js on port 8787)
     import subprocess, os, time, urllib.request, urllib.error
+    # ---- another right order of the words is accepted (v0.45.2)
+    ox = b.new_context(viewport={'width': 1280, 'height': 860}); od = ox.new_page(); od.goto(URL); up(od)
+    oi = od.evaluate("() => { EIui.go({ v: 'grammar', gid: 'third-conditional' }); return EI.gById('third-conditional').q.findIndex(x => x.t === 'order'); }")
+    OQ = f'.qcard[data-q="g|third-conditional|{oi}"] '
+    for k in [4, 5, 6, 7, 8, 0, 1, 2, 3]: od.click(OQ + f'[data-a=sel][data-i="{k}"]')
+    od.click(OQ + '[data-a=check]')
+    ok('Order: another right order of the words is accepted, and the usual one is shown', 'Also right' in od.inner_text(OQ), od.inner_text(OQ)[:200]); ox.close()
     # ---- story trails (v0.20.2)
     cx = b.new_context(viewport={'width': 1280, 'height': 860}); q = cx.new_page(); er2 = []; q.on('pageerror', lambda x: er2.append(str(x))); q.goto(URL); up(q); q.wait_for_function("() => !!EI.audioIndex")
     fin = """ids => { const t = EI.today(); ids.forEach((id, i) => { const r = EI.rById(id); EI.S.lessons[id] = { stage: 'done', pst: 'done', doneDay: t - 3 * i - 1, added: {}, miss: {}, rev: r.rev, tr: EI.T[0].id }; }); EI.save(); EIui.render(); }"""

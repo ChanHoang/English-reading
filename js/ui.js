@@ -518,7 +518,8 @@ A.check = () => {
     run.ansText = it.a; finish(diff === 0 ? 'ok' : diff <= 2 ? 'hint' : 'bad');
   } else if (it.t === 'order') {
     if (run.sel.length < run.words.length) { toast('Use all the words first.'); return; }
-    const ok = norm(run.sel.map(i => run.words[i]).join(' ')) === norm(it.a); if (!ok) run.ansText = it.a; finish(ok ? 'ok' : 'bad');
+    const v = norm(run.sel.map(i => run.words[i]).join(' ')), ok = v === norm(it.a), alt = !ok && (EI.ORD[norm(it.a)] || []).includes(v);
+    if (alt) run.ansText = 'Also right. The usual order: ' + it.a; else if (!ok) run.ansText = it.a; finish(ok || alt ? 'ok' : 'bad');
   } else if (it.t === 'match') {
     if (Object.keys(run.pick).length < it.pairs.length) { toast('Choose a meaning for every word.'); return; }
     const ok = it.pairs.every((_, i) => run.pick[i] === i); if (!ok) run.ansText = it.pairs.map(p => p[0] + ' = ' + p[1]).join(' · '); finish(ok ? 'ok' : 'bad');

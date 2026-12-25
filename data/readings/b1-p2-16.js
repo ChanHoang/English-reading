@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b1-p2-16', level: 'B1', pass: 2, n: 16,
   title: 'The Machine That Laughed',
-  image: { q: 'sound engineer television studio 1950s audio console', auto: true },
+  image: { q: 'audio mixing console | mixing console', auto: true },
   topic: 'work', era: '1946–2010', year: 1953, region: 'USA',
   predict: { q: 'Trong nhiều phim hài Mỹ cũ, bạn nghe khán giả cười rất to. Ai đang cười?', o: ['Một cái máy chứa hàng trăm tiếng cười thu sẵn', 'Diễn viên đứng sau máy quay', 'Khán giả đang xem ở nhà, qua điện thoại'] },
   targets: ['live', 'studio', 'viewer', 'episode', 'producer', 'script', 'entertainment', 'entertain', 'keyboard', 'gentle', 'nor', 'act~n', 'relaxed', 'still'],

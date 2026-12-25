@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b2-p2-22', level: 'B2', pass: 2, n: 22,
   title: 'The Missing Link That Was Never Missing',
-  image: { q: 'Piltdown gravel pit Sussex', auto: true },
+  image: { q: 'Piltdown', auto: true },
   topic: 'science', era: '1912–2016', year: 1912, region: 'England',
   predict: { q: 'Năm 1912, các nhà khoa học Anh công bố hóa thạch “mắt xích còn thiếu” giữa vượn và người. Theo bạn, sau bao lâu người ta mới chứng minh được đó là đồ giả?', o: ['Hơn 40 năm', 'Vài tuần', 'Chưa bao giờ'] },
   targets: ['ancestor', 'skull', 'evolution', 'fossil', 'collector', 'scandal', 'confess', 'accuse', 'origin', 'so-called', 'trait', 'conspiracy', 'fool', 'extensively', 'biological', 'creature', 'nearby', 'rank', 'occupation', 'moral'],

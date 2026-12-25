@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b1-p2-19', level: 'B1', pass: 2, n: 19,
   title: 'The Women Who Put Down Their Matches',
-  image: { q: '1888 match factory workers strike London', auto: true },
+  image: { q: 'Bryant and May | matchbox', auto: true },
   topic: 'work', era: '1888–1910', year: 1888, region: 'United Kingdom',
   predict: { q: 'Năm 1888, công nhân một nhà máy diêm ở London có thể bị phạt tiền vì điều gì?', o: ['Vì chân bẩn', 'Vì đi làm quá sớm', 'Vì mua diêm của hãng khác'] },
   targets: ['union', 'poisonous', 'young', 'youth', 'cheap', 'fancy', 'fashionable', 'luxury', 'neighborhood', 'cruel', 'cheerful', 'glad', 'better~n', 'shy', 'worst~adv', 'pack~n'],

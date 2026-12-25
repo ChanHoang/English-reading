@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b2-p2-32', level: 'B2', pass: 2, n: 32,
   title: 'Four Hundred Uses for a Failure',
-  image: { q: 'bubble wrap', auto: true },
+  image: { q: 'bubble wrap texture | bubble wrap macro | bubble wrap roll', auto: true },
   topic: 'work', era: '1957–2015', year: 1957, region: 'United States',
   predict: { q: 'Màng bong bóng khí ban đầu được làm ra để làm gì?', o: ['Giấy dán tường', 'Áo mưa', 'Đệm cho ghế ô tô'] },
   targets: ['stuff~v', 'package~v', 'revenue', 'shaped', 'relieve', 'therapy', 'psychologist', 'asset', 'worth~n', 'amount~v', 'price~v', 'decoration', 'selection', 'plus~conj', 'bet', 'failed~adj', 'fix~n', 'switch~n', 'relieved'],

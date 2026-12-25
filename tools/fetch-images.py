@@ -4,6 +4,7 @@
 Each reading may have  image: { q: 'search words' }  or  image: { file: 'Commons file name.jpg', cap: '…', alt: '…' }.
 
   q + auto: true -> the first freely licensed search result (at least 500 px wide) is used directly, no review.
+             q may hold alternatives, best first: 'Quecreek mine | Quecreek'.
              If nothing is found, img/index.js keeps an empty entry for that search so it is not tried again.
   q only  -> a review sheet: tools/img-review/<id>.jpg (numbered thumbnails) and <id>.json (file names, licences).
              Only freely licensed files are listed: public domain, CC0, CC BY, CC BY-SA. NC and ND licences are skipped.
@@ -122,14 +123,19 @@ def review(it):
 
 
 def auto(it, ix):
-    r = api(action='query', generator='search', gsrsearch=it['q'] + ' filetype:bitmap', gsrnamespace=6, gsrlimit=15,
-            prop='imageinfo', iiprop='url|extmetadata|size|mime', iiurlwidth=WIDTH)
-    pages = sorted((r.get('query') or {}).get('pages', []), key=lambda p: p.get('index', 0))
-    for page in pages:
-        m = meta(page)
-        if m['thumb'] and m['ow'] >= 500 and free(m['lic']) and fetch(it, ix, page):
-            ix[it['id']]['q'] = it['q']
-            return True
+    for q in [x.strip() for x in it['q'].split('|')]:   # alternatives, best first: Commons only returns files that match every word, so keep each one short
+        r = api(action='query', generator='search', gsrsearch=q + ' filetype:bitmap', gsrnamespace=6, gsrlimit=15,
+                prop='imageinfo', iiprop='url|extmetadata|size|mime', iiurlwidth=WIDTH)
+        pages = sorted((r.get('query') or {}).get('pages', []), key=lambda p: p.get('index', 0))
+        for page in pages:
+            m = meta(page)
+            if m['thumb'] and m['ow'] >= 500 and free(m['lic']) and fetch(it, ix, page):
+                ix[it['id']]['q'] = it['q']
+                return True
+        time.sleep(1)
+    old = os.path.join(IMG, (ix.get(it['id']) or {}).get('f') or '-')
+    if os.path.exists(old):
+        os.remove(old)
     ix[it['id']] = {'q': it['q'], 'f': ''}
     print('NOTHING FOUND:', it['id'], it['q'])
     return False

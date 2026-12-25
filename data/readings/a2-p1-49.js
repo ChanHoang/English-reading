@@ -11,7 +11,7 @@ third|n|/θɜːrd/|one of three parts of the same size|About a {third} of the pa
 EI.reading({
   id: 'a2-p1-49', level: 'A2', pass: 1, n: 49,
   title: 'The Maid Who Kept a Diary',
-  image: { q: 'Victorian kitchen servants basement', auto: true },
+  image: { q: 'Victorian maid | housemaid', auto: true },
   topic: 'history', era: '1854–1873', year: 1854, region: 'England',
   predict: { q: 'Thế kỷ 19, một người hầu gái ở Anh viết nhật ký suốt gần 20 năm. Cô viết chủ yếu về điều gì?', o: ['Công việc hằng ngày: lau giày, nhóm lửa, cọ sàn', 'Những bữa tiệc của nhà giàu', 'Chuyện chính trị'] },
   targets: ['diary', 'upstairs', 'downstairs', 'roof', 'back', 'third'],

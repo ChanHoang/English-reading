@@ -18,7 +18,7 @@ wrong|adv|/rɔːŋ/|in a way that is not correct|You spelled my name {wrong}.|go
 EI.reading({
   id: 'b1-p1-29', level: 'B1', pass: 1, n: 29,
   title: 'The Chess Machine With a Secret',
-  image: { q: 'Mechanical Turk chess automaton engraving', auto: true },
+  image: { q: 'Mechanical Turk chess | chess automaton', auto: true },
   topic: 'science', era: '1770–1854', year: 1770, region: 'Austria, Europe & USA',
   predict: { q: 'Năm 1770, một “cỗ máy” mặc trang phục Thổ Nhĩ Kỳ đánh cờ vua thắng cả những kỳ thủ giỏi. Bí mật của nó là gì?', o: ['Một kỳ thủ thật trốn bên trong chiếc tủ', 'Nó dùng điện để suy nghĩ', 'Nó chỉ đánh với người chơi kém'] },
   targets: ['advise', 'annoyed', 'annoying', 'application', 'channel', 'cheat', 'define', 'latest', 'repeat', 'revise', 'robot', 'summarize', 'viewer', 'wrong'],

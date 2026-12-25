@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b1-p2-18', level: 'B1', pass: 2, n: 18,
   title: 'The Great Poet Who Never Lived',
-  image: { q: 'old typewriter manuscript papers desk', auto: true },
+  image: { q: 'manual typewriter | typewriter', auto: true },
   topic: 'culture', era: '1943–1961', year: 1944, region: 'Australia',
   predict: { q: 'Năm 1944, một tạp chí Úc dành phần lớn số báo cho một nhà thơ trẻ đã mất. Điều gì lạ về nhà thơ này?', o: ['Ông chưa bao giờ tồn tại', 'Ông là một diễn viên nổi tiếng', 'Ông viết bằng tiếng Pháp'] },
   targets: ['poem', 'poet', 'poetry', 'ghost', 'cover~n', 'stuff', 'garage', 'living', 'personally', 'mention~n', 'magic', 'lonely', 'commit', 'relative', 'narrative'],

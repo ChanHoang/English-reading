@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b2-p2-27', level: 'B2', pass: 2, n: 27,
   title: 'Living Inside a Calorimeter',
-  image: { q: 'Atwater respiration calorimeter Wesleyan', auto: true },
+  image: { q: 'respiration calorimeter | calorimeter', auto: true },
   topic: 'science', era: '1885–1910', year: 1896, region: 'United States',
   predict: { q: 'Con số “4 – 9 – 4” (kcal mỗi gam đạm, béo, bột đường) trên nhãn thực phẩm bắt nguồn từ những thí nghiệm cuối thế kỷ 19. Người ta đã đo năng lượng cơ thể dùng bằng cách nào?', o: ['Cho người sống nhiều ngày trong một buồng kín và đo nhiệt cơ thể tỏa ra', 'Đốt thức ăn ngoài trời', 'Cân người trước và sau bữa ăn'] },
   targets: ['protein', 'dairy', 'packet', 'vitamin', 'tissue', 'transfer', 'outer', 'stream', 'accommodate', 'occupy', 'capture', 'exploit', 'resign', 'stroke', 'harm', 'bargain', 'decent', 'willing', 'preparation', 'moreover'],

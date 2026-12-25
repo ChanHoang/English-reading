@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b2-p2-28', level: 'B2', pass: 2, n: 28,
   title: 'The City That Lifted Itself',
-  image: { q: 'raising of Chicago Lake Street 1860 jackscrews', auto: true },
+  image: { q: 'raising of Chicago | screw jack', auto: true },
   topic: 'engineering', era: '1854–1870s', year: 1860, region: 'Chicago, United States',
   predict: { q: 'Vào những năm 1850–1860, trung tâm Chicago đã làm một việc khác thường để xây cống thoát nước. Đó là gì?', o: ['Nâng cả đường phố và những tòa nhà gạch lên cao hơn bằng hàng nghìn kích vít', 'Dời cả thành phố sang một ngọn đồi', 'Đào kênh quanh mỗi tòa nhà'] },
   targets: ['infrastructure', 'council', 'permit', 'workforce', 'fund', 'risky', 'miserable', 'suffering', 'installation', 'pause', 'lively', 'trading', 'partnership', 'brick', 'urban', 'besides', 'cue', 'impress', 'transportation', 'whoever'],

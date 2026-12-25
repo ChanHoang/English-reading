@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b2-p3-11', level: 'B2', pass: 3, n: 11,
   title: 'The Physicist Who Dropped Pieces of Paper',
-  image: { q: 'piano tuning hammer', auto: true },
+  image: { q: 'Trinity test 1945 | Trinity test', auto: true },
   topic: 'science', era: '1945–today', year: 1945, region: 'USA',
   predict: { q: 'Năm 1945, nhà vật lý Enrico Fermi thả những mẩu giấy nhỏ để ước tính sức mạnh của một vụ nổ thử nghiệm. Ước tính của ông so với con số đo đạc sau này thế nào?', o: ['Cùng bậc độ lớn — khoảng một nửa con số sau này', 'Sai gấp một nghìn lần', 'Đúng đến từng tấn'] },
   targets: ['deeply', 'objective', 'interpretation', 'precious', 'modest', 'picture~v', 'prospect', 'roughly', 'screen~v', 'calculate', 'catch~n', 'differ', 'logical', 'confusion', 'derive', 'existence', 'isolate', 'contribute', 'curious', 'forecast', 'widely', 'settle', 'impose', 'inspector', 'output'],

@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b2-p2-05', level: 'B2', pass: 2, n: 5,
   title: 'Inside the Limits Is Not Enough',
-  image: { q: 'Genichi Taguchi loss function graph', auto: true },
+  image: { q: 'Sony Trinitron television | Sony Trinitron', auto: true },
   topic: 'work', era: '1950s–1990s', year: 1980, region: 'Japan / USA',
   predict: { q: 'Hai nhà máy Sony làm cùng một loại tivi. Nhà máy Mỹ không có chiếc nào ngoài dung sai; nhà máy Nhật có vài chiếc ngoài dung sai. Khách hàng thích tivi của nhà máy nào hơn?', o: ['Nhà máy Nhật — vì phần lớn tivi nằm sát giá trị mục tiêu', 'Nhà máy Mỹ — vì không có chiếc nào ngoài dung sai', 'Không có khác biệt'] },
   targets: ['preference', 'expense', 'household', 'retail', 'neutral', 'ideal~n', 'penalty', 'target~v', 'generate', 'implement', 'imply', 'overall', 'decline', 'strict', 'strictly', 'loose', 'firm', 'rival', 'investment', 'philosophy'],

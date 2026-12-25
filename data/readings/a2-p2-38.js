@@ -1,7 +1,7 @@
 EI.reading({
   id: 'a2-p2-38', level: 'A2', pass: 2, n: 38,
   title: 'A Very Interesting Taxi Number',
-  image: { q: 'Ramanujan Hardy plaque Colinette Road Putney 1729', auto: true },
+  image: { q: 'vintage London taxi | London taxi', auto: true },
   topic: 'science', era: '1913–1920', year: 1917, region: 'India / England',
   predict: { q: 'Một nhà toán học người Anh đi taxi số 1729 đến thăm bạn ở bệnh viện và nói con số này “thật nhàm chán”. Người bạn đáp thế nào?', o: ['Đó là con số nhỏ nhất có thể viết thành tổng hai lập phương theo hai cách', 'Đó là số năm sinh của ông', 'Đó là số phòng bệnh của ông'] },
   targets: ['maths', 'god'],

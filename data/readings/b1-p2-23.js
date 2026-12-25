@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b1-p2-23', level: 'B1', pass: 2, n: 23,
   title: 'A Pull and It’s Done',
-  image: { q: 'zipper closeup metal teeth', auto: true },
+  image: { q: 'zipper macro | zipper', auto: true },
   topic: 'engineering', era: '1851–1947', year: 1893, region: 'USA',
   predict: { q: 'Từ khi có bằng sáng chế đầu tiên tới khi khóa kéo thật sự bán chạy, mất khoảng bao lâu?', o: ['Khoảng 30–40 năm', 'Khoảng 6 tháng', 'Khoảng 200 năm'] },
   targets: ['leather', 'pull~n', 'dressed', 'immigrant', 'suit~v', 'tire~n', 'mud', 'needle', 'string', 'bend', 'trade', 'used~adj'],

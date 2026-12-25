@@ -20,7 +20,7 @@ chronic|adj|/ˈkrɑːnɪk/|(of a problem) lasting for a long time or coming back
 EI.reading({
   id: 'car-20', level: 'CAREER', pass: 1, n: 20,
   title: '8D and the Five Whys',
-  image: { q: 'Ishikawa diagram', auto: true },
+  image: { q: 'Ishikawa diagram | fishbone diagram', auto: true },
   topic: 'work', era: '1987–today', year: 1987, region: 'USA / Japan',
   predict: { q: 'Phương pháp 8D giải quyết vấn đề được hãng nào phát triển?', o: ['Ford', 'Toyota', 'Bosch'] },
   targets: ['containment', 'corrective', 'preventive', 'recurrence', 'verification', 'fishbone', 'brainstorm', 'countermeasure', 'purge', 'interim', 'quarantine', 'segregate', 'systemic', 'closure', 'chronic'],

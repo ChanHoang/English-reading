@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b1-p2-28', level: 'B1', pass: 2, n: 28,
   title: 'Painters from Under the Ground',
-  image: { q: 'Ashington colliery miners', auto: true },
+  image: { q: 'Woodhorn colliery | Ashington colliery', auto: true },
   topic: 'culture', era: '1934–1984', year: 1934, region: 'United Kingdom',
   predict: { q: 'Năm 1934, một nhóm thợ mỏ than ở Anh chọn học môn gì vào buổi tối?', o: ['Mỹ thuật', 'Nấu ăn', 'Lái máy bay'] },
   targets: ['coal', 'cottage', 'rent', 'racing', 'retired', 'unemployed', 'unemployment', 'branch', 'muscle', 'folk', 'cap', 'far', 'sculpture', 'soil'],

@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b2-p2-06', level: 'B2', pass: 2, n: 6,
   title: 'The Supermarket in the Machine Shop',
-  image: { q: 'kanban card Toyota', auto: true },
+  image: { q: 'kanban', auto: true },
   topic: 'work', era: '1938–1988', year: 1953, region: 'Japan',
   predict: { q: 'Câu chuyện phổ biến kể rằng Taiichi Ohno bước vào một siêu thị Mỹ và nghĩ ra kanban ngay tại chỗ. Theo các ghi chép, chuyện đó có đúng không?', o: ['Không hẳn — hệ thống bắt đầu trước khi ông sang Mỹ năm 1956', 'Đúng hoàn toàn', 'Kanban do một siêu thị Mỹ phát minh'] },
   targets: ['shortage', 'demand', 'consumption', 'grocery', 'obey', 'legend', 'operator', 'rush', 'trap', 'schedule~v', 'track~v', 'excessive', 'maximum', 'limited', 'proceed', 'instantly', 'overnight', 'stock', 'delivery', 'basket'],

@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b2-p3-03', level: 'B2', pass: 3, n: 3,
   title: 'Read It Four Times, or Test Yourself Three Times?',
-  image: { q: 'students exam', auto: true },
+  image: { q: 'student reading library | library reading room', auto: true },
   topic: 'science', era: '2006–2008', year: 2006, region: 'USA',
   predict: { q: 'Nhóm A đọc một bài văn bốn lần. Nhóm B đọc một lần rồi tự nhớ lại ba lần. Một tuần sau, nhóm nào nhớ nhiều hơn?', o: ['Nhóm B (tự kiểm tra)', 'Nhóm A (đọc lại nhiều lần)', 'Hai nhóm như nhau'] },
   targets: ['evaluation', 'motivate', 'illusion', 'basically', 'assumption', 'insight', 'classic', 'beneficial', 'finding', 'potentially', 'participant', 'expectation', 'assess', 'significantly', 'anticipate', 'satisfied', 'relevant', 'accuracy', 'demonstrate', 'confusing', 'frequency', 'testing', 'majority', 'psychological', 'commonly'],

@@ -10,7 +10,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Corningware_casserole_dishes.jpg",
-"q": "CorningWare"
+"q": "CorningWare",
+"tv": "168754ec"
 },
 "a2-p1-02": {
 "f": "a2-p1-02.webp",
@@ -22,7 +23,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Turtle_sketch_1885.jpg",
-"q": "Turtle submarine 1776"
+"q": "Turtle submarine 1776",
+"tv": "661ab8af"
 },
 "a2-p1-03": {
 "f": "a2-p1-03.webp",
@@ -34,7 +36,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Blow_of_a_blue_whale_in_the_Arctic_sea.jpg",
-"q": "blue whale"
+"q": "blue whale",
+"tv": "a84d2021"
 },
 "a2-p1-04": {
 "f": "a2-p1-04.webp",
@@ -46,7 +49,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Streptomyces_sp_01.png",
-"q": "Streptomyces"
+"q": "Streptomyces",
+"tv": "639774dc"
 },
 "a2-p1-05": {
 "f": "a2-p1-05.webp",
@@ -58,7 +62,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:A_dynamic_(XLR)_microphone_-_WEISRE_DM-701.jpg",
-"q": "dynamic microphone"
+"q": "dynamic microphone",
+"tv": "2fa285cb"
 },
 "a2-p1-06": {
 "f": "a2-p1-06.webp",
@@ -70,7 +75,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Djinguereber_Mosque,_Timbuktu,_Mali.jpg",
-"q": "Djinguereber Mosque Timbuktu"
+"q": "Djinguereber Mosque Timbuktu",
+"tv": "91a08096"
 },
 "a2-p1-07": {
 "f": "a2-p1-07.webp",
@@ -82,7 +88,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Apollo_14_Lunar_Module_(LM)_on_the_moon.jpg",
-"q": "Apollo 14 Antares"
+"q": "Apollo 14 Antares",
+"tv": "c4e1513e"
 },
 "a2-p1-08": {
 "f": "a2-p1-08.webp",
@@ -94,7 +101,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Spaghetti_with_Tomato_Sauce.jpg",
-"q": "spaghetti with tomato sauce"
+"q": "spaghetti with tomato sauce",
+"tv": "d18a1cc2"
 },
 "a2-p1-09": {
 "f": "a2-p1-09.webp",
@@ -106,7 +114,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "http://creativecommons.org/licenses/by-sa/3.0/",
 "src": "https://commons.wikimedia.org/wiki/File:John_Hancock_Tower.jpg",
-"q": "Hancock Tower Boston"
+"q": "Hancock Tower Boston",
+"tv": "61538a85"
 },
 "a2-p1-10": {
 "f": "a2-p1-10.webp",
@@ -118,7 +127,8 @@ EI.imgIndex = {
 "lic": "CC BY 2.0",
 "lu": "https://creativecommons.org/licenses/by/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:EEG_Recording_Cap.jpg",
-"q": "EEG recording"
+"q": "EEG recording",
+"tv": "6381b36e"
 },
 "a2-p1-11": {
 "f": "a2-p1-11.webp",
@@ -130,7 +140,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:At_the_British_Museum_2024_207.jpg",
-"q": "Hoxne Hoard British Museum"
+"q": "Hoxne Hoard British Museum",
+"tv": "14b03778"
 },
 "a2-p1-12": {
 "f": "a2-p1-12.webp",
@@ -142,7 +153,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Borsos_%26_Doctor_Semmelweis_Ign%C3%A1c_cropped.jpg",
-"q": "Ignaz Semmelweis"
+"q": "Ignaz Semmelweis",
+"tv": "fcbdce0f"
 },
 "a2-p1-13": {
 "f": "a2-p1-13.webp",
@@ -154,7 +166,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Following_the_Marathon_Race_(The_Olympic_Games_1904,_1905).jpg",
-"q": "1904 Olympic marathon St. Louis"
+"q": "1904 Olympic marathon St. Louis",
+"tv": "70c43f88"
 },
 "a2-p1-14": {
 "f": "a2-p1-14.webp",
@@ -166,7 +179,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Scipio-Turaminus_Gregorian_calendar_1582.jpg",
-"q": "Gregorian calendar 1582"
+"q": "Gregorian calendar 1582",
+"tv": "1baf7e1b"
 },
 "a2-p1-15": {
 "f": "a2-p1-15.webp",
@@ -178,7 +192,8 @@ EI.imgIndex = {
 "lic": "CC BY 3.0",
 "lu": "https://creativecommons.org/licenses/by/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:Cactoblastis_Memorial_Hall,_Boonarga_(2006).jpg",
-"q": "Cactoblastis Memorial Hall Boonarga"
+"q": "Cactoblastis Memorial Hall Boonarga",
+"tv": "d52b9e42"
 },
 "a2-p1-16": {
 "f": "a2-p1-16.webp",
@@ -190,7 +205,8 @@ EI.imgIndex = {
 "lic": "CC BY 3.0",
 "lu": "https://creativecommons.org/licenses/by/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:Velcro_Loops.jpg",
-"q": "Velcro hook and loop close up"
+"q": "Velcro hook and loop close up",
+"tv": "575c4e7b"
 },
 "a2-p1-17": {
 "f": "a2-p1-17.webp",
@@ -202,7 +218,8 @@ EI.imgIndex = {
 "lic": "CC BY 2.0",
 "lu": "https://creativecommons.org/licenses/by/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Colombia_-_Ciudad_Perdida_trek_77.jpg",
-"q": "Ciudad Perdida Teyuna terraces"
+"q": "Ciudad Perdida Teyuna terraces",
+"tv": "e1893608"
 },
 "a2-p1-18": {
 "f": "a2-p1-18.webp",
@@ -214,7 +231,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:2022-08-27_04_Silhouette_sculpture_of_Norsemen_above_L%27Anse_aux_Meadows,_NFL_CAN.jpg",
-"q": "L'Anse aux Meadows"
+"q": "L'Anse aux Meadows",
+"tv": "195c3939"
 },
 "a2-p1-19": {
 "f": "a2-p1-19.webp",
@@ -226,7 +244,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "http://creativecommons.org/licenses/by-sa/3.0/",
 "src": "https://commons.wikimedia.org/wiki/File:Pitch_drop_experiment_with_John_Mainstone.jpg",
-"q": "pitch drop experiment Queensland"
+"q": "pitch drop experiment Queensland",
+"tv": "658efb74"
 },
 "a2-p1-20": {
 "f": "a2-p1-20.webp",
@@ -238,7 +257,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:African_Elephant_at_Amboseli_National_Park-070A5584.jpg",
-"q": "African elephants Amboseli"
+"q": "African elephants Amboseli",
+"tv": "078bc530"
 },
 "a2-p1-21": {
 "f": "a2-p1-21.webp",
@@ -250,7 +270,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_scene57_Harold_death.jpg",
-"q": "Bayeux Tapestry"
+"q": "Bayeux Tapestry",
+"tv": "3672aa9a"
 },
 "a2-p1-22": {
 "f": "a2-p1-22.webp",
@@ -262,7 +283,8 @@ EI.imgIndex = {
 "lic": "CC BY 4.0",
 "lu": "https://creativecommons.org/licenses/by/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Stainless_steel_french_press.png",
-"q": "coffee pot filter"
+"q": "coffee pot filter",
+"tv": "83b34eaf"
 },
 "a2-p1-23": {
 "f": "a2-p1-23.webp",
@@ -274,7 +296,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Dr._James_Naismith.jpg",
-"q": "James Naismith basketball peach basket"
+"q": "James Naismith basketball peach basket",
+"tv": "ead4fb96"
 },
 "a2-p1-24": {
 "f": "a2-p1-24.webp",
@@ -286,7 +309,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Mark_and_Scott_Kelly_at_the_Johnson_Space_Center,_Houston_Texas.jpg",
-"q": "Scott Kelly Mark Kelly twins"
+"q": "Scott Kelly Mark Kelly twins",
+"tv": "e436d767"
 },
 "a2-p1-25": {
 "f": "a2-p1-25.webp",
@@ -298,7 +322,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Online_N%27ko_classroom_via_WhatsApp.jpg",
-"q": "Nko alphabet script"
+"q": "Nko alphabet script",
+"tv": "11c0117a"
 },
 "a2-p1-26": {
 "f": "a2-p1-26.webp",
@@ -310,7 +335,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg",
-"q": "Voyager Golden Record"
+"q": "Voyager Golden Record",
+"tv": "d497aec8"
 },
 "a2-p1-27": {
 "f": "a2-p1-27.webp",
@@ -322,7 +348,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 2.0",
 "lu": "https://creativecommons.org/licenses/by-sa/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Lorry_in_West_Road_-_geograph.org.uk_-_7029753.jpg",
-"q": "lorry truck British road"
+"q": "lorry truck British road",
+"tv": "7847da7b"
 },
 "a2-p1-28": {
 "f": "a2-p1-28.webp",
@@ -334,7 +361,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Buerostuhl_(fcm).jpg",
-"q": "office workers desk"
+"q": "office workers desk",
+"tv": "c6669968"
 },
 "a2-p1-29": {
 "f": "a2-p1-29.webp",
@@ -346,7 +374,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Mona_Lisa_stolen-1911.jpg",
-"q": "Mona Lisa Louvre empty wall 1911"
+"q": "Mona Lisa Louvre empty wall 1911",
+"tv": "e4308363"
 },
 "a2-p1-30": {
 "f": "a2-p1-30.webp",
@@ -358,7 +387,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Christie_at_Hydro.jpg",
-"q": "Agatha Christie 1926"
+"q": "Agatha Christie 1926",
+"tv": "e0912777"
 },
 "a2-p1-31": {
 "f": "a2-p1-31.webp",
@@ -370,7 +400,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "https://creativecommons.org/licenses/by-sa/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:Live_Aid_at_JFK_Stadium,_Philadelphia,_PA.jpg",
-"q": "Live Aid 1985 Wembley"
+"q": "Live Aid 1985 Wembley",
+"tv": "b0dab1c0"
 },
 "a2-p1-32": {
 "f": "a2-p1-32.webp",
@@ -382,7 +413,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:2023_Pluszowy_mi%C5%9B.jpg",
-"q": "teddy bear"
+"q": "teddy bear",
+"tv": "bd12397c"
 },
 "a2-p1-33": {
 "f": "a2-p1-33.webp",
@@ -394,7 +426,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "https://creativecommons.org/licenses/by-sa/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:Yokosuka_Navy_Curry_DSCN2599_20111026.JPG",
-"q": "Yokosuka navy curry"
+"q": "Yokosuka navy curry",
+"tv": "b2f0e03f"
 },
 "a2-p1-34": {
 "f": "a2-p1-34.webp",
@@ -406,7 +439,8 @@ EI.imgIndex = {
 "lic": "CC0",
 "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
 "src": "https://commons.wikimedia.org/wiki/File:Neuschwanstein_Castle_2024-02.jpg",
-"q": "Neuschwanstein Castle"
+"q": "Neuschwanstein Castle",
+"tv": "c2ebd62f"
 },
 "a2-p1-35": {
 "f": "a2-p1-35.webp",
@@ -418,7 +452,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "https://creativecommons.org/licenses/by-sa/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:Archeoparc_-_Museum_%C3%96tzi_Kleidung.jpg",
-"q": "Otzi iceman reconstruction"
+"q": "Otzi iceman reconstruction",
+"tv": "9de6b1cf"
 },
 "a2-p1-36": {
 "f": "a2-p1-36.webp",
@@ -430,7 +465,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Stamp_GB_Penny_Black_plate_reconstruction.jpg",
-"q": "Penny Black stamp"
+"q": "Penny Black stamp",
+"tv": "7f9e9c81"
 },
 "a2-p1-37": {
 "f": "a2-p1-37.webp",
@@ -442,7 +478,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0 igo",
 "lu": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
 "src": "https://commons.wikimedia.org/wiki/File:Primary_school_students,_Praia_-_UNESCO_-_PHOTO0000000547_0001.tiff",
-"q": "blackboard chalk mathematics classroom"
+"q": "blackboard chalk mathematics classroom",
+"tv": "d2d4f4d0"
 },
 "a2-p1-38": {
 "f": "a2-p1-38.webp",
@@ -454,7 +491,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Metropolitan_Railway,_Baker_Street_Station.jpg",
-"q": "Metropolitan Railway 1863 Baker Street"
+"q": "Metropolitan Railway 1863 Baker Street",
+"tv": "4076c7ba"
 },
 "a2-p1-39": {
 "f": "a2-p1-39.webp",
@@ -466,7 +504,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Galveston_Railroad_Museum_March_2022_18_(Western_Fruit_Express_Refrigerator_Car_No._66354).jpg",
-"q": "refrigerator railroad car"
+"q": "refrigerator railroad car",
+"tv": "c0385780"
 },
 "a2-p1-40": {
 "f": "a2-p1-40.webp",
@@ -478,7 +517,8 @@ EI.imgIndex = {
 "lic": "CC0",
 "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
 "src": "https://commons.wikimedia.org/wiki/File:Kaldari_Phidippus_johnsoni_female_05.jpg",
-"q": "Phidippus johnsoni jumping spider"
+"q": "Phidippus johnsoni jumping spider",
+"tv": "77bb12bc"
 },
 "a2-p1-41": {
 "f": "a2-p1-41.webp",
@@ -490,7 +530,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Yellowstone_National_Park_(WY,_USA),_Grand_Prismatic_Spring_--_2022_--_2514.jpg",
-"q": "Yellowstone Grand Prismatic Spring"
+"q": "Yellowstone Grand Prismatic Spring",
+"tv": "79b71e4e"
 },
 "a2-p1-42": {
 "f": "a2-p1-42.webp",
@@ -502,7 +543,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Kamikatsu_town_office.jpg",
-"q": "Kamikatsu"
+"q": "Kamikatsu",
+"tv": "aa53e923"
 },
 "a2-p1-43": {
 "f": "a2-p1-43.webp",
@@ -514,7 +556,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Chaplin_The_Kid_edit.jpg",
-"q": "Charlie Chaplin tramp"
+"q": "Charlie Chaplin tramp",
+"tv": "1d129d3c"
 },
 "a2-p1-44": {
 "f": "a2-p1-44.webp",
@@ -526,7 +569,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Capsule_hotel.jpg",
-"q": "capsule hotel Tokyo | capsule inn"
+"q": "capsule hotel Tokyo | capsule inn",
+"tv": "87937c58"
 },
 "a2-p1-45": {
 "f": "a2-p1-45.webp",
@@ -538,7 +582,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 2.0",
 "lu": "https://creativecommons.org/licenses/by-sa/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Hermandad_-_friendship.jpg",
-"q": "handshake"
+"q": "handshake",
+"tv": "575f3df9"
 },
 "a2-p1-46": {
 "f": "a2-p1-46.webp",
@@ -550,7 +595,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Credit_card_terminal_in_Laos.jpg",
-"q": "credit card payment terminal"
+"q": "credit card payment terminal",
+"tv": "6bbef185"
 },
 "a2-p1-47": {
 "f": "a2-p1-47.webp",
@@ -562,7 +608,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:1924WOlympicPoster.jpg",
-"q": "1924 Winter Olympics Chamonix"
+"q": "1924 Winter Olympics Chamonix",
+"tv": "3a138664"
 },
 "a2-p1-48": {
 "f": "a2-p1-48.webp",
@@ -574,7 +621,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Archbold_Stadium_Syracuse_University_Baseball_(1926).jpg",
-"q": "baseball game stadium"
+"q": "baseball game stadium",
+"tv": "d43972b2"
 },
 "a2-p1-49": {
 "f": "a2-p1-49.webp",
@@ -586,7 +634,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Illustrations_by_K._M._Skeaping_for_the_Holiday_Prize_by_E._D._Adams-pg-010-While_her_maid_arranged_her_tresses.jpg",
-"q": "Victorian maid | housemaid"
+"q": "Victorian maid | housemaid",
+"tv": "d963ec71"
 },
 "a2-p1-50": {
 "f": "a2-p1-50.webp",
@@ -598,7 +647,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Birmingham_Quran_manuscript_full.jpg",
-"q": "Old English manuscript"
+"q": "Old English manuscript",
+"tv": "28596912"
 },
 "a2-p1-51": {
 "f": "a2-p1-51.webp",
@@ -610,7 +660,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:First_flight_by_St._Petersburg-Tampa_Airboat_Line.jpg",
-"q": "Benoist XIV airboat 1914 St. Petersburg"
+"q": "Benoist XIV airboat 1914 St. Petersburg",
+"tv": "bf9125c7"
 },
 "a2-p1-52": {
 "f": "a2-p1-52.webp",
@@ -622,7 +673,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "https://creativecommons.org/licenses/by-sa/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:Red_carpet_in_Ashdod.jpg",
-"q": "red carpet"
+"q": "red carpet",
+"tv": "a7744c96"
 },
 "a2-p1-53": {
 "f": "a2-p1-53.webp",
@@ -634,7 +686,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "http://creativecommons.org/licenses/by-sa/3.0/",
 "src": "https://commons.wikimedia.org/wiki/File:Patent-Motorwagen_Nr.1_Benz_2.jpg",
-"q": "Benz Patent-Motorwagen"
+"q": "Benz Patent-Motorwagen",
+"tv": "8bec78a5"
 },
 "a2-p1-54": {
 "f": "a2-p1-54.webp",
@@ -646,7 +699,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 2.0",
 "lu": "https://creativecommons.org/licenses/by-sa/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Yappa_Office_The_Round_Table_(3348629201).jpg",
-"q": "office meeting table | meeting room"
+"q": "office meeting table | meeting room",
+"tv": "f3f4d457"
 },
 "a2-p2-01": {
 "f": "a2-p2-01.webp",
@@ -658,7 +712,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Abebe_Bikila_triumphant_1960.jpg",
-"q": "Abebe Bikila Rome 1960"
+"q": "Abebe Bikila Rome 1960",
+"tv": "0d5586a1"
 },
 "a2-p2-02": {
 "f": "a2-p2-02.webp",
@@ -670,7 +725,8 @@ EI.imgIndex = {
 "lic": "CC BY 2.0",
 "lu": "https://creativecommons.org/licenses/by/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Antique_1893_Silverplate_Pastry_Serving_Fork_from_1847_Rogers_Bros..jpg",
-"q": "antique silver fork"
+"q": "antique silver fork",
+"tv": "75ad4196"
 },
 "a2-p2-03": {
 "f": "a2-p2-03.webp",
@@ -682,7 +738,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Line_scan_photo_of_Shinkansen_N700A_Series_Set_G13_in_2017,_car_01.png",
-"q": "Shinkansen 0 series"
+"q": "Shinkansen 0 series",
+"tv": "2d9c1276"
 },
 "a2-p2-04": {
 "f": "a2-p2-04.webp",
@@ -694,7 +751,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "http://creativecommons.org/licenses/by-sa/3.0/",
 "src": "https://commons.wikimedia.org/wiki/File:Post-it.jpg",
-"q": "Post-it notes"
+"q": "Post-it notes",
+"tv": "56f5d600"
 },
 "a2-p2-05": {
 "f": "a2-p2-05.webp",
@@ -706,7 +764,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Florence_Nightingale._Coloured_lithograph._Wellcome_V0006579.jpg",
-"q": "Florence Nightingale Scutari"
+"q": "Florence Nightingale Scutari",
+"tv": "3101121b"
 },
 "a2-p2-06": {
 "f": "a2-p2-06.webp",
@@ -718,7 +777,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 2.5",
 "lu": "https://creativecommons.org/licenses/by-sa/2.5",
 "src": "https://commons.wikimedia.org/wiki/File:Grameen.JPG",
-"q": "Grameen Bank Bangladesh"
+"q": "Grameen Bank Bangladesh",
+"tv": "1ed1fb8e"
 },
 "a2-p2-07": {
 "f": "a2-p2-07.webp",
@@ -730,7 +790,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "https://creativecommons.org/licenses/by-sa/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:Ferris_wheel_Nice_Dec_2008_a.jpg",
-"q": "Ferris Wheel 1893 Chicago"
+"q": "Ferris Wheel 1893 Chicago",
+"tv": "142e82ba"
 },
 "a2-p2-08": {
 "f": "a2-p2-08.webp",
@@ -742,7 +803,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Spider_ballooning_structures.png",
-"q": "spider ballooning"
+"q": "spider ballooning",
+"tv": "4c8bb6ba"
 },
 "a2-p2-09": {
 "f": "a2-p2-09.webp",
@@ -754,7 +816,8 @@ EI.imgIndex = {
 "lic": "CC BY 2.0",
 "lu": "https://creativecommons.org/licenses/by/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Cherokee_Heritage_Center_-_New_Hope_Church_-_Bible_pages_in_Cherokee_script_(2015-05-27_14.09.31_by_Wesley_Fryer).jpg",
-"q": "Cherokee syllabary"
+"q": "Cherokee syllabary",
+"tv": "2b0e27f5"
 },
 "a2-p2-10": {
 "f": "a2-p2-10.webp",
@@ -766,7 +829,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 2.0",
 "lu": "https://creativecommons.org/licenses/by-sa/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Boeing_Air_Transport_air_hostess_uniform_(6202788516).jpg",
-"q": "Ellen Church stewardess 1930"
+"q": "Ellen Church stewardess 1930",
+"tv": "badba0cb"
 },
 "a2-p2-11": {
 "f": "a2-p2-11.webp",
@@ -778,7 +842,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 2.0",
 "lu": "https://creativecommons.org/licenses/by-sa/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:HM_Fort_Roughs_a.k.a._Principality_Of_Sealand_-_geograph.org.uk_-_1325728.jpg",
-"q": "Roughs Tower Sealand fort"
+"q": "Roughs Tower Sealand fort",
+"tv": "23c5c525"
 },
 "a2-p2-12": {
 "f": "a2-p2-12.webp",
@@ -790,7 +855,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "https://creativecommons.org/licenses/by-sa/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:Quecreek_Mine_Rescue_Site.jpg",
-"q": "Quecreek mine | Quecreek"
+"q": "Quecreek mine | Quecreek",
+"tv": "597fcada"
 },
 "a2-p2-13": {
 "f": "a2-p2-13.webp",
@@ -802,7 +868,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Appert_Nicolas.jpg",
-"q": "Nicolas Appert"
+"q": "Nicolas Appert",
+"tv": "b97148e6"
 },
 "a2-p2-14": {
 "f": "a2-p2-14.webp",
@@ -814,7 +881,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Contre-jour_photograph_of_a_plastic_bag_with_sunlight_shining_through_in_the_countryside_of_Laos.jpg",
-"q": "plastic bag"
+"q": "plastic bag",
+"tv": "0edbd003"
 },
 "a2-p2-15": {
 "f": "a2-p2-15.webp",
@@ -826,7 +894,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Motorola_DynaTAC_8000X.png",
-"q": "Motorola DynaTAC 8000X"
+"q": "Motorola DynaTAC 8000X",
+"tv": "73094dc0"
 },
 "a2-p2-16": {
 "f": "a2-p2-16.webp",
@@ -838,7 +907,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Mount_Tambora_Volcano,_Sumbawa_Island,_Indonesia.jpg",
-"q": "Tambora volcano caldera"
+"q": "Tambora volcano caldera",
+"tv": "085b70d7"
 },
 "a2-p2-17": {
 "f": "a2-p2-17.webp",
@@ -850,7 +920,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Dick-kerr-ladies-st-helens-ladies.png",
-"q": "Dick, Kerr Ladies football"
+"q": "Dick, Kerr Ladies football",
+"tv": "7d8922b1"
 },
 "a2-p2-18": {
 "f": "a2-p2-18.webp",
@@ -862,7 +933,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:STS-125_and_STS-400_on_Launch_Pads.jpg",
-"q": "Hubble Space Telescope servicing mission"
+"q": "Hubble Space Telescope servicing mission",
+"tv": "80e20985"
 },
 "a2-p2-19": {
 "f": "a2-p2-19.webp",
@@ -874,7 +946,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Caruso_with_phonograph2.jpg",
-"q": "Enrico Caruso"
+"q": "Enrico Caruso",
+"tv": "d67bc5d2"
 },
 "a2-p2-20": {
 "f": "a2-p2-20.webp",
@@ -886,7 +959,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 2.5",
 "lu": "https://creativecommons.org/licenses/by-sa/2.5",
 "src": "https://commons.wikimedia.org/wiki/File:Evelyn-glennie.jpg",
-"q": "Evelyn Glennie"
+"q": "Evelyn Glennie",
+"tv": "49050d4d"
 },
 "a2-p2-21": {
 "f": "a2-p2-21.webp",
@@ -898,7 +972,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Roald_Amundsen_and_Helmer_Hanssen_make_observations_at_the_South_Pole,_1911_(6890566753,_restored_version).jpg",
-"q": "Roald Amundsen South Pole 1911"
+"q": "Roald Amundsen South Pole 1911",
+"tv": "15ebf6a3"
 },
 "a2-p2-22": {
 "f": "a2-p2-22.webp",
@@ -910,7 +985,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 2.0 ca",
 "lu": "https://creativecommons.org/licenses/by-sa/2.0/ca/deed.en",
 "src": "https://commons.wikimedia.org/wiki/File:Richard_Doll.jpg",
-"q": "Richard Doll"
+"q": "Richard Doll",
+"tv": "0d2ae761"
 },
 "a2-p2-23": {
 "f": "a2-p2-23.webp",
@@ -922,7 +998,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Empty_Frames_at_Isabella_Stewart_Gardner_Museum.jpg",
-"q": "Isabella Stewart Gardner Museum empty frame"
+"q": "Isabella Stewart Gardner Museum empty frame",
+"tv": "6e9cd974"
 },
 "a2-p2-24": {
 "f": "a2-p2-24.webp",
@@ -934,7 +1011,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Hubert_Cecil_Booth_Stra%C3%9Fenstaubsauger_von_1901.jpg",
-"q": "Hubert Cecil Booth"
+"q": "Hubert Cecil Booth",
+"tv": "52444b12"
 },
 "a2-p2-25": {
 "f": "a2-p2-25.webp",
@@ -946,7 +1024,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Jackie_Robinson,_Brooklyn_Dodgers,_1954.jpg",
-"q": "Jackie Robinson Brooklyn Dodgers"
+"q": "Jackie Robinson Brooklyn Dodgers",
+"tv": "465ace8a"
 },
 "a2-p2-26": {
 "f": "a2-p2-26.webp",
@@ -958,7 +1037,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Cam%C3%A9ra_cin%C3%A9matographe_35_mm_Lumi%C3%A8re_vue_de_face_(couvercle_objectif_ouvert)._On_voit_l%27obturateur_mobile_%C3%A0_disque_et_la_fen%C3%AAtre_de_cadrage_du_film.jpg",
-"q": "Lumière Cinématographe"
+"q": "Lumière Cinématographe",
+"tv": "18274f62"
 },
 "a2-p2-27": {
 "f": "a2-p2-27.webp",
@@ -970,7 +1050,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "http://creativecommons.org/licenses/by-sa/3.0/",
 "src": "https://commons.wikimedia.org/wiki/File:Treating_Mustela_putorius_furo.jpg",
-"q": "ferret"
+"q": "ferret",
+"tv": "1679b6e7"
 },
 "a2-p2-28": {
 "f": "a2-p2-28.webp",
@@ -982,7 +1063,8 @@ EI.imgIndex = {
 "lic": "CC BY 2.0",
 "lu": "https://creativecommons.org/licenses/by/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Alan_Shepard_and_his_golf_club_-_Apollo_14_(46953937601).jpg",
-"q": "Alan Shepard Apollo 14 golf"
+"q": "Alan Shepard Apollo 14 golf",
+"tv": "e450e541"
 },
 "a2-p2-29": {
 "f": "a2-p2-29.webp",
@@ -994,7 +1076,8 @@ EI.imgIndex = {
 "lic": "No restrictions",
 "lu": "https://www.flickr.com/commons/usage/",
 "src": "https://commons.wikimedia.org/wiki/File:Childs%27_rare_flowers,_vegetables,_and_fruits_(1913)_(20420365930).jpg",
-"q": "parcel post child 1913"
+"q": "parcel post child 1913",
+"tv": "7edc17c5"
 },
 "a2-p2-30": {
 "f": "a2-p2-30.webp",
@@ -1006,7 +1089,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 2.0",
 "lu": "https://creativecommons.org/licenses/by-sa/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Garden_Harvest_(2856386711).jpg",
-"q": "carrots vegetable garden harvest"
+"q": "carrots vegetable garden harvest",
+"tv": "c5589646"
 },
 "a2-p2-31": {
 "f": "a2-p2-31.webp",
@@ -1018,7 +1102,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 2.0",
 "lu": "https://creativecommons.org/licenses/by-sa/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Panhard_%26_Levassor,_BL_539,_London_to_Brighton_veteran_car_run_2013_(Crawley_paddock_-_geograph.org.uk_-_3730794).jpg",
-"q": "London to Brighton Veteran Car Run"
+"q": "London to Brighton Veteran Car Run",
+"tv": "3b9e6c5d"
 },
 "a2-p2-32": {
 "f": "a2-p2-32.webp",
@@ -1030,7 +1115,8 @@ EI.imgIndex = {
 "lic": "CC BY 2.0",
 "lu": "https://creativecommons.org/licenses/by/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Plante_display_Hockey_Hall_of_Fame.jpg",
-"q": "Jacques Plante goalie mask Hockey Hall of Fame"
+"q": "Jacques Plante goalie mask Hockey Hall of Fame",
+"tv": "3d814117"
 },
 "a2-p2-33": {
 "f": "a2-p2-33.webp",
@@ -1042,7 +1128,8 @@ EI.imgIndex = {
 "lic": "CC0",
 "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
 "src": "https://commons.wikimedia.org/wiki/File:Frankfurt_Kitchen,_Grete_Schutte-Lihotzky,_Vienna,_1928,_spruce,_linoleum,_aluminum,_ceramic_-_Germanisches_Nationalmuseum_-_Nuremberg,_Germany_-_DSC02409.jpg",
-"q": "Frankfurt kitchen Schütte-Lihotzky"
+"q": "Frankfurt kitchen Schütte-Lihotzky",
+"tv": "dfee0b2b"
 },
 "a2-p2-34": {
 "f": "a2-p2-34.webp",
@@ -1054,7 +1141,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Savoy_The_Strand_Londres_-_edited.jpg",
-"q": "Savoy Hotel London Strand entrance"
+"q": "Savoy Hotel London Strand entrance",
+"tv": "16784fde"
 },
 "a2-p2-35": {
 "f": "a2-p2-35.webp",
@@ -1066,7 +1154,8 @@ EI.imgIndex = {
 "lic": "CC0",
 "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
 "src": "https://commons.wikimedia.org/wiki/File:Shirley_Temple_star_(Hollywood_Walk_of_Fame_stars).jpg",
-"q": "Shirley Temple Hollywood Walk of Fame star"
+"q": "Shirley Temple Hollywood Walk of Fame star",
+"tv": "206e2295"
 },
 "a2-p2-36": {
 "f": "a2-p2-36.webp",
@@ -1078,7 +1167,8 @@ EI.imgIndex = {
 "lic": "CC0",
 "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
 "src": "https://commons.wikimedia.org/wiki/File:1959_Volvo_PV544.jpg",
-"q": "Volvo PV544 1959"
+"q": "Volvo PV544 1959",
+"tv": "30422a28"
 },
 "a2-p2-37": {
 "f": "a2-p2-37.webp",
@@ -1090,7 +1180,8 @@ EI.imgIndex = {
 "lic": "CC BY 4.0",
 "lu": "https://creativecommons.org/licenses/by/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:A_dental_chair_in_a_dentist_clinic_in_North_Carolina,_United_States.jpg",
-"q": "dentist chair | dentist"
+"q": "dentist chair | dentist",
+"tv": "7748b451"
 },
 "a2-p2-38": {
 "f": "a2-p2-38.webp",
@@ -1102,7 +1193,8 @@ EI.imgIndex = {
 "lic": "CC BY 3.0",
 "lu": "https://creativecommons.org/licenses/by/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:Vintage_London_Taxi_-_panoramio.jpg",
-"q": "vintage London taxi | London taxi"
+"q": "vintage London taxi | London taxi",
+"tv": "da69e960"
 },
 "a2-p2-39": {
 "f": "a2-p2-39.webp",
@@ -1114,7 +1206,8 @@ EI.imgIndex = {
 "lic": "CC BY 3.0",
 "lu": "https://creativecommons.org/licenses/by/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:Mumbai,_lavatoi_al_mahalaxmi_dhobi_ghat_05.jpg",
-"q": "Mahalaxmi Dhobi Ghat Mumbai"
+"q": "Mahalaxmi Dhobi Ghat Mumbai",
+"tv": "797fd1eb"
 },
 "a2-p3-01": {
 "f": "a2-p3-01.webp",
@@ -1126,7 +1219,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Pointing_and_calling,_JR_West_Osaka_Higashi_Line_train_driver_20260801.jpg",
-"q": "shisa kanko pointing and calling Japan station"
+"q": "shisa kanko pointing and calling Japan station",
+"tv": "e4d71b28"
 },
 "a2-p3-02": {
 "f": "a2-p3-02.webp",
@@ -1138,7 +1232,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Ebbinghaus2.jpg",
-"q": "Hermann Ebbinghaus"
+"q": "Hermann Ebbinghaus",
+"tv": "c9e111ff"
 },
 "a2-p3-03": {
 "f": "a2-p3-03.webp",
@@ -1150,7 +1245,8 @@ EI.imgIndex = {
 "lic": "CC BY 3.0",
 "lu": "https://creativecommons.org/licenses/by/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:De_Havilland_Comet_1_BOAC_Heathrow_1953.jpg",
-"q": "de Havilland Comet 1 BOAC"
+"q": "de Havilland Comet 1 BOAC",
+"tv": "f0409583"
 },
 "a2-p3-04": {
 "f": "a2-p3-04.webp",
@@ -1162,7 +1258,8 @@ EI.imgIndex = {
 "lic": "CC BY 2.0",
 "lu": "https://creativecommons.org/licenses/by/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Ikea_Frustration_(27879380013).jpg",
-"q": "flat pack furniture assembly"
+"q": "flat pack furniture assembly",
+"tv": "2ffb651d"
 },
 "a2-p3-05": {
 "f": "a2-p3-05.webp",
@@ -1174,7 +1271,8 @@ EI.imgIndex = {
 "lic": "CC BY 3.0",
 "lu": "https://creativecommons.org/licenses/by/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:Shinkansen_500_series_W2_formation.jpg",
-"q": "500 series Shinkansen"
+"q": "500 series Shinkansen",
+"tv": "08fc548a"
 },
 "a2-p3-06": {
 "f": "a2-p3-06.webp",
@@ -1186,7 +1284,8 @@ EI.imgIndex = {
 "lic": "CC BY 4.0",
 "lu": "https://creativecommons.org/licenses/by/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Malaysia_Federal_Highway_Traffic_Jam.jpg",
-"q": "traffic jam highway"
+"q": "traffic jam highway",
+"tv": "abbd9341"
 },
 "a2-p3-07": {
 "f": "a2-p3-07.webp",
@@ -1198,7 +1297,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "https://creativecommons.org/licenses/by-sa/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:Swiss_cheese_model_of_accident_causation.png",
-"q": "Swiss cheese model"
+"q": "Swiss cheese model",
+"tv": "edd33ab0"
 },
 "a2-p3-08": {
 "f": "a2-p3-08.webp",
@@ -1210,7 +1310,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Emu_1_-_Tidbinbilla.jpg",
-"q": "emu Dromaius"
+"q": "emu Dromaius",
+"tv": "204a69e2"
 },
 "a2-p3-09": {
 "f": "a2-p3-09.webp",
@@ -1222,7 +1323,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Common_pigeon_at_Waterlow_Park,_London_01.jpg",
-"q": "Columba livia rock dove"
+"q": "Columba livia rock dove",
+"tv": "eafc56ed"
 },
 "a2-p3-10": {
 "f": "a2-p3-10.webp",
@@ -1234,7 +1336,8 @@ EI.imgIndex = {
 "lic": "CC BY 4.0",
 "lu": "https://creativecommons.org/licenses/by/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Approximately_30_Gros_Michel_Bananas.jpg",
-"q": "Gros Michel banana"
+"q": "Gros Michel banana",
+"tv": "de9f4eda"
 },
 "a2-p3-11": {
 "f": "a2-p3-11.webp",
@@ -1246,7 +1349,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "https://creativecommons.org/licenses/by-sa/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:China_Airlines_%E4%B8%AD%E8%8F%AF%E8%88%AA%E7%A9%BA_meal_food_tray_n_food_box_n_white_drinking_cup_Feb-2013.JPG",
-"q": "airline meal tray"
+"q": "airline meal tray",
+"tv": "60f7f907"
 },
 "a2-p3-12": {
 "f": "a2-p3-12.webp",
@@ -1258,7 +1362,8 @@ EI.imgIndex = {
 "lic": "CC BY 2.0",
 "lu": "https://creativecommons.org/licenses/by/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Dabbawala.jpg",
-"q": "Mumbai dabbawala"
+"q": "Mumbai dabbawala",
+"tv": "ba67d274"
 },
 "a2-p3-13": {
 "f": "a2-p3-13.webp",
@@ -1270,7 +1375,8 @@ EI.imgIndex = {
 "lic": "CC BY 3.0",
 "lu": "https://creativecommons.org/licenses/by/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:Red_feather_macro_detail_(211934581).jpg",
-"q": "feather macro | feather"
+"q": "feather macro | feather",
+"tv": "2b82902b"
 },
 "a2-p3-14": {
 "f": "a2-p3-14.webp",
@@ -1282,7 +1388,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Warren_Gamaliel_Harding,_1865-1923,_three-quarters_length,_speaking_into_funnel_microphone,_making_voice_recording_LCCN2006689846.jpg",
-"q": "voice recording microphone"
+"q": "voice recording microphone",
+"tv": "cd8d4dbc"
 },
 "a2-p3-15": {
 "f": "a2-p3-15.webp",
@@ -1294,7 +1401,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Erasto_Mpemba_(1963).jpg",
-"q": "Erasto Mpemba"
+"q": "Erasto Mpemba",
+"tv": "9ab6afe3"
 },
 "a2-p3-16": {
 "f": "a2-p3-16.webp",
@@ -1306,7 +1414,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Manhattan_at_night_north_of_Rockefeller_Center_(11226).jpg",
-"q": "Citigroup Center New York"
+"q": "Citigroup Center New York",
+"tv": "1164ed49"
 },
 "a2-p3-17": {
 "f": "a2-p3-17.webp",
@@ -1318,7 +1427,8 @@ EI.imgIndex = {
 "lic": "CC0",
 "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
 "src": "https://commons.wikimedia.org/wiki/File:Remington_No._1_typewriter,_made_by_Remington_%26_Songs,_Ilion,_NY,_1873-1878,_the_first_Sholes_%26_Glidden_model_typewriter_made_by_Remington_-_Wisconsin_Historical_Museum_-_DSC02806.JPG",
-"q": "Sholes and Glidden typewriter"
+"q": "Sholes and Glidden typewriter",
+"tv": "e077ab7f"
 },
 "a2-p3-18": {
 "f": "a2-p3-18.webp",
@@ -1330,7 +1440,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:TankerSchenectady.jpg",
-"q": "Schenectady tanker"
+"q": "Schenectady tanker",
+"tv": "da660e45"
 },
 "a2-p3-19": {
 "f": "a2-p3-19.webp",
@@ -1342,7 +1453,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:TX_Series-2000-2669_Route-map.jpg",
-"q": "TX-2000 series train | Tsukuba Express TX"
+"q": "TX-2000 series train | Tsukuba Express TX",
+"tv": "4966d9df"
 },
 "a2-p3-20": {
 "f": "a2-p3-20.webp",
@@ -1354,7 +1466,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Martin_Van_Buren_by_Mathew_Brady_c1855-58_sepia_original_restored.jpg",
-"q": "Martin Van Buren"
+"q": "Martin Van Buren",
+"tv": "4c67e96d"
 },
 "b1-p1-01": {
 "f": "b1-p1-01.webp",
@@ -1366,7 +1479,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Wicked_Bible_(1631_KJV).png",
-"q": "Wicked Bible 1631"
+"q": "Wicked Bible 1631",
+"tv": "aef1a369"
 },
 "b1-p1-02": {
 "f": "b1-p1-02.webp",
@@ -1378,7 +1492,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Semper_Augustus_Tulip_17th_century.jpg",
-"q": "Semper Augustus tulip"
+"q": "Semper Augustus tulip",
+"tv": "8851e593"
 },
 "b1-p1-03": {
 "f": "b1-p1-03.webp",
@@ -1390,7 +1505,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Broadwick_street_pump_and_John_Snow_pub.jpg",
-"q": "John Snow Broad Street pump"
+"q": "John Snow Broad Street pump",
+"tv": "f55da549"
 },
 "b1-p1-04": {
 "f": "b1-p1-04.webp",
@@ -1402,7 +1518,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Crossness_Pumping_Station_20250921_112646.jpg",
-"q": "Joseph Bazalgette Crossness Pumping Station"
+"q": "Joseph Bazalgette Crossness Pumping Station",
+"tv": "966c4067"
 },
 "b1-p1-05": {
 "f": "b1-p1-05.webp",
@@ -1414,7 +1531,8 @@ EI.imgIndex = {
 "lic": "No restrictions",
 "lu": "https://www.flickr.com/commons/usage/",
 "src": "https://commons.wikimedia.org/wiki/File:Ernest_Shackleton_and_Frank_Worsley_watching_the_ice_breaking_up_around_the_Endurance_encased_in_ice_1915.jpg",
-"q": "Endurance ship ice Shackleton"
+"q": "Endurance ship ice Shackleton",
+"tv": "ebbbf719"
 },
 "b1-p1-06": {
 "f": "b1-p1-06.webp",
@@ -1426,7 +1544,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Sanfranciscoearthquake1906.jpg",
-"q": "1906 San Francisco earthquake"
+"q": "1906 San Francisco earthquake",
+"tv": "60466faf"
 },
 "b1-p1-07": {
 "f": "b1-p1-07.webp",
@@ -1438,7 +1557,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:06171b_UK_Outer_Hebrides_Stornoway_-_Lews_Castle_grounds_-_Lewis_Chess_men_(detail)_V-P.jpg",
-"q": "Lewis chessmen"
+"q": "Lewis chessmen",
+"tv": "ff47427a"
 },
 "b1-p1-08": {
 "f": "b1-p1-08.webp",
@@ -1450,7 +1570,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Greyfriars_Bobby_Statue_Edinburgh.jpg",
-"q": "Greyfriars Bobby fountain statue Edinburgh"
+"q": "Greyfriars Bobby fountain statue Edinburgh",
+"tv": "4f1b7db0"
 },
 "b1-p1-09": {
 "f": "b1-p1-09.webp",
@@ -1462,7 +1583,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "http://creativecommons.org/licenses/by-sa/3.0/",
 "src": "https://commons.wikimedia.org/wiki/File:Shukhov_tower_shabolovka_moscow_02.jpg",
-"q": "Shukhov radio tower Shabolovka Moscow"
+"q": "Shukhov radio tower Shabolovka Moscow",
+"tv": "4b96f517"
 },
 "b1-p1-10": {
 "f": "b1-p1-10.webp",
@@ -1474,7 +1596,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Apollo_13_Flown_Silver_Robbins_Medallion_(SN-354).jpg",
-"q": "Apollo 13"
+"q": "Apollo 13",
+"tv": "eb35bf03"
 },
 "b1-p1-11": {
 "f": "b1-p1-11.webp",
@@ -1486,7 +1609,8 @@ EI.imgIndex = {
 "lic": "CC BY 2.0",
 "lu": "https://creativecommons.org/licenses/by/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:US_Airways_Flight_1549_(N106US)_after_crashing_into_the_Hudson_River_(crop_1).jpg",
-"q": "US Airways Flight 1549 Hudson"
+"q": "US Airways Flight 1549 Hudson",
+"tv": "9d90bf2e"
 },
 "b1-p1-12": {
 "f": "b1-p1-12.webp",
@@ -1498,7 +1622,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 2.0",
 "lu": "https://creativecommons.org/licenses/by-sa/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Dr_Rosalind_Franklin_and_Photo_51_-_geograph.org.uk_-_3258777.jpg",
-"q": "Photo 51 Rosalind Franklin"
+"q": "Photo 51 Rosalind Franklin",
+"tv": "f7f5241c"
 },
 "b1-p1-13": {
 "f": "b1-p1-13.webp",
@@ -1510,7 +1635,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Minitel_B1_terminal_1986_02.JPG",
-"q": "Minitel terminal"
+"q": "Minitel terminal",
+"tv": "cb37c50d"
 },
 "b1-p1-14": {
 "f": "b1-p1-14.webp",
@@ -1522,7 +1648,8 @@ EI.imgIndex = {
 "lic": "CC BY 2.5",
 "lu": "https://creativecommons.org/licenses/by/2.5",
 "src": "https://commons.wikimedia.org/wiki/File:NAMA_Machine_d%27Anticyth%C3%A8re_1.jpg",
-"q": "Antikythera mechanism"
+"q": "Antikythera mechanism",
+"tv": "f1452de7"
 },
 "b1-p1-15": {
 "f": "b1-p1-15.webp",
@@ -1534,7 +1661,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Kangchenjunga_Mountain_view_from_Darjeeling.jpg",
-"q": "Kangchenjunga mountain from Darjeeling"
+"q": "Kangchenjunga mountain from Darjeeling",
+"tv": "b9e5f4ab"
 },
 "b1-p1-16": {
 "f": "b1-p1-16.webp",
@@ -1546,7 +1674,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:BostonMolassesDisaster.jpg",
-"q": "Boston molasses disaster 1919"
+"q": "Boston molasses disaster 1919",
+"tv": "051ccb4a"
 },
 "b1-p1-17": {
 "f": "b1-p1-17.webp",
@@ -1558,7 +1687,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Orson_Welles_War_of_the_Worlds_1938.jpg",
-"q": "War of the Worlds Orson Welles radio 1938"
+"q": "War of the Worlds Orson Welles radio 1938",
+"tv": "4fb6ab4a"
 },
 "b1-p1-18": {
 "f": "b1-p1-18.webp",
@@ -1570,7 +1700,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Cottingley_Fairies_5.jpg",
-"q": "Cottingley Fairies"
+"q": "Cottingley Fairies",
+"tv": "eb5bc47b"
 },
 "b1-p1-19": {
 "f": "b1-p1-19.webp",
@@ -1582,7 +1713,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Villa_diodati_2008.07.27_rg_5.JPG",
-"q": "Villa Diodati"
+"q": "Villa Diodati",
+"tv": "b6b51f0f"
 },
 "b1-p1-20": {
 "f": "b1-p1-20.webp",
@@ -1594,7 +1726,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Piggly_Wiggly_store,_1918.png",
-"q": "Piggly Wiggly store 1918"
+"q": "Piggly Wiggly store 1918",
+"tv": "beb6b015"
 },
 "b1-p1-21": {
 "f": "b1-p1-21.webp",
@@ -1606,7 +1739,8 @@ EI.imgIndex = {
 "lic": "CC0",
 "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
 "src": "https://commons.wikimedia.org/wiki/File:Copper-Riveted_Blue_Jeans_--_after_1873_(53745883086).jpg",
-"q": "Levi Strauss jeans rivets"
+"q": "Levi Strauss jeans rivets",
+"tv": "312dfe75"
 },
 "b1-p1-22": {
 "f": "b1-p1-22.webp",
@@ -1618,7 +1752,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Currywurst_Stand_Berlin.jpg",
-"q": "Currywurst Berlin stand"
+"q": "Currywurst Berlin stand",
+"tv": "dde87d78"
 },
 "b1-p1-23": {
 "f": "b1-p1-23.webp",
@@ -1630,7 +1765,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "https://creativecommons.org/licenses/by-sa/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:South_Africa-Cullinan_Premier_Mine02.jpg",
-"q": "Cullinan Diamond"
+"q": "Cullinan Diamond",
+"tv": "db27d9d0"
 },
 "b1-p1-24": {
 "f": "b1-p1-24.webp",
@@ -1642,7 +1778,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 2.0",
 "lu": "https://creativecommons.org/licenses/by-sa/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Bust_of_Kate_Sheppard_(18947810723).jpg",
-"q": "Kate Sheppard"
+"q": "Kate Sheppard",
+"tv": "ec82c198"
 },
 "b1-p1-25": {
 "f": "b1-p1-25.webp",
@@ -1654,7 +1791,8 @@ EI.imgIndex = {
 "lic": "No restrictions",
 "lu": "https://www.flickr.com/commons/usage/",
 "src": "https://commons.wikimedia.org/wiki/File:Jarrow_Marchers_en_route_to_London_(3084877308).jpg",
-"q": "Jarrow March 1936"
+"q": "Jarrow March 1936",
+"tv": "8f55598f"
 },
 "b1-p1-26": {
 "f": "b1-p1-26.webp",
@@ -1666,7 +1804,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Ellis_Island_hospital_window_mural_(01897).jpg",
-"q": "Ellis Island immigrants"
+"q": "Ellis Island immigrants",
+"tv": "64a4f54b"
 },
 "b1-p1-27": {
 "f": "b1-p1-27.webp",
@@ -1678,7 +1817,8 @@ EI.imgIndex = {
 "lic": "CC BY 2.0",
 "lu": "https://creativecommons.org/licenses/by/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Bannister_and_Landy.jpg",
-"q": "Roger Bannister four minute mile 1954"
+"q": "Roger Bannister four minute mile 1954",
+"tv": "65a38261"
 },
 "b1-p1-28": {
 "f": "b1-p1-28.webp",
@@ -1690,7 +1830,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Helen_Keller_with_Anne_Sullivan_in_July_1888.jpg",
-"q": "Helen Keller Anne Sullivan"
+"q": "Helen Keller Anne Sullivan",
+"tv": "852ae09a"
 },
 "b1-p1-29": {
 "f": "b1-p1-29.webp",
@@ -1702,7 +1843,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Racknitz_-_The_Turk_1.jpg",
-"q": "Mechanical Turk chess | chess automaton"
+"q": "Mechanical Turk chess | chess automaton",
+"tv": "8143f918"
 },
 "b1-p1-30": {
 "f": "b1-p1-30.webp",
@@ -1714,7 +1856,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 2.0",
 "lu": "https://creativecommons.org/licenses/by-sa/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Finnish_Air_Force_Hawker_Hurricane_warbird_and_US_Navy_T-6_Texan_warbird_in_flight_over_Finland.jpg",
-"q": "AT-6 Texan aircraft"
+"q": "AT-6 Texan aircraft",
+"tv": "0736574b"
 },
 "b1-p1-31": {
 "f": "b1-p1-31.webp",
@@ -1726,7 +1869,8 @@ EI.imgIndex = {
 "lic": "CC BY 4.0",
 "lu": "https://creativecommons.org/licenses/by/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:80_Hill_Top_Farm,_The_World_of_Beatrix_Potter_(Bowness-on-Windermere).jpg",
-"q": "Hill Top Beatrix Potter"
+"q": "Hill Top Beatrix Potter",
+"tv": "f266c5ce"
 },
 "b1-p1-32": {
 "f": "b1-p1-32.webp",
@@ -1738,7 +1882,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Stanislaw-jewgrafowitsch-petrow-2016.jpg",
-"q": "Stanislav Petrov"
+"q": "Stanislav Petrov",
+"tv": "6ea56803"
 },
 "b1-p1-33": {
 "f": "b1-p1-33.webp",
@@ -1750,7 +1895,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:SS_Montrose.jpg",
-"q": "SS Montrose 1910 Crippen"
+"q": "SS Montrose 1910 Crippen",
+"tv": "3a397d96"
 },
 "b1-p1-34": {
 "f": "b1-p1-34.webp",
@@ -1762,7 +1908,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Fresh_made_bread_05.jpg",
-"q": "sliced bread loaf | sliced bread"
+"q": "sliced bread loaf | sliced bread",
+"tv": "ae704e34"
 },
 "b1-p1-35": {
 "f": "b1-p1-35.webp",
@@ -1774,7 +1921,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 2.0",
 "lu": "https://creativecommons.org/licenses/by-sa/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Rugby_School_-_Dunchurch_Road,_Rugby_-_statue_of_William_Webb_Ellis_(33132279464).jpg",
-"q": "William Webb Ellis rugby plaque"
+"q": "William Webb Ellis rugby plaque",
+"tv": "ec23ec73"
 },
 "b1-p1-36": {
 "f": "b1-p1-36.webp",
@@ -1786,7 +1934,8 @@ EI.imgIndex = {
 "lic": "CC BY 2.5",
 "lu": "https://creativecommons.org/licenses/by/2.5",
 "src": "https://commons.wikimedia.org/wiki/File:Waggle_dance_-_BEL.png",
-"q": "honey bee waggle dance"
+"q": "honey bee waggle dance",
+"tv": "a0122c96"
 },
 "b1-p1-37": {
 "f": "b1-p1-37.webp",
@@ -1798,7 +1947,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Portrait_of_Thomas_Cook_(4674343).jpg",
-"q": "Thomas Cook"
+"q": "Thomas Cook",
+"tv": "2e2f024c"
 },
 "b1-p1-38": {
 "f": "b1-p1-38.webp",
@@ -1810,7 +1960,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Guidem_michelin_1900.jpg",
-"q": "Michelin Guide 1900"
+"q": "Michelin Guide 1900",
+"tv": "c00262e1"
 },
 "b1-p1-39": {
 "f": "b1-p1-39.webp",
@@ -1822,7 +1973,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Two_women_operating_ENIAC.gif",
-"q": "ENIAC programmers"
+"q": "ENIAC programmers",
+"tv": "acca9ca2"
 },
 "b1-p1-40": {
 "f": "b1-p1-40.webp",
@@ -1834,7 +1986,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Replica_of_Apollo-Skylab_spacesuit_(A7L)_on_display_at_NMST.jpg",
-"q": "Apollo A7L spacesuit"
+"q": "Apollo A7L spacesuit",
+"tv": "f20a34ed"
 },
 "b1-p1-41": {
 "f": "b1-p1-41.webp",
@@ -1846,7 +1999,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Somniosus_microcephalus_okeanos.jpg",
-"q": "Greenland shark Somniosus microcephalus"
+"q": "Greenland shark Somniosus microcephalus",
+"tv": "ec837c1c"
 },
 "b1-p1-42": {
 "f": "b1-p1-42.webp",
@@ -1858,7 +2012,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Gertrude_Ederle_traverse_la_Manche_(ao%C3%BBt_1926).jpg",
-"q": "Gertrude Ederle 1926"
+"q": "Gertrude Ederle 1926",
+"tv": "d55bf896"
 },
 "b1-p1-43": {
 "f": "b1-p1-43.webp",
@@ -1870,7 +2025,8 @@ EI.imgIndex = {
 "lic": "CC BY 2.5",
 "lu": "https://creativecommons.org/licenses/by/2.5",
 "src": "https://commons.wikimedia.org/wiki/File:2004-02-25_-_16_-_Von_Trapp_Family_Lodge,_Stowe.jpg",
-"q": "Trapp Family Lodge | Salzburg view"
+"q": "Trapp Family Lodge | Salzburg view",
+"tv": "93befedb"
 },
 "b1-p1-44": {
 "f": "b1-p1-44.webp",
@@ -1882,7 +2038,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "http://creativecommons.org/licenses/by-sa/3.0/",
 "src": "https://commons.wikimedia.org/wiki/File:Chapel2.jpg",
-"q": "Silent Night chapel Oberndorf"
+"q": "Silent Night chapel Oberndorf",
+"tv": "7aa245cf"
 },
 "b1-p1-45": {
 "f": "b1-p1-45.webp",
@@ -1894,7 +2051,8 @@ EI.imgIndex = {
 "lic": "CC BY 2.0",
 "lu": "https://creativecommons.org/licenses/by/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:20_Point_Akira_Yoshizawa%27s_Sunflower.jpg",
-"q": "Akira Yoshizawa origami"
+"q": "Akira Yoshizawa origami",
+"tv": "763bf8bd"
 },
 "b1-p1-46": {
 "f": "b1-p1-46.webp",
@@ -1906,7 +2064,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Barcode_scanner_for_customers_(supermarket).JPG",
-"q": "barcode scanner supermarket"
+"q": "barcode scanner supermarket",
+"tv": "837570bb"
 },
 "b1-p1-47": {
 "f": "b1-p1-47.webp",
@@ -1918,7 +2077,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Van_Halen_(1978).jpg",
-"q": "Van Halen 1978"
+"q": "Van Halen 1978",
+"tv": "de452701"
 },
 "b1-p1-48": {
 "f": "b1-p1-48.webp",
@@ -1930,7 +2090,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Wedding_of_Rainier_III,_Prince_of_Monaco,_and_Grace_Kelly_(2).jpg",
-"q": "Grace Kelly Prince Rainier"
+"q": "Grace Kelly Prince Rainier",
+"tv": "96ec11ae"
 },
 "b1-p1-49": {
 "f": "b1-p1-49.webp",
@@ -1942,7 +2103,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "https://creativecommons.org/licenses/by-sa/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_-_Dec_2008.jpg",
-"q": "Sydney Opera House"
+"q": "Sydney Opera House",
+"tv": "2fa01d72"
 },
 "b1-p1-50": {
 "f": "b1-p1-50.webp",
@@ -1954,7 +2116,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 2.0",
 "lu": "https://creativecommons.org/licenses/by-sa/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Starbucks_street_musician.jpg",
-"q": "Starbucks Pike Place original store"
+"q": "Starbucks Pike Place original store",
+"tv": "95fc9ee0"
 },
 "b1-p1-51": {
 "f": "b1-p1-51.webp",
@@ -1966,7 +2129,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:US_Marshals_with_Young_Ruby_Bridges_on_School_Steps.jpg",
-"q": "Ruby Bridges 1960"
+"q": "Ruby Bridges 1960",
+"tv": "1a2bf92c"
 },
 "b1-p1-52": {
 "f": "b1-p1-52.webp",
@@ -1978,7 +2142,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "http://creativecommons.org/licenses/by-sa/3.0/",
 "src": "https://commons.wikimedia.org/wiki/File:Reflex_hammer.jpg",
-"q": "reflex hammer"
+"q": "reflex hammer",
+"tv": "d357cc4a"
 },
 "b1-p2-01": {
 "f": "b1-p2-01.webp",
@@ -1990,7 +2155,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Atlantis_docked_to_MIR_-_GPN-2000-001315.jpg",
-"q": "Mir space station"
+"q": "Mir space station",
+"tv": "1536380c"
 },
 "b1-p2-02": {
 "f": "b1-p2-02.webp",
@@ -2002,7 +2168,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "https://creativecommons.org/licenses/by-sa/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:Copy_of_the_glider_O._Lilienthal_in_the_Deutsches_Museum._Munich,_Germany.jpg",
-"q": "Lilienthal Normalsegelapparat glider museum"
+"q": "Lilienthal Normalsegelapparat glider museum",
+"tv": "a8eb261c"
 },
 "b1-p2-03": {
 "f": "b1-p2-03.webp",
@@ -2014,7 +2181,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Around_the_world_in_seventy-two_days_and_six_hours_-_reception_of_Nellie_Bly_at_Jersey_City_on_the_completion_of_her_journey_LCCN99613984.jpg",
-"q": "Nellie Bly 1890"
+"q": "Nellie Bly 1890",
+"tv": "a898cb27"
 },
 "b1-p2-04": {
 "f": "b1-p2-04.webp",
@@ -2026,7 +2194,8 @@ EI.imgIndex = {
 "lic": "CC BY 2.0",
 "lu": "https://creativecommons.org/licenses/by/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Clay_Tablet_inscribed_with_Linear_B_script.jpg",
-"q": "Linear B clay tablet Knossos"
+"q": "Linear B clay tablet Knossos",
+"tv": "0d016e62"
 },
 "b1-p2-05": {
 "f": "b1-p2-05.webp",
@@ -2038,7 +2207,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Lascaux_painting.jpg",
-"q": "Lascaux cave painting"
+"q": "Lascaux cave painting",
+"tv": "ef5efd4c"
 },
 "b1-p2-06": {
 "f": "b1-p2-06.webp",
@@ -2050,7 +2220,8 @@ EI.imgIndex = {
 "lic": "CC BY 4.0",
 "lu": "https://creativecommons.org/licenses/by/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Newgate_Prison,_Inner_Court,_18th_century._Wellcome_L0001330.jpg",
-"q": "Newgate Prison London 18th century"
+"q": "Newgate Prison London 18th century",
+"tv": "cb75ee10"
 },
 "b1-p2-07": {
 "f": "b1-p2-07.webp",
@@ -2062,7 +2233,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Great_Fire_London.jpg",
-"q": "Great Fire of London 1666 painting"
+"q": "Great Fire of London 1666 painting",
+"tv": "d2ef4c1e"
 },
 "b1-p2-08": {
 "f": "b1-p2-08.webp",
@@ -2074,7 +2246,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Currier_and_Ives_Brooklyn_Bridge2.jpg",
-"q": "Brooklyn Bridge 1883"
+"q": "Brooklyn Bridge 1883",
+"tv": "0bb18f8e"
 },
 "b1-p2-09": {
 "f": "b1-p2-09.webp",
@@ -2086,7 +2259,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Clarence_Birdseye_1930.jpg",
-"q": "Clarence Birdseye"
+"q": "Clarence Birdseye",
+"tv": "d93fafa6"
 },
 "b1-p2-10": {
 "f": "b1-p2-10.webp",
@@ -2098,7 +2272,8 @@ EI.imgIndex = {
 "lic": "CC0",
 "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
 "src": "https://commons.wikimedia.org/wiki/File:Luz_Long_and_Jesse_Owens.png",
-"q": "Jesse Owens Luz Long 1936"
+"q": "Jesse Owens Luz Long 1936",
+"tv": "f7c34681"
 },
 "b1-p2-11": {
 "f": "b1-p2-11.webp",
@@ -2110,7 +2285,8 @@ EI.imgIndex = {
 "lic": "CC0",
 "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
 "src": "https://commons.wikimedia.org/wiki/File:A_gray_wolf_being_radio-collared.jpg",
-"q": "gray wolf Yellowstone"
+"q": "gray wolf Yellowstone",
+"tv": "f89af6c3"
 },
 "b1-p2-12": {
 "f": "b1-p2-12.webp",
@@ -2122,7 +2298,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Ford_assembly_line_-_1913.jpg",
-"q": "Ford Highland Park assembly line"
+"q": "Ford Highland Park assembly line",
+"tv": "a77f75bf"
 },
 "b1-p2-13": {
 "f": "b1-p2-13.webp",
@@ -2134,7 +2311,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 2.0",
 "lu": "https://creativecommons.org/licenses/by-sa/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Susan_Jocelyn_Bell_(Burnell),_1967.jpg",
-"q": "Jocelyn Bell Burnell"
+"q": "Jocelyn Bell Burnell",
+"tv": "aa572cd8"
 },
 "b1-p2-14": {
 "f": "b1-p2-14.webp",
@@ -2146,7 +2324,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Veryovkina_cave._Babatunda_pit.jpg",
-"q": "Veryovkina cave"
+"q": "Veryovkina cave",
+"tv": "ffcb7ab2"
 },
 "b1-p2-15": {
 "f": "b1-p2-15.webp",
@@ -2158,7 +2337,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Reggio_Calabria_-_Museo_archeologico_nazionale_-_Bronzi_di_Riace_-_01.jpg",
-"q": "Riace bronzes Reggio Calabria museum"
+"q": "Riace bronzes Reggio Calabria museum",
+"tv": "b09645a9"
 },
 "b1-p2-16": {
 "f": "b1-p2-16.webp",
@@ -2170,7 +2350,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 2.0",
 "lu": "https://creativecommons.org/licenses/by-sa/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Vintage_Television_Collection-_Motorola_Porthole_%22Suitcase%22_7-Inch_Television_Set,_Uses_Electrostatic_Deflection,_Missing_Antenna_Housed_in_Cover_(Typical_of_These_Sets),_Very_Good_Condition,_Circa_1949_(8607935946).jpg",
-"q": "vintage television set | old television"
+"q": "vintage television set | old television",
+"tv": "d90118ec"
 },
 "b1-p2-17": {
 "f": "b1-p2-17.webp",
@@ -2182,7 +2363,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Election_room_at_Z%C5%A0_Ohradn%C3%AD_in_Michle,_Prague.jpg",
-"q": "polling booth | ballot box"
+"q": "polling booth | ballot box",
+"tv": "385e23de"
 },
 "b1-p2-18": {
 "f": "b1-p2-18.webp",
@@ -2194,7 +2376,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Mesin_Ketik_Klasik_(Typewriter).jpg",
-"q": "manual typewriter | typewriter"
+"q": "manual typewriter | typewriter",
+"tv": "e1204873"
 },
 "b1-p2-19": {
 "f": "b1-p2-19.webp",
@@ -2206,7 +2389,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 2.5",
 "lu": "https://creativecommons.org/licenses/by-sa/2.5",
 "src": "https://commons.wikimedia.org/wiki/File:Streichholz.jpg",
-"q": "matches | matchbox"
+"q": "matches | matchbox",
+"tv": "ad3b6d7c"
 },
 "b1-p2-20": {
 "f": "b1-p2-20.webp",
@@ -2218,7 +2402,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Industries_of_War_-_Baking_Powder_-_MANUFACTUING_K.C._BAKING_POWDER._K.C._Baking_power_manufactured_by_the_Jacques_Manufacturing_Company,_CHICAGO,_Illinois._No_1_can_used_principally_by_the_A.E.F_-_NARA_-_31485967.jpg",
-"q": "baking powder can | baking soda | muffins"
+"q": "baking powder can | baking soda | muffins",
+"tv": "301e3c7f"
 },
 "b1-p2-21": {
 "f": "b1-p2-21.webp",
@@ -2230,7 +2415,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:SnowflakesWilsonBentley.jpg",
-"q": "Wilson Bentley snowflake photographs plate"
+"q": "Wilson Bentley snowflake photographs plate",
+"tv": "63e1836c"
 },
 "b1-p2-22": {
 "f": "b1-p2-22.webp",
@@ -2242,7 +2428,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:SRI_Shakey_robot,_1969,_Computer_History_Museum.jpg",
-"q": "Shakey the robot"
+"q": "Shakey the robot",
+"tv": "29fc4052"
 },
 "b1-p2-23": {
 "f": "b1-p2-23.webp",
@@ -2254,7 +2441,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "https://creativecommons.org/licenses/by-sa/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:Macro_YKK_Zipper.jpg",
-"q": "zipper macro | zipper"
+"q": "zipper macro | zipper",
+"tv": "543fddef"
 },
 "b1-p2-24": {
 "f": "b1-p2-24.webp",
@@ -2266,7 +2454,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Vintage_diamond_engagement_ring.jpg",
-"q": "vintage diamond engagement ring"
+"q": "vintage diamond engagement ring",
+"tv": "470af507"
 },
 "b1-p2-25": {
 "f": "b1-p2-25.webp",
@@ -2278,7 +2467,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "http://creativecommons.org/licenses/by-sa/3.0/",
 "src": "https://commons.wikimedia.org/wiki/File:England_expects...retouched.jpg",
-"q": "signal flags HMS Victory England expects"
+"q": "signal flags HMS Victory England expects",
+"tv": "7c93d1b4"
 },
 "b1-p2-26": {
 "f": "b1-p2-26.webp",
@@ -2290,7 +2480,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Altered_Fingerprints_of_Alvin_Karpis.jpg",
-"q": "fingerprints | fingerprint"
+"q": "fingerprints | fingerprint",
+"tv": "291f9964"
 },
 "b1-p2-27": {
 "f": "b1-p2-27.webp",
@@ -2302,7 +2493,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "https://creativecommons.org/licenses/by-sa/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:Dance-o-mat_47.JPG",
-"q": "Dance-O-Mat Christchurch"
+"q": "Dance-O-Mat Christchurch",
+"tv": "554f08a3"
 },
 "b1-p2-28": {
 "f": "b1-p2-28.webp",
@@ -2314,7 +2506,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 2.0",
 "lu": "https://creativecommons.org/licenses/by-sa/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:The_former_Woodhorn_Colliery_-_geograph.org.uk_-_3478558.jpg",
-"q": "Woodhorn colliery | Ashington colliery"
+"q": "Woodhorn colliery | Ashington colliery",
+"tv": "893b4cc8"
 },
 "b1-p2-29": {
 "f": "b1-p2-29.webp",
@@ -2326,7 +2519,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:079_Herd_of_African_bush_elephants_drinking_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
-"q": "African elephant herd | African elephant"
+"q": "African elephant herd | African elephant",
+"tv": "3bac5224"
 },
 "b1-p2-30": {
 "f": "b1-p2-30.webp",
@@ -2338,7 +2532,8 @@ EI.imgIndex = {
 "lic": "CC BY 4.0",
 "lu": "https://creativecommons.org/licenses/by/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Sullivan_Street_Sign_001.jpg",
-"q": "Sullivan Street Greenwich Village New York"
+"q": "Sullivan Street Greenwich Village New York",
+"tv": "527120f5"
 },
 "b1-p3-01": {
 "f": "b1-p3-01.webp",
@@ -2350,7 +2545,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Simpsons_paradox_-_animation.gif",
-"q": "Simpson paradox"
+"q": "Simpson paradox",
+"tv": "84e761d0"
 },
 "b1-p3-02": {
 "f": "b1-p3-02.webp",
@@ -2362,7 +2558,8 @@ EI.imgIndex = {
 "lic": "CC BY 3.0",
 "lu": "https://creativecommons.org/licenses/by/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:Benford_Karoubi_2009.png",
-"q": "Benford law distribution"
+"q": "Benford law distribution",
+"tv": "bc806c1e"
 },
 "b1-p3-03": {
 "f": "b1-p3-03.webp",
@@ -2374,7 +2571,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Carlton%27s_Monty_Hall_Problem_Simple_Solution_Decision_Tree.png",
-"q": "Monty Hall problem doors goat"
+"q": "Monty Hall problem doors goat",
+"tv": "b33d41c1"
 },
 "b1-p3-04": {
 "f": "b1-p3-04.webp",
@@ -2386,7 +2584,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 2.5",
 "lu": "https://creativecommons.org/licenses/by-sa/2.5",
 "src": "https://commons.wikimedia.org/wiki/File:Lemon.jpg",
-"q": "lemon juice"
+"q": "lemon juice",
+"tv": "786e46b7"
 },
 "b1-p3-05": {
 "f": "b1-p3-05.webp",
@@ -2398,7 +2597,8 @@ EI.imgIndex = {
 "lic": "CC0",
 "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
 "src": "https://commons.wikimedia.org/wiki/File:Roasted-Marshmallow.jpg",
-"q": "roasted marshmallow | marshmallow campfire"
+"q": "roasted marshmallow | marshmallow campfire",
+"tv": "7a0463f9"
 },
 "b1-p3-06": {
 "f": "b1-p3-06.webp",
@@ -2410,7 +2610,8 @@ EI.imgIndex = {
 "lic": "No restrictions",
 "lu": "https://www.flickr.com/commons/usage/",
 "src": "https://commons.wikimedia.org/wiki/File:Howard_Clifford_running_off_the_Tacoma_Narrows_Bridge_during_collapse,_Tacoma,_Washington_(4861196144).jpg",
-"q": "Tacoma Narrows Bridge 1940 collapse"
+"q": "Tacoma Narrows Bridge 1940 collapse",
+"tv": "7f1691b4"
 },
 "b1-p3-07": {
 "f": "b1-p3-07.webp",
@@ -2422,7 +2623,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:2018_Hawaii_missile_alert_(cropped).jpg",
-"q": "2018 Hawaii false missile alert"
+"q": "2018 Hawaii false missile alert",
+"tv": "9db3436a"
 },
 "b1-p3-08": {
 "f": "b1-p3-08.webp",
@@ -2434,7 +2636,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_trading_floor_on_Wall_Street,_New_York,_New_York_LCCN2011634218.tif",
-"q": "New York Stock Exchange trading floor"
+"q": "New York Stock Exchange trading floor",
+"tv": "013119b3"
 },
 "b1-p3-09": {
 "f": "b1-p3-09.webp",
@@ -2446,7 +2649,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Ariane_5_with_James_Webb_Space_Telescope_Prelaunch_(NHQ202112230012).jpg",
-"q": "Ariane 5 rocket launch Kourou"
+"q": "Ariane 5 rocket launch Kourou",
+"tv": "ee36cf16"
 },
 "b1-p3-10": {
 "f": "b1-p3-10.webp",
@@ -2458,7 +2662,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Northeast_blackout_2003.gif",
-"q": "Northeast blackout of 2003"
+"q": "Northeast blackout of 2003",
+"tv": "d42a397d"
 },
 "b1-p3-11": {
 "f": "b1-p3-11.webp",
@@ -2470,7 +2675,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:At_Tenerife_2023_1753_-_Binter_Canarias_aircraft_(EC-MPI)_at_Tenerife_North_Airport.jpg",
-"q": "Tenerife North Airport"
+"q": "Tenerife North Airport",
+"tv": "cf3cd525"
 },
 "b1-p3-12": {
 "f": "b1-p3-12.webp",
@@ -2482,7 +2688,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Gasoline_in_mason_jar.jpg",
-"q": "leaded gasoline | gasoline pump antique"
+"q": "leaded gasoline | gasoline pump antique",
+"tv": "73f2f9a2"
 },
 "b1-p3-13": {
 "f": "b1-p3-13.webp",
@@ -2494,7 +2701,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 2.5",
 "lu": "https://creativecommons.org/licenses/by-sa/2.5",
 "src": "https://commons.wikimedia.org/wiki/File:Clinac_vnitrek.jpg",
-"q": "linear accelerator radiation therapy machine"
+"q": "linear accelerator radiation therapy machine",
+"tv": "f7e74002"
 },
 "b1-p3-14": {
 "f": "b1-p3-14.webp",
@@ -2506,7 +2714,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Alphabet_phon%C3%A9tique_de_l%27OTAN.png",
-"q": "NATO phonetic alphabet"
+"q": "NATO phonetic alphabet",
+"tv": "1293dfd8"
 },
 "b1-p3-15": {
 "f": "b1-p3-15.webp",
@@ -2518,7 +2727,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Lieutenant_Colonel_John_Stapp_Demonstrates_the_Rocket_Sled_(GRC-1956-C-41773).jpg",
-"q": "Stapp rocket sled deceleration"
+"q": "Stapp rocket sled deceleration",
+"tv": "08da7700"
 },
 "b1-p3-16": {
 "f": "b1-p3-16.webp",
@@ -2530,7 +2740,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Pepsi_Number_Fever_349_winning_bottle_cap.jpg",
-"q": "Pepsi bottle cap"
+"q": "Pepsi bottle cap",
+"tv": "8a007607"
 },
 "b1-p3-17": {
 "f": "b1-p3-17.webp",
@@ -2542,7 +2753,8 @@ EI.imgIndex = {
 "lic": "CC0",
 "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
 "src": "https://commons.wikimedia.org/wiki/File:Coca-Cola_1915_Contour_bottle.jpg",
-"q": "Coca-Cola contour bottle"
+"q": "Coca-Cola contour bottle",
+"tv": "193a8ce2"
 },
 "b1-p3-18": {
 "f": "b1-p3-18.webp",
@@ -2554,7 +2766,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "https://creativecommons.org/licenses/by-sa/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:Bug_de_l%27an_2000.jpg",
-"q": "Year 2000 problem"
+"q": "Year 2000 problem",
+"tv": "71f6499a"
 },
 "b1-p3-19": {
 "f": "b1-p3-19.webp",
@@ -2566,7 +2779,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Min%27s_Advanced_Progressive_Matrices.jpg",
-"q": "Raven Progressive Matrices"
+"q": "Raven Progressive Matrices",
+"tv": "649d609d"
 },
 "b1-p3-20": {
 "f": "b1-p3-20.webp",
@@ -2578,7 +2792,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E4%BA%AC%E6%9C%AC%E7%A4%BEON%E3%83%93%E3%83%AB.jpg",
-"q": "Kobe Steel"
+"q": "Kobe Steel",
+"tv": "58cce71b"
 },
 "b2-p1-01": {
 "f": "b2-p1-01.webp",
@@ -2590,7 +2805,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Mars_Climate_Orbiter_2.jpg",
-"q": "Mars Climate Orbiter"
+"q": "Mars Climate Orbiter",
+"tv": "3ecb101b"
 },
 "b2-p1-02": {
 "f": "b2-p1-02.webp",
@@ -2602,7 +2818,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Domesday-book-1804x972.jpg",
-"q": "Domesday Book"
+"q": "Domesday Book",
+"tv": "0ca4eb13"
 },
 "b2-p1-03": {
 "f": "b2-p1-03.webp",
@@ -2614,7 +2831,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "http://creativecommons.org/licenses/by-sa/3.0/",
 "src": "https://commons.wikimedia.org/wiki/File:Immunohistochemical_detection_of_Helicobacter_pylori_histopathology.jpg",
-"q": "Helicobacter pylori"
+"q": "Helicobacter pylori",
+"tv": "1a26b0d5"
 },
 "b2-p1-04": {
 "f": "b2-p1-04.webp",
@@ -2626,7 +2844,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "https://creativecommons.org/licenses/by-sa/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:London_Millennium_Bridge_from_Saint_Paul%27s.jpg",
-"q": "Millennium Bridge London"
+"q": "Millennium Bridge London",
+"tv": "f11ecdf5"
 },
 "b2-p1-05": {
 "f": "b2-p1-05.webp",
@@ -2638,7 +2857,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Lazareti_LS1.JPG",
-"q": "Dubrovnik Lazareti"
+"q": "Dubrovnik Lazareti",
+"tv": "410a3645"
 },
 "b2-p1-06": {
 "f": "b2-p1-06.webp",
@@ -2650,7 +2870,8 @@ EI.imgIndex = {
 "lic": "CC0",
 "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
 "src": "https://commons.wikimedia.org/wiki/File:Nyos_Lake_correct.jpg",
-"q": "Lake Nyos"
+"q": "Lake Nyos",
+"tv": "234e5410"
 },
 "b2-p1-07": {
 "f": "b2-p1-07.webp",
@@ -2662,7 +2883,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Han_van_Meegeren_in_z%27n_Haagsche_atelier,_1928.jpg",
-"q": "Han van Meegeren"
+"q": "Han van Meegeren",
+"tv": "fedfbc09"
 },
 "b2-p1-08": {
 "f": "b2-p1-08.webp",
@@ -2674,7 +2896,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:The_Duomo_and_Tower_of_Pisa_at_sunrise.jpg",
-"q": "Leaning Tower of Pisa"
+"q": "Leaning Tower of Pisa",
+"tv": "8671c995"
 },
 "b2-p1-09": {
 "f": "b2-p1-09.webp",
@@ -2686,7 +2909,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Sutton_Hoo_helmet_2016.png",
-"q": "Sutton Hoo helmet"
+"q": "Sutton Hoo helmet",
+"tv": "9d2c336d"
 },
 "b2-p1-10": {
 "f": "b2-p1-10.webp",
@@ -2698,7 +2922,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "https://creativecommons.org/licenses/by-sa/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:Phineas_Gage_Cased_Daguerreotype_WilgusPhoto2008-12-19_EnhancedRetouched_Color.jpg",
-"q": "Phineas Gage"
+"q": "Phineas Gage",
+"tv": "dfa81f1d"
 },
 "b2-p1-11": {
 "f": "b2-p1-11.webp",
@@ -2710,7 +2935,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Zamenhof_portreto.jpg",
-"q": "L. L. Zamenhof"
+"q": "L. L. Zamenhof",
+"tv": "45a5ac97"
 },
 "b2-p1-12": {
 "f": "b2-p1-12.webp",
@@ -2722,7 +2948,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Ineos-159-challenge-strecke-de.png",
-"q": "Eliud Kipchoge Vienna 2019"
+"q": "Eliud Kipchoge Vienna 2019",
+"tv": "d1dad064"
 },
 "b2-p1-13": {
 "f": "b2-p1-13.webp",
@@ -2734,7 +2961,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Antoine-Auguste_Parmentier_(1737-1813),_agronome_et_philanthrope.jpg",
-"q": "Antoine-Augustin Parmentier potato"
+"q": "Antoine-Augustin Parmentier potato",
+"tv": "253ed8d2"
 },
 "b2-p1-14": {
 "f": "b2-p1-14.webp",
@@ -2746,7 +2974,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "https://creativecommons.org/licenses/by-sa/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:Air_Canada_767_C-GAUN_Gimli_Glider.jpg",
-"q": "Gimli Glider Boeing 767 C-GAUN"
+"q": "Gimli Glider Boeing 767 C-GAUN",
+"tv": "06c471d9"
 },
 "b2-p1-15": {
 "f": "b2-p1-15.webp",
@@ -2758,7 +2987,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:19171208_Halifax_explosion_with_map_-_The_Boston_Daily_Globe.jpg",
-"q": "Halifax Explosion 1917"
+"q": "Halifax Explosion 1917",
+"tv": "0289bc3a"
 },
 "b2-p1-16": {
 "f": "b2-p1-16.webp",
@@ -2770,7 +3000,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Brown_Rat_(Rattus_norvegicus)_also_called_Norway_Rat_or_Common_Rat_-with_food_container_-_Mathias_Baldwin_Park,_Philadelphia,_Pennsylvania,_USA.jpg",
-"q": "Rattus norvegicus | brown rat"
+"q": "Rattus norvegicus | brown rat",
+"tv": "0fbece01"
 },
 "b2-p1-17": {
 "f": "b2-p1-17.webp",
@@ -2782,7 +3013,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Tamper_seal_pharma.jpg",
-"q": "tamper-evident seal bottle cap"
+"q": "tamper-evident seal bottle cap",
+"tv": "3e4ec9cc"
 },
 "b2-p1-18": {
 "f": "b2-p1-18.webp",
@@ -2794,7 +3026,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:%D0%A2%D1%83%D0%BD%D0%B3%D1%83%D1%81_%D0%BC%D0%B5%D1%82%D0%B5%D0%BE%D1%80%D0%B8%D1%82_%D0%A2%D0%BE%D0%BF%D0%B8_%D0%A2%D1%83%D0%BD%D0%B3%D1%83%D1%81%D0%BA%D0%B8_%D0%B4%D0%BE14%D1%81%D0%B5%D0%BD%D1%821930_%D0%92%D0%A11931.JPG",
-"q": "Tunguska event trees 1927"
+"q": "Tunguska event trees 1927",
+"tv": "dafcd7e4"
 },
 "b2-p1-19": {
 "f": "b2-p1-19.webp",
@@ -2806,7 +3039,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:William_Willett_(1856%E2%80%931915).jpeg",
-"q": "William Willett"
+"q": "William Willett",
+"tv": "9423fc03"
 },
 "b2-p1-20": {
 "f": "b2-p1-20.webp",
@@ -2818,7 +3052,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Dr._Edwards_Deming_y_el_Ing._Humberto_Garc%C3%ADa.jpg",
-"q": "W. Edwards Deming"
+"q": "W. Edwards Deming",
+"tv": "edac7ad6"
 },
 "b2-p1-21": {
 "f": "b2-p1-21.webp",
@@ -2830,7 +3065,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Ponte_Marco_Polo_o_del_Teatro_(Venice).jpg",
-"q": "Marco Polo"
+"q": "Marco Polo",
+"tv": "4bb1dda4"
 },
 "b2-p1-22": {
 "f": "b2-p1-22.webp",
@@ -2842,7 +3078,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "https://creativecommons.org/licenses/by-sa/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:Adrian_Fluoroscope_operating_controls.jg.jpg",
-"q": "shoe-fitting fluoroscope"
+"q": "shoe-fitting fluoroscope",
+"tv": "d477026f"
 },
 "b2-p1-23": {
 "f": "b2-p1-23.webp",
@@ -2854,7 +3091,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:C._H._Best_and_F._G._Banting_ca._1924_Insulin_P10103_0001.jpg",
-"q": "Banting Best insulin"
+"q": "Banting Best insulin",
+"tv": "68195dc3"
 },
 "b2-p1-24": {
 "f": "b2-p1-24.webp",
@@ -2866,7 +3104,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Dorando_Pietri_1908.jpg",
-"q": "Dorando Pietri 1908 marathon"
+"q": "Dorando Pietri 1908 marathon",
+"tv": "00327d90"
 },
 "b2-p1-25": {
 "f": "b2-p1-25.webp",
@@ -2878,7 +3117,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:James_Murray_in_a_scriptorium.jpg",
-"q": "Oxford English Dictionary James Murray"
+"q": "Oxford English Dictionary James Murray",
+"tv": "e6f15f43"
 },
 "b2-p1-26": {
 "f": "b2-p1-26.webp",
@@ -2890,7 +3130,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Labourers_at_work_on_the_panama_canal_at_Culebra_Cut_1904.jpg",
-"q": "Panama Canal construction Culebra Cut"
+"q": "Panama Canal construction Culebra Cut",
+"tv": "c8efd1d6"
 },
 "b2-p1-27": {
 "f": "b2-p1-27.webp",
@@ -2902,7 +3143,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "https://creativecommons.org/licenses/by-sa/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:Picnic_harang.JPG",
-"q": "Pan-European Picnic memorial Sopron"
+"q": "Pan-European Picnic memorial Sopron",
+"tv": "ecc32f14"
 },
 "b2-p1-28": {
 "f": "b2-p1-28.webp",
@@ -2914,7 +3156,8 @@ EI.imgIndex = {
 "lic": "CC BY 3.0",
 "lu": "https://creativecommons.org/licenses/by/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:010_Sushi_master_in_Kyoto,_Japan_-_sushi_chef_%E5%AF%BF%E5%8F%B8%E8%81%B7%E4%BA%BA.jpg",
-"q": "conveyor belt sushi"
+"q": "conveyor belt sushi",
+"tv": "0cc030fc"
 },
 "b2-p1-29": {
 "f": "b2-p1-29.webp",
@@ -2926,7 +3169,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 2.0",
 "lu": "https://creativecommons.org/licenses/by-sa/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:The_World_of_Banksy_2022,_Brussels.jpg",
-"q": "Banksy Girl with Balloon"
+"q": "Banksy Girl with Balloon",
+"tv": "878d9e61"
 },
 "b2-p1-30": {
 "f": "b2-p1-30.webp",
@@ -2938,7 +3182,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Lizzie_Magie_-_My_Betrothed,_and_Other_Poems.jpg",
-"q": "The Landlord's Game Lizzie Magie"
+"q": "The Landlord's Game Lizzie Magie",
+"tv": "1795affc"
 },
 "b2-p1-31": {
 "f": "b2-p1-31.webp",
@@ -2950,7 +3195,8 @@ EI.imgIndex = {
 "lic": "CC BY 2.0",
 "lu": "https://creativecommons.org/licenses/by/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Lonesome_George_in_profile.png",
-"q": "Lonesome George tortoise"
+"q": "Lonesome George tortoise",
+"tv": "3d22ab6a"
 },
 "b2-p1-32": {
 "f": "b2-p1-32.webp",
@@ -2962,7 +3208,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Wreck_of_the_Eastland,_Chicago,_1915.jpg",
-"q": "SS Eastland Chicago River 1915"
+"q": "SS Eastland Chicago River 1915",
+"tv": "cac4a5f7"
 },
 "b2-p1-33": {
 "f": "b2-p1-33.webp",
@@ -2974,7 +3221,8 @@ EI.imgIndex = {
 "lic": "CC0",
 "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
 "src": "https://commons.wikimedia.org/wiki/File:Boeing_B-17_Flying_Fortress_Scratch_built_scale_model_aircraft_by_Guillermo_Rojas_Bazan.jpg",
-"q": "Boeing Model 299"
+"q": "Boeing Model 299",
+"tv": "784cbb92"
 },
 "b2-p1-34": {
 "f": "b2-p1-34.webp",
@@ -2986,7 +3234,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 2.0",
 "lu": "https://creativecommons.org/licenses/by-sa/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Eyam_Plague_Cottages,_Church_Street_-_geograph.org.uk_-_7537960.jpg",
-"q": "Eyam plague village cottages"
+"q": "Eyam plague village cottages",
+"tv": "ca91cf09"
 },
 "b2-p1-35": {
 "f": "b2-p1-35.webp",
@@ -2998,7 +3247,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Horn_Antenna-in_Holmdel,_New_Jersey_-_restoration1.jpg",
-"q": "Holmdel Horn Antenna"
+"q": "Holmdel Horn Antenna",
+"tv": "7434a910"
 },
 "b2-p1-36": {
 "f": "b2-p1-36.webp",
@@ -3010,7 +3260,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 2.0",
 "lu": "https://creativecommons.org/licenses/by-sa/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:The_Prime_Meridian_line_at_the_Greenwich_Royal_Observatory_-_geograph.org.uk_-_8156662.jpg",
-"q": "Greenwich prime meridian line Royal Observatory"
+"q": "Greenwich prime meridian line Royal Observatory",
+"tv": "26307444"
 },
 "b2-p1-37": {
 "f": "b2-p1-37.webp",
@@ -3022,7 +3273,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "https://creativecommons.org/licenses/by-sa/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:Qissa_Khwani_Bazaar,_Peshawar,_Pakistan_-_panoramio_-_franek2.jpg",
-"q": "Qissa Khwani Bazaar Peshawar"
+"q": "Qissa Khwani Bazaar Peshawar",
+"tv": "5d52e2f5"
 },
 "b2-p1-38": {
 "f": "b2-p1-38.webp",
@@ -3034,7 +3286,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Oosterscheldekering,_the_largest_of_thirteen_Delta_Works%27_dams_and_barriers.jpg",
-"q": "Oosterscheldekering Delta Works"
+"q": "Oosterscheldekering Delta Works",
+"tv": "7714e489"
 },
 "b2-p1-39": {
 "f": "b2-p1-39.webp",
@@ -3046,7 +3299,8 @@ EI.imgIndex = {
 "lic": "CC BY 4.0",
 "lu": "https://creativecommons.org/licenses/by/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:The_dancing_mania,_by_Hondius_Wellcome_M0013485.jpg",
-"q": "Dancing Mania Hondius Bruegel"
+"q": "Dancing Mania Hondius Bruegel",
+"tv": "d4c89df7"
 },
 "b2-p1-40": {
 "f": "b2-p1-40.webp",
@@ -3057,7 +3311,8 @@ EI.imgIndex = {
 "by": "F. E. Cudworth",
 "lic": "Public domain",
 "lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:Quebec_bridge_(HS85-10-18815).jpg"
+"src": "https://commons.wikimedia.org/wiki/File:Quebec_bridge_(HS85-10-18815).jpg",
+"tv": "81f773d1"
 },
 "b2-p1-41": {
 "f": "b2-p1-41.webp",
@@ -3069,7 +3324,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Harga_Saham_South_Sea.png",
-"q": "South Sea Bubble"
+"q": "South Sea Bubble",
+"tv": "3babd599"
 },
 "b2-p1-42": {
 "f": "b2-p1-42.webp",
@@ -3081,7 +3337,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Frances_Oldham_Kelsey_and_John_F._Kennedy.jpg",
-"q": "Frances Kelsey Kennedy 1962"
+"q": "Frances Kelsey Kennedy 1962",
+"tv": "90fdb477"
 },
 "b2-p1-43": {
 "f": "b2-p1-43.webp",
@@ -3093,7 +3350,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Challenger_explosion.jpg",
-"q": "Space Shuttle Challenger"
+"q": "Space Shuttle Challenger",
+"tv": "41bef6e9"
 },
 "b2-p1-44": {
 "f": "b2-p1-44.webp",
@@ -3105,7 +3363,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:King_Power_Stadium_wide_view.jpg",
-"q": "King Power Stadium"
+"q": "King Power Stadium",
+"tv": "369014c6"
 },
 "b2-p1-45": {
 "q": "Fanny Hensel Das Jahr manuscript",
@@ -3120,7 +3379,8 @@ EI.imgIndex = {
 "by": "Courtesy of the Naval Surface Warfare Center, Dahlgren, VA., 1988.",
 "lic": "Public domain",
 "lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:First_Computer_Bug,_1947.jpg"
+"src": "https://commons.wikimedia.org/wiki/File:First_Computer_Bug,_1947.jpg",
+"tv": "935848b1"
 },
 "b2-p1-47": {
 "f": "b2-p1-47.webp",
@@ -3132,7 +3392,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Chicago_in_Flames_by_Currier_%26_Ives,_1871_(cropped).jpg",
-"q": "Great Chicago Fire 1871"
+"q": "Great Chicago Fire 1871",
+"tv": "4f2cfce2"
 },
 "b2-p1-48": {
 "f": "b2-p1-48.webp",
@@ -3144,7 +3405,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Zimbabwe_$100_trillion_2009_Obverse.jpg",
-"q": "Zimbabwe hundred trillion dollar note"
+"q": "Zimbabwe hundred trillion dollar note",
+"tv": "3dc2a66e"
 },
 "b2-p1-49": {
 "f": "b2-p1-49.webp",
@@ -3156,7 +3418,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:James_Lind-conqueror_of_scurvy.jpg",
-"q": "James Lind scurvy"
+"q": "James Lind scurvy",
+"tv": "af97ab7e"
 },
 "b2-p1-50": {
 "f": "b2-p1-50.webp",
@@ -3168,7 +3431,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Capsula_Fenix_2_museo_regional_Atacama_Copiapo.png",
-"q": "Fenix capsule Copiapo | San Jose mine Chile"
+"q": "Fenix capsule Copiapo | San Jose mine Chile",
+"tv": "429cca77"
 },
 "b2-p1-51": {
 "f": "b2-p1-51.webp",
@@ -3180,7 +3444,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Moai_Rano_raraku.jpg",
-"q": "Moai Rapa Nui"
+"q": "Moai Rapa Nui",
+"tv": "d8906f51"
 },
 "b2-p1-52": {
 "f": "b2-p1-52.webp",
@@ -3192,7 +3457,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Earlypete.jpg",
-"q": "Steamboat Willie"
+"q": "Steamboat Willie",
+"tv": "0c38a85c"
 },
 "b2-p1-53": {
 "f": "b2-p1-53.webp",
@@ -3204,7 +3470,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Hawthorne_Works--The_New_110_Acre_Plant_of_the_Western_Electric_Company.At_Hawthorne,_Ill_(NBY_429093).jpg",
-"q": "Hawthorne Works Western Electric"
+"q": "Hawthorne Works Western Electric",
+"tv": "47b09532"
 },
 "b2-p1-54": {
 "f": "b2-p1-54.webp",
@@ -3216,7 +3483,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Shipping_container_-_Port_of_Rotterdam_-_2017_-_3.jpg",
-"q": "shipping containers port"
+"q": "shipping containers port",
+"tv": "3d8dac7e"
 },
 "b2-p1-55": {
 "f": "b2-p1-55.webp",
@@ -3228,7 +3496,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "https://creativecommons.org/licenses/by-sa/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:American_Dictionary_of_the_English_Language_1828.jpg",
-"q": "Noah Webster dictionary 1828"
+"q": "Noah Webster dictionary 1828",
+"tv": "ba4244de"
 },
 "b2-p1-56": {
 "f": "b2-p1-56.webp",
@@ -3239,7 +3508,8 @@ EI.imgIndex = {
 "by": "",
 "lic": "Public domain",
 "lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:Vesalius_Fabrica_fronticepiece.jpg"
+"src": "https://commons.wikimedia.org/wiki/File:Vesalius_Fabrica_fronticepiece.jpg",
+"tv": "3a3fcdfc"
 },
 "b2-p1-57": {
 "f": "b2-p1-57.webp",
@@ -3251,7 +3521,8 @@ EI.imgIndex = {
 "lic": "CC0",
 "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
 "src": "https://commons.wikimedia.org/wiki/File:Yellow_Card_of_Daigo_Furukawa.jpg",
-"q": "referee yellow card"
+"q": "referee yellow card",
+"tv": "a1456296"
 },
 "b2-p1-58": {
 "f": "b2-p1-58.webp",
@@ -3263,7 +3534,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Compact_Oxford_English_Dictionary_2.jpg",
-"q": "Oxford English Dictionary | dictionary book"
+"q": "Oxford English Dictionary | dictionary book",
+"tv": "2563ba52"
 },
 "b2-p1-59": {
 "f": "b2-p1-59.webp",
@@ -3275,7 +3547,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Schlacht_von_Azincourt.jpg",
-"q": "Battle of Agincourt longbow"
+"q": "Battle of Agincourt longbow",
+"tv": "48991b32"
 },
 "b2-p1-60": {
 "f": "b2-p1-60.webp",
@@ -3287,7 +3560,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Aff_ciwl_orient_express4_jw.jpg",
-"q": "Orient Express 1883"
+"q": "Orient Express 1883",
+"tv": "c2c03d36"
 },
 "b2-p1-61": {
 "f": "b2-p1-61.webp",
@@ -3299,7 +3573,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "https://creativecommons.org/licenses/by-sa/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Malmaison_-_Salle_de_billard_001.jpg",
-"q": "billiard table | pool balls"
+"q": "billiard table | pool balls",
+"tv": "1c5c7f53"
 },
 "b2-p1-62": {
 "f": "b2-p1-62.webp",
@@ -3311,7 +3586,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Jonas_Salk_candid.jpg",
-"q": "Jonas Salk"
+"q": "Jonas Salk",
+"tv": "96d986b2"
 },
 "b2-p1-63": {
 "f": "b2-p1-63.webp",
@@ -3323,7 +3599,8 @@ EI.imgIndex = {
 "lic": "CC BY 4.0",
 "lu": "https://creativecommons.org/licenses/by/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:IBM_7094_console3.agr.jpg",
-"q": "IBM 7094"
+"q": "IBM 7094",
+"tv": "00c53aac"
 },
 "b2-p1-64": {
 "f": "b2-p1-64.webp",
@@ -3335,7 +3612,8 @@ EI.imgIndex = {
 "lic": "CC0",
 "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
 "src": "https://commons.wikimedia.org/wiki/File:Questionnaire-checklist.png",
-"q": "questionnaire survey form"
+"q": "questionnaire survey form",
+"tv": "0fed1644"
 },
 "b2-p1-65": {
 "f": "b2-p1-65.webp",
@@ -3347,7 +3625,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:The_Cavern_Club,_Liverpool,_2013-07-01.jpg",
-"q": "Cavern Club Liverpool"
+"q": "Cavern Club Liverpool",
+"tv": "91644de7"
 },
 "b2-p1-66": {
 "f": "b2-p1-66.webp",
@@ -3359,7 +3638,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Caroline_Norton_engraved_portrait.jpg",
-"q": "Caroline Norton"
+"q": "Caroline Norton",
+"tv": "3a5f6446"
 },
 "b2-p1-67": {
 "f": "b2-p1-67.webp",
@@ -3371,7 +3651,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Vincenzo_peruggia.jpg",
-"q": "Vincenzo Peruggia"
+"q": "Vincenzo Peruggia",
+"tv": "61a4b8b2"
 },
 "b2-p1-68": {
 "f": "b2-p1-68.webp",
@@ -3383,7 +3664,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Adolphe_Qu%C3%A9telet_by_Joseph-Arnold_Demannez.jpg",
-"q": "Adolphe Quetelet"
+"q": "Adolphe Quetelet",
+"tv": "7fa93b8c"
 },
 "b2-p1-69": {
 "f": "b2-p1-69.webp",
@@ -3394,7 +3676,8 @@ EI.imgIndex = {
 "by": "Satdeep Gill",
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_with_its_reflection_(cropped).jpg"
+"src": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_with_its_reflection_(cropped).jpg",
+"tv": "c52f8504"
 },
 "b2-p2-01": {
 "f": "b2-p2-01.webp",
@@ -3406,7 +3689,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Maudslay_screw-cutting_lathes_of_circa_1797_and_1800.png",
-"q": "Maudslay screw-cutting lathe"
+"q": "Maudslay screw-cutting lathe",
+"tv": "a9df42be"
 },
 "b2-p2-02": {
 "f": "b2-p2-02.webp",
@@ -3418,7 +3702,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 2.0",
 "lu": "https://creativecommons.org/licenses/by-sa/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Clock_that_changed_the_world_(H4,_1759)_-_Flickr_-_Tatters_%E2%9D%80.jpg",
-"q": "Harrison H4 marine timekeeper"
+"q": "Harrison H4 marine timekeeper",
+"tv": "5741528e"
 },
 "b2-p2-03": {
 "f": "b2-p2-03.webp",
@@ -3430,7 +3715,8 @@ EI.imgIndex = {
 "lic": "CC BY 4.0",
 "lu": "https://creativecommons.org/licenses/by/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:The_%27spectroscope%27_used_by_Lockyer_in_his_discovery_of_helium_Wellcome_M0016624.jpg",
-"q": "Lockyer spectroscope helium"
+"q": "Lockyer spectroscope helium",
+"tv": "aaa8b296"
 },
 "b2-p2-04": {
 "f": "b2-p2-04.webp",
@@ -3442,7 +3728,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 2.0",
 "lu": "https://creativecommons.org/licenses/by-sa/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Birr_Castle_telescope_-_geograph.org.uk_-_1362089.jpg",
-"q": "Leviathan of Parsonstown telescope Birr Castle"
+"q": "Leviathan of Parsonstown telescope Birr Castle",
+"tv": "306c9ce2"
 },
 "b2-p2-05": {
 "f": "b2-p2-05.webp",
@@ -3454,7 +3741,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "https://creativecommons.org/licenses/by-sa/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:Sony_television_camera_with_DIGI_SUPER_86II_xs_20120211a.jpg",
-"q": "Sony television | color television"
+"q": "Sony television | color television",
+"tv": "bba4d23c"
 },
 "b2-p2-06": {
 "f": "b2-p2-06.webp",
@@ -3466,7 +3754,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "https://creativecommons.org/licenses/by-sa/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:Kanban-board.png",
-"q": "kanban"
+"q": "kanban",
+"tv": "57b6f713"
 },
 "b2-p2-07": {
 "f": "b2-p2-07.webp",
@@ -3478,7 +3767,8 @@ EI.imgIndex = {
 "lic": "No restrictions",
 "lu": "https://www.flickr.com/commons/usage/",
 "src": "https://commons.wikimedia.org/wiki/File:Genealogical_and_personal_history_of_western_Pennsylvania;_(1915)_(14594595117).jpg",
-"q": "Heinz horseradish bottle 1869"
+"q": "Heinz horseradish bottle 1869",
+"tv": "9d87d088"
 },
 "b2-p2-08": {
 "f": "b2-p2-08.webp",
@@ -3490,7 +3780,8 @@ EI.imgIndex = {
 "lic": "No restrictions",
 "lu": "https://www.flickr.com/commons/usage/",
 "src": "https://commons.wikimedia.org/wiki/File:The_wild_white_cattle_of_Great_Britain._An_account_of_their_origin,_history,_and_present_state_(1879)_(14781126331).jpg",
-"q": "ox cattle show England"
+"q": "ox cattle show England",
+"tv": "2cc15461"
 },
 "b2-p2-09": {
 "f": "b2-p2-09.webp",
@@ -3502,7 +3793,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "http://creativecommons.org/licenses/by-sa/3.0/",
 "src": "https://commons.wikimedia.org/wiki/File:HumanNewborn.JPG",
-"q": "newborn baby hospital"
+"q": "newborn baby hospital",
+"tv": "9c635c86"
 },
 "b2-p2-10": {
 "f": "b2-p2-10.webp",
@@ -3514,7 +3806,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Atlas_Agena_with_Mariner_1.jpg",
-"q": "Atlas Agena rocket launch 1962"
+"q": "Atlas Agena rocket launch 1962",
+"tv": "617e2a44"
 },
 "b2-p2-11": {
 "f": "b2-p2-11.webp",
@@ -3526,7 +3819,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:The_famous_crack_in_the_Liberty_Bell_is_really_a_repair_job._In_1846,_workmen_widened_a_thin_crack_using_a_repair_called_%22stop_(1a2f76b0-155d-451f-67ff-067dedba95a4).jpg",
-"q": "Liberty Bell crack close-up"
+"q": "Liberty Bell crack close-up",
+"tv": "4341a4d2"
 },
 "b2-p2-12": {
 "f": "b2-p2-12.webp",
@@ -3538,7 +3832,8 @@ EI.imgIndex = {
 "lic": "CC BY 3.0",
 "lu": "https://creativecommons.org/licenses/by/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:Aswan_Nile_R23.jpg",
-"q": "Aswan Nile Egypt"
+"q": "Aswan Nile Egypt",
+"tv": "426c15b0"
 },
 "b2-p2-13": {
 "f": "b2-p2-13.webp",
@@ -3550,7 +3845,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0 igo",
 "lu": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
 "src": "https://commons.wikimedia.org/wiki/File:ATV_shielding_after_impact_test_ESA313132.jpg",
-"q": "Kevlar fabric"
+"q": "Kevlar fabric",
+"tv": "55d30fe4"
 },
 "b2-p2-14": {
 "f": "b2-p2-14.webp",
@@ -3562,7 +3858,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Unloading_of_tensile_sheet_from_mold_-_DPLA_-_9a7fe54b575e876d87a79953c5057933.jpg",
-"q": "vulcanized rubber sheet"
+"q": "vulcanized rubber sheet",
+"tv": "6ceae81f"
 },
 "b2-p2-15": {
 "f": "b2-p2-15.webp",
@@ -3574,7 +3871,8 @@ EI.imgIndex = {
 "lic": "CC0",
 "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
 "src": "https://commons.wikimedia.org/wiki/File:Polaroid_Land_Camera_Model_95_-_MIT_Museum_-_DSC03766.JPG",
-"q": "Polaroid Land Camera Model 95"
+"q": "Polaroid Land Camera Model 95",
+"tv": "81411e05"
 },
 "b2-p2-16": {
 "f": "b2-p2-16.webp",
@@ -3586,7 +3884,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Hose-Coupling._-_DPLA_-_23b21fa76b5ab466a6edb68aec754c04_(page_1).jpg",
-"q": "fire hydrant hose coupling"
+"q": "fire hydrant hose coupling",
+"tv": "c392eeaa"
 },
 "b2-p2-17": {
 "f": "b2-p2-17.webp",
@@ -3598,7 +3897,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Eldfell,_Heimaey,_Islas_Vestman,_Su%C3%B0urland,_Islandia,_2014-08-17,_DD_066.jpg",
-"q": "Eldfell Heimaey volcano"
+"q": "Eldfell Heimaey volcano",
+"tv": "dd6a93e2"
 },
 "b2-p2-18": {
 "f": "b2-p2-18.webp",
@@ -3610,7 +3910,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Mary_Hunt,_believed_to_be_on_the_left,_with_a_fellow_worker_inside_Peoria%E2%80%99s_USDA_Northern_Regional_Research_Laboratory,_ca._1943.jpg",
-"q": "Northern Regional Research Laboratory Peoria"
+"q": "Northern Regional Research Laboratory Peoria",
+"tv": "daf2716d"
 },
 "b2-p2-19": {
 "f": "b2-p2-19.webp",
@@ -3622,7 +3923,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Inflatable_dummy_weapons_-_NARA_-_292565.jpg",
-"q": "inflatable dummy tank World War II"
+"q": "inflatable dummy tank World War II",
+"tv": "bfc42ea2"
 },
 "b2-p2-20": {
 "f": "b2-p2-20.webp",
@@ -3634,7 +3936,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 2.0",
 "lu": "https://creativecommons.org/licenses/by-sa/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Patricia_Lake,_Jasper_(7743170566).jpg",
-"q": "Patricia Lake Jasper"
+"q": "Patricia Lake Jasper",
+"tv": "c28b4988"
 },
 "b2-p2-21": {
 "f": "b2-p2-21.webp",
@@ -3646,7 +3949,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Used_135_film_cartridges.jpg",
-"q": "Kodak film | Kodak color film"
+"q": "Kodak film | Kodak color film",
+"tv": "71614c81"
 },
 "b2-p2-22": {
 "f": "b2-p2-22.webp",
@@ -3658,7 +3962,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 2.0",
 "lu": "https://creativecommons.org/licenses/by-sa/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Piltdown_Man_public_house_-_geograph.org.uk_-_21000.jpg",
-"q": "Piltdown"
+"q": "Piltdown",
+"tv": "d9bd4f69"
 },
 "b2-p2-23": {
 "f": "b2-p2-23.webp",
@@ -3670,7 +3975,8 @@ EI.imgIndex = {
 "lic": "CC BY 3.0",
 "lu": "https://creativecommons.org/licenses/by/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:Svalbard_Global_Seed_Vault_is_well_guarded.jpg",
-"q": "Svalbard Global Seed Vault entrance"
+"q": "Svalbard Global Seed Vault entrance",
+"tv": "7d56b3c4"
 },
 "b2-p2-24": {
 "f": "b2-p2-24.webp",
@@ -3682,7 +3988,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Dundee_Tay_Bridge01_2008-04-03.jpg",
-"q": "Tay Bridge old piers Dundee"
+"q": "Tay Bridge old piers Dundee",
+"tv": "be74c914"
 },
 "b2-p2-25": {
 "f": "b2-p2-25.webp",
@@ -3694,7 +4001,8 @@ EI.imgIndex = {
 "lic": "CC BY 2.0",
 "lu": "https://creativecommons.org/licenses/by/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:A_Post_Medieval_copper_alloy_toy_cannon_(late_17th_%E2%80%93_first_half_18th_century)_(FindID_243791).jpg",
-"q": "cannon boring machine 18th century"
+"q": "cannon boring machine 18th century",
+"tv": "994a5f5e"
 },
 "b2-p2-26": {
 "f": "b2-p2-26.webp",
@@ -3706,7 +4014,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Rear-Admiral_Sir_Francis_Beaufort_1774-1857_RMG_BHC2541.tiff",
-"q": "Beaufort scale table"
+"q": "Beaufort scale table",
+"tv": "91292442"
 },
 "b2-p2-27": {
 "f": "b2-p2-27.webp",
@@ -3718,7 +4027,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Respiration_calorimeter.jpg",
-"q": "respiration calorimeter | calorimeter"
+"q": "respiration calorimeter | calorimeter",
+"tv": "e3c82c42"
 },
 "b2-p2-28": {
 "f": "b2-p2-28.webp",
@@ -3730,7 +4040,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Street_Raising_on_Lake_Street.jpg",
-"q": "raising of Chicago | screw jack"
+"q": "raising of Chicago | screw jack",
+"tv": "202f273a"
 },
 "b2-p2-29": {
 "f": "b2-p2-29.webp",
@@ -3742,7 +4053,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 2.0",
 "lu": "https://creativecommons.org/licenses/by-sa/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Space_Pen_1.jpg",
-"q": "Fisher Space Pen AG7"
+"q": "Fisher Space Pen AG7",
+"tv": "2191c3cb"
 },
 "b2-p2-30": {
 "f": "b2-p2-30.webp",
@@ -3754,7 +4066,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:%CE%9A%CE%AC%CF%83%CF%84%CF%81%CE%BF_%CE%9C%CE%BF%CE%BD%CE%B6%CE%BF%CF%85%CE%AF%CE%BA_3231_-_3233.jpg",
-"q": "Montjuïc castle Barcelona"
+"q": "Montjuïc castle Barcelona",
+"tv": "b668f238"
 },
 "b2-p2-31": {
 "f": "b2-p2-31.webp",
@@ -3766,7 +4079,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Sputnik_1_satellite_replica.png",
-"q": "Sputnik 1 satellite model"
+"q": "Sputnik 1 satellite model",
+"tv": "c3b8df6a"
 },
 "b2-p2-32": {
 "f": "b2-p2-32.webp",
@@ -3778,7 +4092,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Square-shaped_bubble_wrap_(126wiki).jpg",
-"q": "bubble wrap texture | bubble wrap macro | bubble wrap roll"
+"q": "bubble wrap texture | bubble wrap macro | bubble wrap roll",
+"tv": "a803cc62"
 },
 "b2-p2-33": {
 "f": "b2-p2-33.webp",
@@ -3790,7 +4105,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Io_highest_resolution_true_color.jpg",
-"q": "Jupiter Io moon | Io Jupiter"
+"q": "Jupiter Io moon | Io Jupiter",
+"tv": "1cc4067a"
 },
 "b2-p2-34": {
 "f": "b2-p2-34.webp",
@@ -3802,7 +4118,8 @@ EI.imgIndex = {
 "lic": "CC BY 4.0",
 "lu": "https://creativecommons.org/licenses/by/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Nominet-2021-egm-members-list-on-paper-575-pages.jpg",
-"q": "paper sheets stack | A4 paper"
+"q": "paper sheets stack | A4 paper",
+"tv": "ba4c3c15"
 },
 "b2-p2-35": {
 "f": "b2-p2-35.webp",
@@ -3814,7 +4131,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 2.0",
 "lu": "https://creativecommons.org/licenses/by-sa/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Aberfan_Memorial_Garden_3031760_6dc3d0ac.jpg",
-"q": "Aberfan memorial garden | Aberfan cemetery | Aberfan"
+"q": "Aberfan memorial garden | Aberfan cemetery | Aberfan",
+"tv": "79bd1c45"
 },
 "b2-p2-36": {
 "f": "b2-p2-36.webp",
@@ -3826,7 +4144,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Silver_and_Point_Pleasant_Bridges_aerial_2019.jpg",
-"q": "Silver Bridge Point Pleasant | Silver Memorial Bridge"
+"q": "Silver Bridge Point Pleasant | Silver Memorial Bridge",
+"tv": "e3e76b7e"
 },
 "b2-p2-37": {
 "f": "b2-p2-37.webp",
@@ -3838,7 +4157,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Man_turns_drying_chili_peppers,_Turkey.jpg",
-"q": "red chili peppers | chili pepper"
+"q": "red chili peppers | chili pepper",
+"tv": "7ea66f90"
 },
 "b2-p2-38": {
 "f": "b2-p2-38.webp",
@@ -3850,7 +4170,8 @@ EI.imgIndex = {
 "lic": "CC BY 2.0",
 "lu": "https://creativecommons.org/licenses/by/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Cat_in_Tupperware_container.jpg",
-"q": "Tupperware bowls | Tupperware"
+"q": "Tupperware bowls | Tupperware",
+"tv": "bba45c58"
 },
 "b2-p2-39": {
 "f": "b2-p2-39.webp",
@@ -3862,7 +4183,8 @@ EI.imgIndex = {
 "lic": "CC BY 4.0",
 "lu": "https://creativecommons.org/licenses/by/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Oriental_flintlock_musket_1b.jpg",
-"q": "flintlock musket lock | flintlock"
+"q": "flintlock musket lock | flintlock",
+"tv": "df225988"
 },
 "b2-p2-40": {
 "f": "b2-p2-40.webp",
@@ -3874,7 +4196,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:GWR_%E2%80%98Hercules%E2%80%99_Class_Broad_Gauge_Locomotive_%E2%80%98Tityos%E2%80%99_Drawing.jpg",
-"q": "broad gauge locomotive Great Western Railway | broad gauge railway Didcot"
+"q": "broad gauge locomotive Great Western Railway | broad gauge railway Didcot",
+"tv": "93356cdd"
 },
 "b2-p2-41": {
 "f": "b2-p2-41.webp",
@@ -3886,7 +4209,8 @@ EI.imgIndex = {
 "lic": "CC BY 3.0",
 "lu": "https://creativecommons.org/licenses/by/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:Mohssche-haerteskala_hg.jpg",
-"q": "Mohs hardness scale minerals | Mohs scale | quartz crystal"
+"q": "Mohs hardness scale minerals | Mohs scale | quartz crystal",
+"tv": "88308a2d"
 },
 "b2-p2-42": {
 "f": "b2-p2-42.webp",
@@ -3898,7 +4222,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:The_Pringles_Salt_%26_Vinegar_chips.jpg",
-"q": "Pringles chips | potato chips stack"
+"q": "Pringles chips | potato chips stack",
+"tv": "16e87336"
 },
 "b2-p2-43": {
 "f": "b2-p2-43.webp",
@@ -3910,7 +4235,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 2.0",
 "lu": "https://creativecommons.org/licenses/by-sa/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Ronan_Point_collapse_closeup.jpg",
-"q": "Ronan Point | tower block London"
+"q": "Ronan Point | tower block London",
+"tv": "bbdac926"
 },
 "b2-p2-44": {
 "f": "b2-p2-44.webp",
@@ -3922,7 +4248,8 @@ EI.imgIndex = {
 "lic": "CC BY 3.0",
 "lu": "https://creativecommons.org/licenses/by/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:%EA%B0%95%EB%82%A8%EB%8C%80%EB%A1%9C_Gangnam-daero_%E6%B1%9F%E5%8D%97%E3%82%A2%E3%83%99%E3%83%8B%E3%83%A5%E3%83%BC_-_panoramio.jpg",
-"q": "Gangnam-daero | Gangnam Seoul"
+"q": "Gangnam-daero | Gangnam Seoul",
+"tv": "5956bd93"
 },
 "b2-p2-45": {
 "f": "b2-p2-45.webp",
@@ -3934,7 +4261,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:N73711_Aloha_Airlines_Boeing_737-297,_Kahului_Airport_February_1988.jpg",
-"q": "Aloha Airlines Boeing 737 | Boeing 737-200"
+"q": "Aloha Airlines Boeing 737 | Boeing 737-200",
+"tv": "4d1bfda7"
 },
 "b2-p2-46": {
 "f": "b2-p2-46.webp",
@@ -3946,7 +4274,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Boeing_737-3B7_USAir_N360AU_7283623.jpg",
-"q": "USAir 737 | USAir Boeing 737-300"
+"q": "USAir 737 | USAir Boeing 737-300",
+"tv": "79669874"
 },
 "b2-p2-47": {
 "f": "b2-p2-47.webp",
@@ -3958,7 +4287,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:ARAGO_Francois_Astronomie_Populaire_T2_djvu_0201_Fig163.png",
-"q": "Fizeau wheel | Fizeau toothed wheel | Suresnes"
+"q": "Fizeau wheel | Fizeau toothed wheel | Suresnes",
+"tv": "0faabed1"
 },
 "b2-p2-48": {
 "f": "b2-p2-48.webp",
@@ -3970,7 +4300,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Six_Shirtwaist_Strike_women_1909.jpg",
-"q": "shirtwaist strike | Brown Building New York University | Asch Building"
+"q": "shirtwaist strike | Brown Building New York University | Asch Building",
+"tv": "2deae7a7"
 },
 "b2-p2-49": {
 "f": "b2-p2-49.webp",
@@ -3982,7 +4313,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "https://creativecommons.org/licenses/by-sa/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:Selfridges_Oxford_Street_store_Mars_2014_01.jpg",
-"q": "Selfridges Oxford Street | Selfridges"
+"q": "Selfridges Oxford Street | Selfridges",
+"tv": "b63f7e0e"
 },
 "b2-p2-50": {
 "f": "b2-p2-50.webp",
@@ -3994,7 +4326,8 @@ EI.imgIndex = {
 "lic": "CC0",
 "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
 "src": "https://commons.wikimedia.org/wiki/File:Homeless_World_Cup_2016-07-10-130730.jpg",
-"q": "Homeless World Cup | street football tournament"
+"q": "Homeless World Cup | street football tournament",
+"tv": "c2f1d012"
 },
 "b2-p2-51": {
 "f": "b2-p2-51.webp",
@@ -4006,7 +4339,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:%C5%9Awi%C4%99to_wiosny,_choreografia_Maurice_B%C3%A9jart,_Polski_Balet_Narodowy,_fot._Ewa_Krasucka_TW-ON.jpg",
-"q": "The Rite of Spring ballet | Théâtre des Champs-Élysées"
+"q": "The Rite of Spring ballet | Théâtre des Champs-Élysées",
+"tv": "4a788ac6"
 },
 "b2-p2-52": {
 "f": "b2-p2-52.webp",
@@ -4018,7 +4352,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 2.0",
 "lu": "https://creativecommons.org/licenses/by-sa/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Divers_2000_Dreamcast_keyboard.jpg",
-"q": "ILOVEYOU computer worm | computer keyboard 2000 | Manila 2000"
+"q": "ILOVEYOU computer worm | computer keyboard 2000 | Manila 2000",
+"tv": "26e7070a"
 },
 "b2-p3-01": {
 "f": "b2-p3-01.webp",
@@ -4030,7 +4365,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Standard_kilogram,_2.jpg",
-"q": "International Prototype of the Kilogram"
+"q": "International Prototype of the Kilogram",
+"tv": "e3e35eec"
 },
 "b2-p3-02": {
 "f": "b2-p3-02.webp",
@@ -4042,7 +4378,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Hyatt_Regency_Crown_Center_Kansas_City_MO.jpg",
-"q": "Hyatt Regency Kansas City"
+"q": "Hyatt Regency Kansas City",
+"tv": "f34162a3"
 },
 "b2-p3-03": {
 "f": "b2-p3-03.webp",
@@ -4054,7 +4391,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:African_student_studying_at_dormitory_from_tablet_computer,.jpg",
-"q": "student studying | study desk books"
+"q": "student studying | study desk books",
+"tv": "f789a0f6"
 },
 "b2-p3-04": {
 "f": "b2-p3-04.webp",
@@ -4066,7 +4404,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Hawthorne_Works--The_New_110_Acre_Plant_of_the_Western_Electric_Company.At_Hawthorne,_Ill_(NBY_429093).jpg",
-"q": "Hawthorne Works Western Electric"
+"q": "Hawthorne Works Western Electric",
+"tv": "47b09532"
 },
 "b2-p3-05": {
 "f": "b2-p3-05.webp",
@@ -4078,7 +4417,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:QR_code_guestbook_sign_at_a_wedding.png",
-"q": "QR code sign | QR code phone"
+"q": "QR code sign | QR code phone",
+"tv": "76c6f305"
 },
 "b2-p3-06": {
 "f": "b2-p3-06.webp",
@@ -4090,7 +4430,8 @@ EI.imgIndex = {
 "lic": "CC BY 2.0",
 "lu": "https://creativecommons.org/licenses/by/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty_--_Liberty_Island_New_York_Harbor_(NY)_April_2016_(26714239775).jpg",
-"q": "Statue of Liberty restoration 1984"
+"q": "Statue of Liberty restoration 1984",
+"tv": "652a25d1"
 },
 "b2-p3-07": {
 "f": "b2-p3-07.webp",
@@ -4102,7 +4443,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Pills_and_medicines_01.jpg",
-"q": "pills capsules"
+"q": "pills capsules",
+"tv": "cd13f816"
 },
 "b2-p3-08": {
 "f": "b2-p3-08.webp",
@@ -4114,7 +4456,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:6_Sigma_Normal_distribution.jpg",
-"q": "normal distribution standard deviation sigma"
+"q": "normal distribution standard deviation sigma",
+"tv": "e1f873cd"
 },
 "b2-p3-09": {
 "f": "b2-p3-09.webp",
@@ -4126,7 +4469,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Lithium_Ion_Battery_Cell_-_Cylindrical_Cell,_Prismatic_Cell,_Pouch_Cell.png",
-"q": "lithium-ion pouch battery cell"
+"q": "lithium-ion pouch battery cell",
+"tv": "a12a43f8"
 },
 "b2-p3-10": {
 "f": "b2-p3-10.webp",
@@ -4138,7 +4482,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:COR-2-STND-CHEST-LUNGS.jpg",
-"q": "chest CT scan lung"
+"q": "chest CT scan lung",
+"tv": "2362a80a"
 },
 "b2-p3-11": {
 "f": "b2-p3-11.webp",
@@ -4150,7 +4495,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Trinity_Test_Fireball_16ms.jpg",
-"q": "Trinity test 1945 | Trinity test"
+"q": "Trinity test 1945 | Trinity test",
+"tv": "f831fcb9"
 },
 "b2-p3-12": {
 "f": "b2-p3-12.webp",
@@ -4162,7 +4508,8 @@ EI.imgIndex = {
 "lic": "CC BY 2.0",
 "lu": "https://creativecommons.org/licenses/by/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Abandoned_car_interior_showing_a_deployed_airbag_and_a_worn_steering_wheel_in_a_forgotten_location.jpg",
-"q": "car airbag deployed"
+"q": "car airbag deployed",
+"tv": "5f154997"
 },
 "b2-p3-13": {
 "f": "b2-p3-13.webp",
@@ -4174,7 +4521,8 @@ EI.imgIndex = {
 "lic": "CC BY 2.0",
 "lu": "https://creativecommons.org/licenses/by/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Titelbladet_till_%22Summa_de_arithmetica_...%22.jpg",
-"q": "Luca Pacioli Summa de arithmetica 1494"
+"q": "Luca Pacioli Summa de arithmetica 1494",
+"tv": "272570a5"
 },
 "b2-p3-14": {
 "f": "b2-p3-14.webp",
@@ -4186,7 +4534,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "https://creativecommons.org/licenses/by-sa/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:13-02-27-spielbank-wiesbaden-by-RalfR-093.jpg",
-"q": "roulette wheel"
+"q": "roulette wheel",
+"tv": "a8cfb5a5"
 },
 "b2-p3-15": {
 "f": "b2-p3-15.webp",
@@ -4198,7 +4547,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:2023_Elektroniczny_termometr_lekarski.jpg",
-"q": "clinical thermometer"
+"q": "clinical thermometer",
+"tv": "03aea108"
 },
 "car-01": {
 "f": "car-01.webp",
@@ -4210,7 +4560,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:5_Axis_Scanning_Coordinate_Measurement_Machine_(CMM).png",
-"q": "coordinate measuring machine"
+"q": "coordinate measuring machine",
+"tv": "7a644d94"
 },
 "car-02": {
 "f": "car-02.webp",
@@ -4222,7 +4573,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Caliper_machinist_tool.jpg",
-"q": "machinist lathe | lathe operator"
+"q": "machinist lathe | lathe operator",
+"tv": "b51766aa"
 },
 "car-03": {
 "f": "car-03.webp",
@@ -4234,7 +4586,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:5_Axis_Scanning_Coordinate_Measurement_Machine_(CMM).png",
-"q": "coordinate measuring machine"
+"q": "coordinate measuring machine",
+"tv": "7a644d94"
 },
 "car-04": {
 "f": "car-04.webp",
@@ -4246,7 +4599,8 @@ EI.imgIndex = {
 "lic": "CC0",
 "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
 "src": "https://commons.wikimedia.org/wiki/File:GD%26T.PNG",
-"q": "geometric dimensioning and tolerancing"
+"q": "geometric dimensioning and tolerancing",
+"tv": "929a8ac2"
 },
 "car-05": {
 "f": "car-05.webp",
@@ -4258,7 +4612,8 @@ EI.imgIndex = {
 "lic": "CC0",
 "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
 "src": "https://commons.wikimedia.org/wiki/File:Micrometer_measuring_glaze_thickness.jpg",
-"q": "micrometer measuring | micrometer"
+"q": "micrometer measuring | micrometer",
+"tv": "c665434c"
 },
 "car-06": {
 "f": "car-06.webp",
@@ -4270,7 +4625,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Micrometer_(screw_gauge).jpg",
-"q": "micrometer"
+"q": "micrometer",
+"tv": "c357ce3e"
 },
 "car-07": {
 "f": "car-07.webp",
@@ -4281,7 +4637,8 @@ EI.imgIndex = {
 "by": "ControlChart.svg : The original uploader was DanielPenfield at English Wikipedia . derivative work : DeeMusil ( talk ) - ControlChart cz.svg derivative work: An",
 "lic": "CC BY-SA 3.0",
 "lu": "https://creativecommons.org/licenses/by-sa/3.0",
-"src": "https://commons.wikimedia.org/wiki/File:Control_Chart_(tr).png"
+"src": "https://commons.wikimedia.org/wiki/File:Control_Chart_(tr).png",
+"tv": "b30036de"
 },
 "car-08": {
 "f": "car-08.webp",
@@ -4293,7 +4650,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "https://creativecommons.org/licenses/by-sa/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:Optical_comparator_J_and_L_001_with_DRO.jpg",
-"q": "optical comparator"
+"q": "optical comparator",
+"tv": "51543a01"
 },
 "car-09": {
 "f": "car-09.webp",
@@ -4304,7 +4662,8 @@ EI.imgIndex = {
 "by": "N509FZ",
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Interviewees_queueing_for_social_worker_interview_at_Xibeiwang_Town_(20220914080525).jpg"
+"src": "https://commons.wikimedia.org/wiki/File:Interviewees_queueing_for_social_worker_interview_at_Xibeiwang_Town_(20220914080525).jpg",
+"tv": "135546c3"
 },
 "car-10": {
 "f": "car-10.webp",
@@ -4316,7 +4675,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Help_Desk.jpg",
-"q": "help desk | customer service desk"
+"q": "help desk | customer service desk",
+"tv": "5d253359"
 },
 "car-11": {
 "f": "car-11.webp",
@@ -4328,7 +4688,8 @@ EI.imgIndex = {
 "lic": "CC0",
 "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
 "src": "https://commons.wikimedia.org/wiki/File:Elevator_doors,_Marines%27_Memorial_Hotel.JPG",
-"q": "elevator doors | elevator lobby"
+"q": "elevator doors | elevator lobby",
+"tv": "4db62d89"
 },
 "car-12": {
 "f": "car-12.webp",
@@ -4340,7 +4701,8 @@ EI.imgIndex = {
 "lic": "CC BY 4.0",
 "lu": "https://creativecommons.org/licenses/by/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Meeting_room_in_the_Institution_of_Civil_Engineers_2025-10-03.jpg",
-"q": "engineers meeting | team meeting office"
+"q": "engineers meeting | team meeting office",
+"tv": "354edfb5"
 },
 "car-13": {
 "f": "car-13.webp",
@@ -4352,7 +4714,8 @@ EI.imgIndex = {
 "lic": "Attribution",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:Tandberg_Image_Gallery_-_telepresence-t3-side-view-hires.jpg",
-"q": "videoconference"
+"q": "videoconference",
+"tv": "f62fb30c"
 },
 "car-14": {
 "f": "car-14.webp",
@@ -4364,7 +4727,8 @@ EI.imgIndex = {
 "lic": "CC BY 2.0",
 "lu": "https://creativecommons.org/licenses/by/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:Woman_with_long_nails_typing_on_a_laptop_keyboard.jpg",
-"q": "typing on laptop | laptop keyboard"
+"q": "typing on laptop | laptop keyboard",
+"tv": "fd05a95a"
 },
 "car-15": {
 "f": "car-15.webp",
@@ -4376,7 +4740,8 @@ EI.imgIndex = {
 "lic": "Public domain",
 "lu": "",
 "src": "https://commons.wikimedia.org/wiki/File:800px-Pareto_fr.png",
-"q": "Pareto chart"
+"q": "Pareto chart",
+"tv": "894bf13f"
 },
 "car-16": {
 "f": "car-16.webp",
@@ -4388,7 +4753,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "http://creativecommons.org/licenses/by-sa/3.0/",
 "src": "https://commons.wikimedia.org/wiki/File:Messschieber.jpg",
-"q": "vernier caliper"
+"q": "vernier caliper",
+"tv": "35e6e188"
 },
 "car-17": {
 "f": "car-17.webp",
@@ -4400,7 +4766,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Injection_molding_machine_clamping_unit.jpg",
-"q": "injection molding machine"
+"q": "injection molding machine",
+"tv": "242f103a"
 },
 "car-18": {
 "f": "car-18.webp",
@@ -4412,7 +4779,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Processes_Flowchart.jpg",
-"q": "process flowchart"
+"q": "process flowchart",
+"tv": "3422f747"
 },
 "car-19": {
 "f": "car-19.webp",
@@ -4424,7 +4792,8 @@ EI.imgIndex = {
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "src": "https://commons.wikimedia.org/wiki/File:Optical_Gauge_Block_OP_87710.jpg",
-"q": "gauge blocks"
+"q": "gauge blocks",
+"tv": "2a7c983e"
 },
 "car-20": {
 "f": "car-20.webp",
@@ -4436,6 +4805,7 @@ EI.imgIndex = {
 "lic": "CC0",
 "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
 "src": "https://commons.wikimedia.org/wiki/File:Fishbone-root-cause-analysis.png",
-"q": "fishbone diagram | cause and effect diagram"
+"q": "fishbone diagram | cause and effect diagram",
+"tv": "7b10ca0f"
 }
 };

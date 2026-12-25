@@ -810,3 +810,16 @@ Yêu cầu của chủ dự án và cách làm:
 - **Gặp lại từ trong chuyện cũ:** bấm một từ mục tiêu khi đọc thì khung nghĩa hiện câu có từ đó trong một chuyện đã học xong (chuyện gần nhất trước, có nút xem câu khác). Trang từ hiện các câu đã gặp trước, chuyện chưa đọc gấp lại. Lý do: chủ dự án nêu việc học từ thiếu lặp lại đa dạng; nội dung đã có sẵn, không thêm bài tập.
 - Today chỉ hiện mạch chuyện khi người học đã mở chuyện từ trang của mạch đó (`lessons[id].tr`), không phải chỉ vì chuyện vừa đọc tình cờ thuộc một mạch.
 - Bỏ nút C1 trống trong Vocabulary.
+
+## 63. v0.21: khám phá chuyện, học từ theo nhóm nhỏ, tiến độ theo tab (2026-12-25)
+
+- Yêu cầu của chủ dự án: “cải tiến 1 bản thật lớn với thật nhiều thay đổi, đừng chỉ lắt nhắt”. Đã đối chiếu danh sách điều đã từ chối (`AGENTS.md`, ràng buộc 5) trước khi làm; không có mục nào trong bản này thuộc danh sách đó. Số thứ hai của phiên bản tăng dù không thêm bài, vì đây là thay đổi lớn nhất về cách dùng web từ trước tới nay.
+- **Reading** thay danh sách bằng ba tab. *Stories*: thẻ có ảnh, trạng thái, câu hỏi mở đầu; lọc theo cấp, chủ đề, lượt, đã đọc; tìm bằng tiếng Anh hoặc tiếng Việt; “Surprise me” mở một chuyện chưa đọc. *Trails*. *Map*: 351 chuyện ở 183 nơi trên bản đồ, lọc theo thời kỳ; các chấm gần nhau gộp lại, bấm để lại gần. Lý do: 371 tên bài trong một cột không giúp chọn chuyện.
+- **Learn words**: bỏ một danh sách dài 15–24 từ rồi Check yourself từng câu. Nay mỗi nhóm 5–6 từ đi qua nhìn → nghe và chọn hình → viết cả nhóm một lần; từ viết sai quay lại ở nhóm sau. Vẫn dạy đủ mọi từ, không chấm điểm, bỏ qua được. Practice vẫn chỉ hỏi các từ chưa đúng.
+- **Kể lại theo sáu hình**: sáu từ của bài theo thứ tự xuất hiện; bấm một hình để xem câu gốc. Không chấm.
+- **Cuối bài**: “Meanwhile” gợi ý chuyện chưa đọc gần năm đó nhất nhưng ở nơi khác.
+- **Khi đọc**: nút Aa (cỡ chữ, giãn dòng, màu giấy, có thêm nền giấy vàng), vạch cho biết đã đọc tới đâu, bấm ảnh để phóng to. Không có câu hỏi dừng giữa bài.
+- **Tìm kiếm** toàn trang (Ctrl K): chuyện, từ, ngữ pháp. Gõ có dấu thì dấu phải khớp; gõ không dấu thì bỏ qua dấu.
+- **Progress** chia năm tab; Collection thay dòng thời gian chữ bằng thẻ có ảnh. **Today** có ảnh lớn của chuyện hôm nay và hai chuyện khác để chọn. Trang Grammar và Vocabulary mở ra bản đồ ngữ pháp và tình hình từ thay cho trang trống. Info viết lại, bỏ phần “Not available yet” đã cũ.
+- Ảnh nhỏ 400 × 250 (`img/t/`, 5 MB) tạo từ ảnh sẵn có; `fetch-images.py` tự tạo cho ảnh mới.
+- Chưa thử trên điện thoại thật; chỉ thử bằng Chromium ở cỡ màn hình điện thoại.

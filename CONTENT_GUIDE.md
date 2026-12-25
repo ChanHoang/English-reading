@@ -105,7 +105,7 @@ EI.reading({
 
 > **Từ v0.10.5 (2026-11-29), app tự rút gọn bài kiểm tra từ dữ liệu có sẵn** (không cần sửa bài):
 > - Mọi từ mục tiêu của bài đều được học, hỏi và đưa vào lịch ôn (v0.10.6 bỏ cơ chế 10–12 từ trọng tâm của v0.10.5).
-> - Learn words có lượt **Check yourself** (không chấm điểm): mỗi từ một câu nhìn nghĩa tiếng Việt gõ từ tiếng Anh; từ độ khó 3 thêm một câu chọn nghĩa trong câu của bài; sai thì hỏi lại một lần ở cuối.
+> - Learn words chia từ của bài thành nhóm 5–6 từ (không chấm điểm): nhìn (hình, nghĩa, câu ví dụ), nghe rồi chọn đúng nghĩa, viết từ vào câu ví dụ; từ viết sai quay lại ở nhóm sau. Vì câu ví dụ của từ (`ex`) nay là bài viết, câu phải đủ rõ để đoán được từ khi biết nghĩa tiếng Việt và chữ cái đầu.
 > - Practice 11–18 câu: 4 câu hiểu bài (bỏ bớt câu đúng/sai trước) + 1 câu nghe chép; “The story with gaps” chỉ gồm các câu có chỗ trống, khoảng 4 chỗ mỗi câu hỏi, **gõ từ nhớ** (có chữ cái đầu, không có khung từ; đúng từ sai dạng được nửa điểm); tối đa 2 câu từ vựng; 4 câu về **chủ điểm ngữ pháp chính** của bài (`EI.mainGram`), ưu tiên câu phải gõ (gap, error, order) từ bài ngữ pháp đó.
 > - Khi trả lời chưa đúng, phần giải thích hiện thêm bản dịch câu trong bài, thẻ từ (nghĩa, phát âm, cụm từ, ghi chú) và công thức của chủ điểm ngữ pháp kèm một lỗi người Việt hay mắc.
 > Người viết bài mới vẫn viết `practice` đầy đủ như dưới đây; app chọn câu.
@@ -188,6 +188,12 @@ fix: Đoạn kể lại 60–100 từ, có 3–4 chỗ sai viết [chữ sai|ch�
 - Một mạch = một câu hỏi mà nhiều chuyện trả lời khác nhau, 6–9 chuyện, xếp A2 → B1 → B2. Mỗi chuyện chỉ thuộc một mạch. Bài mới hợp mạch nào thì thêm vào mạch đó (không bắt buộc).
 - Dòng tiếng Việt của mỗi chuyện (tối đa 95 ký tự) nói vì sao nó nằm trong mạch, gợi tò mò, **không kể kết quả**.
 - Câu trả lời mẫu 45–95 từ, tiếng Anh dễ, so sánh ít nhất hai chuyện, chỉ dùng chi tiết có trong bài.
+
+## 4d. Bản đồ chuyện (`data/places.js`)
+
+- Mỗi bài ngoài Career có tên trong **đúng một dòng**: `Tên nơi | vĩ độ | kinh độ | các mã bài`. Bài mới xảy ra ở nơi đã có thì thêm mã vào dòng đó. `check-content.js` báo lỗi khi thiếu hoặc trùng.
+- Chọn nơi phần chính của chuyện xảy ra, theo nội dung bài. Chuyện ngoài Trái Đất để ở dòng `space`, chuyện không gắn với nơi nào ở `everywhere` (hai dòng này không có tọa độ).
+- `data/map.js` là đường viền đất liền (Natural Earth, phạm vi công cộng), do `tools/make-map.mjs` tạo; không sửa tay.
 
 ## 5. File ngữ pháp — `data/grammar-<level>.js`
 

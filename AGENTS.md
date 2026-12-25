@@ -15,11 +15,13 @@ data/ex-vi-<level>.js                             bản dịch tiếng Việt c�
 data/pics.js, img/w/                              hình minh họa của mỗi từ
 data/missions-<level>.js, data/emails*.js         nhiệm vụ của bước Practice (CONTENT_GUIDE.md mục 4b)
 data/trails.js                                    mạch chuyện: nhóm bài theo một câu hỏi (CONTENT_GUIDE.md mục 4c)
+data/places.js, data/map.js                      bản đồ chuyện: nơi xảy ra của từng bài (mục 4d), đường viền đất liền
+tools/make-map.mjs                                tạo lại data/map.js khi cần
 tools/check-content.js                            kiểm tra nội dung — phải 0 error
 tools/tag-targets.js                              tìm từ mục tiêu chưa đánh dấu
 tools/mc-review.js                                rà và sửa giải thích từng phương án trắc nghiệm (status, dump, apply)
 tools/e2e-test.py                                 kiểm thử giao diện (Playwright)
-tools/fetch-images.py, tools/image-items.js       ảnh bài đọc từ Wikimedia Commons (chạy trên GitHub Actions; img/, tools/img-review/)
+tools/fetch-images.py, tools/image-items.js       ảnh bài đọc từ Wikimedia Commons (chạy trên GitHub Actions; img/, img/t/ là bản nhỏ cho thẻ, tools/img-review/)
 tools/bundle.js                                   khi đăng web: gộp file nội dung thành một file (không dùng khi viết bài)
 tools/sync-test.mjs, tools/sync-dev-server.mjs   kiểm thử và chạy thử máy chủ đồng bộ
 sync/worker.js, sync/README.md                    máy chủ đồng bộ (Cloudflare Worker + KV) và cách cài

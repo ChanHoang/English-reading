@@ -562,5 +562,7 @@ EI.files = [
   'data/emails.js',
   'data/emails-b.js',
   'data/trails.js',
+  'data/places.js',
+  'data/map.js',
   'audio/index.js'
 ];

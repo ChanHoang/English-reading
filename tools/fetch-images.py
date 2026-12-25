@@ -10,8 +10,11 @@ Each reading may have  image: { q: 'search words' }  or  image: { file: 'Commons
              Only freely licensed files are listed: public domain, CC0, CC BY, CC BY-SA. NC and ND licences are skipped.
   file    -> img/<id>.webp (at most 960 px wide) and an entry in img/index.js with the author and licence that
              Commons reports for the file, so the app can credit it. The review sheet of that reading is removed.
+  Every picture also gets a small copy for the story cards: img/t/<id>.webp (400 x 250, cropped); "tv" in the index is
+  the "v" it was made from.
 
   python3 tools/fetch-images.py           do what is missing
+  python3 tools/fetch-images.py --thumbs  only make the missing small copies (works without the internet)
   python3 tools/fetch-images.py --check   exit 1 if anything is missing (nothing is downloaded)
 Needs Pillow. The shell of a Claude session cannot reach Commons, so this only runs on GitHub.
 """
@@ -181,6 +184,24 @@ def fetch(it, ix, page=None):
     return True
 
 
+def thumbs(ix):
+    todo = [k for k, e in ix.items() if e.get('f') and (e.get('tv') != e['v'] or not os.path.exists(os.path.join(IMG, 't', k + '.webp')))]
+    if '--check' in sys.argv or not todo:
+        return todo
+    from PIL import Image, ImageOps
+    os.makedirs(os.path.join(IMG, 't'), exist_ok=True)
+    for k in todo:
+        im = Image.open(os.path.join(IMG, ix[k]['f'])).convert('RGB')
+        im = ImageOps.fit(im, (400, 250), Image.LANCZOS, centering=(0.5, 0.35))   # portraits: keep the upper part, where faces are
+        im.save(os.path.join(IMG, 't', k + '.webp'), 'WEBP', quality=58, method=6)
+        ix[k]['tv'] = ix[k]['v']
+    for f in os.listdir(os.path.join(IMG, 't')):
+        if not (ix.get(f[:-5]) or {}).get('f'):
+            os.remove(os.path.join(IMG, 't', f))
+    print('small copies:', len(todo))
+    return todo
+
+
 def plan():
     its, ix = items(), read_index()
     want = {it['id'] for it in its if it['file'] or it['auto']}
@@ -202,6 +223,11 @@ def plan():
 
 
 def main():
+    if '--thumbs' in sys.argv:
+        ix = read_index()
+        thumbs(ix)
+        write_index(ix)
+        return
     its, ix, todo_fetch, todo_rev, stale, todo_auto = plan()
     if '--check' in sys.argv:
         for it in todo_fetch:
@@ -212,7 +238,10 @@ def main():
             print('to search and fetch:', it['id'], it['q'])
         for k in stale:
             print('stale:', k)
-        sys.exit(1 if (todo_fetch or todo_rev or stale or todo_auto) else 0)
+        small = thumbs(ix)
+        for k in small:
+            print('no small copy:', k)
+        sys.exit(1 if (small or todo_fetch or todo_rev or stale or todo_auto) else 0)
     for k in stale:
         p = os.path.join(IMG, ix[k].get('f') or '-')
         if ix[k].get('f') and os.path.exists(p):
@@ -239,6 +268,7 @@ def main():
         if i % 20 == 19:
             write_index(ix)
         time.sleep(1)
+    thumbs(ix)
     write_index(ix)
     for it in todo_rev:
         try:

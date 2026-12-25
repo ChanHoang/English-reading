@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.20.3';
+EI.VERSION = 'v0.21';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -44,6 +44,12 @@ EI.trails = txt => blocks(txt).forEach(([hd, ls]) => {
   });
   EI.T.push(t);
 });
+/* Story map: data/places.js (where each story happens) and data/map.js (outline of the land, Miller projection). */
+EI.PL = [];
+EI.places = txt => txt.trim().split('\n').forEach(l => { const [name, la, lo, ids] = l.split('|').map(x => x.trim()); EI.PL.push({ name, la: la === '' ? null : +la, lo: lo === '' ? null : +lo, ids: ids.split(/\s+/) }); });
+EI.map = m => { EI.MAP = m; };
+EI.placeOf = rid => EI.PL.find(p => p.ids.includes(rid));
+EI.xy = p => { const M = EI.MAP, k = M.w / (2 * Math.PI), y = (M.top - 1.25 * Math.log(Math.tan(Math.PI / 4 + 0.4 * p.la * Math.PI / 180))) * k; return [(p.lo + 180) / 360 * M.w, Math.min(M.h - 6, y)]; };
 EI.tById = id => EI.T.find(t => t.id === id);
 EI.trailOf = rid => EI.T.find(t => t.S.some(x => x[0] === rid));
 EI.trailDone = t => t.S.filter(x => EI.lessonDone(x[0])).length;
@@ -335,22 +341,15 @@ EI.sec = it => (it.k && it.k[0] === 'g') ? 'g' : (it.k && it.k[0] === 'w') ? 'w'
 EI.focus = r => r._fo || (r._fo = r.targets.filter(w => EI.W[w]));
 EI.isFocus = (r, w) => EI.focus(r).includes(w);
 
-/* ---------- "Check yourself" round after Learn words: meaning in the story sentence, then Vietnamese → English ---------- */
-EI.drillItem = (r, key) => {
-  const [ty, w] = [key[0], key.slice(2)], e = EI.W[w]; if (!e) return null;
-  if (ty === 'M') {
-    const o0 = r.S.find(o => o.tk.some(t => t.tg && t.lem === w)), tk = o0 && o0.tk.find(t => t.tg && t.lem === w);
-    const q = o0 ? o0.plain : e.exPlain, surf = tk ? tk.t : e.exSurf;
-    const others = EI.focus(r).filter(x => x !== w && EI.W[x] && EI.W[x].def !== e.def).map(x => EI.W[x])
-      .sort((a, b) => (b.pos === e.pos) - (a.pos === e.pos) || hash(a.w + w) - hash(b.w + w)).slice(0, 2);
-    const o = [[e.def, 'Đúng: ở câu này “' + surf + '” là ' + e.hw + ' (' + e.pos + ') = ' + e.vi + '.' + (o0 ? ' Câu này dịch là: ' + o0.vi : '')],
-      ...others.map(x => [x.def, 'Sai: đây là nghĩa của ' + x.hw + ' (' + x.pos + ') = ' + x.vi + ', một từ khác của bài này.'])];
-    return { t: 'mc', q, mark: surf, sub: 'In this sentence, “' + surf + '” means…', o, a: 0, head: 'Check yourself · meaning in the story', w };
-  }
-  return { t: 'gap', vi: 'Tiếng Việt: ' + e.vi + ' (' + e.pos + ')', q: e.exCloze, a: [e.exSurf, e.hw], head: 'Check yourself · Vietnamese → English', w, hard: true };   // the word card is shown after every answer
+/* ---------- Learn words in small sets (v0.21) ----------
+   The words of a story are taught five or six at a time: look at them, hear and find them, write them into sentences.
+   A word that was missed comes back in the writing step of the next set. Results go to L.dr.first ('V|word' -> ok / hint / bad),
+   which Practice uses to ask only the words that were not right. */
+EI.wordSets = r => {
+  const ws = EI.focus(r).filter(w => EI.status(w) !== 'Known'), n = Math.max(1, Math.ceil(ws.length / 6)), out = [];
+  for (let i = 0, k = 0; k < n; k++) { const m = Math.ceil((ws.length - i) / (n - k)); out.push(ws.slice(i, i + m)); i += m; }
+  return out.filter(x => x.length);
 };
-// every word once, typed from the Vietnamese meaning; the hardest words (difficulty 3) first get a meaning-in-the-story question
-EI.drillQueue = r => { const ws = EI.focus(r).filter(w => EI.status(w) !== 'Known'); return [...ws.filter(w => EI.W[w].diff === 3).map(w => 'M|' + w), ...ws.map(w => 'V|' + w)]; };
 
 /* ---------- one main grammar point per story, in order A2 → B2 ----------
    Stories are taken in course order; each gets, among the grammar lessons it links to, one of its own level
@@ -456,6 +455,29 @@ EI.nextReadings = () => {
   const score = r => (W[r.topic] || 0) / sum - (cnt[r.topic] || 0) / Math.max(1, done.length)
     - (last2.length === 2 && last2.every(x => x.region === r.region) ? 1 : 0) - ((W[r.topic] || 0) === 0 ? 5 : 0);
   return pool.slice().sort((a, b) => score(b) - score(a) || a.n - b.n);
+};
+// "Meanwhile": the unread story closest in time to this one that happens in another place
+EI.meanwhile = r => {
+  if (r.year == null) return null; const pl = EI.placeOf(r.id), T = EI.trailOf(r.id);
+  const xs = EI.R.filter(x => x !== r && x.level !== 'CAREER' && x.year != null && !EI.lessonDone(x.id) && !EI.skipped(x.id) && EI.placeOf(x.id) !== pl && !(T && EI.trailOf(x.id) === T) && LVN[x.level] <= LVN[r.level] + 1);
+  const d = x => Math.abs(x.year - r.year), y = xs.sort((a, b) => d(a) - d(b) || LVN[a.level] - LVN[b.level] || a.n - b.n)[0];
+  return y && d(y) <= Math.max(5, (2026 - r.year) / 12) ? y : null;
+};
+const LVN = { A2: 0, B1: 1, B2: 2, CAREER: 9 };
+/* Search in stories, words and grammar; English or Vietnamese, with or without accents. */
+const flat = x => String(x || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/[’']/g, "'").trim();
+EI.flat = flat;
+// Typed with accents: the accents must match ("cầu" is not "câu"); typed without: accents are ignored. Vietnamese and English words match from their first letter.
+const low = x => String(x || '').toLowerCase().normalize('NFC').replace(/[’']/g, "'").trim();
+const has = (hay, t) => { for (let i = hay.indexOf(t); i >= 0; i = hay.indexOf(t, i + 1)) if (i === 0 || !/[\p{L}\d]/u.test(hay[i - 1])) return true; return false; };
+EI.storyParts = r => r._sp || (r._sp = [r.title, r.predict.q + ' ' + r.era + ' ' + r.region + ' ' + ((EI.placeOf(r.id) || {}).name || '') + ' ' + EI.TOPICS[r.topic], r.fact.card].map(x => [low(x), flat(x)]));
+EI.finder = q => { const ac = flat(q) !== low(q), k = ac ? 0 : 1, f = ac ? low(q) : flat(q), ts = f.split(/\s+/).filter(Boolean); return { f, k, ts, story: r => { const p = EI.storyParts(r), a = p[0][k], b = p[1][k], c = p[2][k]; if (has(a, f)) return 1; if (ts.every(t => has(a, t))) return 2; if (has(b + ' ' + c, f)) return 3; return ts.every(t => has(a, t) || has(b, t) || has(c, t)) ? 4 : 0; } }; };
+EI.search = q => {
+  if (flat(q).length < 2) return null; const F = EI.finder(q), n = F.k ? flat : low, by = xs => xs.filter(x => x[1]).sort((x, y) => x[1] - y[1] || (x[2] || 0) - (y[2] || 0)).map(x => x[0]);
+  const wr = Object.values(EI.W).map(e => { const h = flat(e.hw), v = n(e.vi), vs = v.split(/[,;]\s*/); return [e, h === F.f ? 1 : vs.includes(F.f) ? 2 : vs.some(x => /^(cái|cây|con|chiếc|quả|trái|căn|ngôi|bức|cuốn|người|cai|cay|chiec|qua|trai|can|ngoi|buc|cuon|nguoi) /.test(x) && x.slice(x.indexOf(' ') + 1) === F.f) ? 3 : h.startsWith(F.f) ? 4 : has(v, F.f) && !/\p{L}/u.test(v[v.indexOf(F.f) + F.f.length] || '') ? 5 : 0, e.hw.length]; }), ws = by(wr);
+  const en = wr.filter(x => x[1] === 2 || x[1] === 3).map(x => flat(x[0].hw));   // a Vietnamese word also finds the stories with its English word in the title
+  return { ws, st: by(EI.R.map(r => { const k = F.story(r); return [r, k !== 1 && en.some(h => (' ' + EI.storyParts(r)[0][1].replace(/[^a-z0-9' ]/g, ' ') + ' ').includes(' ' + h + ' ')) ? 1.5 : k]; })),
+    gs: EI.G.filter(g => { const x = n(g.title + ' ' + g.vi); return F.ts.every(t => has(x, t)); }) };
 };
 EI.nextGrammar = () => {
   const S = EI.S, left = EI.G.filter(g => !(S.gram[g.id] && S.gram[g.id].done));

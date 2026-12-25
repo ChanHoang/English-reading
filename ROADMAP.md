@@ -30,6 +30,7 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 | v0.18 | A2 · Pass 2, đợt 2 | 10 bài (a2-p2-30 … 39, 600–800 từ) cho 31 từ A2 còn mới gặp ở một bài: **mọi từ A2 có ở ít nhất hai bài** (`tasks/v0.18.md`) | Xong (2026-12-14) |
 | v0.19 | B1 · Pass 2, đợt 2 | 15 bài (b1-p2-16 … 30, 800–1.000 từ); còn khoảng 45 từ B1 mới gặp ở một bài, sẽ gặp lại trong B2 (`tasks/v0.18.md`) | Xong |
 | v0.20 | B2 · Pass 2, đợt 3 | 22 bài (b2-p2-31 … 52, 1.000–1.100 từ, 12–20 từ ôn/bài); còn khoảng 100 từ B2 mới gặp ở một bài (`tasks/v0.18.md`) | Xong |
+| v0.21 | Khám phá chuyện và cách học từ | Không thêm bài: thư viện có ảnh, bản đồ chuyện, học từ theo nhóm nhỏ, kể lại theo hình, tìm kiếm toàn trang, Progress theo tab (`DECISIONS.md` §63) | Xong (2026-12-25) |
 
 **Pass 3** (chủ dự án, 2026-11-29): giữ nguyên số từ của mỗi bài Pass 1; thay vì giảm từ, thêm một lượt chuyện mới chỉ dùng từ đã học, chọn chuyện lạ và có ích để đọc thấy hứng thú. Quy định ở `tasks/v0.11.md`.
 
@@ -132,3 +133,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.20.1** (2026-12-25): thay ảnh lạc đề hoặc không chắc đúng của `b2-p2-44`, `46`, `47`, tìm lại ảnh cho `b2-p2-48`; cập nhật `AGENTS.md`.
 - **v0.20.2** (2026-12-25): **Trails** trong Reading: 16 mạch chuyện, mỗi mạch 7–9 chuyện khác cấp quanh một câu hỏi; đọc xong ba chuyện thì câu hỏi mở để viết câu trả lời. **Listen again**: nghe nối tiếp các chuyện đã học, chuyện lâu chưa gặp lại phát trước, thiết kế để nghe được khi khóa màn hình. Bỏ nút C1 trống. Đối chiếu nguồn và sửa `b2-p2-49`, `50`, `52`. Xem `DECISIONS.md` §61.
 - **v0.20.3** (2026-12-25): bấm một từ mục tiêu khi đọc thì thấy lại câu có từ đó trong chuyện đã học; trang từ hiện các câu đã gặp trước. Gỡ “Listen again” khỏi Today và bỏ thứ tự nghe giãn cách (chủ dự án đã từ chối từ trước); chỉ còn nút Listen trong từng mạch chuyện. Bỏ nút C1 trống ở Vocabulary. Xem `DECISIONS.md` §62.
+- **v0.21** (2026-12-25): bản lớn, không thêm bài. **Reading** thành thư viện thẻ có ảnh (lọc, tìm bằng tiếng Việt, Surprise me), Trails có ảnh và **Map** (351 chuyện theo nơi và thời kỳ). **Learn words** theo nhóm 5–6 từ: nhìn, nghe và chọn hình, viết cả nhóm; từ sai quay lại ở nhóm sau. Kể lại chuyện theo sáu hình; “Meanwhile” ở cuối bài; nút Aa và nền giấy vàng khi đọc; tìm kiếm toàn trang (Ctrl K); Progress năm tab; Today có ảnh chuyện hôm nay (`DECISIONS.md` §63).

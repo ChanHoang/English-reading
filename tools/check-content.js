@@ -59,6 +59,17 @@ Object.entries(EI.MS).forEach(([id, M]) => {
     M.chat.turns.forEach((t, i) => { if (t.o.length !== 3 || t.a == null || t.o.some(o => !o[0] || !o[1])) E(id, 'chat turn ' + (i + 1) + ' needs three replies, one with +, each with a reason'); }); }
 });
 EI.R.forEach(r => { if (!EI.MS[r.id]) E(r.id, 'no practice task: add a block to data/missions-<level>.js (CONTENT_GUIDE.md 4b)'); });
+/* ---------- story map: data/places.js — every story outside Career in exactly one place ---------- */
+{
+  const at = {};
+  for (const p of EI.PL) {
+    if (p.la != null && !(p.la >= -90 && p.la <= 90 && p.lo >= -180 && p.lo <= 180)) E('place ' + p.name, 'wrong latitude or longitude');
+    for (const id of p.ids) { if (!EI.rById(id)) E('place ' + p.name, 'unknown reading ' + id); if (at[id]) E(id, 'is in two places: ' + at[id] + ', ' + p.name); at[id] = p.name; }
+  }
+  EI.R.filter(r => r.level !== 'CAREER' && !at[r.id]).forEach(r => E(r.id, 'has no place on the story map (add it to data/places.js)'));
+  console.log('MAP\n  ' + EI.PL.length + ' places');
+}
+
 /* ---------- story trails: data/trails.js ---------- */
 { const seen = {}; EI.T.forEach(t => {
   const w = 'trail ' + t.id;

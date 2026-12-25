@@ -4992,6 +4992,45 @@ EI.imgIndex = {
 "q": "curb cut ramp sidewalk | curb ramp street corner | sidewalk ramp wheelchair",
 "tv": "9158b9ee"
 },
+"b2-p2-62": {
+"f": "b2-p2-62.webp",
+"v": "3ea21db9",
+"w": 960,
+"h": 540,
+"t": "Kakapo Sirocco 1.jpg",
+"by": "Department of Conservation",
+"lic": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Kakapo_Sirocco_1.jpg",
+"q": "Sirocco kakapo | kakapo Codfish Island | kakapo",
+"tv": "3ea21db9"
+},
+"b2-p2-63": {
+"f": "b2-p2-63.webp",
+"v": "517675ff",
+"w": 960,
+"h": 630,
+"t": "Paper sleeve for Denon promotional 45 RPM Record featuring songs by “The Stylers” and Chang Siao Ying.jpg",
+"by": "",
+"lic": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Paper_sleeve_for_Denon_promotional_45_RPM_Record_featuring_songs_by_%E2%80%9CThe_Stylers%E2%80%9D_and_Chang_Siao_Ying.jpg",
+"q": "karaoke machine Japan 1970s | karaoke box Japan | karaoke microphone",
+"tv": "517675ff"
+},
+"b2-p2-64": {
+"f": "b2-p2-64.webp",
+"v": "0104a1cf",
+"w": 960,
+"h": 445,
+"t": "MaliDjennéMosquée.JPG",
+"by": "BluesyPete",
+"lic": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:MaliDjenn%C3%A9Mosqu%C3%A9e.JPG",
+"q": "Great Mosque of Djenné | Djenné mosque plastering | Djenné Mali",
+"tv": "0104a1cf"
+},
 "b2-p3-01": {
 "f": "b2-p3-01.webp",
 "v": "e3e35eec",

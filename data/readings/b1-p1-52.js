@@ -1,116 +1,125 @@
 EI.words('B1', `
-# ---- b1-p1-52 Your Body Moves Before You Think
+# ---- b1-p1-52 The Toe in the Glass
 knock~n|n|/nɑːk/|a short hit on something, or the sound of somebody hitting a door or a hard surface|There was a {knock} at the door.|a knock at/on the door; give something a knock|cú gõ, tiếng gõ|2|knock (v) = gõ (A2).|knock (v)
 toe|n|/toʊ/|one of the five small parts at the end of each foot|I hurt my {toe} on the table leg.|big toe; little toe|ngón chân|2|Ngón tay là finger.|
 water~v|v|/ˈwɔːtər/|(of the eyes) to become wet, for example because of smoke or wind; also to give plants something to drink|The smoke made my eyes {water}.|eyes water; water the plants|chảy nước mắt; tưới nước|2|water (n) = nước (A1).|water (n)
 `);
+
 EI.reading({
-  id: 'b1-p1-52', level: 'B1', pass: 1, n: 52,
-  title: 'Your Body Moves Before You Think',
-  image: { q: 'reflex hammer', auto: true },
-  topic: 'body', era: '1875–today', year: 1888, region: 'Europe and the United States',
-  predict: { q: 'Khi bác sĩ gõ nhẹ dưới đầu gối, chân bạn tự đá lên. Tín hiệu đó được xử lý ở đâu?', o: ['Ở tủy sống', 'Ở não, sau khi bạn suy nghĩ', 'Ngay trong đầu gối'] },
+  id: 'b1-p1-52', level: 'B1', pass: 1, n: 52, rev: 2,
+  title: 'The Toe in the Glass',
+  image: { q: 'Dawson City Yukon | Downtown Hotel Dawson City | Dawson City street', auto: true },
+  topic: 'life', era: '1973–2019', year: 1973, region: 'Dawson City, Canada',
+  predict: { q: 'Vì sao một quán bar ở miền bắc Canada cần ngón chân người?', o: ['Để thả vào ly đồ uống', 'Để trưng bày trong bảo tàng nhỏ của quán', 'Để làm mồi câu cá'] },
   targets: ['knock~n', 'toe', 'water~v'],
   text: [
     [
-      ["You sit on the edge of a table, and the doctor gives your knee a small {knock=knock~n} with a rubber hammer.", "Bạn ngồi trên mép bàn, và bác sĩ gõ nhẹ vào đầu gối bạn bằng một chiếc búa cao su."],
-      ["Before you can think about it, your leg {kicks=kick} out.", "Trước khi bạn kịp nghĩ, chân bạn đã đá ra."],
-      ["This is a reflex: a quick movement that the body makes without thinking.", "Đó là một phản xạ: một cử động nhanh mà cơ thể làm mà không cần suy nghĩ."],
-      ["Your body has many reflexes, and doctors test some of them because they show how well your nerves are working.", "Cơ thể bạn có nhiều phản xạ, và bác sĩ kiểm tra một vài phản xạ vì chúng cho thấy hệ thần kinh của bạn hoạt động tốt đến đâu."],
-      ["Reflexes protect you and help with balance and movement: for example, blinking protects your eyes, and shaking with cold helps to keep your body warm.", "Phản xạ bảo vệ bạn và giúp giữ thăng bằng, cử động: ví dụ, chớp mắt bảo vệ đôi mắt, còn run lên vì lạnh giúp giữ ấm cơ thể."]
+      ["Imagine that you work in a hotel.", "Hãy tưởng tượng bạn làm việc trong một khách sạn."],
+      ["One morning, there is a {knock=knock~n} at the door, and somebody brings you a small package.", "Một buổi sáng, có tiếng gõ cửa, và ai đó mang tới cho bạn một gói nhỏ."],
+      ["You open it, and inside there is a human {toe}.", "Bạn mở ra, và bên trong là một ngón chân người."],
+      ["Most of us would scream and call the police.", "Phần lớn chúng ta sẽ hét lên và gọi cảnh sát."],
+      ["At the Downtown Hotel in Dawson City, in the cold north of Canada, they say thank you.", "Ở khách sạn Downtown tại Dawson City, miền bắc lạnh giá của Canada, họ nói cảm ơn."],
+      ["The hotel needs toes, and it has already lost about fifteen of them.", "Khách sạn cần ngón chân, và họ đã mất khoảng mười lăm ngón rồi."]
     ],
     [
-      ["How does it work?", "Nó hoạt động thế nào?"],
-      ["The {knock=knock~n} hits a tendon just below the kneecap, and this stretches the big muscle at the front of the leg a little.", "Cú gõ chạm vào một sợi gân ngay dưới xương bánh chè, và việc đó làm cơ lớn ở mặt trước đùi giãn ra một chút."],
-      ["Nerves in the muscle feel this and send a message to the spinal cord, the long bundle of nerves inside your back.", "Dây thần kinh trong cơ cảm nhận điều này và gửi tín hiệu tới tủy sống, bó dây thần kinh dài nằm trong lưng bạn."],
-      ["The spinal cord sends a message straight back to the muscle, and the muscle pulls, so the leg kicks.", "Tủy sống gửi tín hiệu ngay trở lại cơ, và cơ co lại, nên chân đá lên."],
-      ["The message does not need to go to the brain first, and that is why it happens so fast.", "Tín hiệu không cần lên não trước, và đó là lý do nó xảy ra nhanh như vậy."],
-      ["Your brain only hears about it after your leg has moved.", "Não bạn chỉ biết chuyện sau khi chân đã cử động."],
-      ["The test is quick and it does not hurt, and it works best when you are relaxed.", "Bài kiểm tra diễn ra nhanh, không đau, và có kết quả tốt nhất khi bạn thả lỏng."],
-      ["This reflex is useful in daily life too: when you lean back while you are standing, the same muscle pulls and stops you from falling.", "Phản xạ này cũng có ích trong đời sống: khi bạn ngả người ra sau lúc đang đứng, chính cơ đó co lại và giữ bạn không bị ngã."]
+      ["The story goes back to the 1920s, or so people say.", "Câu chuyện bắt đầu từ những năm 1920, hay ít ra người ta kể vậy."],
+      ["Two brothers, Louie and Otto Linken, were carrying rum across the snow with a team of dogs, and they did not want to meet the police.", "Hai anh em Louie và Otto Linken đang chở rượu rum băng qua tuyết bằng xe chó kéo, và họ không muốn gặp cảnh sát."],
+      ["The wind up there is so cold that it makes your eyes {water=water~v}, and then the tears freeze.", "Gió ở trên đó lạnh tới mức làm bạn chảy nước mắt, rồi nước mắt đóng băng."],
+      ["Louie’s foot went through thin ice, and one wet {toe} froze.", "Chân Louie thụt qua lớp băng mỏng, và một ngón chân ướt bị đông cứng."],
+      ["It could not be saved, so his brother cut it off.", "Không cứu được nó nữa, nên người anh em của ông cắt nó đi."],
+      ["They did not throw it away.", "Họ không vứt nó đi."],
+      ["The {toe} was put in a jar of alcohol, as a souvenir, and the jar stayed in their cabin for about fifty years.", "Ngón chân được bỏ vào một lọ rượu làm kỷ niệm, và chiếc lọ nằm lại trong căn nhà gỗ của họ khoảng năm mươi năm."]
     ],
     [
-      ["Doctors have tested this reflex for about 150 years.", "Các bác sĩ đã kiểm tra phản xạ này khoảng 150 năm."],
-      ["In 1875, two German doctors, Wilhelm Erb and Carl Westphal, described it at the same time.", "Năm 1875, hai bác sĩ người Đức, Wilhelm Erb và Carl Westphal, cùng lúc mô tả nó."],
-      ["At first, doctors gave the tendon a {knock=knock~n} with a finger, the side of the hand or even the rubber edge of a stethoscope.", "Lúc đầu, bác sĩ gõ vào gân bằng ngón tay, cạnh bàn tay hoặc thậm chí mép cao su của ống nghe."],
-      ["Some used small hammers that had been made for listening to the chest, but these were often too light.", "Một số người dùng những chiếc búa nhỏ vốn làm để gõ nghe vùng ngực, nhưng chúng thường quá nhẹ."],
-      ["In 1888, John Madison Taylor, a doctor in Philadelphia, designed the first real reflex hammer, with a rubber head in the shape of a triangle, and people called it the “tomahawk.”", "Năm 1888, John Madison Taylor, một bác sĩ ở Philadelphia, thiết kế chiếc búa phản xạ thực sự đầu tiên, có đầu cao su hình tam giác, và người ta gọi nó là “cái rìu tomahawk”."],
-      ["Later came many other hammers, and in 1925 a nurse in London, known as “Sister Electrical,” made one from a metal ring on a bamboo stick.", "Sau đó có thêm nhiều loại búa khác, và năm 1925 một y tá ở London, có biệt danh “Sister Electrical”, làm một chiếc búa từ một vòng kim loại gắn trên cây tre."],
-      ["Today, doctors often give each reflex a {grade} from 0 to 4: 0 means that there is no reflex, and 2 is normal.", "Ngày nay, bác sĩ thường cho mỗi phản xạ một mức từ 0 đến 4: 0 nghĩa là không có phản xạ, còn 2 là bình thường."]
+      ["Dick Stevenson had crossed Canada as a young man and had worked with cows, with trees and in mines.", "Hồi trẻ, Dick Stevenson đã đi ngang Canada và từng làm việc với bò, với gỗ và trong hầm mỏ."],
+      ["In Dawson City, he bought a boat and took tourists along the Yukon River, so everybody called him Captain Dick.", "Ở Dawson City, ông mua một chiếc thuyền và chở khách du lịch dọc sông Yukon, nên ai cũng gọi ông là thuyền trưởng Dick."],
+      ["In the early 1970s, he bought an old cabin outside the town, and while he was cleaning it, he found the jar.", "Đầu những năm 1970, ông mua một căn nhà gỗ cũ ngoài thị trấn, và trong lúc dọn dẹp, ông tìm thấy chiếc lọ."],
+      ["What do you do with somebody else’s {toe}?", "Bạn làm gì với ngón chân của người khác?"],
+      ["One night, he was drinking with some reporters, and they started to talk about it.", "Một tối, ông ngồi uống với mấy phóng viên, và họ bắt đầu nói về nó."],
+      ["“We invented the Sourtoe that night,” he said later.", "“Chúng tôi phát minh ra Sourtoe đúng đêm đó,” sau này ông nói."],
+      ["By the next morning, the reporters had forgotten the whole idea.", "Tới sáng hôm sau, các phóng viên đã quên sạch ý tưởng ấy."],
+      ["He had not.", "Ông thì không."]
     ],
     [
-      ["Some healthy people have reflexes that are hard to find, and after about the age of 60, it is normal to lose the reflex at the back of the foot.", "Một số người khỏe mạnh có phản xạ khó tìm, và sau khoảng 60 tuổi, mất phản xạ ở gót chân là bình thường."],
-      ["Your feet have reflexes too.", "Bàn chân bạn cũng có phản xạ."],
-      ["In another test, the doctor runs the end of a hammer or a key along the bottom of your foot.", "Trong một bài kiểm tra khác, bác sĩ vuốt đầu búa hoặc một chiếc chìa khóa dọc lòng bàn chân bạn."],
-      ["In a healthy adult, all five {toes=toe} curl down, as if they are trying to hold something.", "Ở người lớn khỏe mạnh, cả năm ngón chân co xuống, như thể đang cố nắm lấy thứ gì đó."],
-      ["In a baby, the big {toe} goes up, and the other {toes=toe} open out like a fan.", "Ở em bé, ngón chân cái hướng lên, và các ngón còn lại xòe ra như chiếc quạt."],
-      ["This is normal in babies and young children, up to about two years old, and in some children it goes away after their first birthday.", "Điều này là bình thường ở em bé và trẻ nhỏ, cho đến khoảng hai tuổi, và ở một số trẻ nó mất đi sau sinh nhật đầu tiên."],
-      ["The doctor must do the test in the right way, because a bad test can give a wrong answer.", "Bác sĩ phải làm đúng cách, vì làm sai có thể cho kết quả sai."],
-      ["But if the big {toe} goes up in an adult, it can be a sign of a problem with the nerves, so the doctor will look for the reason.", "Nhưng nếu ngón chân cái hướng lên ở người lớn, đó có thể là dấu hiệu của vấn đề thần kinh, nên bác sĩ sẽ tìm nguyên nhân."],
-      ["The test is named after a French doctor, Joseph Babinski, who described it in the 1890s, and in 1912 he also made his own reflex hammer.", "Bài kiểm tra được đặt theo tên một bác sĩ Pháp, Joseph Babinski, người mô tả nó vào những năm 1890, và năm 1912 ông cũng làm chiếc búa phản xạ của riêng mình."]
+      ["The first drink was a beer glass full of champagne, with the {toe} at the bottom.", "Ly đầu tiên là một cốc bia đầy sâm panh, có ngón chân ở đáy."],
+      ["Then an old woman said that a full glass was too much for her, so the rule was changed.", "Rồi một bà cụ nói cả một cốc đầy là quá nhiều với bà, nên luật được đổi."],
+      ["Today you may drink what you like, fast or slowly, but the {toe} must touch your lips.", "Ngày nay bạn được uống thứ bạn thích, nhanh hay chậm tùy ý, nhưng ngón chân phải chạm môi bạn."],
+      ["Between customers, it is kept in salt.", "Giữa các lượt khách, nó được giữ trong muối."],
+      ["A person in a captain’s hat takes it out and drops it into your glass.", "Một người đội mũ thuyền trưởng lấy nó ra và thả vào ly của bạn."],
+      ["Many people choose strong whiskey, which can make your eyes {water=water~v} before the {toe} even gets to your mouth.", "Nhiều người chọn rượu whisky mạnh, thứ có thể làm bạn chảy nước mắt trước cả khi ngón chân tới miệng."],
+      ["At the end, you are given a paper with your name on it, and you belong to the club.", "Cuối cùng, bạn được phát một tờ giấy có tên mình, và bạn là thành viên câu lạc bộ."],
+      ["Captain Dick thought that ten or twelve people would ever do it.", "Thuyền trưởng Dick nghĩ rằng cả đời chỉ có mười hay mười hai người chịu làm việc đó."],
+      ["More than 100,000 have.", "Đã có hơn 100.000 người."]
     ],
     [
-      ["Some of the fastest reflexes protect your eyes from bright light and dust.", "Một số phản xạ nhanh nhất bảo vệ đôi mắt bạn khỏi ánh sáng mạnh và bụi."],
-      ["When something touches the front of your eye, you blink at once, and both eyes close even if only one of them was touched.", "Khi có gì đó chạm vào phía trước mắt, bạn chớp mắt ngay lập tức, và cả hai mắt cùng nhắm dù chỉ một mắt bị chạm."],
-      ["A doctor can test this by touching the eye very gently with a piece of cotton.", "Bác sĩ có thể kiểm tra điều này bằng cách chạm rất nhẹ vào mắt bằng một miếng bông."],
-      ["Most people blink about 15 to 20 times a minute without noticing it.", "Phần lớn mọi người chớp mắt khoảng 15 đến 20 lần mỗi phút mà không để ý."],
-      ["Your eyes also {water=water~v} to protect themselves.", "Mắt bạn cũng chảy nước để tự bảo vệ."],
-      ["A strong wind, a freshly cut onion or the juice of a hot chili can make your eyes {water=water~v} in a second.", "Một cơn gió mạnh, một củ hành vừa cắt hay nước của quả ớt cay có thể làm mắt bạn chảy nước chỉ trong một giây."],
-      ["The tears wash dirt away from the eye, and they also carry substances that fight infection.", "Nước mắt rửa trôi bụi bẩn khỏi mắt, và chúng còn mang những chất chống nhiễm trùng."],
-      ["Even when you are not crying, a thin layer of tears covers your eyes all the time and keeps them wet.", "Ngay cả khi bạn không khóc, một lớp nước mắt mỏng vẫn luôn phủ mắt và giữ cho mắt ẩm."],
-      ["Your eyes can even {water=water~v} when you cough or try to stop a yawn, because the muscles of your face press together and the tears cannot drain away.", "Mắt bạn thậm chí có thể chảy nước khi bạn ho hoặc cố nén một cái ngáp, vì các cơ trên mặt ép lại và nước mắt không thoát đi được."]
+      ["A {toe} does not live forever, of course.", "Tất nhiên, một ngón chân không sống mãi."],
+      ["The first one lasted for seven years.", "Ngón đầu tiên trụ được bảy năm."],
+      ["In 1980, a miner was trying to break the record for the most glasses in one night, when his chair fell back and he swallowed it.", "Năm 1980, một thợ mỏ đang cố phá kỷ lục uống nhiều ly nhất trong một đêm thì ghế ngã ra sau, và ông nuốt luôn nó."],
+      ["It was never seen again.", "Không ai còn thấy nó nữa."],
+      ["People heard about the problem and sent new ones, some after an operation and some after a very cold walk.", "Người ta nghe chuyện và gửi ngón mới tới, có người sau một ca mổ, có người sau một chuyến đi bộ quá lạnh."],
+      ["One came with a note that said, more or less, do not wear open shoes when you cut the grass.", "Một ngón gửi kèm tờ giấy viết, đại ý, đừng đi dép hở khi cắt cỏ."],
+      ["To protect the toes, the bar made a rule: if you swallow one, you pay 500 dollars.", "Để bảo vệ các ngón chân, quán đặt ra một luật: ai nuốt thì trả 500 đô la."],
+      ["In 2013, a man came in, swallowed one on purpose, put the 500 dollars on the bar and left.", "Năm 2013, một người đàn ông bước vào, cố ý nuốt một ngón, đặt 500 đô la lên quầy rồi đi mất."],
+      ["Now the price is 2,500.", "Bây giờ giá là 2.500."]
     ],
     [
-      ["Reflexes are small, but they tell doctors a lot about the whole body.", "Phản xạ thì nhỏ, nhưng chúng cho bác sĩ biết rất nhiều về toàn bộ cơ thể."],
-      ["A normal kick of the leg shows that one part of the spinal cord and its nerves are working well.", "Một cú đá chân bình thường cho thấy một phần tủy sống và các dây thần kinh của nó đang hoạt động tốt."],
-      ["Testing several reflexes gives a picture of the health of the whole nervous system.", "Kiểm tra nhiều phản xạ cho ta một bức tranh về sức khỏe của toàn bộ hệ thần kinh."],
-      ["So the next time a doctor gives your knee a little {knock=knock~n}, or your eyes {water=water~v} over an onion, remember that your body has acted before you had time to think.", "Vì vậy lần tới khi bác sĩ gõ nhẹ vào đầu gối bạn, hay mắt bạn chảy nước vì củ hành, hãy nhớ rằng cơ thể bạn đã hành động trước khi bạn kịp nghĩ."]
+      ["Then, one weekend in June 2017, a {toe} was stolen.", "Rồi vào một ngày cuối tuần tháng 6 năm 2017, một ngón chân bị đánh cắp."],
+      ["The news went around the world, and the police quickly had a name.", "Tin này đi khắp thế giới, và cảnh sát nhanh chóng có một cái tên."],
+      ["But on Tuesday the thief called them himself and said that the {toe} was already in the mail.", "Nhưng hôm thứ Ba, tên trộm tự gọi tới và nói ngón chân đã được gửi qua bưu điện."],
+      ["On Thursday, the package came, and the {toe} was safe in a bag of salt.", "Thứ Năm, gói hàng tới, và ngón chân nằm an toàn trong một túi muối."],
+      ["There was a letter, too.", "Có cả một lá thư."],
+      ["The man was deeply sorry, he had been far too drunk, and he had sent it back as fast as he could.", "Người đàn ông vô cùng hối lỗi, anh ta đã say quá mức, và đã gửi trả nhanh hết sức có thể."],
+      ["He did not write his name, only “A Drunken Fool.”", "Anh ta không ghi tên, chỉ ký “Một gã say ngu ngốc.”"],
+      ["That night, the {toe} was carried back into the bar, and everybody cheered.", "Tối đó, ngón chân được rước trở lại quán, và mọi người reo hò."]
+    ],
+    [
+      ["Who sends his own {toe} to a bar?", "Ai lại gửi ngón chân của chính mình tới một quán bar?"],
+      ["In 2018, an Englishman named Nick Griffiths ran a very long race through the Yukon in the middle of winter.", "Năm 2018, một người Anh tên Nick Griffiths chạy một cuộc đua rất dài xuyên Yukon giữa mùa đông."],
+      ["The cold took three of his toes.", "Cái lạnh lấy đi ba ngón chân của anh."],
+      ["He could have been angry about it for the rest of his life.", "Anh đã có thể tức giận vì chuyện đó suốt quãng đời còn lại."],
+      ["Instead, he wanted them to be useful again, so he sent them to the hotel by ordinary mail with a note: “Hope you get these bad boys OK.”", "Thay vào đó, anh muốn chúng lại có ích, nên gửi chúng tới khách sạn bằng bưu điện thường kèm mẩu giấy: “Mong các anh nhận được mấy cậu nhóc này nguyên vẹn.”"],
+      ["The next year, he came back to Dawson City, sat down at the bar, and drank a glass with one of his own toes in it.", "Năm sau, anh trở lại Dawson City, ngồi xuống quầy, và uống một ly có một ngón chân của chính mình."],
+      ["“It’s perfectly fine,” he said.", "“Hoàn toàn ổn,” anh nói."]
+    ],
+    [
+      ["Captain Dick died in 2019, when he was 89.", "Thuyền trưởng Dick mất năm 2019, thọ 89 tuổi."],
+      ["He did not want a funeral; he wanted people to drink a glass for him.", "Ông không muốn đám tang; ông muốn mọi người uống một ly vì ông."],
+      ["He had also left a present for the hotel, and his daughter had to dry it in salt and take it to Dawson City.", "Ông cũng để lại một món quà cho khách sạn, và con gái ông phải ướp khô nó trong muối rồi mang tới Dawson City."],
+      ["You can guess what it was.", "Bạn đoán được đó là gì rồi."],
+      ["So if you stay there one day and hear a {knock=knock~n} at the door, do not be afraid.", "Vậy nên nếu một ngày nào đó bạn ở lại đấy và nghe tiếng gõ cửa, đừng sợ."],
+      ["It is probably just the mail.", "Chắc chỉ là bưu điện thôi."]
     ]
   ],
-  gloss: { edge: 'mép, cạnh', rubber: 'cao su', hammer: 'búa', kicks: 'đá', reflex: 'phản xạ', reflexes: 'phản xạ', nerves: 'dây thần kinh, hệ thần kinh', tendon: 'gân', kneecap: 'xương bánh chè', stretches: 'kéo giãn', spinal: '(thuộc) cột sống (spinal cord = tủy sống)', cord: 'dây (spinal cord = tủy sống)', bundle: 'bó', lean: 'ngả người', stethoscope: 'ống nghe', triangle: 'hình tam giác', tomahawk: 'rìu tomahawk (rìu nhỏ của người da đỏ)', adult: 'người lớn', curl: 'cuộn, co lại', blink: 'chớp mắt', gently: 'nhẹ nhàng', cotton: 'bông', onion: 'củ hành', chili: 'quả ớt', tears: 'nước mắt', substances: 'chất', infection: 'nhiễm trùng', cough: 'ho', yawn: 'cái ngáp', drain: 'thoát (nước)', nervous: '(thuộc) thần kinh (nervous system = hệ thần kinh)', 'freshly': 'vừa mới', shaking: 'run rẩy', relaxed: 'thả lỏng', nurse: 'y tá', bamboo: 'tre', crying: 'khóc', layer: 'lớp' },
-  grammar: [
-    ['passive-tenses', 'The test is named after a French doctor'],
-    ['past-perfect', 'small hammers that had been made for listening to the chest'],
-    ['relative-non-defining', 'Joseph Babinski, who described it in the 1890s'],
-    ['too-enough', 'but these were often too light'],
-    ['gerund-infinitive', 'Testing several reflexes gives a picture']
-  ],
-  practiceNote: 'Bài về phản xạ: phản xạ đầu gối (gõ dưới xương bánh chè, tín hiệu đi qua tủy sống chứ không qua não); lịch sử: Erb và Westphal (1875), búa phản xạ “tomahawk” của John Madison Taylor (1888), thang điểm 0–4; phản xạ gan bàn chân (ngón chân co xuống ở người lớn, ngón cái hướng lên ở trẻ dưới khoảng hai tuổi, đặt theo tên Joseph Babinski); phản xạ chớp mắt và chảy nước mắt. Từ vựng: knock (n), toe, water (v: chảy nước mắt). Ngữ pháp: bị động, thì hoàn thành, mệnh đề quan hệ có dấu phẩy, too + tính từ, hiện tại hoàn thành với for.',
+  gloss: { 'rum': 'rượu rum', 'souvenir': 'vật kỷ niệm', 'jar': 'lọ', 'cabin': 'căn nhà gỗ nhỏ', 'mines': 'hầm mỏ', 'miner': 'thợ mỏ', 'reporters': 'phóng viên', 'champagne': 'rượu sâm panh', 'whiskey': 'rượu whisky', 'captain': 'thuyền trưởng', 'captain’s': 'của thuyền trưởng', 'lips': 'môi', 'swallowed': 'nuốt', 'swallow': 'nuốt', 'stolen': 'bị lấy trộm (V3 của steal)', 'thief': 'kẻ trộm', 'package': 'gói hàng', 'cheered': 'reo hò', 'drunken': 'say rượu', 'drunk': 'say rượu', 'fool': 'kẻ ngốc', 'froze': 'đóng băng (quá khứ của freeze)', 'funeral': 'đám tang', 'scream': 'hét lên', 'tears': 'nước mắt', 'toes': 'các ngón chân', 'alcohol': 'rượu, cồn', 'deeply': 'vô cùng', 'tourists': 'khách du lịch' },
+  grammar: [['passive-tenses', 'The toe was put in a jar of alcohol'], ['past-perfect', 'the reporters had forgotten the whole idea'], ['so-such', 'so cold that it makes your eyes water'], ['reported-speech', 'said that the toe was already in the mail'], ['past-continuous', 'he was drinking with some reporters']],
+  practiceNote: 'Chuyện này thay bài “Your Body Moves Before You Think” (phản xạ), vốn giống bài sách giáo khoa. Ba từ mục tiêu giữ nguyên. Ngữ pháp chính: câu bị động ở nhiều thì.',
   practice: [
-    { t: 'mc', k: 'c:main', q: 'What is the main idea of the story?', o: [['Reflexes are quick movements the body makes without thinking, and doctors test them to check the nerves.', 'Đúng: bài giải thích phản xạ đầu gối, bàn chân, mắt, và vì sao bác sĩ kiểm tra chúng.'], ['Doctors use small rubber hammers to fix knee problems and to make the muscles of the leg strong again after an accident.', 'Sai: búa cao su dùng để KIỂM TRA phản xạ, không phải để chữa đầu gối.'], ['Babies have no reflexes.', 'Sai: trẻ nhỏ có phản xạ, chỉ là phản xạ bàn chân khác người lớn (ngón cái hướng lên).']], a: 0, why: 'Phản xạ là cử động tự động; bác sĩ kiểm tra để biết hệ thần kinh.', ref: 'a quick movement that the body makes without thinking' },
-    { t: 'mc', k: 'c:where', q: 'Where does the message for the knee reflex go?', o: [['To the spinal cord and straight back to the muscle', 'Đúng: tủy sống gửi tín hiệu thẳng trở lại cơ, nên chân đá rất nhanh.'], ['To the brain first, and then slowly back to the foot', 'Sai ngược: “The message does not need to go to the brain first” — não chỉ biết sau khi chân đã đá.'], ['To the kneecap', 'Sai: cú gõ vào gân ngay dưới xương bánh chè; tín hiệu đi từ cơ đến tủy sống, không đến xương bánh chè.']], a: 0, why: 'Tới tủy sống rồi trở lại cơ; không cần lên não trước.', ref: 'The spinal cord sends a message straight back to the muscle' },
-    { t: 'mc', k: 'c:hammer', q: 'Who designed the first real reflex hammer?', o: [['John Madison Taylor', 'Đúng: năm 1888, búa đầu cao su hình tam giác, gọi là “tomahawk”.'], ['Wilhelm Erb', 'Sai: Erb (cùng Westphal) MÔ TẢ phản xạ đầu gối năm 1875; người làm búa phản xạ đầu tiên là Taylor.'], ['Joseph Babinski', 'Sai: Babinski làm búa của riêng mình năm 1912, sau Taylor; ông nổi tiếng với phép thử bàn chân.']], a: 0, why: 'John Madison Taylor, năm 1888.', ref: 'John Madison Taylor, a doctor in Philadelphia, designed the first real reflex hammer' },
-    { t: 'mc', k: 'c:grade', q: 'What does a grade of 2 mean?', o: [['The reflex is normal.', 'Đúng: “2 is normal.”'], ['There is no reflex.', 'Sai: 0 mới có nghĩa là không có phản xạ.'], ['The reflex is very strong.', 'Sai: thang điểm đi đến 4; 2 nằm ở giữa, và bài nói rõ đó là mức bình thường.']], a: 0, why: '2 là bình thường; 0 là không có phản xạ.', ref: '2 is normal' },
-    { t: 'mc', k: 'c:infer', q: 'Why is it a problem if an adult’s big toe goes up in the foot test?', o: [['It is normal only in babies, so in adults it can be a sign of a nerve problem.', 'Đúng: ngón cái hướng lên chỉ bình thường đến khoảng hai tuổi.'], ['It means the doctor did the test badly.', 'Sai: làm sai cách có thể cho kết quả sai, nhưng điều bài nói là ở người lớn, kết quả này có thể là dấu hiệu bệnh thần kinh.'], ['It means the adult has lost the reflex at the back of the foot.', 'Sai: mất phản xạ ở gót chân sau tuổi 60 là chuyện khác, và là bình thường.']], a: 0, why: 'Chỉ bình thường ở trẻ nhỏ; ở người lớn có thể là dấu hiệu bệnh thần kinh.', ref: 'it can be a sign of a problem with the nerves' },
-    { t: 'mc', k: 'c:tf', q: 'True or false? “Most people blink several hundred times an hour.”', o: [['True', 'Đúng: 15 đến 20 lần một phút, tức khoảng 900 đến 1.200 lần một giờ.'], ['False', 'Sai: câu này đúng với bài. 15 đến 20 lần một phút, tức khoảng 900 đến 1.200 lần một giờ.']], a: 0, why: '15 đến 20 lần một phút, tức khoảng 900 đến 1.200 lần một giờ.', ref: 'Most people blink about 15 to 20 times a minute without noticing it.' },
-    { t: 'mc', k: 'c:tears', q: 'What do tears do for the eyes?', o: [['They wash dirt away and fight infection.', 'Đúng: nước mắt rửa bụi và mang chất chống nhiễm trùng.'], ['They make you blink faster.', 'Sai: chớp mắt là một phản xạ riêng; nước mắt rửa và bảo vệ mắt.'], ['They come only when you cry, so they do nothing.', 'Sai ngược: “Even when you are not crying, a thin layer of tears covers your eyes all the time”.']], a: 0, why: 'Rửa bụi và chống nhiễm trùng.', ref: 'The tears wash dirt away from the eye' },
-    { t: 'order', k: 'c:sequence', a: 'Before you can think about it, your leg kicks out.', why: 'before you can think = trước khi kịp nghĩ.', ref: 'Before you can think about it, your leg kicks out' },
-    { t: 'dict', k: 'c:listen', a: 'Your feet have reflexes too.', why: 'reflexes = các phản xạ.' },
-    { t: 'mc', k: 'w:knock~n', q: 'The doctor gives your knee a small ______ with a rubber hammer.', o: [['knock', 'Đúng: give something a knock = gõ (nhẹ) vào cái gì.'], ['knot', 'Sai nghĩa: knot = nút thắt; dễ nhầm vì chữ gần giống knock (k câm).'], ['knocked', 'Sai: sau a small cần danh từ knock, không dùng V2/V3.']], a: 0, why: 'give something a knock = gõ vào cái gì.', ref: 'the doctor gives your knee a small knock' },
-    { t: 'mc', k: 'w:toe', q: 'In a baby, the big ______ goes up.', o: [['toe', 'Đúng: big toe = ngón chân cái.'], ['finger', 'Sai: finger = ngón tay; phép thử này làm ở bàn chân.'], ['thumb', 'Sai: thumb = ngón cái của BÀN TAY; tiếng Việt đều gọi “ngón cái” nên dễ nhầm — ngón chân cái là big toe.']], a: 0, why: 'big toe = ngón chân cái.', ref: 'the big toe goes up' },
-    { t: 'gap', k: 'w:water~v', q: 'A freshly cut onion can make your eyes ______.', a: ['water'], why: 'eyes water = mắt chảy nước.', ref: 'can make your eyes water' },
-    { t: 'match', k: 'w:set-body', q: 'Match the words with their meanings.', pairs: [['toe', 'one of the five small parts at the end of the foot'], ['knock', 'a short hit on something'], ['water', '(of the eyes) to fill with tears'], ['blink', 'to close and open your eyes quickly']], why: 'toe = ngón chân; knock = cú gõ; water (v) = chảy nước mắt; blink = chớp mắt.', ref: 'you blink at once' },
-    { t: 'gap', k: 'w:toe', q: 'In a healthy adult, all five ______ curl down.', a: ['toes'], why: 'toe → toes.', ref: 'all five toes curl down' },
-    { t: 'mc', k: 'w:knock~n', q: 'At first, doctors gave the tendon a ______ with a finger.', o: [['knock', 'Đúng: a knock = cú gõ (bằng ngón tay, cạnh bàn tay…).'], ['kick', 'Sai nghĩa: kick = cú đá (bằng chân); bác sĩ gõ bằng ngón tay.'], ['knot', 'Sai nghĩa: knot = nút thắt.']], a: 0, why: 'knock (n) = cú gõ.', ref: 'doctors gave the tendon a knock with a finger' },
-    { t: 'mc', k: 'w:water~v', q: 'Your eyes can even ______ when you cough.', o: [['water', 'Đúng: water (động từ) = (mắt) chảy nước.'], ['wet', 'Sai: wet là tính từ (ướt) hoặc động từ cần tân ngữ (wet the cloth); “mắt chảy nước” là eyes water.'], ['cry', 'Sai: người khóc (people cry), còn mắt thì “water”; ho không làm ta khóc, chỉ làm mắt chảy nước.']], a: 0, why: 'water (v) = chảy nước (mắt).', ref: 'Your eyes can even water when you cough' },
-    { t: 'mc', k: 'g:passive-tenses', q: 'The foot test ______ after a French doctor, Joseph Babinski.', o: [['is named', 'Đúng: be named after = được đặt theo tên (bị động).'], ['names', 'Sai: chủ động nghĩa là phép thử tự đặt tên (cho ai); phép thử là thứ được đặt tên.'], ['is naming', 'Sai: chủ động tiếp diễn — phép thử đang đặt tên cho ai; cần bị động is named after.']], a: 0, why: 'be named after = được đặt theo tên.', ref: 'The test is named after a French doctor' },
-    { t: 'mc', k: 'g:too-enough', q: 'Small chest hammers were often ______ light for the test.', o: [['too', 'Đúng: too + tính từ = quá … (đến mức không dùng tốt được).'], ['enough', 'Sai: enough đứng SAU tính từ (light enough), và “đủ nhẹ” lại không phải vấn đề.'], ['very much', 'Sai: very much không đứng trước tính từ dạng gốc (very much light); “quá nhẹ” là too light.']], a: 0, why: 'too + adj.', ref: 'these were often too light' },
-    { t: 'error', k: 'g:relative-non-defining', q: 'The test is named after Joseph Babinski, which described it in the 1890s.', wrong: 'which', fix: 'who', why: 'Chỉ người dùng who.', ref: 'Joseph Babinski, who described it in the 1890s' },
-    { t: 'mc', k: 'g:gerund-infinitive', q: '______ several reflexes gives a picture of the health of the whole nervous system.', o: [['Testing', 'Đúng: V-ing làm chủ ngữ — “việc kiểm tra nhiều phản xạ” cho thấy…'], ['Test', 'Sai: “Test several reflexes” là câu mệnh lệnh; động từ nguyên mẫu không làm chủ ngữ cho gives.'], ['Tested', 'Sai: V3 không đứng một mình làm chủ ngữ.']], a: 0, why: 'V-ing đứng đầu câu làm chủ ngữ.', ref: 'Testing several reflexes gives a picture' }
+    { t: 'mc', k: 'c:main', q: 'What is the story mostly about?', o: [['A strange drink that became a tradition', 'Đúng: ly Sourtoe từ năm 1973 tới nay.'], ['A police hunt for two brothers', 'Sai: hai anh em chỉ có trong phần mở đầu.'], ['A hotel that is dangerous for guests', 'Sai: bài không nói vậy.']], a: 0, why: 'Ý chính.', ref: 'We invented the Sourtoe that night' },
+    { t: 'mc', k: 'c:detail', q: 'Where did Dick Stevenson find the first toe?', o: [['In a jar, in a cabin that he had bought', 'Đúng: khi đang dọn nhà.'], ['In the ice, near the Yukon River', 'Sai: ngón chân bị đông cứng trên băng, nhưng nằm trong lọ.'], ['On his boat, under a seat', 'Sai: thuyền chỉ để chở khách.']], a: 0, why: 'Đoạn 3.', ref: 'while he was cleaning it, he found the jar' },
+    { t: 'mc', k: 'c:why', q: 'Why was the rule about the full glass changed?', o: [['A guest said that it was too much to drink.', 'Đúng: một bà cụ.'], ['The champagne was too expensive for the bar.', 'Sai: bài không nói về giá sâm panh.'], ['The toe was too small for the glass.', 'Sai: bài không nói vậy.']], a: 0, why: 'Đoạn 4.', ref: 'a full glass was too much for her' },
+    { t: 'mc', k: 'c:infer', q: 'Why did the price for swallowing a toe go up?', o: [['Somebody had paid the old price and done it on purpose.', 'Đúng: người khách năm 2013.'], ['The new toes were bigger than the old ones.', 'Sai: bài không nói vậy.'], ['The police asked the hotel to do it.', 'Sai: cảnh sát không liên quan.']], a: 0, why: 'Đoạn 5.', ref: 'swallowed one on purpose' },
+    { t: 'mc', k: 'c:tf1', q: 'True or false? “The thief sent the toe back before the police came to him.”', o: [['True', 'Đúng: anh ta tự gọi và nói đã gửi bưu điện.'], ['False', 'Sai: xem lại đoạn 6.']], a: 0, why: 'Đoạn 6.' },
+    { t: 'mc', k: 'c:tf2', q: 'True or false? “Nick Griffiths was angry and never went back to the Yukon.”', o: [['True', 'Sai: anh trở lại ngay năm sau.'], ['False', 'Đúng: anh trở lại và uống một ly.']], a: 1, why: 'Đoạn 7.' },
+    { t: 'dict', k: 'c:listen', a: 'It was never seen again.', why: 'seen again đọc nối: see-nuh-gen.' },
+    { t: 'gap', k: 'w:knock~n', q: 'We heard a ______ at the door at midnight. (= tiếng gõ)', a: 'knock', why: 'a knock at the door.', ref: 'there is a knock at the door' },
+    { t: 'gap', k: 'w:water~v', q: 'The smoke from the kitchen made my eyes ______. (= chảy nước mắt)', a: 'water', why: 'make your eyes water.', ref: 'it makes your eyes water' },
+    { t: 'mc', k: 'w:toe', q: 'He hit his ______ on the leg of the bed. (= ngón chân)', o: [['toe', 'Đúng.'], ['finger', 'Sai nghĩa: finger = ngón tay.'], ['tooth', 'Sai nghĩa: tooth = răng.']], a: 0, why: 'toe = ngón chân.', ref: 'one wet toe froze' },
+    { t: 'mc', k: 'g:passive-tenses', q: 'The new samples ______ in a dry box.', o: [['are kept', 'Đúng: bị động hiện tại, be + V3.'], ['are keep', 'Sai: sau be phải là V3 (kept).'], ['keep', 'Sai: mẫu không tự giữ được.']], a: 0, why: 'be + V3.', ref: 'it is kept in salt' },
+    { t: 'order', k: 'g:passive-tenses', a: 'The toe was carried back into the bar.', why: 'was + V3 + back into.', ref: 'the toe was carried back into the bar' }
   ],
-  extra: [],
-  write: { vi: 'Viết 3–5 câu tiếng Anh về một lần đi khám sức khỏe định kỳ ở công ty. Cố dùng các từ dưới đây.', use: ['knock', 'toe', 'water', 'grade'], model: 'Last month, our company had a health check. The doctor gave my knee a small knock, and my leg kicked. She also checked my toes and my eyes. The bright light made my eyes water. My reflexes got a normal grade.' },
-  fact: { card: 'Phản xạ đầu gối được Wilhelm Erb và Carl Westphal mô tả cùng lúc năm 1875: cú gõ dưới xương bánh chè làm cơ đùi giãn, tín hiệu đi tới tủy sống và trở lại ngay, không cần qua não. Năm 1888, John Madison Taylor ở Philadelphia làm chiếc búa phản xạ “tomahawk” đầu tiên. Ở phản xạ gan bàn chân (mang tên Joseph Babinski), người lớn khỏe mạnh co cả năm ngón chân xuống, còn trẻ dưới khoảng hai tuổi thì ngón cái hướng lên.',
-    bonus: 'A normal knee jerk shows that “a section of your spinal cord, and the nerves extending from it, are working properly.”', bonusSrc: 'Indiana Public Media — A Moment of Science: The Knee-Jerk Reflex' },
+  extra: [
+    { t: 'error', k: 'g:past-perfect', q: 'When I arrived, they had already forgot my name.', wrong: 'forgot', fix: 'forgotten', why: 'had + V3: had forgotten.' },
+    { t: 'mc', k: 'g:so-such', q: 'It was ______ cold that the water froze in the bottle.', o: [['so', 'Đúng: so + tính từ + that.'], ['such', 'Sai: such đi với danh từ.'], ['too', 'Sai: too không đi với that.']], a: 0, why: 'so + adj + that.', ref: 'so cold that it makes your eyes water' }
+  ],
+  write: { vi: 'Món ăn hay đồ uống lạ nhất bạn từng thử (hoặc từ chối thử) là gì? Viết 4–5 câu tiếng Anh. Cố dùng các từ dưới đây.', use: ['water', 'so', 'afraid', 'touch'], model: 'The strangest thing that I have eaten is a dish of fried insects. A friend put one on my plate, and I was afraid to touch it. It was so hot that my eyes started to water. After one minute, I took a second one. Now I tell everybody that insects taste like potato chips.' },
+  fact: { card: 'Ly Sourtoe ở Dawson City có một ngón chân người ướp muối, và người uống phải để nó chạm môi. Hơn 100.000 người đã uống. Khi một ngón bị trộm năm 2017, tên trộm gửi trả qua bưu điện kèm thư xin lỗi.',
+    bonus: 'A big toe has to lie in salt for about six weeks before it can go into a glass.', bonusSrc: 'CBC (2019)' },
   sources: [
-    { t: 'Cleveland Clinic — Reflexes', u: 'https://my.clevelandclinic.org/health/articles/reflexes' },
-    { t: 'Indiana Public Media — A Moment of Science: The Knee-Jerk Reflex', u: 'https://indianapublicmedia.org/amomentofscience/the-knee-jerk-reflex/' },
-    { t: 'Past Medical History — The story of the tendon hammer', u: 'https://www.pastmedicalhistory.co.uk/the-story-of-the-tendon-hammer' },
-    { t: 'Healthline — Babinski sign', u: 'https://healthline.com/health/babinski-sign' },
-    { t: 'Cleveland Clinic — Corneal Reflex', u: 'https://my.clevelandclinic.org/health/articles/corneal-reflex' },
-    { t: 'Indiana Public Media — A Moment of Science: Reflex Tears', u: 'https://indianapublicmedia.org/amomentofscience/reflex-tears.php' },
-    { t: 'Teach Neurology — Tendon reflexes you need to know', u: 'https://teachneurology.substack.com/p/tendon-reflexes-you-need-to-know' }
+    { t: 'CBC — Captain Dick Stevenson, inventor of Yukon’s infamous ‘Sourtoe Cocktail,’ has died', u: 'https://www.cbc.ca/1.5359630' },
+    { t: 'CBC — Stolen toe returned with an apology', u: 'https://www.cbc.ca/news/canada/north/dawson-toe-returned-1.4174550' },
+    { t: 'CBC — Man drinks cocktail with his own toe', u: 'https://amp.cbc.ca/news/canada/north/yukon-sourtoe-cocktail-griffiths-reunion-1.5294340' },
+    { t: 'Today I Found Out — The Popular Cocktail That Includes a Dehydrated Human Toe', u: 'https://www.todayifoundout.com/?p=60241' }
   ],
-  note: 'Cleveland Clinic (Reflexes): “A reflex is a quick, automatic movement your body makes. You do it without thinking about it”; cung phản xạ: thụ thể → nơ-ron cảm giác → tủy sống (hoặc thân não) → dây thần kinh vận động; “skips the thinking part in your brain”, não chỉ nhận tin sau khi phản ứng đã xảy ra; bác sĩ dùng búa phản xạ gõ ngay dưới xương bánh chè, chân đá ra ngay; kiểm tra phản xạ cho thấy hệ thần kinh hoạt động tốt đến đâu. Indiana Public Media (The Knee-Jerk Reflex): cú gõ vào gân dưới xương bánh chè làm cơ tứ đầu đùi giãn nhẹ, dây thần kinh cảm giác gửi xung tới tủy sống, xung đi ngay trở lại cơ; “A split second later”; phản xạ xảy ra trong tủy sống; một cú đá bình thường cho thấy “a section of your spinal cord, and the nerves extending from it, are working properly”; kiểm tra nhiều phản xạ cho thấy sức khỏe toàn bộ hệ thần kinh; phản xạ giúp giữ thăng bằng khi ngả người ra sau. Past Medical History: Wilhelm Heinrich Erb và Karl Friedrich Otto Westphal cùng mô tả phản xạ căng cơ năm 1875 (bài viết “Carl Westphal”); ban đầu gõ gân bằng ngón tay; William Gowers đề nghị dùng cạnh bàn tay hoặc mép cao su của ống nghe; búa gõ ngực đầu nhỏ, thường quá nhẹ; năm 1888 John Madison Taylor ở Philadelphia thiết kế búa phản xạ thật sự đầu tiên, đầu cao su hình tam giác, cán kim loại dẹt, biệt danh “tomahawk”; Joseph Babinski làm búa có vòng cao su năm 1912; năm 1925 một y tá có biệt danh “Sister Electrical” (cô Wintle) ở Queen Square, London, làm búa từ một vòng gắn trên bánh xe đồng và cán tre (bài viết gọn “a metal ring on a bamboo stick”; nguồn không nói thẳng là ở London — Queen Square là bệnh viện thần kinh ở London, kiến thức phổ thông). Bài viết “a small knock” cho các chữ “tap/strike” của nguồn. Teach Neurology: thang điểm phản xạ 0 (không có), 1+ (yếu), 2+ (bình thường), 3+, 4+; một số người bình thường có phản xạ khó gợi; mất phản xạ gót (ankle jerk) là bình thường sau khoảng 60 tuổi. Cleveland Clinic cũng ghi: phản xạ bảo vệ và giúp giữ thăng bằng, cử động; ví dụ chớp mắt bảo vệ mắt, run giúp điều hòa thân nhiệt; bài kiểm tra nhanh, không đau, thả lỏng giúp phản xạ dễ xảy ra. Healthline: dấu hiệu Babinski (phản xạ gan bàn chân) mang tên nhà thần kinh học Pháp Joseph Babinski; bác sĩ vuốt lòng bàn chân bằng búa phản xạ hoặc chìa khóa; ở người lớn bình thường “All five toes should flex, or curl downward, as if they’re trying to grab something”; dấu hiệu dương tính (ngón cái hướng lên, các ngón khác xòe ra) bình thường ở trẻ đến khoảng hai tuổi, có khi mất sau 12 tháng; “The Babinski reflex is never a normal finding in adults”; làm sai kỹ thuật có thể cho kết quả dương tính hoặc âm tính giả. Kiến thức phổ thông: Babinski mô tả dấu hiệu này năm 1896 (bài viết “in the 1890s”); “khoảng 150 năm” tính từ năm 1875. Cleveland Clinic (Corneal Reflex): chớp mắt tự động khi có gì chạm vào giác mạc; cả hai mắt phản ứng dù chỉ một mắt bị chạm; bác sĩ kiểm tra bằng tăm bông; người ta chớp mắt khoảng 15–20 lần mỗi phút; phản xạ chảy nước mắt làm nước mắt tràn ra, rửa trôi bụi khỏi giác mạc. Indiana Public Media (Reflex Tears): gió mạnh, củ hành, nén cái ngáp có thể làm chảy nước mắt; nước mắt phản xạ “can spout up in an instant”; axit của ớt vừa cắt; ho, ngáp làm cơ mặt co, tăng tiết nước mắt và chặn lỗ thoát nên nước mắt tràn ra; nước mắt phản xạ chứa kháng thể và enzym chống nhiễm trùng; lớp màng nước mắt có ba lớp và luôn giữ mắt ẩm. Cleveland Clinic (Corneal Reflex) cũng ghi phản xạ bảo vệ mắt khỏi ánh sáng mạnh và bụi. Bài viết gọn “cornea” thành “the front of your eye”, “quadriceps” thành “the big muscle at the front of the leg”.',
-  verified: '2026-11-15'
+  note: 'CBC 2019 (đọc): cuộc đời Captain Dick, căn nhà gỗ, chiếc lọ, buổi uống với phóng viên, cốc sâm panh, bà cụ và luật mới, 10 hay 12 người, di nguyện, con gái. CBC 2017 và Anchorage Daily News (đọc): vụ trộm, cuộc gọi thứ Ba, gói hàng thứ Năm, túi muối, lá thư, tiếng reo; cảnh sát không truy tố. CBC về Griffiths (đọc): cuộc đua 2018, ba ngón chân, mẩu giấy, hơn 100.000 thành viên. Today I Found Out (đọc): hai anh em Linken, thợ mỏ năm 1980, các ngón gửi tới, 500 rồi 2.500 đô la, khoảng 15 ngón đã mất. Chuyện hai anh em là lời kể truyền miệng nên bài viết “or so people say”. Các nguồn không khớp về số ngón Captain Dick để lại (hai hay mười) nên bài không nêu số.',
+  verified: '2026-12-26'
 });

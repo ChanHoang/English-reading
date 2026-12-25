@@ -51,7 +51,6 @@ It was not a love story at first. | At first it was not a love story | It was at
 The song was born in a hard time. | In a hard time the song was born
 Work started in 1959, but there was a big problem. | In 1959 work started but there was a big problem
 The character, Starbuck, works on that ship. | Starbuck the character works on that ship
-Before you can think about it, your leg kicks out. | Your leg kicks out before you can think about it
 Then the hard part started. | The hard part then started | The hard part started then
 The news about the cave spread quickly. | The news about the cave quickly spread | Quickly the news about the cave spread
 All six prisoners survived. | Six prisoners all survived

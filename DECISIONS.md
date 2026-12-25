@@ -1191,3 +1191,9 @@ Yêu cầu của chủ dự án và cách làm:
 - Không phải bài tập, không chấm điểm, không tính vào lịch ôn.
 - **Lỗi đã sửa:** nhiệm vụ “Sửa lời kể” của b2-p2-32, 42, 46, 48, 50, 52 có 24 chỗ viết ngược chữ sai và chữ đúng, nên chấm sai câu trả lời đúng. Công cụ kiểm tra nay phát hiện được lỗi này.
 - Âm thanh thêm khoảng 2.370 câu; cả trang sau khi nén ước tính 951 MB, vẫn dưới 1 GB.
+
+## 121. v0.47.1: hai bài sách giáo khoa thành chuyện, và “Say it first” (2026-12-26)
+
+- b1-p1-52 (phản xạ đầu gối) và b2-p1-58 (lịch sử nghĩa của từ) giống bài kiến thức, trái với tiêu chí của chủ dự án. Thay bằng chuyện ly Sourtoe ở Dawson City và chuyện phim Life of Brian bị cấm. Giữ mã bài và từ mục tiêu.
+- Chuyện Life of Brian kể cả hai phía của cuộc tranh cãi và không phán xét niềm tin tôn giáo. Hai chuyện đều ghi trong chú thích chỗ các nguồn không khớp.
+- Lời kể mẫu có thêm nút **Say it first**: chỉ hiện tiếng Việt, người học tự nói câu tiếng Anh rồi bấm để so. Không chấm điểm.

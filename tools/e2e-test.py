@@ -387,6 +387,7 @@ with sync_playwright() as pw:
     ok('After practice: retell out loud (record, hear myself, see one way to tell it), not graded', p.locator('#retell [data-a=recToggle]').count() == 1 and p.locator('#retell [data-a=tellShow]').count() == 1)
     p.fill('#wr', 'My own words stay here.'); p.click('#retell [data-a=tellShow]'); ok('The example is the story told in easy English, sentence by sentence', p.locator('#retell .tell li').count() >= 4 and p.input_value('#wr') == 'My own words stay here.')
     vi0 = p.locator('#retell .tell li span').count(); p.click('#retell [data-a=tellVi]'); ok('The Vietnamese of the example can be turned on', vi0 == 0 and p.locator('#retell .tell li span').count() >= 4)
+    p.click('#retell [data-a=tellCue]'); p.wait_for_timeout(100); c0 = p.locator('.cueb b:visible').count(); p.locator('.cueb').first.click(); ok('Say it first: Vietnamese only, the English comes when a line is tapped', c0 == 0 and p.locator('.cueb b:visible').count() == 1); p.click('#retell [data-a=tellCue]')
     p.click('#retell [data-a=tellShow]'); ok('The example can be hidden again', p.locator('#retell .tell').count() == 0)
     p.evaluate("() => { delete EI.S.lessons['b1-p1-15']; EIui.go({v:'reading', level:'B1', rid:'b1-p1-15'}); }"); p.wait_for_selector('#easy')
     ok('A B1 story offers its easy one-minute version, closed at first', p.evaluate("() => !document.querySelector('#easy').open && document.querySelectorAll('#easy li').length >= 4"))

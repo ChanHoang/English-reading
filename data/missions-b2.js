@@ -548,8 +548,8 @@ chat: Vũ
 + Players didn’t always understand the referee, and nobody could see who had been warned. | Đúng: trận Anh – Argentina năm 1966.
 = Red, yellow and green on every machine. Simple! Thanks, Ken.
 # b2-p1-58
-fix: The meanings of words change over time. Around 1300, an affair was simply something that you had to [hide|do|pay|forget|Từ tiếng Pháp “à faire”: việc phải làm.], your ordinary business. In the 1820s, a hilarious person was just a [sad|cheerful|rich|quiet|Ban đầu nghĩa là vui vẻ.] one. The word “guy” comes from Guy Fawkes: children carried a figure made of old [books|clothes|bread|metal|Hình nộm làm bằng quần áo cũ.] through the streets, and later the word was used for any man.
-No committee decides these changes; millions of speakers do. So when you read an old text, check the [price|date|cover|color|Xem văn bản viết năm nào.] first, because a word may not mean what you think.
+fix: In 1978, a British comedy group was ready to make a film about an ordinary man who is mistaken for the son of God. Days before they started, the company that was paying took its money back. Then [Sue Jones-Davies|George Harrison|John Cleese|a bishop|Người trả tiền là George Harrison.] paid for the film, because he simply wanted to [own|see|sell|change|Ông chỉ muốn xem bộ phim.] it.
+When the film came out, eleven councils in Britain banned it, although some of them did not even have a [mayor|cinema|church|library|Có hội đồng không có rạp chiếu phim.]. In Sweden, a poster said that the film was so [long|funny|sad|expensive|Áp phích nói phim hài tới mức bị cấm ở Na Uy.] that it was banned in Norway.
 # b2-p1-59
 ev: A law ordered Englishmen to practice archery. / Henry’s army met the French in a muddy field. / The Mary Rose sank with its archers. / Shakespeare wrote a famous speech for the king. / Divers found more than 3,500 arrows.
 chat: Bách

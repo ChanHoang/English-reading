@@ -343,11 +343,15 @@ n: Ken Aston · stop · at · traffic light · and · have · idea = Ken Aston s
 n: his wife · cut · two cards · out of · colored paper = His wife cut two cards out of colored paper.
 num: 1970 = the World Cup where the cards were first used | 1974 = the World Cup with the first red card | 35 = the seconds before the first foul in Santiago | 1915 = the year when Aston was born | 86 = his age when he died
 # b2-p1-58
-ask: A woman who writes dictionaries
-q: What did hilarious mean at first? | It simply meant cheerful. | was
-q: Where does the word affair come from? | From a French phrase that means "to do". | did
-q: Why does the word gay need care? | Some uses of it are offensive today. | because
-num: 1300 = the year around which affair came into English | 1605 = the year when Guy Fawkes was caught | 36 = the barrels of gunpowder | 1795 = the year when terrorism first appeared in English | 1905 = the year when sexy was first recorded
+ask: A guide at a film museum
+q: Why did EMI take its money back? | The subject of the film worried the head of the company. | had
+q: How many councils banned the film? | Eleven, and 28 more said that it was only for adults. | much
+q: Had the two guests seen the whole film? | No, they had arrived fifteen minutes late. | saw
+note: A friend says that a film must be banned, but has not seen it. Tell this story.
+n: Harrison · pay · for · film · because · want · to see it = Harrison paid for the film because he wanted to see it.
+n: some · councils · not have · cinema = Some councils did not have a cinema.
+n: guests · arrive · fifteen minutes · late = The guests arrived fifteen minutes late.
+num: 4 = the price of the film in millions of dollars | 11 = the councils that banned the film | 28 = the councils that allowed it only for adults | 15 = the minutes that the guests missed | 8 = the years that the film was banned in Ireland
 # b2-p1-59
 note: You show a wooden bow in a museum. Write a short text for the card.
 n: boys · start · training · at · about · seven = Boys started training at about seven.

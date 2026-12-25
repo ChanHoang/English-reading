@@ -179,6 +179,8 @@ Lake Nyos, Cameroon | 6.44 | 10.30 | b2-p1-06
 Pisa, Italy | 43.72 | 10.40 | b2-p1-08
 Cavendish, Vermont | 43.38 | -72.60 | b2-p1-10
 Warsaw, Poland | 52.23 | 21.01 | b2-p1-11
+Dawson City, Canada | 64.06 | -139.43 | b1-p1-52
+Aberystwyth, Wales | 52.42 | -4.08 | b2-p1-58
 Gimli, Canada | 50.63 | -96.99 | b2-p1-14
 Halifax, Canada | 44.65 | -63.57 | b2-p1-15
 Hanoi, Vietnam | 21.03 | 105.85 | b2-p1-16
@@ -233,5 +235,5 @@ Leipzig, Germany | 51.34 | 12.37 | b2-p3-15
 Cologne, Germany | 50.94 | 6.95 | a2-p1-50
 Battle Creek, Michigan | 42.32 | -85.18 | a2-p1-28
 space | | | a2-p1-07 a2-p1-24 a2-p1-26 a2-p1-40 a2-p2-18 a2-p2-28 b1-p1-10 b1-p2-01 b2-p1-01 b2-p2-29
-everywhere | | | a2-p3-14 b1-p1-52 b1-p3-03 b1-p3-18 b1-p3-19 b2-p1-58 b2-p3-14
+everywhere | | | a2-p3-14 b1-p3-03 b1-p3-18 b1-p3-19 b2-p3-14
 `);

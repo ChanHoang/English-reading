@@ -491,8 +491,8 @@ chat: An
 - Yes, the crowd outside sang for her. | Sai: đám đông la hét phản đối.
 = One good teacher is enough. I will tell him the story tonight.
 # b1-p1-52
-fix: A doctor gives your knee a small knock, and your leg kicks out before you can think. This is a reflex. The message goes from the muscle to the spinal cord and straight back, so it does not need to go to the [foot|brain|heart|skin|Tín hiệu không cần lên não trước.] first. In a healthy adult, the toes curl [up|down|out|back|Người lớn khỏe mạnh: ngón chân co xuống.] when a doctor runs a key along the bottom of the foot, but in a baby the big toe goes up.
-Your eyes have reflexes too. Most people blink about [two|15 to 20|100|50 to 60|Khoảng 15 đến 20 lần một phút.] times a minute. When you cut an onion, your eyes water to [close|protect|cool|show|Nước mắt rửa trôi bụi và bảo vệ mắt.] themselves.
+fix: In the early 1970s, Dick Stevenson bought an old [boat|cabin|hotel|farm|Ông tìm thấy chiếc lọ trong căn nhà gỗ (cabin).] outside Dawson City. While he was cleaning it, he found a jar with a human toe in it. He started a new drink, and there was only one rule: the toe must touch your [nose|lips|hand|tongue|Ngón chân phải chạm môi.]. More than 100,000 people have done it.
+In 2017, a man stole one of the toes, but he sent it back in a bag of [ice|salt|rice|sugar|Ngón chân được giữ trong muối.] with a letter. The letter said that he was [angry|sorry|proud|hungry|Lá thư là lời xin lỗi.].
 # b1-p2-01
 ev: Helen heard an advertisement in her car. / She was chosen on live television. / She learned Russian and trained near Moscow. / She reached the station Mir. / She went back to work in chemistry.
 chat: Thùy

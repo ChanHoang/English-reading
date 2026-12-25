@@ -359,12 +359,12 @@ EI.missions(`
 ~ So for a whole year, she sat in an empty classroom with one teacher! | Thế là suốt một năm, cô bé ngồi trong lớp học trống với một cô giáo!
 ~ And she did not miss a single day. | Và cô bé không nghỉ một ngày nào.
 # b1-p1-52
-~ The doctor hits your knee, and your leg jumps. | Bác sĩ gõ vào đầu gối, và chân bạn nảy lên.
-~ You did not decide that! | Bạn đâu có quyết định điều đó!
-~ The message goes to your back and comes straight home, and your brain hears about it later. | Tín hiệu đi tới cột sống rồi quay về ngay, còn não thì biết sau.
-~ Your body does many things like that. | Cơ thể bạn làm nhiều việc kiểu đó.
-~ You close your eyes about fifteen times a minute, and you do not think about it. | Mỗi phút bạn chớp mắt khoảng mười lăm lần mà không nghĩ tới.
-~ And when you cut an onion, your eyes just want to help. | Và khi bạn cắt hành, đôi mắt chỉ muốn giúp thôi.
+~ There is a hotel in the north of Canada where you can order a drink with a human toe in it. | Ở miền bắc Canada có một khách sạn nơi bạn gọi được ly đồ uống có ngón chân người.
+~ Yes, a real one! | Vâng, ngón chân thật!
+~ A man found it in an old jar, and he thought that ten or twelve people would try it. | Một người tìm thấy nó trong chiếc lọ cũ, và ông nghĩ chắc mười, mười hai người chịu thử.
+~ More than a hundred thousand people have done it. | Hơn một trăm nghìn người đã thử.
+~ One day, somebody stole the toe, and a few days later, he sent it back with a letter that said sorry. | Một hôm có người lấy trộm ngón chân, và vài ngày sau, anh ta gửi trả kèm thư xin lỗi.
+~ And one man drank a glass with his own toe in it! | Và có một người uống ly có ngón chân của chính mình!
 # b1-p2-01
 ~ A woman was driving home from work, and the radio said: astronaut wanted, no experience necessary. | Một phụ nữ đang lái xe đi làm về, và đài nói: cần phi hành gia, không cần kinh nghiệm.
 ~ She worked in a chocolate company! | Cô làm ở công ty sô-cô-la!

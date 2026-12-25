@@ -307,11 +307,15 @@ q: Why did four marshals walk with her? | A crowd was shouting outside the schoo
 q: Who taught her that year? | One teacher from Boston, in an empty classroom. | did
 num: 6 = the age of Ruby | 4 = the marshals | 1954 = the year of the court’s decision | 1960 = the year of her first day | 8 = the children in her family
 # b1-p1-52
-note: You are at the doctor’s. Explain the small hammer to your child.
-n: doctor · knock · knee · with · small · hammer = The doctor knocks your knee with a small hammer. = The doctor knocked my knee with a small hammer.
-n: leg · move · before · you · think = Your leg moves before you think.
-n: signal · go · only · to · spine · and · back = The signal goes only to the spine and back.
-num: 150 = the years that doctors have tested this reflex | 1875 = the year two doctors described it | 2 = the grade of a normal reflex | 60 = the age after which a foot reflex can disappear | 5 = the toes that curl down
+ask: A waiter at a hotel in Dawson City
+q: Where is the toe kept? | In salt, between one guest and the next. | does
+q: How many people have joined the club? | More than 100,000. The captain expected ten or twelve. | much
+q: Did the thief send it back? | Yes, by mail, with a letter that said sorry. | sent
+note: You are on holiday in Dawson City. Tell a friend at home about the drink.
+n: man · find · toe · in · jar = A man found a toe in a jar.
+n: toe · must · touch · your · lips = The toe must touch your lips.
+n: 2017 · thief · send · it · back · mail = In 2017, a thief sent it back by mail.
+num: 7 = the years that the first toe lasted | 500 = the old price for swallowing a toe, in dollars | 2,500 = the new price in dollars | 3 = the toes that Nick Griffiths lost | 89 = the age of Captain Dick when he died
 `);
 EI.missions(`
 # b1-p2-01

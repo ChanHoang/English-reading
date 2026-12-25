@@ -209,7 +209,6 @@ a2-p2-51 | Một ngôn ngữ không cần nói, mà học sinh nào trên đảo
 b1-p2-04 | Một kiến trúc sư đọc được thứ mà nhiều chuyên gia chịu thua.
 b2-p1-11 | Một ngôn ngữ mới để người ta thôi coi nhau là kẻ thù.
 b2-p1-25 | Hơn mười nghìn mẩu giấy gửi từ một căn phòng khóa.
-b2-p1-58 | Có những từ hôm nay phải dùng rất cẩn thận.
 ? The word … comes from … ; One person changed the language when … ; I think a language belongs to …
 ! “OK” began as a joke in a newspaper in Boston in 1839. The writers spelled “all correct” in the wrong way for fun, and today the whole world says it. In 1942, American soldiers in Britain had to learn that a truck is a lorry and gas is petrol. Nobody was wrong; people only said things differently. A teacher can write a rule, but people decide which words they use. So I think a language belongs to everybody who speaks it, and to learners, too.
 
@@ -261,11 +260,11 @@ a2-p2-52 | Hơn một triệu người ngồi xem một chuyến tàu chạy, t�
 a2-p2-57 | Mỗi tháng 12, cả thành phố hỏi: năm nay nó có sống không?
 a2-p2-61 | Kế hoạch 65.000 bảng để chống lại một cái mũ.
 a2-p2-62 | Ga tàu vắng khách tuyển một trưởng ga bốn chân.
+b1-p1-52 | Một quán bar ở miền bắc Canada thả gì vào ly của khách?
 b1-p2-18 | Một buổi chiều đùa nghịch, và một nhà thơ lớn ra đời.
 b1-p2-27 | Bỏ đồng xu vào máy giặt cũ, và cả góc phố nhảy.
 b1-p2-31 | Thị trưởng thuê diễn viên kịch câm để dạy người ta đi đường.
 b1-p2-42 | Sáu trang giấy nghiêm túc về một tách trà.
-b1-p2-46 | Vé máy bay đắt quá, còn thùng gỗ thì rẻ.
 ? At first, people laughed because … ; The idea was silly, but … ; In my town, we could try …
 ! In Christchurch, somebody put music into an old washing machine, and people danced on an empty corner. In Glasgow, a cone on a serious duke became the picture of the whole city. These ideas cost almost nothing, so nobody was afraid to try them. A silly idea is good when it hurts nobody and gives people a reason to meet. I think that a serious plan often forgets that.
 

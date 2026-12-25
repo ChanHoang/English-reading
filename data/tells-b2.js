@@ -399,12 +399,12 @@ EI.missions(`
 ~ Yellow: take it easy, and red: stop, you are out. | Vàng: bình tĩnh, còn đỏ: dừng lại, anh bị đuổi.
 ~ At home, his wife cut the first two cards from paper. | Về nhà, vợ ông cắt hai tấm thẻ đầu tiên từ giấy.
 # b2-p1-58
-~ Words do not stay the same. | Từ ngữ không đứng yên một chỗ.
-~ Two hundred years ago, a “hilarious” man was just a happy man. | Hai trăm năm trước, một người “hilarious” chỉ là người vui vẻ.
-~ And “guy” was the name of a man who wanted to blow up the parliament! | Còn “guy” là tên một người muốn cho nổ tung nghị viện!
-~ Children made him from old clothes, then it was any man with bad clothes, and then any man. | Trẻ con làm hình nộm ông ta từ quần áo cũ, rồi từ đó chỉ người ăn mặc xấu, rồi chỉ bất kỳ người đàn ông nào.
-~ Nobody decides this. | Không ai quyết định điều đó.
-~ We all do it together, when we talk. | Tất cả chúng ta cùng làm, mỗi khi nói chuyện.
+~ Six funny men wanted to make a film, but the company took the money back. | Sáu người đàn ông vui tính muốn làm một bộ phim, nhưng công ty rút tiền lại.
+~ So one of the Beatles paid for it, just because he wanted to see it! | Thế là một thành viên Beatles trả tiền, chỉ vì ông muốn xem nó!
+~ Then eleven towns in Britain said no to the film. | Rồi mười một nơi ở Anh nói không với bộ phim.
+~ Some of them had no cinema, and one of them had never seen it. | Có nơi không có rạp chiếu phim, và có nơi chưa từng xem nó.
+~ In Sweden, they wrote: so funny that you cannot see it in Norway. | Ở Thụy Điển, họ viết: hài tới mức ở Na Uy bạn không được xem.
+~ Thirty years later, a woman from the film became the mayor of one of those towns, and everybody could finally laugh. | Ba mươi năm sau, một người phụ nữ trong phim làm thị trưởng một trong những nơi đó, và cuối cùng mọi người được cười.
 # b2-p1-59
 ~ In 1415, a small, tired English army beat a big French one. | Năm 1415, một đội quân Anh nhỏ và mệt mỏi đánh bại đội quân Pháp hùng hậu.
 ~ They had bows as tall as a man. | Họ có những cây cung cao bằng người.

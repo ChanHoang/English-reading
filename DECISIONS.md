@@ -779,3 +779,10 @@ Yêu cầu của chủ dự án và cách làm:
 - Đổi hai chuyện trong kế hoạch: Francisca Rojas (có bạo lực với trẻ em) → Harry Jackson và dấu ngón cái trên sơn ướt (London, 1902); thêm b1-p2-27 … 30 ngoài kế hoạch.
 - Từ B1 còn lại chỉ gặp ở một bài (phần nhiều là từ lẻ như helicopter, hurricane, nuclear, rugby) không ép vào chuyện; ưu tiên dùng lại khi viết B2.
 - `check-content.js` báo lỗi khi dấu từ mục tiêu ghi thẳng khóa nghĩa (`{will~n}`), vì trang sẽ hiện cả phần `~n`; phải viết `{will=will~n}`.
+
+## 59. v0.19.1–v0.19.6: rà ảnh toàn bộ bài đọc; bắt đầu B2 · Pass 2 đợt 3 (2026-12-25)
+
+- Xem ảnh của mọi bài bằng bảng ảnh nhỏ: 16 bài không có ảnh (Commons chỉ trả file khớp **mọi** từ của truy vấn, nên truy vấn dài không ra gì) và khoảng 30 ảnh lạc đề. Truy vấn nay ngắn 1–3 từ và có phương án dự phòng, viết `q: 'Quecreek mine | Quecreek'`. Sau mỗi đợt bài mới phải xem lại ảnh một lần.
+- `tools/fetch-images.py` dừng sau 20 phút và giữ phần đã tải (job bị hủy ở phút 30 thì mất hết).
+- Bản v0.19 bị đẩy lên khi `check-content` còn 8 lỗi; CI chặn nên web không bị ảnh hưởng. Từ đó chỉ commit khi `check-content` 0 lỗi và e2e đạt hết.
+- Chủ dự án đồng ý giữ các chuyện tai nạn kỹ thuật trong kế hoạch B2 (Aberfan, Triangle, Sampoong…). Cách viết: tập trung vào cảnh báo, nguyên nhân và bài học; không mô tả đau thương, không hỏi số nạn nhân.

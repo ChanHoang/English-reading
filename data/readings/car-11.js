@@ -20,7 +20,7 @@ stopwatch|n|/ˈstɑːpwɑːtʃ/|a watch that you can start and stop to measure e
 EI.reading({
   id: 'car-11', level: 'CAREER', pass: 1, n: 11,
   title: 'Thirty Seconds: The Elevator Pitch',
-  image: { q: 'elevator buttons', auto: true },
+  image: { q: 'elevator doors | elevator lobby', auto: true },
   topic: 'work', era: 'today', year: 2026, region: 'USA / Vietnam',
   predict: { q: 'Một “elevator pitch” (phần tự giới thiệu ngắn) thường dài bao lâu?', o: ['Khoảng 30–60 giây', 'Khoảng 5 phút', 'Khoảng 15 phút'] },
   targets: ['elevator', 'concise', 'rehearse', 'tailor', 'takeaway', 'overview', 'accomplishment', 'fluent', 'filler', 'networking', 'verifiable', 'memorize', 'snapshot', 'succinct', 'stopwatch'],

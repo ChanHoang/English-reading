@@ -1182,4 +1182,23 @@ chat: Trung
 # b2-p2-40
 fix: In 1844, two railroads met at Gloucester. Their rails did not have the same [color|distance|length|weight|Khoảng cách giữa hai ray khác nhau.] between them, so all goods had to be moved from one train to the other. Brunel’s rails were [narrower|wider|older|cheaper|Khổ của Brunel rộng hơn.] than the others.
 In 1845, experts arranged a test, and Brunel’s engine [lost|won|exploded|stopped|Đầu máy Ixion thắng.]. But the law of 1846 chose the other size, because there was already much [less|more|newer|better|Đường hẹp nhiều hơn hẳn.] of it. In May 1892, more than four thousand men changed the last wide lines in one [year|weekend|month|hour|Chỉ trong một kỳ cuối tuần.].
+# b2-p2-41
+ev: Mohs leaves his job in a mine. / He writes a long catalog for a banker in Vienna. / A new museum opens in Graz. / He prints a list of ten minerals. / Machines show how large the steps between the numbers really are.
+chat: Sơn
+> I scratched my phone with my keys… I think. Or was it the sand from our trip to the beach?
+- It was the keys. Steel is harder than sand, so the beach can’t hurt a phone. | Sai: cát (thạch anh) cứng hơn kính.
++ Probably the sand. It’s harder than the glass, and most keys aren’t. | Đúng: kính cứng hơn chìa khóa nhưng mềm hơn cát.
+- Neither of them. The glass of a phone is a ten, so nothing can scratch it. | Sai: số mười là kim cương.
+> OK. An ad says: “Our glass is a 9. Diamond is a 10. So it’s 90 percent as hard as diamond!”
++ That’s wrong. The numbers are only an order. Diamond is about four times as hard as a nine. | Đúng: bẫy của thang thứ bậc.
+- That’s right. On the Mohs scale, every step is exactly ten percent. | Sai: các bậc không đều nhau.
+- That’s right, because Mohs measured all the stones with a machine. | Sai: ông chỉ so vết xước.
+> So the scale is useless?
+- Yes. Nobody has used it since better machines were built. | Sai: người chuyên về đá vẫn dùng.
+- Yes, unless you calculate the average of all ten numbers first. | Sai: tính trung bình là vô nghĩa.
++ No. It quickly tells you what can scratch what. Just don’t calculate with it. | Đúng: hữu ích để so sánh, không để tính.
+= Then I’m buying a case. And I’m staying away from the beach.
+# b2-p2-42
+fix: In 1956, the chemist Fredric Baur had to find a better potato chip. He did not use slices. He used a dough, so that every chip had [a different|the same|a square|no|Mọi miếng cùng một hình.] form. He chose the shape of a saddle, because it is strong and can be [stacked|rolled|melted|folded|Hình yên ngựa xếp chồng được.].
+At first, the chips had one big problem: they [broke|tasted|smelled|looked|Lúc đầu chúng ăn rất dở.] terrible. Another researcher solved it, and in 1968 they were sold for the first time. In a British court, the company said that its product was not really made from potato, because it did not want to pay [workers|a tax|a doctor|rent|Khoai lát phải chịu thuế ở Anh.]. In 2009, it [won|lost|sold|left|Tòa phúc thẩm xử công ty thua.] the case.
 `);

@@ -786,3 +786,10 @@ Yêu cầu của chủ dự án và cách làm:
 - `tools/fetch-images.py` dừng sau 20 phút và giữ phần đã tải (job bị hủy ở phút 30 thì mất hết).
 - Bản v0.19 bị đẩy lên khi `check-content` còn 8 lỗi; CI chặn nên web không bị ảnh hưởng. Từ đó chỉ commit khi `check-content` 0 lỗi và e2e đạt hết.
 - Chủ dự án đồng ý giữ các chuyện tai nạn kỹ thuật trong kế hoạch B2 (Aberfan, Triangle, Sampoong…). Cách viết: tập trung vào cảnh báo, nguyên nhân và bài học; không mô tả đau thương, không hỏi số nạn nhân.
+
+## 60. v0.19.7–v0.20: đóng B2 · Pass 2 đợt 3 (2026-12-25)
+
+- Đủ 22 bài b2-p2-31 … 52, mỗi bài có nhiệm vụ riêng. Ba bài để ngỏ đã chọn: Homeless World Cup (50), đêm đầu của The Rite of Spring và câu chuyện “bạo loạn” (51), virus ILOVEYOU (52).
+- Số từ ôn mỗi bài giảm còn 12–20 (kế hoạch 20): nhiều từ không hợp chuyện nếu ép vào. Vì vậy còn khoảng 100 từ B2 mới gặp ở một bài (phần nhiều thuộc nhóm nhạy cảm hoặc từ lẻ: terrorism, racism, breast, tsunami…). Không viết thêm bài chỉ để đếm đủ; dùng lại khi có bài mới.
+- b2-p2-49 … 52 dựa chủ yếu vào nội dung các trang trong kết quả tìm kiếm, chưa mở toàn trang mọi nguồn; trường `note` của từng bài ghi rõ chi tiết nào là kiến thức phổ thông.
+- b2-p2-52 không nêu tên người viết virus: chuyện không cần tên, và anh ta không phải người của công chúng.

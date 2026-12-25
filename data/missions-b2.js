@@ -1274,4 +1274,26 @@ chat: Trang
 - Do it quickly. In a recession, people buy even more dresses. | Sai: suy thoái thì người ta mua ít hơn.
 + Keep two pockets: one for you and one for the shop. He forgot that. | Đúng: “a wall between two pockets”.
 = Two pockets. Got it. First class can wait… until the second shop!
+# b2-p2-50
+fix: The idea for the Homeless World Cup was born in 2001, at a conference about [street papers|tennis courts|hotel rooms|film music|Hội nghị về báo đường phố.] in Cape Town. The first games took place in [Graz|London|New York|Seoul|Giải đầu tiên ở Graz, Áo.] two years later, with eighteen teams. Each team has [four|eleven|seven|two|Bốn người trên sân.] people on the pitch, and a match lasts [fourteen|ninety|forty-five|five|Hai hiệp bảy phút.] minutes.
+A player may take part only [once|twice|on Sundays|as a goalkeeper|Mỗi người chỉ dự một lần trong đời.], because the goal is that he does not need the games any more next year.
+# b2-p2-51
+ev: Diaghilev’s company brings its shows to Paris. / The dancers and the orchestra prepare the new piece in many rehearsals. / The audience shouts during the first performance. / Stravinsky is carried through the streets. / The word “riot” is used to sell tickets in America. / The lost dance is put together again.
+chat: Đạt
+> Did you hear? In 2019 the big press exploded, and the boss jumped out of the window! My colleague told me at lunch.
++ Wow. Was your colleague there, or did somebody tell him, too? | Đúng: hỏi nguồn gốc của câu chuyện.
+- It must be true. Nobody would tell a story like that at lunch. | Sai: chuyện hay chưa chắc đúng.
+- Then it’s false. Stories about factories are never true. | Sai: có thể có phần đúng.
+> Hm, he started here in 2022. So he heard it from someone else.
+- Good. The more people tell a story, the more exact it gets. | Sai: câu chuyện lớn dần theo năm.
++ Then look for the oldest report. In 1913, the first reports had noise but no fights. | Đúng: bản tường thuật sớm nhất.
+- Ask ten more people, and take the version with the best ending. | Sai: hay hơn không phải đúng hơn.
+> I checked! The report says: a pipe broke, some steam came out, and the boss opened a window. That’s all?
+- Then your colleague is a liar, and you should tell everybody at once. | Sai: người ta không cố ý nói dối.
+- Then the report is wrong, because it is much too short. | Sai: ngắn không có nghĩa là sai.
++ That’s all. He isn’t a liar; a story just grows a little every year. | Đúng: “They were not telling lies”.
+= Ha! Okay, but at the next lunch I’ll still let him tell it. It’s a great story.
+# b2-p2-52
+fix: In May 2000, millions of people received an e-mail that looked like a [love letter|telephone bill|job offer|school report|Tiêu đề là ILOVEYOU.]. When they opened it, the program destroyed their pictures and sent itself to everybody in the [address book|building|street|family|Nó gửi tới cả sổ địa chỉ.]. The author was a student who wanted other people’s [passwords|cars|photographs|homework|Anh muốn mật khẩu để lên mạng miễn phí.].
+He was never punished, because his country had no [law|police|computer|telephone|Khi đó chưa có luật về máy tính.] against this at that time. If a message makes you hurry, it is better to [call|pay|answer|thank|Hãy gọi cho người gửi trước khi nhấp.] the person first.
 `);

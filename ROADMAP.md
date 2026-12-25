@@ -29,7 +29,7 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 | v0.17 | B2 · Pass 2, đợt 2 | 15 chuyện mới (b2-p2-16 … 30, 1.000–1.300 từ), không thêm từ mới; 300 từ B2 mới gặp một lần được ôn (`tasks/v0.17.md`) | Xong (2026-12-13) |
 | v0.18 | A2 · Pass 2, đợt 2 | 10 bài (a2-p2-30 … 39, 600–800 từ) cho 31 từ A2 còn mới gặp ở một bài: **mọi từ A2 có ở ít nhất hai bài** (`tasks/v0.18.md`) | Xong (2026-12-14) |
 | v0.19 | B1 · Pass 2, đợt 2 | 15 bài (b1-p2-16 … 30, 800–1.000 từ); còn khoảng 45 từ B1 mới gặp ở một bài, sẽ gặp lại trong B2 (`tasks/v0.18.md`) | Xong |
-| v0.20 | B2 · Pass 2, đợt 3 | 22 bài (1.000–1.300 từ, 20 từ/bài), khoảng 420/443 từ B2 còn mới gặp ở một bài (`tasks/v0.18.md`) | Kế hoạch |
+| v0.20 | B2 · Pass 2, đợt 3 | 22 bài (b2-p2-31 … 52, 1.000–1.100 từ, 12–20 từ ôn/bài); còn khoảng 100 từ B2 mới gặp ở một bài (`tasks/v0.18.md`) | Xong |
 
 **Pass 3** (chủ dự án, 2026-11-29): giữ nguyên số từ của mỗi bài Pass 1; thay vì giảm từ, thêm một lượt chuyện mới chỉ dùng từ đã học, chọn chuyện lạ và có ích để đọc thấy hứng thú. Quy định ở `tasks/v0.11.md`.
 
@@ -128,3 +128,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.19.7** (2026-12-25): sửa nốt ảnh lạc đề của khoảng mười bài; sơ đồ nền trong suốt không còn bị nền đen.
 - **v0.19.8** (2026-12-25): B2 · Pass 2 đợt 3, ba bài: `b2-p2-43` tòa Ronan Point và sập dây chuyền, `b2-p2-44` trung tâm mua sắm Sampoong và cột 60 cm thay vì 80 cm, `b2-p2-45` chuyến bay Aloha 243 và vết nứt cạnh cửa.
 - **v0.19.9** (2026-12-25): B2 · Pass 2 đợt 3, bốn bài: `b2-p2-46` chiếc van của Boeing 737, `b2-p2-47` Fizeau đo tốc độ ánh sáng, `b2-p2-48` cánh cửa khóa ở xưởng Triangle, `b2-p2-49` Harry Gordon Selfridge.
+- **v0.20** (2026-12-25): xong B2 · Pass 2 đợt 3. Ba bài cuối: `b2-p2-50` giải bóng đá của người vô gia cư, `b2-p2-51` đêm đầu của The Rite of Spring và câu chuyện lớn dần, `b2-p2-52` virus ILOVEYOU.

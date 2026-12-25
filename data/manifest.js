@@ -600,6 +600,7 @@ EI.files = [
   'data/missions-career.js',
   'data/tasks-a2.js',
   'data/tasks-b1.js',
+  'data/tasks-b2.js',
   'data/tasks-career.js',
   'data/emails.js',
   'data/emails-b.js',

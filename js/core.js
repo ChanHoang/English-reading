@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.43.1';
+EI.VERSION = 'v0.44';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -680,6 +680,49 @@ EI.pieces = text => {
     const in1 = raw.slice(j, i - 1).reduce((t, q, k) => t + (!/[,;:]$/.test(q) ? 0 : /^(because|although|but|who|which|when|where|so|if|while)$/.test(w[j + k + 1]) ? 6 : k > 1 ? 3 : 0), 0), x = best[j] + in1 + PC.len(i - j) + (i === n ? 0 : PC.cost(w[i - 1], w[i], w[i + 1] || '', p) + 1.2); if (x < best[i]) { best[i] = x; from[i] = j; } } }
   const out = []; for (let i = n; i > 0; i = from[i]) out.unshift(raw.slice(from[i], i).join(' ')); return out;
 };
+/* ---------- how words join in a spoken sentence ("How it sounds" and Sounds → When words meet) ----------
+   EI.flow(text) → [{ t, sp, w, weak, ipa, str, join, cut }]: t = piece of text, w = is a word, str = carries the beat of the sentence, weak + ipa = small word and
+   how it is said in a sentence, join = how it runs into the next word (link, flap, ch, same, j, w), cut = number of letters at the end (or -1 = the first h) that fast speech
+   leaves out. Rules for American English, from the phonetic spelling of the word list; the slow voice of the site says some of these sounds more fully. */
+const WK = Object.fromEntries('to tə|the ðə|a ə|an ən|and ən|of əv|for fər|from frəm|at ət|as əz|than ðən|or ər|but bət|that ðət|can kən|could kəd|would wəd|should ʃəd|must məst|was wəz|were wər|are ər|am əm|have əv|has əz|had əd|does dəz|you jə|your jər|them ðəm|him ɪm|his ɪz|her ər|us əs|some səm|there ðər|is |in |on |it |its |he |she |we |they |i |my |our |their |be |been |by |with |if |this |these |those |who |which |when |so |up |out |into |about |will |do |did |may |might |not |because |until |while |also '.split('|').map(x => [x.split(' ')[0], x.slice(x.indexOf(' ') + 1)]));
+const VS = /^[iɪeɛæʌɑɔʊuəɜɝɚoa]/, PUN = /^[,.;:!?—–()“”"…]/;
+// first and last sound of a word: the word list knows most of them, endings and spelling give the rest
+const sndOf = w => {
+  const l = w.toLowerCase().replace(/’/g, "'"), clean = s => s.replace(/[/ˈˌ().ː\s]/g, '').split(',')[0]; let e = EI.W[l], ip = e && e.ipa ? clean(e.ipa) : '';
+  if (!ip) { const b = EI.lemma(l), x = EI.W[b]; if (x && x.ipa) { const p = clean(x.ipa), z = p.slice(-1), first = l[0] === b[0]; if (first) { if (/ing$/.test(l)) ip = p + 'ɪŋ'; else if (/ed$/.test(l)) ip = p + (/[td]/.test(z) ? 'ɪd' : /[pkfsʃθ]/.test(z) || /tʃ$/.test(p) ? 't' : 'd'); else if (/s$/.test(l)) ip = p + (/[szʃʒ]/.test(z) || /dʒ$/.test(p) ? 'ɪz' : /[ptkfθ]/.test(z) ? 's' : 'z'); else if (/er$/.test(l)) ip = p + 'ər'; else if (/est$/.test(l)) ip = p + 'ɪst'; else if (/ly$/.test(l)) ip = p + 'li'; } } }
+  if (ip) return [ip[0], ip.slice(-2)];
+  const FN = { they: 'eɪ', he: 'hi', she: 'ʃi', we: 'wi', be: 'bi', me: 'mi', i: 'aɪ', my: 'aɪ', by: 'aɪ', why: 'aɪ', so: 'oʊ', go: 'oʊ', no: 'oʊ', who: 'hu', do: 'du', two: 'tu', you: 'ju', now: 'aʊ', how: 'aʊ' }[l], a = /^(hour|honest|honor|heir)/.test(l) ? 'a' : /^(uni[^nm]|use|usu|eu|one|once|y)/.test(l) ? 'j' : /^[aeiou]/.test(l) ? 'ə' : l[0] === 'c' ? 'k' : l[0];
+  if (FN) return [a, FN];
+  let z = l.replace(/'s$/, 's').replace(/[^a-z]/g, ''); z = /gh$/.test(z) ? (/(enough|laugh|cough|rough|tough)$/.test(z) ? 'ʌf' : 'aɪ') : /[aeo]y$/.test(z) ? 'eɪ' : /y$|ie$/.test(z) ? 'li' : /w$/.test(z) ? 'oʊ' : /[^aeiou][aiou]$|[aeiou]{2}$/.test(z) ? 'ə' : /e$/.test(z) && z.length > 2 ? z.slice(-3, -1) : z.slice(-2);
+  return [a, z.replace(/x$/, 'ks').slice(-2).replace(/c$/, 'k').replace(/ck$/, 'k')];
+};
+EI.flow = text => {
+  const T = (String(text).match(/[A-Za-z]+(?:[’'-][A-Za-z]+)*|\d[\d,.]*\d|\d|\s+|[^\sA-Za-z\d]+/g) || []), W = [];
+  T.forEach(t => { if (/^\s+$/.test(t)) { if (W.length) W[W.length - 1].sp = true; } else W.push({ t, w: /^[A-Za-z]/.test(t) }); });
+  const brk = new Set(); { let n = 0; EI.pieces(text).forEach(p => { n += (p.match(/[A-Za-z]+(?:[’'-][A-Za-z]+)*/g) || []).length; brk.add(n); }); }
+  let n = 0; W.forEach((x, k) => {
+    if (!x.w) return; n++; const l = x.t.toLowerCase().replace(/’/g, "'"), nx = W[k + 1], pv = W[k - 1], nl = nx && nx.w ? nx.t.toLowerCase() : '', end = !nx || !nx.w && PUN.test(nx.t), pl = pv && pv.w ? pv.t.toLowerCase() : '';
+    x.end = end || brk.has(n); let wk = WK[l];
+    if (wk !== undefined && (end && !/^(it|them|him|her|us|you|me|there|he|she|we|they|i)$/.test(l) || l === 'not' || l === 'that' && (/^(is|was|day|year|one|time|night|moment|morning|means|would|'s)$/.test(nl) || !pl && nl !== 'the') || /^(have|has|had)$/.test(l) && !(nl === 'been' || nl === 'not' || nl && (EI.lemma(nl) || nl) !== nl && /(ed|en|wn|t|d|e|m|k|g)$/.test(nl) && !/^(his|less|better|worse|best)$/.test(nl)) || /^(up|out|so|also|because|until|while|this|these|those|about|do|did|when)$/.test(l) && (l !== 'do' && l !== 'did' || !/^(you|they|we|he|she|it|i|not)$/.test(nl)))) wk = undefined;
+    x.weak = wk !== undefined; x.ipa = wk || ''; x.str = wk === undefined && !/^(when|because|until|while|about|also)$/.test(l);
+    if (l === 'the' && nl && VS.test(sndOf(nl)[0])) x.ipa = 'ði'; if (l === 'to' && nl && VS.test(sndOf(nl)[0])) x.ipa = 'tu';
+    x.s = sndOf(l); if (x.weak && x.ipa) x.s = [x.ipa[0], x.ipa.slice(-2)];
+    if (/^(have|has|had|him|his|her)$/.test(l) && x.weak && pl && !(pv && pv.end)) x.cut = -1; else if (/^(have|has|had|him|his|her)$/.test(l) && x.weak) { x.s[0] = 'h'; x.ipa = { have: 'həv', has: 'həz', had: 'həd', him: 'hɪm', his: 'hɪz', her: 'hər' }[l]; }
+  });
+  W.forEach((x, k) => {
+    const y = W[k + 1]; if (!x.w || !y || !y.w || x.end || /-/.test(y.t[0])) return;
+    const z = x.s[1].slice(-1), z2 = x.s[1].slice(0, -1).slice(-1), a = y.s[0], V = VS.test(a), l = x.t.toLowerCase(), cons = !VS.test(z);
+    if (y.t.toLowerCase() === 'you' && z === 't' || y.t.toLowerCase() === 'you' && z === 'd' || z === 't' && a === 'j' && /^(last|next)$/.test(l)) x.join = z === 't' ? 'ch' : 'j2';
+    else if (V && cons) x.join = z === 't' && (VS.test(z2) || z2 === 'r') ? 'flap' : 'link';
+    else if (V) x.join = /[iɪ]/.test(z) ? 'j' : /[uʊ]/.test(z) ? 'w' : '';
+    else if (/[td]/.test(z) && z2 && !VS.test(z2) && z2 !== 'r' && z2 !== 'l' && !/[hwjrð]/.test(a) && /[td]$/.test(l) && !/ed$/.test(l) && !/^(and|not)$/.test(l)) x.cut = 1;   // -ed is left alone: it carries the grammar
+    else if (z === a && cons || /[θð]/.test(z) && /[θð]/.test(a) || z === 'z' && a === 's' || /[td]/.test(z) && /[td]/.test(a)) x.join = 'same';
+  });
+  return W;
+};
+// what a learner can hear in one sentence: kind → the pieces that show it
+EI.flowKinds = W => { const K = {}, add = (k, i) => (K[k] = K[k] || []).push(i); W.forEach((x, i) => { if (!x.w) return; if (x.weak && x.ipa && !/^(a|an|the)$/i.test(x.t)) add('weak', i); if (x.join === 'link') add('link', i); if (x.join === 'flap') add('flap', i); if (x.cut === 1) add('cut', i); if (x.cut === -1) add('h', i); if (x.join === 'j' || x.join === 'w') add('glide', i); if (x.join === 'ch' || x.join === 'j2') add('you', i); if (x.join === 'same') add('same', i); }); return K; };
+EI.JO = []; EI.joins = xs => { EI.JO = xs; };
 /* "Read an email": a pasted text as paragraphs of sentences, each a row of pieces { t, w (a word), p (an expression of data/mail.js), d (a date or deadline) }.
    ask: sentences that want something from the reader; when: dates and deadlines in the text. Found from signs in the text, not understood. */
 let MLR = null;

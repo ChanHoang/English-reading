@@ -39,3 +39,22 @@ EI.sounds([
   { id: 'stress', title: 'Word stress', vi: 'Trọng âm của từ', stress: true, pairs: '',
     how: ['Âm tiết có trọng âm: dài hơn, to hơn, cao hơn. Đặt sai trọng âm thì người nghe khó nhận ra từ, dù từng âm đều đúng.', 'Danh từ và tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết hay nhấn âm sau.', 'Từ có đuôi -tion, -sion, -ic, -ity, -ical: nhấn ngay trước đuôi: inspection, electric, quality.'] }
 ]);
+/* When words meet (Sounds, second half): how a sentence sounds different from its words. k = the kind that EI.flow finds in the sentences of the stories. */
+EI.joins([
+  { id: 'j-weak', k: 'weak', title: 'Small words get smaller', vi: 'Từ nhỏ đọc nhẹ', ask: true,
+    how: ['to, of, and, for, from, can, was, have… không mang ý chính, nên trong câu chúng bị đọc rất nhẹ và nguyên âm thành /ə/: <b>to</b> → /tə/, <b>of</b> → /əv/, <b>and</b> → /ən/, <b>can</b> → /kən/.', 'Đây là lý do lớn nhất khiến bạn đọc hiểu mà nghe không ra: tai bạn chờ “tu”, “ọp”, “en”, còn người nói chỉ nói “tơ”, “ợv”, “ơn”.', 'Ở cuối câu thì đọc rõ trở lại: What are you looking <b>for</b>?'] },
+  { id: 'j-link', k: 'link', title: 'A last sound looks for a vowel', vi: 'Phụ âm cuối nối sang nguyên âm',
+    how: ['Từ kết thúc bằng phụ âm, từ sau bắt đầu bằng nguyên âm: phụ âm nhảy sang. <b>an old</b> nghe như “ơ-nold”, <b>pick it up</b> nghe như “pi-ki-tup”.', 'Vì vậy ranh giới giữa hai từ biến mất. Nghe thấy một “từ lạ”, hãy thử cắt lại chỗ khác.', 'Tập nói: đừng dừng giữa hai từ, và phụ âm cuối phải có thì mới nối được.'] },
+  { id: 'j-flap', k: 'flap', title: 't between two vowels', vi: 't giữa hai nguyên âm nghe như d nhanh',
+    how: ['Người Mỹ đọc t giữa hai nguyên âm bằng một cái chạm lưỡi rất nhanh, nghe gần như d hoặc r của tiếng Việt: <b>got it</b> → “ga-đit”, <b>a lot of</b> → “ơ-la-đợv”.', 'Trong một từ cũng vậy: water, better, city, meeting.'] },
+  { id: 'j-cut', k: 'cut', title: 't and d disappear', vi: 't, d biến mất giữa hai phụ âm',
+    how: ['Khi t hoặc d kẹt giữa hai phụ âm, người nói nhanh bỏ luôn: <b>last night</b> → “las night”, <b>next day</b> → “neks day”, <b>most people</b> → “mos people”.', 'Đừng tập bỏ âm này khi nói: người nghe vẫn hiểu nếu bạn nói đủ. Chỉ cần biết để nghe ra.', 'Riêng đuôi -ed (fixed, asked) thì cố giữ, vì nó cho biết là chuyện đã qua.'] },
+  { id: 'j-h', k: 'h', title: 'him, her, have lose their h', vi: 'him, her, have mất âm h',
+    how: ['Khi đọc nhẹ, he, him, his, her, have, has, had thường mất h và dính vào từ trước: <b>told him</b> → “tol-dim”, <b>should have</b> → “shu-đợv”.', '“should have” nghe giống “should of”, nên chính người bản xứ cũng hay viết sai thành “should of”.', 'Đứng đầu câu hoặc được nhấn mạnh thì h vẫn còn.'] },
+  { id: 'j-glide', k: 'glide', title: 'A small y or w in between', vi: 'Chêm y hoặc w giữa hai nguyên âm',
+    how: ['Hai nguyên âm gặp nhau thì miệng trượt qua một âm y hoặc w rất ngắn: <b>go on</b> → “go-w-on”, <b>the end</b> → “thi-y-end”, <b>he is</b> → “hi-y-iz”.', 'Trước nguyên âm, <b>the</b> đọc là /ði/, không phải /ðə/: the end, the office, the only one.'] },
+  { id: 'j-you', k: 'you', title: 'did you, meet you', vi: 'did you, meet you: âm mới',
+    how: ['d + you thành /dʒ/: <b>did you</b> → “đi-giu”. t + you thành /tʃ/: <b>meet you</b> → “mi-chu”. last year cũng vậy: “las-chir”.', 'Câu hỏi thường bắt đầu bằng Did you, Would you, Could you, nên bạn sẽ gặp âm này mỗi ngày.'] },
+  { id: 'j-same', k: 'same', title: 'One sound, held longer', vi: 'Hai âm giống nhau: giữ một lần',
+    how: ['Âm cuối và âm đầu giống nhau thì chỉ đọc một lần, giữ lâu hơn một chút: <b>big gap</b>, <b>bus stop</b>, <b>want to</b> → “won-tơ”.', 'Nghe “wanto” hay “wanna” thì hiểu là want to.'] }
+]);

@@ -1102,3 +1102,11 @@ Yêu cầu của chủ dự án và cách làm:
 - 30 đoạn văn mới kiểu người học A2–B1 viết (cuối tuần, đi chợ, email nhà cung cấp, tai nạn, nấu ăn, chỉ dẫn máy…), đo trước rồi mới thêm luật: bộ 1 đạt 62%, bộ 2 (nhiều lỗi hơn) 35%, bộ 3 đo sau khi đã có luật của hai bộ đầu 46%. Sau khi thêm khoảng 100 luật: 85%, 69%, 66%.
 - Lần đầu ứng dụng nhìn cả đoạn thay vì từng câu: đoạn kể về hôm qua thì “After that we go home” được nhắc đổi thành went; “so I can't understand” thành couldn't.
 - Báo nhầm vẫn là 1 trên 27.988 câu đúng; chạy trên 3.533 đoạn văn của các bài đọc không có nhắc nhầm nào.
+
+## 108. v0.44: nghe câu thật, không chỉ nghe từ (2026-12-26)
+
+- Người trình độ A2 đọc hiểu một câu mà nghe không ra, chủ yếu vì trong câu các từ dính vào nhau và từ nhỏ đọc rất nhẹ. Trang Sounds trước đây chỉ có âm và trọng âm của từng từ.
+- `EI.flow` (js/core.js) tính cách một câu bất kỳ được nói liền: từ đọc nhẹ kèm phiên âm, chỗ nối, t đọc như d nhanh, t/d bị nuốt, h bị mất, âm y/w chêm giữa, did you / meet you, hai âm giống nhau. Tính từ phiên âm của bộ từ, nên chạy cho mọi câu mà không cần soạn tay.
+- Dùng ở ba chỗ: nút **How it sounds** khi bấm một câu; phần phản hồi của câu nghe chép; và nhóm **When words meet** ở Sounds (tám điểm, mỗi điểm có câu thật từ các chuyện đã đọc, điểm đầu có phần đoán từ nhỏ bị che).
+- Đuôi -ed không bao giờ hiện là “bị nuốt”, vì nó mang thì quá khứ. Trang nói rõ giọng đọc của web nói rõ hơn người thật một chút.
+- Không chấm điểm, không thêm bài tập rời: ví dụ luôn là câu của các chuyện.

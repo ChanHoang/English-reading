@@ -170,3 +170,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.31** (2026-12-25): **Practice a call**: tám cuộc nói chuyện ngắn ở chỗ làm và ngoài đời, nghe rồi tự nói, sau đó so với câu trả lời hay (`DECISIONS.md` §87).
 - **v0.32** (2026-12-25): Check my text thêm khoảng 130 luật cho bài viết ngắn về chuyện đã đọc; Read an email nhận thêm lời nhờ và 65 cách nói (`DECISIONS.md` §88).
 - **v0.32.1** (2026-12-25): Practice a call có mười hai cuộc; thêm dòng Word family khi bấm từ trong bài đọc (`DECISIONS.md` §89).
+- **v0.32.2** (2026-12-25): Check my text có luật chung cho động từ thiếu -s; Word families lấy nghĩa đúng loại từ (`DECISIONS.md` §90).

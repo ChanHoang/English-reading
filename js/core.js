@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.32.1';
+EI.VERSION = 'v0.32.2';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -564,7 +564,7 @@ let FP = null;
 EI.famPairs = id => {
   if (!FP) {
     FP = {}; const L = { n: 'n', v: 'v', adj: 'j', adv: 'a' }, ps = t => t.split(/[,;/]/).map(x => L[x.trim()]).filter(Boolean), seen = new Set(), put = (k, a, b) => { const q = k + a.w + '>' + b.w; if (seen.has(q)) return; seen.add(q); (FP[k] || (FP[k] = [])).push({ a, b }); };
-    const NO = new Set('laughter traveller clearance previous package investment servant'.split(' ')), LIKE = new Set('speech speak choice choose thought think proof prove belief believe'.split(' ')), viOf = w => EI.W[w] ? EI.W[w].vi : EI.FV[w] || (EI.BA[w] || '');
+    const NO = new Set('patient prayer filler advertisement laughter traveller clearance previous package investment servant'.split(' ')), LIKE = new Set('speech speak choice choose thought think proof prove belief believe'.split(' ')), viOf = (w, c) => { const z = [EI.W[w], EI.W[w + '~' + ({ j: 'adj', a: 'adv' }[c] || c)]].find(z => z && ps(z.pos).includes(c)); return EI.FV[w + '~' + c] || (z ? z.vi : EI.FV[w] || EI.BA[w] || (EI.W[w] ? EI.W[w].vi : '')); };
     Object.values(EI.W).forEach(e => { const w = e.hw.toLowerCase(); if (!e.fam || /[^a-z]/.test(w)) return;
       e.fam.split(/,\s*(?=[a-z-]+ \()/i).forEach(f => { const m = f.trim().match(/^([a-z]+) \(([^)]+)\)$/i); if (!m) return; const o = m[1].toLowerCase();
         if (o !== w && o.slice(0, 3) !== w.slice(0, 3) && !(LIKE.has(o) && LIKE.has(w))) return;
@@ -572,7 +572,7 @@ EI.famPairs = id => {
           if (o === w) { if (p !== q && /[nv]/.test(p) && /[nv]/.test(q)) { const at = c => { const z = [EI.W[w], EI.W[w + '~' + c]].find(z => z && ps(z.pos)[0] === c) || (EI.W[w] && ps(EI.W[w].pos).includes(c) ? EI.W[w] : null); return EI.FV[w + '~' + c] || (z ? z.vi : ''); }; put('same', { w, pos: 'n', vi: at('n') }, { w, pos: 'v', vi: at('v') }); } return; }
           for (const [a, b] of [[{ w, pos: p }, { w: o, pos: q }], [{ w: o, pos: q }, { w, pos: p }]]) {
             const k = EI.FA.find(x => x.re && x.from.includes(a.pos) && x.to === b.pos && x.re.test(b.w) && !NO.has(b.w) && !(x.id === 'noun' && /(ize|en)$/.test(a.w)) && !(x.id === 'verb' && /(or|er|ed|ist|ant|ism)$/.test(a.w)) && !(x.re.test(a.w) && b.w.length <= a.w.length) && (b.w.length > a.w.length - 2 || x.id === 'noun')); if (!k) continue;
-            a.vi = viOf(a.w); b.vi = viOf(b.w); if (a.vi && b.vi) put(k.id, a, b); break;
+            a.vi = viOf(a.w, a.pos); b.vi = viOf(b.w, b.pos); if (a.vi && b.vi) put(k.id, a, b); break;
           } })); }); });
   }
   return FP[id] || [];

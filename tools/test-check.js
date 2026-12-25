@@ -659,7 +659,23 @@ For example, I forget add s.|For example, I forget to add s.
 I wish I can visit London.|I wish I could visit London.
 Do you have any advice to me?|Do you have any advice for me?
 What should I do for improving my speaking?|What should I do to improve my speaking?
-Thank you very much for your listening.|Thank you very much for listening.`.split('\n').map(l => l.split('|')); let miss = 0;
+Thank you very much for your listening.|Thank you very much for listening.
+He slept a few and worked all night.|He slept little and worked all night.
+I am not sure this story is truth, but it is interesting.|I am not sure this story is true, but it is interesting.
+Many people laughed him at the beginning.|Many people laughed at him at the beginning.
+They said his machine will make workers lost their jobs.|They said his machine will make workers lose their jobs.
+Now they are friend with the robot.|Now they are friends with the robot.
+They even gave name for it.|They even gave it a name.
+I think new technology is good if we use it right way.|I think new technology is good if we use it the right way.
+But we should not dependent on it too much.|But we should not depend on it too much.
+Our brain need to exercise too.|Our brain needs to exercise too.
+There have some words I don't know, but I can guess it.|There are some words I don't know, but I can guess it.
+The picture help me imagine the machine.|The picture helps me imagine the machine.
+The voice is clear but a little fast to me.|The voice is clear but a little fast for me.
+I will try to repeat follow the voice every day.|I will try to repeat after the voice every day.
+She laughed when heard my pronunciation.|She laughed when she heard my pronunciation.
+It make me shy but also happy.|It makes me shy but also happy.
+Tomorrow I will read another stories.|Tomorrow I will read other stories.`.split('\n').map(l => l.split('|')); let miss = 0;
 PAIRS.forEach(([w, r]) => { const x = EI.check(w).filter(q => q.n), got = x.length ? EI.checkFix(w, x[0]) : ''; if (got !== r) { miss++; console.log('PAIR ' + w + ' -> ' + (got || '(no remark)') + ' ; expected ' + (r || '(no remark)')); } });
 console.log(PAIRS.length - miss + ' of ' + PAIRS.length + ' typical sentences');
 console.log('false alarms ' + bad + ' in ' + n + ' correct sentences (' + (bad / n * 100).toFixed(2) + '%), hits ' + hit + ' of ' + all + ' wrong sentences');

@@ -985,3 +985,8 @@ Yêu cầu của chủ dự án và cách làm:
 
 - Practice a call có mười hai cuộc: thêm giải thích cách đo và chuẩn A, B, C cho khách; hỏi nhà cung cấp về hàng trễ; nhà hàng mang nhầm món; hàng xóm mới. Vẫn là tình huống tưởng tượng.
 - Bấm một từ trong bài đọc thì thấy thêm dòng Word family.
+
+## 90. v0.32.2: luật chung cho danh từ số ít + động từ; nghĩa theo loại từ trong Word families (2026-12-25)
+
+- Một đoạn viết thứ năm (30 câu, 23 câu có lỗi) lần đo đầu chỉ được 4/23. Vì vậy con số trung thực cho một bài hoàn toàn mới là từ khoảng một phần sáu tới một nửa, tùy đề tài. Đã thêm hơn 20 luật, trong đó có luật chung “the / my + danh từ số ít + động từ thiếu -s”.
+- Word families lấy nghĩa theo đúng loại từ (fly động từ = bay, không phải con ruồi) và ưu tiên câu dùng -ed, -ing như tính từ.

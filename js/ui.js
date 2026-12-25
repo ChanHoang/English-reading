@@ -1373,7 +1373,9 @@ function vFam() {
 function famSent(w, pos, same) {
   const x = EI.sentFind(w); if (!x) return null; const re = new RegExp('\\b' + w + '\\b', 'i');
   const N = /(?:\b(?:a|an|the|this|that|my|your|his|her|its|our|their|of|for|in|no|any|some|more|much|every|first|new|good|great|big)) $/i, V = /(?:\b(?:to|i|you|we|they|can|could|will|would|must|should|not|did|do|don't|didn't|might|may|please|people)) $/i;
-  const hs = x.hits.filter(h => { const m = h.s.en.match(re); return m && (!same || (pos === 'n' ? N : V).test(h.s.en.slice(0, m.index))); }).sort((a, b) => Math.abs(a.s.en.length - 60) - Math.abs(b.s.en.length - 60)); return hs[0] ? { s: hs[0].s, m: hs[0].s.en.match(re)[0] } : null;
+  const J = /\b(?:is|are|was|were|be|been|feel|feels|felt|look|looks|looked|very|so|too|more|not|a|an|the|really|quite) $/i, ok = q => x.hits.filter(h => { const m = h.s.en.match(re); return m && (!q || q.test(h.s.en.slice(0, m.index))); });
+  let hs = ok(same ? (pos === 'n' ? N : V) : pos === 'j' && /(ed|ing)$/.test(w) ? J : null); if (!hs.length && !same) hs = ok(null);
+  hs.sort((a, b) => Math.abs(a.s.en.length - 60) - Math.abs(b.s.en.length - 60)); return hs[0] ? { s: hs[0].s, m: hs[0].s.en.match(re)[0] } : null;
 }
 A.fam = d => { A.closeModal(); famN = 24; go({ v: 'fam', f: d.f }); };
 A.famMore = () => { famN += 48; keep(); };

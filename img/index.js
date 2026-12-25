@@ -3900,6 +3900,42 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:The_Pringles_Salt_%26_Vinegar_chips.jpg",
 "q": "Pringles chips | potato chips stack"
 },
+"b2-p2-43": {
+"f": "b2-p2-43.webp",
+"v": "bbdac926",
+"w": 538,
+"h": 800,
+"t": "Ronan Point collapse closeup.jpg",
+"by": "Derek Voller",
+"lic": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Ronan_Point_collapse_closeup.jpg",
+"q": "Ronan Point | tower block London"
+},
+"b2-p2-44": {
+"f": "b2-p2-44.webp",
+"v": "d7d419f6",
+"w": 960,
+"h": 720,
+"t": "20261031 양재시민의숲 쿠키몬 5.jpg",
+"by": "쿠키몬스터",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:20261031_%EC%96%91%EC%9E%AC%EC%8B%9C%EB%AF%BC%EC%9D%98%EC%88%B2_%EC%BF%A0%ED%82%A4%EB%AA%AC_5.jpg",
+"q": "Sampoong Department Store memorial | Seoul Gangnam street"
+},
+"b2-p2-45": {
+"f": "b2-p2-45.webp",
+"v": "4d1bfda7",
+"w": 960,
+"h": 639,
+"t": "N73711 Aloha Airlines Boeing 737-297, Kahului Airport February 1988.jpg",
+"by": "Juerg Schmid",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:N73711_Aloha_Airlines_Boeing_737-297,_Kahului_Airport_February_1988.jpg",
+"q": "Aloha Airlines Boeing 737 | Boeing 737-200"
+},
 "b2-p3-01": {
 "f": "b2-p3-01.webp",
 "v": "e3e35eec",

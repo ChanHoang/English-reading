@@ -1365,6 +1365,32 @@ EI.imgIndex = {
 "q": "Valle Gran Rey La Gomera",
 "tv": "2c72eed7"
 },
+"a2-p2-52": {
+"f": "a2-p2-52.webp",
+"v": "0c743d3e",
+"w": 960,
+"h": 589,
+"t": "VY El 18 2243 Haugastøl - Finse.jpg",
+"by": "Kabelleger / David Gubler",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:VY_El_18_2243_Haugast%C3%B8l_-_Finse.jpg",
+"q": "Bergensbanen Finse train",
+"tv": "0c743d3e"
+},
+"a2-p2-53": {
+"f": "a2-p2-53.webp",
+"v": "bd376a23",
+"w": 960,
+"h": 1164,
+"t": "Repair Cafe by Ilvy Njiokiktjien.jpg",
+"by": "Ilvy Njiokiktjien",
+"lic": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Repair_Cafe_by_Ilvy_Njiokiktjien.jpg",
+"q": "Repair Café volunteers repairing",
+"tv": "bd376a23"
+},
 "a2-p3-01": {
 "f": "a2-p3-01.webp",
 "v": "e4d71b28",
@@ -2742,6 +2768,32 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Biblioburro.jpg",
 "q": "Biblioburro",
 "tv": "e00256aa"
+},
+"b1-p2-35": {
+"f": "b1-p2-35.webp",
+"v": "f6e8cd92",
+"w": 960,
+"h": 720,
+"t": "Display in honour of Percy Shaw, inventor of the cat's eye road studs. Midgley - geograph.org.uk - 5787099.jpg",
+"by": "Humphrey Bolton",
+"lic": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Display_in_honour_of_Percy_Shaw,_inventor_of_the_cat%27s_eye_road_studs._Midgley_-_geograph.org.uk_-_5787099.jpg",
+"q": "Cat's eye road stud",
+"tv": "f6e8cd92"
+},
+"b1-p2-36": {
+"f": "b1-p2-36.webp",
+"v": "e6d327b9",
+"w": 960,
+"h": 547,
+"t": "RRS Sir David Attenborough at Liverpool Cruise Terminal 3.jpg",
+"by": "Rodhullandemu",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:RRS_Sir_David_Attenborough_at_Liverpool_Cruise_Terminal_3.jpg",
+"q": "RRS Sir David Attenborough",
+"tv": "e6d327b9"
 },
 "b1-p3-01": {
 "f": "b1-p3-01.webp",

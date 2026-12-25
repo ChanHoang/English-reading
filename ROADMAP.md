@@ -127,3 +127,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.19.6** (2026-12-25): B2 · Pass 2 đợt 3, hai bài: `b2-p2-41` mười viên đá của Mohs và bẫy của thang thứ bậc, `b2-p2-42` Pringles, miếng khoai thiết kế như cây cầu. Thêm hoặc thay ảnh cho hơn 40 bài. Xem `DECISIONS.md` §59.
 - **v0.19.7** (2026-12-25): sửa nốt ảnh lạc đề của khoảng mười bài; sơ đồ nền trong suốt không còn bị nền đen.
 - **v0.19.8** (2026-12-25): B2 · Pass 2 đợt 3, ba bài: `b2-p2-43` tòa Ronan Point và sập dây chuyền, `b2-p2-44` trung tâm mua sắm Sampoong và cột 60 cm thay vì 80 cm, `b2-p2-45` chuyến bay Aloha 243 và vết nứt cạnh cửa.
+- **v0.19.9** (2026-12-25): B2 · Pass 2 đợt 3, bốn bài: `b2-p2-46` chiếc van của Boeing 737, `b2-p2-47` Fizeau đo tốc độ ánh sáng, `b2-p2-48` cánh cửa khóa ở xưởng Triangle, `b2-p2-49` Harry Gordon Selfridge.

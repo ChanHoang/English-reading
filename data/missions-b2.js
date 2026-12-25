@@ -1236,4 +1236,42 @@ chat: Vy
 - It doesn’t matter. If the paper says that it was checked, everything is fine. | Sai: “On paper, everything was in order”.
 - Nobody needs to. A machine will always make a loud noise before it breaks. | Sai: không có cảnh báo trước.
 = I’ve told them. They stopped the press and said thank you. I feel ten centimeters taller.
+# b2-p2-46
+fix: The rudder is moved by [oil|water|steam|sand|Dầu áp suất cao làm bánh lái chuyển động.] under high pressure, and a small valve controls it. In the test of August 1996, very [hot|old|cold|dirty|Dầu rất nóng bắn vào chiếc van rất lạnh.] oil was shot into a very cold valve. The valve stuck for a few seconds, and the next day the investigators found [no|a deep|a long|a red|Không có vết nào.] mark on the metal.
+A young engineer then studied the charts. He saw that the inner part could go too far and open the wrong hole, so the rudder moved [in the opposite direction|more slowly|only at night|without any oil|Đạp trái thì bánh lái quay sang phải.]. The valve from Pittsburgh was [inside|outside|above|far from|Nó vẫn nằm trong dung sai.] the tolerance.
+# b2-p2-47
+ev: Two people with covered lamps stand on two hills. / Fizeau and Foucault take a photograph of the sun. / Light travels from Suresnes to Montmartre and back through a wheel. / Cornu improves the method by taking the middle of two moments. / The speed of light gets a fixed value, and the meter is made from it.
+chat: Minh
+> I measured the hole three times by eye on the old projector, and I got three different numbers. The machine must be broken!
+- Then throw it away. A good machine always gives the same number to every eye. | Sai: sai số có thể đến từ mắt người đo.
+- Just use the biggest number. The biggest one is usually the closest to the truth. | Sai: không có cơ sở.
++ Maybe it’s not the machine. Fizeau’s error came from his eye, not from his wheel. | Đúng: “It came from his eye”.
+> Hm. The edge is a gray zone. I never know where exactly it begins.
++ Then note where it begins and where it ends, and take the middle. | Đúng: cách của Cornu.
+- Close one eye. With one eye, the gray zone always disappears. | Sai: không giải quyết được vùng mờ.
+- Wait until evening. In the dark, every edge is sharp. | Sai: không có cơ sở.
+> That works much better! So could I measure the speed of light, too?
+- Sure. You only need two lamps and a friend with fast hands. | Sai: cách của Galileo đo con người.
++ You can repeat the experiment, but today it would really tell you the distance. | Đúng: tốc độ ánh sáng đã được ấn định từ 1983.
+- No. Light needs no time at all to get from one place to another. | Sai: ánh sáng cần thời gian.
+= Ha, then I’ll stay with holes. They don’t run away so fast.
+# b2-p2-48
+fix: In 1909, the workers of many blouse factories went on [strike|holiday|stage|sale|go on strike = đình công.]. At Triangle, however, nothing changed, and one door was still [locked|painted|missing|broken|Cửa vẫn bị khóa.] in March 1911. The people on the tenth floor were warned by [telephone|letter|bell|radio|Tầng mười được báo bằng điện thoại.], but nobody called the ninth.
+Later, a commission visited factories, and twenty new laws were passed. Since then, factory doors have had to open [outward|inward|upward|slowly|Cửa phải mở ra ngoài.]. Frances Perkins, who had seen the fire, became Secretary of [Labor|War|Sport|Health|Bà là Bộ trưởng Lao động.] in 1933.
+# b2-p2-49
+ev: Selfridge finds a job in a store in Chicago. / He travels to London and is surprised by its shops. / He opens a new store on Oxford Street. / His wife dies, and he spends more and more money. / The board tells him to leave the company. / He dies in a rented apartment.
+chat: Trang
+> I’m opening a tiny clothes shop next month! I’ll put a big sign on the door: “No touching, please.”
++ I wouldn’t. Selfridge became famous because people could touch things and just look around. | Đúng: khách được chạm và thử.
+- Good. If customers touch nothing, they will certainly buy more clothes. | Sai: ngược với câu chuyện.
+- Better write “Members only.” Then everybody will want to come in. | Sai: không liên quan tới bài.
+> OK, no sign. And what should be right behind the door? The cash desk?
+- Yes. People love to see the cash desk before anything else in the shop. | Sai: không có cơ sở.
++ Something that makes people stop. He put perfume there, and shops still do it. | Đúng: nước hoa ngay cửa chính.
+- Nothing at all. The best things should always be hidden at the back. | Sai: đó là cách cũ.
+> Great. And if it goes well, I’ll take the money and travel first class!
+- Do it. Money from the shop is the same as your own money. | Sai: đây chính là lỗi của ông.
+- Do it quickly. In a recession, people buy even more dresses. | Sai: suy thoái thì người ta mua ít hơn.
++ Keep two pockets: one for you and one for the shop. He forgot that. | Đúng: “a wall between two pockets”.
+= Two pockets. Got it. First class can wait… until the second shop!
 `);

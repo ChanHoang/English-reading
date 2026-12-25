@@ -527,6 +527,10 @@ EI.files = [
   'data/readings/b2-p2-43.js',
   'data/readings/b2-p2-44.js',
   'data/readings/b2-p2-45.js',
+  'data/readings/b2-p2-46.js',
+  'data/readings/b2-p2-47.js',
+  'data/readings/b2-p2-48.js',
+  'data/readings/b2-p2-49.js',
   // B2 Pass 3 (v0.15, tasks/v0.11.md): long readings, no new words, 25 review words drawn at random from all B2 words
   'data/readings/b2-p3-01.js',
   'data/readings/b2-p3-02.js',

@@ -866,4 +866,83 @@ chat: Liên
 - Then she should just wait. Things always get better if you say nothing. | Trái với câu chuyện.
 - Then she should buy a fancy hat for the boss. | Lạc đề.
 = Good idea. There are six of them. I’ll tell her to start with coffee, not with a strike!
+# b1-p2-20
+fix: Before the 1850s, bread and cakes needed yeast, and cooks had to wait for twelve [minutes|hours|days|weeks|Bột cần ít nhất mười hai tiếng để phồng.] or more. A professor called Eben Horsford wanted something faster and cheaper. He made a white powder from animal [milk|bones|skin|hair|Ông làm bột từ xương động vật.]. Together with baking soda, it filled the cake with small bubbles of gas. To keep everything dry in the tin, he added corn [seeds|starch|oil|sugar|Bột bắp hút ẩm.].
+At first, people didn’t know how to use the new powder, so the companies printed their own [money|cookbooks|newspapers|maps|Hãng in sách nấu ăn để dạy khách.].
+# b1-p2-21
+ev: His mother gave him a microscope. / His parents bought a camera. / He took his first good photograph of a snowflake. / He said that he would not change places with Henry Ford. / His book of snow pictures appeared.
+chat: Nam
+> I’ve tried to photograph raindrops for a week. All my pictures are grey. I’ll never be good at this!
++ Have another go! A farmer called Bentley needed almost three years for his first good snowflake. | Đúng: từ khi có máy ảnh tới 15/1/1885.
+- Then stop. If the first pictures are bad, you don’t have any talent. | Trái với câu chuyện.
+- Buy ten cameras. That’s how Bentley did it. | Sai: ông dùng một máy cả đời.
+> Three years! How did he keep the snow from disappearing?
+- He put the flakes in the freezer and photographed them in summer. | Sai: thời đó không như vậy.
++ He worked in a room without heating and didn’t breathe near the glass. | Đúng: hơi ấm làm tuyết tan.
+- He painted them with something hard, so they stayed forever. | Sai: ông chỉ dùng que gỗ và lông vũ.
+> And did it make him rich?
+- Yes, he sold his book and bought a big house in the city. | Sai: ông sống ở nông trại cả đời.
+- Yes, Henry Ford paid him for every picture. | Sai: ông chỉ nói không muốn đổi chỗ với Ford.
++ No, but he said that he wouldn’t change places with a rich man. | Đúng: ông hạnh phúc với công việc của mình.
+= OK. It’s raining again. I’m going outdoors!
+# b1-p2-22
+fix: In 1969, a robot called Shakey got a difficult job: “Push the box off the platform.” It had no [arms|eyes|wheels|name|Shakey không có tay.], so it could not reach the box. But it could make a plan! It found a ramp, pushed it to the platform, rolled up and pushed the box down. Its body was as tall as a man, but its brain was a computer in another [country|room|robot|year|Máy tính đặt ở phòng khác.].
+Shakey was slow, and it could only live in clean, [crowded|simple|dark|wet|Thế giới của nó rất đơn giản.] rooms. But an idea that was invented for it now helps us to find the best way on a [ship|map|train|ladder|Thuật toán A* dùng để tìm đường trên bản đồ.].
+# b1-p2-23
+ev: Howe got a patent for a way to close clothes. / Judson showed his hooks at a fair in Chicago. / Sundback started to work for the company. / Sailors bought money belts. / A company called its boots “Zippers.”
+chat: Đức
+> I made a phone holder for my motorbike. It fell off after two streets! It’s a stupid idea.
++ Maybe the idea is right and only the product is wrong. The zipper opened by itself for years. | Đúng: khóa của Judson hay tự bung.
+- Yes, throw it away. The zipper was perfect on the first day, and good ideas never fail. | Sai ngược với câu chuyện.
+- Yes, phones are not made for motorbikes. | Lạc đề, gây nản.
+> Really? How did they fix it?
+- They used more hooks, bigger ones, and a lot of glue. | Sai: Sundback bỏ hẳn móc.
++ A new engineer threw the old hooks away and used rows of tiny teeth. | Đúng: Gideon Sundback.
+- They told people not to sit down or bend. | Sai: đó là nhược điểm, không phải cách sửa.
+> And then everybody bought it?
+- Yes, every clothing company wanted it at once. | Sai: ngành may mặc không quan tâm.
+- No, nobody ever bought it. | Sai: năm 1934 bán hơn 60 triệu chiếc.
++ Not at first. But sailors had no pockets, so they needed it for their money. | Đúng: tìm đúng người đang cần.
+= Hmm. Who needs my holder most? Delivery drivers! I’ll ask three of them tomorrow.
+# b1-p2-24
+fix: In the 1930s, only a few American brides had a diamond ring. The company De Beers owned most of the [shops|mines|films|schools|De Beers kiểm soát gần như mọi mỏ.], but not enough people wanted its stones. So an advertising company began to sell an idea: a ring means true love. Film stars were [sold|lent|refused|promised|Ngôi sao được cho mượn nhẫn.] beautiful rings, and a woman gave talks in high schools. In 1947, Frances Gerety wrote four words: “A Diamond Is Forever.” Her colleagues [loved|disliked|bought|sang|Đồng nghiệp chê câu này.] them at first.
+But the words worked. In 1951, about [two|eight|five|one|Khoảng tám trong mười cô dâu.] out of ten brides received a diamond ring.
+# b1-p2-25
+ev: Popham wrote his book of numbers for flags. / The French got hold of a code book. / Pasco asked for another word. / Collingwood changed his mind. / The navy printed a sheet with the wrong flags. / A librarian found the right book.
+chat: Giang
+> The supplier says that all my numbers are wrong! But I copied them from the drawing. He must be crazy.
++ Ask him which version he has. The British navy once copied the wrong flags for twenty years. | Đúng: từ 1885 đến 1908 họ dùng theo sổ cũ.
+- Yes, he’s crazy. Write him an angry email with the same numbers in red. | Vội vàng, chưa kiểm tra.
+- Then change your numbers until he’s happy. | Không nên sửa số liệu cho vừa lòng.
+> Flags? What do flags have to do with numbers?
+- Nothing. Each flag was only a pretty picture for the king. | Sai.
++ Each flag was a number, and each number was a word in a book. Both ships needed the same book. | Đúng: cách của Popham.
+- The sailors wrote the numbers on the flags with a pen. | Sai: màu cờ chính là chữ số.
+> And if a word wasn’t in the book?
+- Then the ship had to sail home and buy a new book. | Sai.
+- Then they left an empty space. | Sai: họ đánh vần hoặc chọn từ khác.
++ They spelled it, or they chose another word. That’s why Nelson said “expects.” | Đúng: “confides” không có trong sổ.
+= You’re right: he has version B, and I have version C! Problem solved in two minutes.
+# b1-p2-26
+fix: In 1902, a thief climbed through a window in London and took some billiard balls. Nobody saw him. But the window had just been [cleaned|painted|broken|sold|Cửa sổ vừa được sơn.], and he left the mark of his thumb on it. A detective photographed the mark and compared it with [phones|cards|coins|shoes|Họ so với những tấm thẻ lưu vân tay.] in the office. That’s how the police found his name: Harry Jackson.
+In court, a lawyer had to explain the new method. He had studied it for four [years|days|months|minutes|Muir chỉ học bốn ngày.]. Jackson went to prison, and one angry man wrote that all of Europe would [help|laugh at|thank|copy|Ông viết rằng cả châu Âu sẽ cười.] the police. He was wrong!
+# b1-p2-27
+ev: The first strong earthquake came early in the morning. / Gap Filler laid plastic grass where a restaurant had stood. / A second earthquake destroyed much of the center. / The washing machine became a music box. / Gap Filler said that its work was ending.
+chat: Hạnh
+> There’s an empty piece of land next to my building. It’s full of stones, and nobody uses it. So sad!
++ In Christchurch, a group of friends put a dance floor on a place like that. | Đúng: Gap Filler và Dance-O-Mat.
+- Leave it. An empty place is always useless, and only a big company can change it. | Trái với câu chuyện.
+- Buy it and build a hospital. | Không thực tế.
+> A dance floor! That must be very expensive.
+- Yes, each dancer had to buy a ticket for two hundred dollars. | Sai: không có vé, chỉ một đồng 2 đô la.
++ Not really. They used an old washing machine, some pipes and a wooden floor. | Đúng: ống do một công ty thép tặng.
+- Yes, the prince paid for everything. | Sai: ông chỉ tới thăm và nhảy.
+> But the owner will need the land again one day.
+- Then fight with him and lay concrete. | Không nên.
+- Then it isn’t worth trying. Something good must stay forever. | Sai: ý tưởng của họ vốn là tạm thời.
++ That’s fine. The dance floor moved several times. That was always the plan. | Đúng: tạm thời nhưng vẫn có ích.
+= OK! We’ll start small: two benches, a chess table, and no washing machine… yet.
+# b1-p2-28
+fix: In 1934, some coal miners in the north of England wanted to learn about art in the [morning|evening|summer|kitchen|Lớp học diễn ra buổi tối, sau giờ làm.]. Their teacher showed them pictures of old Italian paintings, but the men were not interested. So he changed his method and asked them to [sell|make|buy|copy|Ông bảo họ tự làm tranh.] pictures themselves. They painted their own lives: birds, dogs, women at home and men under the ground.
+A picture never cost much, and the money went into a common [bank|box|hat|book|Tiền bỏ vào quỹ chung.]. The painters became famous, but they [left|kept|hated|lost|Họ vẫn tiếp tục làm ở mỏ.] their jobs in the mine.
 `);

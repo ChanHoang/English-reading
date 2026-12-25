@@ -353,16 +353,16 @@ EI.imgIndex = {
 },
 "a2-p1-28": {
 "f": "a2-p1-28.webp",
-"v": "c6669968",
+"v": "1165444f",
 "w": 960,
-"h": 1440,
-"t": "Buerostuhl (fcm).jpg",
-"by": "Photograph: Frank C. Müller , Baden-Baden",
-"lic": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Buerostuhl_(fcm).jpg",
-"q": "office workers desk",
-"tv": "c6669968"
+"h": 776,
+"t": "Empty Oval Office in The White House - DPLA - a210b70429be57def74b3c6c603b6d89.jpg",
+"by": "President (1981-1989 : Reagan). White House Photographic Office. 1981-1989",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Empty_Oval_Office_in_The_White_House_-_DPLA_-_a210b70429be57def74b3c6c603b6d89.jpg",
+"q": "empty office desks | empty office",
+"tv": "1165444f"
 },
 "a2-p1-29": {
 "f": "a2-p1-29.webp",
@@ -613,16 +613,16 @@ EI.imgIndex = {
 },
 "a2-p1-48": {
 "f": "a2-p1-48.webp",
-"v": "1e149279",
+"v": "c3e399e8",
 "w": 960,
-"h": 771,
-"t": "The Australian Olympic Team at the Olympic Stadium, Los Angeles, 1932 - photographer unknown.jpg",
-"by": "unknown",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:The_Australian_Olympic_Team_at_the_Olympic_Stadium,_Los_Angeles,_1932_-_photographer_unknown.jpg",
-"q": "Babe Didrikson 1932 hurdles track | 1932 Olympics Los Angeles stadium | Los Angeles Memorial Coliseum 1932",
-"tv": "1e149279"
+"h": 640,
+"t": "Athletics at the 2024 Summer Paralympics – Women's javelin throw F13 (04).jpg",
+"by": "AlSepPhoenix",
+"lic": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Athletics_at_the_2024_Summer_Paralympics_%E2%80%93_Women%27s_javelin_throw_F13_(04).jpg",
+"q": "javelin throw athletics women | javelin throw stadium",
+"tv": "c3e399e8"
 },
 "a2-p1-49": {
 "f": "a2-p1-49.webp",
@@ -639,16 +639,16 @@ EI.imgIndex = {
 },
 "a2-p1-50": {
 "f": "a2-p1-50.webp",
-"v": "28596912",
-"w": 960,
-"h": 624,
-"t": "Birmingham Quran manuscript full.jpg",
-"by": "Anonymous Unknown author",
+"v": "b42d67a9",
+"w": 585,
+"h": 831,
+"t": "A Lenâpé-English Dictionary.jpg",
+"by": "Daniel Garrison Brinton and Albert Seqaqkind Anthony",
 "lic": "Public domain",
 "lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:Birmingham_Quran_manuscript_full.jpg",
-"q": "Old English manuscript",
-"tv": "28596912"
+"src": "https://commons.wikimedia.org/wiki/File:A_Len%C3%A2p%C3%A9-English_Dictionary.jpg",
+"q": "old English dictionary page | antique dictionary",
+"tv": "b42d67a9"
 },
 "a2-p1-51": {
 "f": "a2-p1-51.webp",
@@ -756,16 +756,16 @@ EI.imgIndex = {
 },
 "a2-p2-05": {
 "f": "a2-p2-05.webp",
-"v": "3101121b",
+"v": "7bf614d4",
 "w": 960,
-"h": 1223,
-"t": "Florence Nightingale. Coloured lithograph. Wellcome V0006579.jpg",
-"by": "After Henrietta Rae",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:Florence_Nightingale._Coloured_lithograph._Wellcome_V0006579.jpg",
-"q": "Florence Nightingale Scutari",
-"tv": "3101121b"
+"h": 631,
+"t": "'One of the wards in the hospital at Scutari'. Wellcome M0007724 - restoration, cropped.jpg",
+"by": "William Simpson (artist, 1823–1899) E. Walker (lithographer, lifespan unknown, working for Day & Son) Publishers: Paul and Dominic Colnaghi, London; Goupil & Ci",
+"lic": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:%27One_of_the_wards_in_the_hospital_at_Scutari%27._Wellcome_M0007724_-_restoration,_cropped.jpg",
+"q": "Scutari hospital Crimean War | Selimiye Barracks",
+"tv": "7bf614d4"
 },
 "a2-p2-06": {
 "f": "a2-p2-06.webp",
@@ -951,16 +951,16 @@ EI.imgIndex = {
 },
 "a2-p2-20": {
 "f": "a2-p2-20.webp",
-"v": "49050d4d",
-"w": 600,
-"h": 450,
-"t": "Evelyn-glennie.jpg",
-"by": "No machine-readable author provided. Nomo assumed (based on copyright claims).",
-"lic": "CC BY-SA 2.5",
-"lu": "https://creativecommons.org/licenses/by-sa/2.5",
-"src": "https://commons.wikimedia.org/wiki/File:Evelyn-glennie.jpg",
-"q": "Evelyn Glennie",
-"tv": "49050d4d"
+"v": "70d79944",
+"w": 960,
+"h": 485,
+"t": "Green marimba mallets Hayman MM-10.jpg",
+"by": "http://muzyczny.pl",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Green_marimba_mallets_Hayman_MM-10.jpg",
+"q": "marimba mallets | marimba",
+"tv": "70d79944"
 },
 "a2-p2-21": {
 "f": "a2-p2-21.webp",
@@ -1219,7 +1219,7 @@ EI.imgIndex = {
 "lic": "CC BY-SA 3.0",
 "lu": "https://creativecommons.org/licenses/by-sa/3.0",
 "src": "https://commons.wikimedia.org/wiki/File:Moserlamp.jpg",
-"q": "Liter of Light",
+"q": "Liter of Light | solar bottle bulb | bottle light roof",
 "tv": "101fb3ff"
 },
 "a2-p2-41": {
@@ -2212,16 +2212,16 @@ EI.imgIndex = {
 },
 "b1-p1-36": {
 "f": "b1-p1-36.webp",
-"v": "a0122c96",
-"w": 645,
-"h": 1803,
-"t": "Waggle dance - BEL.png",
-"by": "Waggle dance.png : Figure design: J. Tautz and M. Kleinhenz, Beegroup Würzburg.; User:Ayacop derivative work: Plaga med",
-"lic": "CC BY 2.5",
-"lu": "https://creativecommons.org/licenses/by/2.5",
-"src": "https://commons.wikimedia.org/wiki/File:Waggle_dance_-_BEL.png",
-"q": "honey bee waggle dance",
-"tv": "a0122c96"
+"v": "cc2ffc0a",
+"w": 960,
+"h": 960,
+"t": "Abandoned bee honeycomb.jpg",
+"by": "Charles J. Sharp",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Abandoned_bee_honeycomb.jpg",
+"q": "honey bees honeycomb",
+"tv": "cc2ffc0a"
 },
 "b1-p1-37": {
 "f": "b1-p1-37.webp",
@@ -2342,16 +2342,16 @@ EI.imgIndex = {
 },
 "b1-p1-46": {
 "f": "b1-p1-46.webp",
-"v": "837570bb",
-"w": 960,
-"h": 1280,
-"t": "Barcode scanner for customers (supermarket).JPG",
-"by": "User:Mattes",
-"lic": "Public domain",
-"lu": "",
-"src": "https://commons.wikimedia.org/wiki/File:Barcode_scanner_for_customers_(supermarket).JPG",
-"q": "barcode scanner supermarket",
-"tv": "837570bb"
+"v": "ed324edd",
+"w": 640,
+"h": 480,
+"t": "SparSelfCheckout.jpg",
+"by": "Stephan Mosel from Hamburg, Germany",
+"lic": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:SparSelfCheckout.jpg",
+"q": "supermarket checkout barcode scanner | supermarket checkout",
+"tv": "ed324edd"
 },
 "b1-p1-47": {
 "f": "b1-p1-47.webp",
@@ -4851,16 +4851,16 @@ EI.imgIndex = {
 },
 "b2-p2-53": {
 "f": "b2-p2-53.webp",
-"v": "0f868ead",
+"v": "57fef511",
 "w": 960,
-"h": 640,
-"t": "Decommissioned-lego-moulds.jpg",
-"by": "Art81827",
+"h": 720,
+"t": "Pile of light gray LEGO bricks at a LEGO store.jpg",
+"by": "Grendelkhan",
 "lic": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Decommissioned-lego-moulds.jpg",
-"q": "LEGO mould | LEGO injection mold | LEGO bricks Billund factory",
-"tv": "0f868ead"
+"src": "https://commons.wikimedia.org/wiki/File:Pile_of_light_gray_LEGO_bricks_at_a_LEGO_store.jpg",
+"q": "Lego bricks | toy building bricks",
+"tv": "57fef511"
 },
 "b2-p2-54": {
 "f": "b2-p2-54.webp",

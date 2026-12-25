@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b1-p2-29', level: 'B1', pass: 2, n: 29,
   title: 'The Fence That Buzzes',
-  image: { q: 'elephant Tsavo | African elephants', auto: true },
+  image: { q: 'African elephant herd | African elephant', auto: true },
   topic: 'nature', era: '2002–2024', year: 2007, region: 'Kenya',
   predict: { q: 'Hàng rào nào giữ được voi ở ngoài ruộng?', o: ['Hàng rào treo tổ ong', 'Hàng rào có đèn nhấp nháy', 'Hàng rào phủ dầu'] },
   targets: ['bee', 'fence', 'seed', 'spicy', 'border', 'chest', 'bite', 'that~adv', 'ought', 'extra~n', 'warn'],

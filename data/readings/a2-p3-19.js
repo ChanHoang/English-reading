@@ -1,7 +1,7 @@
 EI.reading({
   id: 'a2-p3-19', level: 'A2', pass: 3, n: 19,
   title: 'Sorry, We Left 20 Seconds Early',
-  image: { q: 'Tsukuba Express train | Tsukuba Express', auto: true },
+  image: { q: 'TX-2000 series train | Tsukuba Express TX', auto: true },
   topic: 'work', era: '2017', year: 2017, region: 'Japan',
   predict: { q: 'Năm 2017, một công ty đường sắt Nhật xin lỗi công khai. Tàu của họ đã làm gì?', o: ['Rời ga sớm 20 giây', 'Đến muộn 2 tiếng', 'Đi nhầm tuyến'] },
   targets: ['platform', 'railway', 'ride', 'gate', 'closed', 'question', 'comment', 'president', 'before', 'after', 'manner', 'all right', 'traveller', 'electric', 'pack', 'photograph', 'wheel'],

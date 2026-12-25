@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b2-p3-05', level: 'B2', pass: 3, n: 5,
   title: 'The Square That Came From a Car Factory',
-  image: { q: 'QR code', auto: true },
+  image: { q: 'QR code sign | QR code phone', auto: true },
   topic: 'engineering', era: '1994–today', year: 1994, region: 'Japan',
   predict: { q: 'Mã QR được tạo ra năm 1994 tại Nhật Bản. Ban đầu nó dùng để làm gì?', o: ['Theo dõi linh kiện ô tô trong nhà máy', 'Thanh toán ở siêu thị', 'In lên vé máy bay'] },
   targets: ['literally', 'automatic', 'briefly', 'mission', 'enable', 'volume', 'hidden', 'precise', 'actual', 'efficient', 'sophisticated', 'frequent', 'phenomenon', 'pace', 'instance', 'fraction', 'elegant', 'puzzle', 'scratch', 'automatically', 'essentially', 'minimum', 'transmit', 'rapidly', 'convert'],

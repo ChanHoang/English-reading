@@ -156,7 +156,9 @@ def fetch(it, ix, page=None):
     if not free(m['lic']):
         print('NOT FREE, skipped:', it['id'], it['file'], m['lic'])
         return False
-    im = Image.open(io.BytesIO(get(m['thumb']))).convert('RGB')
+    im = Image.open(io.BytesIO(get(m['thumb']))).convert('RGBA')
+    white = Image.new('RGBA', im.size, 'white')   # diagrams with a transparent background would turn black
+    im = Image.alpha_composite(white, im).convert('RGB')
     if im.width > WIDTH:
         im = im.resize((WIDTH, round(im.height * WIDTH / im.width)), Image.LANCZOS)
     for w, q in ((WIDTH, 72), (WIDTH, 60), (800, 55), (640, 50)):   # keep each file under about 250 KB (fine woodcuts compress badly)

@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p2-14', level: 'A2', pass: 2, n: 14,
+  id: 'a2-p2-14', level: 'A2', pass: 2, n: 14, rev: 2,
   title: 'The Country That Said No to Plastic Bags',
   image: { q: 'plastic bag', auto: true },
   topic: 'nature', era: '2017', year: 2017, region: 'Kenya',
@@ -7,66 +7,65 @@ EI.reading({
   targets: ['plastic', 'environment', 'pollution', 'recycle', 'wet', 'dry', 'law', 'national', 'region', 'sheet', 'replace', 'solution', 'solve', 'option', 'alternative', 'possibility', 'trouble', 'destroy', 'truck', 'van', 'heavy', 'fish', 'fishing'],
   text: [
     [
-      ["A {plastic} bag is light, cheap and easy to carry, and you can put a {heavy} bottle of water in it.", "Túi nhựa nhẹ, rẻ, dễ mang, và bạn có thể bỏ cả một chai nước nặng vào."],
-      ["Most people use one for a few minutes and then {throw} it away.", "Phần lớn mọi người dùng một chiếc trong vài phút rồi vứt đi."],
-      ["But a bag made from a {thin} {sheet} of {plastic} does not go away.", "Nhưng một chiếc túi làm từ một tấm nhựa mỏng thì không biến mất."],
-      ["Kenya’s {national} {environment} agency says that {plastic} bags never break down completely: they become very small pieces that stay in the {environment} forever.", "Cơ quan môi trường quốc gia của Kenya nói túi nhựa không bao giờ phân hủy hoàn toàn: chúng thành những mảnh rất nhỏ tồn tại mãi trong môi trường."],
-      ["You cannot really {destroy} them; you can only make them smaller.", "Bạn không thể thật sự tiêu hủy chúng; bạn chỉ có thể làm chúng nhỏ đi."]
+      ["You buy a {heavy} bottle of water, and the shop gives you a {plastic} bag.", "Bạn mua một chai nước nặng, và cửa hàng đưa bạn một túi nhựa."],
+      ["You use it for a few minutes, then you throw it away.", "Bạn dùng nó vài phút, rồi vứt đi."],
+      ["But for the bag, the story has only started.", "Nhưng với chiếc túi, câu chuyện chỉ mới bắt đầu."],
+      ["You cannot really {destroy} a bag made from a thin {sheet} of {plastic}.", "Bạn không thể thật sự tiêu hủy một chiếc túi làm từ một tấm nhựa mỏng."],
+      ["It only becomes smaller and smaller, and it stays in the {environment}.", "Nó chỉ nhỏ dần, nhỏ dần, và ở lại trong môi trường."]
     ],
     [
-      ["In Kenya, the {trouble} was easy to see.", "Ở Kenya, rắc rối này rất dễ thấy."],
-      ["Bags were in the streets, in the rivers and on the {coast}, and they {killed=kill} animals that ate them or got stuck in them.", "Túi nhựa ở ngoài đường, dưới sông và trên bờ biển, và chúng giết những con vật ăn phải hoặc bị mắc kẹt trong túi."],
-      ["In the {wet} {season}, they blocked the drains in poor areas of Nairobi, such as Kibera, so dirty water could not go away.", "Vào mùa mưa, chúng làm tắc cống ở các khu nghèo của Nairobi, như Kibera, nên nước bẩn không thoát đi được."],
-      ["In the {dry} {season}, the {wind} carried them into trees and {fields=field}.", "Vào mùa khô, gió cuốn chúng lên cây và ra đồng ruộng."],
-      ["The {pollution} was also a problem for {fishing} on the {coast}, because {plastic} in the sea hurts the {fish}.", "Ô nhiễm cũng là vấn đề với nghề đánh cá ven biển, vì nhựa dưới biển làm hại cá."],
-      ["Judi Wakhungu, the minister for the {environment}, said that the bags were affecting Kenya’s water and its farm animals.", "Judi Wakhungu, bộ trưởng môi trường, nói túi nhựa đang ảnh hưởng đến nguồn nước và vật nuôi của Kenya."],
-      ["They were even affecting the people who ate the food.", "Chúng thậm chí ảnh hưởng đến cả người ăn những thực phẩm ấy."],
-      ["She called {plastic} “a toxin that we must get rid of.”", "Bà gọi nhựa là “một chất độc mà chúng ta phải loại bỏ”."]
+      ["In Kenya, you could see these bags everywhere: in the streets, in the rivers and on the coast.", "Ở Kenya, bạn có thể thấy những chiếc túi này khắp nơi: trên đường, dưới sông và ngoài bờ biển."],
+      ["In the {dry} season, the wind carried them into the trees.", "Vào mùa khô, gió cuốn chúng lên cây."],
+      ["In the {wet} season, they blocked the drains in poor areas of Nairobi, and dirty water stayed in the streets.", "Vào mùa mưa, chúng làm tắc cống ở các khu nghèo của Nairobi, và nước bẩn đọng lại trên đường."],
+      ["They killed animals that ate them or got stuck in them.", "Chúng giết những con vật ăn phải hoặc mắc vào chúng."],
+      ["The {pollution} was also a problem for {fishing} on the coast, because {plastic} in the sea hurts the {fish}.", "Ô nhiễm cũng là vấn đề với nghề đánh cá ven biển, vì nhựa trong biển làm hại cá."],
+      ["Judi Wakhungu, the minister for the {environment}, called it “a toxin that we must get rid of.”", "Judi Wakhungu, bộ trưởng môi trường, gọi nó là “một chất độc mà chúng ta phải loại bỏ”."],
+      ["For a small {fishing} town, where people live from the sea, that is bad news.", "Với một thị trấn đánh cá nhỏ, nơi người ta sống nhờ biển, đó là tin xấu."],
+      ["Kenya had tried to stop the bags before, but it did not work.", "Kenya từng cố dừng dùng túi nhựa, nhưng không thành công."],
+      ["This time, it was serious.", "Lần này thì nghiêm túc."]
     ],
     [
-      ["Kenya tried to stop {plastic} bags {several} times, but it did not work.", "Kenya đã nhiều lần cố ngăn túi nhựa, nhưng không thành công."],
-      ["Then, on August 28, 2017, a very strong {law} started.", "Rồi ngày 28 tháng 8 năm 2017, một đạo luật rất nghiêm khắc có hiệu lực."],
-      ["The {law} said that people could not make, sell or use {plastic} bags.", "Luật quy định mọi người không được sản xuất, bán hay sử dụng túi nhựa."],
-      ["The punishment could be a fine of up to about 40,000 US dollars, or up to four years in {prison}.", "Hình phạt có thể là tiền phạt tới khoảng 40.000 đô la Mỹ, hoặc tới bốn năm tù."],
-      ["Many newspapers called it one of the toughest bag {laws=law} in the world.", "Nhiều tờ báo gọi đây là một trong những luật về túi nhựa khắt khe nhất thế giới."]
+      ["On August 28, 2017, a very strong {law} started.", "Ngày 28 tháng 8 năm 2017, một đạo luật rất nghiêm bắt đầu."],
+      ["It was a {national} {law}, so it was the same in every town and village.", "Đó là luật quốc gia, nên thị trấn hay làng nào cũng như nhau."],
+      ["Nobody could make, sell or use a {plastic} bag.", "Không ai được làm, bán hay dùng túi nhựa."],
+      ["What if you did it anyway?", "Nếu bạn vẫn làm thì sao?"],
+      ["You could pay a fine of up to about 40,000 US dollars, or go to prison for up to four years.", "Bạn có thể bị phạt tới khoảng 40.000 đô la Mỹ, hoặc đi tù tới bốn năm."],
+      ["Four years, for a bag!", "Bốn năm, vì một chiếc túi!"],
+      ["Many newspapers called it one of the toughest bag {laws=law} in the world.", "Nhiều tờ báo gọi đó là một trong những luật về túi nghiêm nhất thế giới."]
     ],
     [
-      ["Not everyone liked it.", "Không phải ai cũng thích luật này."],
-      ["Kenya made a lot of {plastic} for the whole {region} of East Africa.", "Kenya sản xuất nhiều đồ nhựa cho cả khu vực Đông Phi."],
-      ["Companies said that the {law} would {destroy} more than 60,000 jobs.", "Các công ty nói luật này sẽ xóa sổ hơn 60.000 việc làm."],
-      ["Two companies went to court to stop it, but they {failed=fail}.", "Hai công ty ra tòa để ngăn luật, nhưng thất bại."],
-      ["In Kibera, where many people live on less than two dollars a day, some people said that it was the wrong {solution}.", "Ở Kibera, nơi nhiều người sống với chưa đến hai đô la một ngày, có người nói đó là giải pháp sai."],
-      ["A local member of parliament, Kenneth Okoth, talked about the real problem.", "Một nghị sĩ địa phương, Kenneth Okoth, nói về vấn đề thực sự."],
-      ["There was no {system} to {collect} {plastic} and use it again, he said.", "Ông nói chưa có hệ thống nào để thu gom nhựa và dùng lại."],
-      ["In his opinion, the country needed a way to {recycle}, not only a ban.", "Theo ông, đất nước cần một cách để tái chế, chứ không chỉ một lệnh cấm."],
-      ["For him, a ban could not {solve} the problem alone.", "Với ông, chỉ một lệnh cấm không thể giải quyết vấn đề."]
+      ["There was {trouble}, of course.", "Tất nhiên là có rắc rối."],
+      ["Kenya made {plastic} for the whole {region}, and companies said that the {law} would {destroy} more than 60,000 jobs.", "Kenya sản xuất nhựa cho cả khu vực, và các công ty nói luật sẽ làm mất hơn 60.000 việc làm."],
+      ["Two companies went to court to stop it, but they failed.", "Hai công ty ra tòa để ngăn nó, nhưng thất bại."],
+      ["In Kibera, a poor part of Nairobi, some people also said that it was the wrong {solution}.", "Ở Kibera, một khu nghèo của Nairobi, vài người cũng nói đó là giải pháp sai."],
+      ["Kenneth Okoth, who spoke for them in parliament, saw a different problem.", "Kenneth Okoth, người đại diện cho họ ở quốc hội, thấy một vấn đề khác."],
+      ["There was no system to collect {plastic} and use it again, he said.", "Không có hệ thống nào thu gom nhựa để dùng lại, ông nói."],
+      ["In his opinion, the country needed a way to {recycle}, not only a {law}.", "Theo ông, đất nước cần một cách tái chế, chứ không chỉ một đạo luật."]
     ],
     [
-      ["So what can people use to {replace} the bags?", "Vậy mọi người có thể dùng gì để thay túi nhựa?"],
-      ["Many supermarkets in Nairobi started to give cloth bags, and the {national} agency asked people to bring their own bags or baskets.", "Nhiều siêu thị ở Nairobi bắt đầu đưa túi vải, và cơ quan quốc gia kêu gọi người dân mang túi hay giỏ của mình."],
-      ["Each {option} has a cost, but a cloth bag can carry {heavy} things many times.", "Lựa chọn nào cũng có cái giá của nó, nhưng một chiếc túi vải có thể mang đồ nặng nhiều lần."],
-      ["Paper bags are another {alternative}; in Uganda, one woman makes paper bags from the stems of banana plants.", "Túi giấy là một lựa chọn khác; ở Uganda, một phụ nữ làm túi giấy từ thân cây chuối."],
-      ["The agency said that the {possibility} of new jobs in recycling and in other bags was real.", "Cơ quan này nói khả năng có việc làm mới trong ngành tái chế và các loại túi khác là có thật."]
+      ["But people still had to carry their shopping home, so what were their {options=option}?", "Nhưng người ta vẫn phải mang đồ về nhà, vậy họ có những lựa chọn nào?"],
+      ["Many supermarkets started to give cloth bags.", "Nhiều siêu thị bắt đầu phát túi vải."],
+      ["This {option} costs more, but you can use a cloth bag many times, even for {heavy} things.", "Lựa chọn này đắt hơn, nhưng túi vải dùng được nhiều lần, kể cả cho đồ nặng."],
+      ["Paper bags are another {alternative}.", "Túi giấy là một lựa chọn khác."],
+      ["In Uganda, in the same {region}, one woman makes them from banana plants.", "Ở Uganda, trong cùng khu vực, một phụ nữ làm chúng từ cây chuối."],
+      ["The {national} agency for the {environment} saw a {possibility} here: new bags mean new jobs.", "Cơ quan môi trường quốc gia thấy ở đây một khả năng: túi mới nghĩa là việc làm mới."]
     ],
     [
       ["Kenya is not alone.", "Kenya không đơn độc."],
-      ["Small shops often get their goods from a {van}, and the goods often come in {plastic}, too.", "Các cửa hàng nhỏ thường nhận hàng từ xe tải nhỏ, và hàng hóa cũng thường được bọc nhựa."],
-      ["Rwanda banned {plastic} bags in 2008, and Bangladesh stopped them after bags blocked drains and {caused=cause} floods.", "Rwanda cấm túi nhựa từ năm 2008, và Bangladesh cấm sau khi túi nhựa làm tắc cống và gây lụt."],
-      ["Denmark started to {charge} money for bags in 1994, and many cities around the world have rules, too.", "Đan Mạch bắt đầu thu tiền túi nhựa từ năm 1994, và nhiều thành phố trên thế giới cũng có quy định."],
-      ["A ban alone does not {solve} everything.", "Chỉ riêng lệnh cấm không giải quyết được mọi việc."],
-      ["Shops still use {plastic} to wrap food, or a {sheet} of paper.", "Các cửa hàng vẫn dùng nhựa hoặc một tờ giấy để bọc thực phẩm."],
-      ["A {truck} or a {van} still carries the waste of a city every day.", "Mỗi ngày vẫn có xe tải lớn hay xe tải nhỏ chở rác của cả thành phố."],
-      ["Some people think that the best {solution} is to use less, {recycle} more, and {replace} what we can.", "Có người cho rằng giải pháp tốt nhất là dùng ít hơn, tái chế nhiều hơn, và thay thế những gì có thể."],
-      ["Next time a shop gives you a {plastic} bag, think of your {options=option}: do you really need it?", "Lần tới khi cửa hàng đưa bạn túi nhựa, hãy nghĩ đến các lựa chọn của mình: bạn có thật sự cần nó không?"],
-      ["Maybe you have an {alternative} in your {pocket}.", "Có thể bạn có sẵn một lựa chọn khác trong túi áo."],
-      ["Then one bag less will end up in a river, in a {fish}, or on a {truck} to a mountain of waste.", "Khi đó sẽ bớt đi một chiếc túi kết thúc ở một dòng sông, trong bụng một con cá, hay trên chiếc xe tải chở đến núi rác."],
-      ["In many places, people also {fish} {plastic} out of rivers and the sea.", "Ở nhiều nơi, người ta còn vớt nhựa khỏi sông và biển."],
-      ["Small {fishing} towns are often the first to see the {trouble}.", "Các làng chài nhỏ thường là nơi đầu tiên thấy rắc rối này."],
-      ["Even a very small change is a {possibility} for every {region}, in a {wet} country or a {dry} one.", "Ngay cả một thay đổi rất nhỏ cũng là một khả năng cho mọi vùng, dù là nước mưa nhiều hay khô hạn."],
-      ["We cannot clean all the {pollution} in one year, but we can make less of it.", "Chúng ta không thể làm sạch mọi ô nhiễm trong một năm, nhưng chúng ta có thể tạo ra ít hơn."]
+      ["Rwanda banned {plastic} bags in 2008, and Bangladesh stopped them after they blocked the drains and caused floods.", "Rwanda cấm túi nhựa năm 2008, và Bangladesh ngừng dùng sau khi chúng làm tắc cống và gây lụt."],
+      ["Denmark chose an {alternative} to a ban: in 1994, it started to charge money for bags.", "Đan Mạch chọn một cách khác thay cho lệnh cấm: năm 1994, nước này bắt đầu tính tiền túi."],
+      ["Today, many cities around the world have rules, too.", "Ngày nay, nhiều thành phố trên thế giới cũng có quy định."],
+      ["A ban alone does not {solve} everything.", "Chỉ riêng lệnh cấm không giải quyết được mọi thứ."],
+      ["Shops still put food in {plastic} or in a {sheet} of paper.", "Cửa hàng vẫn bọc đồ ăn bằng nhựa hoặc bằng một tờ giấy."],
+      ["A {van} still brings the goods in the morning, and a {truck} still takes the waste away at night.", "Xe tải nhỏ vẫn chở hàng tới buổi sáng, và xe tải vẫn chở rác đi buổi tối."],
+      ["So the best {solution} is perhaps an easy one: use less, {recycle} more, and {replace} what we can.", "Vậy giải pháp tốt nhất có lẽ là một cách dễ: dùng ít đi, tái chế nhiều hơn, và thay thế những gì có thể."],
+      ["We cannot {solve} the {trouble} with {pollution} in one year.", "Ta không thể giải quyết chuyện ô nhiễm trong một năm."],
+      ["But there is a small {possibility} every time a shop gives you a bag.", "Nhưng mỗi lần cửa hàng đưa bạn một chiếc túi, lại có một khả năng nhỏ."],
+      ["You can say no, and {replace} it with the old one in your pocket, {wet} or {dry}.", "Bạn có thể từ chối, và thay nó bằng chiếc túi cũ trong túi áo, dù ướt hay khô."],
+      ["Then there is one bag less in a {van}, in a {truck}, or in a {fish}.", "Thế là bớt đi một chiếc túi trong xe hàng, trên xe rác, hay trong bụng một con cá."]
     ]
   ],
-  gloss: { cheap: 'rẻ', 'kenya’s': 'của Kenya', agency: 'cơ quan', 'break down': 'phân hủy', forever: 'mãi mãi', stuck: 'mắc kẹt', blocked: 'làm tắc', drains: 'cống thoát nước', minister: 'bộ trưởng', affecting: 'ảnh hưởng', toxin: 'chất độc', 'get rid of': 'loại bỏ', punishment: 'hình phạt', fine: 'tiền phạt', toughest: 'khắt khe nhất', parliament: 'quốc hội', lack: 'sự thiếu', ban: 'lệnh cấm', banned: 'đã cấm', supermarkets: 'siêu thị', cloth: 'vải', baskets: 'giỏ', stems: 'thân cây', banana: 'chuối', recycling: 'việc tái chế', floods: 'lũ lụt', charge: 'thu tiền', wrap: 'bọc, gói', court: 'tòa án', waste: 'rác thải', rid: 'loại bỏ (get rid of)', goods: 'hàng hóa' },
+  gloss: { 'agency': 'cơ quan', 'stuck': 'mắc kẹt', 'blocked': 'làm tắc', 'drains': 'cống thoát nước', 'minister': 'bộ trưởng', 'toxin': 'chất độc', 'get rid of': 'loại bỏ', 'fine': 'tiền phạt', 'toughest': 'khắt khe nhất', 'parliament': 'quốc hội', 'ban': 'lệnh cấm', 'banned': 'đã cấm', 'supermarkets': 'siêu thị', 'cloth': 'vải', 'banana': 'chuối', 'floods': 'lũ lụt', 'charge': 'thu tiền', 'court': 'tòa án', 'waste': 'rác thải', 'rid': 'loại bỏ (get rid of)', 'goods': 'hàng hóa' },
   grammar: [
     ['past-simple', 'Two companies went to court to stop it, but they failed'],
     ['modals-obligation', 'a toxin that we must get rid of'],
@@ -78,8 +77,8 @@ EI.reading({
   practiceNote: 'Bài môi trường, có hai phía: lý do cấm (ô nhiễm, tắc cống, hại động vật) và lý do phản đối (mất việc, người nghèo, thiếu hệ thống tái chế). Phần hiểu bài hỏi cả hai phía, hình phạt, và các lựa chọn thay thế. Các từ đã gặp ở Pass 1; câu từ vựng dành cho nhóm solve/solution, option/alternative/possibility, wet/dry, recycle/replace, và fish (động từ)/fishing. Ngữ pháp: quá khứ bất quy tắc, must, made from, mệnh đề that, less/more.',
   practice: [
     { t: 'mc', k: 'c:main', q: 'What is the story mainly about?', o: [['Kenya’s strong law against plastic bags and what people think about it', 'Đúng: vì sao Kenya cấm túi nhựa năm 2017, hình phạt, ý kiến phản đối và các cách thay thế.'], ['Why Kibera is a poor area of Nairobi and how its people live and work', 'Sai: Kibera chỉ là ví dụ về nơi cống bị tắc và nơi có người phản đối luật.'], ['The history of fishing in Kenya', 'Sai: nghề cá chỉ là một nơi chịu ô nhiễm nhựa.']], a: 0, why: 'Bài kể vì sao Kenya cấm túi nhựa năm 2017, hình phạt, ý kiến phản đối và các lựa chọn thay thế.', ref: 'a very strong law started' },
-    { t: 'mc', k: 'c:why-ban', q: 'What was one problem with plastic bags in Nairobi?', o: [['In the wet season, they blocked the drains.', 'Đúng: “In the wet season, they blocked the drains in poor areas of Nairobi”.'], ['They were too expensive for small shops.', 'Sai: ngược lại — túi nhựa “light, cheap and easy to carry”.'], ['Nobody used them.', 'Sai: ngược lại — hầu hết mọi người dùng vài phút rồi vứt đi.']], a: 0, why: 'Mùa mưa, túi nhựa làm tắc cống ở các khu nghèo như Kibera.', ref: 'they blocked the drains in poor areas of Nairobi' },
-    { t: 'mc', k: 'c:punishment', q: 'What could happen to a person who used a plastic bag after the law started?', o: [['A fine of up to about 40,000 dollars, or up to four years in prison', 'Đúng: “a fine of up to about 40,000 US dollars, or up to four years in prison.”'], ['Nothing at all, because the police only stopped the big factories that made them', 'Sai: báo chí gọi đây là một trong những luật nghiêm nhất thế giới.'], ['A free cloth bag', 'Sai: túi vải là do siêu thị phát cho khách, không phải hình phạt.']], a: 0, why: 'Phạt tới khoảng 40.000 đô la hoặc tới bốn năm tù.', ref: 'a fine of up to about 40,000 US dollars' },
+    { t: 'mc', k: 'c:why-ban', q: 'What was one problem with plastic bags in Nairobi?', o: [['In the wet season, they blocked the drains.', 'Đúng: “In the wet season, they blocked the drains in poor areas of Nairobi”.'], ['They were too expensive for small shops.', 'Sai: ngược lại — cửa hàng đưa túi cho khách dùng vài phút.'], ['Nobody used them.', 'Sai: ngược lại — túi có ở khắp nơi: trên đường, dưới sông, ngoài bờ biển.']], a: 0, why: 'Mùa mưa, túi nhựa làm tắc cống ở các khu nghèo như Kibera.', ref: 'they blocked the drains in poor areas of Nairobi' },
+    { t: 'mc', k: 'c:punishment', q: 'What could happen to a person who used a plastic bag after the law started?', o: [['A fine of up to about 40,000 dollars, or up to four years in prison', 'Đúng: “a fine of up to about 40,000 US dollars, or go to prison for up to four years”'], ['Nothing at all, because the police only stopped the big factories that made them', 'Sai: báo chí gọi đây là một trong những luật nghiêm nhất thế giới.'], ['A free cloth bag', 'Sai: túi vải là do siêu thị phát cho khách, không phải hình phạt.']], a: 0, why: 'Phạt tới khoảng 40.000 đô la hoặc tới bốn năm tù.', ref: 'a fine of up to about 40,000 US dollars' },
     { t: 'mc', k: 'c:against', q: 'Why did some people say the law was the wrong solution?', o: [['Jobs could be lost, and the real problem was no system to collect and recycle plastic.', 'Đúng: các công ty nói mất hơn 60.000 việc làm; nghị sĩ Okoth nói thiếu hệ thống thu gom và tái chế.'], ['Plastic bags are good for the environment, and cows and fish can eat them without any problem.', 'Sai: không ai trong bài nói vậy; người phản đối lo về việc làm và về cách giải quyết.'], ['The law was too weak.', 'Sai: ngược lại — nó là “one of the toughest bag laws in the world”.']], a: 0, why: 'Các công ty nói mất hơn 60.000 việc làm; nghị sĩ Okoth nói thiếu hệ thống thu gom, tái chế.', ref: 'There was no system to collect plastic and use it again, he said.' },
     { t: 'mc', k: 'c:alternatives', q: 'Which is NOT an alternative to plastic bags in the story?', o: [['Bags made from old car tires', 'Đúng (đây là thứ KHÔNG có trong bài): bài nói túi vải, giỏ và túi giấy từ thân chuối; không nói đến lốp xe.'], ['Cloth bags', 'Sai: có trong bài — siêu thị ở Nairobi phát túi vải.'], ['Paper bags made from banana plants', 'Sai: có trong bài — một phụ nữ ở Uganda làm túi giấy từ thân chuối.']], a: 0, why: 'Bài nói túi vải, giỏ, túi giấy từ thân chuối; không nói túi làm từ lốp xe.', ref: 'Paper bags are another alternative' },
     { t: 'order', k: 'c:sequence', a: 'Two companies went to court to stop it, but they failed.', why: 'went to court = ra tòa; to stop = để ngăn; but they failed = nhưng thất bại.', ref: 'Two companies went to court to stop it, but they failed.' },
@@ -104,6 +103,6 @@ EI.reading({
     { t: 'NPR — Using Plastic Bags Is Now Illegal And Punishable By Jail Time In Kenya (2017)', u: 'https://www.npr.org/sections/thetwo-way/2017/08/28/546680679/using-plastic-bags-is-now-illegal-and-punishable-by-jail-time-in-kenya' },
     { t: 'VOA Learning English — Kenya Becomes Latest Country to Ban Plastic Bags (2017)', u: 'https://learningenglish.voanews.com/amp/kenya-becomes-latest-country-to-ban-plastic-bags/4009964.html' }
   ],
-  note: 'NPR (28/8/2017): lệnh cấm có hiệu lực “hôm nay”; phạt tới 38.000 đô la hoặc tù tới bốn năm; áp dụng cả với người mua sắm; bộ trưởng Judi Wakhungu: túi nhựa ảnh hưởng nước, vật nuôi, con người ăn phải; “a toxin that we must get rid of”; túi làm tắc cống ở Kibera; Hiệp hội Nhà sản xuất Kenya ra tòa; nhiều cư dân Kibera sống dưới 2 đô la/ngày; nghị sĩ Kenneth Okoth nói vấn đề là thiếu hệ thống thu gom và tái sử dụng; siêu thị chuyển sang túi vải; Rwanda cấm năm 2008; Kenya đã nhiều lần thử cấm trong thập kỷ trước. VOA: luật cấm sản xuất, bán và dùng túi nilon; phạt tới 40.000 đô la hoặc bốn năm tù (bài viết “khoảng 40.000”); NEMA nói túi nhựa không phân hủy hoàn toàn, thành hạt rất nhỏ tồn tại mãi; NEMA ủng hộ việc mang túi vải, giỏ; nói tái chế và lựa chọn thân thiện tạo thêm việc làm; túi làm ô nhiễm thành phố, vùng ven biển, giết động vật ăn phải hoặc mắc kẹt; giới sản xuất nói mất hơn 60.000 việc làm; hai nhà nhập khẩu kiện nhưng thất bại; ở Uganda một phụ nữ làm túi giấy từ thân chuối; Bangladesh cấm sau khi túi làm tắc cống gây lụt; Đan Mạch thu phí từ 1994; San Francisco cấm năm 2007. Ngày 28/8/2017 theo ngày đăng bài của NPR. “Kenya sản xuất nhựa cho cả khu vực”: NPR. “Nhựa hại cá, nghề đánh cá ven biển”, “xe tải chở rác”, “mùa khô gió cuốn túi” là kiến thức phổ thông. “Nhiều tờ báo gọi là luật khắt khe nhất thế giới”: nhiều tiêu đề trong kết quả tìm kiếm (ví dụ Morung Express, Green Matters).',
+  note: 'RETOLD 2026-12-26: kể lại thành chuyện từ các nguồn đã ghi, không thêm chi tiết ngoài nguồn. NPR (28/8/2017): lệnh cấm có hiệu lực “hôm nay”; phạt tới 38.000 đô la hoặc tù tới bốn năm; áp dụng cả với người mua sắm; bộ trưởng Judi Wakhungu: túi nhựa ảnh hưởng nước, vật nuôi, con người ăn phải; “a toxin that we must get rid of”; túi làm tắc cống ở Kibera; Hiệp hội Nhà sản xuất Kenya ra tòa; nhiều cư dân Kibera sống dưới 2 đô la/ngày; nghị sĩ Kenneth Okoth nói vấn đề là thiếu hệ thống thu gom và tái sử dụng; siêu thị chuyển sang túi vải; Rwanda cấm năm 2008; Kenya đã nhiều lần thử cấm trong thập kỷ trước. VOA: luật cấm sản xuất, bán và dùng túi nilon; phạt tới 40.000 đô la hoặc bốn năm tù (bài viết “khoảng 40.000”); NEMA nói túi nhựa không phân hủy hoàn toàn, thành hạt rất nhỏ tồn tại mãi; NEMA ủng hộ việc mang túi vải, giỏ; nói tái chế và lựa chọn thân thiện tạo thêm việc làm; túi làm ô nhiễm thành phố, vùng ven biển, giết động vật ăn phải hoặc mắc kẹt; giới sản xuất nói mất hơn 60.000 việc làm; hai nhà nhập khẩu kiện nhưng thất bại; ở Uganda một phụ nữ làm túi giấy từ thân chuối; Bangladesh cấm sau khi túi làm tắc cống gây lụt; Đan Mạch thu phí từ 1994; San Francisco cấm năm 2007. Ngày 28/8/2017 theo ngày đăng bài của NPR. “Kenya sản xuất nhựa cho cả khu vực”: NPR. “Nhựa hại cá, nghề đánh cá ven biển”, “xe tải chở rác”, “mùa khô gió cuốn túi” là kiến thức phổ thông. “Nhiều tờ báo gọi là luật khắt khe nhất thế giới”: nhiều tiêu đề trong kết quả tìm kiếm (ví dụ Morung Express, Green Matters).',
   verified: '2026-11-14'
 });

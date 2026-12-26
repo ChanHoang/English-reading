@@ -18,7 +18,7 @@ view~v|v|/vjuː/|to think about somebody or something in a particular way; also 
 whatever|determiner, pronoun|/wətˈevər/|any or every thing; it does not matter what|{Whatever} the result, we must report it.|whatever happens; whatever you want|bất cứ điều gì, dù thế nào|2||
 `);
 EI.reading({
-  id: 'b1-p1-35', level: 'B1', pass: 1, n: 35,
+  id: 'b1-p1-35', level: 'B1', pass: 1, n: 35, rev: 2,
   title: 'The Boy Who Ran With the Ball',
   image: { q: 'William Webb Ellis rugby plaque', auto: true },
   topic: 'sport', era: '1823–1871', year: 1823, region: 'England',
@@ -26,69 +26,80 @@ EI.reading({
   targets: ['backwards', 'cap', 'comment~v', 'custom', 'feature~v', 'further~adv', 'mention~n', 'ought', 'pass~n', 'rugby', 'state~v', 'theirs', 'unless', 'upon', 'view~v', 'whatever'],
   text: [
     [
-      ["Every four years, the best {rugby} teams in the world play for a cup called the Webb Ellis Cup.", "Cứ bốn năm một lần, các đội rugby giỏi nhất thế giới tranh một chiếc cúp mang tên Webb Ellis."],
-      ["It is named after William Webb Ellis, a schoolboy who, people say, invented the game in 1823.", "Chiếc cúp mang tên William Webb Ellis, một cậu học sinh mà người ta bảo đã nghĩ ra môn chơi này năm 1823."],
-      ["The story is simple and exciting, but is it true?", "Câu chuyện đơn giản và hấp dẫn, nhưng có thật không?"]
+      ["Outside a school in the town of {Rugby=rugby}, in England, there is a statue of a boy who is running with a ball.", "Bên ngoài một ngôi trường ở thị trấn Rugby, nước Anh, có bức tượng một cậu bé đang ôm bóng chạy."],
+      ["His name is William Webb Ellis, and every four years, the best {rugby} teams in the world fight for a cup that has his name on it.", "Tên cậu là William Webb Ellis, và cứ bốn năm một lần, những đội bóng bầu dục giỏi nhất thế giới tranh một chiếc cúp mang tên cậu."],
+      ["It is named after William Webb Ellis because, people say, he invented the whole game in 1823, in about ten seconds.", "Nó được đặt theo tên William Webb Ellis vì, như người ta nói, cậu phát minh ra cả môn này năm 1823, trong khoảng mười giây."],
+      ["It is a wonderful story.", "Đó là một câu chuyện tuyệt vời."],
+      ["The only trouble is that nobody saw it.", "Rắc rối duy nhất là không ai nhìn thấy."]
     ],
     [
-      ["Webb Ellis was born in Salford, near Manchester, on November 24, 1806.", "Webb Ellis sinh ở Salford, gần Manchester, ngày 24 tháng 11 năm 1806."],
-      ["His father was a soldier who was killed in a battle in Spain in 1812, and his mother moved the family to the town of Rugby.", "Cha cậu là một người lính tử trận ở Tây Ban Nha năm 1812, và mẹ cậu đưa cả nhà về thị trấn Rugby."],
-      ["Boys who lived near the town could go to Rugby School for free; {unless} you were a local boy, your family had to pay.", "Những cậu bé sống gần thị trấn được học miễn phí ở trường Rugby; nếu không phải là con em địa phương, gia đình bạn phải trả tiền."],
-      ["Webb Ellis studied there from 1816 to 1825.", "Webb Ellis học ở đó từ năm 1816 đến 1825."],
-      ["He was a good student and a good cricket player, but one person remembered that at football he was “rather inclined to take unfair advantage.”", "Cậu là học sinh giỏi và chơi cricket hay, nhưng có người nhớ rằng khi chơi bóng đá, cậu “hơi có xu hướng chơi ăn gian”."]
+      ["Let us start with what we know.", "Hãy bắt đầu với những gì ta biết."],
+      ["Webb Ellis was born near Manchester in 1806.", "Webb Ellis sinh gần Manchester năm 1806."],
+      ["His father was a soldier who was killed in Spain in 1812, and his mother moved to the town of {Rugby=rugby} for a very practical reason.", "Cha cậu là một người lính tử trận ở Tây Ban Nha năm 1812, và mẹ cậu chuyển tới thị trấn Rugby vì một lý do rất thực tế."],
+      ["Local boys could go to the famous {Rugby=rugby} School for free; {unless} you lived there, your family had to pay.", "Con trai trong vùng được học miễn phí ở trường Rugby nổi tiếng; trừ khi bạn sống ở đó, gia đình phải trả tiền."],
+      ["He was a student there from 1816 to 1825, and he was good at his books and at cricket.", "Cậu học ở đó từ 1816 đến 1825, học giỏi và chơi cricket giỏi."],
+      ["But one person remembered that at football he was “rather inclined to take unfair advantage.”", "Nhưng có người nhớ rằng khi chơi bóng, cậu “hơi có xu hướng giành lợi thế không công bằng”."]
     ],
     [
-      ["At that time, each school had its own {customs=custom} for football, and there were no written rules.", "Thời đó, mỗi trường có lệ chơi bóng đá riêng, và chưa có luật thành văn."],
-      ["At Rugby School, it was a {custom} that a player could catch the ball, but he {ought} to move {backwards} before he {kicked=kick} it.", "Ở trường Rugby, theo lệ, người chơi được bắt bóng, nhưng phải lùi về phía sau rồi mới đá."],
-      ["Running forward with the ball in your hands was not allowed.", "Ôm bóng chạy lên phía trước là không được phép."],
-      ["According to the story, one day in 1823 Webb Ellis caught the ball, but instead of moving {backwards}, he ran toward the other team’s goal.", "Theo câu chuyện, một ngày năm 1823, Webb Ellis bắt được bóng, nhưng thay vì lùi lại, cậu chạy thẳng về phía khung thành đội kia."]
+      ["In those days, each school had its own {customs=custom} for football, and nobody had written them down.", "Thời đó, mỗi trường có tục lệ riêng khi chơi bóng, và chưa ai viết chúng ra."],
+      ["At {Rugby=rugby} School, you could catch the ball, but after that, it was the {custom} that you stepped back.", "Ở trường Rugby, bạn được bắt bóng, nhưng sau đó, theo lệ thì phải lùi lại."],
+      ["A boy who had the ball knew that he {ought} to move {backwards} before he kicked it.", "Cậu nào có bóng đều biết mình phải lùi lại trước khi đá."],
+      ["Running forward with the ball in your hands was not allowed.", "Ôm bóng trong tay chạy về phía trước là không được phép."],
+      ["And then, says the story, on an ordinary day in 1823, Webb Ellis caught the ball, looked at the other goal, and ran.", "Và rồi, câu chuyện kể, vào một ngày bình thường năm 1823, Webb Ellis bắt được bóng, nhìn về khung thành bên kia, và chạy."]
     ],
     [
-      ["The problem is that there is no {mention=mention~n} of this until more than fifty years later.", "Vấn đề là không hề có ai nhắc đến chuyện này cho đến hơn năm mươi năm sau."],
-      ["The first {mention=mention~n} comes from Matthew Bloxam, a former student of the school, who wrote to the school magazine in October 1876.", "Lần nhắc đến đầu tiên đến từ Matthew Bloxam, một cựu học sinh của trường, người viết thư cho tạp chí của trường vào tháng 10 năm 1876."],
-      ["He {stated=state~v} that the change from a kicking game to a game with the hands began with “a town boy or foundationer of the name of Ellis.”", "Ông nêu rằng sự chuyển đổi từ trò chơi đá bóng sang trò chơi dùng tay bắt đầu từ “một cậu bé trong thị trấn tên là Ellis”."],
-      ["In a second letter in 1880, he {stated=state~v} that Ellis “caught the ball in his arms” and “rushed forwards with the ball in his hands towards the opposite goal.”", "Trong lá thư thứ hai năm 1880, ông nêu rằng Ellis “bắt bóng trong tay” và “ôm bóng lao về phía khung thành đối phương”."],
-      ["But Bloxam did not see it himself; he had heard the story from somebody else, and he did not say who.", "Nhưng Bloxam không tận mắt chứng kiến; ông nghe kể lại từ một người khác, và không nói đó là ai."],
-      ["The whole legend rests {upon} his two letters.", "Cả truyền thuyết dựa trên hai lá thư của ông."]
+      ["Now look for a witness.", "Giờ hãy tìm một nhân chứng."],
+      ["But there is no {mention=mention~n} of this in any letter or book of the time.", "Nhưng không có lá thư hay cuốn sách nào thời đó nhắc tới chuyện này."],
+      ["In fact, more than fifty years passed before anybody wrote a word about it.", "Thật ra, hơn năm mươi năm trôi qua mới có người viết một chữ về chuyện này."],
+      ["The first {mention=mention~n} comes from Matthew Bloxam, a former student of the school, who wrote to the school magazine in 1876.", "Lần nhắc đầu tiên là của Matthew Bloxam, một cựu học sinh của trường, người viết cho tạp chí của trường năm 1876."],
+      ["He {stated=state~v} that the change from a kicking game to a game with the hands began with a local boy called Ellis.", "Ông khẳng định rằng sự thay đổi từ trò đá bóng sang trò chơi dùng tay bắt đầu từ một cậu bé trong vùng tên Ellis."],
+      ["Four years later, he wrote again, and now the story had more color: Ellis “rushed forwards with the ball in his hands.”", "Bốn năm sau, ông viết tiếp, và giờ câu chuyện sinh động hơn: Ellis “lao lên phía trước với quả bóng trong tay”."],
+      ["But Bloxam did not see it himself; he had heard the story from somebody else, and he did not say who.", "Nhưng chính Bloxam không nhìn thấy; ông nghe chuyện từ người khác, và không nói là ai."],
+      ["The whole legend rests {upon} his two letters.", "Toàn bộ huyền thoại dựa trên hai lá thư của ông."]
     ],
     [
-      ["Webb Ellis himself never {commented=comment~v} on the game.", "Bản thân Webb Ellis chưa bao giờ bình luận về môn chơi này."],
-      ["He went to Oxford University, became a priest in the Church of England and worked in London and Essex, and nobody recorded that he {commented=comment~v} on {rugby} even once.", "Ông vào Đại học Oxford, trở thành mục sư Giáo hội Anh, làm việc ở London và Essex, và không ai ghi lại rằng ông từng bình luận về rugby dù chỉ một lần."],
-      ["He died in Menton, in the south of France, on January 24, 1872, and he was buried there.", "Ông mất ở Menton, miền nam nước Pháp, ngày 24 tháng 1 năm 1872, và được chôn cất ở đó."],
-      ["In 1895, the school put a stone plaque on a wall, and it {states=state~v} that he “took the ball in his arms and ran with it.”", "Năm 1895, nhà trường gắn một tấm bia đá lên tường, ghi rằng ông “ôm bóng trong tay và chạy”."]
+      ["So why did nobody ask Ellis?", "Vậy sao không ai hỏi Ellis?"],
+      ["Because it was too late.", "Vì đã quá muộn."],
+      ["He had become a priest, he had worked in London and Essex, and in 1872 he had died in the south of France.", "Ông đã trở thành mục sư, làm việc ở London và Essex, và năm 1872 qua đời ở miền nam nước Pháp."],
+      ["Webb Ellis himself never {commented=comment~v} on the game, not once.", "Bản thân Webb Ellis chưa từng bình luận về môn này, dù chỉ một lần."],
+      ["Perhaps he had forgotten that afternoon, or perhaps there was nothing to {comment=comment~v} on.", "Có lẽ ông đã quên buổi chiều đó, hoặc có lẽ chẳng có gì để bình luận."],
+      ["In 1895, the school decided that it liked the story, and it put a stone on a wall.", "Năm 1895, trường quyết định rằng mình thích câu chuyện, và gắn một tấm đá lên tường."],
+      ["There, in clear letters, it {states=state~v} that he “took the ball in his arms and ran with it.”", "Ở đó, bằng những chữ rõ ràng, tấm đá khẳng định cậu “ôm bóng trong tay và chạy”."],
+      ["What is written in stone looks very true.", "Điều gì khắc trên đá trông cũng rất thật."]
     ],
     [
-      ["Historians today {view=view~v} the story carefully.", "Ngày nay, các nhà sử học nhìn nhận câu chuyện một cách thận trọng."],
-      ["They {view=view~v} Webb Ellis as the first player whose name we know who caught the ball and ran with it, but they say that one boy did not invent a whole sport.", "Họ coi Webb Ellis là cầu thủ đầu tiên có tên tuổi được biết đến đã bắt bóng và ôm bóng chạy, nhưng họ nói một cậu bé không thể tự nghĩ ra cả một môn thể thao."],
-      ["Several other students remembered running with the ball in the 1830s, and it only became legal in 1841.", "Nhiều học sinh khác nhớ mình từng ôm bóng chạy vào những năm 1830, và việc này chỉ trở thành hợp lệ năm 1841."],
-      ["In 1845, three students wrote the first rules of the game.", "Năm 1845, ba học sinh viết ra bộ luật đầu tiên của môn chơi."],
-      ["If we look {further=further~adv}, the real answer is that many groups of students made the game slowly, year after year.", "Nếu nhìn xa hơn, câu trả lời thật sự là nhiều thế hệ học sinh đã từ từ tạo nên môn chơi, năm này qua năm khác."],
-      ["Some people have looked {further=further~adv} into the old school records, but they have found nothing new about that day.", "Một số người đã tìm hiểu sâu hơn trong hồ sơ cũ của trường, nhưng không tìm thấy gì mới về ngày hôm ấy."],
-      ["So much of the story depends {upon} the memory of one man.", "Phần lớn câu chuyện phụ thuộc vào trí nhớ của một người."],
-      ["{Unless} somebody finds new letters, we will never know what happened that day.", "Trừ khi có người tìm thấy những lá thư mới, chúng ta sẽ không bao giờ biết chuyện gì đã xảy ra hôm ấy."],
-      ["{Whatever} really happened in 1823, the name of the school became the name of the game.", "Dù năm 1823 thật sự đã xảy ra chuyện gì, tên của ngôi trường đã trở thành tên của môn chơi."]
+      ["Historians {view=view~v} it more carefully.", "Các nhà sử học nhìn chuyện này thận trọng hơn."],
+      ["They {view=view~v} Webb Ellis as the first player whose name we know, but not as the man who invented a sport.", "Họ coi Webb Ellis là cầu thủ đầu tiên mà ta biết tên, chứ không phải người phát minh ra một môn thể thao."],
+      ["Several other students remembered running with the ball in the 1830s, and it only became legal in 1841.", "Vài học sinh khác nhớ là đã ôm bóng chạy vào những năm 1830, và mãi tới năm 1841 việc đó mới hợp lệ."],
+      ["In 1845, three students wrote the first rules of the game.", "Năm 1845, ba học sinh viết ra những luật đầu tiên của môn này."],
+      ["The {further=further~adv} you look, the more boys you find, year after year, and each of them changed the game a little.", "Càng tìm kỹ, bạn càng thấy nhiều cậu bé, năm này qua năm khác, và mỗi cậu thay đổi trò chơi một chút."],
+      ["Some people have looked {further=further~adv} into the old papers of the school, but {unless} somebody finds a new letter, that is all we will ever have.", "Có người đã tìm sâu hơn trong giấy tờ cũ của trường, nhưng trừ khi có ai tìm thấy một lá thư mới, đó là tất cả những gì ta có."],
+      ["{Whatever} really happened in 1823, the name of the school became the name of the game.", "Dù chuyện gì thật sự xảy ra năm 1823, tên của ngôi trường đã thành tên của môn thể thao."]
     ],
     [
-      ["The school also gave {rugby} one of its oldest traditions: the {cap}.", "Ngôi trường còn để lại cho rugby một trong những truyền thống lâu đời nhất: chiếc mũ."],
-      ["In 1839, one school team wore red velvet {caps=cap} so that people could see which side they were on.", "Năm 1839, một đội của trường đội mũ nhung đỏ để mọi người nhận ra họ thuộc đội nào."],
-      ["A velvet {cap} became a sign that a boy was one of the best players.", "Chiếc mũ nhung trở thành dấu hiệu cho thấy cậu bé là một trong những cầu thủ giỏi nhất."],
-      ["On March 27, 1871, Scotland and England played the first international {rugby} match, in Edinburgh, and Scotland won.", "Ngày 27 tháng 3 năm 1871, Scotland và Anh đá trận rugby quốc tế đầu tiên, ở Edinburgh, và Scotland thắng."],
-      ["The win was {theirs=theirs}, but people say that it was partly because of confusion about the rules.", "Chiến thắng thuộc về họ, nhưng người ta nói một phần là do sự lộn xộn về luật chơi."],
-      ["An old {cap} from that match belongs to the Glasgow Academicals club; it is {theirs}, but it is now on loan to the World Rugby Museum in London.", "Một chiếc mũ cũ từ trận đấu đó thuộc về câu lạc bộ Glasgow Academicals; nó là của họ, nhưng hiện được cho Bảo tàng Rugby Thế giới ở London mượn."],
-      ["The museum now {features=feature~v} it next to an English {cap} from the same match.", "Bảo tàng giờ trưng bày nó như một hiện vật nổi bật, cạnh một chiếc mũ của đội Anh từ cùng trận đấu."],
-      ["In 2023, an exhibition at Rugby School {featured=feature~v} the Webb Ellis story and asked visitors to decide for themselves.", "Năm 2023, một triển lãm ở trường Rugby giới thiệu câu chuyện Webb Ellis và mời khách tham quan tự đánh giá."],
-      ["Today, players still get a {cap} when they play for their country, so people say that a player has, for example, “25 {caps=cap}.”", "Ngày nay, cầu thủ vẫn được nhận một chiếc mũ khi khoác áo đội tuyển, nên người ta nói một cầu thủ có, chẳng hạn, “25 lần khoác áo”."]
+      ["The school gave the sport one more thing, and this one is not a legend.", "Trường còn tặng môn này một thứ nữa, và thứ này không phải huyền thoại."],
+      ["In 1839, one of its teams wore red velvet {caps=cap} so that people could see which side they were on.", "Năm 1839, một trong các đội của trường đội mũ nhung đỏ để mọi người thấy họ thuộc phe nào."],
+      ["Soon a {cap} was a sign that a boy was one of the best.", "Chẳng bao lâu, chiếc mũ thành dấu hiệu cho biết một cậu bé thuộc nhóm giỏi nhất."],
+      ["In March 1871, Scotland and England played the first international match.", "Tháng 3 năm 1871, Scotland và Anh đá trận quốc tế đầu tiên."],
+      ["The Scots say that the victory was {theirs}, and it was, although it was partly because of confusion about the rules.", "Người Scotland nói chiến thắng là của họ, và đúng vậy, dù một phần là do nhầm lẫn về luật."],
+      ["An old {cap} from that day still exists.", "Một chiếc mũ cũ từ ngày hôm đó vẫn còn."],
+      ["It belongs to a club in Glasgow; it is {theirs}, but it is now on loan to a museum in London, which {features=feature~v} it next to an English one.", "Nó thuộc về một câu lạc bộ ở Glasgow; nó là của họ, nhưng hiện cho một bảo tàng ở London mượn, và bảo tàng trưng bày nó cạnh một chiếc mũ của đội Anh."],
+      ["Players still get one today when they play for their country, so you may hear that somebody “has 25 {caps=cap}.”", "Ngày nay cầu thủ vẫn nhận mũ khi chơi cho đất nước mình, nên bạn có thể nghe nói ai đó “có 25 chiếc mũ”."]
     ],
     [
-      ["One rule from the old days is still very important.", "Một luật từ thời xưa đến nay vẫn rất quan trọng."],
-      ["In {rugby}, you can run forward with the ball, but a {pass=pass~n} must always go sideways or {backwards}.", "Trong rugby, bạn có thể ôm bóng chạy lên, nhưng đường chuyền luôn phải đi ngang hoặc về phía sau."],
-      ["If a player throws a forward {pass=pass~n}, the referee stops the game.", "Nếu một cầu thủ chuyền bóng về phía trước, trọng tài sẽ dừng trận đấu."],
-      ["So the game that started with a boy running the wrong way still asks players to look back before they throw.", "Vì thế, môn chơi bắt đầu từ một cậu bé chạy ngược luật vẫn đòi hỏi cầu thủ phải nhìn ra sau trước khi ném bóng."],
-      ["A statue of Webb Ellis now stands outside the school, and the Rugby World Cup has carried his name since 1987, {whatever} the historians say.", "Một bức tượng Webb Ellis nay đứng bên ngoài trường, và Cúp Rugby Thế giới mang tên ông từ năm 1987, dù các nhà sử học có nói gì đi nữa."],
-      ["Perhaps the cup {ought} to have the names of all those forgotten students too.", "Có lẽ chiếc cúp cũng nên mang tên tất cả những học sinh bị lãng quên ấy."]
+      ["In 2023, 200 years after the famous run, an exhibition at the school {featured=feature~v} the story and asked the visitors to decide for themselves.", "Năm 2023, 200 năm sau cú chạy nổi tiếng, một triển lãm ở trường kể lại câu chuyện và để khách tham quan tự quyết định."],
+      ["It is not an easy decision.", "Đó không phải quyết định dễ."],
+      ["If you like facts, there is another idea.", "Nếu thích sự thật, thì có một ý khác."],
+      ["Perhaps the cup {ought} to have the names of all those forgotten boys on it.", "Có lẽ chiếc cúp nên ghi tên tất cả những cậu bé bị lãng quên kia."],
+      ["If you like stories, it already has the right one.", "Còn nếu bạn thích chuyện kể, nó đã có đúng cái tên rồi."],
+      ["But there is a small joke in the rules of the game.", "Nhưng trong luật chơi có một câu đùa nho nhỏ."],
+      ["Today, you can run forward with the ball as much as you like, but a {pass=pass~n} must always go sideways or {backwards}.", "Ngày nay, bạn được ôm bóng chạy lên bao nhiêu tùy thích, nhưng đường chuyền luôn phải đi ngang hoặc về phía sau."],
+      ["After a forward {pass=pass~n}, the referee stops everything.", "Nếu chuyền về phía trước, trọng tài dừng mọi thứ lại."],
+      ["So {whatever} Webb Ellis did that day, the game still asks its players to look back before they let go.", "Vậy nên dù Webb Ellis đã làm gì hôm đó, trò chơi này vẫn đòi hỏi người chơi nhìn lại phía sau trước khi buông tay."],
+      ["And looking back is exactly what a good historian does, {upon} hearing a story that is a little too good.", "Và nhìn lại phía sau chính là điều một nhà sử học giỏi làm, khi nghe một câu chuyện hơi quá hay."]
     ]
   ],
-  gloss: { schoolboy: 'cậu học sinh', exhibition: 'triển lãm', referee: 'trọng tài', cricket: 'môn cricket', inclined: 'có xu hướng', foundationer: 'học sinh được học miễn phí', rushed: 'lao tới', forwards: 'về phía trước', opposite: 'đối diện, phía bên kia', legend: 'truyền thuyết', plaque: 'tấm bia, tấm biển', historians: 'nhà sử học', velvet: 'nhung', confusion: 'sự lộn xộn, nhầm lẫn', loan: 'cho mượn', sideways: 'sang ngang', academicals: '(tên câu lạc bộ) cựu học sinh' },
+  gloss: { 'exhibition': 'triển lãm', 'referee': 'trọng tài', 'cricket': 'môn cricket', 'inclined': 'có xu hướng', 'rushed': 'lao tới', 'forwards': 'về phía trước', 'legend': 'truyền thuyết', 'historians': 'nhà sử học', 'velvet': 'nhung', 'confusion': 'sự lộn xộn, nhầm lẫn', 'loan': 'cho mượn', 'sideways': 'sang ngang' },
   grammar: [
     ['past-perfect', 'he had heard the story from somebody else'],
     ['reported-speech', 'He stated that the change from a kicking game to a game with the hands began'],
@@ -132,6 +143,6 @@ EI.reading({
     { t: 'World Rugby Museum — World’s oldest international rugby caps re-united', u: 'https://worldrugbymuseum.com/from-the-vaults/museum-collection/worlds-oldest-international-rugby-caps-re-united' },
     { t: 'England Caps — Why are they called caps?', u: 'https://englandcaps.co.uk/WhyAreTheyCalledCaps.html' }
   ],
-  note: 'World Rugby Museum (what we know): sinh năm 1806 ở Salford; cha là lính, tử trận trong Chiến tranh Bán đảo năm 1812; mẹ đưa gia đình về Rugby để các con học ở trường Rugby; học ở trường từ 1816 đến 1825; truyền thuyết năm 1823 “picked up the ball and ran”; Matthew Bloxam kể lần đầu năm 1876 và lần hai năm 1880; ôm bóng chạy bị cấm thời đó, hợp lệ từ năm 1841; tấm bia năm 1895 ghi ông “took the ball in his arms and ran with it”; trở thành mục sư Anh giáo được yêu mến; không có ghi chép nào ông bình luận về rugby; cúp Rugby World Cup nam mang tên ông; ông là người được ghi tên sớm nhất bắt bóng và chạy, nhiều người cùng thời nhớ đã ôm bóng chạy vào thập niên 1830; rugby do nhiều thế hệ học sinh tạo nên; ba học sinh viết luật thành văn đầu tiên năm 1845. Rugby Football History (Webb Ellis): sinh ngày 24/11/1806 ở Salford gần Manchester; cha tử trận ở Albuera năm 1812; được học miễn phí vì sống gần Rugby (foundationer); học từ 1816 đến 1825; “rather inclined to take unfair advantage at football”; chuyện xảy ra nửa cuối năm 1823; vào Oxford, rồi làm mục sư ở London (St Clement Danes) và Essex (Laver Magdalen); mất ngày 24/1/1872, chôn ở Menton, miền nam nước Pháp; tháng 10/1876 Bloxam viết cho tạp chí The Meteor của trường, nghe từ một nguồn giấu tên rằng việc đổi từ trò chơi đá sang trò chơi dùng tay “originated with a town boy or foundationer of the name of Ellis”; ngày 12/12/1880 Bloxam viết Ellis “caught the ball in his arms”, theo luật lúc đó người bắt bóng phải lùi lại (“retired backwards”), nhưng Ellis “rushed forwards with the ball in his hands towards the opposite goal”; tượng đồng dựng năm 1997 cạnh trường. Rugby Football History (Rugby School): năm 1839 đội School House là đội đầu tiên mặc đồng phục, đội mũ nhung đỏ; “The velvet cap became a sign of attainment at Rugby school”. World Rugby Museum (caps): trận quốc tế đầu tiên năm 1871 ở Raeburn Place, Edinburgh, Scotland gặp Anh theo luật rugby; Scotland thắng, “largely due to confusion over rules”; chiếc mũ cũ của câu lạc bộ Glasgow Academicals, đồn là của J. W. Arthur, đang cho Bảo tàng Rugby Thế giới mượn, đặt cạnh mũ của đội Anh từ cùng trận; (World Rugby Museum, what we know) triển lãm “Enigma: The William Webb Ellis Story” mở ở trường Rugby tháng 9/2023; tác giả John Beattie có 25 lần khoác áo Scotland. England Caps: nhiều môn thể thao dùng mũ để phân biệt hai đội; truyền thống trao mũ cho tuyển thủ (ở bóng đá Anh, từ năm 1886); mỗi trận quốc tế được tính một “cap”. Kiến thức phổ thông: ngày 27/3/1871; cha Webb Ellis tử trận ở Tây Ban Nha (trận Albuera); trong rugby không được chuyền bóng về phía trước, chỉ được chuyền ngang hoặc về sau, chuyền về trước thì trọng tài dừng trận; học sinh không phải con em địa phương phải đóng học phí; Cúp Rugby Thế giới đầu tiên năm 1987; Bảo tàng Rugby Thế giới ở sân Twickenham, London; tượng đứng bên ngoài trường. Các câu “câu chuyện đơn giản và hấp dẫn, nhưng có thật không?”, “cả truyền thuyết dựa trên hai lá thư”, “nếu nhìn xa hơn, nhiều nhóm học sinh tạo ra môn chơi”, “trừ khi tìm thấy thư mới, sẽ không bao giờ biết”, “môn chơi vẫn đòi cầu thủ nhìn ra sau”, “có lẽ chiếc cúp nên mang tên những học sinh vô danh” là nhận xét của bài.',
+  note: 'RETOLD 2026-12-26: kể lại thành chuyện từ các nguồn đã ghi, không thêm chi tiết ngoài nguồn. World Rugby Museum (what we know): sinh năm 1806 ở Salford; cha là lính, tử trận trong Chiến tranh Bán đảo năm 1812; mẹ đưa gia đình về Rugby để các con học ở trường Rugby; học ở trường từ 1816 đến 1825; truyền thuyết năm 1823 “picked up the ball and ran”; Matthew Bloxam kể lần đầu năm 1876 và lần hai năm 1880; ôm bóng chạy bị cấm thời đó, hợp lệ từ năm 1841; tấm bia năm 1895 ghi ông “took the ball in his arms and ran with it”; trở thành mục sư Anh giáo được yêu mến; không có ghi chép nào ông bình luận về rugby; cúp Rugby World Cup nam mang tên ông; ông là người được ghi tên sớm nhất bắt bóng và chạy, nhiều người cùng thời nhớ đã ôm bóng chạy vào thập niên 1830; rugby do nhiều thế hệ học sinh tạo nên; ba học sinh viết luật thành văn đầu tiên năm 1845. Rugby Football History (Webb Ellis): sinh ngày 24/11/1806 ở Salford gần Manchester; cha tử trận ở Albuera năm 1812; được học miễn phí vì sống gần Rugby (foundationer); học từ 1816 đến 1825; “rather inclined to take unfair advantage at football”; chuyện xảy ra nửa cuối năm 1823; vào Oxford, rồi làm mục sư ở London (St Clement Danes) và Essex (Laver Magdalen); mất ngày 24/1/1872, chôn ở Menton, miền nam nước Pháp; tháng 10/1876 Bloxam viết cho tạp chí The Meteor của trường, nghe từ một nguồn giấu tên rằng việc đổi từ trò chơi đá sang trò chơi dùng tay “originated with a town boy or foundationer of the name of Ellis”; ngày 12/12/1880 Bloxam viết Ellis “caught the ball in his arms”, theo luật lúc đó người bắt bóng phải lùi lại (“retired backwards”), nhưng Ellis “rushed forwards with the ball in his hands towards the opposite goal”; tượng đồng dựng năm 1997 cạnh trường. Rugby Football History (Rugby School): năm 1839 đội School House là đội đầu tiên mặc đồng phục, đội mũ nhung đỏ; “The velvet cap became a sign of attainment at Rugby school”. World Rugby Museum (caps): trận quốc tế đầu tiên năm 1871 ở Raeburn Place, Edinburgh, Scotland gặp Anh theo luật rugby; Scotland thắng, “largely due to confusion over rules”; chiếc mũ cũ của câu lạc bộ Glasgow Academicals, đồn là của J. W. Arthur, đang cho Bảo tàng Rugby Thế giới mượn, đặt cạnh mũ của đội Anh từ cùng trận; (World Rugby Museum, what we know) triển lãm “Enigma: The William Webb Ellis Story” mở ở trường Rugby tháng 9/2023; tác giả John Beattie có 25 lần khoác áo Scotland. England Caps: nhiều môn thể thao dùng mũ để phân biệt hai đội; truyền thống trao mũ cho tuyển thủ (ở bóng đá Anh, từ năm 1886); mỗi trận quốc tế được tính một “cap”. Kiến thức phổ thông: ngày 27/3/1871; cha Webb Ellis tử trận ở Tây Ban Nha (trận Albuera); trong rugby không được chuyền bóng về phía trước, chỉ được chuyền ngang hoặc về sau, chuyền về trước thì trọng tài dừng trận; học sinh không phải con em địa phương phải đóng học phí; Cúp Rugby Thế giới đầu tiên năm 1987; Bảo tàng Rugby Thế giới ở sân Twickenham, London; tượng đứng bên ngoài trường. Các câu “câu chuyện đơn giản và hấp dẫn, nhưng có thật không?”, “cả truyền thuyết dựa trên hai lá thư”, “nếu nhìn xa hơn, nhiều nhóm học sinh tạo ra môn chơi”, “trừ khi tìm thấy thư mới, sẽ không bao giờ biết”, “môn chơi vẫn đòi cầu thủ nhìn ra sau”, “có lẽ chiếc cúp nên mang tên những học sinh vô danh” là nhận xét của bài.',
   verified: '2026-11-15'
 });

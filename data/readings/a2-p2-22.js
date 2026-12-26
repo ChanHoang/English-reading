@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p2-22', level: 'A2', pass: 2, n: 22,
+  id: 'a2-p2-22', level: 'A2', pass: 2, n: 22, rev: 2,
   title: 'Fifty Years of Doctors’ Letters',
   image: { q: 'Richard Doll', auto: true },
   topic: 'body', era: '1951–2004', year: 1951, region: 'Britain',
@@ -7,74 +7,71 @@ EI.reading({
   targets: ['smoking', 'smoke', 'cigarette', 'survey', 'research', 'effect', 'affect', 'likely', 'increase', 'rise', 'population', 'average', 'habit', 'lifestyle', 'factor', 'certain', 'certainly', 'expect', 'blood', 'stomach', 'normally', 'worse', 'worst'],
   text: [
     [
-      ["In the 1950s, {smoking} was part of everyday {lifestyle} in Britain.", "Vào thập niên 1950, hút thuốc là một phần của lối sống hằng ngày ở Anh."],
-      ["In 1954, it was what people {normally} did: about 80 percent of adults {smoked=smoke}.", "Năm 1954, đó là điều người ta thường làm: khoảng 80 phần trăm người lớn hút thuốc."],
-      ["At the same time, deaths from lung cancer were {rising=rise} fast, and doctors wanted to know why.", "Cùng lúc đó, số ca tử vong vì ung thư phổi đang tăng nhanh, và các bác sĩ muốn biết vì sao."]
-    ],
-    [
-      ["Two British scientists, Richard Doll and Austin Bradford Hill, started to look for the answer.", "Hai nhà khoa học người Anh, Richard Doll và Austin Bradford Hill, bắt đầu tìm câu trả lời."],
-      ["In their first {research}, they talked to about 700 people with lung cancer in hospitals.", "Trong nghiên cứu đầu tiên, họ nói chuyện với khoảng 700 người bị ung thư phổi trong bệnh viện."],
-      ["In 1950, they wrote that {smoking} was “a {cause}, and a {major} {cause}” of {lung} cancer.", "Năm 1950, họ viết rằng hút thuốc là “một nguyên nhân, và là nguyên nhân chính” gây ung thư phổi."],
-      ["Doll himself {smoked=smoke} for 19 years, but he stopped at the age of 37, when he saw the results.", "Chính Doll đã hút thuốc 19 năm, nhưng ông bỏ năm 37 tuổi, khi ông thấy kết quả."],
-      ["Many people did not believe them, so they planned a bigger study.", "Nhiều người không tin họ, nên họ lên kế hoạch một nghiên cứu lớn hơn."]
-    ],
-    [
-      ["In October 1951, they sent a {survey} by mail to all the doctors in Britain: 59,600 letters.", "Tháng 10 năm 1951, họ gửi một bản khảo sát qua bưu điện đến tất cả bác sĩ ở Anh: 59.600 lá thư."],
-      ["The {survey} asked a few {simple} questions.", "Bản khảo sát hỏi vài câu đơn giản."],
+      ["In October 1951, 59,600 letters went out in Britain, one for each doctor in the country.", "Tháng 10 năm 1951, 59.600 lá thư được gửi đi ở Anh, mỗi bác sĩ trong nước một lá."],
+      ["The {survey} asked a few simple questions.", "Bản khảo sát hỏi vài câu đơn giản."],
       ["Do you {smoke}?", "Bạn có hút thuốc không?"],
-      ["How much do you {smoke}, and how old were you when you started?", "Bạn hút bao nhiêu, và bạn bắt đầu hút khi bao nhiêu tuổi?"],
+      ["How much, and how old were you when you started?", "Bao nhiêu, và bạn bắt đầu năm mấy tuổi?"],
       ["Do you {smoke} a pipe or a {cigarette}?", "Bạn hút tẩu hay thuốc lá điếu?"],
-      ["More than 41,000 doctors sent answers back.", "Hơn 41.000 bác sĩ đã gửi câu trả lời."],
-      ["The main study followed about 34,000 men.", "Nghiên cứu chính theo dõi khoảng 34.000 người đàn ông."]
+      ["It was easy to answer, and more than 41,000 doctors did.", "Trả lời rất dễ, và hơn 41.000 bác sĩ đã trả lời."],
+      ["The scientists read the answers of about 34,000 men, and then they waited.", "Các nhà khoa học đọc câu trả lời của khoảng 34.000 người đàn ông, rồi chờ đợi."]
     ],
     [
-      ["Why doctors?", "Vì sao lại là bác sĩ?"],
-      ["Doctors {normally} have to keep their names on an official list, so it was easy to find them again, year after year.", "Bác sĩ thường phải giữ tên mình trong một danh sách chính thức, nên rất dễ tìm lại họ, năm này qua năm khác."],
-      ["The scientists also thought that doctors were {likely} to give true answers about their own {habit}.", "Các nhà khoa học cũng nghĩ rằng bác sĩ có khả năng sẽ trả lời thật về thói quen của chính mình."],
-      ["Doll {expected=expect} a study of five years.", "Doll đã nghĩ nghiên cứu sẽ kéo dài năm năm."],
-      ["In the end, it {lasted=last} fifty years, and new {surveys=survey} went out to the doctors again and again, the last one in 2001.", "Cuối cùng, nó kéo dài năm mươi năm, và các bản khảo sát mới được gửi đến các bác sĩ nhiều lần, lần cuối năm 2001."]
+      ["At that time, about 80 percent of adults in Britain {smoked=smoke}.", "Lúc đó, khoảng 80 phần trăm người lớn ở Anh hút thuốc."],
+      ["It was a normal {habit}, like tea.", "Đó là một thói quen bình thường, như uống trà."],
+      ["But deaths from lung cancer were {rising=rise} fast, and nobody was {certain} why.", "Nhưng số người chết vì ung thư phổi đang tăng nhanh, và không ai chắc vì sao."],
+      ["Two scientists, Richard Doll and Austin Bradford Hill, went to hospitals and talked to about 700 people with this cancer.", "Hai nhà khoa học, Richard Doll và Austin Bradford Hill, tới các bệnh viện và nói chuyện với khoảng 700 người mắc ung thư này."],
+      ["Was it the new roads?", "Có phải do những con đường mới?"],
+      ["Was it the cars?", "Có phải do ô tô?"],
+      ["The numbers said no: “a cause, and a major cause” was {smoking}.", "Các con số nói không phải: “một nguyên nhân, và là nguyên nhân lớn” là hút thuốc."],
+      ["This was not nice news for Doll, because he was a smoker, too.", "Đây không phải tin vui với Doll, vì ông cũng hút thuốc."],
+      ["He had {smoked=smoke} for 19 years, and he stopped at 37, when he saw the results.", "Ông đã hút 19 năm, và bỏ năm 37 tuổi, khi thấy kết quả."]
     ],
     [
-      ["The first results came in 1954, and they made the link more {certain}.", "Những kết quả đầu tiên có vào năm 1954, và chúng làm mối liên hệ trở nên chắc chắn hơn."],
-      ["{Smoking} {increased=increase} lung cancer in every age group.", "Hút thuốc làm tăng ung thư phổi ở mọi nhóm tuổi."],
-      ["It also had an {effect} on the {heart}: it {increased=increase} {heart} attacks, when {blood} cannot move through the {heart}.", "Nó cũng tác động đến tim: nó làm tăng các cơn đau tim, khi máu không thể chảy qua tim."],
-      ["The {effect} was {worse} for people who {smoked=smoke} more.", "Tác động tệ hơn ở những người hút nhiều hơn."],
-      ["Doctors who {smoked=smoke} little or not at all were more {likely} to live to an old age.", "Bác sĩ hút ít hoặc không hút có nhiều khả năng sống đến tuổi già hơn."],
-      ["The {cigarette} was the {worst}: it was more dangerous for the lungs than a pipe.", "Thuốc lá điếu là tệ nhất: nó nguy hiểm cho phổi hơn tẩu."],
-      ["So the risk {rises=rise} with the number of {cigarettes=cigarette}, and the type of tobacco is a {factor} too.", "Vậy nguy cơ tăng theo số điếu thuốc, và loại thuốc lá cũng là một yếu tố."]
+      ["But many people did not believe this {research}.", "Nhưng nhiều người không tin nghiên cứu này."],
+      ["So the two men planned a bigger one, and they had a clever idea: ask the doctors.", "Vì vậy hai người lên kế hoạch cho một nghiên cứu lớn hơn, và có một ý thông minh: hỏi các bác sĩ."],
+      ["Doctors {normally} have to keep their names on an official list, so it was easy to find them again.", "Bác sĩ thường phải giữ tên trong một danh sách chính thức, nên rất dễ tìm lại họ."],
+      ["And they were {likely} to tell the truth about a bad {habit}, even their own.", "Và họ có khả năng nói thật về một thói quen xấu, kể cả của chính mình."],
+      ["Every few years, a new {survey} came in the mail.", "Cứ vài năm, một bản khảo sát mới lại tới qua thư."],
+      ["Doll {expected=expect} a study of five years.", "Doll dự tính một nghiên cứu năm năm."],
+      ["In the end, it lasted fifty years.", "Cuối cùng, nó kéo dài năm mươi năm."]
     ],
     [
-      ["{Smoke=smoke} goes into the lungs, but its {effects=effect} do not stop there.", "Khói đi vào phổi, nhưng tác động của nó không dừng ở đó."],
-      ["It can {affect} the {heart} and the {blood}, and Doll also studied illnesses of the {stomach}.", "Nó có thể ảnh hưởng đến tim và máu, và Doll cũng nghiên cứu các bệnh của dạ dày."],
-      ["Food goes into the {stomach}, but {smoke} goes into the lungs, so {smoking} can {affect} the {whole} body.", "Thức ăn đi vào dạ dày, nhưng khói đi vào phổi, nên hút thuốc có thể ảnh hưởng đến cả cơ thể."]
+      ["The first results came in 1954, and they were not nice to read.", "Kết quả đầu tiên có năm 1954, và đọc chẳng dễ chịu gì."],
+      ["{Smoking} {increased=increase} lung cancer in every age group, and they were now {certain} about the link.", "Hút thuốc làm tăng ung thư phổi ở mọi nhóm tuổi, và giờ họ chắc chắn về mối liên hệ này."],
+      ["It also {increased=increase} heart attacks, when {blood} cannot move through the heart.", "Nó còn làm tăng các cơn đau tim, khi máu không đi qua được tim."],
+      ["Food goes into the {stomach}, and {smoke} goes into the lungs, but both have an {effect} on the {blood}.", "Thức ăn vào dạ dày, khói vào phổi, nhưng cả hai đều có tác động lên máu."],
+      ["We do not {expect} it, but {smoking} can {affect} the whole body.", "Ta không ngờ tới, nhưng hút thuốc có thể ảnh hưởng tới toàn thân."],
+      ["Doll studied illnesses of the {stomach}, too.", "Doll cũng nghiên cứu các bệnh dạ dày."],
+      ["The numbers were {worse} for people who {smoked=smoke} more.", "Con số tệ hơn với những người hút nhiều hơn."],
+      ["The {cigarette} was the {worst}: it was more dangerous for the lungs than a pipe.", "Thuốc lá điếu là tệ nhất: nó nguy hiểm cho phổi hơn cả tẩu."],
+      ["So the risk {rises=rise} with the number of {cigarettes=cigarette}, and the type of tobacco is a {factor} too.", "Vì vậy nguy cơ tăng theo số điếu thuốc, và loại thuốc cũng là một yếu tố."]
     ],
     [
-      ["In 2004, the team wrote about fifty years of results, and the news was hard.", "Năm 2004, nhóm nghiên cứu viết về kết quả của năm mươi năm, và tin tức rất nặng nề."],
-      ["The {average} man who {smoked=smoke} {cigarettes=cigarette} all his life died about ten years younger than a man who never {smoked=smoke}.", "Một người đàn ông trung bình hút thuốc lá điếu cả đời chết trẻ hơn khoảng mười năm so với người không bao giờ hút."],
-      ["The {worst} news was about men who were born around 1920 and {smoked=smoke} for many years.", "Tin tệ nhất là về những người đàn ông sinh khoảng năm 1920 và hút thuốc nhiều năm."],
-      ["About two-thirds of them were {killed=kill} by their {habit}.", "Khoảng hai phần ba trong số họ đã chết vì thói quen đó."],
-      ["Richard Peto, one of the researchers, said that nobody had seen a {population} like that before.", "Richard Peto, một trong các nhà nghiên cứu, nói rằng chưa ai từng thấy một nhóm dân số như vậy."]
+      ["In 2004, after fifty years of letters, the team wrote its last big report.", "Năm 2004, sau năm mươi năm thư từ, nhóm viết bản báo cáo lớn cuối cùng."],
+      ["The {average} man who {smoked=smoke} {cigarettes=cigarette} all his life died about ten years younger than a man who never did.", "Trung bình, một người đàn ông hút thuốc cả đời chết sớm hơn khoảng mười năm so với người không bao giờ hút."],
+      ["The {worst} numbers were for men who were born around 1920.", "Con số tệ nhất thuộc về những người sinh khoảng năm 1920."],
+      ["About two-thirds of them were killed by their {habit}.", "Khoảng hai phần ba trong số họ bị chính thói quen của mình giết chết."],
+      ["One of the scientists said that nobody had ever seen a {population} like that.", "Một nhà khoa học nói chưa ai từng thấy một nhóm dân số như vậy."]
     ],
     [
-      ["But there was good news too.", "Nhưng cũng có tin tốt."],
-      ["Stopping {certainly} helps, and it helps more if you stop early.", "Bỏ thuốc chắc chắn có ích, và càng bỏ sớm càng có ích."],
-      ["Men who stopped at 60 gained about three years of life, and men who stopped at 50 gained about six.", "Người bỏ thuốc năm 60 tuổi được thêm khoảng ba năm sống, và người bỏ năm 50 tuổi được thêm khoảng sáu năm."],
-      ["At 40, it was about nine years, and at 30 about ten.", "Ở tuổi 40 là khoảng chín năm, và ở tuổi 30 là khoảng mười."],
-      ["So a smoker who stops at 30 can {expect} almost the same life as a person who never {smoked=smoke}.", "Vậy người hút thuốc bỏ năm 30 tuổi có thể mong đợi một cuộc sống gần như người chưa bao giờ hút."],
-      ["Stopping late is {worse} than stopping early, but it is much better than never stopping.", "Bỏ muộn thì kém hơn bỏ sớm, nhưng tốt hơn nhiều so với không bao giờ bỏ."],
-      ["Age is a big {factor}: it is never too late, but earlier is {certainly} better.", "Tuổi là một yếu tố lớn: không bao giờ là quá muộn, nhưng sớm hơn chắc chắn tốt hơn."]
+      ["But the letters had good news, too, and this can {affect} your own life.", "Nhưng những lá thư cũng có tin vui, và điều này có thể ảnh hưởng tới chính cuộc đời bạn."],
+      ["Stopping {certainly} helps, and the {effect} is big.", "Bỏ thuốc chắc chắn có ích, và tác động rất lớn."],
+      ["A man who stopped at 60 got three years of his life back.", "Người bỏ ở tuổi 60 lấy lại được ba năm cuộc đời."],
+      ["At 50, it was six years, and at 40, nine.", "Ở tuổi 50 là sáu năm, và ở tuổi 40 là chín."],
+      ["A man who stopped at 30 gained about ten, so he was {likely} to live as long as a man who had never started.", "Người bỏ ở tuổi 30 được thêm khoảng mười năm, nên có khả năng sống lâu như người chưa từng hút."],
+      ["Age is a big {factor}: it is never too late, but earlier is {certainly} better.", "Tuổi tác là một yếu tố lớn: không bao giờ là quá muộn, nhưng sớm hơn thì chắc chắn tốt hơn."],
+      ["To stop late is {worse} than to stop early, but not to stop at all is much {worse}.", "Bỏ muộn thì tệ hơn bỏ sớm, nhưng không bỏ thì còn tệ hơn nhiều."]
     ],
     [
       ["This {research} changed the world.", "Nghiên cứu này đã thay đổi thế giới."],
-      ["Governments made {cigarettes=cigarette} more expensive and told people about the dangers.", "Các chính phủ làm thuốc lá đắt hơn và cho người dân biết về các mối nguy hiểm."],
-      ["The {population} of smokers in Britain went down: by 2005, only about 26 percent of adults {smoked=smoke}.", "Số người hút thuốc ở Anh giảm xuống: đến năm 2005, chỉ khoảng 26 phần trăm người lớn hút thuốc."],
-      ["Today, an {average} doctor would never say that {smoking} is {safe}.", "Ngày nay, một bác sĩ bình thường sẽ không bao giờ nói hút thuốc là an toàn."],
-      ["And few people are {certain} that it is all right to {smoke} at work.", "Và ít ai chắc chắn rằng hút thuốc ở nơi làm việc là ổn."],
-      ["It all started with {simple} letters and a lot of patience: one question, asked to thousands of doctors, for fifty years.", "Tất cả bắt đầu từ những lá thư đơn giản và rất nhiều kiên nhẫn: một câu hỏi, hỏi hàng nghìn bác sĩ, suốt năm mươi năm."],
-      ["A small change in {lifestyle}, like stopping a bad {habit}, can {affect} your life more than you {expect}.", "Một thay đổi nhỏ trong lối sống, như bỏ một thói quen xấu, có thể ảnh hưởng đến cuộc đời bạn nhiều hơn bạn nghĩ."]
+      ["{Cigarettes=cigarette} became more expensive, and by 2005, only about 26 percent of the adult {population} in Britain {smoked=smoke}.", "Thuốc lá đắt hơn, và đến năm 2005 chỉ còn khoảng 26 phần trăm người lớn ở Anh hút thuốc."],
+      ["For the {average} worker, a {cigarette} at his desk is not a normal {lifestyle} any more.", "Với một người đi làm bình thường, hút thuốc tại bàn làm việc không còn là lối sống bình thường nữa."],
+      ["A big change in {lifestyle} does not always start with a big machine or a new drug.", "Một thay đổi lớn trong lối sống không phải lúc nào cũng bắt đầu từ một cỗ máy lớn hay một loại thuốc mới."],
+      ["{Normally}, a letter with a few questions goes into the bin.", "Bình thường, một lá thư có vài câu hỏi sẽ vào thùng rác."],
+      ["This time, thousands of doctors answered, again and again, for fifty years.", "Lần này, hàng nghìn bác sĩ trả lời, hết lần này đến lần khác, suốt năm mươi năm."]
     ]
   ],
-  gloss: { percent: 'phần trăm', adults: 'người lớn', deaths: 'ca tử vong', lung: 'phổi', lungs: 'phổi', cancer: 'ung thư', scientists: 'nhà khoa học', hospitals: 'bệnh viện', results: 'kết quả', pipe: 'tẩu (thuốc)', official: 'chính thức', link: 'mối liên hệ', attacks: 'cơn (heart attack: cơn đau tim)', dangerous: 'nguy hiểm', risk: 'nguy cơ', type: 'loại', tobacco: 'thuốc lá (cây, sợi)', illnesses: 'bệnh', researchers: 'nhà nghiên cứu', gained: 'được thêm', smoker: 'người hút thuốc', smokers: 'người hút thuốc', governments: 'chính phủ', dangers: 'mối nguy hiểm', patience: 'sự kiên nhẫn' },
+  gloss: { 'percent': 'phần trăm', 'adults': 'người lớn', 'deaths': 'ca tử vong', 'lung': 'phổi', 'lungs': 'phổi', 'cancer': 'ung thư', 'scientists': 'nhà khoa học', 'hospitals': 'bệnh viện', 'results': 'kết quả', 'pipe': 'tẩu (thuốc)', 'official': 'chính thức', 'link': 'mối liên hệ', 'attacks': 'cơn (heart attack: cơn đau tim)', 'dangerous': 'nguy hiểm', 'risk': 'nguy cơ', 'type': 'loại', 'tobacco': 'thuốc lá (cây, sợi)', 'illnesses': 'bệnh', 'gained': 'được thêm' },
   grammar: [
     ['past-continuous', 'deaths from lung cancer were rising fast'],
     ['relative-clauses', 'The average man who smoked cigarettes all his life'],
@@ -86,9 +83,9 @@ EI.reading({
   practiceNote: 'Bài về Nghiên cứu các bác sĩ Anh (British Doctors Study) của Doll và Hill, 1951–2001: khảo sát qua thư, theo dõi khoảng 34.000 nam bác sĩ suốt 50 năm. Phần hiểu bài hỏi vì sao chọn bác sĩ, kết quả năm 1954, con số “chết sớm khoảng 10 năm”, và lợi ích của việc bỏ thuốc theo tuổi. Các từ đã gặp ở Pass 1; câu từ vựng dành cho effect/affect, certain/certainly, worse/worst, increase/rise, expect, likely. Ngữ pháp: quá khứ tiếp diễn were rising, mệnh đề who, so sánh more dangerous than, bị động were killed, have to, hiện tại đơn cho sự thật.',
   practice: [
     { t: 'mc', k: 'c:main', q: 'What is the story mainly about?', o: [['A fifty-year study of British doctors that showed how smoking kills', 'Đúng: Doll và Hill theo dõi các bác sĩ từ 1951 đến 2001 và chứng minh tác hại của thuốc lá.'], ['How to become a doctor in Britain', 'Sai: các bác sĩ là người tham gia nghiên cứu, bài không nói về nghề y.'], ['A new medicine for lung cancer that British doctors tested for fifty years', 'Sai: bài không nói về thuốc chữa bệnh; nó nói về nguyên nhân.']], a: 0, why: 'Doll và Hill theo dõi các bác sĩ từ 1951 đến 2001.', ref: 'it lasted fifty years' },
-    { t: 'mc', k: 'c:why', q: 'Why did Doll and Hill choose doctors?', o: [['It was easy to find them again, and they were likely to give true answers.', 'Đúng: tên bác sĩ có trong danh sách chính thức, và họ “were likely to give true answers”.'], ['Doctors smoked much more than other people and wanted to stop.', 'Sai: bài không nói vậy — thời đó khoảng 80% người lớn đều hút.'], ['Doctors asked to be in a study.', 'Sai: ngược lại — Doll và Hill gửi thư mời tất cả bác sĩ.']], a: 0, why: 'Tên bác sĩ có trong danh sách chính thức, và họ có khả năng trả lời trung thực.', ref: 'so it was easy to find them again' },
+    { t: 'mc', k: 'c:why', q: 'Why did Doll and Hill choose doctors?', o: [['It was easy to find them again, and they were likely to give true answers.', 'Đúng: tên bác sĩ có trong danh sách chính thức, và họ “were likely to tell the truth”.'], ['Doctors smoked much more than other people and wanted to stop.', 'Sai: bài không nói vậy — thời đó khoảng 80% người lớn đều hút.'], ['Doctors asked to be in a study.', 'Sai: ngược lại — Doll và Hill gửi thư cho tất cả bác sĩ.']], a: 0, why: 'Tên bác sĩ có trong danh sách chính thức, và họ có khả năng trả lời trung thực.', ref: 'so it was easy to find them again' },
     { t: 'mc', k: 'c:detail', q: 'What did the survey ask?', o: [['Whether they smoked, how much, from what age, and pipe or cigarette', 'Đúng: đó là các câu hỏi trong bản khảo sát năm 1951.'], ['Where they lived, where they worked, and how many patients they saw every day', 'Sai: bài không nói khảo sát hỏi điều này.'], ['What food they ate', 'Sai: bài không nói khảo sát hỏi về đồ ăn.']], a: 0, why: 'Bản khảo sát hỏi về việc hút, lượng hút, tuổi bắt đầu, tẩu hay điếu.', ref: 'The survey asked a few simple questions' },
-    { t: 'mc', k: 'c:result', q: 'How much younger did the average lifelong cigarette smoker die?', o: [['About ten years younger', 'Đúng: “died about ten years younger than a man who never smoked.”'], ['About three years younger', 'Sai: ba năm là số năm sống thêm nếu bỏ thuốc ở tuổi 60, không phải chênh lệch của người hút cả đời.'], ['At the same age', 'Sai: ngược với kết quả của nghiên cứu.']], a: 0, why: 'Khoảng mười năm sớm hơn người không bao giờ hút.', ref: 'died about ten years younger' },
+    { t: 'mc', k: 'c:result', q: 'How much younger did the average lifelong cigarette smoker die?', o: [['About ten years younger', 'Đúng: “died about ten years younger than a man who never did.”'], ['About three years younger', 'Sai: ba năm là số năm sống thêm nếu bỏ thuốc ở tuổi 60, không phải chênh lệch của người hút cả đời.'], ['At the same age', 'Sai: ngược với kết quả của nghiên cứu.']], a: 0, why: 'Khoảng mười năm sớm hơn người không bao giờ hút.', ref: 'died about ten years younger' },
     { t: 'mc', k: 'c:infer', q: 'What does the study say about stopping?', o: [['Stopping helps at any age, but earlier is better.', 'Đúng: bỏ ở tuổi 60 thêm khoảng 3 năm, ở tuổi 30 thêm khoảng 10 năm — “it is never too late, but earlier is certainly better.”'], ['Stopping only helps people before they are 30.', 'Sai: bỏ ở tuổi 50 hay 60 vẫn được thêm nhiều năm sống.'], ['Stopping does not help.', 'Sai: ngược lại — “Stopping certainly helps”.']], a: 0, why: 'Bỏ năm 60 được ~3 năm, năm 30 được ~10 năm.', ref: 'it is never too late, but earlier is certainly better' },
     { t: 'mc', k: 'c:tf', q: 'True or false? “Doll planned a study of fifty years.”', o: [['True', 'Sai: “Doll expected a study of five years” — nó kéo dài đến năm mươi năm.'], ['False', 'Đúng: dự kiến năm năm, thực tế năm mươi năm.']], a: 1, why: 'Sai: ông nghĩ là năm năm, nhưng nó kéo dài năm mươi năm.', ref: 'Doll expected a study of five years' },
     { t: 'order', k: 'c:sequence', a: 'This research changed the world.', why: 'Chủ ngữ This research + changed (quá khứ) + tân ngữ.', ref: 'This research changed the world' },
@@ -114,6 +111,6 @@ EI.reading({
     { t: 'NBC News — Smokers die 10 years earlier, study finds (2004)', u: 'https://www.nbcnews.com/id/wbna5268830' },
     { t: 'CBS News — Lung Cancer Researcher Dead At 92 (2005)', u: 'https://www.cbsnews.com/news/lung-cancer-researcher-dead-at-92' }
   ],
-  note: 'Embryo Project (ASU): nghiên cứu 1951–2001 của Đại học Oxford; Doll và Hill khởi xướng; nghiên cứu cuối thập niên 1940 so sánh bệnh nhân ung thư phổi với bệnh nhân khác dẫn đến báo cáo năm 1950; chọn bác sĩ vì họ phải giữ đăng ký hành nghề nên dễ theo dõi, và được cho là tự khai đúng; tháng 10/1951 gửi 59.600 bản câu hỏi, nhận 41.024 thư trả lời (34.866 nam); câu hỏi về việc hút, lượng hút, tuổi bắt đầu, tẩu hay điếu; nghiên cứu chính chỉ với nam (bài viết “khoảng 34.000”; nguồn ghi 34.439 hoặc 34.866); các đợt khảo sát tiếp theo, đợt cuối năm 2001; kết quả sơ bộ năm 1954; báo cáo năm 1956: hút thuốc làm tăng ung thư phổi ở mọi nhóm tuổi, cùng bệnh hô hấp khác và huyết khối mạch vành (bài viết đơn giản là “cơn đau tim, khi máu không thể chảy qua tim”); người hút ít và không hút có nhiều khả năng sống đến nhóm tuổi già nhất; thuốc lá điếu nguy cơ bệnh phổi cao hơn tẩu; nghiên cứu ảnh hưởng chính sách: tăng thuế, chiến dịch truyền thông. BMJ 2004 (tóm tắt): người sinh 1900–1930 hút thuốc lá điếu liên tục chết sớm hơn trung bình khoảng 10 năm; bỏ ở tuổi 60, 50, 40, 30 được khoảng 3, 6, 9, 10 năm tuổi thọ. NBC News 2004: 34.439 bác sĩ; Doll dự tính chỉ năm năm; khoảng hai phần ba nam giới sinh thập niên 1920 hút thuốc liên tục đã chết vì thói quen này, và Peto nói chưa ai từng thấy một nhóm dân số như vậy; Doll hút 19 năm và bỏ năm 37 tuổi khi thấy kết quả nghiên cứu đầu tiên. CBS News 2005: nghiên cứu năm 1950 với khoảng 700 bệnh nhân ung thư phổi, kết luận hút thuốc là “a cause, and a major cause”; xác nhận năm 1954; khoảng 80% người lớn Anh hút thuốc năm 1954, 26% năm 2005; Doll cũng nghiên cứu loét dạ dày (peptic ulcer). Kiến thức phổ thông: tử vong vì ung thư phổi tăng nhanh ở Anh đầu thế kỷ 20; khói vào phổi, thức ăn vào dạ dày; hút thuốc ảnh hưởng tim và máu. Câu “Nhiều người không tin họ” là tóm tắt bối cảnh (nghiên cứu năm 1954 được làm để xác nhận). Câu cuối đoạn 9 về bác sĩ ngày nay là nhận xét chung của bài.',
+  note: 'RETOLD 2026-12-26: kể lại thành chuyện từ các nguồn đã ghi, không thêm chi tiết ngoài nguồn. Embryo Project (ASU): nghiên cứu 1951–2001 của Đại học Oxford; Doll và Hill khởi xướng; nghiên cứu cuối thập niên 1940 so sánh bệnh nhân ung thư phổi với bệnh nhân khác dẫn đến báo cáo năm 1950; chọn bác sĩ vì họ phải giữ đăng ký hành nghề nên dễ theo dõi, và được cho là tự khai đúng; tháng 10/1951 gửi 59.600 bản câu hỏi, nhận 41.024 thư trả lời (34.866 nam); câu hỏi về việc hút, lượng hút, tuổi bắt đầu, tẩu hay điếu; nghiên cứu chính chỉ với nam (bài viết “khoảng 34.000”; nguồn ghi 34.439 hoặc 34.866); các đợt khảo sát tiếp theo, đợt cuối năm 2001; kết quả sơ bộ năm 1954; báo cáo năm 1956: hút thuốc làm tăng ung thư phổi ở mọi nhóm tuổi, cùng bệnh hô hấp khác và huyết khối mạch vành (bài viết đơn giản là “cơn đau tim, khi máu không thể chảy qua tim”); người hút ít và không hút có nhiều khả năng sống đến nhóm tuổi già nhất; thuốc lá điếu nguy cơ bệnh phổi cao hơn tẩu; nghiên cứu ảnh hưởng chính sách: tăng thuế, chiến dịch truyền thông. BMJ 2004 (tóm tắt): người sinh 1900–1930 hút thuốc lá điếu liên tục chết sớm hơn trung bình khoảng 10 năm; bỏ ở tuổi 60, 50, 40, 30 được khoảng 3, 6, 9, 10 năm tuổi thọ. NBC News 2004: 34.439 bác sĩ; Doll dự tính chỉ năm năm; khoảng hai phần ba nam giới sinh thập niên 1920 hút thuốc liên tục đã chết vì thói quen này, và Peto nói chưa ai từng thấy một nhóm dân số như vậy; Doll hút 19 năm và bỏ năm 37 tuổi khi thấy kết quả nghiên cứu đầu tiên. CBS News 2005: nghiên cứu năm 1950 với khoảng 700 bệnh nhân ung thư phổi, kết luận hút thuốc là “a cause, and a major cause”; xác nhận năm 1954; khoảng 80% người lớn Anh hút thuốc năm 1954, 26% năm 2005; Doll cũng nghiên cứu loét dạ dày (peptic ulcer). Kiến thức phổ thông: tử vong vì ung thư phổi tăng nhanh ở Anh đầu thế kỷ 20; khói vào phổi, thức ăn vào dạ dày; hút thuốc ảnh hưởng tim và máu. Câu “Nhiều người không tin họ” là tóm tắt bối cảnh (nghiên cứu năm 1954 được làm để xác nhận). Câu cuối đoạn 9 về bác sĩ ngày nay là nhận xét chung của bài.',
   verified: '2026-11-14'
 });

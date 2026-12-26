@@ -1323,3 +1323,9 @@ Yêu cầu của chủ dự án và cách làm:
 
 - Chọn bằng một phép đo đơn giản (tỷ lệ câu có năm, “for example”, “today”, so với câu hỏi và câu ngắn): a2-p2-02, 03, 05, 09, 13, 15, 17, 24, 25, 27. Các bài này có đoạn cuối chỉ gồm câu nhét từ ôn (ví dụ “A male or a female player can also get hurt in the ankle…”); nay từ ôn nằm trong chính câu chuyện.
 - Cách làm như mục 139: chỉ dùng chi tiết đã có nguồn trong `note`, giữ câu hỏi và nhiệm vụ.
+
+## 143. v0.62: mười A2 và ba B1 nữa được kể lại (2026-12-26)
+
+- A2: a2-p1-13, a2-p2-06, 07, 08, 10, 14, 16, 22, 23, 26. B1: b1-p1-35, 38, 45. Chọn theo một phép đo mới: đoạn nào có hơn một phần tám số chữ là từ mục tiêu thì thường là đoạn viết ra chỉ để nhét từ (hay gặp nhất ở đoạn cuối bài).
+- Dữ kiện chỉ lấy từ bản cũ và ghi chú nguồn của bài. Câu hỏi nào hỏi điều không còn trong bài thì sửa câu hỏi theo bài mới (a2-p1-13, a2-p2-08).
+- Sửa câu kể lại của a2-p1-04: vụ kiện kết thúc bằng thỏa thuận, không phải bằng phán quyết của tòa.

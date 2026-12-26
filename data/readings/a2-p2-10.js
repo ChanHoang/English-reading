@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p2-10', level: 'A2', pass: 2, n: 10,
+  id: 'a2-p2-10', level: 'A2', pass: 2, n: 10, rev: 2,
   title: 'The Nurse in the Sky',
   image: { q: 'Ellen Church stewardess 1930', auto: true },
   topic: 'work', era: '1930', year: 1930, region: 'USA',
@@ -7,65 +7,68 @@ EI.reading({
   targets: ['airline', 'pilot', 'passenger', 'flying', 'uniform', 'weight', 'height', 'single', 'marry', 'employ', 'employer', 'employee', 'salary', 'pay', 'request', 'permission', 'offer', 'apply', 'schedule', 'nervous', 'scared', 'stress', 'working'],
   text: [
     [
-      ["Ellen Church was born in 1904 in Cresco, a small town in Iowa.", "Ellen Church sinh năm 1904 ở Cresco, một thị trấn nhỏ ở bang Iowa."],
-      ["She studied {nursing}, and in 1926, she finished her {degree} at the University of Minnesota.", "Bà học ngành điều dưỡng, và năm 1926 tốt nghiệp Đại học Minnesota."],
-      ["Then she worked as a nurse at a hospital in San Francisco.", "Sau đó bà làm y tá ở một bệnh viện tại San Francisco."],
-      ["But she had another {dream}: she loved planes, so she took lessons and got a {pilot}’s license.", "Nhưng bà còn một ước mơ khác: bà mê máy bay, nên đã đi học và lấy bằng phi công."]
+      ["Ellen Church was a nurse in San Francisco, but she had another dream.", "Ellen Church là y tá ở San Francisco, nhưng cô có một giấc mơ khác."],
+      ["She loved planes, so she took lessons and got a {pilot}’s license.", "Cô mê máy bay, nên đã đi học lái và lấy bằng phi công."],
+      ["In 1930, she went to an {airline}, Boeing Air Transport, with a simple {request}: she wanted to fly its planes.", "Năm 1930, cô tới một hãng hàng không, Boeing Air Transport, với một yêu cầu đơn giản: cô muốn lái máy bay của họ."],
+      ["The answer was no, because the {airline} {employed=employ} only men as {pilots=pilot}.", "Câu trả lời là không, vì hãng chỉ thuê nam làm phi công."],
+      ["Most people would go home after that.", "Phần lớn mọi người sẽ ra về sau câu đó."],
+      ["Ellen Church had a second {request}.", "Ellen Church còn một yêu cầu thứ hai."]
     ],
     [
-      ["In 1930, she went to an {airline}, Boeing Air Transport, and made a {request}: she wanted to fly its planes.", "Năm 1930, bà đến một hãng hàng không, Boeing Air Transport, và đưa ra một đề nghị: bà muốn lái máy bay của hãng."],
-      ["The answer was no, because the {airline} {employed=employ} only men as {pilots=pilot}.", "Câu trả lời là không, vì hãng chỉ thuê đàn ông làm phi công."],
-      ["So she had a different idea.", "Vì vậy bà có một ý tưởng khác."],
-      ["At that time, many people were {scared} of planes, and a {flying} machine was still new and {strange} for them.", "Thời đó, nhiều người sợ máy bay, và một cỗ máy biết bay vẫn còn mới lạ với họ."],
-      ["Many {passengers=passenger} were {nervous}, and some felt sick in the air.", "Nhiều hành khách lo lắng, và có người bị say khi bay."],
-      ["Church {offered=offer} her skills as a nurse: a nurse on the plane could calm the {nervous} {passengers=passenger} and help the sick ones.", "Church đề nghị dùng kỹ năng điều dưỡng của mình: một y tá trên máy bay có thể làm hành khách lo lắng bình tĩnh lại và chăm sóc người bị say."]
+      ["At that time, a {flying} machine was still new, and many people were {scared} of planes.", "Lúc đó, cỗ máy bay được vẫn còn mới lạ, và nhiều người sợ máy bay."],
+      ["Many {passengers=passenger} were {nervous}, and some felt sick in the air.", "Nhiều hành khách lo lắng, và vài người say khi bay."],
+      ["Church {offered=offer} her skills: a nurse on the plane could help the sick {passengers=passenger} and calm the {nervous} ones.", "Church đề nghị dùng kỹ năng của mình: một y tá trên máy bay có thể giúp hành khách bị say và trấn an những người lo lắng."],
+      ["The manager liked it, and the head office gave {permission} for a test of three months.", "Người quản lý thích ý này, và trụ sở cho phép thử ba tháng."],
+      ["But she could not do it alone.", "Nhưng một mình cô thì không làm được."],
+      ["Church found seven other nurses, and the {airline} {employed=employ} all eight.", "Church tìm thêm bảy y tá, và hãng thuê cả tám người."],
+      ["Together they were called “the Original Eight.”", "Họ được gọi chung là “Bộ tám đầu tiên”."]
     ],
     [
-      ["A {manager} in San Francisco liked the idea, and the head office gave {permission} for a test of three months.", "Một người quản lý ở San Francisco thích ý tưởng này, và văn phòng chính cho phép thử nghiệm ba tháng."],
-      ["Church had to find seven other nurses, and the {airline} {employed=employ} all eight of them.", "Church phải tìm thêm bảy y tá khác, và hãng đã thuê cả tám người."],
-      ["Together they were called “the Original Eight.”", "Họ được gọi chung là “Tám người đầu tiên”."],
-      ["The rules were strict.", "Các quy định rất khắt khe."],
-      ["To {apply}, a woman had to be a nurse, under 25 years old and {single}.", "Để nộp đơn, một phụ nữ phải là y tá, dưới 25 tuổi và độc thân."],
-      ["Her {weight} could not be more than 115 pounds, about 52 kilograms.", "Cân nặng không được quá 115 pound, khoảng 52 kg."],
-      ["Her {height} could not be more than 5 feet 4 inches, about 163 centimeters.", "Chiều cao không được quá 5 feet 4 inch, khoảng 163 cm."],
-      ["Why the {weight} and {height} rules?", "Vì sao lại có quy định về cân nặng và chiều cao?"],
-      ["The planes were small, and every kilogram was important.", "Máy bay khi đó nhỏ, và từng ki-lô-gam đều quan trọng."]
+      ["The rules were strict.", "Các quy định rất nghiêm."],
+      ["To {apply}, a woman had to be a nurse, under 25 years old and {single}.", "Để ứng tuyển, một phụ nữ phải là y tá, dưới 25 tuổi và độc thân."],
+      ["Her {weight} could not be more than 52 kilograms, and her {height} could not be more than 163 centimeters.", "Cân nặng không quá 52 ki-lô-gam, và chiều cao không quá 163 xăng-ti-mét."],
+      ["Why all these numbers?", "Sao lại có những con số này?"],
+      ["The planes were small, and every kilogram was important.", "Máy bay rất nhỏ, và từng ki-lô-gam đều quan trọng."]
     ],
     [
-      ["On May 15, 1930, Ellen Church flew from Oakland, California, to Chicago on a Boeing 80A.", "Ngày 15 tháng 5 năm 1930, Ellen Church bay từ Oakland, California, đến Chicago trên một chiếc Boeing 80A."],
+      ["On May 15, 1930, Ellen Church put on her {uniform} and flew from Oakland to Chicago.", "Ngày 15 tháng 5 năm 1930, Ellen Church mặc đồng phục và bay từ Oakland tới Chicago."],
+      ["She became the first woman to work as a stewardess on a plane.", "Cô trở thành người phụ nữ đầu tiên làm tiếp viên trên máy bay."],
       ["The {schedule} was long: the trip took about 20 hours, with 13 stops.", "Lịch trình rất dài: chuyến đi mất khoảng 20 giờ, với 13 lần dừng."],
-      ["She became the first woman to work as a stewardess on a plane.", "Bà trở thành người phụ nữ đầu tiên làm tiếp viên trên máy bay."],
-      ["The {pay} was 125 dollars a month for 100 hours of flight.", "Tiền công là 125 đô la một tháng cho 100 giờ bay."],
-      ["For that {salary}, the {working} day was long, and the job was not only about {care}.", "Với mức lương đó, ngày làm việc rất dài, và công việc không chỉ là chăm sóc."],
-      ["The stewardesses took tickets, carried bags and helped to put fuel in the plane.", "Các nữ tiếp viên soát vé, mang hành lý và giúp đổ nhiên liệu cho máy bay."],
-      ["They also gave out lunch, cleaned the cabin and checked the bolts on the {seats=seat}.", "Họ còn phát bữa trưa, dọn khoang và kiểm tra bu lông trên ghế."],
-      ["Sometimes they even helped the {pilots=pilot} push the planes into the hangar.", "Đôi khi họ còn giúp phi công đẩy máy bay vào nhà chứa."],
-      ["It was a job with a lot of {stress}, but they did it in a neat {uniform}, with a {smile}.", "Đó là một công việc nhiều áp lực, nhưng họ làm trong bộ đồng phục chỉnh tề, với nụ cười."]
+      ["And a stewardess did not only smile and look after people.", "Và tiếp viên không chỉ mỉm cười và chăm sóc khách."],
+      ["She took the tickets, carried the bags and gave out lunch.", "Cô soát vé, mang hành lý và phát bữa trưa."],
+      ["She checked the bolts on the seats, and she cleaned the cabin.", "Cô kiểm tra bu lông trên ghế, và dọn khoang."],
+      ["She helped to put fuel in the plane, and sometimes she even helped the {pilots=pilot} push it into the hangar.", "Cô giúp đổ nhiên liệu, và đôi khi còn giúp phi công đẩy máy bay vào nhà chứa."],
+      ["It was a job with a lot of {stress}, and all in a clean {uniform}.", "Đó là một công việc nhiều áp lực, và tất cả trong bộ đồng phục sạch sẽ."],
+      ["The {working} day was very long.", "Ngày làm việc rất dài."],
+      ["And the {pay}?", "Còn tiền lương?"],
+      ["The {pay} was 125 dollars a month for 100 hours of flight.", "Tiền lương là 125 đô la một tháng cho 100 giờ bay."]
     ],
     [
-      ["The test worked, and other {airlines=airline} started to hire women for the cabin.", "Cuộc thử nghiệm thành công, và các hãng hàng không khác bắt đầu thuê phụ nữ làm việc trong khoang."],
-      ["By October 1933, there were 100 of them at three {airlines=airline}.", "Đến tháng 10 năm 1933, đã có 100 người như vậy ở ba hãng."],
-      ["For many years, an {employer} usually wanted nurses, because nurses knew how to look after people.", "Trong nhiều năm, các hãng thường muốn tuyển y tá, vì y tá biết cách chăm sóc người khác."],
-      ["That rule ended during the Second World War, when the {army} needed every nurse.", "Quy định đó chấm dứt trong Chiến tranh thế giới thứ hai, khi quân đội cần mọi y tá."],
-      ["Other rules {lasted=last} longer: for decades, many {airlines=airline} did not let a stewardess stay in the job after she {married=marry}.", "Những quy định khác kéo dài hơn: trong nhiều thập kỷ, nhiều hãng không cho tiếp viên làm tiếp sau khi kết hôn."],
-      ["She had to be {single}, and if she wanted to {marry}, she had to leave.", "Cô phải độc thân, và nếu muốn kết hôn, cô phải nghỉ việc."]
+      ["The test worked, and other {airlines=airline} started to hire women for the cabin.", "Đợt thử thành công, và các hãng khác bắt đầu tuyển phụ nữ làm tiếp viên."],
+      ["By October 1933, there were 100 of these women at three {airlines=airline}.", "Tới tháng 10 năm 1933, đã có 100 phụ nữ như vậy ở ba hãng."],
+      ["But the rules stayed with them.", "Nhưng các quy định vẫn theo họ."],
+      ["At first, an {employer} usually wanted nurses, but that ended in the Second World War, when the army needed every nurse.", "Lúc đầu, bên tuyển thường muốn y tá, nhưng điều đó chấm dứt trong Thế chiến thứ hai, khi quân đội cần mọi y tá."],
+      ["Other rules lasted longer.", "Những quy định khác kéo dài hơn."],
+      ["For many years, a stewardess had to be {single}.", "Trong nhiều năm, tiếp viên phải độc thân."],
+      ["If she wanted to {marry}, she had to leave.", "Nếu muốn lấy chồng, cô phải nghỉ việc."],
+      ["To {marry} or to fly: she could not have both.", "Lấy chồng hay bay: không thể có cả hai."]
     ],
     [
-      ["Ellen Church did not fly for long.", "Ellen Church không bay được lâu."],
-      ["After about 18 months, she was hurt in a car {accident}, and her {flying} career ended.", "Sau khoảng 18 tháng, bà bị thương trong một tai nạn ô tô, và sự nghiệp bay của bà chấm dứt."],
-      ["Today, her hometown has an airport called Ellen Church Field.", "Ngày nay, quê hương bà có một sân bay mang tên Ellen Church Field."],
-      ["Flight attendants are now important {employees=employee} of every {airline}, men and women, and the rules about {weight}, age and marriage are gone.", "Tiếp viên hàng không giờ là những nhân viên quan trọng của mọi hãng bay, cả nam lẫn nữ, và những quy định về cân nặng, tuổi tác và hôn nhân đã không còn."],
-      ["Each {employee} gets a {salary}, a {uniform}, and a lot of {training} for safety, and {working} hours have rules, too.", "Mỗi nhân viên được nhận lương, đồng phục và được huấn luyện nhiều về an toàn, và giờ làm việc cũng có quy định."],
-      ["When you are {nervous} or {scared} on a plane, they are still the people who help you.", "Khi bạn lo lắng hay sợ hãi trên máy bay, họ vẫn là những người giúp bạn."],
-      ["That is just what Ellen Church {offered=offer} to do in 1930.", "Đó đúng là điều Ellen Church đã đề nghị làm năm 1930."],
-      ["Her {request} to be a {pilot} failed, but her second idea changed air travel.", "Đề nghị được làm phi công của bà thất bại, nhưng ý tưởng thứ hai của bà đã thay đổi việc đi lại bằng máy bay."],
-      ["Today, a woman can {apply} to be a {pilot}, too, and no {employer} needs anyone’s {permission} to hire her.", "Ngày nay, phụ nữ cũng có thể nộp đơn làm phi công, và không hãng nào cần ai cho phép mới được thuê cô ấy."],
-      ["The {schedule} of a modern {passenger} flight is also much shorter: Oakland to Chicago now takes about four hours.", "Lịch bay của chuyến bay chở khách hiện đại cũng ngắn hơn nhiều: Oakland đến Chicago giờ chỉ khoảng bốn giờ."],
-      ["And the {pay} for a flight attendant is very different from 125 dollars a month.", "Và tiền công của tiếp viên rất khác 125 đô la một tháng."],
-      ["The {stress} of the job is still real, though, {especially} on long flights.", "Dù vậy, áp lực của công việc vẫn có thật, nhất là trên những chuyến bay dài."]
+      ["Ellen Church did not fly for long: after about 18 months, she was hurt in a car accident.", "Ellen Church không bay được lâu: sau khoảng 18 tháng, cô bị thương trong một tai nạn ô tô."],
+      ["Her {flying} days were over.", "Những ngày bay của cô kết thúc."],
+      ["Today, her hometown has an airport with her name, and the rules about {weight}, age and marriage are gone.", "Ngày nay, quê cô có một sân bay mang tên cô, và các quy định về cân nặng, tuổi và hôn nhân đã không còn."],
+      ["A flight attendant today is an important {employee}, and it can be a man or a woman, {single} or not.", "Tiếp viên ngày nay là một nhân viên quan trọng, có thể là nam hay nữ, độc thân hay không."],
+      ["Every {employee} gets a {salary}, a lot of training for safety, and rules about {working} hours.", "Mỗi nhân viên có lương, được đào tạo nhiều về an toàn, và có quy định về giờ làm việc."],
+      ["Women can {apply} to be {pilots=pilot}, too, and no {employer} needs anyone’s {permission} to say yes.", "Phụ nữ cũng có thể ứng tuyển làm phi công, và không bên tuyển nào cần ai cho phép để đồng ý."],
+      ["The {salary} is very different from 125 dollars a month.", "Tiền lương khác xa con số 125 đô la một tháng."],
+      ["The {schedule} is much shorter: Oakland to Chicago now takes about four hours.", "Lịch bay ngắn hơn nhiều: từ Oakland tới Chicago giờ chỉ mất khoảng bốn giờ."],
+      ["But the {stress} is still real, especially on long flights.", "Nhưng áp lực vẫn có thật, nhất là trên các chuyến bay dài."],
+      ["So if you are ever {nervous} or {scared} on a plane, look at the person in {uniform} who brings your water.", "Vậy nếu có lúc bạn lo lắng trên máy bay, hãy nhìn người mặc đồng phục mang nước cho bạn."],
+      ["It does not matter what {height} that person is, or what {weight}.", "Người đó cao bao nhiêu, nặng bao nhiêu, đều không quan trọng."],
+      ["To look after you up there is just what Ellen Church {offered=offer} to do in 1930, after somebody said no.", "Chăm sóc bạn trên ấy đúng là điều Ellen Church đề nghị làm năm 1930, sau khi có người nói không."]
     ]
   ],
-  gloss: { nursing: 'ngành điều dưỡng', nurse: 'y tá', nurses: 'y tá', license: 'giấy phép, bằng', 'pilot’s': 'của phi công', skills: 'kỹ năng', calm: 'làm bình tĩnh', strict: 'khắt khe', pounds: 'pound (đơn vị cân, khoảng 0,45 kg)', inches: 'inch (khoảng 2,5 cm)', feet: 'feet (khoảng 30 cm)', centimeters: 'xen-ti-mét', kilogram: 'ki-lô-gam', kilograms: 'ki-lô-gam', stewardess: 'nữ tiếp viên hàng không', stewardesses: 'nữ tiếp viên hàng không', fuel: 'nhiên liệu', cabin: 'khoang hành khách', bolts: 'bu lông', hangar: 'nhà chứa máy bay', neat: 'chỉnh tề, gọn gàng', hire: 'thuê', decades: 'thập kỷ', career: 'sự nghiệp', hometown: 'quê nhà', attendants: 'tiếp viên (flight attendant = tiếp viên hàng không)', marriage: 'hôn nhân', safety: 'sự an toàn', 'anyone’s': 'của bất kỳ ai', though: 'tuy nhiên', attendant: 'tiếp viên' },
+  gloss: { 'nurse': 'y tá', 'nurses': 'y tá', 'license': 'giấy phép, bằng', 'skills': 'kỹ năng', 'calm': 'làm bình tĩnh', 'strict': 'khắt khe', 'centimeters': 'xen-ti-mét', 'kilogram': 'ki-lô-gam', 'kilograms': 'ki-lô-gam', 'stewardess': 'nữ tiếp viên hàng không', 'fuel': 'nhiên liệu', 'cabin': 'khoang hành khách', 'bolts': 'bu lông', 'hangar': 'nhà chứa máy bay', 'hometown': 'quê nhà', 'marriage': 'hôn nhân', 'safety': 'sự an toàn', 'anyone’s': 'của bất kỳ ai', 'attendant': 'tiếp viên' },
   grammar: [
     ['past-simple', 'she took lessons and got a pilot’s license'],
     ['passive', 'Together they were called “the Original Eight.”'],
@@ -78,7 +81,7 @@ EI.reading({
   practice: [
     { t: 'mc', k: 'c:main', q: 'What is the story mainly about?', o: [['How a nurse became the first woman to work as a stewardess on a plane', 'Đúng: Ellen Church và “the Original Eight” năm 1930 — “She became the first woman to work as a stewardess on a plane.”'], ['How to become a pilot', 'Sai: bà muốn làm phi công nhưng bị từ chối; bài kể bà trở thành tiếp viên.'], ['The history of Boeing planes, from the first one to the planes of today', 'Sai: chiếc Boeing 80A chỉ là một chi tiết của chuyến bay đầu tiên.']], a: 0, why: 'Bài kể Ellen Church và “Tám người đầu tiên” năm 1930.', ref: 'She became the first woman to work as a stewardess on a plane.' },
     { t: 'mc', k: 'c:pilot', q: 'Why did the airline say no to her first request?', o: [['It employed only men as pilots.', 'Đúng: “because the airline employed only men as pilots.”'], ['She did not have a license.', 'Sai: bà có bằng — “took lessons and got a pilot’s license”.'], ['She was too old.', 'Sai: “dưới 25 tuổi” là điều kiện tuyển tiếp viên sau này, không phải lý do từ chối bà làm phi công.']], a: 0, why: 'Hãng chỉ thuê đàn ông làm phi công, dù bà có bằng.', ref: 'the airline employed only men as pilots' },
-    { t: 'mc', k: 'c:nurse', q: 'Why did Church think a nurse could help on a plane?', o: [['Many passengers were nervous or scared, and some felt sick.', 'Đúng: y tá có thể “calm the nervous passengers and help the sick ones”.'], ['Pilots often got sick.', 'Sai: bài nói HÀNH KHÁCH bị say, không phải phi công.'], ['Nurses were strong, so they could help the pilots push the planes.', 'Sai: đẩy máy bay vào nhà chứa là việc phụ họ phải làm sau này, không phải lý do Church đưa ra.']], a: 0, why: 'Hành khách sợ, lo lắng, có người bị say; y tá có thể giúp họ.', ref: 'Many passengers were nervous, and some felt sick in the air.' },
+    { t: 'mc', k: 'c:nurse', q: 'Why did Church think a nurse could help on a plane?', o: [['Many passengers were nervous or scared, and some felt sick.', 'Đúng: y tá có thể “help the sick passengers and calm the nervous ones”.'], ['Pilots often got sick.', 'Sai: bài nói HÀNH KHÁCH bị say, không phải phi công.'], ['Nurses were strong, so they could help the pilots push the planes.', 'Sai: đẩy máy bay vào nhà chứa là việc phụ họ phải làm sau này, không phải lý do Church đưa ra.']], a: 0, why: 'Hành khách sợ, lo lắng, có người bị say; y tá có thể giúp họ.', ref: 'Many passengers were nervous, and some felt sick in the air.' },
     { t: 'mc', k: 'c:weight', q: 'Why were there rules about weight and height?', o: [['The planes were small, and every kilogram was important.', 'Đúng: “The planes were small, and every kilogram was important.”'], ['Stewardesses had to carry very heavy bags up the stairs.', 'Sai: họ có mang hành lý, nhưng lý do của quy định là máy bay nhỏ.'], ['The airline wanted only young, single women.', 'Sai vì chỉ đúng một phần: quy định có yêu cầu dưới 25 tuổi và độc thân, nhưng lý do của quy định cân nặng, chiều cao là máy bay nhỏ — ký nào cũng quan trọng.']], a: 0, why: '“The planes were small, and every kilogram was important.”', ref: 'The planes were small, and every kilogram was important.' },
     { t: 'mc', k: 'c:infer', q: 'What does the story tell us about the rule that a stewardess had to be single?', o: [['It was unfair to women, and it is gone today.', 'Đúng: muốn kết hôn thì phải nghỉ việc; ngày nay “the rules about weight, age and marriage are gone”.'], ['It is still a rule at every airline.', 'Sai: quy định này đã bị bỏ — “are gone”.'], ['It helped the planes fly faster.', 'Sai: chỉ quy định cân nặng mới liên quan đến máy bay; chuyện kết hôn thì không.']], a: 0, why: 'Nhiều hãng bắt tiếp viên nghỉ khi kết hôn; ngày nay quy định này không còn.', ref: 'the rules about weight, age and marriage are gone' },
     { t: 'order', k: 'c:sequence', a: 'The schedule was long: the trip took about 20 hours, with 13 stops.', why: 'Dấu hai chấm (:) giới thiệu phần giải thích.', ref: 'The schedule was long: the trip took about 20 hours, with 13 stops.' },
@@ -103,6 +106,6 @@ EI.reading({
     { t: 'FAA — Ellen Church and the Advent of the Sky Girls (PDF)', u: 'https://www.faa.gov/sites/faa.gov/files/about/history/pioneers/Ellen_Church_and_the_Advent_of_the_Sky_Girls.pdf' },
     { t: 'View from the Wing — 90 Years Ago Today A Woman Flew As A Flight Attendant For The First Time', u: 'https://viewfromthewing.com/90-years-ago-today-a-woman-flew-as-a-flight-attendant-for-the-first-time/' }
   ],
-  note: 'FAA: sinh 1904 ở Cresco, Iowa; bằng điều dưỡng Đại học Minnesota năm 1926; làm y tá ở French Hospital, San Francisco, học bay và có bằng phi công tư nhân; Boeing Air Transport chỉ thuê phi công nam nên bà xin làm tiếp viên; quản lý khu vực San Francisco (FAA viết “Steve Simpson”, các nguồn khác viết “Stimpson”, nên bài không nêu tên) thuê bà sau khi bà lập luận kỹ năng điều dưỡng giúp hành khách bớt sợ; trụ sở duyệt thử nghiệm ba tháng, bảo bà tuyển thêm bảy y tá; ngày 15/5/1930; yêu cầu: y tá, không quá 115 pound, không cao quá 5 feet 4 inch, độc thân, dưới 25 tuổi; 125 đô la/tháng cho 100 giờ bay; nhiệm vụ: chăm sóc khách ốm và sợ, soát vé, chất hành lý, giúp đổ nhiên liệu, phát bữa trưa, dọn khoang, siết bu lông ghế; tháng 10/1933 có 100 nữ tiếp viên ở ba hãng; yêu cầu y tá chấm dứt trong Thế chiến II; năm 1945 có công đoàn tiếp viên đầu tiên. View from the Wing: chuyến Boeing 80A Oakland–Chicago, khoảng 20 giờ, 13 điểm dừng; “original eight”; giúp phi công đẩy máy bay vào nhà chứa; sự nghiệp kết thúc sau khoảng 18 tháng vì tai nạn ô tô; sân bay Ellen Church Field ở Cresco. Kiến thức phổ thông: nhiều hãng Mỹ từng bắt tiếp viên nghỉ việc khi kết hôn (đến khoảng thập niên 1960–1970); tiếp viên mặc đồng phục; ngày nay có cả nam và nữ tiếp viên; Oakland–Chicago bay thẳng khoảng 4 giờ. Lý do quy định cân nặng (máy bay nhỏ) là cách giải thích phổ biến, không có trong hai nguồn đã đọc.',
+  note: 'RETOLD 2026-12-26: kể lại thành chuyện từ các nguồn đã ghi, không thêm chi tiết ngoài nguồn. FAA: sinh 1904 ở Cresco, Iowa; bằng điều dưỡng Đại học Minnesota năm 1926; làm y tá ở French Hospital, San Francisco, học bay và có bằng phi công tư nhân; Boeing Air Transport chỉ thuê phi công nam nên bà xin làm tiếp viên; quản lý khu vực San Francisco (FAA viết “Steve Simpson”, các nguồn khác viết “Stimpson”, nên bài không nêu tên) thuê bà sau khi bà lập luận kỹ năng điều dưỡng giúp hành khách bớt sợ; trụ sở duyệt thử nghiệm ba tháng, bảo bà tuyển thêm bảy y tá; ngày 15/5/1930; yêu cầu: y tá, không quá 115 pound, không cao quá 5 feet 4 inch, độc thân, dưới 25 tuổi; 125 đô la/tháng cho 100 giờ bay; nhiệm vụ: chăm sóc khách ốm và sợ, soát vé, chất hành lý, giúp đổ nhiên liệu, phát bữa trưa, dọn khoang, siết bu lông ghế; tháng 10/1933 có 100 nữ tiếp viên ở ba hãng; yêu cầu y tá chấm dứt trong Thế chiến II; năm 1945 có công đoàn tiếp viên đầu tiên. View from the Wing: chuyến Boeing 80A Oakland–Chicago, khoảng 20 giờ, 13 điểm dừng; “original eight”; giúp phi công đẩy máy bay vào nhà chứa; sự nghiệp kết thúc sau khoảng 18 tháng vì tai nạn ô tô; sân bay Ellen Church Field ở Cresco. Kiến thức phổ thông: nhiều hãng Mỹ từng bắt tiếp viên nghỉ việc khi kết hôn (đến khoảng thập niên 1960–1970); tiếp viên mặc đồng phục; ngày nay có cả nam và nữ tiếp viên; Oakland–Chicago bay thẳng khoảng 4 giờ. Lý do quy định cân nặng (máy bay nhỏ) là cách giải thích phổ biến, không có trong hai nguồn đã đọc.',
   verified: '2026-11-14'
 });

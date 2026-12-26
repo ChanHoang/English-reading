@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p2-07', level: 'A2', pass: 2, n: 7,
+  id: 'a2-p2-07', level: 'A2', pass: 2, n: 7, rev: 2,
   title: 'A Wheel Bigger Than Paris',
   image: { q: 'Ferris Wheel 1893 Chicago', auto: true },
   topic: 'engineering', era: '1893', year: 1893, region: 'USA',
@@ -7,66 +7,72 @@ EI.reading({
   targets: ['wheel', 'ride', 'engine', 'vehicle', 'enormous', 'structure', 'round', 'owner', 'businessman', 'designer', 'director', 'lucky', 'look', 'bright', 'circle', 'attractive', 'advertise', 'advertisement', 'advertising', 'drop', 'experience', 'major', 'poster'],
   text: [
     [
-      ["In 1889, Paris built the Eiffel Tower for a world’s fair, and people from every country came to see it.", "Năm 1889, Paris xây tháp Eiffel cho một hội chợ thế giới, và người từ khắp các nước đến xem."],
-      ["Four years later, it was Chicago’s turn, and the city wanted something even more {attractive}.", "Bốn năm sau, đến lượt Chicago, và thành phố muốn có thứ còn hấp dẫn hơn."],
-      ["Daniel Burnham, the {architect} and {director} of the work at the fair, asked {engineers=engineer} for something “novel, {original}, daring and unique.”", "Daniel Burnham, kiến trúc sư và người phụ trách công trình hội chợ, yêu cầu các kỹ sư làm ra thứ gì đó “mới lạ, độc đáo, táo bạo và có một không hai”."],
-      ["He did not want “little plans.”", "Ông không muốn những “kế hoạch nhỏ”."],
-      ["As {director}, Burnham had to say yes or no to every big plan.", "Là người phụ trách, Burnham phải đồng ý hay từ chối mọi kế hoạch lớn."]
+      ["In 1889, Paris built the Eiffel Tower, and people from every country came to see it.", "Năm 1889, Paris xây tháp Eiffel, và người từ mọi nước tới xem."],
+      ["Four years later, it was Chicago’s turn to have a big fair, and the city wanted something even more {attractive}.", "Bốn năm sau, tới lượt Chicago tổ chức hội chợ lớn, và thành phố muốn thứ gì đó còn hấp dẫn hơn."],
+      ["Daniel Burnham, the {director} of the work, asked engineers for something “novel, original, daring and unique.”", "Daniel Burnham, giám đốc công trình, yêu cầu các kỹ sư một thứ “mới lạ, độc đáo, táo bạo và có một không hai”."],
+      ["He did not want “little plans.”", "Ông không muốn “những kế hoạch nhỏ”."]
     ],
     [
-      ["George Ferris was a 33-year-old {engineer} from Pittsburgh, and his company checked the steel for the fair.", "George Ferris là một kỹ sư 33 tuổi đến từ Pittsburgh, và công ty của ông kiểm tra thép cho hội chợ."],
-      ["He worked with steel {structures=structure} for {bridges=bridge}, and he had a {bright} idea: an {enormous} {wheel} that could carry people up into the {sky}.", "Ông làm việc với kết cấu thép cho cầu, và ông có một ý tưởng sáng tạo: một vòng quay khổng lồ có thể đưa người lên trời."],
-      ["He drew it quickly, and the design was a bit like a bicycle {wheel}.", "Ông vẽ nó rất nhanh, và thiết kế trông hơi giống một bánh xe đạp."],
-      ["At first, Burnham said no; in his opinion, the {structure} was “too fragile.”", "Lúc đầu, Burnham từ chối; theo ông, kết cấu này “quá mỏng manh”."],
-      ["But the {designer} did not stop.", "Nhưng nhà thiết kế không bỏ cuộc."],
-      ["He was an {engineer}, not a {businessman}, but now he had to find money like one.", "Ông là kỹ sư, không phải doanh nhân, nhưng giờ ông phải đi tìm tiền như một doanh nhân."],
-      ["Ferris paid 25,000 dollars of his own money for safety studies, and other {engineers=engineer} supported his plan.", "Ferris tự bỏ 25.000 đô la cho các nghiên cứu an toàn, và các kỹ sư khác ủng hộ kế hoạch của ông."],
-      ["Local {businessmen=businessman} gave the money for the whole project, about 400,000 dollars, and in December 1892, the fair said yes.", "Các doanh nhân địa phương góp tiền cho cả dự án, khoảng 400.000 đô la, và tháng 12 năm 1892, hội chợ đồng ý."]
+      ["George Ferris, a 33-year-old engineer from Pittsburgh, had a {bright} idea.", "George Ferris, một kỹ sư 33 tuổi từ Pittsburgh, có một ý tưởng sáng."],
+      ["He worked with steel {structures=structure} for bridges, but this was not a bridge.", "Anh làm việc với các kết cấu thép cho cầu, nhưng đây không phải một cây cầu."],
+      ["It was an {enormous} {wheel} that could carry people up into the sky.", "Đó là một bánh xe khổng lồ có thể chở người lên trời."],
+      ["He drew it quickly, and it was a bit like the {wheel} of a bicycle.", "Anh vẽ nó rất nhanh, và nó trông hơi giống bánh xe đạp."],
+      ["The {director} took a {look} at the drawing.", "Vị giám đốc xem qua bản vẽ."],
+      ["At first, Burnham said no; in his opinion, the {structure} was “too fragile.”", "Lúc đầu Burnham từ chối; theo ông, kết cấu này “quá mong manh”."]
+    ],
+    [
+      ["But the {designer} did not stop.", "Nhưng nhà thiết kế không dừng lại."],
+      ["Ferris was not a {businessman}, but now he had to find money like one.", "Ferris không phải doanh nhân, nhưng giờ anh phải đi tìm tiền như một doanh nhân."],
+      ["First he paid 25,000 dollars of his own for safety studies.", "Trước tiên anh bỏ 25.000 đô la tiền túi để nghiên cứu độ an toàn."],
+      ["Then he went to one {businessman} after another, and they gave the rest, about 400,000 dollars.", "Rồi anh tìm tới hết doanh nhân này đến doanh nhân khác, và họ góp phần còn lại, khoảng 400.000 đô la."],
+      ["In December 1892, the fair finally said yes.", "Tháng 12 năm 1892, hội chợ cuối cùng cũng đồng ý."],
+      ["He had about six months.", "Anh có khoảng sáu tháng."]
     ],
     [
       ["The work was fast and hard.", "Công việc nhanh và vất vả."],
-      ["The {wheel} had more than 100,000 parts.", "Vòng quay có hơn 100.000 bộ phận."],
-      ["Its axle weighed about 46 tons.", "Trục của nó nặng khoảng 46 tấn."],
-      ["At that time, it was the biggest piece of steel that anyone in the United States had made in one piece.", "Khi đó, đó là khối thép đúc nguyên khối lớn nhất từng được làm ở Mỹ."],
-      ["Workers {lifted=lift} it onto two {towers=tower} 140 feet high.", "Công nhân nâng nó lên hai tòa tháp cao 140 feet."],
-      ["The {wheel} was 264 feet tall, and two steam {engines=engine} turned it.", "Vòng quay cao 264 feet, và hai động cơ hơi nước làm nó quay."],
-      ["Each {engine} had a {power} of 1,000 horsepower.", "Mỗi động cơ có công suất 1.000 mã lực."]
+      ["The {wheel} had more than 100,000 parts, and the biggest one weighed about 46 tons.", "Bánh xe có hơn 100.000 bộ phận, và bộ phận lớn nhất nặng khoảng 46 tấn."],
+      ["Workers lifted it onto two towers, 140 feet above the ground.", "Công nhân nâng nó lên hai tòa tháp, cao 140 feet so với mặt đất."],
+      ["Two steam {engines=engine} turned the {wheel}.", "Hai động cơ hơi nước quay bánh xe."],
+      ["Each {engine} had the power of 1,000 horses.", "Mỗi động cơ mạnh bằng 1.000 con ngựa."],
+      ["There were 36 cars, and each car could carry 60 people.", "Có 36 toa, và mỗi toa chở được 60 người."],
+      ["Today, a car is a {vehicle} on the road, but these cars were more like small rooms with windows.", "Ngày nay, “car” là phương tiện chạy trên đường, nhưng những “car” này giống căn phòng nhỏ có cửa sổ hơn."],
+      ["The whole thing was not a {vehicle} at all: it only turned in a {circle}.", "Cả cỗ máy này không phải phương tiện đi lại gì cả: nó chỉ quay vòng tròn."]
     ],
     [
-      ["There were 36 cars on the {wheel}, and each car could carry 60 people.", "Có 36 cabin trên vòng quay, và mỗi cabin chở được 60 người."],
-      ["Today, “car” usually means a {vehicle} on the road, but these cars were more like small rooms with windows.", "Ngày nay, “car” thường là một chiếc xe trên đường, nhưng những “car” này giống những căn phòng nhỏ có cửa sổ hơn."],
-      ["The whole thing was not a {vehicle} at all: it did not go anywhere; it only turned in a {circle}.", "Cả cỗ máy hoàn toàn không phải phương tiện: nó không đi đâu cả; nó chỉ quay tròn."],
       ["It opened on June 21, 1893.", "Nó mở cửa ngày 21 tháng 6 năm 1893."],
-      ["From far away, people saw a {round} shape above the fair, like a big {circle}.", "Từ xa, du khách thấy một hình tròn trên hội chợ, như một vòng tròn hoàn hảo."],
-      ["A {ride} cost 50 cents, the same as a ticket to the fair, and it took 20 minutes.", "Một lượt đi giá 50 xu, bằng giá vé vào hội chợ, và kéo dài 20 phút."],
-      ["At the {top}, people could take a long {look} at the city and Lake Michigan.", "Trên đỉnh, mọi người có thể ngắm thật lâu thành phố và hồ Michigan."],
-      ["At night, more than 3,000 lights made the {round} {wheel} {bright} and {attractive} against the dark {sky}.", "Ban đêm, hơn 3.000 bóng đèn làm vòng quay tròn sáng rực và hấp dẫn trên nền trời tối."],
-      ["In 19 weeks, more than 1.4 million people paid for a {ride}.", "Trong 19 tuần, hơn 1,4 triệu người đã trả tiền để đi."],
-      ["For most of them, it was a new {experience}: they had never seen their city from so high.", "Với hầu hết họ, đó là một trải nghiệm mới: họ chưa bao giờ nhìn thành phố mình từ trên cao như thế."]
+      ["From far away, people saw something {round} above the fair, 264 feet high.", "Từ xa, người ta thấy một vật tròn phía trên hội chợ, cao 264 feet."],
+      ["A {ride} cost 50 cents, the same as a ticket to the fair.", "Một lượt đi giá 50 xu, bằng vé vào hội chợ."],
+      ["For 20 minutes, people could take a long {look} at the city and Lake Michigan.", "Trong 20 phút, người ta có thể ngắm thành phố và hồ Michigan thật lâu."],
+      ["It was a new {experience}: most of them had never seen their city from so high.", "Đó là một trải nghiệm mới: phần lớn chưa từng thấy thành phố của mình từ trên cao như vậy."],
+      ["At night, more than 3,000 {bright} lights made a {circle} in the dark sky.", "Ban đêm, hơn 3.000 ngọn đèn sáng tạo thành một vòng tròn trên bầu trời tối."],
+      ["The {round} {wheel} was even more {attractive} than in the day.", "Bánh xe tròn còn hấp dẫn hơn cả ban ngày."],
+      ["In 19 weeks, more than 1.4 million people paid for a {ride}.", "Trong 19 tuần, hơn 1,4 triệu người mua vé đi."]
     ],
     [
-      ["The {wheel} was a {major} success, but Ferris was not {lucky}.", "Vòng quay thành công lớn, nhưng Ferris không may mắn."],
-      ["He believed that the fair did not give him and his investors their fair part of the money.", "Ông tin rằng hội chợ không chia cho ông và các nhà đầu tư phần tiền công bằng."],
-      ["He spent the next two years in court.", "Ông mất hai năm tiếp theo ở tòa án."],
-      ["During those years, his money {dropped=drop} fast.", "Trong những năm đó, tiền của ông vơi đi nhanh chóng."],
-      ["In 1896, he died of an {illness}, at the age of only 37, and he had no money left.", "Năm 1896, ông qua đời vì bệnh, khi mới 37 tuổi, và không còn tiền."],
-      ["The {wheel} moved to the next world’s fair, in St. Louis in 1904, and two years later, its {owners=owner} {destroyed=destroy} it with dynamite.", "Vòng quay được chuyển đến hội chợ thế giới tiếp theo ở St. Louis năm 1904, và hai năm sau, những người chủ của nó phá hủy nó bằng thuốc nổ."],
-      ["The {enormous} steel {wheel} {dropped=drop} to the {ground}, and workers sold it as old {metal}.", "Vòng quay thép khổng lồ đổ sập xuống đất, và công nhân bán nó như sắt vụn."]
+      ["It was a {major} success, and you would think that Ferris was now a rich man.", "Đó là một thành công lớn, và bạn sẽ nghĩ Ferris giờ đã giàu."],
+      ["He was not.", "Không hề."],
+      ["He believed that the fair did not give him his part of the money, and he spent two years in court.", "Anh tin rằng hội chợ không trả anh phần tiền của mình, và mất hai năm ở tòa."],
+      ["His money {dropped=drop} fast.", "Tiền của anh vơi đi rất nhanh."],
+      ["He was not {lucky} with his health, either.", "Anh cũng không may về sức khỏe."],
+      ["In 1896, he died of an illness, only 37 years old, with nothing left.", "Năm 1896, anh mất vì bệnh, mới 37 tuổi, chẳng còn lại gì."],
+      ["His {wheel} moved to another fair in St. Louis, and in 1906, its {owners=owner} destroyed it with dynamite.", "Bánh xe của anh chuyển tới một hội chợ khác ở St. Louis, và năm 1906, chủ của nó phá nó bằng thuốc nổ."],
+      ["The {enormous} {structure} {dropped=drop} to the ground, and workers sold it as old metal.", "Kết cấu khổng lồ đổ sập xuống đất, và công nhân bán nó như sắt vụn."]
     ],
     [
-      ["Ferris was not {lucky}, but his idea was.", "Ferris không may mắn, nhưng ý tưởng của ông thì có."],
-      ["{Owners=owner} of amusement parks, for example at Coney Island in New York, quickly made their own {wheels=wheel}.", "Chủ các khu vui chơi, ví dụ ở Coney Island, New York, nhanh chóng làm vòng quay của riêng họ."],
-      ["Today, almost every big amusement park has one, and we still call it a Ferris {wheel}.", "Ngày nay, gần như khu vui chơi lớn nào cũng có một chiếc, và chúng ta vẫn gọi nó là vòng đu quay Ferris (Ferris wheel)."],
-      ["Big {wheels=wheel} are also good for {advertising}.", "Những vòng quay lớn cũng rất tốt cho quảng cáo."],
-      ["Cities {advertise=advertise} them to tourists on a {poster} or in an {advertisement} online.", "Các thành phố quảng bá chúng với du khách trên áp phích hay trong mẩu quảng cáo trên mạng."],
-      ["Some companies pay to put their names on a famous {wheel}, because {advertising} there is seen by millions of people.", "Một số công ty trả tiền để đặt tên mình trên một vòng quay nổi tiếng, vì quảng cáo ở đó được hàng triệu người nhìn thấy."],
-      ["The next time you see an {advertisement} or a {poster} for a city with a big {wheel}, take a {look}.", "Lần tới khi bạn thấy một mẩu quảng cáo hay áp phích về một thành phố có vòng quay lớn, hãy nhìn kỹ."],
-      ["If the {ride} is {fun}, you can thank a {designer} who did not {accept} “too fragile” as an answer.", "Nếu chuyến đi vui, bạn có thể cảm ơn một nhà thiết kế không chấp nhận câu trả lời “quá mỏng manh”."],
-      ["He wanted to {advertise} his country’s engineering to the world.", "Ông muốn quảng bá ngành kỹ thuật của đất nước mình với thế giới."],
-      ["It was a {major} moment for engineering, and an {experience} that people still love.", "Đó là một khoảnh khắc quan trọng của ngành kỹ thuật, và là một trải nghiệm mà người ta vẫn yêu thích."]
+      ["Ferris was not {lucky}, but his idea was.", "Ferris không may mắn, nhưng ý tưởng của anh thì có."],
+      ["{Owners=owner} of parks, for example at Coney Island in New York, quickly made their own {wheels=wheel}.", "Chủ các công viên, chẳng hạn ở Coney Island tại New York, nhanh chóng làm vòng quay của riêng mình."],
+      ["We still call it a Ferris {wheel}.", "Ngày nay ta vẫn gọi nó là vòng quay Ferris."],
+      ["It is now part of every {major} amusement park.", "Giờ nó có mặt ở mọi công viên giải trí lớn."],
+      ["Cities {advertise} them to tourists on a {poster} or in an {advertisement} online.", "Các thành phố quảng cáo chúng với du khách trên áp phích hoặc trong một mẩu quảng cáo trên mạng."],
+      ["Some companies pay to {advertise} on the {wheel} itself.", "Vài công ty trả tiền để quảng cáo ngay trên vòng quay."],
+      ["The reason is simple: {advertising} there is seen by millions of people.", "Lý do rất đơn giản: quảng cáo ở đó được hàng triệu người nhìn thấy."],
+      ["So stop at the next {advertisement} or {poster} with a big {wheel}, and think of him.", "Vậy hãy dừng lại trước mẩu quảng cáo hay tấm áp phích tiếp theo có vòng quay lớn, và nghĩ tới anh."],
+      ["He was a {designer} who did not accept “too fragile” as an answer.", "Anh là một nhà thiết kế không chấp nhận câu trả lời “quá mong manh”."],
+      ["And if you have the money for a {ride}, go up: it is still a wonderful {experience}.", "Và nếu bạn có tiền mua một lượt đi, hãy lên thử: đó vẫn là một trải nghiệm tuyệt vời."],
+      ["If the {advertising} is true, you will see the whole city.", "Nếu quảng cáo nói đúng, bạn sẽ thấy cả thành phố."]
     ]
   ],
-  gloss: { 'world’s': 'của thế giới (world’s fair = hội chợ thế giới)', fair: 'hội chợ; công bằng', 'chicago’s': 'của Chicago', turn: 'lượt', novel: 'mới lạ', daring: 'táo bạo', unique: 'có một không hai', steel: 'thép', bicycle: 'xe đạp', fragile: 'mỏng manh, dễ vỡ', safety: 'sự an toàn', project: 'dự án', axle: 'trục (bánh xe)', weighed: 'nặng', tons: 'tấn', feet: 'feet (1 foot ≈ 30 cm)', steam: 'hơi nước', horsepower: 'mã lực', investors: 'nhà đầu tư', court: 'tòa án', dynamite: 'thuốc nổ', amusement: 'giải trí (amusement park = khu vui chơi)', tourists: 'du khách', 'country’s': 'của đất nước', design: 'thiết kế', lights: 'bóng đèn', shape: 'hình dạng' },
+  gloss: { 'fair': 'hội chợ; công bằng', 'chicago’s': 'của Chicago', 'turn': 'lượt', 'novel': 'mới lạ', 'daring': 'táo bạo', 'unique': 'có một không hai', 'steel': 'thép', 'bicycle': 'xe đạp', 'fragile': 'mỏng manh, dễ vỡ', 'safety': 'sự an toàn', 'weighed': 'nặng', 'tons': 'tấn', 'feet': 'feet (1 foot ≈ 30 cm)', 'steam': 'hơi nước', 'court': 'tòa án', 'dynamite': 'thuốc nổ', 'amusement': 'giải trí (amusement park = khu vui chơi)', 'tourists': 'du khách', 'lights': 'bóng đèn' },
   grammar: [
     ['past-simple', 'He drew it quickly'],
     ['passive', 'advertising there is seen by millions of people'],
@@ -79,8 +85,8 @@ EI.reading({
   practice: [
     { t: 'mc', k: 'c:main', q: 'What is the story mainly about?', o: [['The first Ferris wheel in Chicago in 1893 and the man who designed it', 'Đúng: bài kể George Ferris, vòng quay khổng lồ ở hội chợ Chicago, và số phận của cả hai.'], ['How the Eiffel Tower was built in Paris, and how people came to love it', 'Sai: tháp Eiffel chỉ là thứ Chicago muốn vượt qua.'], ['How to start an amusement park', 'Sai: khu vui chơi chỉ được nhắc ở đoạn cuối, khi người ta bắt chước vòng quay.']], a: 0, why: 'Bài kể George Ferris và vòng quay khổng lồ ở hội chợ Chicago 1893.', ref: 'an enormous wheel that could carry people up into the sky' },
     { t: 'mc', k: 'c:why', q: 'What did Chicago want for its fair?', o: [['Something even more attractive than the Eiffel Tower', 'Đúng: “the city wanted something even more attractive.”'], ['A copy of the Eiffel Tower, but a little bit taller', 'Sai: Burnham muốn thứ “original” và “unique” — không phải bản sao.'], ['A steel bridge', 'Sai: cầu thép là công việc thường ngày của Ferris; hội chợ muốn một thứ hoàn toàn mới.']], a: 0, why: 'Paris có tháp Eiffel năm 1889; Chicago muốn thứ còn hấp dẫn hơn.', ref: 'the city wanted something even more attractive' },
-    { t: 'mc', k: 'c:no', q: 'Why did Burnham say no at first?', o: [['He thought the structure was “too fragile.”', 'Đúng: “in his opinion, the structure was ‘too fragile.’”'], ['He thought it was too small for the fair.', 'Sai: vấn đề là độ chắc chắn, không phải kích thước — nó cao 264 feet.'], ['He had no money.', 'Sai: tiền do các doanh nhân địa phương góp; lý do Burnham từ chối là kết cấu.']], a: 0, why: 'Theo Burnham, kết cấu “quá mỏng manh”.', ref: 'the structure was “too fragile.”' },
-    { t: 'mc', k: 'c:numbers', q: 'How much did a ride cost, and how long was it?', o: [['50 cents, 20 minutes', 'Đúng: “A ride cost 50 cents… and it took 20 minutes.”'], ['25 cents, 50 minutes', 'Sai: 25 lấy từ 25.000 đô Ferris tự trả cho nghiên cứu an toàn; 50 là giá vé (xu), không phải số phút.'], ['60 cents, 36 minutes', 'Sai: 60 là số người mỗi khoang, 36 là số khoang trên vòng quay.']], a: 0, why: '50 xu (bằng vé vào hội chợ), 20 phút.', ref: 'A ride cost 50 cents' },
+    { t: 'mc', k: 'c:no', q: 'Why did Burnham say no at first?', o: [['He thought the structure was “too fragile.”', 'Đúng: “the structure was ‘too fragile’”'], ['He thought it was too small for the fair.', 'Sai: vấn đề là độ chắc chắn, không phải kích thước — nó cao 264 feet.'], ['He had no money.', 'Sai: tiền do các doanh nhân địa phương góp; lý do Burnham từ chối là kết cấu.']], a: 0, why: 'Theo Burnham, kết cấu “quá mỏng manh”.', ref: 'the structure was “too fragile.”' },
+    { t: 'mc', k: 'c:numbers', q: 'How much did a ride cost, and how long was it?', o: [['50 cents, 20 minutes', 'Đúng: “A ride cost 50 cents” và “For 20 minutes, people could take a long look…”'], ['25 cents, 50 minutes', 'Sai: 25 lấy từ 25.000 đô Ferris tự trả cho nghiên cứu an toàn; 50 là giá vé (xu), không phải số phút.'], ['60 cents, 36 minutes', 'Sai: 60 là số người mỗi khoang, 36 là số khoang trên vòng quay.']], a: 0, why: '50 xu (bằng vé vào hội chợ), 20 phút.', ref: 'A ride cost 50 cents' },
     { t: 'mc', k: 'c:infer', q: 'Why does the story say “Ferris was not lucky, but his idea was”?', o: [['Ferris died young with no money, but Ferris wheels are now everywhere.', 'Đúng: ông mất năm 37 tuổi, không còn tiền; còn vòng đu quay có ở gần như mọi khu vui chơi lớn.'], ['Ferris won a lot of money, but people forgot his wheel.', 'Sai: ngược cả hai vế — ông hết tiền, và tên ông vẫn gắn với mọi vòng đu quay.'], ['The wheel broke on the first day.', 'Sai: nó chở hơn 1,4 triệu người trong 19 tuần; năm 1906 nó bị phá có chủ ý.']], a: 0, why: 'Ông mất năm 37 tuổi, hết tiền; còn vòng đu quay có ở gần như mọi khu vui chơi lớn.', ref: 'Ferris was not lucky, but his idea was.' },
     { t: 'order', k: 'c:sequence', a: 'In 19 weeks, more than 1.4 million people paid for a ride.', why: 'Thời gian + chủ ngữ (more than 1.4 million people) + động từ quá khứ.', ref: 'In 19 weeks, more than 1.4 million people paid for a ride.' },
     { t: 'mc', k: 'c:tf', q: 'True or false? “At first, the head of the fair said no to Ferris’s wheel.”', o: [['True', 'Đúng: Burnham nói kết cấu ấy “too fragile”; Ferris phải tự trả tiền cho nghiên cứu an toàn.'], ['False', 'Sai: câu này đúng với bài. Burnham nói kết cấu ấy “too fragile”; Ferris phải tự trả tiền cho nghiên cứu an toàn.']], a: 0, why: 'Burnham nói kết cấu ấy “too fragile”; Ferris phải tự trả tiền cho nghiên cứu an toàn.', ref: 'At first, Burnham said no; in his opinion, the structure was “too fragile.”' },
@@ -104,6 +110,6 @@ EI.reading({
     { t: 'Smithsonian Magazine — The History of the Ferris Wheel', u: 'https://www.smithsonianmag.com/history/history-ferris-wheel-180955300/' },
     { t: 'Lemelson-MIT — George Ferris', u: 'https://lemelson.mit.edu/resources/george-ferris' }
   ],
-  note: 'Smithsonian: cuối 1890 Daniel Burnham, kiến trúc sư phụ trách hội chợ, yêu cầu thứ “novel, original, daring and unique”, không “little plans”; Ferris 33 tuổi, kỹ sư Pittsburgh, công ty kiểm tra thép cho hội chợ; phác thảo nhanh; Burnham lúc đầu chê “Too fragile”; Ferris tự chi 25.000 đô la cho nghiên cứu an toàn, tìm nhà đầu tư; được chọn ngày 16/12/1892; hơn 100.000 bộ phận; trục 89.320 pound (khoảng 40,5 tấn) đặt trên hai tháp cao 140 feet; hơn 3.000 bóng đèn; 36 cabin, mỗi cabin 60 người; mở 21/6/1893; 19 tuần, hơn 1,4 triệu người, 50 xu, 20 phút; bán cho hội chợ St. Louis 1904, phá bằng thuốc nổ hai năm sau; Ferris mất năm 1896, 37 tuổi, phá sản, sau các vụ kiện. Lemelson-MIT: làm khung thép cho cầu và hầm ở Pittsburgh; thiết kế giống bánh xe đạp; các kỹ sư và nhà đầu tư địa phương ủng hộ, chi phí 400.000 đô la; cao 264 feet; trục 46,5 tấn, khối thép rèn lớn nhất ở Mỹ thời đó; hai động cơ hơi nước 1.000 mã lực; 50 xu bằng vé vào hội chợ; Ferris cho rằng ban quản lý hội chợ lấy mất phần lợi nhuận của ông và nhà đầu tư, kiện tụng hai năm; chủ các khu vui chơi như Coney Island sao chép thiết kế. Hai nguồn khác nhau về trọng lượng trục (89.320 pound ≈ 40,5 tấn và 46,5 tấn); bài viết “about 46 tons” theo Lemelson-MIT. “Ferris mất vì bệnh”: Smithsonian nói sốt thương hàn. Câu về quảng cáo trên vòng quay và áp phích là kiến thức phổ thông, không nói về vòng quay cụ thể nào.',
+  note: 'RETOLD 2026-12-26: kể lại thành chuyện từ các nguồn đã ghi, không thêm chi tiết ngoài nguồn. Smithsonian: cuối 1890 Daniel Burnham, kiến trúc sư phụ trách hội chợ, yêu cầu thứ “novel, original, daring and unique”, không “little plans”; Ferris 33 tuổi, kỹ sư Pittsburgh, công ty kiểm tra thép cho hội chợ; phác thảo nhanh; Burnham lúc đầu chê “Too fragile”; Ferris tự chi 25.000 đô la cho nghiên cứu an toàn, tìm nhà đầu tư; được chọn ngày 16/12/1892; hơn 100.000 bộ phận; trục 89.320 pound (khoảng 40,5 tấn) đặt trên hai tháp cao 140 feet; hơn 3.000 bóng đèn; 36 cabin, mỗi cabin 60 người; mở 21/6/1893; 19 tuần, hơn 1,4 triệu người, 50 xu, 20 phút; bán cho hội chợ St. Louis 1904, phá bằng thuốc nổ hai năm sau; Ferris mất năm 1896, 37 tuổi, phá sản, sau các vụ kiện. Lemelson-MIT: làm khung thép cho cầu và hầm ở Pittsburgh; thiết kế giống bánh xe đạp; các kỹ sư và nhà đầu tư địa phương ủng hộ, chi phí 400.000 đô la; cao 264 feet; trục 46,5 tấn, khối thép rèn lớn nhất ở Mỹ thời đó; hai động cơ hơi nước 1.000 mã lực; 50 xu bằng vé vào hội chợ; Ferris cho rằng ban quản lý hội chợ lấy mất phần lợi nhuận của ông và nhà đầu tư, kiện tụng hai năm; chủ các khu vui chơi như Coney Island sao chép thiết kế. Hai nguồn khác nhau về trọng lượng trục (89.320 pound ≈ 40,5 tấn và 46,5 tấn); bài viết “about 46 tons” theo Lemelson-MIT. “Ferris mất vì bệnh”: Smithsonian nói sốt thương hàn. Câu về quảng cáo trên vòng quay và áp phích là kiến thức phổ thông, không nói về vòng quay cụ thể nào.',
   verified: '2026-11-14'
 });

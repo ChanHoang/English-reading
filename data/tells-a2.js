@@ -26,7 +26,7 @@ EI.missions(`
 ~ He tested soil again and again, and he found a drug for TB. | Anh thử đất hết lần này tới lần khác, và tìm ra thuốc trị lao.
 ~ It saved a lot of people. | Nó cứu rất nhiều người.
 ~ But his professor got most of the money, and he got the Nobel Prize alone. | Nhưng giáo sư của anh nhận gần hết tiền, và một mình nhận giải Nobel.
-~ Years later, a court said that the student had found it, too. | Nhiều năm sau, tòa án nói rằng anh sinh viên cũng là người tìm ra.
+~ Years later, the student went to court, and they agreed that he had found it, too. | Nhiều năm sau, anh sinh viên ra tòa, và hai bên thỏa thuận rằng anh cũng là người tìm ra.
 # a2-p1-05
 ~ Do you hate it when your face goes red? | Bạn có ghét lúc mặt mình đỏ lên không?
 ~ Some scientists wanted to know why it happens. | Vài nhà khoa học muốn biết vì sao có chuyện đó.

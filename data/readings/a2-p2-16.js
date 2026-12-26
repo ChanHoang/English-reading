@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p2-16', level: 'A2', pass: 2, n: 16,
+  id: 'a2-p2-16', level: 'A2', pass: 2, n: 16, rev: 2,
   title: 'The Volcano and the Monster',
   image: { q: 'Tambora volcano caldera', auto: true },
   topic: 'nature', era: '1815–1818', year: 1815, region: 'Indonesia & Switzerland',
@@ -7,68 +7,76 @@ EI.reading({
   targets: ['climate', 'cloud', 'sky', 'storm', 'novel', 'author', 'fiction', 'scary', 'character', 'dream', 'fear', 'hero', 'ending', 'series', 'image', 'appear', 'appearance', 'continent', 'foreign', 'abroad', 'dark', 'disaster', 'birth'],
   text: [
     [
-      ["In April 1815, on the island of Sumbawa in what is now Indonesia, the volcano Tambora exploded.", "Tháng 4 năm 1815, trên đảo Sumbawa, nay thuộc Indonesia, núi lửa Tambora phát nổ."],
-      ["It started with a {series} of smaller explosions on April 5, and the biggest one came on April 10.", "Nó bắt đầu bằng một loạt vụ nổ nhỏ hơn vào ngày 5 tháng 4, và vụ nổ lớn nhất đến vào ngày 10."],
+      ["On April 5, 1815, on an island in what is now Indonesia, a mountain woke up.", "Ngày 5 tháng 4 năm 1815, trên một hòn đảo nay thuộc Indonesia, một ngọn núi thức giấc."],
+      ["It started with a {series} of smaller explosions, and the name of the volcano was Tambora.", "Nó bắt đầu bằng một loạt vụ nổ nhỏ, và núi lửa đó tên là Tambora."],
+      ["Five days later came the big one.", "Năm ngày sau, vụ nổ lớn tới."],
       ["People heard the sound more than 1,900 kilometers away.", "Người ta nghe thấy tiếng nổ từ cách xa hơn 1.900 ki-lô-mét."],
-      ["The top of the mountain {disappeared=disappear}: it lost more than 1,200 meters of its {height}.", "Đỉnh núi biến mất: núi thấp đi hơn 1.200 mét."],
-      ["About 10,000 people died at once.", "Khoảng 10.000 người chết ngay lập tức."],
-      ["In the next months, tens of thousands more died of hunger and {illness} on Sumbawa and the islands near it.", "Trong những tháng sau, hàng chục nghìn người khác chết vì đói và bệnh trên Sumbawa và các đảo lân cận."],
-      ["It was one of the biggest {disasters=disaster} in the history of volcanoes.", "Đó là một trong những thảm họa lớn nhất trong lịch sử núi lửa."]
+      ["The top of the mountain was gone: it had lost more than 1,200 meters.", "Đỉnh núi biến mất: núi thấp đi hơn 1.200 mét."],
+      ["About 10,000 people died at once, and tens of thousands more died of hunger and illness.", "Khoảng 10.000 người chết ngay, và hàng chục nghìn người nữa chết vì đói và bệnh."],
+      ["It was one of the biggest {disasters=disaster} in the history of volcanoes.", "Đó là một trong những thảm họa lớn nhất trong lịch sử núi lửa."],
+      ["But its story did not end there.", "Nhưng câu chuyện của nó không dừng ở đó."]
     ],
     [
-      ["The explosion sent ash and gas high into the {sky}.", "Vụ nổ đẩy tro và khí lên cao trên bầu trời."],
-      ["Ash fell for weeks, and a thin {cloud} of gas spread around the world, high above the weather.", "Tro rơi suốt nhiều tuần, và một lớp mây khí mỏng lan ra khắp thế giới, ở trên cao hơn cả các hiện tượng thời tiết."],
-      ["This {cloud} stopped some of the sunlight, and the world’s {climate} became colder, by about 3 degrees.", "Lớp mây này chặn bớt ánh nắng, và khí hậu thế giới lạnh đi khoảng 3 độ."],
-      ["{Strange} colors {appeared=appear} in the evening {sky}: in London, people saw very red sunsets in the summer of 1815.", "Những màu sắc lạ xuất hiện trên bầu trời buổi tối: ở London, người ta thấy hoàng hôn đỏ rực vào mùa hè năm 1815."]
+      ["High above the island, a thin {cloud} of gas started to travel.", "Cao trên hòn đảo, một đám mây khí mỏng bắt đầu lên đường."],
+      ["It went around the whole world, above every {storm} and every other {cloud}.", "Nó đi quanh cả thế giới, bên trên mọi cơn bão và mọi đám mây khác."],
+      ["Strange colors {appeared=appear} in the evening {sky}.", "Những màu sắc lạ xuất hiện trên bầu trời chiều."],
+      ["In London, on another {continent}, people saw very red sunsets that summer.", "Ở London, trên một châu lục khác, người ta thấy những hoàng hôn rất đỏ vào mùa hè đó."],
+      ["This {cloud} stopped some of the sunlight, and the world’s {climate} became colder, by about 3 degrees.", "Đám mây này chặn bớt ánh nắng, và khí hậu thế giới lạnh đi khoảng 3 độ."],
+      ["People called 1816 “the year without a summer.”", "Người ta gọi năm 1816 là “năm không có mùa hè”."],
+      ["In June, snow fell in New York State and Maine.", "Vào tháng Sáu, tuyết rơi ở bang New York và Maine."],
+      ["On the European {continent}, there was one cold {storm} after another, and food became very expensive.", "Trên lục địa châu Âu, hết cơn bão lạnh này tới cơn bão lạnh khác, và lương thực rất đắt."],
+      ["In Asia, too, people were hungry.", "Ở châu Á, người ta cũng đói."],
+      ["And nobody knew why, because the reason was in a {foreign} country, very far away.", "Và không ai biết vì sao, bởi lý do nằm ở một nước xa lạ, rất xa."]
     ],
     [
-      ["The next year, 1816, people called it “the year without a summer.”", "Năm sau, 1816, người ta gọi là “năm không có mùa hè”."],
-      ["On more than one {continent}, the weather was wrong.", "Ở hơn một châu lục, thời tiết thất thường."],
-      ["In June, snow fell in New York State and Maine, in North America.", "Tháng 6, tuyết rơi ở bang New York và Maine, Bắc Mỹ."],
-      ["In Europe, there was cold rain and one {storm} after another, crops {failed=fail}, food became very expensive, and many poor people went hungry.", "Ở châu Âu, mưa lạnh và hết cơn bão này đến cơn bão khác, mùa màng thất bát, lương thực đắt đỏ, và nhiều người nghèo chịu đói."],
-      ["In Asia, in Yunnan, China, the cold {destroyed=destroy} crops, and there was a terrible famine.", "Ở châu Á, tại Vân Nam, Trung Quốc, cái lạnh phá hủy mùa màng, và có một nạn đói khủng khiếp."],
-      ["Most people did not know the reason; a volcano in a {foreign} country, very far away, was not something they could imagine.", "Hầu hết mọi người không biết nguyên nhân; một núi lửa ở một đất nước xa xôi nào đó không phải điều họ có thể hình dung."]
+      ["In that cold summer, a group of young English writers was {abroad}, in a big house in Switzerland.", "Trong mùa hè lạnh đó, một nhóm nhà văn trẻ người Anh đang ở nước ngoài, trong một ngôi nhà lớn ở Thụy Sĩ."],
+      ["One of them was called Mary.", "Một người trong số họ tên là Mary."],
+      ["Mary was only 18.", "Mary mới 18 tuổi."],
+      ["When you are {abroad}, you hope for good weather.", "Khi ở nước ngoài, bạn mong thời tiết đẹp."],
+      ["They did not get it.", "Họ không có được điều đó."],
+      ["It rained so much that they had to stay inside.", "Trời mưa nhiều tới mức họ phải ở trong nhà."],
+      ["The {dark} came early, and the evenings were long.", "Bóng tối đến sớm, và những buổi tối thật dài."],
+      ["Then the famous poet Lord Byron had an idea: each person should write a horror story.", "Rồi nhà thơ nổi tiếng Lord Byron có một ý: mỗi người nên viết một truyện kinh dị."]
     ],
     [
-      ["In that cold summer, a group of young English writers was {abroad}, in Switzerland.", "Trong mùa hè lạnh giá đó, một nhóm nhà văn trẻ người Anh đang ở nước ngoài, tại Thụy Sĩ."],
-      ["They stayed at the Villa Diodati near Geneva: Mary, the poets Lord Byron and Percy Shelley, and two other friends.", "Họ ở tại biệt thự Diodati gần Geneva: Mary, hai nhà thơ Lord Byron và Percy Shelley, và hai người bạn khác."],
-      ["Mary later {married=marry} Percy.", "Sau này Mary kết hôn với Percy."],
-      ["Mary was only 18.", "Mary khi đó mới 18 tuổi."],
-      ["It rained so much that they had to stay inside, and in the evenings, the {dark} came early.", "Trời mưa nhiều đến mức họ phải ở trong nhà, và buổi tối, bóng tối đến sớm."],
-      ["Byron had an idea: each person should write a horror story.", "Byron có một ý tưởng: mỗi người nên viết một truyện kinh dị."]
+      ["For days, Mary had no idea.", "Suốt nhiều ngày, Mary không nghĩ ra gì."],
+      ["Then one night, she had a kind of {dream} while she was awake in bed.", "Rồi một đêm, cô có một kiểu giấc mơ khi đang thức trên giường."],
+      ["In the {dark}, she saw a student of science next to a creature.", "Trong bóng tối, cô thấy một sinh viên khoa học đứng cạnh một sinh vật."],
+      ["He had made it from the parts of dead bodies, and now it was alive.", "Anh ta làm nó từ các phần xác chết, và giờ nó sống."],
+      ["That {image} filled her with {fear}.", "Hình ảnh đó khiến cô đầy sợ hãi."],
+      ["{Fear} was just what Byron had asked for.", "Sợ hãi đúng là thứ Byron đã yêu cầu."],
+      ["But she was a writer, so she also thought: if it scared her, it could scare her readers.", "Nhưng cô là nhà văn, nên cô cũng nghĩ: nếu nó làm cô sợ, nó có thể làm độc giả sợ."],
+      ["A {dream} had become a story.", "Một giấc mơ đã thành câu chuyện."],
+      ["That was the {birth} of Frankenstein.", "Đó là lúc Frankenstein ra đời."]
     ],
     [
-      ["For days, Mary had no idea.", "Nhiều ngày liền, Mary không nghĩ ra gì."],
-      ["Then, she later wrote, one night she had a kind of {dream} while she was awake in bed.", "Rồi, theo lời bà viết sau này, một đêm bà có một giấc mơ khi vẫn còn thức trên giường."],
-      ["She saw a student of science who made a creature from {dead} body parts and gave it life.", "Bà thấy một sinh viên khoa học tạo ra một sinh vật từ những bộ phận của xác chết và cho nó sự sống."],
-      ["That {image} filled her with {fear}, and she knew that if it scared her, it could scare her readers.", "Hình ảnh đó khiến bà đầy sợ hãi, và bà biết nếu nó làm bà sợ, nó cũng có thể làm người đọc sợ."],
-      ["That was the {birth} of Frankenstein.", "Đó là sự ra đời của Frankenstein."],
-      ["At first, her name did not {appear} on the book, so many readers did not know the {author}.", "Lúc đầu, tên bà không xuất hiện trên sách, nên nhiều độc giả không biết tác giả là ai."],
-      ["In 1818, her {novel} came out, and she became one of the most famous {authors=author} of {fiction} in English.", "Năm 1818, tiểu thuyết của bà ra đời, và bà trở thành một trong những tác giả truyện hư cấu nổi tiếng nhất bằng tiếng Anh."]
-    ],
-    [
-      ["In the {novel}, Victor Frankenstein is the main {character}, but he is not really a {hero}.", "Trong tiểu thuyết, Victor Frankenstein là nhân vật chính, nhưng anh ta không hẳn là một người hùng."],
-      ["He makes the creature and then runs away from it, and the creature, alone and sad, becomes dangerous.", "Anh ta tạo ra sinh vật rồi bỏ chạy khỏi nó, và sinh vật ấy, cô đơn và buồn bã, trở nên nguy hiểm."],
-      ["The book is {scary}, but it also asks a {serious} question: what do we owe to the things that we make?", "Cuốn sách đáng sợ, nhưng nó cũng đặt ra một câu hỏi nghiêm túc: chúng ta nợ gì những thứ mà chúng ta tạo ra?"],
-      ["Many people know the creature only from films, with green {skin} and a {flat} head.", "Nhiều người chỉ biết sinh vật ấy qua phim, với làn da xanh và cái đầu phẳng."],
+      ["The {novel} came out in 1818.", "Cuốn tiểu thuyết ra mắt năm 1818."],
+      ["At first, her name did not {appear} on the book, so many readers did not know the {author}.", "Lúc đầu, tên cô không có trên sách, nên nhiều độc giả không biết tác giả là ai."],
+      ["Then came a {series} of films and plays, and they are still coming.", "Rồi hàng loạt phim và vở kịch ra đời, và đến giờ vẫn còn."],
+      ["Today, Mary Shelley is one of the most famous {authors=author} of {fiction} in English.", "Ngày nay, Mary Shelley là một trong những tác giả truyện hư cấu nổi tiếng nhất trong tiếng Anh."],
+      ["But do you really know her creature?", "Nhưng bạn có thật sự biết sinh vật của bà?"],
+      ["Most people see green skin and a flat head.", "Phần lớn mọi người hình dung làn da xanh và cái đầu phẳng."],
       ["But that {image} and {appearance} come from the movies, not from the book.", "Nhưng hình ảnh và ngoại hình đó đến từ phim, không phải từ sách."],
-      ["Also, in the book, the creature has no name; Frankenstein is the name of the scientist.", "Còn nữa, trong sách sinh vật không có tên; Frankenstein là tên của nhà khoa học."],
-      ["I will not tell you the {ending}, but it is not a happy one.", "Tôi sẽ không kể đoạn kết, nhưng đó không phải một kết thúc có hậu."]
+      ["And in the {novel}, the creature has no name.", "Và trong tiểu thuyết, sinh vật đó không có tên."],
+      ["Victor Frankenstein is the main {character}, the scientist who makes it.", "Victor Frankenstein là nhân vật chính, nhà khoa học tạo ra nó."],
+      ["He is not a {hero}, because he makes the creature and then runs away from it.", "Anh ta không phải anh hùng, vì anh ta tạo ra sinh vật rồi bỏ chạy."],
+      ["So who is the {hero} of this book?", "Vậy ai là anh hùng của cuốn sách này?"],
+      ["Perhaps not one {character} is.", "Có lẽ không nhân vật nào cả."],
+      ["I will not tell you the {ending}.", "Tôi sẽ không kể đoạn kết."],
+      ["But do not expect a happy {ending}.", "Nhưng đừng mong một kết thúc có hậu."],
+      ["It is {scary} {fiction}, but the book also asks a serious question: what do we owe to the things that we make?", "Đó là truyện hư cấu đáng sợ, nhưng cuốn sách cũng đặt một câu hỏi nghiêm túc: ta nợ gì những thứ mình tạo ra?"]
     ],
     [
-      ["So a {disaster} in Indonesia changed the weather in Europe.", "Vậy là một thảm họa ở Indonesia đã làm thay đổi thời tiết ở châu Âu."],
-      ["And a cold, rainy summer helped to start a {scary} story that people still read.", "Và một mùa hè lạnh, mưa dầm đã góp phần khởi đầu một câu chuyện đáng sợ mà người ta vẫn đọc đến nay."],
-      ["The creature’s first {appearance} in the {novel} happens in the {dark}, on a night in November, during rain.", "Lần xuất hiện đầu tiên của sinh vật trong tiểu thuyết diễn ra trong bóng tối, vào một đêm tháng Mười một, giữa cơn mưa."],
-      ["Today, scientists study volcanoes and the {climate} together, and they know that one eruption can change the weather on every {continent}.", "Ngày nay, các nhà khoa học nghiên cứu núi lửa cùng với khí hậu, và họ biết một vụ phun trào có thể thay đổi thời tiết ở mọi châu lục."],
-      ["When you travel {abroad} or meet {foreign} visitors, remember that the world is {connected}, sometimes in {strange} ways.", "Khi bạn ra nước ngoài hay gặp du khách nước ngoài, hãy nhớ rằng thế giới được kết nối với nhau, đôi khi theo những cách kỳ lạ."],
-      ["Every {storm}, every {cloud} and every red sunset in the {sky} has a story, and sometimes the story becomes {fiction}.", "Mỗi cơn bão, mỗi đám mây và mỗi buổi hoàng hôn đỏ trên bầu trời đều có một câu chuyện, và đôi khi câu chuyện ấy trở thành truyện hư cấu."],
-      ["For Mary Shelley, a cold summer was not only a {fear}.", "Với Mary Shelley, một mùa hè lạnh không chỉ là nỗi sợ."],
-      ["It was the start of a {dream}, a {character} and a {series} of books, films and plays that will not end soon.", "Đó là khởi đầu của một giấc mơ, một nhân vật, và một loạt sách, phim, kịch chưa thể sớm kết thúc."],
-      ["She is a true {hero} of {fiction}, and her book has a {strange} {birth}: it started with a volcano.", "Bà là một người hùng thực sự của văn chương hư cấu, và cuốn sách của bà có một sự ra đời kỳ lạ: nó bắt đầu từ một ngọn núi lửa."],
-      ["Many writers would love an {ending} like that for their own story.", "Nhiều nhà văn hẳn sẽ thích một đoạn kết như thế cho câu chuyện của chính mình."]
+      ["So a {disaster} in Indonesia changed the weather in Europe.", "Vậy một thảm họa ở Indonesia đã thay đổi thời tiết ở châu Âu."],
+      ["And in a {foreign} house, far from home, one cold summer helped to start a {scary} story that people still read.", "Và trong một ngôi nhà xứ lạ, xa quê, một mùa hè lạnh góp phần khởi đầu một câu chuyện đáng sợ mà người ta vẫn đọc."],
+      ["Scientists who study the {climate} know this well: one volcano can change the weather on every {continent}.", "Các nhà khoa học nghiên cứu khí hậu biết rõ điều này: một núi lửa có thể thay đổi thời tiết ở mọi châu lục."],
+      ["The world is connected, and we all live under one {sky}.", "Thế giới nối liền với nhau, và tất cả chúng ta sống dưới một bầu trời."],
+      ["It is strange to think that a volcano was there at the {birth} of this {novel}.", "Thật lạ khi nghĩ rằng một núi lửa có mặt lúc cuốn tiểu thuyết này ra đời."],
+      ["If you read it, look at the creature’s first {appearance}.", "Nếu bạn đọc, hãy để ý lần xuất hiện đầu tiên của sinh vật."],
+      ["It is a night in November, and outside, of course, it is raining.", "Đó là một đêm tháng Mười một, và bên ngoài, tất nhiên, trời đang mưa."]
     ]
   ],
-  gloss: { island: 'hòn đảo', volcano: 'núi lửa', volcanoes: 'núi lửa', exploded: 'phát nổ', explosions: 'vụ nổ', explosion: 'vụ nổ', eruption: 'vụ phun trào', ash: 'tro', hunger: 'cái đói', sunlight: 'ánh nắng', sunsets: 'hoàng hôn', sunset: 'hoàng hôn', crops: 'mùa màng', famine: 'nạn đói', poet: 'nhà thơ', horror: 'kinh dị', awake: 'còn thức', creature: 'sinh vật', 'creature’s': 'của sinh vật', owe: 'nợ', scientist: 'nhà khoa học', scientists: 'nhà khoa học', rainy: 'có mưa', plays: 'vở kịch', 'world’s': 'của thế giới', spread: 'lan ra', disappeared: 'biến mất', connected: 'được kết nối', scare: 'làm sợ' },
+  gloss: { 'island': 'hòn đảo', 'volcano': 'núi lửa', 'volcanoes': 'núi lửa', 'explosions': 'vụ nổ', 'hunger': 'cái đói', 'sunlight': 'ánh nắng', 'sunsets': 'hoàng hôn', 'poet': 'nhà thơ', 'horror': 'kinh dị', 'awake': 'còn thức', 'creature': 'sinh vật', 'scientist': 'nhà khoa học', 'world’s': 'của thế giới', 'scare': 'làm sợ' },
   grammar: [
     ['past-simple', 'People heard the sound more than 1,900 kilometers away'],
     ['past-continuous', 'she had a kind of dream while she was awake in bed'],
@@ -106,6 +114,6 @@ EI.reading({
     { t: 'FOX Weather — How the largest volcanic eruption in history gave birth to ‘Frankenstein’', u: 'https://www.foxweather.com/lifestyle/how-a-volcano-gave-birth-to-frankenstein' },
     { t: 'History Today — The Eruption of Mount Tambora', u: 'https://www.historytoday.com/node/53633' }
   ],
-  note: 'FOX Weather: Tambora trên đảo Sumbawa bắt đầu nổ ngày 5/4/1815, vụ lớn hơn nhiều ngày 10/4; khoảng 10.000 người chết gần như ngay lập tức; núi thấp đi hơn 4.000 feet; 30–60 triệu tấn SO₂ lên tầng bình lưu, khí hậu toàn cầu lạnh đi khoảng 3°C; 1816: tuyết ở Canada, mùa màng châu Âu giảm, giá tăng, hàng chục nghìn người nghèo chết đói; Vân Nam (Trung Quốc) mất mùa, nạn đói; Mary Shelley “chỉ là thiếu nữ”, cùng Percy Shelley và Lord Byron ở Villa Diodati gần Geneva mùa hè 1816, thời tiết lạnh mưa giữ họ trong nhà, viết truyện ma; Shelley nói bà mơ thấy ý tưởng Victor Frankenstein làm sinh vật sống. History Today: 5/4 và 10/4/1815; tiếng nổ nghe được cách hơn 1.200 dặm (khoảng 1.930 km); khoảng 10.000 người chết ngay, tổng 60.000–90.000 do đói, bệnh; tro rơi nhiều tuần; tuyết rơi ở bang New York và Maine tháng 6/1816; London có hoàng hôn rực rỡ cuối tháng 6 – đầu tháng 7/1815; tháng 6/1816 Mary Shelley ở Villa Diodati với Percy, Byron và hai người bạn, Byron đề nghị mỗi người viết một truyện kinh dị. Kiến thức phổ thông: Mary Shelley sinh tháng 8/1797 (18 tuổi năm 1816), cưới Percy cuối năm 1816; Frankenstein xuất bản năm 1818; sinh vật không có tên trong sách; hình ảnh da xanh, đầu phẳng đến từ phim (bản năm 1931); sinh vật lần đầu sống dậy “vào một đêm buồn tẻ tháng Mười một”, trời mưa (theo chương 5 của tiểu thuyết). “Giấc mơ khi còn thức”: theo lời tựa năm 1831 của Mary Shelley (kiến thức phổ thông về tác phẩm). Câu cuối bài là nhận xét của bài.',
+  note: 'RETOLD 2026-12-26: kể lại thành chuyện từ các nguồn đã ghi, không thêm chi tiết ngoài nguồn. FOX Weather: Tambora trên đảo Sumbawa bắt đầu nổ ngày 5/4/1815, vụ lớn hơn nhiều ngày 10/4; khoảng 10.000 người chết gần như ngay lập tức; núi thấp đi hơn 4.000 feet; 30–60 triệu tấn SO₂ lên tầng bình lưu, khí hậu toàn cầu lạnh đi khoảng 3°C; 1816: tuyết ở Canada, mùa màng châu Âu giảm, giá tăng, hàng chục nghìn người nghèo chết đói; Vân Nam (Trung Quốc) mất mùa, nạn đói; Mary Shelley “chỉ là thiếu nữ”, cùng Percy Shelley và Lord Byron ở Villa Diodati gần Geneva mùa hè 1816, thời tiết lạnh mưa giữ họ trong nhà, viết truyện ma; Shelley nói bà mơ thấy ý tưởng Victor Frankenstein làm sinh vật sống. History Today: 5/4 và 10/4/1815; tiếng nổ nghe được cách hơn 1.200 dặm (khoảng 1.930 km); khoảng 10.000 người chết ngay, tổng 60.000–90.000 do đói, bệnh; tro rơi nhiều tuần; tuyết rơi ở bang New York và Maine tháng 6/1816; London có hoàng hôn rực rỡ cuối tháng 6 – đầu tháng 7/1815; tháng 6/1816 Mary Shelley ở Villa Diodati với Percy, Byron và hai người bạn, Byron đề nghị mỗi người viết một truyện kinh dị. Kiến thức phổ thông: Mary Shelley sinh tháng 8/1797 (18 tuổi năm 1816), cưới Percy cuối năm 1816; Frankenstein xuất bản năm 1818; sinh vật không có tên trong sách; hình ảnh da xanh, đầu phẳng đến từ phim (bản năm 1931); sinh vật lần đầu sống dậy “vào một đêm buồn tẻ tháng Mười một”, trời mưa (theo chương 5 của tiểu thuyết). “Giấc mơ khi còn thức”: theo lời tựa năm 1831 của Mary Shelley (kiến thức phổ thông về tác phẩm). Câu cuối bài là nhận xét của bài.',
   verified: '2026-11-14'
 });

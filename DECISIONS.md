@@ -1411,3 +1411,9 @@ Yêu cầu của chủ dự án và cách làm:
 - Viết bảy đoạn văn kiểu người Việt trình độ A2 (ngày làm việc, thư cho khách, kể phim, kể nhà mới, bạn thân; khoảng 240 lỗi) mà bộ luật chưa từng thấy. Trước khi sửa, công cụ bắt được khoảng 70–75% số lỗi. Sau đó thêm khoảng 60 luật cho các lỗi bị bỏ sót.
 - Sửa ba nhận xét sai: “I hope you enjoyed the party last night” bị đòi đổi thành hoped; “I very miss” bị đòi thành “I am very miss”; “for improve” sau “What should I do” nay thành “to improve”.
 - Báo nhầm giữ ở 26 trên 30.034 câu đúng (0,09%); 1.483 cặp câu mẫu đều đạt.
+
+## 158. v0.77: kể chuyện đã qua thì động từ nào cũng phải ở quá khứ (2026-12-26)
+
+- Lỗi nhiều nhất trong hai đoạn thử cuối (chuyến đi Nha Trang, một ngày tệ) là quên chia quá khứ ở giữa đoạn: “Yesterday was a bad day. I wake up late …”. Công cụ trước đó chỉ xét từng câu nên bỏ qua.
+- Nay cả đoạn được đọc trước: nếu một trong hai câu đầu có mốc quá khứ, đoạn có I / we / my, và đủ nhiều động từ đã ở quá khứ, thì các động từ hiện tại sau đó được nhắc. Dừng lại khi gặp câu bắt đầu bằng now / today, và bỏ qua câu nói thói quen, sở thích, sự thật chung.
+- Trong hai đoạn thử, số lỗi bắt được tăng từ khoảng 13/30 lên 24/30 và từ 9/26 lên 21/26. Trên 5.036 đoạn của các chuyện và bài mẫu (đều đúng), không thêm báo nhầm nào.

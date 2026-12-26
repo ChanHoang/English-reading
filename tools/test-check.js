@@ -12,7 +12,15 @@ EI.PH.forEach(g => g.ls.forEach(l => { n++; const t = l[0].replace(/[[\]]/g, '')
 console.log(Object.entries(by).sort((a, b) => b[1] - a[1]).map(x => x[1] + ' ' + x[0]).join('\n'));
 let hit = 0, all = 0; EI.G.forEach(g => g.errors.forEach(e => { const s = e[0].replace(/\s*\(.*\)$/, ''); all++; const xs = EI.check(s).filter(x => x.n); if (xs.length) hit++; else if (verb) console.log('MISSED ' + g.id + ' | ' + s); }));
 // common wrong sentences: the first remark must give exactly the right sentence; an empty right side means that the sentence is already correct
-const PAIRS = `We known each other for ten years.|We have known each other for ten years.
+const PAIRS = `When I arrived, everybody already in the meeting room.|When I arrived, everybody was already in the meeting room.
+It was the best film I ever see.|It was the best film I have ever seen.
+The food was not expensive as in the city.|The food was not as expensive as in the city.
+There were some games between the department.|There were some games between the departments.
+We helped him to found her.|We helped him to find her.
+The director gave gift for the best workers.|The director gave gifts for the best workers.
+I have never late.|I have never been late.
+I wish the company will organize a trip.|I wish the company would organize a trip.
+We known each other for ten years.|We have known each other for ten years.
 Nam help me a lot.|Nam helps me a lot.
 A good friend is who always listen to you.|A good friend is someone who always listens to you.
 We don't meet often like before.|We don't meet as often as before.
@@ -1496,6 +1504,9 @@ After work, we drink tea.|
 She made a list of the parts and their weight.|
 We worked on the plan for two hours and then went home.|`.split('\n').map(l => l.split('|')); let miss = 0;
 PAIRS.forEach(([w, r]) => { const x = EI.check(w).filter(q => q.n), got = x.length ? EI.checkFix(w, x[0]) : ''; if (got !== r) { miss++; console.log('PAIR ' + w + ' -> ' + (got || '(no remark)') + ' ; expected ' + (r || '(no remark)')); } });
+// a diary: the text is about a past time, so a verb in the present is a slip; the last lines are about now and stay as they are
+const DIARY = 'Last month my company went to Nha Trang. We went by bus and it take ten hours. When we arrived, the hotel is not ready. In the morning we wake up early. Then we ate breakfast near the beach. On the last day we buy some fish for our family. We came home late and we were tired. I am good at swimming, and I like the sea. Now I am back at work.';
+{ const x = EI.check(DIARY).filter(q => q.n).map(q => DIARY.slice(q.i, q.i + q.n) + '>' + q.fix).sort().join(' '), want = 'buy>bought is>was take>took wake>woke'; if (x !== want) { miss++; console.log('DIARY ' + x + ' ; expected ' + want); } }
 console.log(PAIRS.length - miss + ' of ' + PAIRS.length + ' typical sentences');
 console.log('false alarms ' + bad + ' in ' + n + ' correct sentences (' + (bad / n * 100).toFixed(2) + '%), hits ' + hit + ' of ' + all + ' wrong sentences');
 if (miss || bad / n > 0.005 || hit / all < 0.3) process.exit(1);

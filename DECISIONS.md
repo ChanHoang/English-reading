@@ -1487,3 +1487,7 @@ Yêu cầu của chủ dự án và cách làm:
 
 - Bộ câu đúng trước đây chủ yếu là chuyện kể. Nay chạy thêm trên 3.389 đoạn tiếng Anh đúng kiểu công việc và trò chuyện (28 cuộc gọi, email mẫu, câu soạn sẵn, 25 đoạn thư viết riêng để thử): 10 báo nhầm, sửa còn 4 (đều do câu trong bài kể gọn). Đã bỏ các đề nghị sai như “its copies → copy”, “if it will still be → if it stills”, “more light → lighter”, “half past five possible → possibles”.
 - Bài kiểm thử trang ôn thỉnh thoảng đỏ trên máy của GitHub (chưa lặp lại được ở đây): nay in ra đủ các trang để tìm nguyên nhân, và chỉ đòi có ít nhất một trang từ hai câu trở lên.
+
+## 170. v0.89: “Read an email” nhận ra thêm kiểu nhờ việc (2026-12-26)
+
+- Thử với ba email theo lối viết của khách hàng Mỹ: trang bỏ sót “I'm going to need the CPK data by EOD Wednesday”, “I'd hold off on changing the gate”, “Bring the latest gauge R&R”, “it needs to go on the VMM”, “all FAI submissions must include photos”. Nay các câu này nằm trong mục “What they want from you”. Thứ viết tắt (Mon, Tue, Thurs) được nhận là ngày.

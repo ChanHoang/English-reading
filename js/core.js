@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.49.6';
+EI.VERSION = 'v0.49.7';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -778,7 +778,7 @@ EI.mailRead = src => {
 let SENTS = null;
 EI.sentAll = () => {
   if (SENTS) return SENTS; const out = [], seen = new Set(), add = (en, vi, r, src) => { if (!en || !vi || seen.has(en)) return; seen.add(en); out.push({ en, vi, r, src, lo: low(en) }); };
-  EI.R.forEach(r => { if (EI.has(r.id)) r.S.forEach(o => add(o.plain, o.vi, r, null)); });   // on the site the stories arrive in parts
+  EI.R.forEach(r => { if (EI.has(r.id)) [...r.S, ...(EI.ms(r).tell || [])].forEach(o => add(o.plain, o.vi, r, null)); });   // on the site the stories arrive in parts
   Object.values(EI.W).forEach(e => add(e.exPlain, e.exVi, null, 'Example · ' + e.hw)); EI.PH.forEach(g => g.ls.forEach(l => add(l[0].replace(/[[\]]/g, ''), l[1].replace(/[[\]]/g, ''), null, 'Work email'))); EI.MS2.forEach(m => m.ps.forEach(p => p.forEach(l => { if (/[.?]$/.test(l[0])) add(l[0], l[1], null, 'Work email'); }))); EI.MX.forEach(g => g.items.forEach(x => add(x.ex, x.vi, null, 'Mix-ups'))); EI.CL.forEach(c => [...c.ts, c.end].forEach(t => [[t.en, t.vi], ...t.as].forEach(l => add(l[0], l[1], null, 'Practice a call'))));
   EI.RP.forEach(b => b.ls.forEach(l => add(l[0].replace(/[[\]]/g, ''), l[1].replace(/[[\]]/g, ''), null, 'Work email'))); return (SENTS = EI.allIn ? out : null) || out;
 };
@@ -983,7 +983,7 @@ EI.audioKey = str => {   // cyrb53 hash, base 36
 /* ---------- which words of a sentence did the speech recognition hear? ---------- */
 const SAME = {}; 'there their;to too two;for four;won one;see sea;by buy bye;right write;whole hole;here hear;new knew;no know;weather whether;wood would;meet meat;week weak;sun son;piece peace;ate eight;our hour;through threw thru;wait weight;way weigh;road rode;red read;blue blew;sent cent;mail male;tail tale;made maid;plane plain;been bin'.split(';').forEach(g => { const w = g.split(' '); w.forEach(x => SAME[x] = w[0]); });
 const NUMW = /^(\d.*|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|\w+teen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|thousand|million|billion|first|second|third|half|dollars?|percent|pounds?)$/;
-const heardWs = t => t.toLowerCase().replace(/[’]/g, "'").replace(/\bcan't\b/g, 'can not').replace(/\bcannot\b/g, 'can not').replace(/\bwon't\b/g, 'will not').replace(/n't\b/g, ' not').replace(/'(re|ve|ll|d|m|s)\b/g, '').replace(/[^a-z0-9 ]+/g, ' ').split(/\s+/).filter(Boolean).map(w => SAME[w] || w);
+const heardWs = t => t.toLowerCase().replace(/[’]/g, "'").replace(/\b([ap])\.\s?m\b\.?/g, '$1m').replace(/\bcan't\b/g, 'can not').replace(/\bcannot\b/g, 'can not').replace(/\bwon't\b/g, 'will not').replace(/n't\b/g, ' not').replace(/'(re|ve|ll|d|m|s)\b/g, '').replace(/[^a-z0-9 ]+/g, ' ').split(/\s+/).filter(Boolean).map(w => SAME[w] || w);
 // target words in order: { t: the word as written, ok: 1 heard, 0 not heard, null not judged (names and numbers, which a machine writes in its own way) }
 EI.heard = (target, said) => {
   const T = target.split(/\s+/).filter(x => /[A-Za-z0-9]/.test(x)), a = [], own = [];

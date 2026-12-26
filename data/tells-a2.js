@@ -942,4 +942,12 @@ EI.missions(`
 ~ Most of those jokes died. | Phần lớn trò đùa đó đã chết.
 ~ But a man who wanted to be president used it, and everybody learned it. | Nhưng một người muốn làm tổng thống dùng nó, và ai cũng biết.
 ~ He lost, and the word is still here. OK? | Ông thua, còn từ đó vẫn ở đây. OK chứ?
+# a2-p2-63
+~ You know potato chips, right? | Bạn biết khoai tây chiên lát mỏng chứ?
+~ People say that an angry cook made them in 1853, because a rich man did not like his potatoes. | Người ta kể một đầu bếp nổi giận làm ra món đó năm 1853, vì một ông nhà giàu chê khoai tây của ông.
+~ It is a great story, but it is not true! | Chuyện hay lắm, nhưng không đúng!
+~ The rich man was on a trip in Europe that summer. | Mùa hè đó ông nhà giàu đang đi chơi ở châu Âu.
+~ And a doctor in England had written about them many years before. | Và một bác sĩ ở Anh đã viết về món này từ nhiều năm trước.
+~ So who was first? | Vậy ai là người đầu tiên?
+~ Nobody knows, but I like to think that it was Eliza. | Không ai biết, nhưng mình thích nghĩ rằng đó là Eliza.
 `);

@@ -1469,4 +1469,7 @@ chat: Hà
 - Nothing, because she was only a pet. | Sai: nó có lương.
 + Cat food for a year. | Đúng.
 = Perfect. I will ask my boss on Monday. The cat already has a better hat than he has.
+# a2-p2-63
+fix: Many books say that George Crum made the first potato chips in 1853, because a rich man was not happy with his [soup|potatoes|fish|coffee|Ông khách trả lại món khoai tây.]. But that summer, the rich man was traveling in [Asia|Europe|Africa|Canada|Hè 1853, ông ở châu Âu.] with his family. In 1817, a [cook|doctor|hunter|sailor|Người viết sách nấu ăn là một bác sĩ.] in England had already written about thin slices of fried potato.
+George Crum was a real cook, but he never said that the chips were his idea. In 1976, people put up a sign to thank him, and soon somebody [painted|stole|read|bought|Tấm biển bị lấy trộm.] it.
 `);

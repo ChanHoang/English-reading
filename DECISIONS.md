@@ -1238,3 +1238,8 @@ Yêu cầu của chủ dự án và cách làm:
 
 - Cạnh Check my text có thêm **Speak English** ở mọi ô viết (bài viết cuối bài, câu hỏi lớn của mạch chuyện, email, Writing desk): nói tiếng Anh, chữ hiện vào ô. Micro trên bàn phím điện thoại thường nghe tiếng Việt, nên cần nút riêng.
 - Lần bấm đầu chỉ báo giọng nói được gửi đi đâu; bấm lần nữa mới bắt đầu nghe.
+
+## 129. v0.49.7: chuyện khoai tây chiên lát mỏng (2026-12-26)
+
+- a2-p2-63 kể một câu chuyện nổi tiếng nhưng sai (đầu bếp George Crum và ông Vanderbilt). Đoạn đầu kể như sách vở hay kể, đoạn hai nói rõ là sai. Tám từ A2 chưa gặp lại ở Pass 2 được dùng ở đây.
+- “How do people say it?” tìm cả trong các bản kể nửa phút, nên có thêm câu dễ.

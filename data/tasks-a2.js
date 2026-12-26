@@ -803,4 +803,10 @@ q: What was Tama's uniform? | A small hat. The company made it just for her. | d
 q: When did she have a free day? | On Sundays. She worked from Monday to Saturday. | was
 q: How many cats helped her? | Two. They were her assistants. | much
 num: 14 = the kilometers of the train line | 1916 = the year when the line opened | 2007 = the year when Tama got her job | 17 = the percent of extra passengers in the first month | 16 = the age of Tama when she died
+# a2-p2-63
+ask: A guide in Saratoga Springs
+q: Where was the rich man in 1853? | In Europe. He was not at the lake. | did
+q: Who was this woman called Eliza? | A cook. A newspaper wrote about her potatoes in 1849. | is
+q: Why did people put up a sign? | They wanted to thank George Crum. | do
+num: 1817 = the year of the doctor's book | 1849 = the year when a newspaper wrote about Eliza | 1853 = the year of the famous dinner | 1860 = the year when George opened his restaurant | 1976 = the year of the sign
 `);

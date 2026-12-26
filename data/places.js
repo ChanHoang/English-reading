@@ -184,6 +184,7 @@ Oyster Bay, New York | 40.87 | -73.53 | b2-p1-55
 Codfish Island, New Zealand | -46.77 | 167.63 | b2-p2-62
 Djenné, Mali | 13.91 | -4.56 | b2-p2-64
 Arles, France | 43.68 | 4.63 | b2-p3-13
+Saratoga Springs, New York | 43.08 | -73.78 | a2-p2-63
 Gimli, Canada | 50.63 | -96.99 | b2-p1-14
 Halifax, Canada | 44.65 | -63.57 | b2-p1-15
 Hanoi, Vietnam | 21.03 | 105.85 | b2-p1-16

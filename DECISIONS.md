@@ -1486,8 +1486,13 @@ Yêu cầu của chủ dự án và cách làm:
 ## 169. v0.88: thử “Check my text” trên tiếng Anh công việc đúng (2026-12-26)
 
 - Bộ câu đúng trước đây chủ yếu là chuyện kể. Nay chạy thêm trên 3.389 đoạn tiếng Anh đúng kiểu công việc và trò chuyện (28 cuộc gọi, email mẫu, câu soạn sẵn, 25 đoạn thư viết riêng để thử): 10 báo nhầm, sửa còn 4 (đều do câu trong bài kể gọn). Đã bỏ các đề nghị sai như “its copies → copy”, “if it will still be → if it stills”, “more light → lighter”, “half past five possible → possibles”.
-- Bài kiểm thử trang ôn thỉnh thoảng đỏ trên máy của GitHub (chưa lặp lại được ở đây): nay in ra đủ các trang để tìm nguyên nhân, và chỉ đòi có ít nhất một trang từ hai câu trở lên.
+- Bài kiểm thử trang ôn thỉnh thoảng đỏ trên máy của GitHub vì khi chỉ còn hai từ phải ôn mà cả hai nằm trong cùng một câu (king và war), mỗi từ phải đứng một trang để không lộ đáp án. Trang chạy đúng; bài kiểm thử nay chấp nhận trường hợp này.
 
 ## 170. v0.89: “Read an email” nhận ra thêm kiểu nhờ việc (2026-12-26)
 
 - Thử với ba email theo lối viết của khách hàng Mỹ: trang bỏ sót “I'm going to need the CPK data by EOD Wednesday”, “I'd hold off on changing the gate”, “Bring the latest gauge R&R”, “it needs to go on the VMM”, “all FAI submissions must include photos”. Nay các câu này nằm trong mục “What they want from you”. Thứ viết tắt (Mon, Tue, Thurs) được nhận là ngày.
+
+## 171. v0.90: “Read an email”: ngày viết tắt dễ nhầm (2026-12-26)
+
+- Ngày kiểu 1/8 được giải thích ngay dưới câu: người Mỹ hiểu là 8 tháng 1, người Anh và châu Âu hiểu là 1 tháng 8, kèm câu hỏi lại “Do you mean January 8?”. Chỉ hiện khi cả hai số đều dưới 13 và khác nhau.
+- Thêm các kiểu nhờ việc: It'd be great if…, I was hoping to…, We're looking for…, Any chance…, dim 22 has to come down. “I need to check this with my boss” không còn bị coi là lời nhờ.

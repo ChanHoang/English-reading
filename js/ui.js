@@ -95,11 +95,11 @@ function render() {
   document.querySelectorAll('.qcard[data-q] [data-cz]').forEach(x => { const r = runs.get(x.closest('.qcard').dataset.q); if (r && !r.done) r.fill[+x.dataset.cz] = x.value; });
   const c = S.cur, v = c.v;
   applyTheme();
-  const sec = v === 'reading' && c.level === CAR ? 'career' : { review: 'today', scan: 'vocab', listen: 'reading', desk: 'progress', back: 'progress', themes: 'vocab', sounds: 'vocab', mix: 'vocab', nums: 'vocab', sents: 'vocab', fam: 'vocab', mail: 'career', calls: 'career', msop: 'career', fai: 'career' }[v] || v;
-  const noList = ['review', 'scan', 'listen', 'progress', 'desk', 'back', 'themes', 'sounds', 'mix', 'fam', 'nums', 'sents', 'mail', 'calls', 'msop', 'fai'].includes(v) || (v === 'reading' && !c.rid);
-  const detail = !((v === 'vocab' && !c.w) || (v === 'grammar' && !c.gid) || (v === 'reading' && !c.rid));
+  const sec = v === 'reading' && c.level === CAR ? 'career' : { review: 'today', scan: 'vocab', listen: 'reading', desk: 'progress', back: 'progress', themes: 'vocab', sounds: 'vocab', mix: 'vocab', nums: 'vocab', sents: 'vocab', fam: 'vocab', mail: 'career', calls: 'career', msop: 'career', fai: 'career', verbs: 'grammar' }[v] || v;
+  const noList = (v === 'grammar' && !c.gid) || ['verbs', 'review', 'scan', 'listen', 'progress', 'desk', 'back', 'themes', 'sounds', 'mix', 'fam', 'nums', 'sents', 'mail', 'calls', 'msop', 'fai'].includes(v) || (v === 'reading' && !c.rid);
+  const detail = !((v === 'vocab' && !c.w) || (v === 'reading' && !c.rid));
   const focus = v === 'reading' && c.rid && c.focus;
-  const canBack = (v === 'vocab' && c.w) || (v === 'grammar' && c.gid) || (v === 'reading' && (c.rid || c.tid)) || v === 'listen' || v === 'scan' || v === 'desk' || v === 'back' || v === 'themes' || v === 'sounds' || v === 'mix' || v === 'fam' || v === 'calls' || v === 'msop' || v === 'fai' || v === 'nums' || v === 'sents' || v === 'mail' || v === 'settings' || v === 'info';
+  const canBack = (v === 'vocab' && c.w) || (v === 'grammar' && c.gid) || (v === 'reading' && (c.rid || c.tid)) || v === 'listen' || v === 'scan' || v === 'verbs' || v === 'desk' || v === 'back' || v === 'themes' || v === 'sounds' || v === 'mix' || v === 'fam' || v === 'calls' || v === 'msop' || v === 'fai' || v === 'nums' || v === 'sents' || v === 'mail' || v === 'settings' || v === 'info';
   let wait = null; const soft = f => { try { return f(); } catch (e) { if (e !== EI.WAIT) throw e; wait = EI.waitId; return '<div class="page">' + (partErr ? '<p class="vi">Không tải được nội dung chuyện này. Kiểm tra mạng rồi thử lại.</p><div><button class="btn primary" data-a="again">Try again</button></div>' : '<p class="vi">Loading the story…</p>') + '</div>'; } };
   const listH = noList ? '' : soft(listHTML), mainH = soft(mainHTML);
   $('#app').innerHTML =
@@ -113,7 +113,7 @@ function render() {
       '<div class="grow"></div>' +
       '<button class="nav' + (v === 'settings' ? ' on' : '') + '" data-a="go" data-v="settings">' + ic('gear') + 'Settings</button>' +
       '<button class="nav' + (v === 'info' ? ' on' : '') + '" data-a="go" data-v="info">' + ic('info') + 'Info<span class="ver">' + EI.VERSION + '</span></button></nav>' +
-    '<div class="list"' + (!detail && !noList && matchMedia('(max-width:820px)').matches ? ' role="main"' : ' role="complementary"') + ' aria-label="List">' + (noList ? '' : (detail ? '' : '<h1 class="vh">' + (v === 'vocab' ? 'Vocabulary' : 'Grammar') + '</h1>') + '<div class="lbar desk-only">' + navHTML() + '</div>' + listH) + '</div>' +
+    '<div class="list"' + (!detail && !noList && matchMedia('(max-width:820px)').matches ? ' role="main"' : ' role="complementary"') + ' aria-label="List">' + (noList ? '' : (detail ? '' : '<h1 class="vh">Vocabulary</h1>') + '<div class="lbar desk-only">' + navHTML() + '</div>' + listH) + '</div>' +
     '<main class="main" id="main">' + (noList ? '<div class="lbar mbar desk-only">' + navHTML() + '</div>' : '') + mainH + '</main>' +
     '<nav class="tabs" aria-label="Main menu">' + NAV.map(([k, t]) => '<button class="tab' + (sec === k ? ' on' : '') + '" data-a="go" data-v="' + k + '">' + ic(k) + t + '</button>').join('') + '</nav></div>';
   if (wait) { if (!partErr) partOf(wait).then(() => { if (S.cur === c) keep(); }, () => { partErr = true; if (S.cur === c) keep(); }); return; }
@@ -158,7 +158,8 @@ function mainHTML() {
     case 'vocab': return c.w && EI.W[c.w] ? vWord(EI.W[c.w]) : page('<div class="ph"><h1>Vocabulary</h1></div><p class="vi">Chọn một từ ở cột bên trái để xem chi tiết.</p>' + wordsHTML());
     case 'scan': return vScan();
     case 'listen': return vListen();
-    case 'grammar': return c.gid && EI.gById(c.gid) ? vGram(EI.gById(c.gid)) : page('<div class="ph"><h1>Grammar</h1></div>' + gramMap());
+    case 'grammar': return c.gid && EI.gById(c.gid) ? vGram(EI.gById(c.gid)) : vGramHome();
+    case 'verbs': return vVerbs();
     case 'reading': return c.rid && EI.rById(c.rid) ? vLesson(EI.rById(c.rid)) : c.level === CAR ? vCareer() : EI.tById(c.tid) ? vTrail(EI.tById(c.tid)) : vLibrary();
     case 'progress': return vProgress();
     case 'settings': return vSettings();
@@ -683,7 +684,7 @@ function vScan() {
 
 /* ================= Grammar ================= */
 function lGrammar() {
-  let h = '';
+  let h = '<button class="btn ghost small up" data-a="go" data-v="grammar">' + ic('back') + 'All grammar</button>';
   for (const lv of LV) {
     const gs = EI.G.filter(g => g.level === lv);
     h += '<p class="eyebrow">' + lv + ' path</p>' + (gs.length ? gs.map(g => { const st = S.gram[g.id];
@@ -692,6 +693,78 @@ function lGrammar() {
   return h;
 }
 A.gram = d => go({ v: 'grammar', gid: d.id });
+/* The Grammar page: a picture for each point, grouped by what it is for, with the learner's own progress on it */
+const GTH = [
+  ['Now, and until now', 'Hiện tại và từ trước tới giờ', 'present-simple-vs-continuous present-perfect present-perfect-vs-past-simple present-perfect-continuous'],
+  ['Telling a story in the past', 'Kể chuyện quá khứ', 'past-simple past-continuous past-simple-vs-continuous past-perfect used-to past-perfect-continuous'],
+  ['What comes next', 'Tương lai', 'will-vs-going-to future-continuous-perfect future-in-the-past'],
+  ['If, and what is not real', 'Điều kiện và điều không có thật', 'first-conditional second-conditional third-conditional wish mixed-conditionals unreal-past'],
+  ['Can, must, might', 'Được phép, bắt buộc, phỏng đoán', 'modals-obligation modals-deduction past-modals'],
+  ['When the doer is not important', 'Bị động', 'passive passive-tenses causative-have passive-reporting passive-advanced'],
+  ['Two ideas in one sentence', 'Nối hai ý thành một câu', 'linking relative-clauses relative-non-defining contrast-linkers participle-clauses purpose-clauses relative-prepositions'],
+  ['One verb after another', 'Động từ đi với động từ', 'purpose-and-patterns gerund-infinitive reported-speech verb-patterns-meaning reporting-verbs'],
+  ['Which one, how much', 'Cái nào, bao nhiêu, so sánh', 'articles quantifiers comparatives so-such too-enough quantifiers-b2'],
+  ['For speaking and for effect', 'Hỏi lại và nhấn mạnh', 'question-tags cleft-sentences inversion']];
+/* four steps: met in a story, practised, mostly right, steady */
+const GST = ['Not met yet', 'Met in a story', 'Practising', 'Mostly right', 'Steady'];
+const gAcc = id => { const x = (S.gstat || {})[id]; return x && x.h.length ? x.h.reduce((a, b) => a + b, 0) / x.h.length : null; };
+function gMetSet() { const m = new Set(); EI.R.forEach(r => { if (EI.lessonDone(r.id)) r.gs.forEach(g => m.add(g)); }); return m; }
+const gStep = (id, met) => { const a = gAcc(id), n = a == null ? 0 : S.gstat[id].h.length; return EI.gLevel(id) === 2 ? 4 : a != null && n >= 4 && a >= .7 ? 3 : a != null || S.gram[id] ? 2 : met.has(id) ? 1 : 0; };
+const gDots = k => '<span class="gdots" role="img" aria-label="' + GST[k] + '">' + [1, 2, 3, 4].map(i => '<i class="' + (i <= k ? 'on' : '') + '"></i>').join('') + '</span>';
+const gFigs = g => { const a = EI.gArt(g.id); return a.length ? '<div class="garts">' + a.map(x => '<figure class="gfig">' + x.svg + '<figcaption class="vi">' + esc(x.cap) + '</figcaption></figure>').join('') + '</div>' : ''; };
+const gArt = (g, i) => { const a = EI.gArt(g.id)[i || 0]; return a ? a.svg : ''; };
+// the point to open next, and why
+function gNext() {
+  const open = EI.G.find(g => { const o = S.gram[g.id]; return o && !o.done && o.a && Object.keys(o.a).length; });
+  if (open) { const a = Object.keys(S.gram[open.id].a).length; return [open, 'Bạn đang làm dở: ' + a + ' / ' + open.q.length + ' câu.', 'Continue']; }
+  const weak = EI.G.map(g => [g, gAcc(g.id)]).filter(x => x[1] != null && S.gstat[x[0].id].h.length >= 4 && x[1] < .7).sort((a, b) => a[1] - b[1])[0];
+  if (weak) { const h = S.gstat[weak[0].id].h, w = Math.round(h.length - h.reduce((a, b) => a + b, 0)); return [weak[0], 'Điểm yếu nhất lúc này: sai ' + w + ' trong ' + h.length + ' câu gần nhất.', 'Look at it again']; }
+  const n = EI.nextGrammar(); if (!n) return null;
+  const r = EI.R.filter(r => EI.lessonDone(r.id) && r.gs.includes(n.id)).sort((a, b) => S.lessons[b.id].doneDay - S.lessons[a.id].doneDay)[0];
+  return [n, r ? 'Bạn đã gặp nó trong “' + r.title + '”.' : 'Chủ điểm đầu tiên chưa học, theo thứ tự từ A2.', 'Open it'];
+}
+function vGramHome() {
+  const met = gMetSet(), st = {}; EI.G.forEach(g => { st[g.id] = gStep(g.id, met); });
+  const lv = S.cur.glv || '', cnt = k => EI.G.filter(g => k(st[g.id])).length, nx = gNext();
+  let h = '<div class="ph"><h1>Grammar</h1><p class="muted">' + EI.G.length + ' points · ' + cnt(k => k === 4) + ' steady · ' + cnt(k => k === 2 || k === 3) + ' in practice · ' + cnt(k => k === 1) + ' met in stories</p></div>';
+  h += '<div class="g2up">'; if (nx) h += '<section class="card gnext"><div class="gpic">' + gArt(nx[0]) + '</div><div class="tt"><p class="eyebrow">Next for you · ' + nx[0].level + '</p><h2>' + esc(nx[0].title) + '</h2><p class="vi">' + esc(nx[0].vi) + '. ' + esc(nx[1]) + '</p><div class="rowg"><button class="btn primary" data-a="gram" data-id="' + nx[0].id + '">' + nx[2] + '</button></div></div></section>';
+  h += '<section class="card gnext"><div class="gpic">' + EI.tenseArt('pf') + '</div><div class="tt"><h2>The verb machine</h2><p class="vi">Chọn người, việc và thời gian; máy dựng câu đúng, vẽ trục thời gian và đọc cho bạn nghe. Xem một câu chạy qua đủ 12 thì.</p><div class="rowg"><button class="btn" data-a="go" data-v="verbs">Open the machine</button></div></div></section></div>';
+  h += '<div class="rowg">' + ['', ...GLV].map(x => '<button class="chip' + (lv === x ? ' on' : '') + '" data-a="gLv" data-lv="' + x + '">' + (x || 'All levels') + '</button>').join('') + '<span class="gkey small muted">' + gDots(1) + ' met ' + gDots(2) + ' practising ' + gDots(3) + ' mostly right ' + gDots(4) + ' steady</span></div>';
+  GTH.forEach(t => { const gs = t[2].split(' ').map(EI.gById).filter(g => g && (!lv || g.level === lv)); if (!gs.length) return;
+    h += '<section class="gth"><h2>' + t[0] + ' <span class="vi">' + t[1] + '</span></h2><div class="gcs">' + gs.map(g => '<button class="gc s' + st[g.id] + '" data-a="gram" data-id="' + g.id + '"><span class="gpic">' + gArt(g) + '</span><b>' + esc(g.title) + '</b><span class="vi">' + esc(g.vi) + '</span><span class="gm2"><span>' + g.level + '</span>' + gDots(st[g.id]) + '</span></button>').join('') + '</div></section>'; });
+  return '<div class="page wide">' + h + '</div>';
+}
+const GLV = LV.filter(l => l !== 'C1');
+A.gLv = d => { S.cur.glv = d.lv; keep(); };
+
+/* The verb machine (data/verbs.js): who, what, when → the right sentence, its picture and its sound */
+let VM = { v: 'measure', s: 2, t: 's', f: '+', p: 0 }, vmFor = null;
+const vmV = () => EI.VB.find(v => v.b === VM.v), vmT = id => EI.VT.find(t => t.id === (id || VM.t));
+const vmSay = (t, o) => EI.vbSay(Object.assign({ v: vmV(), s: EI.VS[VM.s], t: vmT(t), f: VM.f, p: VM.p }, o));
+const vmParts = r => r.parts.map((x, i) => (x[1] ? '<span class="p' + x[1] + '">' : '') + esc(x[0]) + (x[1] ? '</span>' : '')).join(' ') + r.end;
+function vmHTML(few) {   // few = the tenses of one grammar point; the full page shows all twelve
+  const v = vmV(), ts = few ? few.map(vmT) : EI.VT; if (!EI.vbCan(v, vmT(), VM.p)) VM.t = (ts.find(t => EI.vbCan(v, t, VM.p)) || EI.VT[4]).id;
+  const r = vmSay(), chip = (k, x, t, on, off) => '<button class="chip' + (on ? ' on' : '') + '" data-a="vm" data-k="' + k + '" data-x="' + x + '"' + (off ? ' disabled' : '') + ' aria-pressed="' + !!on + '">' + t + '</button>';
+  const sh1 = t => few ? t.en : { ps: 'simple', pc: 'continuous', pp: 'perfect', ppc: 'perfect continuous', s: 'simple', c: 'continuous', pf: 'perfect', pfc: 'perfect continuous', w: 'will', g: 'be going to', fc: 'continuous', fp: 'perfect' }[t.id];
+  const tn = t => chip('t', t.id, sh1(t), VM.t === t.id, !EI.vbCan(v, t, VM.p)), G = { now: 'Present', past: 'Past', next: 'Future' };
+  return '<div class="vm" id="vm"><div class="vmout card"><div class="gpic">' + EI.tenseArt(VM.t) + '</div><p class="vms" aria-live="polite">' + vmParts(r) + '</p>' + (r.short !== r.en ? '<p class="muted">People say: <b>' + esc(r.short) + '</b></p>' : '') + '<p class="vi">' + esc(r.vi) + '</p><div class="rowg"><button class="btn" data-a="say" data-t="' + esc(r.short) + '">' + ic('phones') + 'Hear it</button>' + (SR() ? '<button class="btn" data-a="vmHear">' + ic('mic') + 'Say it</button>' : '') + '<button class="btn ghost" data-a="vmAny">Another one</button></div></div>' +
+    '<div class="vmin"><div class="vmr"><span class="eyebrow">When</span>' + (few ? '<div class="rowg">' + ts.map(tn).join('') + '</div>' : ['now', 'past', 'next'].map(g => '<div class="vmg"><small class="muted">' + G[g] + '</small><div class="rowg">' + ts.filter(t => t.g === g).map(tn).join('') + '</div></div>').join('')) + '</div>' +
+    '<div class="vmr"><span class="eyebrow">Kind of sentence</span><div class="rowg">' + chip('f', '+', 'Yes', VM.f === '+') + chip('f', '-', 'Not', VM.f === '-') + chip('f', '?', 'Question', VM.f === '?') + '</div><div class="rowg">' + chip('p', '0', 'Active', !VM.p) + chip('p', '1', 'Passive', VM.p, !v.ps) + '</div></div>' +
+    '<div class="vmr' + (VM.p ? ' off' : '') + '"><span class="eyebrow">Who</span><div class="rowg">' + EI.VS.map((x, i) => chip('s', i, x[0], VM.s === i && !VM.p, VM.p)).join('') + '</div></div>' +
+    '<div class="vmr"><label class="eyebrow" for="vmv">What</label><select id="vmv">' + EI.VB.map(x => '<option value="' + x.b + '"' + (x === v ? ' selected' : '') + '>' + esc(x.b + ' ' + x.obj + ' (' + x.past + ', ' + x.pp + ')') + '</option>').join('') + '</select></div></div></div>';
+}
+function vVerbs() {
+  if (vmFor) { vmFor = null; }
+  const v = vmV();
+  return page('<div class="ph"><h1>The verb machine</h1><p class="vi">Đổi một thứ mỗi lần và nhìn xem chỗ nào trong câu thay đổi. Màu xanh: trợ động từ và động từ chính.</p></div>' + vmHTML() +
+    '<section class="plain"><h2>The same sentence in every tense</h2><p class="vi">Bấm vào một dòng để đưa nó lên máy.</p><div class="vmall">' + EI.VT.map(t => EI.vbCan(v, t, VM.p) ? '<button class="' + (t.id === VM.t ? 'on' : '') + '" data-a="vm" data-k="t" data-x="' + t.id + '" data-top="1"><small>' + t.en + '</small><span>' + vmParts(vmSay(t.id)) + '</span><span class="vi">' + esc(vmSay(t.id).vi) + '</span></button>' : '<div class="off"><small>' + t.en + '</small><span class="muted">' + (VM.p ? 'People rarely use the passive here.' : 'Not used with this verb: the action is too short, or it would mean something else.') + '</span></div>').join('') + '</div></section>');
+}
+A.vm = d => { if (d.k === 's') VM.s = +d.x; else if (d.k === 'p') VM.p = +d.x; else VM[d.k] = d.x; EI.audio.stop(); keep(); if (d.top) { const e = $('#vm'); if (e) e.scrollIntoView({ block: 'start', behavior: 'smooth' }); } };
+A.vmAny = () => { const pick = a => a[Math.floor(Math.random() * a.length)], G = S.cur.v === 'grammar' && EI.gVerb[S.cur.gid], ts = G ? G.filter(x => typeof x === 'string') : EI.VT.map(t => t.id); let n = 0;
+  do { VM.v = pick(EI.VB).b; VM.t = pick(ts); VM.s = pick([0, 1, 2, 3, 4, 5, 6, 7]); VM.f = pick(['+', '+', '-', '?']); } while (!EI.vbCan(vmV(), vmT(), VM.p) && ++n < 60); EI.audio.stop(); keep(); };
+A.vmHear = (d, el) => { if (HEAR.on) { try { HEAR.x.stop(); } catch (e) { /* already stopped */ } return; }
+  const t = vmSay().short, box = el.closest('.vmout'), lab = x => { el.lastChild.textContent = x; };
+  hearOnce(t, () => lab('Listening…'), (said, err) => { if (!box.isConnected) return; lab(said ? 'Say it again' : 'Say it'); const x = box.querySelector('.hrd,.err'); if (x) x.remove(); box.insertAdjacentHTML('beforeend', err ? '<p class="small err" style="color:var(--bad)">' + esc(err) + '</p>' : said ? heardBox(t, said) : ''); }); };
 // one sentence with this grammar from each of the last stories the learner finished
 function gramMet(gid) {
   const out = [], rs = EI.R.filter(r => EI.lessonDone(r.id) && r.gs.includes(gid)).sort((a, b) => S.lessons[b.id].doneDay - S.lessons[a.id].doneDay).slice(0, 5);
@@ -700,10 +773,13 @@ function gramMet(gid) {
 }
 function vGram(g) {
   const st = S.gram[g.id] || { i: 0 };
-  let h = '<div class="ph"><p class="eyebrow">Grammar · ' + g.level + '</p><h1>' + esc(g.title) + '</h1><p class="muted">' + esc(g.vi) + '</p></div>';
+  let h = '<div class="ph"><p class="eyebrow">Grammar · ' + g.level + '</p><h1>' + esc(g.title) + '</h1><p class="muted">' + esc(g.vi) + '</p></div>'; const vg = EI.gVerb[g.id];
+  h += gFigs(g);
   h += '<section class="plain"><h2>When to use it</h2><ul class="steps">' + g.use.map(u => '<li class="vi">' + esc(u) + '</li>').join('') + '</ul></section>';
   h += '<section class="plain"><h2>Form</h2><div class="scrollx"><table class="gtable">' + g.forms.map(f => '<tr><th>' + esc(f[0]) + '</th><td><span class="formula">' + esc(f[1]) + '</span><br>' + esc(f[2]) + '<br><span class="vi">' + esc(f[3]) + '</span></td></tr>').join('') + '</table></div></section>';
   h += '<section class="plain"><h2>Examples</h2><ul class="exl">' + g.ex.map(x => '<li>' + esc(x[0]) + '<span>' + esc(x[1]) + (x[2] && EI.rById(x[2]) ? ' · from “' + esc(EI.rById(x[2]).title) + '”' : '') + '</span></li>').join('') + '</ul></section>';
+  if (vg) { if (vmFor !== g.id) { vmFor = g.id; VM.t = vg[0]; VM.f = '+'; VM.p = vg[2] || 0; if (!EI.vbCan(vmV(), vmT(), VM.p)) VM.v = 'measure'; }
+    h += '<section class="plain" id="gvm"><h2>Try it with other verbs</h2>' + vmHTML(vg.filter(x => typeof x === 'string')) + '<div><button class="btn ghost small" data-a="go" data-v="verbs">See all twelve tenses</button></div></section>'; }
   const met = gramMet(g.id);
   if (met.length) h += '<section class="plain" id="gmet"><h2>In stories you have read</h2>' + met.map(x => '<div class="met"><p class="exq">' + mark(x.o.plain, x.ph) + ' <button class="btn icon ghost" data-a="say" data-t="' + esc(x.o.plain) + '" aria-label="Hear the sentence">' + ic('phones') + '</button></p><p class="vi small">' + esc(x.o.vi) + '</p><a href="#" class="small" data-a="openR" data-id="' + x.r.id + '">' + esc(x.r.title) + '</a></div>').join('') + '</section>';
   h += '<section class="plain"><h2>Common mistakes</h2><p class="vi">Lỗi người Việt hay mắc:</p>' + g.errors.map(e => '<div class="err"><s>' + esc(e[0]) + '</s><b>' + esc(e[1]) + '</b><span class="vi">' + esc(e[2]) + '</span></div>').join('') + '</section>';
@@ -969,9 +1045,10 @@ function vLesson(r) {
       r.S.forEach(o => { const ph = phs.find(p => o.plain.toLowerCase().includes(p.toLowerCase())); if (ph && ss.length < 4) ss.push([o, ph]); });
       const lv = ['Not started', 'Practising', 'Solid'][EI.gLevel(mg)];
       h += '<section class="card main-g"><p class="eyebrow">Main grammar point of this story · ' + G0.level + ' · ' + lv + '</p><div class="rowg" style="justify-content:space-between"><h2>' + esc(G0.title) + '</h2><span class="small muted">' + esc(G0.vi) + '</span></div>' +
+        gFigs(G0) +
+        (ss.length ? '<p class="small muted">In this story:</p><ul class="exl">' + ss.map(x => '<li>' + markCI(x[0].plain, x[1]) + '<span>' + esc(x[0].vi) + '</span></li>').join('') + '</ul>' : '') +
         '<ul class="vi">' + G0.use.map(u => '<li>' + esc(u) + '</li>').join('') + '</ul>' +
         '<div class="scrollx"><table class="gtable">' + G0.forms.map(f => '<tr><th>' + esc(f[0]) + '</th><td><span class="formula">' + esc(f[1]) + '</span><br>' + esc(f[2]) + (f[3] ? '<br><span class="small vi">' + esc(f[3]) + '</span>' : '') + '</td></tr>').join('') + '</table></div>' +
-        (ss.length ? '<p class="small muted">In this story:</p><ul class="exl">' + ss.map(x => '<li>' + markCI(x[0].plain, x[1]) + '<span>' + esc(x[0].vi) + '</span></li>').join('') + '</ul>' : '') +
         ((G0.errors || []).length ? '<p class="small muted">Mistakes Vietnamese learners often make:</p><ul class="errl">' + G0.errors.map(e => '<li><s>' + esc(e[0]) + '</s> → <b>' + esc(e[1]) + '</b><br><span class="small vi">' + esc(e[2]) + '</span></li>').join('') + '</ul>' : '') +
         '<p class="vi">Phần Grammar của Practice chỉ hỏi chủ điểm này, phần lớn là câu phải tự gõ.</p><div><button class="btn ghost" data-a="gram" data-id="' + mg + '">Open the full lesson: ' + esc(G0.title) + '</button></div></section>' +
         (ids.length ? '<h3>Also in this story</h3>' : '');
@@ -1979,7 +2056,7 @@ A.resetDo = () => { try { localStorage.removeItem('ei.v1'); } catch (e) { /* ign
 function vInfo() {
   const lv = Object.keys(EI.meta);
   let h = '<div class="ph"><h1>Info</h1></div>';
-  h += '<section class="plain" id="i-how"><h2>How to use</h2><ul class="steps vi"><li><b>Today</b>: bấm Start để vào chuyện của hôm nay, hoặc chọn chuyện khác. Thoát giữa chừng vẫn được lưu đúng bước.</li><li>Một bài gồm bốn bước: <b>Learn words → Read &amp; listen → Grammar → Practice</b>. Learn words chia thành nhóm năm, sáu từ: nhìn, nghe rồi viết; từ sai quay lại ở nhóm sau.</li><li><b>Say it, see the text</b> (cuối Practice): bạn nói, trình duyệt gõ lại thành chữ, rồi kiểm tra được câu như bài viết. Có trên Chrome, Edge và Safari.</li><li>Mỗi chuyện có một bản kể trong nửa phút bằng tiếng Anh dễ: ở cuối Practice (See one way to tell it), trước bài B1 và B2, và trong <b>Reading → One-minute stories</b> để nghe lại các chuyện đã đọc.</li><li><b>Reading</b>: Stories (tìm và lọc theo cấp, chủ đề, đã đọc hay chưa), Trails (' + EI.T.length + ' mạch chuyện, mỗi mạch quanh một câu hỏi; đọc ba chuyện thì câu hỏi mở ra để bạn viết câu trả lời) và Map (chuyện xảy ra ở đâu, thời nào).</li><li><b>Search</b> (kính lúp, hoặc Ctrl K): tìm chuyện, từ và ngữ pháp bằng tiếng Anh hoặc tiếng Việt không dấu.</li><li>Khi đọc: bấm một từ để xem nghĩa và câu bạn đã gặp từ đó trong chuyện cũ; bấm một câu để nghe và xem bản dịch (câu dài: <b>In pieces</b> chia thành từng cụm); nút <b>Say six lines</b> cho bạn nói sáu câu ngắn của chuyện, thu giọng và so nhịp nói với mẫu; nút <b>Aa</b> đổi cỡ chữ, giãn dòng và màu giấy; bấm vào ảnh để phóng to.</li><li><b>How it sounds</b> (bấm một câu khi đọc): câu đó nghe ra sao khi nói liền, từ nào đọc nhẹ, từ nào dính vào nhau. Tám điểm giải thích kỹ nằm ở Vocabulary → <b>Sounds</b> → When words meet.</li><li><b>Practice có chấm điểm</b>; dùng gợi ý được nửa điểm. Sau đó kể lại chuyện theo sáu hình, bằng chữ hoặc bằng giọng nói, không chấm.</li><li><b>Read an email</b> (Career): dán email tiếng Anh nhận được để xem người ta nhờ gì, hạn chót khi nào, nghĩa từng từ; chọn câu trả lời mẫu rồi sửa ở Writing desk.</li><li><b>Practice a call</b> (Career hoặc Vocabulary): nghe người kia nói, tự nói câu trả lời, rồi xem câu trả lời hay; ' + EI.CL.length + ' cuộc gọi ở chỗ làm và ngoài đời.</li><li><b>Build an MSOP step</b> (Career hoặc Writing desk): chọn kích thước, thiết bị, cách đo; máy viết từng bước bằng tiếng Anh và tiếng Việt để chép vào Excel.</li><li><b>Write up FAI results</b> (Career hoặc Writing desk): dán số đo, mỗi dòng một cavity; máy tính min, max, trung bình và viết nhận xét bằng tiếng Anh.</li><li>Bấm một từ trong bài: nếu từ đó nằm trong một cụm (gave up, in front of) thì nghĩa của cả cụm hiện trước. <b>Words you looked up</b> ở cuối bài liệt kê các từ bạn đã bấm.</li><li><b>Check my text</b> có ở mọi chỗ viết và ở <b>Writing desk</b> (Progress → My writing): tìm lỗi người Việt hay mắc và lỗi chính tả ngay trên máy; dán email công việc vào cũng được, chữ không gửi đi đâu và không lưu lại. <b>Write it back</b>: dịch ngược một đoạn đã học rồi so với câu gốc.</li><li><b>Vocabulary → Picture dictionary</b>: từ xếp theo chủ đề, có hình. <b>Word families</b>: các từ cùng gốc (approve → approval) và chỗ đứng của từng dạng trong câu. <b>Sounds</b>: ' + EI.SO.length + ' điểm phát âm người Việt hay vướng, có cặp từ để nghe chỗ khác.</li><li><b>Progress</b>: Collection giữ sự thật chính của mỗi chuyện đã học, xếp theo thời gian.</li></ul></section>';
+  h += '<section class="plain" id="i-how"><h2>How to use</h2><ul class="steps vi"><li><b>Today</b>: bấm Start để vào chuyện của hôm nay, hoặc chọn chuyện khác. Thoát giữa chừng vẫn được lưu đúng bước.</li><li>Một bài gồm bốn bước: <b>Learn words → Read &amp; listen → Grammar → Practice</b>. Learn words chia thành nhóm năm, sáu từ: nhìn, nghe rồi viết; từ sai quay lại ở nhóm sau.</li><li><b>Say it, see the text</b> (cuối Practice): bạn nói, trình duyệt gõ lại thành chữ, rồi kiểm tra được câu như bài viết. Có trên Chrome, Edge và Safari.</li><li>Mỗi chuyện có một bản kể trong nửa phút bằng tiếng Anh dễ: ở cuối Practice (See one way to tell it), trước bài B1 và B2, và trong <b>Reading → One-minute stories</b> để nghe lại các chuyện đã đọc.</li><li><b>Reading</b>: Stories (tìm và lọc theo cấp, chủ đề, đã đọc hay chưa), Trails (' + EI.T.length + ' mạch chuyện, mỗi mạch quanh một câu hỏi; đọc ba chuyện thì câu hỏi mở ra để bạn viết câu trả lời) và Map (chuyện xảy ra ở đâu, thời nào).</li><li><b>Grammar</b>: mỗi chủ điểm có một hình; bốn chấm cho biết bạn đang ở đâu (đã gặp trong chuyện, đang luyện, đúng phần lớn, vững). <b>The verb machine</b> dựng câu đúng cho 35 động từ ở 12 thì, kèm trục thời gian.</li><li><b>Search</b> (kính lúp, hoặc Ctrl K): tìm chuyện, từ và ngữ pháp bằng tiếng Anh hoặc tiếng Việt không dấu.</li><li>Khi đọc: bấm một từ để xem nghĩa và câu bạn đã gặp từ đó trong chuyện cũ; bấm một câu để nghe và xem bản dịch (câu dài: <b>In pieces</b> chia thành từng cụm); nút <b>Say six lines</b> cho bạn nói sáu câu ngắn của chuyện, thu giọng và so nhịp nói với mẫu; nút <b>Aa</b> đổi cỡ chữ, giãn dòng và màu giấy; bấm vào ảnh để phóng to.</li><li><b>How it sounds</b> (bấm một câu khi đọc): câu đó nghe ra sao khi nói liền, từ nào đọc nhẹ, từ nào dính vào nhau. Tám điểm giải thích kỹ nằm ở Vocabulary → <b>Sounds</b> → When words meet.</li><li><b>Practice có chấm điểm</b>; dùng gợi ý được nửa điểm. Sau đó kể lại chuyện theo sáu hình, bằng chữ hoặc bằng giọng nói, không chấm.</li><li><b>Read an email</b> (Career): dán email tiếng Anh nhận được để xem người ta nhờ gì, hạn chót khi nào, nghĩa từng từ; chọn câu trả lời mẫu rồi sửa ở Writing desk.</li><li><b>Practice a call</b> (Career hoặc Vocabulary): nghe người kia nói, tự nói câu trả lời, rồi xem câu trả lời hay; ' + EI.CL.length + ' cuộc gọi ở chỗ làm và ngoài đời.</li><li><b>Build an MSOP step</b> (Career hoặc Writing desk): chọn kích thước, thiết bị, cách đo; máy viết từng bước bằng tiếng Anh và tiếng Việt để chép vào Excel.</li><li><b>Write up FAI results</b> (Career hoặc Writing desk): dán số đo, mỗi dòng một cavity; máy tính min, max, trung bình và viết nhận xét bằng tiếng Anh.</li><li>Bấm một từ trong bài: nếu từ đó nằm trong một cụm (gave up, in front of) thì nghĩa của cả cụm hiện trước. <b>Words you looked up</b> ở cuối bài liệt kê các từ bạn đã bấm.</li><li><b>Check my text</b> có ở mọi chỗ viết và ở <b>Writing desk</b> (Progress → My writing): tìm lỗi người Việt hay mắc và lỗi chính tả ngay trên máy; dán email công việc vào cũng được, chữ không gửi đi đâu và không lưu lại. <b>Write it back</b>: dịch ngược một đoạn đã học rồi so với câu gốc.</li><li><b>Vocabulary → Picture dictionary</b>: từ xếp theo chủ đề, có hình. <b>Word families</b>: các từ cùng gốc (approve → approval) và chỗ đứng của từng dạng trong câu. <b>Sounds</b>: ' + EI.SO.length + ' điểm phát âm người Việt hay vướng, có cặp từ để nghe chỗ khác.</li><li><b>Progress</b>: Collection giữ sự thật chính của mỗi chuyện đã học, xếp theo thời gian.</li></ul></section>';
   h += '<section class="plain" id="i-srs"><h2>How review works</h2><p class="vi">Lịch ôn dựa trên năm kết quả nghiên cứu về trí nhớ:</p><ul class="steps vi"><li><b>Đường cong quên lãng</b> (Ebbinghaus, 1885): ta quên nhanh nhất trong khoảng một ngày đầu, nên lần ôn đầu đến ngay cuối buổi học và lần hai sau 1 ngày.</li><li><b>Hiệu ứng giãn cách</b> (Cepeda và cộng sự, 2006): ôn rải ra nhiều ngày nhớ lâu hơn ôn dồn một lúc.</li><li><b>Luyện truy xuất</b> (Roediger &amp; Karpicke, 2006): tự nhớ lại rồi mới xem đáp án hiệu quả hơn đọc lại, nên mọi lần ôn đều bắt bạn tự điền/tự viết trước.</li><li><b>Khó vừa phải</b> (Bjork, “desirable difficulties”): ôn đúng lúc sắp quên; dạng ôn khó dần.</li><li><b>Gặp lại trong nhiều ngữ cảnh</b> (nghiên cứu từ vựng của Nation, Webb): một từ cần được gặp nhiều lần ở các câu khác nhau, nên mỗi lần ôn dùng một câu khác.</li></ul>' +
     '<p class="vi"><b>Lịch:</b> cuối buổi học → 1 → 3 → 7 → 14 → 30 → 60 → 120 ngày. Nhớ đúng, không cần gợi ý: sang mốc kế. Đúng nhưng cần gợi ý: lặp lại mốc. Sai: về mốc 1 ngày và lần sau dùng câu khác. Khoảng cách được nhân hệ số riêng cho từng từ (từ khó ngắn hơn, từ dễ dài hơn và bỏ bớt hai mốc; mỗi lần sai rút ngắn 15%).</p>' +
     '<p class="vi">Các từ đến hạn được hỏi theo trang, mỗi trang tối đa năm câu. <b>Dạng ôn, khó dần:</b> câu gốc trong bài với từ bị che → câu mới, gõ từ còn thiếu → nghe câu, gõ từ → chọn đúng nghĩa của từ trong câu → tự viết một câu. Không lặp một dạng hai lần liên tiếp cho cùng một từ. Từ sai từ 3 lần trở lên được đánh dấu <b>từ khó</b> và đổi cách hỏi, kèm cụm từ đi kèm và ghi chú.</p>' +
@@ -2050,6 +2127,7 @@ document.addEventListener('input', e => {
 });
 document.addEventListener('input', e => { if (e.target.id === 'pseek') { P.drag = +e.target.value; paintTime(); } });
 document.addEventListener('change', e => {
+  if (e.target.id === 'vmv') { VM.v = e.target.value; if (!vmV().ps) VM.p = 0; EI.audio.stop(); keep(); return; }
   if (e.target.dataset && e.target.dataset.ms) { if (e.target.tagName === 'SELECT') msSet(e.target); return; }
   if (e.target.dataset && e.target.dataset.fi) { if (e.target.tagName === 'SELECT') fiSet(e.target); return; }
   const t = e.target, st = S.settings;

@@ -1,0 +1,18 @@
+/* Usage: node tools/test-verbs.js   — sentences that the verb machine (data/verbs.js) must get right. --all prints every verb in every tense. */
+const fs = require('fs'), path = require('path'), vm = require('vm'), root = path.join(__dirname, '..');
+const ctx = { window: {}, console, localStorage: { getItem: () => null, setItem() {} } }; vm.createContext(ctx);
+const run = f => vm.runInContext(fs.readFileSync(path.join(root, f), 'utf8'), ctx); run('js/core.js'); ctx.EI = ctx.window.EI; run('data/verbs.js'); const EI = ctx.EI;
+const V = b => EI.VB.find(v => v.b === b), S = s => EI.VS.find(x => x[0] === s), T = t => EI.VT.find(x => x.id === t), say = (b, s, t, f, p) => EI.vbSay({ v: V(b), s: S(s), t: T(t), f, p });
+const want = [
+  ['measure he ps +', 'He measures the part every day.'], ['go she ps +', 'She goes to the museum every day.'], ['wash he ps ?', 'Does he wash the cars every day?'], ['fly they ps -', 'They do not fly to Japan every day.'],
+  ['write I pc +', 'I am writing the report right now.'], ['write I pc -', 'I am not writing the report right now.'], ['send we pp +', 'We have already sent the email.'], ['send he pp -', 'He has not sent the email yet.'], ['eat you pp ?', 'Have you eaten lunch yet?'],
+  ['wait she ppc +', 'She has been waiting for the bus for two hours.'], ['break he s +', 'He broke the glass yesterday.'], ['break he s ?', 'Did he break the glass yesterday?'], ['read they s -', 'They did not read the story yesterday.'],
+  ['sleep he c +', 'He was sleeping in the office when the phone rang.'], ['build they c ?', 'Were they building the castle when the phone rang?'], ['find she pf +', 'She had found the mistake before the meeting started.'], ['work I pfc +', 'I had been working at night for two hours when I arrived.'],
+  ['call I w ?', 'Will I call the customer tomorrow?'], ['drive we g +', 'We are going to drive to work this evening.'], ['swim he fc -', 'He will not be swimming in the river at ten tomorrow.'], ['fix they fp +', 'They will have fixed the machine by Friday.'],
+  ['measure he ps + p', 'The part is measured every day.'], ['move he s + p', 'The tables were moved yesterday.'], ['steal he pp + p', 'The painting has already been stolen.'], ['clean he pc ? p', 'Is the lens being cleaned right now?'], ['build he w - p', 'The castle will not be built tomorrow.'], ['write he fp + p', 'The report will have been written by Friday.'], ['fix he pf - p', 'The machine had not been fixed before the meeting started.']
+];
+let bad = 0; for (const [k, w] of want) { const [b, s, t, f, p] = k.split(' '), g = say(b, s, t, f, p).en; if (g !== w) { bad++; console.log('FAIL ' + k + '\n  want ' + w + '\n  got  ' + g); } }
+const sh = [['measure he s -', 'He didn’t measure the part yesterday.'], ['write I pc -', 'I’m not writing the report right now.'], ['go she pp +', 'She’s already gone to the museum.'], ['go they w -', 'They won’t go to the museum tomorrow.'], ['read I pf +', 'I’d read the story before the meeting started.']];
+for (const [k, w] of sh) { const [b, s, t, f] = k.split(' '), g = say(b, s, t, f).short; if (g !== w) { bad++; console.log('FAIL short ' + k + '\n  want ' + w + '\n  got  ' + g); } }
+let n = 0; for (const v of EI.VB) for (const t of EI.VT) for (const p of [false, true]) if (EI.vbCan(v, t, p)) for (const f of ['+', '-', '?']) { n++; const r = EI.vbSay({ v, s: EI.VS[n % 8], t, f, p }); if (/undefined|null| {2}/.test(r.en + r.vi + r.short)) { bad++; console.log('FAIL hole: ' + r.en + ' | ' + r.vi); } if (process.argv[2] === '--all' && f === (process.argv[3] || '+')) console.log(r.en + ' | ' + r.short + ' | ' + r.vi); }
+console.log((want.length + sh.length - bad) + '/' + (want.length + sh.length) + ' sentences right, ' + n + ' built'); process.exit(bad ? 1 : 0);

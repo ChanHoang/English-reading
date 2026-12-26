@@ -1243,3 +1243,11 @@ Yêu cầu của chủ dự án và cách làm:
 
 - a2-p2-63 kể một câu chuyện nổi tiếng nhưng sai (đầu bếp George Crum và ông Vanderbilt). Đoạn đầu kể như sách vở hay kể, đoạn hai nói rõ là sai. Tám từ A2 chưa gặp lại ở Pass 2 được dùng ở đây.
 - “How do people say it?” tìm cả trong các bản kể nửa phút, nên có thêm câu dễ.
+
+## 130. v0.49.8 và v0.50: ngữ pháp có hình (2026-12-26)
+
+- **Lỗi đã sửa (v0.49.8):** nút nghe lại câu ở câu hỏi nghe chép gọi nhầm chức năng thu giọng nói từ khi có Say it, see the text (v0.49), vì hai chức năng trùng tên. Kiểm thử mới chặn hai chức năng trùng tên và thử nút nghe ở từng câu nghe chép.
+- **Trang Grammar** trước là một danh sách chữ. Nay 48 chủ điểm được xếp theo việc cần nói (kể chuyện quá khứ, điều không có thật, nối hai ý…), mỗi chủ điểm một hình vẽ bằng SVG trong `data/gramart.js`, có bốn chấm cho biết đang ở đâu, và một thẻ “Next for you” nói rõ lý do (đang làm dở → điểm yếu nhất → vừa gặp trong chuyện).
+- Hình cũng đứng đầu bước Grammar của mỗi bài đọc, ngay trên các câu của chính chuyện đó; quy tắc đứng sau.
+- **The verb machine** (`data/verbs.js`): 35 động từ × 12 thì × khẳng định/phủ định/câu hỏi × chủ động/bị động. Không phải bài tập, không chấm điểm: đổi một thứ và nhìn câu đổi theo. Động từ chỉ một khoảnh khắc (open, lose…) không có thì tiếp diễn dài. Có trong bài ngữ pháp về thì và một trang riêng. `tools/test-verbs.js` kiểm 33 câu mẫu.
+- Câu của máy dùng giọng trình duyệt (1.854 dạng câu nhân 8 chủ ngữ, không thu sẵn).

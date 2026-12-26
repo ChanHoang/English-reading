@@ -2,6 +2,8 @@
 EI.files = [
   'data/words-a2.js',
   'data/words-a2-02.js',
+  'data/verbs.js',
+  'data/gramart.js',
   'data/grammar-a2.js',
   'data/readings/a2-p1-01.js',
   'data/readings/a2-p1-02.js',

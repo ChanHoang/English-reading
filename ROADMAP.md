@@ -230,3 +230,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.49.6** (2026-12-26): nút **Speak English** ở mọi ô viết: nói tiếng Anh, chữ hiện vào ô, rồi kiểm tra như bình thường.
 - **v0.49.7** (2026-12-26): chuyện A2 mới: đầu bếp nổi giận và miếng khoai tây lát mỏng; tìm câu có thêm khoảng 2.400 câu dễ từ các bản kể.
 - **v0.49.8** (2026-12-26): sửa nút nghe lại câu ở câu hỏi nghe chép: từ v0.49.2 nút này gọi nhầm chức năng thu giọng nói; thêm kiểm thử để hai nút không bao giờ trùng tên chức năng.
+- **v0.50** (2026-12-26): trang Grammar mới: 48 chủ điểm có hình, xếp theo việc cần nói, bốn chấm tiến độ, gợi ý điểm nên học tiếp kèm lý do; The verb machine dựng một câu ở 12 thì với trục thời gian; bước Grammar của bài đọc có hình và câu trong chuyện đứng trước quy tắc.

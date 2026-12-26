@@ -1538,3 +1538,8 @@ Yêu cầu của chủ dự án và cách làm:
 - Settings bỏ cột mục lục, chọn giao diện và cỡ chữ bằng hình thay vì danh sách thả. Vocabulary mở ra là tám công cụ, mỗi ô có một mẩu nội dung thật; cột trái chỉ còn tìm và danh sách từ.
 - Cột bài đọc vẫn khoảng 800 px ở giữa như chủ dự án đã yêu cầu (§23), vì dòng dài hơn thì khó đọc.
 - Trên điện thoại thứ tự và nội dung giữ như cũ.
+
+## 178. v0.97: nền giấy (Paper) là mặc định (2026-12-27)
+
+- Chủ dự án: “hãy để display paper làm mặc định”. Máy mới mở web ra là nền giấy; ô chọn trong Settings và nút Aa xếp Paper đứng đầu. Màu thanh trình duyệt đổi theo nền đang dùng.
+- Máy đang để “Follow the device” (mặc định cũ) được chuyển sang Paper một lần. Máy đã tự chọn Light hoặc Dark thì giữ nguyên.

@@ -1411,7 +1411,7 @@ A.hear1 = () => {
 };
 /* Speech to text: what did the machine hear? Uses the recognition of the browser (Chrome, Edge, Safari); the browser sends the voice to its own maker. */
 const SR = () => window.SpeechRecognition || window.webkitSpeechRecognition, HEAR = { on: 0, x: null, err: '' };
-const saidHTML = L => !SR() ? '' : '<div class="said"><div class="rowg"><button class="btn" data-a="hear">' + ic('mic') + (HEAR.on ? 'Stop' : L.said ? 'Say more' : 'Say it, see the text') + '</button>' + (HEAR.on ? '<span class="small muted">Listening… speak slowly, sentence by sentence.</span>' : '') + (L.said && !HEAR.on ? '<button class="btn ghost" data-a="hearClear">Clear</button>' : '') + '</div>' +
+const saidHTML = L => !SR() ? '' : '<div class="said"><div class="rowg"><button class="btn" data-a="talk">' + ic('mic') + (HEAR.on ? 'Stop' : L.said ? 'Say more' : 'Say it, see the text') + '</button>' + (HEAR.on ? '<span class="small muted">Listening… speak slowly, sentence by sentence.</span>' : '') + (L.said && !HEAR.on ? '<button class="btn ghost" data-a="hearClear">Clear</button>' : '') + '</div>' +
   (HEAR.err ? '<p class="small" style="color:var(--bad)">' + esc(HEAR.err) + '</p>' : '') + (L.said || HEAR.on ? '<textarea id="said" aria-label="What the browser heard">' + esc(L.said || '') + '</textarea><p class="small muted" id="hnow" aria-live="polite"></p>' + (HEAR.on ? '' : '<p class="vi small">Từ nào hiện ra khác từ bạn định nói thì nghe lại từ đó rồi nói lại. Sửa chữ được, sau đó bấm kiểm tra câu.</p>' + ckBtn('said')) :
   '<p class="vi small">Bạn nói, trình duyệt gõ lại thành chữ: máy nghe ra đúng từ thì người khác cũng nghe ra. Giọng nói được gửi tới máy chủ của hãng làm trình duyệt (Google, Apple, Microsoft), không gửi tới trang này.</p>') + '</div>';
 const keepText = L => { const w = $('#wr'), t = $('#said'); if (w) L.text = w.value; if (t) L.said = t.value; };
@@ -1428,7 +1428,7 @@ A.dict = (d, el) => {
   HEAR.on = 1; lab('Listening… tap to stop'); try { x.start(); } catch (e) { HEAR.on = 0; lab('Speak English'); }
 };
 A.hearClear = () => { const L = S.lessons[S.cur.rid]; keepText(L); L.said = ''; CK = null; EI.save(); keep(); };
-A.hear = () => {
+A.talk = () => {
   const id = S.cur.rid, L = S.lessons[id]; keepText(L);
   if (HEAR.on) { HEAR.on = 0; try { HEAR.x.stop(); } catch (e) { /* already stopped */ } EI.save(); keep(); return; }
   EI.audio.stop(); HEAR.err = ''; CK = null;

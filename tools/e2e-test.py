@@ -3,7 +3,7 @@
 Run:  python3 -m http.server 8765 --directory .   (in another terminal, from the project folder)
       python3 tools/e2e-test.py [http://localhost:8765/] [folder-for-screenshots]
 Walks the acceptance list and prints PASS/FAIL per check."""
-import sys, re, datetime, time
+import sys, os, re, datetime, time
 from playwright.sync_api import sync_playwright
 URL = sys.argv[1] if len(sys.argv) > 1 else 'http://localhost:8765/'
 SHOTS = sys.argv[2] if len(sys.argv) > 2 else None
@@ -12,6 +12,7 @@ def ok(name, cond, extra=''):
     res.append(bool(cond)); print(('PASS  ' if cond else 'FAIL  ') + name + (('  — ' + str(extra)) if extra and not cond else ''))
 def cur(p): return p.evaluate("""() => { const r = EIui.cur(); return r ? {sig: r.sig || '', t: r.it.t, a: r.it.a, o: r.it.o ? r.it.o.length : 0, wrong: r.it.wrong, q: r.it.q || '', n: r.words ? r.words.length : 0,
     pairs: r.it.pairs ? r.it.pairs.length : 0, k: r.it.k || '', fu: !!r.it.fu, sec: EI.sec(r.it), cz: r.it.chunk ? r.it.chunk.blanks.map(b => b.lem) : null, czs: r.it.chunk ? r.it.chunk.blanks.map(b => b.surf) : null} : null }""")
+DICT = []   # did the play button of each dictation question ask for a sentence?
 def answer(p, right=True):
     it = cur(p); t = it['t']; Q = '.qcard[data-q="' + it['sig'] + '"] '
     if t == 'mc':
@@ -20,6 +21,7 @@ def answer(p, right=True):
         a = it['a'][0] if isinstance(it['a'], list) else it['a']
         p.fill(Q + '[data-ans]', a if right else 'zzzz'); p.click(Q + '[data-a=check]')
     elif t == 'dict':
+        p.evaluate("() => { const f = EI.audio.say; window.__heard = 0; EI.audio.say = t => { window.__heard = t; }; document.querySelector('.qcard[data-q] [data-a=hear]').click(); EI.audio.say = f; }"); DICT.append(bool(p.evaluate("() => window.__heard")))
         p.fill(Q + '[data-ans]', it['a'] if right else 'completely different words here now'); p.click(Q + '[data-a=check]')
     elif t == 'order':
         for k in (range(it['n']) if right else reversed(range(it['n']))): p.click(Q + f'[data-a=sel][data-i="{k}"]')
@@ -293,6 +295,11 @@ with sync_playwright() as pw:
     p.clock.set_fixed_time(T0 + datetime.timedelta(days=2)); p.goto(URL); up(p)
     hist = [[h[1] for h in v['h'] if h[1] != 'seen'] for v in state(p)['words'].values()]
     ok('No review type is used twice in a row for the same word', all(all(a != c for a, c in zip(h, h[1:])) for h in hist))
+    ok('Dictation: the play button says the sentence', DICT and all(DICT), DICT)
+    # ---- every button has one action: a second function with the same name silently replaces the first
+    ui = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'js', 'ui.js'), encoding='utf8').read(); nm = re.findall(r'^A\.(\w+) = ', ui, re.M)
+    ok('No two actions share a name', len(nm) == len(set(nm)), sorted({x for x in nm if nm.count(x) > 1}))
+    ok('Every button in the code has an action', not (set(re.findall(r'data-a="(\w+)"', ui)) - set(re.findall(r'\bA\.(\w+)\s*=', ui))), sorted(set(re.findall(r'data-a="(\w+)"', ui)) - set(re.findall(r'\bA\.(\w+)\s*=', ui))))
     # ---- grammar lesson
     p.evaluate("() => EIui.go({v:'grammar', gid:'past-simple'})"); p.wait_for_selector('.gtable')
     ok('Grammar lesson shows the four sentence forms', all(x in p.inner_text('.gtable') for x in ['Affirmative', 'Negative', 'Yes/No question', 'Wh- question']))
@@ -398,7 +405,7 @@ with sync_playwright() as pw:
     p.evaluate("() => EIui.go({v:'reading', level:'A2', rid:'a2-p1-03'})"); p.wait_for_selector('#retell')
     p.fill('#wr', 'I like it.'); p.click('.ck[data-ck=wr] [data-a=dict]'); ok('Speak English: the first tap only says where the voice goes', p.evaluate("() => !window.__sr || EI.S.settings.dictok === 1") and 'Bấm lần nữa' in p.inner_text('body')); p.click('.ck[data-ck=wr] [data-a=dict]'); p.evaluate("() => { __hear('the heart', false); __hear('the heart was very big', true); }"); p.click('.ck[data-ck=wr] [data-a=dict]')
     ok('Speak English: what is said is added to the text box and saved', p.input_value('#wr') == 'I like it. The heart was very big.' and p.evaluate("() => EI.S.lessons['a2-p1-03'].text") == 'I like it. The heart was very big.', p.input_value('#wr'))
-    p.fill('#wr', 'Kept.'); p.click('[data-a=hear]'); p.evaluate("() => { __hear('they put the', false); __hear('they put the heart in a big box', true); __sr.onend(); __hear('and i like it', true); }"); p.click('[data-a=hear]')
+    p.fill('#wr', 'Kept.'); p.click('[data-a=talk]'); p.evaluate("() => { __hear('they put the', false); __hear('they put the heart in a big box', true); __sr.onend(); __hear('and i like it', true); }"); p.click('[data-a=talk]')
     ok('Say it, see the text: each phrase becomes a sentence, and the written text is kept', p.input_value('#said') == 'They put the heart in a big box. And I like it.' and p.input_value('#wr') == 'Kept.', p.input_value('#said'))
     ok('The spoken text can be checked like a written one, or cleared', p.locator('.ck[data-ck=said]').count() == 1)
     h = p.evaluate("() => EI.heard('In 1912, Scott didn’t reach the four ships there.', 'in nineteen twelve scot did not reach the 4 sheep their').map(w => w.ok)")

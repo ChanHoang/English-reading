@@ -1502,3 +1502,9 @@ Yêu cầu của chủ dự án và cách làm:
 - Viết năm đoạn mới (hỏi đáp với đồng nghiệp, kể lại chuyện đã đọc, đời thường, email lỗi khuôn, phỏng vấn), xem lỗi nào máy bỏ sót rồi thêm quy tắc: can't send by email → send it by email, the most thing I like → what I like most, nobody hurt → nobody was hurt, have a habit is…, not brave as, cooperate long time, have you ever go, how do you call this…
 - Dòng bắt đầu bằng “A:” hoặc “B:” (hội thoại) nay được đọc như đầu câu.
 - Viết thêm khoảng 170 dòng tiếng Anh đúng, câu ngắn thông dụng, để tìm báo nhầm. Tìm ra và bỏ: “75 bar → bars”, “Do you need help? → need to help”, “She likes work → likes working”, “dimension 12 correct → 12 corrects”, “as if it will rain → as if it rains”. Các dòng này nay nằm trong bài kiểm thử, phải không có nhận xét nào.
+
+## 173. v0.92: “Check my text”: thư xin việc, báo sự cố máy; hiểu thì theo vế trước (2026-12-26)
+
+- Vế trước có was / were mà vế sau (and, but, so, because) thiếu chia động từ thì đề nghị quá khứ: “it was old and it have a hole → had”, trước đây đề nghị “has”.
+- Thêm các lỗi hay gặp khi viết thư xin việc và báo sự cố: with major mechanical, use fluently Excel, My weak point is I…, help to your company, during the machine was stopped, avoid this problem happen.
+- Thử thêm 59 dòng đúng có từ nhiều nghĩa (can, will, set, left, lead, present): bỏ báo nhầm “The can is empty → can be”. Các dòng này nằm trong bài kiểm thử.

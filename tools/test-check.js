@@ -1538,6 +1538,80 @@ We need help from you.|
 We need help to finish.|
 He needs help with English.|
 I need work with him.|
+We clean the mold every week. The clean mold is on the left. Please dry the parts first.|
+The left side is higher than the right side. Turn left at the bank. There are two parts left.|
+The light is on. The box is light. Light the lamp. It is a light blue color.|
+I mean it. The mean value is 5.2. He was mean to her. What do you mean by that?|
+The second hole is fine. Wait a second. It takes thirty seconds. Second, we check the size.|
+The present design is old. I got a present. He presented the results. They were present.|
+Close the door. The two values are very close. We are close to the limit.|
+The lead time is four weeks. She leads the team. Lead is a metal. He led the project.|
+Set the pressure to 80 bar. A set of tools. The value was set last week. They set the price.|
+We cut the gate by hand. The cut was clean. He cut his finger. The price was cut.|
+The parts fit well. It is a tight fit. They fitted a new lock. The shaft fits the hole.|
+The run took two hours. We run two shifts. The machine ran all night. It has run for years.|
+Test the parts. The test failed. We tested ten parts. They were testing a new pin.|
+The report shows the results. He showed me the way. The show starts at eight.|
+The drawing says 12.5, but the part is 12.7. The 3D model says something else.|
+Revision B replaces revision A. Rev C is the latest. Use revision D from now on.|
+The Cpk is 1.45. The GR&R is under ten percent. The FAI passed. The PPAP was approved.|
+Datum A is the bottom face. Datum B is the long side. The holes are located from datum A.|
+The runout of the shaft is 0.02 mm. Flatness is 0.05 over the whole surface.|
+Dimension 5 was measured with a pin gauge. Go and no-go gauges are quick to use.|
+There is flash along the parting line. The part has a short shot. The gate mark is too high.|
+We need to polish the core. The cavity is worn. The ejector pins leave marks.|
+T1 samples were short, T2 samples were good. T3 is next week.|
+The resin was wet, so we dried it for four hours at 80 degrees.|
+Cooling takes most of the cycle. The cycle time went from 32 to 28 seconds.|
+The customer wants black parts. The color is off. It does not match the sample.|
+Thirty-two cavities, two of which are blocked. The mold makes thirty parts per shot.|
+The supplier sent the wrong steel. The right steel arrived a week later.|
+Our buyer is on vacation until Monday. Her colleague is covering for her.|
+Thanks for the quick response. Thank you both for coming. Many thanks in advance.|
+Kind regards, Kai. Best wishes to you and your family. Have a nice weekend.|
+See the attached file for details. See page 4. See you then. I see what you mean.|
+Happy New Year! Merry Christmas! Congratulations on your new job!|
+Please note that the office will be closed from January 1 to January 3.|
+If you have any questions, feel free to call me. I will be happy to help.|
+To be honest, I don't like it. To save time, we skipped lunch. To my surprise, it worked.|
+Seen from above, it looks like a ship. Built in 1889, the tower is still standing.|
+He left without saying a word. Instead of waiting, we walked. Before leaving, lock the door.|
+By working together, we finished early. After eating, we slept. While walking home, I met Lan.|
+The boy sitting by the window is my son. The parts made last week are in box 4.|
+People who smoke should sit outside. The woman whose car was stolen called the police.|
+I don't know whether to laugh or cry. I wonder if he is coming. I doubt it.|
+He must be tired. She can't be serious. They may have left. You could have told me.|
+Had I known, I would have come. Should you need help, call me. Were it not for you, I would be lost.|
+It was Tom who broke it. It is the pin that is worn. What broke was the spring.|
+Never have I seen such a thing. Rarely does it snow here. Here comes the bus. There goes our plan.|
+He is as tall as his father. It is twice as big as ours. It costs half as much.|
+She sings beautifully. He drives fast. They work late. It works fine. He did well. Speak louder.|
+I like it a lot. I really like it. I like both. I like neither. I would like that very much.|
+Everything is ready. Is everything OK? Something smells bad. Anything will do. Nothing works.|
+Whoever did this is clever. Whatever you do, be careful. Wherever he goes, she goes.|
+He has two brothers, one of whom is a doctor. I have three sisters, all of them married.|
+Good morning, everyone. Ladies and gentlemen, welcome. Hello, is this Mr. Lee speaking?|
+Hold on, please. I'll put you through. He is not at his desk. May I take a message?|
+Take it easy. Never mind. It doesn't matter. That's all right. No way! Of course not.|
+Coffee, please. Two teas and one coffee, please. The bill, please. Keep the change.|
+One ticket to Hue, please. A return ticket costs 300 dollars. The bus leaves in ten minutes.|
+Breakfast is at seven. Dinner was great. Lunch break is from twelve to one. We skipped breakfast.|
+Home is where the heart is. Practice makes perfect. Time flies. Money talks. Better late than never.|
+The pipe was too old and it have a small hole.|The pipe was too old and it had a small hole.
+He was tired so he go home.|He was tired so he went home.
+She was young but she work very hard.|She was young but she worked very hard.
+I saw your job advertised on website.|I saw your job advertised on the website.
+I graduated in 2018 with major mechanical.|I graduated in 2018 with a degree in mechanical engineering.
+I can speak fluently English.|I can speak English fluently.
+My weak point is I am not confident.|My weak point is that I am not confident.
+My experience will help to your company.|My experience will help your company.
+Thank you for your reading.|Thank you for reading.
+We moved the mold to the machine number 8.|We moved the mold to machine 8.
+During the machine was stopped, we cleaned it.|While the machine was stopped, we cleaned it.
+We must avoid this problem happen again.|We must prevent this problem from happening again.
+The floor was very slip.|The floor was very slippery.
+It is not expensive than we thought.|It is not as expensive as we thought.
+My English skill is good.|My English skills are good.
 Thank for remind me.|Thank you for reminding me.
 The holding pressure rose from 40 to 60 bar.|
 We found that 3 of 20 parts have sink mark at the boss.|We found that 3 of 20 parts have sink marks at the boss.

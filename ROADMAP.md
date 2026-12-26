@@ -272,3 +272,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.89** (2026-12-26): “Read an email” nhận ra thêm kiểu nhờ việc của khách: I'm going to need…, I'd hold off…, must include…, Bring…; thứ viết tắt là ngày.
 - **v0.90** (2026-12-26): “Read an email” giải thích ngày dễ nhầm như 1/8, nhận ra thêm kiểu nhờ việc.
 - **v0.91** (2026-12-26): “Check my text”: khoảng 85 loại lỗi mới (kể lại chuyện, đời thường, email lỗi khuôn, phỏng vấn), hiểu dòng hội thoại A: / B:, và bỏ các báo nhầm tìm được khi thử trên 170 dòng tiếng Anh đúng tự viết.
+- **v0.92** (2026-12-26): “Check my text”: lỗi trong thư xin việc và báo sự cố máy, chia động từ theo vế trước (was / were), bỏ báo nhầm với can, will là danh từ. Giọng đọc của toàn bộ 38.455 câu đã thu xong.

@@ -1209,3 +1209,8 @@ Yêu cầu của chủ dự án và cách làm:
 - Chuyện Djenné kể quy định nam nữ và chuyện khủng bố như nguồn ghi, không phán xét.
 - Mạch chuyện từ 20 lên 28: thêm All Alone, Who Really Won?, Why Things Fall Down, Why Do We Sing?, You Have Mail, Try It on Yourself, It Looked So Real, Many Hands. Trước đó hơn một nửa số chuyện chưa thuộc mạch nào.
 - Trên điện thoại, danh sách mạch chuyện hiện gọn (ảnh nhỏ bên trái), mạch đang đọc dở lên đầu.
+
+## 124. v0.48.1: hết đứng hình khi mở ứng dụng (2026-12-26)
+
+- **Lỗi:** mỗi lần hỏi một câu có giọng đọc hay không, ứng dụng đếm lại toàn bộ danh sách giọng đọc (hơn 34.000 dòng). Trang Today hỏi hàng trăm lần cho mục “Take it with you”, nên điện thoại đứng hình khoảng chín giây sau khi mở (đo với CPU chậm 4 lần).
+- **Sửa:** chỉ đếm một lần cho mỗi danh sách. Tác vụ dài nhất còn khoảng 0,3 giây. Có thêm bài kiểm thử để lỗi này không quay lại.

@@ -725,6 +725,8 @@ with sync_playwright() as pw:
     ok('Word panel: a word met in finished stories shows that sentence, and another one on request', 'You met it in' in m1 and q.inner_text('.met') != m1, m1)
     q.evaluate("w => EIui.go({ v: 'vocab', w })", w['w'])
     ok('Word page: sentences from finished stories come first, unread stories are folded', q.locator('.page .met').count() >= 2 and q.locator('.page details:not([open])').count() == 1)
+    ms = q.evaluate("() => { const old = EI.audioIndex, big = {}; for (let i = 0; i < 40000; i++) big['k' + i] = 'h:0000:30'; EI.audioIndex = big; const t = performance.now(); for (let i = 0; i < 400; i++) EI.audio.fileFor('sentence ' + i); const d = performance.now() - t; EI.audioIndex = old; return d; }")
+    ok('Asking for the voice of 400 sentences is quick even with 40,000 files in the list', ms < 120, ms)
     ok('No JavaScript errors in trails', not er2, er2[:3]); cx.close()
     srv = subprocess.Popen(['node', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'sync-dev-server.mjs'), '8787'], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     try:

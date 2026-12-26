@@ -220,3 +220,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.47.1** (2026-12-26): hai chuyện mới thay hai bài giống sách giáo khoa (ly Sourtoe, phim bị cấm vì quá hài); nút “Say it first” trong lời kể mẫu: nhìn tiếng Việt, nói tiếng Anh, bấm để so.
 - **v0.47.2** (2026-12-26): bài chính tả Anh – Mỹ thành chuyện tổng thống Mỹ ra lệnh viết “thru” năm 1906.
 - **v0.48** (2026-12-26): ba chuyện B2 mới (con vẹt yêu nhầm loài, người làm ra máy karaoke, thị trấn trát lại thánh đường bằng tay); tám mạch chuyện mới, tổng cộng 28; danh sách mạch chuyện gọn hơn trên điện thoại.
+- **v0.48.1** (2026-12-26): hết đứng hình vài giây sau khi mở ứng dụng trên điện thoại.

@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.48';
+EI.VERSION = 'v0.48.1';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -987,7 +987,8 @@ const A = EI.audio = { tts: typeof speechSynthesis !== 'undefined' && typeof Spe
 EI.AUDIO_URL = 'https://ei-voice.chanhoang226.workers.dev';
 A.base = () => { let u = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? '' : EI.AUDIO_URL; try { u = localStorage.getItem('ei.audioUrl') || u; } catch (e) { /* no storage */ } return u ? u.replace(/\/+$/, '') + '/' : ''; };   // ei.audioUrl: override for tests
 const VNAME = { h: 'Heart', b: 'Bella' };
-A.rec = () => !EI.inlined && EI.S.settings.vsrc !== 'browser' && typeof fetch === 'function' && typeof Audio !== 'undefined' && !!EI.audioIndex && Object.keys(EI.audioIndex).length > 0;
+let anyOf = null, anyIs = false; const hasAny = o => o === anyOf ? anyIs : (anyOf = o, anyIs = Object.keys(o).length > 0);   // the list has more than 30,000 lines and this is asked for every sentence: count once
+A.rec = () => !EI.inlined && EI.S.settings.vsrc !== 'browser' && typeof fetch === 'function' && typeof Audio !== 'undefined' && !!EI.audioIndex && hasAny(EI.audioIndex);
 A.fileFor = text => { if (!A.rec()) return null; const k = EI.audioKey(String(text || '').trim()), v = EI.audioIndex[k]; if (!v) return null; const p = v.split(':'); return { url: 'audio/' + k + '.mp3?v=' + p[1], voice: p[0], dur: p[2] ? +p[2] / 10 : null }; };
 // length in seconds at 1×: from the file list when there is a file, otherwise a guess for the browser voice (about 2.6 words a second)
 A.dur = text => { const f = A.fileFor(text); if (f && f.dur) return { s: f.dur, est: false }; const n = String(text || '').split(/\s+/).filter(Boolean).length; return { s: 0.5 + n / 2.6, est: true }; };

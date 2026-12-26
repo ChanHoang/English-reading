@@ -49,7 +49,12 @@ def year(m):
     if s:
         w = w[:-1] + 'ies' if w.endswith('y') else w + 's'
     return w
+NTH = 'zeroth first second third fourth fifth sixth seventh eighth ninth tenth eleventh twelfth thirteenth fourteenth fifteenth sixteenth seventeenth eighteenth nineteenth twentieth'.split()
+nth = lambda n: NTH[n] if n <= 20 else 'thirtieth' if n == 30 else TENS[n // 10] + '-' + NTH[n % 10]
+MON = 'January|February|March|April|May|June|July|August|September|October|November|December'
 def numbers(s):
+    s = re.sub(r'\b(' + MON + r') ([12]?\d|3[01])\b(?![\d:%]|,\d|\.\d)', lambda m: m.group(1) + ' ' + nth(int(m.group(2))), s)              # July 4: July fourth
+    s = re.sub(r'\b([Tt]he )?([12]?\d|3[01]) (' + MON + r')\b', lambda m: (m.group(1) or 'the ') + nth(int(m.group(2))) + ' of ' + m.group(3), s)   # 5 July 1854: the fifth of July
     s = re.sub(r'(?<![\d,.–-])(1\d{3}|20\d\d)–(\d\d)\b(?!\d)', lambda m: m.group(1) + ' to ' + two(int(m.group(2))), s)   # 1940–41
     s = re.sub(r'(?<=\d)–0\b(?![.,]?\d)', ' to nothing', s)          # a score: 1–0
     s = re.sub(r'(?<=\d)–(?=\d)', ' to ', s)                        # 6–1, 1883–1890, 0–25 mm

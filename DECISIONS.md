@@ -1424,4 +1424,5 @@ Yêu cầu của chủ dự án và cách làm:
 - `numbers()` trong tools/make-audio.py đổi các số này thành chữ trước khi làm giọng: nineteen sixty-six, ten sixty-six, nineteen oh five, two thousand eight, twenty nineteen, nineteen thirties, six to one, World War One, Louis the Sixteenth.
 - Từ một chữ hai âm: sửa khoảng 40 câu (read thì quá khứ, lead là chì hay dẫn đầu, live, lives, close, wind, suspect…). “used to”, “have to”, “has to”, “supposed to” đọc theo lối nói thật /juːstə/, /hæftə/, /hæstə/, /səˈpoʊstə/ như bài ngữ pháp đã dạy.
 - Khoảng 160 tên riêng và từ mượn có âm viết sẵn trong `names` của tools/audio-lexicon.json (Pepys /piːps/, Likert /ˈlɪkərt/, da Vinci, Lyon, Chamonix, Kyoto, Kipchoge, Eyam…); trước đó máy đoán theo chữ viết. Vài tên hiếm chỉ là phỏng đoán hợp lý, chưa có nguồn âm thanh để đối chiếu.
-- Khoảng 3.860 câu được làm lại giọng. Chữ trên màn hình không đổi.
+- Ngày tháng đọc bằng số thứ tự như trang Numbers đã dạy: “July 4” là July fourth, “5 July 1854” là the fifth of July.
+- Khoảng 4.000 câu được làm lại giọng. Chữ trên màn hình không đổi.

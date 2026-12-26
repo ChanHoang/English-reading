@@ -1233,3 +1233,8 @@ Yêu cầu của chủ dự án và cách làm:
 - b2-p3-13 là bài kiến thức sách giáo khoa về lãi kép. Thay bằng chuyện luật sư Raffray và bà Jeanne Calment. Giữ mã bài, 25 từ mục tiêu và ngữ pháp chính (unreal past).
 - Bài ngắn hơn chuẩn Pass 3 của B2 (khoảng 1.180 từ so với 1.600) vì chuyện chỉ dài chừng đó; không viết thêm cho đủ chữ.
 - Giả thuyết năm 2018 về việc con gái lấy tên mẹ được kể cùng lời phản bác của giới chuyên môn.
+
+## 128. v0.49.6: nói để viết (2026-12-26)
+
+- Cạnh Check my text có thêm **Speak English** ở mọi ô viết (bài viết cuối bài, câu hỏi lớn của mạch chuyện, email, Writing desk): nói tiếng Anh, chữ hiện vào ô. Micro trên bàn phím điện thoại thường nghe tiếng Việt, nên cần nút riêng.
+- Lần bấm đầu chỉ báo giọng nói được gửi đi đâu; bấm lần nữa mới bắt đầu nghe.

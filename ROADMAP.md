@@ -227,3 +227,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.49.3** (2026-12-26): trang Sounds: nói một từ trong cặp, máy viết ra từ nó nghe thấy.
 - **v0.49.4** (2026-12-26): bài về quy tắc 72 thành chuyện luật sư trả tiền ba mươi năm cho một bà cụ 90 tuổi; các chấm trên bản đồ không còn đè lên nhau.
 - **v0.49.5** (2026-12-26): “Take it with you” lưu cả bản kể nửa phút; nói từng câu trên điện thoại không còn báo lỗi nhầm.
+- **v0.49.6** (2026-12-26): nút **Speak English** ở mọi ô viết: nói tiếng Anh, chữ hiện vào ô, rồi kiểm tra như bình thường.

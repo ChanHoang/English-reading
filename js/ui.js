@@ -50,7 +50,7 @@ const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { c
 const norm = s => String(s).toLowerCase().replace(/’/g, "'").replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim();
 const lev = (a, b) => { const d = Array.from({ length: a.length + 1 }, (_, i) => [i]); for (let j = 1; j <= b.length; j++) d[0][j] = j;
   for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); return d[a.length][b.length]; };
-const toast = m => { clearTimeout(toastT); let t = $('.toast'); if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); } t.textContent = m; toastT = setTimeout(() => t.remove(), 2600); };
+const toast = (m, ms) => { clearTimeout(toastT); let t = $('.toast'); if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); } t.textContent = m; toastT = setTimeout(() => t.remove(), ms || 2600); };
 const mark = (plain, surf) => { const i = plain.indexOf(surf); return i < 0 ? esc(plain) : esc(plain.slice(0, i)) + '<b>' + esc(surf) + '</b>' + esc(plain.slice(i + surf.length)); };
 const camb = w => 'https://dictionary.cambridge.org/dictionary/english/' + encodeURIComponent(EI.hw(w).toLowerCase().replace(/ /g, '-'));
 /* Cambridge does not allow its pages inside another site, so it opens in a small separate window (a normal tab on phones) */
@@ -1416,6 +1416,17 @@ const saidHTML = L => !SR() ? '' : '<div class="said"><div class="rowg"><button 
   '<p class="vi small">Bạn nói, trình duyệt gõ lại thành chữ: máy nghe ra đúng từ thì người khác cũng nghe ra. Giọng nói được gửi tới máy chủ của hãng làm trình duyệt (Google, Apple, Microsoft), không gửi tới trang này.</p>') + '</div>';
 const keepText = L => { const w = $('#wr'), t = $('#said'); if (w) L.text = w.value; if (t) L.said = t.value; };
 const hearText = t => { t = t.trim(); return t && t[0].toUpperCase() + t.slice(1).replace(/\bi\b/g, 'I') + (/[.?!]$/.test(t) ? '' : '.'); };
+// dictation in English into any text box of the app (the microphone of a phone keyboard often listens in Vietnamese)
+A.dict = (d, el) => {
+  if (HEAR.on) { HEAR.on = 0; try { HEAR.x.stop(); } catch (e) { /* already stopped */ } return; }
+  if (!S.settings.dictok) { S.settings.dictok = 1; EI.save(); toast('Giọng nói sẽ được gửi tới máy chủ của hãng làm trình duyệt để đổi thành chữ. Bấm lần nữa để bắt đầu nói.', 7000); return; }
+  const t = document.getElementById(d.for), lab = x => { el.lastChild.textContent = x; }; let got = 0, seen = 0; EI.audio.stop();
+  const x = HEAR.x = new (SR())(); x.lang = 'en-US'; x.interimResults = true; x.continuous = false;
+  x.onresult = e => { const q = e.results[e.results.length - 1]; if (!t.isConnected) { HEAR.on = 0; x.abort(); return; } if (!q.isFinal || seen === e.results.length) { if (!q.isFinal) lab(q[0].transcript.slice(-28)); return; } seen = e.results.length; got = 1; lab('Listening… tap to stop'); t.value = (t.value.trim() + ' ' + hearText(q[0].transcript)).trim(); t.dispatchEvent(new Event('input', { bubbles: true })); };
+  x.onerror = e => { if (e.error === 'no-speech' || e.error === 'aborted') return; HEAR.on = 0; if (!got) toast(hearErr(e.error)); };
+  x.onend = () => { seen = 0; if (HEAR.on && t.isConnected) try { x.start(); return; } catch (e) { /* one phrase for each tap */ } HEAR.on = 0; if (el.isConnected) lab('Speak English'); };
+  HEAR.on = 1; lab('Listening… tap to stop'); try { x.start(); } catch (e) { HEAR.on = 0; lab('Speak English'); }
+};
 A.hearClear = () => { const L = S.lessons[S.cur.rid]; keepText(L); L.said = ''; CK = null; EI.save(); keep(); };
 A.hear = () => {
   const id = S.cur.rid, L = S.lessons[id]; keepText(L);
@@ -1621,7 +1632,7 @@ A.ssMore = () => { sentN += 30; ssPaint(); };
 // The checker (js/check.js and its word list, about 90 KB) is only loaded when it is used for the first time.
 let CK = null, ckP = null;   // the last check: { id, text, xs }
 const ckLoad = () => EI.check && EI.forms ? Promise.resolve() : ckP || (ckP = loadScripts(['js/check.js', 'data/forms.js']).catch(e => { ckP = null; throw e; }));
-const ckBtn = id => '<div class="ck" data-ck="' + id + '"><button class="btn" data-a="ck" data-for="' + id + '">' + ic('check') + 'Check my text</button>' + (CK && CK.id === id ? ckHTML() : '') + '</div>';
+const ckBtn = id => '<div class="ck" data-ck="' + id + '"><div class="rowg"><button class="btn" data-a="ck" data-for="' + id + '">' + ic('check') + 'Check my text</button>' + (SR() && !/^(ans|said)$/.test(id) ? '<button class="btn ghost" data-a="dict" data-for="' + id + '" title="Nói tiếng Anh, trình duyệt gõ thay bạn">' + ic('mic') + 'Speak English</button>' : '') + '</div>' + (CK && CK.id === id ? ckHTML() : '') + '</div>';
 function ckHTML() {
   const { text, xs } = CK; if (!xs.length) return '<div class="fb ok"><p class="ttl">' + ic('check') + 'Nothing found</p><p class="vi">Không thấy lỗi nào trong các lỗi máy nhận ra được (dạng động từ, số ít số nhiều, mạo từ, giới từ hay nhầm, chính tả). Máy không hiểu ý câu; trên bài viết mới, máy thường chỉ tìm ra khoảng một nửa số câu có lỗi, nên đoạn văn vẫn có thể còn lỗi hoặc chỗ chưa tự nhiên.</p></div>';
   let h = '', i = 0; xs.forEach((x, k) => { h += esc(text.slice(i, x.i)) + '<mark class="ckm">' + (esc(text.slice(x.i, x.i + x.n)) || '&nbsp;') + '<sup>' + (k + 1) + '</sup></mark>'; i = x.i + x.n; });

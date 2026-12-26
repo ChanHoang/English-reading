@@ -396,6 +396,8 @@ with sync_playwright() as pw:
     # speech to text, with a stand-in for the recognition of the browser
     p.evaluate("() => { window.webkitSpeechRecognition = window.SpeechRecognition = class { start() { window.__sr = this; } stop() { this.onend && this.onend(); } abort() {} }; window.__hear = (t, f) => __sr.onresult({ results: [Object.assign([{ transcript: t }], { isFinal: f })] }); }")
     p.evaluate("() => EIui.go({v:'reading', level:'A2', rid:'a2-p1-03'})"); p.wait_for_selector('#retell')
+    p.fill('#wr', 'I like it.'); p.click('.ck[data-ck=wr] [data-a=dict]'); ok('Speak English: the first tap only says where the voice goes', p.evaluate("() => !window.__sr || EI.S.settings.dictok === 1") and 'Bấm lần nữa' in p.inner_text('body')); p.click('.ck[data-ck=wr] [data-a=dict]'); p.evaluate("() => { __hear('the heart', false); __hear('the heart was very big', true); }"); p.click('.ck[data-ck=wr] [data-a=dict]')
+    ok('Speak English: what is said is added to the text box and saved', p.input_value('#wr') == 'I like it. The heart was very big.' and p.evaluate("() => EI.S.lessons['a2-p1-03'].text") == 'I like it. The heart was very big.', p.input_value('#wr'))
     p.fill('#wr', 'Kept.'); p.click('[data-a=hear]'); p.evaluate("() => { __hear('they put the', false); __hear('they put the heart in a big box', true); __sr.onend(); __hear('and i like it', true); }"); p.click('[data-a=hear]')
     ok('Say it, see the text: each phrase becomes a sentence, and the written text is kept', p.input_value('#said') == 'They put the heart in a big box. And I like it.' and p.input_value('#wr') == 'Kept.', p.input_value('#said'))
     ok('The spoken text can be checked like a written one, or cleared', p.locator('.ck[data-ck=said]').count() == 1)

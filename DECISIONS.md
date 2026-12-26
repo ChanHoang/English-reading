@@ -1220,3 +1220,4 @@ Yêu cầu của chủ dự án và cách làm:
 - Cuối Practice có thêm **Say it, see the text**: người học kể lại chuyện, trình duyệt đổi tiếng nói thành chữ (Web Speech API có sẵn của Chrome, Edge, Safari), rồi dùng Check my text như bài viết. Đây là phản hồi thật đầu tiên cho phần nói: máy nghe ra từ nào khác thì từ đó cần nói lại.
 - Tùy chọn, không chấm điểm. Trang nói rõ giọng nói được gửi tới máy chủ của hãng làm trình duyệt. Trình duyệt không hỗ trợ thì nút không hiện.
 - Nhận từng cụm một (không bật chế độ liên tục) vì điện thoại hay lặp từ ở chế độ đó. Rời trang thì micro tắt.
+- **What does it hear?** (v0.49.1, trong Speak along và Say six lines): đọc một câu, ứng dụng gạch dưới những từ máy không nghe ra để nghe lại rồi nói lại. Tên riêng và số không bị tính, vì máy viết chúng theo cách riêng; từ đồng âm được coi là đúng. Lấy phỏng đoán gần câu gốc nhất trong ba phỏng đoán: mục tiêu là người khác hiểu được, không phải thắng cái máy.

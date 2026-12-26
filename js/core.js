@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.49';
+EI.VERSION = 'v0.49.1';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -978,6 +978,20 @@ EI.audioKey = str => {   // cyrb53 hash, base 36
   h1 = Math.imul(h1 ^ (h1 >>> 16), 2246822507); h1 ^= Math.imul(h2 ^ (h2 >>> 13), 3266489909);
   h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507); h2 ^= Math.imul(h1 ^ (h1 >>> 13), 3266489909);
   return (4294967296 * (2097151 & h2) + (h1 >>> 0)).toString(36);
+};
+
+/* ---------- which words of a sentence did the speech recognition hear? ---------- */
+const SAME = {}; 'there their;to too two;for four;won one;see sea;by buy bye;right write;whole hole;here hear;new knew;no know;weather whether;wood would;meet meat;week weak;sun son;piece peace;ate eight;our hour;through threw thru;wait weight;way weigh;road rode;red read;blue blew;sent cent;mail male;tail tale;made maid;plane plain;been bin'.split(';').forEach(g => { const w = g.split(' '); w.forEach(x => SAME[x] = w[0]); });
+const NUMW = /^(\d.*|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|\w+teen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|thousand|million|billion|first|second|third|half|dollars?|percent|pounds?)$/;
+const heardWs = t => t.toLowerCase().replace(/[’]/g, "'").replace(/\bcan't\b/g, 'can not').replace(/\bcannot\b/g, 'can not').replace(/\bwon't\b/g, 'will not').replace(/n't\b/g, ' not').replace(/'(re|ve|ll|d|m|s)\b/g, '').replace(/[^a-z0-9 ]+/g, ' ').split(/\s+/).filter(Boolean).map(w => SAME[w] || w);
+// target words in order: { t: the word as written, ok: 1 heard, 0 not heard, null not judged (names and numbers, which a machine writes in its own way) }
+EI.heard = (target, said) => {
+  const T = target.split(/\s+/).filter(x => /[A-Za-z0-9]/.test(x)), a = [], own = [];
+  T.forEach((x, i) => heardWs(x).forEach(w => { a.push(w); own.push(i); }));
+  const b = heardWs(said), n = a.length, m = b.length, D = Array.from({ length: n + 1 }, () => new Uint16Array(m + 1));
+  for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) D[i][j] = a[i] === b[j] ? D[i + 1][j + 1] + 1 : Math.max(D[i + 1][j], D[i][j + 1]);
+  const hit = new Set(); for (let i = 0, j = 0; i < n && j < m;) { if (a[i] === b[j]) { hit.add(i); i++; j++; } else if (D[i + 1][j] >= D[i][j + 1]) i++; else j++; }
+  return T.map((t, i) => { const ks = own.map((o, k) => o === i ? k : -1).filter(k => k >= 0), ok = ks.length && ks.every(k => hit.has(k)); return { t, ok: ok ? 1 : (i && /^[“(]?[A-Z]/.test(t) && !/^I\b/.test(t)) || t.toLowerCase().split(/[^a-z0-9]+/).some(x => NUMW.test(x)) ? null : 0 }; });
 };
 
 /* ---------- audio (browser speech; label it honestly) ---------- */

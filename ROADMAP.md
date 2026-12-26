@@ -222,3 +222,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.48** (2026-12-26): ba chuyện B2 mới (con vẹt yêu nhầm loài, người làm ra máy karaoke, thị trấn trát lại thánh đường bằng tay); tám mạch chuyện mới, tổng cộng 28; danh sách mạch chuyện gọn hơn trên điện thoại.
 - **v0.48.1** (2026-12-26): hết đứng hình vài giây sau khi mở ứng dụng trên điện thoại.
 - **v0.49** (2026-12-26): **Say it, see the text**: kể lại chuyện bằng miệng, trình duyệt gõ lại thành chữ, rồi kiểm tra câu như bài viết.
+- **v0.49.1** (2026-12-26): **What does it hear?** khi đọc theo một câu: từ nào máy không nghe ra thì được gạch dưới để nghe và nói lại.

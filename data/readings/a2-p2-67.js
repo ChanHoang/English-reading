@@ -48,7 +48,7 @@ EI.reading({
     [
       ["Or perhaps the answer is very easy.", "Hoặc có lẽ câu trả lời rất dễ."],
       ["A big man in metal, on a horse, is afraid of a small soft animal.", "Một người đàn ông to lớn mặc đồ kim loại, cưỡi ngựa, lại sợ một con vật nhỏ và mềm."],
-      ["A child would laugh at that, and an {adult} would laugh, too.", "Một đứa trẻ sẽ cười, và một người lớn cũng sẽ cười."],
+      ["A child would laugh at that, and an {adult} reader would laugh, too.", "Một đứa trẻ sẽ cười, và một độc giả người lớn cũng sẽ cười."],
       ["These books were long and heavy, and people had to copy every word by hand.", "Những cuốn sách này dài và nặng, và người ta phải chép tay từng chữ."],
       ["A small {cartoon} at the bottom gave the reader a short rest.", "Một hình vẽ vui nhỏ ở cuối trang cho người đọc nghỉ một chút."],
       ["It is like a funny picture in the middle of a serious {essay}.", "Nó giống một bức hình hài giữa một bài tiểu luận nghiêm túc."]
@@ -58,7 +58,7 @@ EI.reading({
       ["The last ones appeared in a few books, and then they went away for good.", "Những con cuối cùng xuất hiện trong vài cuốn sách, rồi đi hẳn."],
       ["Nobody wrote down why they came, and nobody wrote down why they left.", "Không ai ghi lại vì sao chúng xuất hiện, và không ai ghi lại vì sao chúng ra đi."],
       ["Now think of the funny pictures that you see on social {media} every day.", "Giờ hãy nghĩ tới những bức hình hài bạn thấy trên mạng xã hội mỗi ngày."],
-      ["In 700 years, a very serious {adult} will find one of them and use his whole {brain} to understand it.", "Bảy trăm năm nữa, một người lớn rất nghiêm túc sẽ tìm thấy một trong số đó và dùng hết trí óc để hiểu nó."],
+      ["In 700 years, some very serious {adult} reader will find one of them and use his whole {brain} to understand it.", "Bảy trăm năm nữa, một người lớn rất nghiêm túc sẽ tìm thấy một trong số đó và dùng hết trí óc để hiểu nó."],
       ["He will write twenty-six ideas about a cat.", "Người đó sẽ viết hai mươi sáu giả thuyết về một con mèo."],
       ["And he will never know the right {size} of the joke: very small.", "Và người đó sẽ không bao giờ biết kích cỡ thật của trò đùa: rất nhỏ."]
     ]
@@ -76,7 +76,7 @@ EI.reading({
     { t: 'dict', k: 'c:listen', a: 'He drops his sword.', why: 'sword: chữ w câm, đọc là /sɔːrd/.' },
     { t: 'gap', k: 'w:size', q: 'What ______ are your shoes? (= cỡ)', a: 'size', why: 'what size = cỡ nào.', ref: 'not always a normal size' },
     { t: 'gap', k: 'w:essay', q: 'I have to write an ______ about my town. (= bài luận)', a: 'essay', why: 'essay = bài luận.', ref: 'a famous essay about the snails' },
-    { t: 'mc', k: 'w:adult', q: 'A ticket for an ______ costs more than a ticket for a child.', o: [['adult', 'Đúng: adult = người lớn.'], ['animal', 'Sai nghĩa: animal = động vật.'], ['artist', 'Sai nghĩa: artist = họa sĩ.']], a: 0, why: 'adult ≠ child.', ref: 'an adult would laugh, too' },
+    { t: 'mc', k: 'w:adult', q: 'An ______ ticket costs more than a ticket for a child.', o: [['adult', 'Đúng: adult = người lớn.'], ['animal', 'Sai nghĩa: animal = động vật.'], ['artist', 'Sai nghĩa: artist = họa sĩ.']], a: 0, why: 'adult + danh từ: dành cho người lớn.', ref: 'an adult reader would laugh, too' },
     { t: 'match', k: 'w:set', q: 'Match the words with their meanings.', pairs: [['cartoon', 'a funny drawing'], ['queen', 'the wife of a king, or a woman who is the head of a country'], ['media', 'newspapers, TV and the internet'], ['brain', 'the part of the head that thinks']], why: 'cartoon = hình vẽ vui; queen = nữ hoàng; media = truyền thông; brain = não.' },
     { t: 'mc', k: 'g:present-simple-vs-continuous', q: 'Look at this picture! A cat ______ behind the snail.', o: [['is walking', 'Đúng: tả việc đang diễn ra trong hình.'], ['walks', 'Sai: tả hình thì dùng tiếp diễn.'], ['walking', 'Sai: thiếu is.']], a: 0, why: 'be + V-ing.', ref: 'a cat is walking quietly behind it' }
   ],

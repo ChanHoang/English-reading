@@ -25,7 +25,8 @@ EI.reading({
     [
       ["There is no {factory} here, so the workers make everything themselves.", "Ở đây không có nhà máy, nên thợ phải tự làm mọi thứ."],
       ["If a mason breaks his hammer, he takes it to a young man with a fire.", "Nếu một thợ đá làm gãy búa, anh ta đem nó tới một chàng trai trẻ bên lò lửa."],
-      ["In the {heat} of that fire, about 1,100 degrees, iron becomes soft and red.", "Trong sức nóng của ngọn lửa đó, khoảng 1.100 độ, sắt mềm ra và đỏ rực."],
+      ["He {heats=heat} the iron to about 1,100 degrees, and it becomes soft and red.", "Anh nung sắt tới khoảng 1.100 độ, và nó mềm ra, đỏ rực."],
+      ["He has to {heat} it again and again, until it has the right shape.", "Anh phải nung đi nung lại, tới khi nó có đúng hình dạng."],
       ["All the nails and all the tools come from there.", "Mọi cây đinh và mọi dụng cụ đều từ đó mà ra."],
       ["A painter makes fifteen colors from earth and burned wood.", "Một người thợ sơn làm ra mười lăm màu từ đất và gỗ cháy."],
       ["In the garden, there are no potatoes and no tomatoes, because nobody in France knew them in the Middle Ages.", "Trong vườn không có khoai tây và cà chua, vì thời Trung cổ ở Pháp chưa ai biết hai thứ đó."]
@@ -53,7 +54,7 @@ EI.reading({
     [
       ["For years, some people asked what this castle was good for.", "Trong nhiều năm, có người hỏi cái lâu đài này để làm gì."],
       ["Then, one evening in April 2019, there was a fire in Notre-Dame in Paris.", "Rồi một buổi tối tháng 4 năm 2019, nhà thờ Đức Bà Paris bốc cháy."],
-      ["The old wooden roof was lost in the {heat}.", "Mái gỗ cổ mất trong sức nóng."],
+      ["The old wooden roof was lost.", "Mái gỗ cổ mất hẳn."],
       ["Who still knew how to build a roof like that by hand?", "Ai còn biết làm một cái mái như vậy bằng tay?"],
       ["At the castle in the forest, the phones began to ring, and they did not stop.", "Ở lâu đài trong rừng, điện thoại bắt đầu reo, và reo mãi không dứt."],
       ["Some people who had learned their job there went to work on Notre-Dame.", "Vài người học nghề ở đó đã tới làm việc ở nhà thờ Đức Bà."],
@@ -82,7 +83,7 @@ EI.reading({
     { t: 'gap', k: 'w:factory', q: 'My sister works in a ______ that makes shoes. (= nhà máy)', a: 'factory', why: 'factory = nhà máy.', ref: 'There is no factory here' },
     { t: 'gap', k: 'w:comfortable', q: 'This chair is very ______. (= thoải mái)', a: 'comfortable', why: 'comfortable: đọc ba âm tiết, KUMF-tuh-bul.', ref: 'a comfortable home' },
     { t: 'mc', k: 'w:knock', q: 'Please ______ before you come in.', o: [['knock', 'Đúng: knock on the door = gõ cửa.'], ['kick', 'Sai nghĩa: kick = đá.'], ['shout', 'Sai nghĩa: shout = hét.']], a: 0, why: 'knock on the door.', ref: 'knock on the door' },
-    { t: 'match', k: 'w:set', q: 'Match the words with their meanings.', pairs: [['equipment', 'the things that you need for a job'], ['heat', 'what you feel near a fire'], ['system', 'a group of parts that work together'], ['factory', 'a place where people make things with machines']], why: 'equipment = thiết bị; heat = sức nóng; system = hệ thống; factory = nhà máy.' },
+    { t: 'match', k: 'w:set', q: 'Match the words with their meanings.', pairs: [['equipment', 'the things that you need for a job'], ['heat', 'to make something hot'], ['system', 'a group of parts that work together'], ['factory', 'a place where people make things with machines']], why: 'equipment = thiết bị; heat = làm nóng; system = hệ thống; factory = nhà máy.' },
     { t: 'mc', k: 'g:purpose-and-patterns', q: 'They built the wheel ______ heavy stones.', o: [['to lift', 'Đúng: to + động từ = để.'], ['for lift', 'Sai: không dùng for + động từ nguyên mẫu.'], ['for to lift', 'Sai: không ghép for với to.']], a: 0, why: 'để làm gì → to + V.', ref: 'only one way to find out' }
   ],
   extra: [

@@ -4,7 +4,7 @@ EI.reading({
   image: { q: 'medieval jester manuscript | medieval feast manuscript | Hemingstone church', auto: true },
   topic: 'culture', era: 'c. 1100–1205', year: 1159, region: 'Hemingstone, England',
   predict: { q: 'Thế kỷ 12, một người Anh được giữ hơn bốn mươi héc-ta đất nhờ làm một việc mỗi năm một lần trước mặt vua. Việc gì?', o: ['Nhảy, huýt sáo và đánh rắm cùng một lúc', 'Đánh nhau với một con gấu', 'Nấu bữa tối Giáng sinh'] },
-  targets: ['king', 'musician', 'seat', 'included', 'check', 'human', 'promise'],
+  targets: ['king', 'musician', 'seat', 'included', 'human', 'promise'],
   text: [
     [
       ["It is Christmas in England, about 900 years ago, and the {king} is having dinner.", "Đang là Giáng sinh ở nước Anh, khoảng 900 năm trước, và nhà vua đang ăn tối."],
@@ -13,13 +13,14 @@ EI.reading({
       ["Then a man called Roland walks to the middle of the room.", "Rồi một người tên Roland bước ra giữa phòng."],
       ["Everybody is quiet.", "Mọi người im lặng."],
       ["He jumps, he whistles, and he farts.", "Ông nhảy lên, huýt sáo, và đánh rắm."],
+      ["Everybody laughs, and the king laughs, too.", "Mọi người cười, và nhà vua cũng cười."],
       ["Then he goes home, and he does not have to work for the {king} for another year.", "Rồi ông về nhà, và cả năm sau không phải làm gì cho nhà vua nữa."]
     ],
     [
       ["This is not a joke that somebody made up on the internet.", "Đây không phải chuyện đùa ai đó bịa ra trên mạng."],
       ["It is in the Book of Fees, a very serious list from the thirteenth century.", "Nó nằm trong Book of Fees, một danh sách rất nghiêm túc từ thế kỷ 13."],
       ["At that time, most land in England belonged to the {king}, and he let other people use it.", "Thời đó, phần lớn đất ở Anh thuộc về nhà vua, và ông cho người khác sử dụng."],
-      ["But nothing was free, so the government had to {check} who had which land, and what they gave for it.", "Nhưng không có gì miễn phí, nên chính quyền phải kiểm tra ai giữ mảnh đất nào, và họ trả lại cái gì."],
+      ["But nothing was free, so the government had to check who had which land, and what they gave for it.", "Nhưng không có gì miễn phí, nên chính quyền phải kiểm tra ai giữ mảnh đất nào, và họ trả lại cái gì."],
       ["A lord usually {promised=promise} to send soldiers.", "Một lãnh chúa thường hứa cho lính tới."],
       ["Some people {promised=promise} other things, and for each of them there is a line in the book.", "Một số người hứa những việc khác, và mỗi người có một dòng trong sách."],
       ["Roland’s line says, in Latin: one jump, one whistle, and one fart.", "Dòng của Roland viết bằng tiếng Latin: một cú nhảy, một tiếng huýt sáo và một cái đánh rắm."]
@@ -37,7 +38,7 @@ EI.reading({
       ["Imagine the letter today: Dear Roland, we are happy to give you the job.", "Hãy hình dung bức thư ngày nay: Kính gửi anh Roland, chúng tôi vui mừng nhận anh vào làm."],
       ["The hours are short, the pay is very good, and you will have free time from December 26 to December 24.", "Giờ làm ngắn, lương rất cao, và anh được nghỉ từ 26 tháng 12 tới 24 tháng 12."],
       ["A {musician} can practice a song all day.", "Một nhạc công có thể tập một bài hát cả ngày."],
-      ["But the {human} body does not always do what you want, and nobody can say, “One moment, please, my {king}.”", "Nhưng cơ thể con người không phải lúc nào cũng nghe lời, và không ai có thể nói: “Xin đợi một chút, thưa đức vua.”"],
+      ["But a {human} is not a machine, and nobody can say, “One moment, please, my {king}.”", "Nhưng con người không phải cái máy, và không ai có thể nói: “Xin đợi một chút, thưa đức vua.”"],
       ["Roland had only one chance a year, in front of the most powerful man in the country.", "Roland chỉ có một cơ hội mỗi năm, trước mặt người quyền lực nhất nước."],
       ["If nothing happened, he could not come back the next day and try again.", "Nếu không có gì xảy ra, ông không thể quay lại hôm sau để thử lần nữa."],
       ["He probably thought very carefully about his dinner the evening before.", "Có lẽ ông suy nghĩ rất kỹ về bữa tối hôm trước."]
@@ -48,7 +49,7 @@ EI.reading({
       ["Was the job {included}, too?", "Công việc kia có đi kèm luôn không?"],
       ["Nobody knows, but it is nice to imagine the first Christmas of the new husband.", "Không ai biết, nhưng thật vui khi tưởng tượng Giáng sinh đầu tiên của ông chồng mới."],
       ["We do not even know which {king} gave Roland the land.", "Ta thậm chí không biết vị vua nào cho Roland mảnh đất."],
-      ["Many books say Henry II, but if you {check} the dates, it may be his grandfather, Henry I.", "Nhiều sách ghi là Henry II, nhưng nếu bạn kiểm tra ngày tháng thì có thể là ông ngoại của ông, Henry I."],
+      ["Many books say Henry II, but if you check the dates, it may be his grandfather, Henry I.", "Nhiều sách ghi là Henry II, nhưng nếu bạn kiểm tra ngày tháng thì có thể là ông ngoại của ông, Henry I."],
       ["The names are a problem, too: in different lists, Roland is Rolland, and his second name is written in at least four ways.", "Cái tên cũng rắc rối: trong các danh sách khác nhau, Roland là Rolland, và họ của ông được viết ít nhất bốn cách."],
       ["But every one of them means the same thing: the farter.", "Nhưng cách nào cũng có cùng một nghĩa: người đánh rắm."]
     ],
@@ -58,7 +59,7 @@ EI.reading({
       ["It shows where each guest has his {seat}, and there is one for the farters.", "Nó cho thấy mỗi vị khách ngồi ở đâu, và có một chỗ cho những người đánh rắm."],
       ["We often think that the people of the past were always serious.", "Ta thường nghĩ người xưa lúc nào cũng nghiêm trang."],
       ["We see them in churches, in stone, with their eyes closed.", "Ta thấy họ trong nhà thờ, bằng đá, mắt nhắm lại."],
-      ["But they were {human}, and they laughed at the same thing as a child on a school bus today.", "Nhưng họ là con người, và họ cười cùng một thứ như một đứa trẻ trên xe buýt trường học ngày nay."],
+      ["But they were {humans=human}, and they laughed at the same thing as a child on a school bus today.", "Nhưng họ là con người, và họ cười cùng một thứ như một đứa trẻ trên xe buýt trường học ngày nay."],
       ["The only difference is that they wrote it down, in Latin, and paid for it with a farm.", "Khác biệt duy nhất là họ ghi nó lại, bằng tiếng Latin, và trả công bằng cả một nông trại."]
     ]
   ],
@@ -75,8 +76,8 @@ EI.reading({
     { t: 'dict', k: 'c:listen', a: 'Every seat is taken.', why: 'seat is: nối t sang is.' },
     { t: 'gap', k: 'w:included', q: 'Breakfast is ______ in the price. (= bao gồm)', a: 'included', why: 'be included in the price.', ref: 'if lunch was included' },
     { t: 'gap', k: 'w:promise', q: 'He ______ to call me last night, but he forgot. (= hứa)', a: 'promised', why: 'promise + to + động từ.', ref: 'promised to send soldiers' },
-    { t: 'mc', k: 'w:check', q: 'Please ______ the numbers again before you send the report.', o: [['check', 'Đúng: check = kiểm tra.'], ['catch', 'Sai nghĩa: catch = bắt.'], ['choose', 'Sai nghĩa: choose = chọn.']], a: 0, why: 'check the numbers.', ref: 'check the dates' },
-    { t: 'match', k: 'w:set', q: 'Match the words with their meanings.', pairs: [['king', 'a man who is the head of a country'], ['musician', 'a person who plays music'], ['seat', 'a place where you sit'], ['human', 'like all people']], why: 'king = vua; musician = nhạc công; seat = chỗ ngồi; human = thuộc về con người.' },
+    { t: 'mc', k: 'w:musician', q: 'My uncle is a ______. He plays the guitar in a hotel.', o: [['musician', 'Đúng: musician = nhạc công.'], ['king', 'Sai nghĩa: king = vua.'], ['farmer', 'Sai nghĩa: farmer = nông dân.']], a: 0, why: 'music → musician.', ref: 'there is a musician in the corner' },
+    { t: 'match', k: 'w:set', q: 'Match the words with their meanings.', pairs: [['king', 'a man who is the head of a country'], ['musician', 'a person who plays music'], ['seat', 'a place where you sit'], ['human', 'a person, not an animal or a machine']], why: 'king = vua; musician = nhạc công; seat = chỗ ngồi; human = con người.' },
     { t: 'mc', k: 'g:modals-obligation', q: 'Roland ______ come to the king every Christmas.', o: [['had to', 'Đúng: bắt buộc trong quá khứ.'], ['must to', 'Sai: must không đi với to.'], ['has to', 'Sai: chuyện trong quá khứ.']], a: 0, why: 'quá khứ của must = had to.', ref: 'the government had to check' }
   ],
   extra: [

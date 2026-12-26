@@ -62,7 +62,7 @@ EI.reading({
       ["But Eilmer has a window of colored glass in his town, where he stands with his wings in his hands.", "Nhưng Eilmer thì có một ô cửa kính màu ở thị trấn của mình, nơi ông đứng cầm đôi cánh."],
       ["For many years, there was even a pub called The Flying Monk.", "Trong nhiều năm còn có cả một quán rượu tên là The Flying Monk."],
       ["The next time you {catch} a plane, look at the back of it before you get on.", "Lần tới khi bạn đi máy bay, hãy nhìn phía sau nó trước khi lên."],
-      ["There is the tail, {high} and straight, and a man with two broken legs could tell you why.", "Cái đuôi ở đó, cao và thẳng, và một người gãy hai chân có thể nói cho bạn biết vì sao."]
+      ["The tail stands {high} behind everything else, and a man with two broken legs could tell you why.", "Cái đuôi dựng cao phía sau tất cả, và một người gãy hai chân có thể nói cho bạn biết vì sao."]
     ]
   ],
   gloss: { 'monk': 'tu sĩ (sống trong tu viện)', 'monks': 'tu sĩ', 'wings': 'cánh', 'abbey': 'tu viện lớn', 'tail': 'đuôi', 'comet': 'sao chổi', 'circles': 'vòng tròn', 'fields': 'sân, cánh đồng', 'homemade': 'tự làm lấy' },

@@ -4,7 +4,7 @@ EI.reading({
   image: { q: 'Secchia rapita Modena | Ghirlandina Modena | Battle of Zappolino', auto: true },
   topic: 'history', era: '1325–1772', year: 1325, region: 'Modena, Italy',
   predict: { q: 'Người ta kể rằng năm 1325, hai thành phố Ý đánh nhau vì một cái xô gỗ bị lấy trộm. Sự thật thế nào?', o: ['Cái xô bị lấy sau khi trận đánh đã xong', 'Cái xô làm bằng vàng', 'Không hề có trận đánh nào'] },
-  targets: ['war', 'attack', 'cause', 'lead', 'kill', 'hold', 'document'],
+  targets: ['war', 'attack', 'cause', 'kill', 'hold'],
   text: [
     [
       ["In the city hall of Modena, in the north of Italy, there is an old wooden bucket behind glass.", "Trong tòa thị chính Modena, miền bắc nước Ý, có một cái xô gỗ cũ đặt sau lớp kính."],
@@ -52,16 +52,16 @@ EI.reading({
       ["They had a party outside the gates for days, and everybody inside could hear it.", "Họ mở tiệc ngoài cổng thành suốt mấy ngày, và mọi người bên trong đều nghe thấy."],
       ["Then some of them, perhaps a little drunk, saw a well outside the city.", "Rồi vài người trong số họ, có lẽ hơi say, nhìn thấy một cái giếng ngoài thành."],
       ["They took the bucket home as a prize.", "Họ lấy cái xô mang về làm chiến lợi phẩm."],
-      ["So the bucket did not {lead} to the battle.", "Vậy cái xô không dẫn tới trận đánh."],
-      ["The battle {led=lead} to the bucket.", "Chính trận đánh dẫn tới cái xô."]
+      ["So the bucket did not lead to the battle.", "Vậy cái xô không dẫn tới trận đánh."],
+      ["The battle led to the bucket.", "Chính trận đánh dẫn tới cái xô."]
     ],
     [
       ["Why does everybody tell it the other way around?", "Vì sao ai cũng kể ngược lại?"],
       ["About 300 years later, a poet from Modena wrote a long and funny poem about the bucket.", "Khoảng 300 năm sau, một nhà thơ ở Modena viết một bài thơ dài và hài hước về cái xô."],
       ["In his poem, it is as important as the beautiful Helen in the old story of Troy.", "Trong bài thơ, nó quan trọng ngang nàng Helen xinh đẹp trong câu chuyện xưa về thành Troy."],
       ["It was a joke, but it was a good one, and in 1772 it even became an opera.", "Đó là một trò đùa, nhưng là trò đùa hay, và năm 1772 nó còn thành một vở opera."],
-      ["A {document} about a castle is boring, and a funny poem is not.", "Một văn bản về một lâu đài thì chán, còn một bài thơ hài thì không."],
-      ["Few people read the old {documents=document}, but everybody remembers a bucket.", "Ít người đọc văn bản cũ, nhưng ai cũng nhớ một cái xô."],
+      ["A document about a castle is boring, and a funny poem is not.", "Một văn bản về một lâu đài thì chán, còn một bài thơ hài thì không."],
+      ["Few people read the old documents, but everybody remembers a bucket.", "Ít người đọc văn bản cũ, nhưng ai cũng nhớ một cái xô."],
       ["And a silly bucket is easier to laugh at than two cities that {killed=kill} each other for years.", "Và cười một cái xô ngớ ngẩn thì dễ hơn cười hai thành phố giết nhau suốt nhiều năm."],
       ["Bologna, by the way, never got it back.", "Nhân tiện, Bologna chưa bao giờ lấy lại được nó."],
       ["So if you visit Modena, look at the bucket and be friendly to it.", "Vậy nếu bạn tới thăm Modena, hãy nhìn cái xô và đối xử tử tế với nó."],
@@ -80,8 +80,8 @@ EI.reading({
     { t: 'mc', k: 'c:tf2', q: 'True or false? “Bologna had the bigger army.”', o: [['True', 'Đúng: khoảng 30.000 người.'], ['False', 'Sai: xem lại đoạn 5.']], a: 0, why: 'Đoạn 5.' },
     { t: 'dict', k: 'c:listen', a: 'They took the bucket home as a prize.', why: 'bucket: t cuối gần như không nghe thấy.' },
     { t: 'gap', k: 'w:cause', q: 'What was the ______ of the accident? (= nguyên nhân)', a: 'cause', why: 'the cause of + chuyện gì.', ref: 'the cause of the war' },
-    { t: 'gap', k: 'w:lead', q: 'This road ______ to the old city. (= dẫn tới)', a: 'leads', why: 'lead to: dẫn tới. Quá khứ: led.', ref: 'The battle led to the bucket' },
-    { t: 'mc', k: 'w:document', q: 'Please sign this ______ before Friday.', o: [['document', 'Đúng: document = văn bản, giấy tờ.'], ['bucket', 'Sai nghĩa: bucket = cái xô.'], ['gate', 'Sai nghĩa: gate = cổng.']], a: 0, why: 'document = giấy tờ.', ref: 'the old documents' },
+    { t: 'gap', k: 'w:hold', q: 'Can you ______ my bag for a minute? (= cầm, giữ)', a: 'hold', why: 'hold – held – held.', ref: 'They could not hold such a big city' },
+    { t: 'mc', k: 'w:attack', q: 'Be careful! That dog may ______ you.', o: [['attack', 'Đúng: attack = tấn công.'], ['hold', 'Sai nghĩa: hold = cầm, giữ.'], ['invite', 'Sai nghĩa: invite = mời.']], a: 0, why: 'attack + người hoặc nơi.', ref: 'men from Bologna attacked villages' },
     { t: 'match', k: 'w:set', q: 'Match the words with their meanings.', pairs: [['war', 'a long fight between two countries or cities'], ['attack', 'to start a fight against somebody'], ['hold', 'to keep something and not let it go'], ['kill', 'to end a life']], why: 'war = chiến tranh; attack = tấn công; hold = giữ; kill = giết.' },
     { t: 'mc', k: 'g:comparatives', q: 'The army of Bologna was ______ than the army of Modena.', o: [['bigger', 'Đúng: big → bigger.'], ['more big', 'Sai: từ ngắn thêm -er.'], ['biggest', 'Sai: so sánh nhất, không đi với than.']], a: 0, why: '-er + than.', ref: 'it had a better idea' }
   ],
@@ -89,7 +89,7 @@ EI.reading({
     { t: 'order', k: 'g:comparatives', a: 'Modena had a better idea than Bologna.', why: 'better + danh từ + than.', ref: 'it had a better idea' },
     { t: 'error', k: 'g:comparatives', q: 'A bucket is easy to remember than a castle.', wrong: 'easy', fix: 'easier', why: 'Có than → so sánh hơn: easy → easier.' }
   ],
-  write: { vi: 'Kể về một lần hai người (hoặc hai nhóm) cãi nhau vì một chuyện rất nhỏ. Nguyên nhân thật là gì? Viết 3–4 câu tiếng Anh. Cố dùng các từ dưới đây.', use: ['war', 'cause', 'lead', 'hold'], model: 'My two uncles did not speak for a year. Everybody said that the cause was a borrowed hammer. But the hammer did not lead to the war; they were angry about some land. Now they hold hands with the same grandchild.' },
+  write: { vi: 'Kể về một lần hai người (hoặc hai nhóm) cãi nhau vì một chuyện rất nhỏ. Nguyên nhân thật là gì? Viết 3–4 câu tiếng Anh. Cố dùng các từ dưới đây.', use: ['war', 'cause', 'hold'], model: 'My two uncles did not speak for a year. Everybody said that the cause was a borrowed hammer. But the hammer did not lead to the war; they were angry about some land. Now they hold hands with the same grandchild.' },
   fact: { card: 'Trận Zappolino năm 1325 không nổ ra vì cái xô bị lấy trộm: nguyên nhân gần nhất là việc Modena chiếm lâu đài Monteveglio. Lính Modena lấy cái xô sau khi đã thắng, và một bài thơ hài năm 1622 làm câu chuyện bị kể ngược.',
     bonus: 'The poem about the bucket came out in 1622, and the composer of the opera was Antonio Salieri.', bonusSrc: 'TheCollector' },
   sources: [

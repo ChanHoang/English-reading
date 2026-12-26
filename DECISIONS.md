@@ -1280,3 +1280,9 @@ Yêu cầu của chủ dự án và cách làm:
 - `check-content.js` kiểm tra mỗi khung có ít nhất năm câu thật và câu mẫu khớp với khung.
 - Trả lời sai câu ngữ pháp thì hình của chủ điểm hiện ngay dưới lời giải thích.
 
+## 135. v0.54: nghĩa của từ khớp với bài, và cuốn sách của tôi (2026-12-26)
+
+- **Lỗi nội dung đã sửa:** 35 từ được dạy trước bài với một nghĩa, còn bài dùng nghĩa khác (check dạy là “hóa đơn” mà bài viết “check it”; fish dạy là “câu cá” mà bài nói về con cá). Nguyên nhân: danh sách từ tham chiếu chỉ ghi một từ loại cho mỗi mục. Cách tìm: so nghĩa tiếng Việt của mục từ với bản dịch của từng câu có từ đó, rồi đọc mắt 294 trường hợp lệch. Nghĩa bổ sung nằm ở `data/senses.js`; mục từ gốc giữ nguyên.
+- Năm chuyện A2 mới của v0.51 cũng có năm từ đánh dấu sai nghĩa (heat, document, lead, check, human); đã viết lại câu hoặc bỏ đánh dấu.
+- **My book** (Progress → Collection hoặc Writing): các chuyện đã đọc thành một cuốn sách dàn trang sẵn: bìa, mục lục, mỗi chuyện một chương có hình, bản kể nửa phút, bài người học tự viết (hoặc dòng kẻ để viết tay) và từ mới. In ra giấy hoặc lưu PDF. Tên trên bìa chỉ nằm trong máy người học.
+

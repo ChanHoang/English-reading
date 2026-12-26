@@ -95,11 +95,11 @@ function render() {
   document.querySelectorAll('.qcard[data-q] [data-cz]').forEach(x => { const r = runs.get(x.closest('.qcard').dataset.q); if (r && !r.done) r.fill[+x.dataset.cz] = x.value; });
   const c = S.cur, v = c.v;
   applyTheme();
-  const sec = v === 'reading' && c.level === CAR ? 'career' : { review: 'today', scan: 'vocab', listen: 'reading', desk: 'progress', back: 'progress', themes: 'vocab', sounds: 'vocab', mix: 'vocab', nums: 'vocab', sents: 'vocab', frames: 'vocab', fam: 'vocab', mail: 'career', calls: 'career', msop: 'career', fai: 'career', verbs: 'grammar', forms: 'grammar' }[v] || v;
-  const noList = (v === 'grammar' && !c.gid) || ['verbs', 'forms', 'frames', 'review', 'scan', 'listen', 'progress', 'desk', 'back', 'themes', 'sounds', 'mix', 'fam', 'nums', 'sents', 'mail', 'calls', 'msop', 'fai'].includes(v) || (v === 'reading' && !c.rid);
+  const sec = v === 'reading' && c.level === CAR ? 'career' : { review: 'today', scan: 'vocab', listen: 'reading', desk: 'progress', back: 'progress', themes: 'vocab', sounds: 'vocab', mix: 'vocab', nums: 'vocab', sents: 'vocab', frames: 'vocab', book: 'progress', fam: 'vocab', mail: 'career', calls: 'career', msop: 'career', fai: 'career', verbs: 'grammar', forms: 'grammar' }[v] || v;
+  const noList = (v === 'grammar' && !c.gid) || ['verbs', 'forms', 'frames', 'book', 'review', 'scan', 'listen', 'progress', 'desk', 'back', 'themes', 'sounds', 'mix', 'fam', 'nums', 'sents', 'mail', 'calls', 'msop', 'fai'].includes(v) || (v === 'reading' && !c.rid);
   const detail = !((v === 'vocab' && !c.w) || (v === 'reading' && !c.rid));
   const focus = v === 'reading' && c.rid && c.focus;
-  const canBack = (v === 'vocab' && c.w) || (v === 'grammar' && c.gid) || (v === 'reading' && (c.rid || c.tid)) || v === 'listen' || v === 'scan' || v === 'verbs' || v === 'forms' || v === 'frames' || v === 'desk' || v === 'back' || v === 'themes' || v === 'sounds' || v === 'mix' || v === 'fam' || v === 'calls' || v === 'msop' || v === 'fai' || v === 'nums' || v === 'sents' || v === 'mail' || v === 'settings' || v === 'info';
+  const canBack = (v === 'vocab' && c.w) || (v === 'grammar' && c.gid) || (v === 'reading' && (c.rid || c.tid)) || v === 'listen' || v === 'scan' || v === 'verbs' || v === 'forms' || v === 'frames' || v === 'book' || v === 'desk' || v === 'back' || v === 'themes' || v === 'sounds' || v === 'mix' || v === 'fam' || v === 'calls' || v === 'msop' || v === 'fai' || v === 'nums' || v === 'sents' || v === 'mail' || v === 'settings' || v === 'info';
   let wait = null; const soft = f => { try { return f(); } catch (e) { if (e !== EI.WAIT) throw e; wait = EI.waitId; return '<div class="page">' + (partErr ? '<p class="vi">Không tải được nội dung chuyện này. Kiểm tra mạng rồi thử lại.</p><div><button class="btn primary" data-a="again">Try again</button></div>' : '<p class="vi">Loading the story…</p>') + '</div>'; } };
   const listH = noList ? '' : soft(listHTML), mainH = soft(mainHTML);
   $('#app').innerHTML =
@@ -163,6 +163,7 @@ function mainHTML() {
     case 'verbs': return vVerbs();
     case 'forms': return vForms();
     case 'frames': return vFrames();
+    case 'book': return vBook();
     case 'reading': return c.rid && EI.rById(c.rid) ? vLesson(EI.rById(c.rid)) : c.level === CAR ? vCareer() : EI.tById(c.tid) ? vTrail(EI.tById(c.tid)) : vLibrary();
     case 'progress': return vProgress();
     case 'settings': return vSettings();
@@ -2041,11 +2042,27 @@ function overHTML() {
   return h;
 }
 // what the learner now knows: one card per finished story, on a line of time
+/* My book: the stories that were read, told in short, with the learner's own words beside them; made for paper or a PDF */
+function vBook() {
+  const B = S.settings.book || (S.settings.book = { by: '', vi: 0, n: 0 }), all = EI.R.filter(r => EI.lessonDone(r.id) && r.level !== CAR).sort((a, b) => S.lessons[a.id].doneDay - S.lessons[b.id].doneDay || a.n - b.n);
+  if (!all.length) return page('<div class="ph"><h1>My book</h1></div><p class="vi">Đọc xong chuyện đầu tiên thì cuốn sách có chương đầu tiên.</p>');
+  const rs = B.n ? all.slice(-B.n) : all, wc = rs.reduce((n, r) => n + r.wc, 0), yr = rs.map(r => r.year).filter(Boolean), mine = {}; S.sentences.forEach(x => { if (x.kind === 'written') (mine[x.src] = mine[x.src] || []).push(x); });
+  const d0 = EI.fmtDay(S.lessons[rs[0].id].doneDay), d1 = EI.fmtDay(S.lessons[rs[rs.length - 1].id].doneDay), saved = S.sentences.filter(x => x.kind === 'saved').slice(-24), my = r => (mine[r.title] || []).slice(-1)[0];
+  let h = '<div class="bui"><div class="ph"><h1>My book</h1><p class="vi">Các chuyện bạn đã đọc, kể gọn lại, bên cạnh là bài bạn tự viết. In ra giấy hoặc lưu thành PDF để đọc lại.</p></div><label class="f">Your name on the cover<input id="bkby" value="' + esc(B.by) + '" placeholder="Kai" autocomplete="off"></label><div class="rowg">' + [[0, 'All ' + all.length], [10, 'Last 10'], [20, 'Last 20']].filter(x => !x[0] || all.length > x[0]).map(x => '<button class="chip' + (B.n === x[0] ? ' on' : '') + '" data-a="bk" data-k="n" data-x="' + x[0] + '">' + x[1] + (x[0] ? '' : all.length > 1 ? ' stories' : ' story') + '</button>').join('') + '<button class="chip' + (B.vi ? ' on' : '') + '" data-a="bk" data-k="vi" data-x="' + (B.vi ? 0 : 1) + '">Tiếng Việt</button></div><div><button class="btn primary" data-a="bkPrint">Print, or save as PDF</button></div></div>';
+  h += '<article class="book" id="book"><header class="bcov"><p class="eyebrow">True stories in easy English</p><h1>What I Read in English</h1>' + (B.by ? '<p class="bby">' + esc(B.by) + '</p>' : '') + '<p>' + rs.length + (rs.length > 1 ? ' stories' : ' story') + ' · ' + wc.toLocaleString('en-US') + ' words' + (yr.length > 1 ? ' · from ' + yearOf(Math.min(...yr)) + ' to ' + yearOf(Math.max(...yr)) : '') + '</p><p class="muted">' + (d0 === d1 ? d0 : d0 + ' – ' + d1) + '</p></header>';
+  h += '<nav class="btoc"><h2>Contents</h2><ol>' + rs.map(r => '<li><span>' + esc(r.title) + '</span><small>' + esc(r.region) + (r.year ? ', ' + yearOf(r.year) : '') + '</small></li>').join('') + '</ol></nav>';
+  rs.forEach((r, i) => { const T = EI.ms(r).tell, w = my(r), fw = EI.focus(r).map(x => EI.W[x]).filter(Boolean).slice(0, 8);
+    h += '<section class="bch"><p class="eyebrow">' + (i + 1) + ' · ' + esc(r.region) + (r.year ? ' · ' + yearOf(r.year) : '') + '</p><h2>' + esc(r.title) + '</h2>' + big(r) + (T ? '<p class="bt">' + T.map(o => esc(o.plain)).join(' ') + '</p>' + (B.vi ? '<p class="vi">' + T.map(o => esc(o.vi)).join(' ') + '</p>' : '') : '') + (w ? '<div class="bme"><p class="eyebrow">In my words</p><p>' + esc(w.en) + '</p></div>' : '<div class="bme"><p class="eyebrow">In my words</p><p class="bln"></p><p class="bln"></p><p class="bln"></p></div>') + (fw.length ? '<p class="bw"><span class="eyebrow">Words</span> ' + fw.map(e => '<b>' + esc(e.hw) + '</b> ' + esc(e.vi)).join(' · ') + '</p>' : '') + '</section>'; });
+  if (saved.length) h += '<section class="bch"><h2>Sentences I kept</h2><ul>' + saved.map(x => '<li>' + esc(x.en) + (B.vi && x.vi ? '<br><span class="vi">' + esc(x.vi) + '</span>' : '') + '</li>').join('') + '</ul></section>';
+  return page(h + '</article>');
+}
+A.bk = d => { S.settings.book[d.k] = +d.x; EI.save(); keep(); };
+A.bkPrint = () => window.print();
 function collHTML() {
   const fs = S.facts.map(id => EI.rById(id)).filter(Boolean).sort((a, b) => (a.year == null) - (b.year == null) || a.year - b.year); let age = null;
   const ag = r => r.year == null ? 'Any time' : (AGES.slice(1).find(x => { const [a, b] = x[0].split(',').map(Number); return r.year >= a && r.year < b; }) || ['', ''])[1];
   if (!fs.length) return '<p class="vi" id="p-facts">Mỗi bài học xong để lại một tấm thẻ ở đây: hình, năm và sự thật chính, xếp theo thời gian.</p>';
-  return '<div id="p-facts" class="plain"><p class="vi">' + fs.length + ' điều có thật bạn đã biết thêm, xếp theo thời gian.</p>' + fs.map(r => { const a = ag(r), hd = a !== age ? (age === null ? '' : '</div>') + '<h2 class="agh">' + a + '</h2><div class="covs">' : ''; age = a; return hd + cover(r, { text: r.fact.card, over: (EI.placeOf(r.id) || { name: r.region }).name }); }).join('') + '</div></div>';
+  return '<div id="p-facts" class="plain">' + bookCard() + '<p class="vi">' + fs.length + ' điều có thật bạn đã biết thêm, xếp theo thời gian.</p>' + fs.map(r => { const a = ag(r), hd = a !== age ? (age === null ? '' : '</div>') + '<h2 class="agh">' + a + '</h2><div class="covs">' : ''; age = a; return hd + cover(r, { text: r.fact.card, over: (EI.placeOf(r.id) || { name: r.region }).name }); }).join('') + '</div></div>';
 }
 function errHTML() {
   const grp = {}; S.errors.forEach(e => { const k = e.kind === 'grammar' ? 'Grammar · ' + ((EI.gById(e.id) || {}).title || e.id) : e.k.startsWith('w:') ? 'Story · word in context' : e.k.startsWith('g:') ? 'Story · grammar · ' + ((EI.gById(e.k.slice(2)) || {}).title || e.k.slice(2)) : 'Story · understanding'; (grp[k] = grp[k] || []).push(e); });
@@ -2059,10 +2076,11 @@ function wordsHTML() {
     (hard.length ? '<section class="plain" id="p-hard"><h2>Hard words</h2><p class="vi">Những từ bạn sai nhiều lần nhất. Bấm để xem lại các câu bạn đã gặp.</p><div class="rowg">' + hard.map(w => '<button class="chip" data-a="word" data-w="' + esc(w) + '">' + esc(EI.hw(w)) + '</button>').join('') + '</div></section>' : '') +
     '<section class="plain" id="p-mine"><h2>My words</h2>' + (mine.length ? mine.map(k => { const m = S.mine[k], x = EI.mineSent(m); return '<div class="sent"><b>' + esc(m.surf) + '</b>' + (m.vi ? ' — <span class="vi">' + esc(m.vi) + '</span>' : '') + (x ? '<small>' + esc(x.o.plain) + '</small>' : '') + '<small>from ' + esc(x ? x.r.title : m.rid) + ' · next review ' + (m.due <= t ? 'due now' : EI.fmtDay(m.due)) + ' · <a href="#" data-a="mineRm" data-k="' + esc(k) + '">remove</a></small></div>'; }).join('') : '<p class="vi">Khi đọc, bấm vào bất kỳ từ nào rồi chọn “Add to my review”. Từ đó sẽ được ôn trong chính câu của bài đọc.</p>') + '</section>';
 }
+const bookCard = () => EI.R.some(r => EI.lessonDone(r.id) && r.level !== CAR) ? '<section class="card"><h2>My book</h2><p class="vi">Các chuyện đã đọc, kể gọn, kèm bài bạn tự viết, dàn trang sẵn để in hoặc lưu PDF.</p><div><button class="btn" data-a="go" data-v="book">Open my book</button></div></section>' : '';
 const deskCard = () => '<section class="card"><h2>Check a text of yours</h2><p class="vi">Email công việc, đoạn báo cáo, bài viết: tìm lỗi người Việt hay mắc và lỗi chính tả, ngay trên máy, không gửi đi đâu.</p><div><button class="btn primary" data-a="go" data-v="desk">Open the writing desk</button></div></section>';
 function writeHTML() {
   const ta = Object.keys(S.trail || {}).filter(id => EI.tById(id)).sort((a, b) => S.trail[b].at - S.trail[a].at);
-  return deskCard() + slipHTML() + backShelf() + (ta.length ? '<section class="plain" id="p-trail"><h2>Answers to the big questions</h2>' + ta.map(id => { const t = EI.tById(id), a = S.trail[id]; return '<section class="card"><p class="def"><b>' + esc(t.q) + '</b></p><p class="reader">' + esc(a.t) + '</p><p class="small muted">' + EI.fmtDay(a.d) + ' · <a href="#" data-a="trail" data-id="' + id + '">open the trail</a></p></section>'; }).join('') + '</section>' : '') +
+  return deskCard() + bookCard() + slipHTML() + backShelf() + (ta.length ? '<section class="plain" id="p-trail"><h2>Answers to the big questions</h2>' + ta.map(id => { const t = EI.tById(id), a = S.trail[id]; return '<section class="card"><p class="def"><b>' + esc(t.q) + '</b></p><p class="reader">' + esc(a.t) + '</p><p class="small muted">' + EI.fmtDay(a.d) + ' · <a href="#" data-a="trail" data-id="' + id + '">open the trail</a></p></section>'; }).join('') + '</section>' : '') +
     '<section class="plain" id="p-sent"><h2>My sentences</h2>' + (S.sentences.length ? S.sentences.slice().reverse().map((x, i) => '<div class="sent">' + esc(x.en) + (x.vi ? '<small>' + esc(x.vi) + '</small>' : '') + '<small>' + (x.kind === 'saved' ? 'saved from' : 'written for') + ' ' + esc(x.src || '') + ' · ' + EI.fmtDay(x.d) + ' · <a href="#" data-a="delSent" data-i="' + (S.sentences.length - 1 - i) + '">remove</a></small></div>').join('') : '<p class="vi">Câu bạn lưu khi đọc và câu bạn tự viết sẽ nằm ở đây.</p>') + '</section>';
 }
 // Grammar map: every grammar lesson A2 → B2, how it is going (from story practice, grammar lessons and reviews)
@@ -2226,6 +2244,7 @@ document.addEventListener('change', e => {
   if (e.target.dataset && e.target.dataset.ms) { if (e.target.tagName === 'SELECT') msSet(e.target); return; }
   if (e.target.dataset && e.target.dataset.fi) { if (e.target.tagName === 'SELECT') fiSet(e.target); return; }
   const t = e.target, st = S.settings;
+  if (t.id === 'bkby') { st.book.by = t.value.trim().slice(0, 60); EI.save(); keep(); return; }
   if (t.id === 'ltp') { lib().tp = t.value; libN = LIBN; EI.save(); keep(); return; }
   else if (t.id === 'lps') { lib().ps = t.value; libN = LIBN; EI.save(); keep(); return; }
   else if (t.id === 'vpg') { S.cur.pg = +t.value || 1; $('#vrows').innerHTML = vRows(); }

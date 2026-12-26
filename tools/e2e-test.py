@@ -302,6 +302,10 @@ with sync_playwright() as pw:
     ui = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'js', 'ui.js'), encoding='utf8').read(); nm = re.findall(r'^A\.(\w+) = ', ui, re.M)
     ok('No two actions share a name', len(nm) == len(set(nm)), sorted({x for x in nm if nm.count(x) > 1}))
     ok('Every button in the code has an action', not (set(re.findall(r'data-a="(\w+)"', ui)) - set(re.findall(r'\bA\.(\w+)\s*=', ui))), sorted(set(re.findall(r'data-a="(\w+)"', ui)) - set(re.findall(r'\bA\.(\w+)\s*=', ui))))
+    # ---- my book
+    p.evaluate("() => EIui.go({v:'book'})"); p.wait_for_selector('#book'); nd = p.evaluate("() => EI.R.filter(r => EI.lessonDone(r.id) && r.level !== 'CAREER').length")
+    ok('My book: one chapter for each finished story, with the short telling and my own text', p.locator('.bch .bt').count() == nd and p.locator('.btoc li').count() == nd and p.locator('.bme').count() == nd)
+    p.fill('#bkby', 'A Reader'); p.press('#bkby', 'Tab'); ok('My book: the name is on the cover', p.inner_text('.bby') == 'A Reader'); p.emulate_media(media='print'); ok('My book: on paper only the book is left', not p.locator('.rail').is_visible() and not p.locator('.bui').is_visible() and p.locator('.bcov').is_visible()); p.emulate_media(media='screen'); shot(p, '06-book')
     # ---- sentence frames
     p.evaluate("() => EIui.go({v:'frames'})"); p.wait_for_selector('.fri'); p.click('.fri [data-a=fr] >> nth=1'); p.wait_for_selector('.frb')
     ok('Sentence frames: real sentences with the frame marked', p.locator('.frb .exq .lv').count() == 4); p.click('.frb [data-a=frMore]'); ok('Sentence frames: more sentences on request', p.locator('.frb .exq').count() > 4)

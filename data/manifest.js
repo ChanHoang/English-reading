@@ -645,6 +645,7 @@ EI.files = [
   'data/fai.js', 'data/phrasal.js', 'data/orders.js', 'data/calls.js', 'data/mixups.js',
   'data/numbers.js',
   'data/basic.js',
+  'data/senses.js',
   'data/mail.js',
   'audio/index.js'
 ];

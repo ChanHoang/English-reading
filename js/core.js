@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.53';
+EI.VERSION = 'v0.54';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -39,6 +39,7 @@ EI.words = (level, table, meta) => {
   });
   if (meta) EI.meta[level] = meta;
 };
+EI.senses = t => t.trim().split('\n').forEach(l => { const [w, p, vi, def] = l.split('|').map(x => x.trim()), e = EI.W[w]; if (!e) throw new Error('data/senses.js: no word ' + w); if (p !== '-' && !e.pos.split(',').map(x => x.trim()).includes(p)) e.pos += ', ' + p; e.vi += '; ' + vi; e.def += '; ' + (p === '-' ? 'also ' : '') + def; });
 // Vietnamese translation of each word's example sentence: data/ex-vi-*.js call EI.exVi({ 'word key': 'câu dịch', … }).
 EI.exVi = map => Object.assign(EI.XV, map);
 // A small picture for every word: data/pics.js calls EI.pics(version, { 'word key': 'piece|piece' }); the pieces are files in img/w/.

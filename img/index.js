@@ -1508,6 +1508,19 @@ EI.imgIndex = {
 "q": "Tama cat stationmaster Kishi Station | Kishi Station Wakayama cat roof",
 "tv": "3506efc5"
 },
+"a2-p2-63": {
+"f": "a2-p2-63.webp",
+"v": "25225fe6",
+"w": 960,
+"h": 720,
+"t": "Potato-Chips.jpg",
+"by": "Evan-Amos for those who dont know, this guy wrote this",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Potato-Chips.jpg",
+"q": "Saratoga chips | Moon's Lake House Saratoga | potato chips bowl",
+"tv": "25225fe6"
+},
 "a2-p3-01": {
 "f": "a2-p3-01.webp",
 "v": "e4d71b28",

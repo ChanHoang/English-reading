@@ -1514,3 +1514,7 @@ Yêu cầu của chủ dự án và cách làm:
 - Lời nhờ rất ngắn (“Mind resending?”) hiện cùng câu đứng trước nó, vì đứng một mình thì không biết gửi lại cái gì.
 - Thêm các lỗi: than human, why cats afraid, the museum open at 9, the ticket is cost, without bored, it very useful.
 - Bộ kiểm thử nay có 2.134 câu, trong đó khoảng 280 dòng là tiếng Anh đúng phải được để yên.
+
+## 175. v0.94: “Check my text”: một lượt thử nữa (2026-12-26)
+
+- Đoạn mới viết để thử (đồ gá, chuyến đi chơi, nhận xét chuyện): trước khi thêm quy tắc, máy bắt được 11 trong khoảng 26 lỗi. Con số này đúng với điều trang vẫn nói với người học: máy chỉ tìm được khoảng một nửa.

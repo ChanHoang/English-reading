@@ -1621,6 +1621,19 @@ I can eat it all day without bored.|I can eat it all day without getting bored.
 I like to working in team.|I like working in a team.
 Thanks for your advice, it very useful for me.|Thanks for your advice, it is very useful for me.
 My favorite food is beef noodle.|My favorite food is beef noodles.
+I have some comment about the fixture.|I have some comments about the fixture.
+The clamp is press too hard.|The clamp is pressed too hard.
+We tried measure 5 times.|We tried measuring 5 times.
+I think problem comes from the fixture.|I think the problem comes from the fixture.
+How long you need to finish?|How long do you need to finish?
+Last summer I and my family went to Phu Quoc.|Last summer my family and I went to Phu Quoc.
+I and my family went to Phu Quoc.|My family and I went to Phu Quoc.
+It was the first time my son sit on a plane.|It was the first time my son sat on a plane.
+We ate a lot of seafoods.|We ate a lot of seafood.
+We will comeback there next year.|We will come back there next year.
+I am totally agree.|I totally agree.
+He didn't give up and keep trying.|He didn't give up and kept trying.
+The reason is a big new hospital. Sometimes that reason is money.|
 Thank for remind me.|Thank you for reminding me.
 The holding pressure rose from 40 to 60 bar.|
 We found that 3 of 20 parts have sink mark at the boss.|We found that 3 of 20 parts have sink marks at the boss.

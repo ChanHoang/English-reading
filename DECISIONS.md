@@ -1528,3 +1528,13 @@ Yêu cầu của chủ dự án và cách làm:
 - **Today** là bìa sách: ảnh một bên, tựa lớn trên nền chàm. Lịch ba tuần và phần lưu offline chuyển sang lề phải (trên điện thoại nằm dưới), vì trước đây lịch chiếm cả một cột gần như trống.
 - Bốn bước của bài được đánh số vì là một trình tự thật. Bỏ chữ in hoa giãn cách, bớt khung viền, bỏ hiệu ứng phóng ảnh khi rê chuột.
 - Kiểm tra: 23 màn hình × 3 giao diện, chữ đều đạt tương phản 4,5:1 (3:1 với chữ lớn); không tràn ngang ở 320 px.
+
+## 177. v0.96: bố cục cho màn hình máy tính (2026-12-27)
+
+- Chủ dự án (kèm ảnh trang Settings trên màn hình rộng khoảng 2.500 px): “web dường như chỉ đổi màu. các phần như thế này nhìn như dành cho điện thoại”. Đúng: 26 trên 36 màn hình dùng chung một cột rộng 46rem, và bản trước chủ yếu được xem ở 1.280 px. Từ nay mọi thay đổi giao diện phải xem ở 390, 1.440, 1.920 và 2.500 px.
+- **Chữ lớn theo màn hình:** 16 px tới 1.280, 18 px ở 1.920, khoảng 20 px ở 2.500. Cỡ chữ trong Settings nhân thêm vào đó.
+- **Hai việc cạnh nhau** (`duo`): Writing desk (soạn | câu mẫu), Read an email (thư | họ nhờ gì), MSOP và FAI (nhập | kết quả), cuộc gọi (hội thoại | lượt của bạn), trang từ (nghĩa | chuyện có từ đó), bài ngữ pháp (cách dùng | ví dụ và lỗi), trước khi đọc (ảnh | câu đoán), Practice (câu hỏi | ảnh), mạch chuyện (câu hỏi lớn | các chuyện), bản đồ (bản đồ | chuyện ở nơi đó), The verb machine (máy | 12 thì).
+- **Nhiều cột:** Settings, Progress, Info, Learn words, Numbers, Sentence frames, tìm câu, dòng thời gian, trang cuối bài.
+- Settings bỏ cột mục lục, chọn giao diện và cỡ chữ bằng hình thay vì danh sách thả. Vocabulary mở ra là tám công cụ, mỗi ô có một mẩu nội dung thật; cột trái chỉ còn tìm và danh sách từ.
+- Cột bài đọc vẫn khoảng 800 px ở giữa như chủ dự án đã yêu cầu (§23), vì dòng dài hơn thì khó đọc.
+- Trên điện thoại thứ tự và nội dung giữ như cũ.

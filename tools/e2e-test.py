@@ -571,7 +571,7 @@ with sync_playwright() as pw:
     ok('Writing desk: the text is not stored', 'five samples' not in w.evaluate("() => { EI.saveNow(); return localStorage.getItem('ei.v1'); }"))
     w.click('.shelf [data-a=backGo] >> nth=0'); n = w.locator('[data-bk]').count(); w.fill('[data-bk="0"]', 'Take a cold glass plate from the fridge and put it in a hot oven.'); w.click('[data-a=bkShow]'); w.wait_for_selector('.bko')
     ok('Write it back: my sentence beside the original, differences underlined', w.locator('.bko').count() == n and w.inner_text('.bko u') == 'dish' and w.inner_text('.bky u') == 'plate' and w.evaluate("() => !!EI.S.lessons['a2-p1-01'].back[0]"))
-    w.evaluate("() => EIui.A.back()"); w.evaluate("() => EIui.go({v:'vocab', lv:'A2', per:20, pg:1})"); w.click('[data-a=go][data-v=themes]')
+    w.evaluate("() => EIui.A.back()"); w.evaluate("() => EIui.go({v:'vocab', lv:'A2', per:20, pg:1})"); w.click('[data-a=go][data-v=themes] >> visible=true')
     ok('Picture dictionary: themes with pictures and how many words are learned', w.locator('.th').count() == w.evaluate("() => EI.TH.length + 1") and w.locator('.thp img').count() > 100)
     w.click('.th >> nth=0'); w.click('.wt >> nth=0'); ok('Picture dictionary: a word opens with picture, meaning and example', w.locator('.peek .pic').count() == 1 and w.locator('.peek .exq').count() == 1)
     w.click('[data-a=peekAdd]'); ok('Picture dictionary: a word can go into the review plan', w.evaluate("() => Object.keys(EI.S.words).length") == 1 and w.locator('.wt .st').count() == 1)

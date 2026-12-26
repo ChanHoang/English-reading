@@ -1338,7 +1338,7 @@ A.wShow = () => { const L = S.lessons[S.cur.rid]; L.text = $('#wr').value; L.sho
 A.finishLesson = () => {
   const r = EI.rById(S.cur.rid), L = S.lessons[r.id], t = EI.today();
   [L.said, L.text].forEach(x => { if ((x || '').trim()) S.sentences.push({ en: x.trim(), kind: 'written', d: t, src: r.title }); }); delete L.said;
-  L.stage = L.pst = 'done'; delete L.ws; delete L.cue; L.doneDay = t; L.at = Date.now(); S.lastKind = 'reading';
+  L.stage = L.pst = 'done'; delete L.ws; delete L.cue; L.doneDay = t; L.fin = Date.now(); S.lastKind = 'reading';
   EI.lessonWords(r, L);
   if (!S.facts.includes(r.id)) S.facts.push(r.id);
   EI.log('l', 1); EI.log('w', r.wc); EI.save(); render(); $('#main').scrollTop = 0;
@@ -2134,8 +2134,19 @@ const bookCard = () => EI.R.some(r => EI.lessonDone(r.id) && r.level !== CAR) ? 
 const deskCard = () => '<section class="card"><h2>Check a text of yours</h2><p class="vi">Email công việc, đoạn báo cáo, bài viết: tìm lỗi người Việt hay mắc và lỗi chính tả, ngay trên máy, không gửi đi đâu.</p><div><button class="btn primary" data-a="go" data-v="desk">Open the writing desk</button></div></section>';
 function writeHTML() {
   const ta = Object.keys(S.trail || {}).filter(id => EI.tById(id)).sort((a, b) => S.trail[b].at - S.trail[a].at);
-  return deskCard() + bookCard() + slipHTML() + backShelf() + (ta.length ? '<section class="plain" id="p-trail"><h2>Answers to the big questions</h2>' + ta.map(id => { const t = EI.tById(id), a = S.trail[id]; return '<section class="card"><p class="def"><b>' + esc(t.q) + '</b></p><p class="reader">' + esc(a.t) + '</p><p class="small muted">' + EI.fmtDay(a.d) + ' · <a href="#" data-a="trail" data-id="' + id + '">open the trail</a></p></section>'; }).join('') + '</section>' : '') +
+  return deskCard() + bookCard() + thenNow() + slipHTML() + backShelf() + (ta.length ? '<section class="plain" id="p-trail"><h2>Answers to the big questions</h2>' + ta.map(id => { const t = EI.tById(id), a = S.trail[id]; return '<section class="card"><p class="def"><b>' + esc(t.q) + '</b></p><p class="reader">' + esc(a.t) + '</p><p class="small muted">' + EI.fmtDay(a.d) + ' · <a href="#" data-a="trail" data-id="' + id + '">open the trail</a></p></section>'; }).join('') + '</section>' : '') +
     '<section class="plain" id="p-sent"><h2>My sentences</h2>' + (S.sentences.length ? S.sentences.slice().reverse().map((x, i) => '<div class="sent">' + esc(x.en) + (x.vi ? '<small>' + esc(x.vi) + '</small>' : '') + '<small>' + (x.kind === 'saved' ? 'saved from' : 'written for') + ' ' + esc(x.src || '') + ' · ' + EI.fmtDay(x.d) + ' · <a href="#" data-a="delSent" data-i="' + (S.sentences.length - 1 - i) + '">remove</a></small></div>').join('') : '<p class="vi">Câu bạn lưu khi đọc và câu bạn tự viết sẽ nằm ở đây.</p>') + '</section>';
+}
+/* ----- then and now: the learner's first three texts beside the latest three (only what can be counted; no mark) ----- */
+const myTexts = () => S.sentences.filter(x => x.kind === 'written' && (x.en.match(/[A-Za-z’']+/g) || []).length >= 15);
+function thenNow() {
+  const xs = myTexts(); if (xs.length < 6) return '';
+  if (!EI.check || !EI.forms) { ckLoad().then(() => { if (S.cur.v === 'progress' && $('#p-then')) keep(); }, () => 0); return '<section class="plain" id="p-then"></section>'; }
+  const G = [xs.slice(0, 3), xs.slice(-3)], f1 = x => (Math.round(x * 10) / 10).toLocaleString('en-US');
+  const st = G.map(g => { let w = 0, sn = 0, bad = 0; const lem = new Set(); g.forEach(x => { const ws = x.en.match(/[A-Za-z’']+/g); w += ws.length; sn += Math.max(1, x.en.split(/[.!?]+(?=\s|$)/).filter(y => /[a-z]/i.test(y)).length); bad += EI.check(x.en).filter(q => q.n).length; ws.forEach(y => lem.add(EI.lem1(y.toLowerCase()) || y.toLowerCase())); }); return [w / g.length, w / sn, lem.size, bad / w * 100]; });
+  const row = (n, vi, i) => '<tr><th>' + n + '<br><span class="vi small">' + vi + '</span></th>' + st.map(a => '<td class="num">' + f1(a[i]) + '</td>').join('') + '</tr>', txt = x => '<div><p class="eyebrow">' + EI.fmtDay(x.d) + (x.src ? ' · ' + esc(x.src) : '') + '</p><p class="reader">' + esc(x.en) + '</p></div>';
+  return '<section class="plain" id="p-then"><h2>Then and now</h2><p class="vi">Ba bài đầu tiên bạn viết trong web, đặt cạnh ba bài mới nhất. Đây là số đếm, không phải điểm: bài dài hơn không tự nhiên là hay hơn, và Check my text chỉ thấy một phần lỗi.</p><div class="scrollx"><table class="gtable tn"><tr><th></th><td><b>First three</b></td><td><b>Latest three</b></td></tr>' +
+    row('Words in a text', 'số từ mỗi bài', 0) + row('Words in a sentence', 'số từ mỗi câu', 1) + row('Different words', 'số từ khác nhau trong ba bài', 2) + row('Marks per 100 words', 'chỗ Check my text gạch dưới, trên 100 từ', 3) + '</table></div><details class="card"><summary><b>Read them side by side</b></summary><div class="two">' + txt(xs[0]) + txt(xs[xs.length - 1]) + '</div></details></section>';
 }
 // Grammar map: every grammar lesson A2 → B2, how it is going (from story practice, grammar lessons and reviews)
 function gramMap() {

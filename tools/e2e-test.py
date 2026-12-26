@@ -381,12 +381,25 @@ with sync_playwright() as pw:
       S.lessons = {}; S.scores = {}; S.skip = {}; A2.slice(0, 13).forEach((r, i) => { S.lessons[r.id] = { stage: 'done', pst: 'done', doneDay: T - 14 + i, added: {}, miss: {}, rev: r.rev, told: r.told }; S.scores[r.id] = { last: 90, best: 90, n: 1, parts: { c: [1, 1], w: [1, 1], g: [1, 1] }, d: T - 14 + i }; });
       EIui.go({ v: 'today' }); out.push(EI.nextReading().level === 'A2', !!document.querySelector('#readyup'));
       document.querySelector('#readyup [data-a=pathSet]').click(); out.push(EI.nextReading().level === 'B1', !document.querySelector('#readyup'));
-      const b = EI.nextReading(); S.lessons[b.id] = { stage: 'done', pst: 'done', doneDay: T, at: Date.now(), added: {}, miss: {} }; out.push(EI.nextReading().level === 'A2');
+      const b = EI.nextReading(); S.lessons[b.id] = { stage: 'done', pst: 'done', doneDay: T, fin: Date.now(), added: {}, miss: {} }; out.push(EI.nextReading().level === 'A2');
       const n = EI.nextReading(); S.lessons[n.id] = { stage: 'read', added: {}, miss: {}, rev: n.rev, told: n.told }; EIui.go({ v: 'today' }); document.querySelector('[data-a=aside]').click(); out.push(EI.nextReading().id !== n.id, EI.plan().lesson.id !== n.id);
       EIui.go({ v: 'reading', level: 'A2', rid: n.id }); out.push(S.lessons[n.id].stage === 'read' && !S.lessons[n.id].aside);
       S.settings.path = 'B2'; delete S.lessons[n.id]; out.push(EI.nextReading().level === 'B2'); delete S.settings.path;
       const back = JSON.parse(keep); Object.keys(back).forEach(k => { EI.S[k] = back[k]; }); EI.save(); EIui.go({ v: 'today' }); return out; }""")
     ok('Level of the stories on Today: offered when ready, two levels in turn, one level; a story can be put aside', pt == [True] * 9)
+    nw = p.evaluate("""async () => {
+      const keep = JSON.stringify(EI.S), S = EI.S, r = EI.R.find(x => !S.lessons[x.id]), out = [], cp = () => JSON.parse(JSON.stringify(S.lessons[r.id]));
+      EIui.go({ v: 'reading', level: r.level, rid: r.id }); EI.saveNow(); const L = S.lessons[r.id], t1 = L.at; out.push(t1 > 0); EI.save(); EI.saveNow(); out.push(L.at === t1);   // nothing changed: the same time
+      L.at = 7; L.stage = 'read'; EI.save(); EI.saveNow(); out.push(L.at > 7);
+      const far = cp(); far.stage = 'practice'; far.at = L.at + 1000; EI.importState({ state: { words: {}, lessons: { [r.id]: far } } }, 'merge'); out.push(S.lessons[r.id].stage === 'practice');
+      const old = cp(); old.stage = 'learn'; old.at = 5; EI.importState({ state: { words: {}, lessons: { [r.id]: old } } }, 'merge'); out.push(S.lessons[r.id].stage === 'practice');
+      const back = JSON.parse(keep); Object.keys(back).forEach(k => { EI.S[k] = back[k]; }); EI.save(); EIui.go({ v: 'today' }); return out; }""")
+    ok('An unfinished lesson: the copy that was changed last wins when two devices meet', nw == [True] * 5, nw)
+    p.evaluate("""() => { window.keepS = EI.S.sentences; const T = EI.today(), A = 'He go to the river yesterday. He see a old man. The man have a dog and it is very big and nice dog.', B = 'When the farmer opened the door, he found an old hammer that his friend had lost. He called the police, and they were very surprised by the treasure.';
+      EI.S.sentences = [A, A, A, 'Too short.', B, B, B].map((en, i) => ({ en, kind: 'written', d: T - 30 + i * 4, src: 'x' })); EIui.go({ v: 'progress', tab: 'writing' }); }""")
+    p.wait_for_selector('#p-then table')
+    tn = p.evaluate("() => { const r = [...document.querySelectorAll('#p-then tr')].slice(1).map(x => [...x.querySelectorAll('td')].map(y => +y.textContent)); EI.S.sentences = window.keepS.slice(0, 2); EIui.go({ v: 'progress', tab: 'writing' }); const none = !document.querySelector('#p-then'); EI.S.sentences = window.keepS; EIui.go({ v: 'progress', tab: 'writing' }); return [r, none]; }")
+    ok('Then and now: the first texts beside the latest ones', len(tn[0]) == 4 and tn[0][3][0] > 5 and tn[0][3][1] == 0 and tn[0][1][1] > tn[0][1][0] and tn[1], tn[0])
     lw = p.evaluate("""() => {
       const keep = JSON.stringify(EI.S), T = EI.today(), out = [], r = EI.R.find(x => x.pass === 1 && !EI.S.lessons[x.id] && EI.focus(x).every(w => !EI.S.words[w]) && x.S.some(o => o.tk.some(t => t.tg && t.lem && !x.targets.includes(t.lem) && EI.W[t.lem]))), fo = EI.focus(r), S = EI.S;
       const ext = [...new Set(r.S.flatMap(o => o.tk.filter(t => t.tg && t.lem && !r.targets.includes(t.lem) && EI.W[t.lem]).map(t => t.lem)))][0], old = EI.enroll(ext, T - 1); old.first = T - 8; old.step = 3; old.due = T - 1; old.h = [[T - 8, 'A', 'ok']];

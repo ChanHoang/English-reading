@@ -1363,3 +1363,8 @@ Yêu cầu của chủ dự án và cách làm:
 - Trước đây Today đi hết 142 chuyện A2 rồi mới tới B1, không có cách nào đổi. Nay Settings → Study có **Stories on Today**: cả lộ trình, chỉ một cấp, hoặc hai cấp xen kẽ (A2 và B1, B1 và B2). Mặc định không đổi.
 - Khi đã xong từ 12 chuyện của một cấp và tám chuyện gần nhất đạt trung bình từ 85%, Today mời thử một chuyện ngắn của cấp trên. Đây là lời mời, không phải bài thi xếp lớp; “Not now” thì tám chuyện sau mới hỏi lại.
 - Bài mở ra rồi bỏ dở từng nằm mãi ở đầu Today. Nút **Để sau** đưa bài đó sang bên; mở lại thì tiếp tục từ chỗ dừng.
+
+## 150. v0.69: hai máy học chung một bài dở; bài viết ngày đầu và bây giờ (2026-12-26)
+
+- **Đồng bộ bài đang học dở:** trước đây máy nào có bản riêng của bài thì giữ bản đó, nên học nửa bài trên điện thoại rồi mở máy tính sẽ không thấy chỗ đã tới. Nay mỗi bài ghi giờ thay đổi cuối; bản mới hơn thắng, bài đã xong luôn thắng bài dở.
+- **Then and now** (Progress → My writing, khi có từ sáu bài viết dài từ 15 từ): ba bài đầu cạnh ba bài mới nhất, đếm số từ mỗi bài, số từ mỗi câu, số từ khác nhau, số chỗ Check my text gạch dưới trên 100 từ, và mở đọc hai bài cạnh nhau. Nói rõ đây là số đếm, không phải điểm.

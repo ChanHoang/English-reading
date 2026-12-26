@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.68';
+EI.VERSION = 'v0.69';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -255,7 +255,13 @@ EI.load = () => {
 /* Writing the whole progress takes time after a year of study (0.2 s on a slow phone), and nearly every tap saves something.
    So a save only marks the progress as changed; it is written a moment later, and at once when the page is hidden or closed. */
 let dirty = false, saveT = 0;
-EI.saveNow = () => { clearTimeout(saveT); saveT = 0; if (!dirty) return true; dirty = false;
+/* the open lesson gets the time of its last change, so that two devices can tell whose copy is newer */
+let seenL = {};
+EI.stamp = () => {
+  const c = EI.S.cur || {}, L = c.v === 'reading' && c.rid && EI.S.lessons[c.rid]; if (!L) return;
+  const at = L.at; delete L.at; const j = JSON.stringify(L); L.at = at && (seenL.L !== L || seenL.j === j) ? at : Date.now(); seenL = { L, j };
+};
+EI.saveNow = () => { clearTimeout(saveT); saveT = 0; if (!dirty) return true; dirty = false; EI.stamp();
   try { localStorage.setItem(KEY, JSON.stringify(EI.S)); return true; } catch (e) { if (EI.onSaveFail) EI.onSaveFail(e); return false; } };
 EI.save = () => { dirty = true; if (!saveT) saveT = setTimeout(EI.saveNow, 400); return true; };
 EI.dropSave = () => { clearTimeout(saveT); saveT = 0; dirty = false; };
@@ -658,7 +664,7 @@ EI.setSkip = (id, on) => { (EI.S.skip || (EI.S.skip = {}))[id] = [on ? 1 : 0, Da
 /* Which level Today takes its stories from: '' = the whole path, A2 first; one level; or two levels in turn ('A2+B1'). */
 EI.pathLevel = () => {
   const p = EI.S.settings.path || '', [a, b] = p.split('+'); if (!b) return a;
-  const last = EI.R.filter(r => (r.level === a || r.level === b) && EI.lessonDone(r.id)).map((r, i) => [EI.S.lessons[r.id].at || EI.S.lessons[r.id].doneDay * 864e5, i, r.level]).sort((x, y) => x[0] - y[0] || x[1] - y[1]).pop();
+  const last = EI.R.filter(r => (r.level === a || r.level === b) && EI.lessonDone(r.id)).map((r, i) => [EI.S.lessons[r.id].fin || EI.S.lessons[r.id].doneDay * 864e5, i, r.level]).sort((x, y) => x[0] - y[0] || x[1] - y[1]).pop();
   return last && last[2] === a ? b : a;
 };
 /* The last eight stories of a level went very well: offer one story of the next level, once in a while. */
@@ -970,7 +976,7 @@ EI.importState = (o, mode) => {
   const last = r => ((r.h || [])[(r.h || []).length - 1] || [0])[0], more = (b, a) => EI.times(b) > EI.times(a) || EI.times(b) === EI.times(a) && last(b) > last(a);
   for (const w in inc.words) { const a = S.words[w], b = inc.words[w]; if (!a || more(b, a) || (a.s !== 'known' && b.s === 'known' && !(a.h || []).length)) S.words[w] = b; }
   for (const k in inc.gq || {}) { const a = S.gq[k], b = inc.gq[k]; if (!a || more(b, a)) S.gq[k] = b; }
-  for (const id in inc.lessons || {}) { if (oldStory(id)) continue; const a = S.lessons[id], b = inc.lessons[id]; if (!a || (b.doneDay && !a.doneDay)) S.lessons[id] = b; }
+  for (const id in inc.lessons || {}) { if (oldStory(id)) continue; const a = S.lessons[id], b = inc.lessons[id]; if (!a || (b.doneDay && !a.doneDay) || !a.doneDay === !b.doneDay && (b.at || 0) > (a.at || 0)) S.lessons[id] = b; }   // finished wins; otherwise the copy that was changed last
   for (const id in inc.scores || {}) { if (oldStory(id)) continue; const a = S.scores[id], b = inc.scores[id]; if (!a || b.n > a.n) S.scores[id] = b; else a.best = Math.max(a.best, b.best); }
   for (const id in inc.gram || {}) { const a = S.gram[id], b = inc.gram[id]; if (!a || (b.done && !a.done)) S.gram[id] = b; }
   for (const d in inc.days || {}) { const a = S.days[d], b = inc.days[d]; S.days[d] = a ? { t: Math.max(a.t, b.t), r: Math.max(a.r, b.r), l: Math.max(a.l, b.l), w: Math.max(a.w, b.w), a: Math.max(a.a, b.a) } : b; }

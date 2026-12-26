@@ -36,7 +36,14 @@ jobs:
           rm -f _site/audio/manifest.json
           cc -O2 -o /tmp/pack-mp3 tools/pack-mp3.c
           find _site/audio -name '*.mp3' -print0 | xargs -0 -n 4000 /tmp/pack-mp3
-          du -sm _site
+          du -sm --apparent-size _site
+      # GitHub Pages takes 1 GB. Every voice file is also served from R2 (media/worker.js reads the repository), so when the site
+      # gets too big some of them are left out here instead of letting the whole publish fail.
+      - name: Stay under the size limit of GitHub Pages
+        run: |
+          while [ "$(du -sm --apparent-size _site | cut -f1)" -gt 930 ]; do
+            find _site/audio -name '*.mp3' | sort | head -n 1000 | xargs rm -f; echo "left out 1000 voice files"
+          done
       - name: Join the content files into one file (faster first load)
         run: node tools/bundle.js _site
       - uses: actions/configure-pages@v5

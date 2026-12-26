@@ -5007,16 +5007,16 @@ EI.imgIndex = {
 },
 "b2-p2-63": {
 "f": "b2-p2-63.webp",
-"v": "517675ff",
+"v": "4fe8b54e",
 "w": 960,
-"h": 630,
-"t": "Paper sleeve for Denon promotional 45 RPM Record featuring songs by “The Stylers” and Chang Siao Ying.jpg",
-"by": "",
-"lic": "CC BY 4.0",
-"lu": "https://creativecommons.org/licenses/by/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Paper_sleeve_for_Denon_promotional_45_RPM_Record_featuring_songs_by_%E2%80%9CThe_Stylers%E2%80%9D_and_Chang_Siao_Ying.jpg",
-"q": "karaoke machine Japan 1970s | karaoke box Japan | karaoke microphone",
-"tv": "517675ff"
+"h": 1280,
+"t": "Broadway Karaoke Room (7067508285).jpg",
+"by": "Ray Larabie from Nagoya, Japan, Japan",
+"lic": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Broadway_Karaoke_Room_(7067508285).jpg",
+"q": "karaoke room Japan | karaoke bar singing | karaoke microphone",
+"tv": "4fe8b54e"
 },
 "b2-p2-64": {
 "f": "b2-p2-64.webp",

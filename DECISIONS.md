@@ -1340,3 +1340,7 @@ Yêu cầu của chủ dự án và cách làm:
 
 - Kể lại a2-p2-01, 04, 11, 12, 18, 19, 20, 21 và b1-p1-20. Đọc lại đoạn cuối của mọi bài A2 · Pass 2 còn lại (28–68): các bài này đã viết dạng chuyện từ đầu, để nguyên.
 - Bài thử trang thật (`tools/live-test.py`) không còn báo lỗi khi câu đầu bài vừa đổi và giọng đọc của câu đó đang được làm; nó thử câu đầu tiên đã có giọng.
+
+## 146. v0.65: ba bài B1 · Pass 1 giống bách khoa nhất được kể lại (2026-12-26)
+
+- b1-p1-12 (Photo 51), 24 (quyền bầu cử ở New Zealand), 39 (sáu người lập trình ENIAC). Các bài B1 · Pass 1 khác đã có diễn biến; chưa cần viết lại.

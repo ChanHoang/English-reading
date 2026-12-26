@@ -245,3 +245,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.62** (2026-12-26): kể lại mười bài A2 và ba bài B1 thành chuyện thật sự, bỏ những đoạn viết ra chỉ để nhét từ.
 - **v0.63** (2026-12-26): sửa lỗi làm bài đã học thành chưa học sau khi được kể lại; bài kể lại giờ giữ tiến độ và mời đọc bản mới.
 - **v0.64** (2026-12-26): kể lại tám bài A2 và một bài B1; toàn bộ A2 giờ là chuyện có người và diễn biến.
+- **v0.65** (2026-12-26): kể lại ba bài B1 về Rosalind Franklin, cuộc bầu cử ở New Zealand và sáu người lập trình ENIAC.

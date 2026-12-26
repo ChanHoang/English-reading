@@ -193,7 +193,7 @@ with sync_playwright() as pw:
     p.click('[data-a=tFocus]'); ok('Focus mode hides the menus', p.locator('.shell.focus').count() == 1); p.click('[data-a=tFocus]')
     # ---- step pills: go forward and back
     p.click('.stages [data-s=gram]'); p.wait_for_selector('.formula')
-    ok('Grammar step: picture first, and the verbs of this story by tense', p.locator('.main-g .gfig svg').count() >= 1 and p.locator('#sv details').count() >= 2); p.click('#sv summary >> nth=0'); ok('Verbs of the story: sentences with the verb marked', p.locator('#sv details[open] .lv').count() >= 3)
+    ok('Grammar step: picture first, and the verbs of this story by tense', p.locator('.main-g .gfig svg').count() >= 1 and p.locator('#sv details').count() >= 2); p.click('#sv > summary'); p.click('#sv details summary >> nth=0'); ok('Verbs of the story: sentences with the verb marked', p.locator('#sv details[open] .lv').count() >= 3)
     ok('Grammar in this story: explains the story’s structures with its own sentences', p.locator('.card .formula').count() >= 2 and p.locator('.card .exl li b').count() >= 2 and p.locator('.stages .on').inner_text() == 'Grammar')
     shot(p, '02-grammar-in-story')
     p.click('.stages [data-s=learn]'); back1 = p.locator('.wsn').count() > 0
@@ -252,6 +252,7 @@ with sync_playwright() as pw:
     ok('Quick recall at the end of the lesson is short', 1 <= nrec <= 15, nrec)
     ok('A wrong review answer sends the word back to the 1-day step', s['words'][w_bad]['step'] == 1 and s['words'][w_bad]['due'] == p.evaluate("() => EI.today()") + 1, s['words'][w_bad])
     ok('Fix the email: every grammar point has three separate emails, no raw lines', p.evaluate("() => Object.values(EI.EM).every(E => E.length === 3 && E.every(m => m.who && m.subj && m.ps.flat().length > 1 && !m.ps.flat().some(x => typeof x === 'string' && x.includes('@'))))"))
+    ok('Listen and compare: every story has three sentences with one word changed, and the changed word stands only once', p.evaluate("() => EI.R.filter(r => { const x = EI.spots(r); return x.length !== 3 || x.some(y => y.q.split(/[^A-Za-z]+/).filter(w => w === y.wrong).length !== 1 || y.q.length - y.audio.length !== y.wrong.length - y.fix.length); }).map(r => r.id)") == [])
     # ---- the short practice: story in order, a chat, the missed words, an email; and the find-the-mistakes kind
     def short(rid, right, drill=None):
         p.evaluate("([id, dr]) => { delete EI.S.lessons[id]; EIui.go({v:'reading', level:'A2', rid:id}); const L = EI.S.lessons[id]; L.stage = 'gram'; if (dr) { const ws = EI.focus(EI.rById(id)); L.dr = { q: [], i: 0, first: Object.fromEntries(ws.map((w, i) => ['V|' + w, dr === 'all' || i > 1 ? 'ok' : 'bad'])), again: {} }; } EI.save(); EIui.go({v:'reading', level:'A2', rid:id}); }", [rid, drill])
@@ -260,7 +261,7 @@ with sync_playwright() as pw:
     a1 = short('a2-p1-01', True, 'two'); kinds1 = [x['t'] for x in a1]; cz1 = [x['cz'] for x in a1 if x['cz']]
     ok('Short practice: events in order, a friend’s message, the missed words only, then an email', kinds1 == ['seq', 'chat', 'cloze', 'fix'] and len(cz1[0]) == 2, (kinds1, cz1))
     ok('Short practice: everything right gives 100%', state(p)['scores']['a2-p1-01']['last'] == 100, state(p)['scores']['a2-p1-01'])
-    p.fill('#wr', 'He drop the plate.'); p.evaluate("() => { navigator.clipboard.writeText = t => { window.__cp = t; return Promise.resolve(); }; }"); p.click('[data-a=wCopy]')
+    p.fill('#wr', 'He drop the plate.'); p.evaluate("() => { navigator.clipboard.writeText = t => { window.__cp = t; return Promise.resolve(); }; }"); p.click('summary:has-text("Muốn được sửa")'); p.click('[data-a=wCopy]')
     ok('My text can be copied with a request to correct it', 'He drop the plate.' in p.evaluate("() => window.__cp || ''") and 'giải thích' in p.evaluate("() => window.__cp"))
     a2 = short('a2-p1-02', False, 'all'); kinds2 = [x['t'] for x in a2 if not x['fu']]
     ok('Short practice: words that were all right in Check yourself are not asked again', 'cloze' not in kinds2 and kinds2 == ['error', 'error', 'error', 'fix', 'fix'], kinds2)
@@ -416,9 +417,9 @@ with sync_playwright() as pw:
     m2 = state(p)['mine']['museum']
     ok('A picked word follows the spaced schedule', m2['step'] == 1 and m2['due'] == p.evaluate("() => EI.today()") + 1, m2)
     p.evaluate("() => EIui.go({v:'progress', tab:'words'})"); ok('Progress lists My words', 'museum' in p.inner_text('#p-mine').lower())
-    p.evaluate("() => { const L = EI.S.lessons['a2-p1-03']; L.stage = L.pst = 'write'; EI.save(); EIui.go({v:'reading', level:'A2', rid:'a2-p1-03'}); }"); p.wait_for_selector('#retell')
+    p.evaluate("() => { const L = EI.S.lessons['a2-p1-03']; L.stage = L.pst = 'write'; EI.save(); EIui.go({v:'reading', level:'A2', rid:'a2-p1-03'}); }"); p.click('[data-a=how][data-k=say]'); p.wait_for_selector('#retell')
     ok('After practice: retell out loud (record, hear myself, see one way to tell it), not graded', p.locator('#retell [data-a=recToggle]').count() == 1 and p.locator('#retell [data-a=tellShow]').count() == 1)
-    p.fill('#wr', 'My own words stay here.'); p.click('#retell [data-a=tellShow]'); ok('The example is the story told in easy English, sentence by sentence', p.locator('#retell .tell li').count() >= 4 and p.input_value('#wr') == 'My own words stay here.')
+    p.click('[data-a=how][data-k=write]'); p.fill('#wr', 'My own words stay here.'); p.click('[data-a=how][data-k=say]'); p.click('#retell [data-a=tellShow]'); ok('The example is the story told in easy English, sentence by sentence', p.locator('#retell .tell li').count() >= 4 and p.evaluate("() => EI.S.lessons['a2-p1-03'].text") == 'My own words stay here.')
     vi0 = p.locator('#retell .tell li span').count(); p.click('#retell [data-a=tellVi]'); ok('The Vietnamese of the example can be turned on', vi0 == 0 and p.locator('#retell .tell li span').count() >= 4)
     p.click('#retell [data-a=tellCue]'); p.wait_for_timeout(100); c0 = p.locator('.cueb b:visible').count(); p.locator('.cueb').first.click(); ok('Say it first: Vietnamese only, the English comes when a line is tapped', c0 == 0 and p.locator('.cueb b:visible').count() == 1); p.click('#retell [data-a=tellCue]')
     p.click('#retell [data-a=tellShow]'); ok('The example can be hidden again', p.locator('#retell .tell').count() == 0)
@@ -432,15 +433,15 @@ with sync_playwright() as pw:
     ok('Answer by speaking: every reply of every chat and call can be told from the others', not bad, (len(bad), bad[:12]))
     p.evaluate("() => { EI.S.settings.dictok = 1; EIui.go({ v: 'calls', id: EI.CL[0].id }); }"); p.click('[data-a=clShow]'); p.click('[data-a=clSay]'); a2 = p.evaluate("() => { const t = EI.CL[0].ts[0].as[1][0]; __sr.onresult({ results: [[{ transcript: t.toLowerCase().replace(/[.,!?]/g, '') }]] }); __sr.onend(); return t; }")
     ok('Practice a call: saying an answer chooses it', a2[:20] in p.inner_text('.callc')); p.evaluate("() => { delete EI.S.settings.dictok; }")
-    p.evaluate("() => EIui.go({v:'reading', level:'A2', rid:'a2-p1-03'})"); p.wait_for_selector('#retell')
+    p.evaluate("() => EIui.go({v:'reading', level:'A2', rid:'a2-p1-03'})"); p.click('[data-a=how][data-k=write]')
     p.fill('#wr', 'I like it.'); p.click('.ck[data-ck=wr] [data-a=dict]'); ok('Speak English: the first tap only says where the voice goes', p.evaluate("() => !window.__sr || EI.S.settings.dictok === 1") and 'Bấm lần nữa' in p.inner_text('body')); p.click('.ck[data-ck=wr] [data-a=dict]'); p.evaluate("() => { __hear('the heart', false); __hear('the heart was very big', true); }"); p.click('.ck[data-ck=wr] [data-a=dict]')
     ok('Speak English: what is said is added to the text box and saved', p.input_value('#wr') == 'I like it. The heart was very big.' and p.evaluate("() => EI.S.lessons['a2-p1-03'].text") == 'I like it. The heart was very big.', p.input_value('#wr'))
-    p.fill('#wr', 'Kept.'); p.click('[data-a=talk]'); p.evaluate("() => { __hear('they put the', false); __hear('they put the heart in a big box', true); __sr.onend(); __hear('and i like it', true); }"); p.click('[data-a=talk]')
-    ok('Say it, see the text: each phrase becomes a sentence, and the written text is kept', p.input_value('#said') == 'They put the heart in a big box. And I like it.' and p.input_value('#wr') == 'Kept.', p.input_value('#said'))
+    p.fill('#wr', 'Kept.'); p.click('[data-a=how][data-k=say]'); p.click('[data-a=talk]'); p.evaluate("() => { __hear('they put the', false); __hear('they put the heart in a big box', true); __sr.onend(); __hear('and i like it', true); }"); p.click('[data-a=talk]')
+    ok('Say it, see the text: each phrase becomes a sentence, and the written text is kept', p.input_value('#said') == 'They put the heart in a big box. And I like it.' and p.evaluate("() => EI.S.lessons['a2-p1-03'].text") == 'Kept.', p.input_value('#said'))
     ok('The spoken text can be checked like a written one, or cleared', p.locator('.ck[data-ck=said]').count() == 1)
     h = p.evaluate("() => EI.heard('In 1912, Scott didn’t reach the four ships there.', 'in nineteen twelve scot did not reach the 4 sheep their').map(w => w.ok)")
     ok('What does it hear: missed words are marked; names, numbers and words that sound the same are not', h == [1, None, None, 1, 1, 1, None, 0, 1], h)
-    shot(p, '16-said'); p.click('[data-a=hearClear]'); ok('Clear removes the spoken text only', p.locator('#said').count() == 0 and p.input_value('#wr') == 'Kept.')
+    shot(p, '16-said'); p.click('[data-a=hearClear]'); ok('Clear removes the spoken text only', p.locator('#said').count() == 0 and p.evaluate("() => EI.S.lessons['a2-p1-03'].text") == 'Kept.')
     p.click('[data-a=tellShow]'); p.click('[data-a=tellCue]'); p.locator('[data-a=cueHear]').first.click()
     p.evaluate("() => { const t = EI.ms(EI.rById('a2-p1-03')).tell[0].plain; __sr.onresult({ results: [[{ transcript: t.split(' ').slice(1).join(' ') }]] }); __sr.onend(); }")
     ok('Say it first: the line can be spoken from its Vietnamese, and what was not heard is marked', p.locator('.cuem .hrd').count() == 1 and p.locator('.cuem .hrd [data-a=say]').count() >= 1)

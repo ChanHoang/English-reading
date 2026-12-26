@@ -1297,3 +1297,10 @@ Yêu cầu của chủ dự án và cách làm:
 
 - Một dòng thẻ chuyện để lướt: hình, tên, sáu câu tiếng Anh dễ (bản kể nửa phút đã có sẵn), bấm câu để nghe. Dùng khi chỉ có hai phút, hoặc để chọn chuyện muốn đọc. Chuyện chưa xem và chưa đọc đứng trước; hai chuyện liền nhau khác chủ đề.
 - Không tính là đã đọc, không cộng từ, không có câu hỏi. Thẻ đã xem được nhớ trên máy này để lần sau không lặp lại (không đồng bộ).
+
+## 138. v0.57: bài học gọn hơn, Listen and compare phải nghe mới làm được (2026-12-26)
+
+- **Listen and compare**: trước đây từ bị đổi là một từ mục tiêu khác của bài (“climbed the moon”), nên chỉ đọc cũng đoán ra. Giờ đổi một từ nhỏ mà câu vẫn đúng ngữ pháp và vẫn hợp lý: before/after, can/cannot, years/months, but/so, first/last, số đếm… (bảng `SWAP` trong `js/core.js`). Đủ ba câu cho cả 433 bài (trước đây 53 bài thiếu câu).
+- **Bước Grammar**: chỉ mở điểm ngữ pháp chính, nút Start practice nằm ngay sau đó; các điểm khác và The verbs of this story đóng lại, cần thì mở. Trên điện thoại trang ngắn đi khoảng một phần ba.
+- **Bước viết**: chọn một trong hai, Write it hoặc Say it; trước đây năm nút thu giọng và nói nằm chung một trang. Bài nói cũng được lưu vào My sentences khi xong bài.
+- Trang Sentence frames mở nhanh hơn nhiều trên điện thoại (trước đây chờ hơn 2 giây ở máy chậm).

@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.56';
+EI.VERSION = 'v0.57';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -496,11 +496,34 @@ EI.practiceQueue = r => {
    email:   e|<grammar>|<i> = find and fix the grammar mistakes in a short work email (g|… when there is none)
    The long test (EI.practiceQueue) is still there for anyone who wants more questions. */
 const FORM = s => /ing$/.test(s) ? 'g' : /ed$/.test(s) ? 'd' : /s$/.test(s) ? 's' : '0';
-EI.spots = r => {   // sentences with one target word replaced by another target word of the same kind and form
+/* Small words that change a sentence but not its grammar: only the ear can tell which one was said.
+   [words that can change places, the text before it must not match, the text after it must not match] */
+const SWAP = [
+  ['before after', /\b(never|ever|long|day|week|month|year|night|just|look\w*|named|called|one|as|what)$/, /^([.,;:!?”]|$| all\b| long\b| another\b| him\b| her\b| them\b)/], ['first last', /\b(at|At|by|name)$|’s$/, /^( name\b| aid\b|,| time in\b)/], ['always never often', /\b(how|not|n’t|as|very|more|quite)$/, /^( again\b|[.,;!?]| before\b)/],
+  ['days weeks months years', /\b(few|these|own|happy|early|late|old|school|recent)$/, /^( old\b| of\b)/], ['day week month year', /\b(the same|one|this|to|per|birth|a|working|school|new|of the)$/, /^( \d| one\b| old\b| off\b|-| by\b| after\b| of\b)/], ['hours minutes', /\b(opening|working|office|rush)$/, /^ of\b/], ['hour minute', /\b(last|a|rush|this|per)$/, /^( by\b| of\b|-)/],
+  ['summer winter', /\bspring and$/, /^ (time|Olympics|clothes)\b/], ['morning evening', null, null], ['north south', null, null], ['east west', null, null], ['northern southern', null, null], ['eastern western', null, null],
+  ['two three four five six seven eight nine ten', /(-|\b(one or|one|these|those|other|or|to|and))$|\d$/, /^(-| or\b| to\b| and\b| of (us|them)\b| o’clock\b)/], ['twelve twenty', /-$/, /^-/], ['fifteen fifty', /-$/, /^-/], ['thirteen thirty', /-$/, /^-/], ['sixteen sixty', /-$/, /^-/], ['fourteen forty', /-$/, /^-/], ['hundred thousand million', /-$|\bper$/, /^( and\b|-| \w*(hundred|thousand|million))/], ['hundreds thousands millions', null, /^ of thousands/],
+  ['boy girl', null, null], ['men women', null, null], ['brother sister', null, null], ['brothers sisters', null, null], ['son daughter', null, null], ['wife husband', null, null], ['mother father', null, null], ['king queen', null, null],
+  ['big small', /\bso$|\bhow$/, /^( bang\b| change\b)/], ['long short', /\b(as|so|how|too|very|years|months|weeks|hours|minutes|meters|days|all|in|a|\d+|centimeters|for)$/, /^( (ago|before|after|as|enough|way)\b|[.,-])/], ['cheap expensive', null, null], ['rich poor', null, null], ['hot cold', null, null], ['wet dry', null, null], ['strong weak', null, null], ['easy hard', /\b(work\w*|so|as|very)$/, /^(?! to\b)/], ['better worse', /\b(had|get|got|the|much|even|for the|know|knew)$/, /^ (known|off)\b/], ['best worst', /\b(his|her|their|at|do|did|its|my|worked|works)$/, /^( man\b| friend\w*\b| known\b| of all\b)/], ['early late', /\b(as|so|very|too|days|years|minutes|hours|weeks|of)$/, /^( enough\b| as\b| on\b|[.,;?!])/], ['inside outside', /\b(from|the)$/, null], ['above below', null, /^( all\b|[.,;?!])/],
+  ['everybody nobody', /\b(not|Not|almost|Almost)$/, null], ['everyone nobody', /\b(not|Not|almost|Almost)$/, null], ['more less', null, /^(?! than\b)/], ['can cannot', null, /^( not\b| only\b| be\b|[.,;?!])/], ['could would', /\b(that|as|he|she|they|it|I|we|you|who|which)$/, /^( not\b| like\b| rather\b| have\b| be\b|[.,;?!])/], ['must can', null, /^( have\b| be\b| not\b|[.,;?!])/], ['but so', /[^,]$/, /^( that\b| much\b| many\b| also\b| only\b)/], ['because when', /\b(partly|only|just|simply|mainly|not|is|was|and)$/, /^ of\b/],
+  ['opened closed', /\b(is|are|was|were|be|been|the|a|three|behind|had|has|have|firmly)$/, /^( up\b| his\b| her\b| their\b| fire\b| in\b)/], ['bought sold', null, null], ['won lost', null, /^( his\b| her\b| their\b| the hearts?\b| over\b)/], ['loved hated', null, null], ['started stopped', null, /^( to\b| in\b| with\b| at\b| as\b| from\b| on\b| by\b)/], ['white black', null, null], ['red blue green yellow', null, null], ['bigger smaller', null, null], ['higher lower', null, null], ['longer shorter', /\bno$|\bany$/, null], ['older younger', null, null], ['faster slower', null, null], ['largest smallest', null, null], ['oldest youngest', null, null]
+].map(x => [x[0].split(' '), x[1], x[2]]);
+const swapOf = (o, j) => {   // the words that could stand in the place of token j of this sentence
+  const t = o.tk[j].t; if (!/^[a-z]+$/.test(t)) return []; const low = o.plain.toLowerCase(), ws = low.split(/[^a-z]+/);
+  if (ws.filter(w => w === t).length !== 1) return [];
+  const a = o.tk.slice(0, j).map(x => x.t).join('').trim(), b = o.tk.slice(j + 1).map(x => x.t).join('');
+  return SWAP.flatMap(([L, na, nb], k) => !L.includes(t) || t === 'lost' || (na && na.test(a)) || (nb && nb.test(b)) || (/^(boy|men|brother|son|wife|mother|king)/.test(L[0]) && /\b(he|she|his|her|him|himself|herself|old)\b/.test(low)) || (/body$/.test(L[1]) && /\b(any\w*|ever|else|every\w*|knew|knows)\b/.test(low.replace(t, ''))) ? [] : L.filter(w => w !== t && !ws.includes(w) && (/^[aeiou]/.test(w) === /^[aeiou]/.test(t) || !/\ban?$/.test(a))).map(w => [w, k]));
+};
+EI.spots = r => {   // sentences with one small word changed; a story with too few of them also uses its target words
   if (r._sp) return r._sp;
   const occ = [];
   r.S.forEach(o => o.tk.forEach((t, j) => { if (t.tg && j > 0 && /^[a-z]+$/.test(t.t) && EI.W[t.lem]) occ.push({ o, j, t }); }));
   const good = occ.filter(x => { const n = x.o.plain.split(' ').length; return n >= 7 && n <= 17; }), out = [], usedP = new Set(), usedW = new Set();
+  const C = []; r.S.forEach(o => { const n = o.plain.split(' ').length; if (n < 7 || n > 17) return; o.tk.forEach((t, j) => swapOf(o, j).forEach(([w, k]) => C.push({ o, j, w, k }))); }); const usedK = new Set();
+  C.sort((a, b) => EI.hash(r.id + a.o.i + a.w) - EI.hash(r.id + b.o.i + b.w)).forEach(x => {
+    const t = x.o.tk[x.j].t; if (out.length >= 3 || usedP.has(x.o.p) || usedK.has(x.k)) return; usedP.add(x.o.p); usedK.add(x.k);
+    out.push({ t: 'error', k: 'c:spot', head: 'Listen and compare', head2: 'One word in the text is not the word you hear. Tap it.', audio: x.o.plain, q: x.o.tk.map((y, i) => i === x.j ? x.w : y.t).join(''), wrong: x.w, fix: t, why: x.o.vi });
+  });
   good.sort((a, b) => EI.hash(r.id + a.o.i + a.j) - EI.hash(r.id + b.o.i + b.j)).forEach(x => {
     if (out.length >= 3 || usedP.has(x.o.p) || usedW.has(x.t.lem)) return;
     const low = x.o.plain.toLowerCase(), pos = EI.W[x.t.lem].pos.split(',')[0], vow = /^[aeiou]/.test(x.t.t);

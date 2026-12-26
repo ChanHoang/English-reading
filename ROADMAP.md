@@ -237,3 +237,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.54** (2026-12-26): My book: các chuyện đã đọc và bài tự viết thành một cuốn sách để in hoặc lưu PDF; bổ sung nghĩa cho 35 từ mà bài đọc dùng nghĩa khác với mục từ.
 - **v0.55** (2026-12-26): Say your answer: trả lời tin nhắn và cuộc gọi bằng giọng nói, máy nghe rồi chọn đúng câu đó.
 - **v0.56** (2026-12-26): Half-minute reads: lướt từng chuyện trong sáu câu dễ, bấm câu để nghe, hay thì mở đọc cả bài.
+- **v0.57** (2026-12-26): Listen and compare đổi những từ nhỏ như before/after, can/cannot nên phải nghe mới biết; bước Grammar và bước viết gọn hơn; trang Sentence frames mở nhanh hơn.

@@ -250,3 +250,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.67** (2026-12-26): từ làm đúng trong bài học được tính là một lần ôn, từ gặp lại trong chuyện mới được lùi ngày; Today chỉ nêu những từ nên gặp lại hôm nay.
 - **v0.68** (2026-12-26): chọn cấp của chuyện trên Today (một cấp hoặc hai cấp xen kẽ), lời mời thử cấp trên khi đã vững, nút Để sau cho bài đang dở.
 - **v0.69** (2026-12-26): bài đang học dở theo bạn sang máy khác; Then and now đặt bài viết đầu tiên cạnh bài mới nhất.
+- **v0.70** (2026-12-26): Check my text nhận ra nhiều lỗi hơn hẳn (chủ ngữ số ít + động từ, số nhiều, danh từ đứng trơ, like drink, should not afraid…), không tăng báo sai.

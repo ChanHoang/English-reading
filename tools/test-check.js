@@ -12,7 +12,47 @@ EI.PH.forEach(g => g.ls.forEach(l => { n++; const t = l[0].replace(/[[\]]/g, '')
 console.log(Object.entries(by).sort((a, b) => b[1] - a[1]).map(x => x[1] + ' ' + x[0]).join('\n'));
 let hit = 0, all = 0; EI.G.forEach(g => g.errors.forEach(e => { const s = e[0].replace(/\s*\(.*\)$/, ''); all++; const xs = EI.check(s).filter(x => x.n); if (xs.length) hit++; else if (verb) console.log('MISSED ' + g.id + ' | ' + s); }));
 // common wrong sentences: the first remark must give exactly the right sentence; an empty right side means that the sentence is already correct
-const PAIRS = `It is a cake name banh dau xanh.|It is a cake named banh dau xanh.
+const PAIRS = `Two thief ran away.|Two thieves ran away.
+After fifty year, he died.|After fifty years, he died.
+He sent letters to all doctor in Britain.|He sent letters to all doctors in Britain.
+A doctor send letters to people.|A doctor sends letters to people.
+In 1951, a doctor send letters to people.|In 1951, a doctor sent letters to people.
+One man stop running.|One man stops running.
+A teacher feel sad.|A teacher feels sad.
+A women lives here.|A woman lives here.
+She borrows money for buy bamboo.|She borrows money to buy bamboo.
+I hope he can stop smoke soon.|I hope he can stop smoking soon.
+Everybody angry with him.|Everybody is angry with him.
+Other man is outside.|Another man is outside.
+She wrote a story call Frankenstein.|She wrote a story called Frankenstein.
+The company does not hire woman.|The company does not hire women.
+I want to know they smoke or not.|I want to know if they smoke or not.
+The man who make it was rich.|The man who made it was rich.
+Ellen Church want to be a pilot.|Ellen Church wants to be a pilot.
+It rain every day.|It rains every day.
+The story is about spider.|The story is about spiders.
+I like drink black coffee.|I like to drink black coffee.
+He has ten year experience.|He has ten years of experience.
+Reading is more fun than learn grammar.|Reading is more fun than learning grammar.
+She tells me a lot of story.|She tells me a lot of stories.
+Today I very tired.|Today I am very tired.
+I think he is very brave man.|I think he is a very brave man.
+We should not afraid of failure.|We should not be afraid of failure.
+The hole position out of tolerance.|The hole position is out of tolerance.
+Most of tourist come from Korea.|Most tourists come from Korea.
+After three years he success.|After three years he succeeds.
+He gave me a lot money.|He gave me a lot of money.
+I felt inspire by him.|I felt inspired by him.
+Every weekend she visits her sister and other doctor.|Every weekend she visits her sister and other doctors.
+In the end nobody believe him.|In the end nobody believes him.
+They do two things at the same time.|
+People say that it is true.|
+The boy and the girl fall in love.|
+A move like this can save a building.|
+A mold insert can be damaged.|
+The safety rule was broken.|
+Our customer from Germany visit our factory last week.|Our customer from Germany visited our factory last week.
+It is a cake name banh dau xanh.|It is a cake named banh dau xanh.
 There not many things to do.|There are not many things to do.
 The street is full with motorbikes.|The street is full of motorbikes.
 Most people here works in factories.|Most people here work in factories.

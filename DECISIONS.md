@@ -1368,3 +1368,10 @@ Yêu cầu của chủ dự án và cách làm:
 
 - **Đồng bộ bài đang học dở:** trước đây máy nào có bản riêng của bài thì giữ bản đó, nên học nửa bài trên điện thoại rồi mở máy tính sẽ không thấy chỗ đã tới. Nay mỗi bài ghi giờ thay đổi cuối; bản mới hơn thắng, bài đã xong luôn thắng bài dở.
 - **Then and now** (Progress → My writing, khi có từ sáu bài viết dài từ 15 từ): ba bài đầu cạnh ba bài mới nhất, đếm số từ mỗi bài, số từ mỗi câu, số từ khác nhau, số chỗ Check my text gạch dưới trên 100 từ, và mở đọc hai bài cạnh nhau. Nói rõ đây là số đếm, không phải điểm.
+
+## 151. v0.70: Check my text đọc câu theo loại từ (2026-12-26)
+
+- Trước đây phần lớn luật dựa vào danh sách từ cố định, nên “A doctor send letters”, “Two thief”, “all doctor” không được gạch dưới dù cùng loại lỗi với “My brother work”. Nay có một lớp luật chung chạy trên cả bộ từ của web: chủ ngữ số ít + động từ (kể cả “A volcano in Indonesia explode”, “The man who make it”, “Everyone angry”), số nhiều sau số từ, many, all, a lot of, some of; danh từ chỉ người và con vật đứng trơ ở số ít (“about spider”, “hire woman”); like drink, than learn, stop smoke, for buy; should not afraid; was look at; a story call.
+- Câu có mốc thời gian đã qua (last week, in 1951, years ago) được gợi ý quá khứ thay vì thêm s.
+- Đo: 60 câu tự viết theo lối người Việt ở trình độ A2, sáu đoạn đầu bắt được khoảng một phần ba số lỗi, sau khi thêm luật khoảng ba phần tư. Báo sai trên 30.018 câu đúng của web: 26 câu (0,09%), như trước. Bộ câu mẫu tăng từ 1.376 lên 1.416 câu.
+- Chưa bắt được: lỗi cần hiểu nghĩa cả đoạn (thì của câu không có mốc thời gian), thiếu mạo từ trước danh từ chỉ vật, và câu thiếu động từ dài.

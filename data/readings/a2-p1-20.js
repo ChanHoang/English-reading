@@ -18,7 +18,7 @@ specific|adj|/spəˈsɪfɪk/|only for one particular person, thing or use; also,
 `);
 
 EI.reading({
-  id: 'a2-p1-20', level: 'A2', pass: 1, n: 20,
+  id: 'a2-p1-20', level: 'A2', pass: 1, n: 20, rev: 2,
   title: 'The Elephants Who Call Each Other by Name',
   image: { q: 'African elephants Amboseli', auto: true },
   topic: 'nature', era: '2024', year: 2024, region: 'Kenya',
@@ -26,72 +26,78 @@ EI.reading({
   targets: ['voice', 'respond', 'response', 'program', 'listener', 'speaker', 'communicate', 'train', 'noise', 'towards', 'code', 'greet', 'social', 'reply', 'specific'],
   text: [
     [
-      ["Imagine that you are walking with a group of friends, and somebody says your name.", "Hãy tưởng tượng bạn đang đi cùng một nhóm bạn, và có người gọi tên bạn."],
-      ["You turn around at once, because you know that the call is for you.", "Bạn quay lại ngay, vì biết lời gọi đó dành cho mình."],
-      ["Humans give names to each other, and we use them every day.", "Con người đặt tên cho nhau, và ta dùng tên mỗi ngày."],
-      ["In 2024, scientists found that wild African elephants may do this too.", "Năm 2024, các nhà khoa học phát hiện rằng voi hoang dã châu Phi có thể cũng làm vậy."]
+      ["Imagine that you are walking with a group of friends, and somebody says your name.", "Hãy tưởng tượng bạn đang đi bộ cùng một nhóm bạn, và có người gọi tên bạn."],
+      ["You turn around at once, and nobody else does.", "Bạn quay lại ngay, còn những người khác thì không."],
+      ["Now imagine that you are an elephant.", "Giờ hãy tưởng tượng bạn là một con voi."],
+      ["You may do exactly the same.", "Có thể bạn cũng làm y như vậy."]
     ],
     [
-      ["Elephants are very {social} animals, and they {communicate} a lot.", "Voi là loài sống theo bầy, và chúng giao tiếp rất nhiều."],
-      ["They live in {social} groups of mothers, daughters and young elephants.", "Chúng sống thành bầy gồm voi mẹ, voi con gái và những con voi nhỏ."],
-      ["One of their most common calls is the rumble, a very {deep} {noise}.", "Một trong những tiếng gọi phổ biến nhất của chúng là tiếng rền, một âm rất trầm."],
-      ["Part of this {noise} is so low that {humans=human} cannot hear it, and it can travel through the ground.", "Một phần âm thanh này thấp đến mức con người không nghe được, và nó có thể truyền qua mặt đất."],
-      ["The team of Mickey Pardo, a scientist at Colorado State University, studied rumbles from Kenya.", "Nhóm của Mickey Pardo, một nhà khoa học ở Đại học Bang Colorado, đã nghiên cứu những tiếng rền ghi được ở Kenya."],
-      ["Some of the {recordings} came from Samburu National Reserve, between 2019 and 2022.", "Một số bản ghi đến từ Khu bảo tồn Quốc gia Samburu, trong khoảng 2019 đến 2022."],
-      ["Others were older {recordings} from Amboseli National Park, from the 1980s to the 2000s.", "Số khác là những bản ghi cũ hơn ở Vườn quốc gia Amboseli, từ thập niên 1980 đến thập niên 2000."],
-      ["In all, they used 469 calls from 101 elephants to 117 {listeners}.", "Tổng cộng, họ dùng 469 tiếng gọi của 101 con voi gửi đến 117 con nghe."]
+      ["Elephants are very {social} animals, and they {communicate} a lot.", "Voi là loài vật rất có tính xã hội, và chúng giao tiếp rất nhiều."],
+      ["They live in {social} groups of mothers, daughters and young elephants.", "Chúng sống thành nhóm gồm voi mẹ, voi con gái và voi nhỏ."],
+      ["One of their calls is the rumble, a very deep {noise}.", "Một trong những tiếng gọi của chúng là tiếng rền, một âm thanh rất trầm."],
+      ["It is so low that people cannot hear all of it, and a part of this {noise} travels through the ground.", "Nó trầm tới mức người không nghe được hết, và một phần âm thanh này truyền qua mặt đất."],
+      ["Joyce Poole, an elephant scientist, had thought for years that some calls were for one elephant only.", "Joyce Poole, một nhà khoa học về voi, từ nhiều năm đã nghĩ rằng có những tiếng gọi chỉ dành cho một con voi."],
+      ["But how can you test that?", "Nhưng làm sao kiểm tra điều đó?"],
+      ["You cannot ask them.", "Đâu thể hỏi chúng được."]
     ],
     [
-      ["First, the scientists {trained=train} a computer {program} with these calls.", "Trước hết, các nhà khoa học huấn luyện một chương trình máy tính bằng những tiếng gọi này."],
-      ["Then they asked the {program} a question: can you tell which elephant a call is for?", "Rồi họ đặt cho chương trình một câu hỏi: bạn có biết tiếng gọi này dành cho con voi nào không?"],
-      ["The answer was often yes.", "Câu trả lời thường là có."],
-      ["A caller’s rumbles to one {listener} were more similar to each other than its rumbles to other elephants.", "Những tiếng rền một con voi gửi cho cùng một con nghe giống nhau hơn so với những tiếng nó gửi cho các con khác."],
-      ["So the calls seemed to have a part that was {specific} to one elephant: a sort of name.", "Vậy tiếng gọi dường như có một phần dành riêng cho một con voi: một kiểu tên gọi."],
-      ["To {train=train} the {program}, they gave it hundreds of calls, together with the name of the {listener} of each one.", "Để huấn luyện chương trình, họ đưa cho nó hàng trăm tiếng gọi, kèm theo tên của con nghe mỗi tiếng gọi."]
+      ["Mickey Pardo and his team had an idea.", "Mickey Pardo và nhóm của ông có một ý tưởng."],
+      ["They took recordings of wild elephants in Kenya.", "Họ lấy các bản ghi âm voi hoang dã ở Kenya."],
+      ["Some of the recordings were new, and others were from the 1980s.", "Một số bản ghi còn mới, số khác từ những năm 1980."],
+      ["There were 469 calls, from 101 elephants to 117 {listeners=listener}.", "Có 469 tiếng gọi, từ 101 con voi gửi tới 117 con nghe."],
+      ["For each call, they knew who was calling and who the {listener} was.", "Với mỗi tiếng gọi, họ biết con nào gọi và con nào nghe."],
+      ["They gave all this to a computer {program} to {train} it.", "Họ đưa tất cả cho một chương trình máy tính để huấn luyện nó."],
+      ["You can {train} a {program} a little like a dog: you show it the right answer hundreds of times.", "Bạn có thể huấn luyện một chương trình hơi giống dạy một con chó: cho nó thấy câu trả lời đúng hàng trăm lần."],
+      ["Then they asked the {program} one question: who is this call for?", "Rồi họ hỏi chương trình một câu: tiếng gọi này dành cho ai?"],
+      ["And very often, it was right.", "Và rất thường xuyên, nó đáp đúng."],
+      ["The calls of one elephant to the same friend were more similar to each other than to its other calls.", "Những tiếng một con voi gọi cùng một bạn thì giống nhau hơn là giống các tiếng gọi khác của nó."],
+      ["So there was something in them that was {specific} to one elephant: a sort of name.", "Vậy trong đó có một thứ dành riêng cho một con voi: một kiểu tên gọi."]
     ],
     [
-      ["Joyce Poole, an elephant scientist, had long thought that elephants could send their calls to {specific} elephants.", "Joyce Poole, một nhà khoa học nghiên cứu voi, từ lâu đã nghĩ voi có thể gửi tiếng gọi tới từng con voi cụ thể."],
-      ["But she did not know how to test this idea.", "Nhưng bà không biết làm sao để kiểm chứng ý tưởng đó."],
-      ["With the computer {program}, the team found a way.", "Nhờ chương trình máy tính, nhóm đã tìm ra cách."],
-      ["Pardo also thinks that one rumble may carry more than a name: it may {communicate} a name and other information at the same time.", "Pardo còn cho rằng một tiếng rền có thể mang nhiều hơn một cái tên: nó có thể truyền đạt cả tên lẫn thông tin khác cùng lúc."]
+      ["A computer is one thing, but what do the elephants say?", "Máy tính là một chuyện, còn bầy voi thì nói sao?"],
+      ["So the team went to the elephants with a {speaker}.", "Vì vậy cả nhóm mang một cái loa tới chỗ bầy voi."],
+      ["They played recordings to 17 elephants.", "Họ phát các bản ghi cho 17 con voi nghe."],
+      ["Each elephant heard a call that was for it, and also a call that was for a different elephant.", "Mỗi con nghe một tiếng gọi dành cho mình, và cả một tiếng gọi dành cho con khác."],
+      ["They {responded=respond} more strongly to calls with their own name.", "Chúng phản ứng mạnh hơn với những tiếng gọi có tên mình."],
+      ["Take Donatella, for example.", "Lấy Donatella làm ví dụ."],
+      ["She heard a call for her, and she {replied=reply} eight times.", "Nó nghe tiếng gọi mình, và đáp lại tám lần."],
+      ["She walked {towards} the {speaker} and looked behind it, perhaps to search for the caller.", "Nó đi về phía cái loa và nhìn ra sau, có lẽ để tìm con đang gọi."],
+      ["Nobody was there!", "Chẳng có ai ở đó!"],
+      ["Then came a call for another elephant, and her {response} was very small.", "Rồi tới một tiếng gọi dành cho con khác, và phản ứng của nó rất nhỏ."],
+      ["She {replied=reply} once, and she did not walk {towards} it.", "Nó đáp một lần, và không đi về phía đó."],
+      ["The {response} was clear: Donatella knew which call was for her.", "Phản ứng ấy rất rõ ràng: Donatella biết tiếng gọi nào dành cho mình."],
+      ["Most people {respond} in the same way when a phone rings and it is not theirs.", "Hầu hết mọi người cũng phản ứng y như vậy khi có điện thoại reo mà không phải của mình."]
     ],
     [
-      ["Next, the team tested the idea with real elephants, using a {speaker}.", "Tiếp theo, nhóm thử ý tưởng này với voi thật, bằng một chiếc loa."],
-      ["They wanted to see how each elephant would {respond}.", "Họ muốn xem mỗi con voi sẽ phản ứng thế nào."],
-      ["They played {recordings} to 17 elephants.", "Họ phát các bản ghi cho 17 con voi nghe."],
-      ["Each elephant heard a call that was for it, and also a call from the same elephant to another one.", "Mỗi con nghe một tiếng gọi dành cho chính nó, và một tiếng gọi khác của cùng con voi đó gửi cho một con khác."],
-      ["On average, the elephants {responded=respond} more strongly to calls with their own name.", "Tính trung bình, voi phản ứng mạnh hơn với những tiếng gọi có tên của chính mình."],
-      ["One female, Donatella, heard a call for her and {replied=reply} eight times.", "Một con voi cái, Donatella, nghe tiếng gọi dành cho mình và đáp lại tám lần."],
-      ["She walked {towards} the {speaker} and looked behind it, perhaps to {search} for the caller.", "Nó đi về phía chiếc loa và nhìn ra phía sau, có lẽ để tìm con đã gọi."],
-      ["When she heard a call for another elephant, her {response} was very small: she {replied=reply} only once and did not walk {towards} the {speaker}.", "Khi nghe tiếng gọi dành cho con khác, phản ứng của nó rất nhỏ: nó chỉ đáp một lần và không đi về phía loa."],
-      ["It was a {clear} {response}: Donatella knew which call was for her.", "Đó là một phản ứng rõ ràng: Donatella biết tiếng gọi nào dành cho mình."]
+      ["Some other animals have names, too.", "Một số loài vật khác cũng có tên."],
+      ["Dolphins and some parrots use names in a different way: they copy the sound of the other animal.", "Cá heo và một số loài vẹt dùng tên theo cách khác: chúng bắt chước âm thanh của con vật kia."],
+      ["Elephants do something different: their names do not copy the listener’s {voice}.", "Voi thì khác: tên của chúng không bắt chước giọng của con nghe."],
+      ["That is more like us.", "Như vậy giống chúng ta hơn."],
+      ["Your name does not sound like you; somebody just gave it to you.", "Tên bạn nghe đâu có giống bạn; ai đó chỉ đặt cho bạn thôi."],
+      ["The elephants often used names in calls to family members who were far away, and mothers used them with their young.", "Voi thường dùng tên khi gọi những thành viên gia đình ở xa, và voi mẹ dùng tên khi gọi con."],
+      ["When they stood close and wanted to {greet} each other, this was less common.", "Khi đứng gần và muốn chào nhau, chuyện này ít gặp hơn."],
+      ["We are the same: nobody uses a name to {greet} a brother in the kitchen.", "Ta cũng vậy: chẳng ai gọi tên để chào anh trai mình trong bếp."]
     ],
     [
-      ["Dolphins and some parrots also use names, but in a different way.", "Cá heo và một số loài vẹt cũng dùng tên, nhưng theo một cách khác."],
-      ["They {copy} the {listener}’s own sound, so the name is a little like the {listener}’s {voice}.", "Chúng bắt chước âm thanh riêng của con nghe, nên tên gọi hơi giống giọng của con nghe."],
-      ["Elephants do not do this: their names do not {copy} the {listener}’s {voice}, a little like human names.", "Voi thì không làm vậy: tên của chúng không bắt chước giọng của con nghe, khá giống tên người."],
-      ["The elephants often used names in calls to family members who were far away, and in a mother’s calls to her young.", "Voi thường dùng tên khi gọi những thành viên trong gia đình ở xa, và khi voi mẹ gọi con."],
-      ["The scientists thought that elephants used names when they {greet} each other, but this was less common.", "Các nhà khoa học từng nghĩ voi dùng tên khi chào nhau, nhưng điều này lại ít gặp hơn."]
-    ],
-    [
-      ["There are still many questions.", "Vẫn còn nhiều câu hỏi."],
-      ["Nobody knows yet how a name is hidden inside a rumble.", "Chưa ai biết tên được giấu bên trong tiếng rền như thế nào."],
-      ["According to the scientists, elephant calls are a kind of {code}, and we do not understand the {code} yet.", "Theo các nhà khoa học, tiếng gọi của voi là một kiểu mật mã, và ta chưa hiểu mật mã ấy."],
-      ["Do elephants also talk about other elephants who are not there?", "Voi có nói về những con voi khác không có mặt ở đó không?"],
-      ["Nobody can say for now.", "Hiện chưa ai trả lời được."],
-      ["Scientists must understand the basic parts of this {code} before they can learn much more.", "Các nhà khoa học phải hiểu những phần cơ bản của mật mã này trước khi có thể biết thêm nhiều điều."],
-      ["But the next time you see elephants {greet} each other on TV, listen carefully.", "Nhưng lần tới khi xem voi chào nhau trên TV, hãy lắng nghe kỹ."],
-      ["One of those deep {voices} may be saying a name.", "Một trong những giọng trầm ấy có thể đang gọi một cái tên."]
+      ["There is still a lot to learn.", "Vẫn còn nhiều điều phải tìm hiểu."],
+      ["Nobody knows yet how a name is hidden inside a rumble.", "Chưa ai biết một cái tên được giấu trong tiếng rền như thế nào."],
+      ["The scientists say that elephant calls are a kind of {code}.", "Các nhà khoa học nói tiếng voi gọi là một loại mật mã."],
+      ["We have only read one small part of this {code}.", "Ta mới đọc được một phần nhỏ của mật mã này."],
+      ["Do they {communicate} about {specific} elephants who are not there?", "Chúng có nói về những con voi cụ thể đang vắng mặt không?"],
+      ["Nobody can say for now.", "Hiện giờ chưa ai nói được."],
+      ["Do they have names for us?", "Chúng có đặt tên cho chúng ta không?"],
+      ["But the next time you see a group of elephants on TV, listen to those deep {voices=voice}.", "Nhưng lần tới khi thấy một đàn voi trên ti vi, hãy lắng nghe những giọng trầm ấy."],
+      ["One of them may be calling a friend by name, and somewhere, far away, that friend is turning around.", "Có thể một con đang gọi tên bạn mình, và ở đâu đó xa xa, người bạn ấy đang quay lại."]
     ]
   ],
-  gloss: { elephants: 'con voi', elephant: 'con voi', rumble: 'tiếng rền, tiếng ầm ầm trầm', rumbles: 'tiếng rền', reserve: 'khu bảo tồn', caller: 'con (người) gọi', dolphins: 'cá heo', parrots: 'con vẹt', hidden: 'được giấu, ẩn (quá khứ phân từ của hide)' },
+  gloss: { 'elephants': 'con voi', 'elephant': 'con voi', 'rumble': 'tiếng rền, tiếng ầm ầm trầm', 'caller': 'con (người) gọi', 'hidden': 'được giấu, ẩn (quá khứ phân từ của hide)', 'parrots': 'con vẹt' },
   grammar: [['present-simple-vs-continuous', 'you are walking with a group of friends'], ['comparatives', 'more similar to each other than'], ['comparatives', 'responded more strongly'], ['relative-clauses', 'family members who were far away'], ['relative-clauses', 'a call that was for it'], ['passive', 'how a name is hidden inside a rumble'], ['purpose-and-patterns', 'to search for the caller'], ['quantifiers', 'Some of the recordings'], ['past-simple', 'She walked towards the speaker']],
   practiceNote: 'Bài có hai thí nghiệm nối tiếp (chương trình máy tính, rồi phát loa cho voi nghe) nên phần hiểu bài có câu xếp đúng thứ tự hai bước và câu so sánh voi với cá heo, vẹt. Từ vựng: các cặp dễ nhầm respond/response, reply to, communicate with, towards; noise/voice/sound mỗi từ một câu. Ngữ pháp: so sánh “more similar … than / more strongly” và mệnh đề quan hệ, mỗi điểm một câu. Ít từ mục tiêu hơn chuẩn (15); xem DECISIONS.',
   practice: [
-    { t: 'mc', k: 'c:main', q: 'What did the study find?', o: [['African elephants seem to use names for each other.', 'Đúng: tiếng gọi có “a part that was specific to one elephant: a sort of name”, và voi phản ứng mạnh hơn khi nghe tên mình.'], ['Elephants can copy human words after a few weeks.', 'Sai: bài không nói voi bắt chước tiếng người; tên của voi còn không bắt chước giọng của con nghe.'], ['Elephants cannot hear low sounds.', 'Sai: ngược lại — chính CON NGƯỜI không nghe được phần âm rất trầm của tiếng rumble.']], a: 0, why: 'Tiếng gọi có một phần dành riêng cho từng con voi, và voi phản ứng mạnh hơn với tiếng gọi có tên mình.', ref: 'a sort of name' },
+    { t: 'mc', k: 'c:main', q: 'What did the study find?', o: [['African elephants seem to use names for each other.', 'Đúng: tiếng gọi có “something in them that was specific to one elephant: a sort of name”, và voi phản ứng mạnh hơn khi nghe tên mình.'], ['Elephants can copy human words after a few weeks.', 'Sai: bài không nói voi bắt chước tiếng người; tên của voi còn không bắt chước giọng của con nghe.'], ['Elephants cannot hear low sounds.', 'Sai: ngược lại — chính CON NGƯỜI không nghe được phần âm rất trầm của tiếng rumble.']], a: 0, why: 'Tiếng gọi có một phần dành riêng cho từng con voi, và voi phản ứng mạnh hơn với tiếng gọi có tên mình.', ref: 'a sort of name' },
     { t: 'match', k: 'c:steps', q: 'Match each step of the study with what happened.', pairs: [['The computer program', 'could often tell which elephant a call was for'], ['The speaker test', 'showed that elephants responded more to their own name'], ['Donatella', 'replied eight times and walked towards the speaker']], why: 'Bước 1: máy tính; bước 2: phát loa cho 17 con voi; ví dụ: Donatella.' },
-    { t: 'mc', k: 'c:compare', q: 'How are elephant names different from dolphin names?', o: [['Elephant names do not copy the listener’s voice.', 'Đúng: cá heo và vẹt bắt chước âm thanh của con nghe; “Elephants do not do this”.'], ['Elephants use names, but dolphins do not.', 'Sai: “Dolphins and some parrots also use names, but in a different way.”'], ['Elephants only use names in greetings.', 'Sai: khi chào nhau lại là lúc dùng tên ÍT hơn (“this was less common”).']], a: 0, why: 'Cá heo và vẹt bắt chước âm thanh của con nghe; tên của voi thì không.', ref: 'their names do not copy the listener’s voice' },
-    { t: 'mc', k: 'c:detail', q: 'When did elephants often use names?', o: [['When they called family members far away, and when mothers called their young', 'Đúng: “in calls to family members who were far away, and in a mother’s calls to her young”.'], ['When they greeted each other', 'Sai: các nhà khoa học tưởng vậy, nhưng “this was less common”.'], ['When they talked about other elephants who were not there on that day', 'Sai: đây là câu hỏi chưa ai trả lời được — “Nobody can say for now.”']], a: 0, why: 'Tên xuất hiện nhiều nhất khi gọi người nhà ở xa và khi voi mẹ gọi con; khi chào nhau lại ít hơn.', ref: 'often used names in calls to family members' },
+    { t: 'mc', k: 'c:compare', q: 'How are elephant names different from dolphin names?', o: [['Elephant names do not copy the listener’s voice.', 'Đúng: cá heo và vẹt bắt chước âm thanh của con nghe; “Elephants do something different”.'], ['Elephants use names, but dolphins do not.', 'Sai: “Dolphins and some parrots use names in a different way”'], ['Elephants only use names in greetings.', 'Sai: khi chào nhau lại là lúc dùng tên ÍT hơn (“this was less common”).']], a: 0, why: 'Cá heo và vẹt bắt chước âm thanh của con nghe; tên của voi thì không.', ref: 'their names do not copy the listener’s voice' },
+    { t: 'mc', k: 'c:detail', q: 'When did elephants often use names?', o: [['When they called family members far away, and when mothers called their young', 'Đúng: “in calls to family members who were far away, and mothers used them with their young”.'], ['When they greeted each other', 'Sai: các nhà khoa học tưởng vậy, nhưng “this was less common”.'], ['When they talked about other elephants who were not there on that day', 'Sai: đây là câu hỏi chưa ai trả lời được — “Nobody can say for now.”']], a: 0, why: 'Tên xuất hiện nhiều nhất khi gọi người nhà ở xa và khi voi mẹ gọi con; khi chào nhau lại ít hơn.', ref: 'often used names in calls to family members' },
     { t: 'mc', k: 'c:infer', q: 'Why did Donatella look behind the speaker?', o: [['Perhaps she was searching for the elephant who called her.', 'Đúng: bài viết “perhaps to search for the caller” — perhaps cho thấy đây là phỏng đoán.'], ['She was afraid, because the call was the sound of another animal.', 'Sai: ngược lại — khi nghe tiếng gọi con khác, nó chỉ đáp một lần và KHÔNG đi về phía loa.'], ['She did not hear anything.', 'Sai: nó đáp lại tám lần và đi về phía loa, nên chắc chắn đã nghe thấy.']], a: 0, why: 'Bài viết “perhaps to search for the caller” — có lẽ nó tìm con đã gọi mình.', ref: 'perhaps to search for the caller' },
     { t: 'mc', k: 'c:tf', q: 'True or false? “The scientists played recordings to only some of the elephants.”', o: [['True', 'Đúng: bài thử bằng loa có 17 con voi.'], ['False', 'Sai: câu này đúng với bài. Bài thử bằng loa có 17 con voi.']], a: 0, why: 'Bài thử bằng loa có 17 con voi.', ref: 'They played recordings to 17 elephants.' },
     { t: 'dict', k: 'c:listen', a: 'Elephants are very social animals, and they communicate a lot.', why: 'social /ˈsoʊʃl/: ci đọc /ʃ/. communicate nhấn âm thứ hai: com-MU-ni-cate.' },
@@ -112,7 +118,7 @@ EI.reading({
     { t: 'National Geographic — bài về tên gọi của voi châu Phi (2024)', u: 'https://nationalgeographic.com/premium/article/african-elephants-names-communication' },
     { t: 'TechCentral (AFP) — Elephants might call each other by name', u: 'https://techcentral.co.za/elephants-might-call-each-other-by-name/246135' }
   ],
-  note: 'Hai nguồn: nghiên cứu trên Nature Ecology & Evolution năm 2024, nhóm Mickey Pardo (National Geographic gọi là nghiên cứu sinh sau tiến sĩ ở Đại học Bang Colorado; TechCentral ghi nay ở Đại học Cornell, trước ở Colorado State); voi hoang dã châu Phi ở Samburu và Amboseli, Kenya; hơn 100 con voi (National Geographic ghi cụ thể 101 con gọi, 469 tiếng gọi, 117 con nghe); máy tính nhận ra con được gọi; thử phát loa cho 17 con voi (TechCentral), chúng phản ứng mạnh hơn, tiến về phía loa và kêu nhiều hơn với tiếng gọi dành cho mình; tên không bắt chước âm thanh của con nghe, khác cá heo và vẹt; chưa biết tên được mã hóa trong tiếng gọi thế nào. '
+  note: 'RETOLD 2026-12-26: kể lại thành chuyện từ các nguồn đã ghi, không thêm chi tiết ngoài nguồn. Hai nguồn: nghiên cứu trên Nature Ecology & Evolution năm 2024, nhóm Mickey Pardo (National Geographic gọi là nghiên cứu sinh sau tiến sĩ ở Đại học Bang Colorado; TechCentral ghi nay ở Đại học Cornell, trước ở Colorado State); voi hoang dã châu Phi ở Samburu và Amboseli, Kenya; hơn 100 con voi (National Geographic ghi cụ thể 101 con gọi, 469 tiếng gọi, 117 con nghe); máy tính nhận ra con được gọi; thử phát loa cho 17 con voi (TechCentral), chúng phản ứng mạnh hơn, tiến về phía loa và kêu nhiều hơn với tiếng gọi dành cho mình; tên không bắt chước âm thanh của con nghe, khác cá heo và vẹt; chưa biết tên được mã hóa trong tiếng gọi thế nào. '
     + 'Một nguồn: Joyce Poole từ lâu nghĩ voi gửi tiếng gọi tới từng cá thể nhưng không biết cách kiểm chứng, và ý của Pardo rằng một tiếng gọi có thể mang nhiều thông tin hơn một cái tên (National Geographic); phải hiểu các yếu tố cơ bản trước khi tiến xa hơn (lời Wittemyer, TechCentral); năm thu âm (Samburu 2019–2022, Amboseli thập niên 1980–2000), tiếng rền trầm, một phần nằm ngoài ngưỡng nghe của người và truyền qua mặt đất, chuyện con voi Donatella (gọi lại tám lần, đi về phía loa, tìm phía sau; với tiếng gọi của Frida cho Rothko thì chỉ gọi một lần) — National Geographic. Tên thường được dùng khi gọi từ xa và khi voi mẹ gọi con, ít hơn khi chào nhau — lời George Wittemyer trên TechCentral. Bài không nêu tỷ lệ đoán đúng của máy tính vì hai nguồn đã đọc không ghi con số. Bài nói Donatella là voi cái theo cách National Geographic dùng đại từ “she”. Voi sống theo bầy gồm voi mẹ, voi con gái và voi nhỏ là kiến thức phổ thông. Việc huấn luyện chương trình bằng các tiếng gọi có ghi sẵn con nghe là cách mô tả đơn giản phương pháp học máy mà hai nguồn nêu. Không mở được bản gốc của bài báo khoa học trên nature.com (trang chặn truy cập tự động).',
   verified: '2026-11-13'
 });

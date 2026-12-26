@@ -18,7 +18,7 @@ queen|n|/kwiːn/|the woman who rules a country, or the wife of a king|The {queen
 `);
 
 EI.reading({
-  id: 'a2-p1-34', level: 'A2', pass: 1, n: 34,
+  id: 'a2-p1-34', level: 'A2', pass: 1, n: 34, rev: 2,
   title: 'The King Who Built a Fairy-Tale Castle',
   image: { q: 'Neuschwanstein Castle', auto: true },
   topic: 'travel', era: '1869–1892', year: 1869, region: 'Germany',
@@ -26,70 +26,84 @@ EI.reading({
   targets: ['castle', 'tower', 'tour', 'tourism', 'architect', 'architecture', 'bridge', 'crazy', 'electric', 'wish', 'comfortable', 'book', 'high', 'peace', 'queen'],
   text: [
     [
-      ["{High} on a rock in the south of Germany, there is a white {castle} with tall {towers=tower}.", "Trên một mỏm đá cao ở miền nam nước Đức có một tòa lâu đài trắng với những ngọn tháp cao."],
-      ["It looks like a {castle} from a fairy tale, and in a way, it is one.", "Nó trông như lâu đài trong truyện cổ tích, và theo một cách nào đó, đúng là như vậy."],
-      ["Its name is Neuschwanstein, and a king who loved old stories built it.", "Tên của nó là Neuschwanstein, và một vị vua yêu những câu chuyện xưa đã xây nó."]
+      ["You have probably seen this {castle}.", "Có lẽ bạn đã từng thấy tòa lâu đài này."],
+      ["It stands {high} on a rock in the south of Germany, it is white, and it has tall {towers=tower}.", "Nó đứng cao trên một vách đá ở miền nam nước Đức, màu trắng, và có những ngọn tháp cao."],
+      ["It looks like a place where a princess is waiting at the window.", "Trông như nơi có một nàng công chúa đang chờ bên cửa sổ."],
+      ["But there was no princess.", "Nhưng chẳng có công chúa nào cả."],
+      ["Its name is Neuschwanstein, and a king who loved old stories built it.", "Tên nó là Neuschwanstein, và một vị vua mê truyện cổ đã xây nó."]
     ],
     [
-      ["The king was Ludwig II of Bavaria.", "Vị vua ấy là Ludwig II của xứ Bavaria."],
-      ["He grew up near the place, in another {castle} called Hohenschwangau, with his mother, {Queen=queen} Marie.", "Ông lớn lên gần nơi đó, trong một lâu đài khác tên Hohenschwangau, cùng mẹ là Hoàng hậu Marie."],
-      ["He became king at 18, but after about two years, Bavaria lost much of its power to Prussia.", "Ông lên ngôi năm 18 tuổi, nhưng chỉ khoảng hai năm sau, Bavaria mất phần lớn quyền lực vào tay nước Phổ."],
-      ["Ludwig did not want to be part of the modern world, and his {wish} was to live like a king from the old stories.", "Ludwig không muốn là một phần của thế giới hiện đại, và mong ước của ông là được sống như một vị vua trong truyện xưa."],
-      ["He also wanted {peace}, far away from people.", "Ông cũng muốn sự yên bình, cách xa mọi người."],
-      ["In 1867, he visited the old Wartburg {castle} and loved its singers’ hall, and this gave him the idea.", "Năm 1867, ông đến thăm lâu đài cổ Wartburg và rất thích phòng của các ca sĩ ở đó, và điều này cho ông ý tưởng."],
-      ["He was also a friend of the composer Richard Wagner, and he wanted a home for the people in Wagner’s operas.", "Ông cũng là bạn của nhà soạn nhạc Richard Wagner, và ông muốn có một ngôi nhà cho những nhân vật trong các vở opera của Wagner."]
+      ["His name was Ludwig, and he became king of Bavaria when he was 18.", "Tên ông là Ludwig, và ông trở thành vua xứ Bavaria năm 18 tuổi."],
+      ["It was not a good time for a young king.", "Đó không phải thời điểm tốt cho một ông vua trẻ."],
+      ["After about two years, his country lost much of its power to Prussia.", "Sau khoảng hai năm, đất nước ông mất phần lớn quyền lực vào tay nước Phổ."],
+      ["Ludwig did not like the modern world, and he did not like crowds.", "Ludwig không thích thế giới hiện đại, và cũng không thích đám đông."],
+      ["He wanted {peace}, and his {wish} was to live like a king from the old stories.", "Ông muốn yên bình, và ước muốn của ông là sống như một vị vua trong truyện cổ."],
+      ["Most people have a {wish} like that and then go to work.", "Hầu hết mọi người đều có một ước muốn như thế rồi vẫn đi làm."],
+      ["Ludwig had money and a rock.", "Ludwig thì có tiền và một vách đá."]
     ],
     [
-      ["Building started in 1869.", "Việc xây dựng bắt đầu năm 1869."],
-      ["The first plans did not come from an {architect}: they came from Christian Jank, a man who made stage pictures for the theater.", "Những bản thiết kế đầu tiên không đến từ một kiến trúc sư: chúng đến từ Christian Jank, người vẽ cảnh sân khấu cho nhà hát."],
-      ["After that, real {architects=architect}, for example Eduard Riedel and Georg Dollmann, made his ideas work.", "Sau đó, các kiến trúc sư thực thụ, như Eduard Riedel và Georg Dollmann, biến ý tưởng của ông thành hiện thực."],
-      ["It was not easy, because the place was very {high} up, and workers needed steam machines to lift the heavy stones.", "Việc này không dễ, vì nơi ấy rất cao, và công nhân phải dùng máy chạy bằng hơi nước để nâng những tảng đá nặng."],
-      ["The {architecture} looks old, but inside, the {castle} was very modern for its time.", "Kiến trúc trông cổ kính, nhưng bên trong, lâu đài rất hiện đại so với thời đó."],
-      ["It had hot and cold water in the kitchen, central heating and even a lift.", "Nó có nước nóng và nước lạnh trong bếp, hệ thống sưởi trung tâm và thậm chí cả thang máy."],
+      ["The work started in 1869.", "Công việc bắt đầu năm 1869."],
+      ["The first plans did not come from an {architect}: they came from Christian Jank, a man who made pictures for the theater.", "Những bản vẽ đầu tiên không phải của kiến trúc sư: chúng là của Christian Jank, người vẽ phông cảnh sân khấu."],
+      ["Then real {architects=architect} had to make them work.", "Rồi các kiến trúc sư thật phải biến chúng thành hiện thực."],
+      ["The rock was very {high}, and steam machines lifted the heavy stones.", "Vách đá rất cao, và máy chạy hơi nước nâng những tảng đá nặng lên."],
+      ["Ludwig thought that the {castle} would take three years.", "Ludwig nghĩ lâu đài sẽ mất ba năm."],
+      ["You know how this story goes.", "Bạn biết chuyện kiểu này thường ra sao rồi."],
+      ["Three years passed, then ten, then fifteen.", "Ba năm trôi qua, rồi mười năm, rồi mười lăm năm."]
+    ],
+    [
+      ["From the outside, the {architecture} looks 700 years old.", "Nhìn từ bên ngoài, kiến trúc của nó trông như đã 700 tuổi."],
+      ["Inside, it was very modern for its time.", "Bên trong, nó rất hiện đại so với thời đó."],
+      ["There was hot water, central heating and even a lift.", "Có nước nóng, sưởi trung tâm và cả thang máy."],
       ["{Electric} bells called the servants, and there were telephones.", "Chuông điện gọi người hầu, và có cả điện thoại."],
-      ["In the 1880s, {electric} bells and telephones in a home were very new.", "Vào những năm 1880, chuông điện và điện thoại trong nhà là thứ rất mới."],
-      ["So the {castle} was more {comfortable} than most homes of that time.", "Vì thế lâu đài tiện nghi hơn hầu hết các ngôi nhà thời đó."],
-      ["So it was a {castle} from old stories, but a {comfortable} one.", "Vậy là đó là một tòa lâu đài trong truyện xưa, nhưng là một tòa lâu đài tiện nghi."],
-      ["Ludwig paid for everything with his own money, not with the country’s money, and he soon had very big debts.", "Ludwig tự trả mọi thứ bằng tiền riêng, không phải tiền của nhà nước, và chẳng bao lâu ông mắc những khoản nợ rất lớn."]
+      ["In the 1880s, an {electric} bell in a home was something from the future.", "Vào những năm 1880, một cái chuông điện trong nhà là thứ của tương lai."],
+      ["So this old {castle} was more {comfortable} than most homes of that time.", "Vì vậy tòa lâu đài “cổ” này tiện nghi hơn hầu hết nhà cửa thời đó."],
+      ["A king from the old stories was never so {comfortable}.", "Một vị vua trong truyện cổ chưa bao giờ được thoải mái đến thế."],
+      ["And he paid for it with his own money, so soon he had very big debts.", "Và ông trả bằng tiền của mình, nên chẳng bao lâu mang những món nợ rất lớn."]
     ],
     [
-      ["Ludwig thought that the {castle} would take three years, but it took much longer.", "Ludwig nghĩ lâu đài sẽ mất ba năm, nhưng nó tốn nhiều thời gian hơn thế rất nhiều."],
-      ["In 1884, the first rooms were ready, and he spent his first eleven nights there.", "Năm 1884, những căn phòng đầu tiên xong, và ông ở đó mười một đêm đầu tiên."],
-      ["He was never able to live there for long.", "Ông không bao giờ được sống ở đó lâu."],
-      ["The square {tower} was finished only in 1892, six years after his death.", "Ngọn tháp vuông mãi đến năm 1892 mới xong, sáu năm sau khi ông mất."],
-      ["In June 1886, the government said that he was not able to rule, and some people called him {crazy}.", "Tháng 6 năm 1886, chính phủ tuyên bố ông không đủ khả năng cai trị, và một số người gọi ông là điên."],
-      ["A few days later, he died in a lake, and nobody knows {definitely} how it happened.", "Vài ngày sau, ông chết ở một cái hồ, và không ai biết chắc chuyện đã xảy ra thế nào."],
-      ["Was he really {crazy}?", "Ông có thật sự điên không?"],
-      ["Many people today think he was not {crazy}, only very different.", "Ngày nay nhiều người nghĩ ông không điên, chỉ là rất khác người."],
-      ["The throne room was never finished, so it never had a throne.", "Phòng ngai vàng chưa bao giờ được làm xong, nên nó chưa từng có ngai vàng."]
+      ["In 1884, the first rooms were ready, and Ludwig slept there for eleven nights.", "Năm 1884, những căn phòng đầu tiên sẵn sàng, và Ludwig ngủ ở đó mười một đêm."],
+      ["He was never able to live there for long.", "Ông chưa bao giờ ở đó được lâu."],
+      ["In June 1886, the government said that he could not be king any more, and some people called him {crazy}.", "Tháng 6 năm 1886, chính phủ nói ông không thể làm vua nữa, và có người gọi ông là điên."],
+      ["A few days later, he died in a lake, and nobody knows exactly how.", "Vài ngày sau, ông chết trong một cái hồ, và không ai biết chính xác vì sao."],
+      ["Was he {crazy}, or only very different?", "Ông điên thật, hay chỉ rất khác người?"],
+      ["People still talk about it today.", "Tới nay người ta vẫn còn bàn về chuyện này."],
+      ["The throne room was never finished, so it never had a throne.", "Phòng ngai vàng không bao giờ làm xong, nên nó chưa từng có ngai."],
+      ["The square {tower} was ready only six years after his death.", "Tòa tháp vuông thì sáu năm sau khi ông mất mới xong."]
     ],
     [
-      ["Seven weeks after his death, the {castle} opened to the public, and visitors paid to help with his debts.", "Bảy tuần sau khi ông mất, lâu đài mở cửa đón công chúng, và du khách trả tiền để giúp trả nợ cho ông."],
-      ["Ludwig wanted {peace}, but today there is not much {peace} there in summer.", "Ludwig muốn sự yên bình, nhưng ngày nay mùa hè ở đó chẳng mấy yên bình."],
-      ["About 1.4 million people come every year, and in summer, about 6,000 come every day.", "Khoảng 1,4 triệu người đến mỗi năm, và vào mùa hè, khoảng 6.000 người đến mỗi ngày."],
-      ["The {castle} is now a big part of {tourism} in Bavaria.", "Lâu đài giờ là một phần lớn của ngành du lịch ở Bavaria."],
-      ["For the small village below it, {tourism} is the main business.", "Với ngôi làng nhỏ bên dưới, du lịch là nghề chính."],
-      ["You can only go inside on a {tour}.", "Bạn chỉ có thể vào bên trong theo một chuyến tham quan."],
-      ["A {tour} shows only a few rooms.", "Mỗi chuyến tham quan chỉ đi qua vài căn phòng."],
-      ["It is best to {book} your ticket online before you go.", "Tốt nhất là đặt vé trực tuyến trước khi đi."],
-      ["In summer, you should {book} early, because so many people want to go.", "Vào mùa hè, bạn nên đặt sớm, vì có rất nhiều người muốn đi."],
-      ["For the famous photo, walk to the Marienbrücke, a {bridge} {high} above a river, named after Ludwig’s mother, the {queen}.", "Để có tấm ảnh nổi tiếng, hãy đi bộ đến Marienbrücke, cây cầu cao phía trên một dòng sông, mang tên mẹ của Ludwig, bà hoàng hậu."],
-      ["From the {bridge}, you can see the whole {castle}.", "Từ trên cầu, bạn có thể nhìn thấy toàn bộ lâu đài."],
-      ["The {castle}’s {architecture} also gave Walt Disney an idea: Cinderella’s {castle} in his 1950 {cartoon} comes from Neuschwanstein.", "Kiến trúc của lâu đài cũng cho Walt Disney một ý tưởng: lâu đài của Lọ Lem trong bộ phim hoạt hình năm 1950 của ông lấy cảm hứng từ Neuschwanstein."],
-      ["So the king who wanted to hide from the world built one of the most famous buildings in it.", "Vậy là vị vua muốn trốn khỏi thế giới lại xây nên một trong những công trình nổi tiếng nhất thế giới."],
-      ["Maybe his {wish} came true in a different way: millions of people now see his dream.", "Có lẽ mong ước của ông đã thành sự thật theo một cách khác: hàng triệu người giờ đây được thấy giấc mơ của ông."]
+      ["Then something happened that Ludwig never wanted.", "Rồi xảy ra một điều mà Ludwig chưa bao giờ muốn."],
+      ["Seven weeks after his death, the {castle} opened to the public.", "Bảy tuần sau khi ông mất, lâu đài mở cửa cho công chúng."],
+      ["The visitors had to pay, because somebody had to pay his debts.", "Khách phải trả tiền, vì phải có người trả nợ cho ông."],
+      ["Today, about 1.4 million people come every year.", "Ngày nay, mỗi năm có khoảng 1,4 triệu người tới."],
+      ["Ludwig wanted {peace}, but today there is not much {peace} there in summer.", "Ludwig muốn yên bình, nhưng ngày nay vào mùa hè ở đó chẳng mấy yên bình."],
+      ["His secret home is a big part of {tourism} in Bavaria.", "Ngôi nhà bí mật của ông là một phần lớn của ngành du lịch Bavaria."],
+      ["For the small village below it, {tourism} is the main business.", "Với ngôi làng nhỏ bên dưới, du lịch là nghề chính."]
+    ],
+    [
+      ["If you want to go, you should {book} early, because in summer about 6,000 people come every day.", "Nếu muốn tới, bạn nên đặt vé sớm, vì mùa hè mỗi ngày có khoảng 6.000 người."],
+      ["You can only go inside on a {tour}.", "Bạn chỉ được vào bên trong theo tour."],
+      ["The {tour} shows a few rooms, and then you are outside again.", "Tour cho xem vài căn phòng, rồi bạn lại ra ngoài."],
+      ["{Book} it online, and then walk to the {bridge} behind the {castle}.", "Hãy đặt trên mạng, rồi đi bộ tới cây cầu phía sau lâu đài."],
+      ["It has the name of a {queen}, Ludwig’s mother.", "Nó mang tên một hoàng hậu, mẹ của Ludwig."],
+      ["From the {bridge}, you can see the whole {castle}.", "Từ cây cầu, bạn thấy được toàn bộ lâu đài."]
+    ],
+    [
+      ["The {architecture} of this lonely man is famous all over the world now.", "Kiến trúc của người đàn ông cô độc này giờ nổi tiếng khắp thế giới."],
+      ["In 1950, Walt Disney made a film about Cinderella, and her {castle} looks like Ludwig’s.", "Năm 1950, Walt Disney làm một bộ phim về Lọ Lem, và lâu đài của cô trông giống của Ludwig."],
+      ["So there is a princess at the window after all, and one day she becomes a {queen}.", "Vậy là cuối cùng cũng có một nàng công chúa bên cửa sổ, và một ngày kia nàng thành hoàng hậu."],
+      ["And the king who wanted to hide from the world built one of the most famous buildings in it.", "Còn vị vua muốn trốn khỏi thế giới lại xây nên một trong những tòa nhà nổi tiếng nhất thế giới."]
     ]
   ],
-  gloss: { fairy: 'fairy tale = truyện cổ tích', tale: 'câu chuyện', bavaria: 'Bavaria (một bang ở Đức)', prussia: 'nước Phổ', composer: 'nhà soạn nhạc', operas: 'vở opera', theater: 'nhà hát', steam: 'hơi nước', heating: 'sự sưởi ấm (central heating = hệ thống sưởi trung tâm)', bells: 'cái chuông', servants: 'người hầu', debts: 'khoản nợ', rule: 'cai trị', throne: 'ngai vàng', cinderella: 'Lọ Lem', singers: 'ca sĩ' },
+  gloss: { 'bavaria': 'Bavaria (một bang ở Đức)', 'prussia': 'nước Phổ', 'theater': 'nhà hát', 'steam': 'hơi nước', 'heating': 'sự sưởi ấm (central heating = hệ thống sưởi trung tâm)', 'bells': 'cái chuông', 'servants': 'người hầu', 'debts': 'khoản nợ', 'throne': 'ngai vàng', 'cinderella': 'Lọ Lem' },
   grammar: [['relative-clauses', 'a king who loved old stories built it'], ['relative-clauses', 'the king who wanted to hide from the world'], ['comparatives', 'more comfortable than most homes of that time'], ['comparatives', 'one of the most famous buildings'], ['passive', 'The throne room was never finished'], ['will-vs-going-to', 'the castle would take three years'], ['modals-obligation', 'you should book early'], ['linking', 'so it never had a throne']],
   practiceNote: 'Bài về một địa điểm du lịch, nên phần hiểu bài có câu về lý do xây lâu đài, câu về công nghệ bên trong, câu về cách tham quan (đặt vé, tour), và một câu suy luận về điều trớ trêu (vua muốn trốn khỏi thế giới). Từ vựng: book (động từ: đặt vé), tour và tourism, electric khác electrical, high (trạng từ). Ngữ pháp: so sánh hơn và so sánh nhất của tính từ dài, should, would trong lời kể.',
   practice: [
     { t: 'mc', k: 'c:main', q: 'What is the story mainly about?', o: [['A king who built a fairy-tale castle that is now visited by millions of people', 'Đúng: Ludwig II xây Neuschwanstein để trốn khỏi thế giới; nay khoảng 1,4 triệu người đến mỗi năm.'], ['How a group of workers in Germany learned to build a big stone castle in only three years', 'Sai: ngược lại — Ludwig nghĩ mất ba năm nhưng nó kéo dài hơn nhiều; bài không hướng dẫn xây.'], ['Walt Disney’s trip to Germany', 'Sai: Disney chỉ được nhắc vì lâu đài Lọ Lem lấy ý từ Neuschwanstein; bài không nói ông sang Đức.']], a: 0, why: 'Bài kể Ludwig II xây Neuschwanstein, cuộc đời ông và lâu đài ngày nay.', ref: 'a king who loved old stories built it' },
-    { t: 'mc', k: 'c:why', q: 'Why did Ludwig build the castle?', o: [['He wanted to live like a king from the old stories, far away from people.', 'Đúng: “his wish was to live like a king from the old stories. He also wanted peace, far away from people.”'], ['He wanted to make a lot of money from tourists who came from all over the world.', 'Sai: du lịch đến SAU khi ông mất; ông muốn tránh xa mọi người.'], ['The government asked him to build it.', 'Sai: ông tự trả bằng tiền riêng; chính phủ sau đó còn tuyên bố ông không đủ khả năng trị vì.']], a: 0, why: 'Mong ước của ông là sống như vua trong truyện xưa, và muốn yên bình.', ref: 'his wish was to live like a king from the old stories' },
+    { t: 'mc', k: 'c:why', q: 'Why did Ludwig build the castle?', o: [['He wanted to live like a king from the old stories, far away from people.', 'Đúng: “He wanted peace, and his wish was to live like a king from the old stories.”'], ['He wanted to make a lot of money from tourists who came from all over the world.', 'Sai: du lịch đến SAU khi ông mất; ông muốn tránh xa mọi người.'], ['The government asked him to build it.', 'Sai: ông tự trả bằng tiền riêng; chính phủ sau đó còn tuyên bố ông không đủ khả năng trị vì.']], a: 0, why: 'Mong ước của ông là sống như vua trong truyện xưa, và muốn yên bình.', ref: 'his wish was to live like a king from the old stories' },
     { t: 'mc', k: 'c:who', q: 'Who made the first plans for the castle?', o: [['Christian Jank, a man who made stage pictures for the theater', 'Đúng: “The first plans did not come from an architect: they came from Christian Jank”.'], ['Eduard Riedel, a famous architect who worked for the king of France', 'Sai: Riedel là kiến trúc sư đến SAU, giúp ý tưởng thành hiện thực; bản đầu tiên “did not come from an architect”.'], ['Richard Wagner', 'Sai: Wagner là nhà soạn nhạc, bạn của Ludwig; lâu đài lấy cảm hứng từ opera của ông, nhưng ông không vẽ bản thiết kế.']], a: 0, why: 'Bản thiết kế đầu tiên của Christian Jank, người vẽ cảnh sân khấu.', ref: 'they came from Christian Jank' },
     { t: 'mc', k: 'c:detail', q: 'Which of these did the castle NOT have?', o: [['A finished throne room', 'Đúng (đây là thứ lâu đài KHÔNG có): “The throne room was never finished, so it never had a throne.”'], ['A lift', 'Sai: lâu đài có thang máy — “and even a lift”.'], ['Electric bells', 'Sai: lâu đài có chuông điện — “Electric bells called the servants”.']], a: 0, why: 'Phòng ngai vàng chưa bao giờ làm xong.', ref: 'The throne room was never finished' },
     { t: 'mc', k: 'c:tf', q: 'True or false? “Ludwig lived in the castle for many years before he died.”', o: [['True', 'Sai: phòng đầu tiên xong năm 1884, ông ở đó mười một đêm, và “He was never able to live there for long.” Ông mất năm 1886.'], ['False', 'Đúng: ông chỉ ở đó rất ngắn; tháp vuông còn xong sau khi ông mất sáu năm.']], a: 1, why: 'Ông trả bằng tiền riêng và mắc nợ lớn.', ref: 'He was never able to live there for long.' },
-    { t: 'mc', k: 'c:visit', q: 'How can you see the rooms inside the castle?', o: [['Only on a tour, and you should book your ticket before you go', 'Đúng: “You can only go inside on a tour” và “It is best to book your ticket online before you go.”'], ['You can walk in at any time for free, but only in winter', 'Sai: chỉ vào được theo tour và phải mua vé — ngay từ đầu khách đã trả tiền để giúp trả nợ.'], ['Only from the bridge', 'Sai: từ cầu Marienbrücke chỉ nhìn được toàn cảnh BÊN NGOÀI, không thấy các phòng.']], a: 0, why: 'Chỉ vào được theo tour; nên đặt vé trực tuyến trước.', ref: 'You can only go inside on a tour.' },
+    { t: 'mc', k: 'c:visit', q: 'How can you see the rooms inside the castle?', o: [['Only on a tour, and you should book your ticket before you go', 'Đúng: “You can only go inside on a tour” và “you should book early”'], ['You can walk in at any time for free, but only in winter', 'Sai: chỉ vào được theo tour và phải mua vé — ngay từ đầu khách đã trả tiền để giúp trả nợ.'], ['Only from the bridge', 'Sai: từ cầu Marienbrücke chỉ nhìn được toàn cảnh BÊN NGOÀI, không thấy các phòng.']], a: 0, why: 'Chỉ vào được theo tour; nên đặt vé trực tuyến trước.', ref: 'You can only go inside on a tour.' },
     { t: 'mc', k: 'c:infer', q: 'What is strange about the castle today?', o: [['The king wanted peace, but now thousands of people visit it every day.', 'Đúng: “Ludwig wanted peace, but today there is not much peace there in summer” — khoảng 6.000 khách mỗi ngày.'], ['It has no towers, because the workers never finished them and went home.', 'Sai: lâu đài có “tall towers”.'], ['Nobody can take photos of it.', 'Sai: bài còn chỉ chỗ chụp ảnh nổi tiếng — cây cầu Marienbrücke.']], a: 0, why: 'Ludwig muốn yên bình, nhưng mùa hè có khoảng 6.000 khách mỗi ngày.', ref: 'Ludwig wanted peace, but today there is not much peace there in summer' },
     { t: 'dict', k: 'c:listen', a: 'From the bridge, you can see the whole castle.', why: 'castle /ˈkæsl/ — chữ t câm; whole /hoʊl/ — chữ w câm.' },
     { t: 'mc', k: 'w:book', q: 'In summer, you should ______ early, because so many people want to go.', o: [['book', 'Đúng: book (động từ) = đặt vé, đặt chỗ.'], ['tour', 'Sai: tour ở đây là danh từ (chuyến tham quan); “you should tour early” không mang nghĩa đặt vé.'], ['wish', 'Sai nghĩa: wish = ước; ước sớm không giúp có vé.']], a: 0, why: 'book (động từ) = đặt vé, đặt chỗ.', ref: 'you should book early' },
@@ -109,6 +123,6 @@ EI.reading({
     { t: 'The Local Germany — 10 surprising facts you should know about Neuschwanstein Castle', u: 'https://www.thelocal.com/20171004/10-surprising-facts-about-neuschwanstein-castle' },
     { t: 'German Way — The Swan King’s Castles: Neuschwanstein', u: 'https://german-way.com/travel-and-tourism/germany-for-tourists/castles-and-palaces/neuschwanstein-castle' }
   ],
-  note: 'Hai nguồn: bắt đầu xây năm 1869 (cả hai); Ludwig vào ở năm 1884 (cả hai); mở cửa cho công chúng sau khi ông mất năm 1886 (The Local: bảy tuần sau, để trả nợ; German Way: 1/8/1886); có sưởi trung tâm và bếp hiện đại (cả hai). Một nguồn (The Local): Ludwig ước tính ba năm; mất quyền lực vào tay Phổ sau khoảng hai năm; thăm Wartburg năm 1867, thích phòng của các ca sĩ; bạn của Wagner; nước nóng lạnh, chuông điện, điện thoại, thang máy; máy nâng chạy hơi nước; khoảng 1,4 triệu khách mỗi năm, khoảng 6.000 mỗi ngày mùa hè; Ludwig muốn tránh xa công chúng; Disney lấy cảm hứng cho lâu đài Lọ Lem (1950); phim Chitty Chitty Bang Bang. Một nguồn (German Way): Christian Jank là người vẽ cảnh sân khấu được giao làm kiến trúc; Riedel, Dollmann; ở mười một đêm đầu tiên năm 1884; phòng ngai vàng chưa làm xong nên không có ngai; tiền riêng của nhà vua; phải mua vé tour (trực tuyến hoặc tại trung tâm bán vé), tour chỉ đi vài phòng. Kiến thức phổ thông, không lấy từ các nguồn trên: Ludwig lớn lên ở Hohenschwangau với mẹ là Hoàng hậu Marie; lên ngôi năm 18 tuổi; tháng 6/1886 bị tuyên bố không đủ năng lực, bị gọi là “điên”, vài ngày sau chết ở hồ (hồ Starnberg) trong hoàn cảnh chưa rõ; cầu Marienbrücke mang tên mẹ ông và là nơi chụp ảnh nổi tiếng. Lời khuyên đặt vé sớm vào mùa hè suy ra từ số khách đông.',
+  note: 'RETOLD 2026-12-26: kể lại thành chuyện từ các nguồn đã ghi, không thêm chi tiết ngoài nguồn. Hai nguồn: bắt đầu xây năm 1869 (cả hai); Ludwig vào ở năm 1884 (cả hai); mở cửa cho công chúng sau khi ông mất năm 1886 (The Local: bảy tuần sau, để trả nợ; German Way: 1/8/1886); có sưởi trung tâm và bếp hiện đại (cả hai). Một nguồn (The Local): Ludwig ước tính ba năm; mất quyền lực vào tay Phổ sau khoảng hai năm; thăm Wartburg năm 1867, thích phòng của các ca sĩ; bạn của Wagner; nước nóng lạnh, chuông điện, điện thoại, thang máy; máy nâng chạy hơi nước; khoảng 1,4 triệu khách mỗi năm, khoảng 6.000 mỗi ngày mùa hè; Ludwig muốn tránh xa công chúng; Disney lấy cảm hứng cho lâu đài Lọ Lem (1950); phim Chitty Chitty Bang Bang. Một nguồn (German Way): Christian Jank là người vẽ cảnh sân khấu được giao làm kiến trúc; Riedel, Dollmann; ở mười một đêm đầu tiên năm 1884; phòng ngai vàng chưa làm xong nên không có ngai; tiền riêng của nhà vua; phải mua vé tour (trực tuyến hoặc tại trung tâm bán vé), tour chỉ đi vài phòng. Kiến thức phổ thông, không lấy từ các nguồn trên: Ludwig lớn lên ở Hohenschwangau với mẹ là Hoàng hậu Marie; lên ngôi năm 18 tuổi; tháng 6/1886 bị tuyên bố không đủ năng lực, bị gọi là “điên”, vài ngày sau chết ở hồ (hồ Starnberg) trong hoàn cảnh chưa rõ; cầu Marienbrücke mang tên mẹ ông và là nơi chụp ảnh nổi tiếng. Lời khuyên đặt vé sớm vào mùa hè suy ra từ số khách đông.',
   verified: '2026-11-13'
 });

@@ -1314,3 +1314,7 @@ Yêu cầu của chủ dự án và cách làm:
 
 - a2-p1-18, 24, 33, 37, 38, 39, 43, 47, 51, 53, theo cùng cách ở mục 139. Bài 33 trước đây nhắc bác sĩ Takaki trước khi giới thiệu ông; bài 47 và 38 chỉ là danh sách sự kiện.
 - Đổi nhãn sai trong nhiệm vụ Numbers and names của bài hai anh em sinh đôi (“before he became shorter” là nói về DNA, không phải chiều cao).
+
+## 141. v0.60: thêm bảy bài A2 Pass 1 được kể lại (2026-12-26)
+
+- a2-p1-20, 22, 30, 31, 32, 34, 35. Với các bài đã viết dạng chuyện từ trước (01–10, 27, 28, 36, 41, 42, 44–46, 48, 50, 52, 54), gần như toàn bộ A2 Pass 1 giờ cùng một giọng kể. Còn 12, 13, 29, 40, 49 giữ nguyên vì đã là chuyện có mở đầu, diễn biến, kết.

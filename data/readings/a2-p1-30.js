@@ -25,7 +25,7 @@ all right|adj, adv, exclamation|/ˌɔːl ˈraɪt/|well, safe or good enough; als
 `);
 
 EI.reading({
-  id: 'a2-p1-30', level: 'A2', pass: 1, n: 30,
+  id: 'a2-p1-30', level: 'A2', pass: 1, n: 30, rev: 2,
   title: 'Eleven Days Without Agatha Christie',
   image: { q: 'Agatha Christie 1926', auto: true },
   topic: 'culture', era: '1926', year: 1926, region: 'England',
@@ -33,67 +33,81 @@ EI.reading({
   targets: ['author', 'novel', 'fiction', 'divorced', 'marry', 'wedding', 'lake', 'stay', 'relationship', 'appearance', 'suppose', 'definitely', 'comment', 'talk', 'drive', 'later', 'stage', 'audience', 'drama', 'anyway', 'anywhere', 'all right'],
   text: [
     [
-      ["On the evening of December 3, 1926, a famous {author} left her home in Sunningdale, near London, and drove away into the dark.", "Tối ngày 3 tháng 12 năm 1926, một nữ tác giả nổi tiếng rời nhà ở Sunningdale, gần London, và lái xe đi vào bóng tối."],
-      ["She was Agatha Christie, a writer of detective {fiction}, and for eleven days, nobody knew where she was.", "Bà là Agatha Christie, nhà văn viết truyện trinh thám, và trong mười một ngày, không ai biết bà ở đâu."],
-      ["It was a real mystery, and it was as strange as one of her own {novels=novel}.", "Đó là một bí ẩn có thật, và nó kỳ lạ không kém một cuốn tiểu thuyết của chính bà."]
-    ],
-    [
-      ["Christie was 36, and her life was not easy at that time.", "Christie khi ấy 36 tuổi, và cuộc sống của bà lúc đó không dễ dàng."],
-      ["Her mother had died earlier that year, and her {relationship} with her husband, Archie, was in trouble.", "Mẹ bà mất hồi đầu năm ấy, và quan hệ giữa bà với chồng, Archie, đang gặp trục trặc."],
-      ["She {married=marry} Archie Christie, a young pilot, in 1914, and their {wedding} was on Christmas Eve.", "Bà cưới Archie Christie, một phi công trẻ, năm 1914, và đám cưới của họ diễn ra vào đêm Giáng sinh."],
-      ["But in August 1926, Archie asked for a divorce, because he was in a {relationship} with another woman, Nancy Neele.", "Nhưng tháng 8 năm 1926, Archie đòi ly hôn, vì ông đang yêu một người phụ nữ khác, Nancy Neele."],
-      ["On December 3, after an argument, he went to spend the weekend with friends.", "Ngày 3 tháng 12, sau một trận cãi nhau, ông đi nghỉ cuối tuần với bạn bè."],
-      ["That night, Christie left her young daughter at home and went out in her car.", "Đêm đó, Christie để cô con gái nhỏ ở nhà và lái xe ra ngoài."]
-    ],
-    [
-      ["The next morning, police found the car at Newlands Corner, a {drive} of about 15 miles from her home.", "Sáng hôm sau, cảnh sát tìm thấy chiếc xe ở Newlands Corner, cách nhà bà khoảng 15 dặm đường xe chạy."],
-      ["It was partly in some bushes, its lights were still on, and her coat and a suitcase were inside.", "Chiếc xe lao một phần vào bụi cây, đèn vẫn còn sáng, và áo khoác cùng một chiếc va li của bà vẫn ở bên trong."],
-      ["Where did she go on that night {drive}?", "Bà đã đi đâu trong chuyến lái xe đêm hôm đó?"],
-      ["Nobody could find her {anywhere}.", "Không ai tìm thấy bà ở bất cứ đâu."],
+      ["On the evening of December 3, 1926, a woman of 36 left her home near London.", "Tối ngày 3 tháng 12 năm 1926, một phụ nữ 36 tuổi rời nhà gần London."],
+      ["She got into her car and drove away into the dark.", "Bà lên xe và lái vào bóng tối."],
+      ["The next morning, police found the car a long way from her house.", "Sáng hôm sau, cảnh sát tìm thấy chiếc xe cách nhà bà rất xa."],
+      ["It was partly in some bushes, the lights were still on, and her coat and a suitcase were inside.", "Nó nằm một phần trong bụi cây, đèn vẫn sáng, và áo khoác cùng một chiếc va li của bà ở bên trong."],
+      ["It was a {drive} of about 15 miles.", "Đó là quãng đường lái xe khoảng 15 dặm."],
+      ["Where did she go on that night {drive}?", "Bà đã đi đâu trong chuyến lái xe đêm đó?"],
       ["Was she {all right}?", "Bà có ổn không?"],
-      ["More than 1,000 police officers and about 15,000 volunteers looked for her, and planes flew over the hills.", "Hơn 1.000 cảnh sát và khoảng 15.000 người tình nguyện đi tìm bà, và máy bay bay trên các ngọn đồi."],
-      ["Near the car, there was a small {lake} called the Silent Pool, and police searched the water.", "Gần chiếc xe có một cái hồ nhỏ tên là Silent Pool, và cảnh sát tìm kiếm dưới nước."],
-      ["They found nothing in the {lake}, and they did not find her {anywhere} near it.", "Họ không tìm thấy gì dưới hồ, và cũng không thấy bà ở đâu gần đó."],
-      ["The {media} loved the story, and there was a lot of {talk} about it in every newspaper.", "Báo chí rất thích câu chuyện, và tờ báo nào cũng bàn tán về nó."],
-      ["Some people {supposed=suppose} that Archie had killed her.", "Một số người cho rằng Archie đã giết bà."],
-      ["Others {supposed=suppose} that it was all a trick to sell more books.", "Những người khác cho rằng tất cả chỉ là một mánh để bán thêm sách."],
-      ["Even Arthur Conan Doyle, the {author} of the Sherlock Holmes stories, joined in.", "Ngay cả Arthur Conan Doyle, tác giả truyện Sherlock Holmes, cũng tham gia."],
-      ["He gave one of her gloves to a medium, a person who says they can speak with the dead.", "Ông đưa một chiếc găng tay của bà cho một bà đồng, người nói rằng mình có thể nói chuyện với người chết."]
+      ["It looked like the first page of a detective {novel}.", "Trông như trang đầu của một cuốn tiểu thuyết trinh thám."],
+      ["And that was the strange thing, because the woman was Agatha Christie, the famous {author} of detective {novels=novel}.", "Và đó mới là điều lạ, vì người phụ nữ ấy là Agatha Christie, tác giả nổi tiếng của các tiểu thuyết trinh thám."]
     ],
     [
-      ["Then, on December 14, came her sudden {appearance} in a hotel in Harrogate, a town in the north of England.", "Rồi ngày 14 tháng 12, bà bất ngờ xuất hiện ở một khách sạn tại Harrogate, một thị trấn ở miền bắc nước Anh."],
-      ["At the hotel, Christie had given her name as Theresa Neele, a woman from South Africa.", "Ở khách sạn, Christie đã khai tên là Theresa Neele, một phụ nữ đến từ Nam Phi."],
+      ["It was not a good year for her.", "Đó không phải một năm tốt đẹp với bà."],
+      ["Her mother had died, and her {relationship} with her husband was in trouble.", "Mẹ bà đã mất, và quan hệ của bà với chồng đang gặp trắc trở."],
+      ["She {married=marry} Archie Christie, a young pilot, in 1914, and their {wedding} was on Christmas Eve.", "Bà cưới Archie Christie, một phi công trẻ, năm 1914, và đám cưới diễn ra đêm Giáng sinh."],
+      ["But now he was in a {relationship} with another woman, Nancy Neele, and he wanted a divorce.", "Nhưng giờ ông có quan hệ với một người phụ nữ khác, Nancy Neele, và muốn ly hôn."],
+      ["That day, after an argument, he went to spend the weekend with friends.", "Hôm đó, sau một trận cãi nhau, ông đi nghỉ cuối tuần với bạn bè."],
+      ["That night, she left her young daughter at home and disappeared.", "Đêm đó, bà để con gái nhỏ ở nhà và biến mất."]
+    ],
+    [
+      ["More than 1,000 police officers and about 15,000 volunteers looked for her.", "Hơn 1.000 cảnh sát và khoảng 15.000 tình nguyện viên đi tìm bà."],
+      ["Planes flew over the hills.", "Máy bay bay trên các ngọn đồi."],
+      ["Near the car there was a small {lake} called the Silent Pool, and police searched the water.", "Gần chiếc xe có một cái hồ nhỏ tên là Silent Pool, và cảnh sát tìm dưới nước."],
+      ["There was nothing in the {lake}.", "Trong hồ không có gì."],
+      ["Nobody could find her {anywhere}.", "Không ai tìm thấy bà ở bất cứ đâu."],
+      ["The newspapers were very happy, and there was {talk} about it in every house.", "Báo chí thì rất vui, và nhà nào cũng bàn tán về chuyện đó."],
+      ["Some people {supposed=suppose} that Archie had killed her.", "Có người cho rằng Archie đã giết bà."],
+      ["Others {supposed=suppose} that it was a trick to sell more books.", "Người khác cho rằng đó là chiêu để bán thêm sách."],
+      ["Even Arthur Conan Doyle, the {author} of Sherlock Holmes, wanted to help.", "Ngay cả Arthur Conan Doyle, tác giả của Sherlock Holmes, cũng muốn giúp."],
+      ["Did he use the cold logic of his detective?", "Ông có dùng lối suy luận lạnh lùng của chàng thám tử không?"],
+      ["No, he took one of her gloves to a medium, a person who says they can speak with the dead.", "Không, ông mang một chiếc găng tay của bà tới gặp bà đồng, người nói rằng mình nói chuyện được với người chết."],
+      ["It did not help.", "Chẳng ích gì."],
+      ["It went on like this, and for eleven days, nobody knew where she was.", "Cứ như vậy, và suốt mười một ngày, không ai biết bà ở đâu."]
+    ],
+    [
+      ["She was in a nice hotel.", "Bà đang ở trong một khách sạn đẹp."],
+      ["It was in Harrogate, a town in the north of England, and the police had not looked {anywhere} near it.", "Khách sạn ở Harrogate, một thị trấn miền bắc nước Anh, và cảnh sát chưa hề tìm quanh đó."],
+      ["At the hotel, Christie had given her name as Theresa Neele, a woman from South Africa.", "Ở khách sạn, Christie khai tên là Theresa Neele, một phụ nữ đến từ Nam Phi."],
+      ["Do you see it?", "Bạn có nhận ra không?"],
       ["Neele was the family name of her husband’s new love.", "Neele là họ của người tình mới của chồng bà."],
-      ["Her {stay} at the hotel lasted about ten days.", "Bà ở khách sạn khoảng mười ngày."],
-      ["During her {stay}, she was friendly with the other guests, and she even had {talks=talk} with them about the missing writer!", "Trong thời gian ở đó, bà thân thiện với các khách khác, và thậm chí còn trò chuyện với họ về nhà văn mất tích!"],
-      ["A {musician} in the hotel’s band recognized her, and the police told Archie.", "Một nhạc công trong ban nhạc của khách sạn nhận ra bà, và cảnh sát báo cho Archie."],
-      ["She was {all right}, but when Archie arrived, she seemed confused.", "Bà vẫn ổn, nhưng khi Archie đến, bà có vẻ bối rối."]
+      ["During her {stay}, she was friendly with the other guests, and she even had a {talk} with them about the missing writer!", "Trong thời gian ở đó, bà thân thiện với các vị khách khác, và còn trò chuyện với họ về nữ nhà văn mất tích!"],
+      ["Then, on December 14, her {stay} was over.", "Rồi ngày 14 tháng 12, kỳ nghỉ của bà kết thúc."],
+      ["A musician in the hotel’s band recognized her, and the police called Archie.", "Một nhạc công trong ban nhạc của khách sạn nhận ra bà, và cảnh sát gọi cho Archie."],
+      ["She was {all right}, but she seemed confused.", "Bà không sao, nhưng có vẻ bối rối."]
     ],
     [
-      ["Why did she go?", "Tại sao bà lại bỏ đi?"],
-      ["Archie’s {comment} was that she had lost her memory.", "Lời nhận xét của Archie là bà đã mất trí nhớ."],
-      ["Some writers think that she was very ill after her mother’s death and the end of her marriage.", "Một số tác giả cho rằng bà đã bị bệnh nặng sau cái chết của mẹ và sự đổ vỡ của cuộc hôn nhân."],
-      ["Christie herself never made a {comment} on it: her autobiography does not say anything about these eleven days.", "Bản thân Christie chưa bao giờ bình luận về chuyện này: cuốn tự truyện của bà hoàn toàn không nhắc đến mười một ngày ấy."],
-      ["So nobody can say {definitely} what happened.", "Vì vậy không ai có thể nói chắc chắn điều gì đã xảy ra."],
-      ["Over the years, films and TV {dramas=drama} told her story in different ways, and some of them were pure {fiction}.", "Qua nhiều năm, phim điện ảnh và phim truyền hình kể chuyện của bà theo nhiều cách khác nhau, và một số hoàn toàn là hư cấu."]
+      ["This sudden {appearance} was in every newspaper.", "Sự xuất hiện bất ngờ này có mặt trên mọi tờ báo."],
+      ["But why did she do it?", "Nhưng vì sao bà làm thế?"],
+      ["Archie’s {comment} was that she had lost her memory.", "Archie bình luận rằng bà bị mất trí nhớ."],
+      ["Some writers think that she was very ill after a terrible year.", "Một số tác giả nghĩ rằng bà rất ốm yếu sau một năm kinh khủng."],
+      ["Christie herself never made a {comment}.", "Bản thân Christie không bao giờ bình luận gì."],
+      ["In her {later} years, she wrote a long book about her life, and these eleven days are not in it.", "Những năm về sau, bà viết một cuốn sách dài về đời mình, và mười một ngày này không có trong đó."],
+      ["So nobody can say {definitely} what happened.", "Vì vậy không ai có thể nói chắc chuyện gì đã xảy ra."],
+      ["There are films and a TV {drama} or two about it, but some of them were pure {fiction}.", "Có những bộ phim và vài phim truyền hình về chuyện này, nhưng một số hoàn toàn là hư cấu."]
     ],
     [
       ["Christie and Archie were {divorced} in 1928.", "Christie và Archie ly hôn năm 1928."],
-      ["After they were {divorced}, she kept the name Christie on her books.", "Sau khi ly hôn, bà vẫn giữ cái tên Christie trên sách của mình."],
-      ["Her life was not easy, but she kept writing {anyway}.", "Cuộc sống của bà không dễ dàng, nhưng dù vậy bà vẫn tiếp tục viết."],
-      ["In 1930, she {married=marry} again, and after the {wedding}, she and her second husband, Max Mallowan, were together until her death in 1976.", "Năm 1930, bà tái hôn, và sau đám cưới, bà và người chồng thứ hai, Max Mallowan, sống bên nhau cho đến khi bà qua đời năm 1976."],
-      ["In her {later} years, she often traveled with Max to the Middle East for his work.", "Trong những năm về sau, bà thường cùng Max đến Trung Đông vì công việc của ông."],
-      ["Some of her {later} books, for example Death on the Nile, take place in countries that she visited.", "Một số cuốn sách sau này của bà, chẳng hạn Án mạng trên sông Nile, diễn ra ở những đất nước bà từng đến."],
-      ["Her first {appearance} as an {author} was in 1920, and in the end, she wrote more than 60 detective {novels=novel}.", "Lần đầu bà xuất hiện với tư cách tác giả là năm 1920, và tổng cộng bà viết hơn 60 cuốn tiểu thuyết trinh thám."],
-      ["Her books have sold more than two billion copies, and only the Bible and Shakespeare have sold more.", "Sách của bà đã bán được hơn hai tỷ bản, và chỉ có Kinh Thánh và Shakespeare bán được nhiều hơn."],
-      ["Her play The Mousetrap first came on {stage} in London in 1952.", "Vở kịch Cái bẫy chuột của bà lần đầu lên sân khấu ở London năm 1952."],
-      ["It is still on {stage} there today, and {audiences=audience} have watched it for more than seventy years.", "Đến nay vở kịch vẫn được diễn ở đó, và khán giả đã xem nó suốt hơn bảy mươi năm."],
-      ["At the end, the actors ask the {audience} not to tell anybody who the killer is.", "Cuối buổi diễn, các diễn viên đề nghị khán giả không kể cho ai biết hung thủ là ai."],
-      ["We may never know why she left in 1926, but her readers love her {anyway}.", "Có thể chúng ta sẽ không bao giờ biết vì sao bà bỏ đi năm 1926, nhưng độc giả vẫn yêu quý bà."],
-      ["One thing is {definitely} true: her own life had as much {drama} as her books.", "Có một điều chắc chắn: cuộc đời bà cũng kịch tính không kém những cuốn sách của bà."]
+      ["Life was hard, but she kept writing {anyway}.", "Cuộc sống khó khăn, nhưng bà vẫn tiếp tục viết."],
+      ["{Divorced} or not, she was Agatha Christie on every book.", "Ly hôn hay không, trên mỗi cuốn sách bà vẫn là Agatha Christie."],
+      ["In 1930, she {married=marry} again, and this {wedding} was the start of 46 years together.", "Năm 1930, bà kết hôn lần nữa, và đám cưới này mở đầu 46 năm bên nhau."],
+      ["Some of her {later} books take place in the Middle East, where her second husband worked.", "Một số cuốn sách về sau của bà lấy bối cảnh Trung Đông, nơi người chồng thứ hai làm việc."],
+      ["Her books have sold more than two billion copies.", "Sách của bà đã bán được hơn hai tỷ bản."],
+      ["Her play The Mousetrap first came on {stage} in London in 1952.", "Vở kịch Cái bẫy chuột của bà lên sân khấu London lần đầu năm 1952."],
+      ["It is still on {stage} there today.", "Tới nay nó vẫn còn diễn trên sân khấu ở đó."],
+      ["{Audiences=audience} have watched it for more than seventy years.", "Khán giả đã xem nó hơn bảy mươi năm."],
+      ["At the end, the actors ask the {audience} not to tell anybody who the killer is.", "Cuối vở, các diễn viên xin khán giả đừng kể cho ai biết hung thủ là ai."]
+    ],
+    [
+      ["Agatha Christie wrote more than 60 detective {novels=novel}, and in every one, somebody explains everything on the last pages.", "Agatha Christie viết hơn 60 tiểu thuyết trinh thám, và cuốn nào cũng có người giải thích mọi chuyện ở những trang cuối."],
+      ["But her own {drama} was as strange as one of her own {novels=novel}, and it has no last page.", "Nhưng bi kịch của chính bà thì lạ như một cuốn tiểu thuyết của bà, và nó không có trang cuối."],
+      ["Her {appearance} in that hotel was a surprise, and her silence was the bigger one.", "Việc bà xuất hiện ở khách sạn đó là một bất ngờ, và sự im lặng của bà còn bất ngờ hơn."],
+      ["We may never know the reason, but her readers love her {anyway}.", "Có thể ta sẽ không bao giờ biết lý do, nhưng độc giả vẫn yêu bà."],
+      ["It was {definitely} her best mystery, and it was not {fiction}.", "Đó chắc chắn là vụ bí ẩn hay nhất của bà, và nó không phải hư cấu."]
     ]
   ],
-  gloss: { sudden: 'bất ngờ', marriage: 'cuộc hôn nhân', mystery: 'điều bí ẩn', pilot: 'phi công', divorce: 'sự ly hôn', argument: 'trận cãi nhau', bushes: 'bụi cây', suitcase: 'va li', volunteers: 'người tình nguyện', trick: 'mánh, trò lừa', gloves: 'găng tay', medium: 'bà đồng, người gọi hồn', recognized: 'nhận ra', confused: 'bối rối', autobiography: 'tự truyện', pure: 'hoàn toàn (pure fiction = hoàn toàn hư cấu)', killer: 'kẻ giết người, hung thủ', bible: 'Kinh Thánh', eve: 'Christmas Eve = đêm Giáng sinh', mousetrap: 'cái bẫy chuột', billion: 'tỷ' },
+  gloss: { 'sudden': 'bất ngờ', 'mystery': 'điều bí ẩn', 'pilot': 'phi công', 'divorce': 'sự ly hôn', 'argument': 'trận cãi nhau', 'bushes': 'bụi cây', 'suitcase': 'va li', 'volunteers': 'người tình nguyện', 'trick': 'mánh, trò lừa', 'gloves': 'găng tay', 'medium': 'bà đồng, người gọi hồn', 'recognized': 'nhận ra', 'confused': 'bối rối', 'pure': 'hoàn toàn (pure fiction = hoàn toàn hư cấu)', 'killer': 'kẻ giết người, hung thủ', 'eve': 'Christmas Eve = đêm Giáng sinh', 'mousetrap': 'cái bẫy chuột', 'billion': 'tỷ' },
   grammar: [['past-simple', 'drove away into the dark'], ['present-perfect', 'Her books have sold more than two billion copies'], ['present-perfect-vs-past-simple', 'audiences have watched it for more than seventy years'], ['comparatives', 'as strange as one of her own novels'], ['relative-clauses', 'a person who says they can speak with the dead'], ['passive', 'Christie and Archie were divorced in 1928'], ['linking', 'but she kept writing anyway'], ['quantifiers', 'Some of her later books']],
   practiceNote: 'Câu chuyện bí ẩn có thứ tự thời gian rõ, nên phần hiểu bài có câu ghép mốc thời gian với sự kiện, câu hỏi vì sao bà dùng tên Neele, và một câu suy luận vì sao không ai biết chắc chuyện gì đã xảy ra. Từ vựng: author/novel/fiction, marry (không có with), một số từ dễ nhầm loại từ (a drive, a stay, a talk là danh từ), anyway, anywhere. Ngữ pháp: quá khứ hoàn thành trong lời kể (had died, had given), hiện tại hoàn thành với for, as … as.',
   practice: [
@@ -103,7 +117,7 @@ EI.reading({
     { t: 'mc', k: 'c:why', q: 'Why is the name “Neele” strange?', o: [['It was the family name of the woman that Archie loved.', 'Đúng: “Neele was the family name of her husband’s new love” — Nancy Neele.'], ['It was the name of a woman from South Africa.', 'Sai: “a woman from South Africa” là thân phận giả bà khai ở khách sạn; điều lạ là họ Neele trùng với người tình của chồng.'], ['It was the name of her mother.', 'Sai: bài không nêu tên mẹ bà.']], a: 0, why: 'Nancy Neele là người tình của chồng bà.', ref: 'Neele was the family name of her husband’s new love' },
     { t: 'mc', k: 'c:who', q: 'Who recognized her at the hotel?', o: [['A musician in the hotel’s band', 'Đúng: “A musician in the hotel’s band recognized her”.'], ['Archie, who was looking for her', 'Sai: Archie đến SAU, khi cảnh sát báo cho ông.'], ['Arthur Conan Doyle', 'Sai: ông đưa găng tay cho bà đồng; bài không nói ông đến khách sạn.']], a: 0, why: 'Một nhạc công trong ban nhạc khách sạn nhận ra bà.', ref: 'A musician in the hotel’s band recognized her' },
     { t: 'mc', k: 'c:tf', q: 'True or false? “At the hotel, Christie used a false name.”', o: [['True', 'Đúng: bà dùng tên Theresa Neele, trùng họ với người tình của chồng.'], ['False', 'Sai: câu này đúng với bài. Bà dùng tên Theresa Neele, trùng họ với người tình của chồng.']], a: 0, why: 'Bà dùng tên Theresa Neele, trùng họ với người tình của chồng.', ref: 'At the hotel, Christie had given her name as Theresa Neele, a woman from South Africa.' },
-    { t: 'mc', k: 'c:infer', q: 'Why can nobody say definitely what happened?', o: [['Christie never explained it, and people had different ideas.', 'Đúng: Archie nói bà mất trí nhớ, người khác nghĩ bà bị bệnh, còn bà “never made a comment on it”.'], ['Archie said that she had lost her memory, so everybody agreed.', 'Sai: đó chỉ là lời Archie; nhiều người có giả thuyết khác, và bà không bao giờ xác nhận.'], ['Her autobiography tells a different story from Archie’s.', 'Sai: tự truyện của bà “does not say anything about these eleven days”.']], a: 0, why: 'Archie nói bà mất trí nhớ, người khác có giả thuyết khác, còn bà không bao giờ kể.', ref: 'So nobody can say definitely what happened.' },
+    { t: 'mc', k: 'c:infer', q: 'Why can nobody say definitely what happened?', o: [['Christie never explained it, and people had different ideas.', 'Đúng: Archie nói bà mất trí nhớ, người khác nghĩ bà bị bệnh, còn bà “Christie herself never made a comment”.'], ['Archie said that she had lost her memory, so everybody agreed.', 'Sai: đó chỉ là lời Archie; nhiều người có giả thuyết khác, và bà không bao giờ xác nhận.'], ['Her autobiography tells a different story from Archie’s.', 'Sai: tự truyện của bà “these eleven days are not in it”.']], a: 0, why: 'Archie nói bà mất trí nhớ, người khác có giả thuyết khác, còn bà không bao giờ kể.', ref: 'So nobody can say definitely what happened.' },
     { t: 'dict', k: 'c:listen', a: 'Nobody could find her anywhere.', why: 'could find không đọc rõ d: /kʊd faɪnd/; anywhere /ˈeniwer/.' },
     { t: 'mc', k: 'w:marry', q: 'In 1914, she ______ Archie Christie.', o: [['married', 'Đúng: marry + người, không có giới từ.'], ['married with', 'Sai: lỗi dịch “cưới VỚI”. marry đi thẳng với người; nếu dùng be married thì là be married TO somebody.'], ['was marry', 'Sai: sau was không dùng V nguyên mẫu; quá khứ của marry là married.']], a: 0, why: 'marry somebody (không có with).', ref: 'She married Archie Christie' },
     { t: 'mc', k: 'w:fiction', q: 'Stories about people and events that are not real are ______.', o: [['fiction', 'Đúng: fiction = truyện hư cấu, chuyện không có thật.'], ['drama', 'Sai: drama là kịch, phim truyền hình — một hình thức kể chuyện, có thể kể chuyện thật; truyện không có thật nói chung là fiction.'], ['comments', 'Sai: comment = lời nhận xét.']], a: 0, why: 'fiction = truyện hư cấu.', ref: 'some of them were pure fiction' },
@@ -123,6 +137,6 @@ EI.reading({
     { t: 'History Hit — The Enduring Mystery of Agatha Christie’s Disappearance', u: 'https://www.historyhit.com/?p=5184610' },
     { t: 'Countryfile — Agatha Christie’s disappearance', u: 'https://www.countryfile.com/famous-people/agatha-christie-disappearance' }
   ],
-  note: 'Hai nguồn: tối 3/12/1926 rời nhà ở Sunningdale, mất tích 11 ngày (History Hit), xe tìm thấy hôm sau (cả hai; Countryfile: Newlands Corner, khoảng 15 dặm, 4/12); cảnh sát tìm dưới hồ Silent Pool (cả hai); tìm thấy ở khách sạn Swan Hydro tại Harrogate, tên Theresa Neele/Neale (cả hai); lời giải thích mất trí nhớ (cả hai). Một nguồn (History Hit): Archie đòi ly hôn tháng 8/1926 vì Nancy Neele, cãi nhau rồi đi nghỉ với bạn; để con gái ở nhà; xe lao vào bụi cây, đèn sáng, áo khoác và va li; tin đồn Archie giết bà; Conan Doyle đưa găng tay cho bà đồng; khoảng 10 ngày ở khách sạn; bà có vẻ bối rối khi Archie đến; mẹ bà mới mất, hôn nhân đổ vỡ; tự truyện không nhắc chuyện này; tác phẩm đầu tiên khoảng năm năm trước; chỉ Kinh Thánh và Shakespeare bán chạy hơn. Một nguồn (Countryfile): hơn 1.000 cảnh sát, khoảng 15.000 tình nguyện viên, máy bay; trò chuyện với khách khác về vụ mất tích; nhạc công banjo nhận ra bà; tìm thấy 14/12; ly hôn 1928; tái hôn với Max Mallowan. Kiến thức phổ thông, không lấy từ các nguồn trên: bà 36 tuổi; cưới Archie (phi công) đêm Giáng sinh 1914; mẹ mất đầu năm 1926; giả thuyết “mánh để bán sách”; tái hôn năm 1930, sống với Max đến khi mất năm 1976, theo Max đến Trung Đông; Death on the Nile; tác phẩm đầu tiên năm 1920; hơn 60 tiểu thuyết trinh thám, hơn hai tỷ bản; The Mousetrap từ 1952 và lời đề nghị khán giả giữ bí mật; phim và phim truyền hình về vụ mất tích.',
+  note: 'RETOLD 2026-12-26: kể lại thành chuyện từ các nguồn đã ghi, không thêm chi tiết ngoài nguồn. Hai nguồn: tối 3/12/1926 rời nhà ở Sunningdale, mất tích 11 ngày (History Hit), xe tìm thấy hôm sau (cả hai; Countryfile: Newlands Corner, khoảng 15 dặm, 4/12); cảnh sát tìm dưới hồ Silent Pool (cả hai); tìm thấy ở khách sạn Swan Hydro tại Harrogate, tên Theresa Neele/Neale (cả hai); lời giải thích mất trí nhớ (cả hai). Một nguồn (History Hit): Archie đòi ly hôn tháng 8/1926 vì Nancy Neele, cãi nhau rồi đi nghỉ với bạn; để con gái ở nhà; xe lao vào bụi cây, đèn sáng, áo khoác và va li; tin đồn Archie giết bà; Conan Doyle đưa găng tay cho bà đồng; khoảng 10 ngày ở khách sạn; bà có vẻ bối rối khi Archie đến; mẹ bà mới mất, hôn nhân đổ vỡ; tự truyện không nhắc chuyện này; tác phẩm đầu tiên khoảng năm năm trước; chỉ Kinh Thánh và Shakespeare bán chạy hơn. Một nguồn (Countryfile): hơn 1.000 cảnh sát, khoảng 15.000 tình nguyện viên, máy bay; trò chuyện với khách khác về vụ mất tích; nhạc công banjo nhận ra bà; tìm thấy 14/12; ly hôn 1928; tái hôn với Max Mallowan. Kiến thức phổ thông, không lấy từ các nguồn trên: bà 36 tuổi; cưới Archie (phi công) đêm Giáng sinh 1914; mẹ mất đầu năm 1926; giả thuyết “mánh để bán sách”; tái hôn năm 1930, sống với Max đến khi mất năm 1976, theo Max đến Trung Đông; Death on the Nile; tác phẩm đầu tiên năm 1920; hơn 60 tiểu thuyết trinh thám, hơn hai tỷ bản; The Mousetrap từ 1952 và lời đề nghị khán giả giữ bí mật; phim và phim truyền hình về vụ mất tích.',
   verified: '2026-11-13'
 });

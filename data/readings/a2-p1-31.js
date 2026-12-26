@@ -21,7 +21,7 @@ request|n|/rɪˈkwest/|the act of asking for something in a polite or formal way
 `);
 
 EI.reading({
-  id: 'a2-p1-31', level: 'A2', pass: 1, n: 31,
+  id: 'a2-p1-31', level: 'A2', pass: 1, n: 31, rev: 2,
   title: 'One Day, Two Concerts, the Whole World',
   image: { q: 'Live Aid 1985 Wembley', auto: true },
   topic: 'culture', era: '1985', year: 1985, region: 'England & USA',
@@ -29,71 +29,78 @@ EI.reading({
   targets: ['charity', 'pop', 'perform', 'singing', 'promise', 'available', 'seat', 'musical', 'instrument', 'start', 'double', 'as', 'all', 'free', 'excellent', 'role', 'strategy', 'request'],
   text: [
     [
-      ["On Saturday, July 13, 1985, about 1.9 billion people in about 150 countries watched the same thing on TV: a {pop} concert.", "Thứ Bảy, ngày 13 tháng 7 năm 1985, khoảng 1,9 tỷ người ở khoảng 150 nước cùng xem một thứ trên TV: một buổi hòa nhạc pop."],
-      ["In fact, it was a {double} concert, one in London and one in Philadelphia, in the United States.", "Thật ra đó là một buổi hòa nhạc đôi, một ở London và một ở Philadelphia, nước Mỹ."],
-      ["Its name was Live Aid, and it was for {charity}.", "Nó tên là Live Aid, và nó được tổ chức để làm từ thiện."]
+      ["In 1984, the Irish singer Bob Geldof saw TV news about a terrible famine in Ethiopia.", "Năm 1984, ca sĩ người Ireland Bob Geldof xem tin trên ti vi về một nạn đói khủng khiếp ở Ethiopia."],
+      ["Millions of people had nothing to eat.", "Hàng triệu người không có gì để ăn."],
+      ["Many people feel sad, and then they change the channel.", "Nhiều người thấy buồn, rồi họ chuyển kênh."],
+      ["Geldof wrote a song.", "Geldof viết một bài hát."],
+      ["Many famous {pop} singers recorded it with him, for {charity}, and it made £8 million.", "Nhiều ca sĩ nhạc pop nổi tiếng thu âm bài đó cùng ông, để làm từ thiện, và nó thu được 8 triệu bảng."],
+      ["That is an {excellent} result, but it was only the {start}.", "Đó là kết quả tuyệt vời, nhưng mới chỉ là khởi đầu."]
     ],
     [
-      ["The idea came in 1984, when the Irish singer Bob Geldof saw TV news about a terrible famine in Ethiopia.", "Ý tưởng bắt đầu năm 1984, khi ca sĩ người Ireland Bob Geldof xem bản tin truyền hình về nạn đói khủng khiếp ở Ethiopia."],
-      ["Millions of people there did not have enough food.", "Hàng triệu người ở đó không có đủ thức ăn."],
-      ["With Midge Ure, another {musician}, Geldof wrote a song, “Do They Know It’s Christmas?”", "Cùng với Midge Ure, một nhạc sĩ khác, Geldof viết bài hát “Do They Know It’s Christmas?”."],
-      ["Many famous {pop} singers recorded it together under the name Band Aid.", "Nhiều ca sĩ nhạc pop nổi tiếng cùng thu âm bài hát với tên nhóm Band Aid."],
-      ["The song was an {excellent} success: it was number one in Britain for five weeks and made £8 million for {charity}.", "Bài hát thành công rực rỡ: nó đứng đầu bảng xếp hạng ở Anh trong năm tuần và quyên được 8 triệu bảng cho từ thiện."],
-      ["But Geldof wanted more, so he {organized=organize} a huge concert, and Ure had a big {role} in it too.", "Nhưng Geldof muốn nhiều hơn, nên ông tổ chức một buổi hòa nhạc khổng lồ, và Ure cũng đóng vai trò lớn trong đó."],
-      ["According to some people, the singer Boy George also had a {role}: he had the first idea.", "Theo một số người, ca sĩ Boy George cũng có một vai trò: ông là người đầu tiên nảy ra ý tưởng."],
-      ["They had only about ten weeks to plan it.", "Họ chỉ có khoảng mười tuần để lên kế hoạch."]
+      ["Now he wanted a {pop} concert, with stars from {all} over the world.", "Giờ ông muốn một buổi hòa nhạc pop, với các ngôi sao từ khắp thế giới."],
+      ["In fact, it was a {double} concert: one in London and one in Philadelphia, on the same day, July 13, 1985.", "Thật ra đó là một buổi hòa nhạc kép: một ở London và một ở Philadelphia, trong cùng một ngày, 13 tháng 7 năm 1985."],
+      ["He and his friend Midge Ure had only about ten weeks to plan it.", "Ông và bạn mình, Midge Ure, chỉ có khoảng mười tuần để chuẩn bị."],
+      ["How do you get the biggest stars in the world so fast?", "Làm sao mời được những ngôi sao lớn nhất thế giới nhanh như vậy?"],
+      ["Geldof’s {strategy} was clever and a little dishonest.", "Chiến lược của Geldof thông minh và hơi thiếu trung thực."],
+      ["He told some artists that other big names had already said yes.", "Ông nói với một số nghệ sĩ rằng những tên tuổi lớn khác đã đồng ý."],
+      ["This was not true.", "Điều đó không đúng."],
+      ["It was a dangerous {strategy}, and it worked: 75 acts came to {perform}, and they played {free}.", "Đó là một chiến lược nguy hiểm, và nó thành công: 75 tiết mục tới biểu diễn, và tất cả đều chơi miễn phí."],
+      ["Geldof {promised=promise} them that there would be only one Live Aid.", "Geldof hứa với họ rằng sẽ chỉ có một Live Aid duy nhất."]
     ],
     [
-      ["How do you get the biggest stars in the world to {perform} on one day?", "Làm sao để đưa những ngôi sao lớn nhất thế giới đến biểu diễn trong cùng một ngày?"],
-      ["Geldof’s {strategy} was clever and a little dishonest.", "Chiến lược của Geldof khéo léo và hơi thiếu trung thực."],
-      ["He told some artists that other big names had already said yes, when this was not true.", "Ông nói với một số nghệ sĩ rằng những tên tuổi lớn khác đã nhận lời, dù điều đó không đúng."],
-      ["It was a risky {strategy}, but in the end, 75 acts {performed=perform} at the two concerts.", "Đó là một chiến lược mạo hiểm, nhưng cuối cùng có 75 tiết mục biểu diễn ở hai buổi hòa nhạc."],
-      ["The artists played {free}, and from the {start}, Geldof {promised=promise} them that there would be only one Live Aid.", "Các nghệ sĩ biểu diễn không lấy tiền, và ngay từ đầu, Geldof hứa với họ rằng sẽ chỉ có một Live Aid duy nhất."],
-      ["That {promise} did not last forever: in 2005, a DVD of the concerts came out.", "Lời hứa ấy không giữ được mãi: năm 2005, đĩa DVD ghi hình các buổi hòa nhạc được phát hành."]
+      ["At 12 o’clock, the London concert began, with 72,000 people in the stadium.", "Lúc 12 giờ, buổi diễn ở London bắt đầu, với 72.000 người trong sân vận động."],
+      ["Philadelphia had 90,000.", "Philadelphia có 90.000."],
+      ["Not many tickets were {available}: the organizers could sell every {seat} several times.", "Không còn nhiều vé: ban tổ chức có thể bán mỗi ghế vài lần."],
+      ["A {seat} in Philadelphia cost $35 or $50.", "Một chỗ ngồi ở Philadelphia giá 35 hoặc 50 đô la."],
+      ["People at home watched {free} on TV.", "Người ở nhà xem miễn phí trên ti vi."],
+      ["Satellites made the show {available} in about 150 countries, and about 1.9 billion people watched it.", "Vệ tinh đưa chương trình tới khoảng 150 nước, và khoảng 1,9 tỷ người đã xem."],
+      ["It was very hot in America.", "Ở Mỹ trời rất nóng."],
+      ["{As} the heat was so strong, people sprayed water on the crowd.", "Vì trời quá nóng, người ta phun nước lên đám đông."]
     ],
     [
-      ["The London concert began at 12 o’clock at Wembley Stadium, with 72,000 people.", "Buổi hòa nhạc ở London bắt đầu lúc 12 giờ trưa tại sân vận động Wembley, với 72.000 khán giả."],
-      ["In Philadelphia, 90,000 people were in JFK Stadium.", "Ở Philadelphia, có 90.000 người trong sân vận động JFK."],
-      ["Not many tickets were {available}: the organizers could sell every ticket several times.", "Không có nhiều vé: ban tổ chức có thể bán hết số vé nhiều lần."],
-      ["In London, a ticket cost £5, plus a £20 gift for {charity}.", "Ở London, một vé giá 5 bảng, cộng thêm 20 bảng quyên góp cho từ thiện."],
-      ["In Philadelphia, a {seat} cost $35, and some {seats=seat} cost $50.", "Ở Philadelphia, một chỗ ngồi giá 35 đô la, và một số chỗ giá 50 đô la."],
-      ["Prince Charles and Princess Diana watched from special {seats=seat} out of the sun.", "Thái tử Charles và Công nương Diana xem từ những chỗ ngồi đặc biệt có mái che nắng."],
-      ["People at home watched {free} on TV.", "Người ở nhà xem miễn phí trên TV."],
-      ["In London, the band Status Quo {performed=perform} first, with the song “Rockin’ All Over the World.”", "Ở London, ban nhạc Status Quo biểu diễn đầu tiên, với ca khúc “Rockin’ All Over the World”."],
-      ["In Philadelphia, it was very hot, more than 35°C.", "Ở Philadelphia, trời rất nóng, hơn 35 độ C."],
-      ["{As} the heat was so strong, people sprayed water on the crowd.", "Vì trời quá nóng, người ta phun nước vào đám đông."],
-      ["Paul McCartney had a problem: for two minutes, nobody could hear his {singing}, because his microphone did not work.", "Paul McCartney gặp sự cố: trong hai phút, không ai nghe thấy tiếng hát của ông, vì micro không hoạt động."],
-      ["Then David Bowie, Geldof and others came onto the {stage} to help him.", "Sau đó David Bowie, Geldof và những người khác lên sân khấu để giúp ông."]
+      ["With so many artists on one day, something always goes wrong.", "Với nhiều nghệ sĩ như vậy trong một ngày, thế nào cũng có chuyện trục trặc."],
+      ["Paul McCartney began to sing, but for two minutes, nobody could hear his {singing}.", "Paul McCartney bắt đầu hát, nhưng suốt hai phút, không ai nghe thấy tiếng hát của ông."],
+      ["His microphone was not working.", "Micro của ông không hoạt động."],
+      ["Then David Bowie, Geldof and others came onto the stage to help him.", "Rồi David Bowie, Geldof và những người khác bước lên sân khấu để giúp ông."]
     ],
     [
-      ["The drummer and singer Phil Collins did something special: he {performed=perform} in both cities on the same day.", "Tay trống kiêm ca sĩ Phil Collins làm một việc đặc biệt: ông biểu diễn ở cả hai thành phố trong cùng một ngày."],
-      ["He played at Wembley at about 3 p.m. and then flew across the Atlantic on Concorde, a very fast plane.", "Ông chơi ở Wembley lúc khoảng 3 giờ chiều rồi bay qua Đại Tây Dương trên Concorde, một loại máy bay rất nhanh."],
-      ["At 8 p.m. he played again in Philadelphia.", "Lúc 8 giờ tối, ông chơi tiếp ở Philadelphia."],
-      ["In this way, he gave a {double} show on two sides of the ocean.", "Bằng cách này, ông có một buổi diễn đôi ở hai bờ đại dương."],
-      ["Because of the heat, he made a mistake on his {instrument}, the piano.", "Vì nóng, ông chơi sai một chỗ trên nhạc cụ của mình, cây đàn piano."],
-      ["In Philadelphia, he also played the drums, a second {instrument}, with the band Led Zeppelin.", "Ở Philadelphia, ông còn chơi trống, nhạc cụ thứ hai, cùng ban nhạc Led Zeppelin."],
-      ["Many people think that the best {musical} moment of the day came from the band Queen.", "Nhiều người cho rằng khoảnh khắc âm nhạc hay nhất trong ngày thuộc về ban nhạc Queen."],
-      ["Their 21 minutes on {stage} were {excellent}, and some people call it the greatest live show in history.", "21 phút trên sân khấu của họ thật xuất sắc, và một số người gọi đó là buổi diễn trực tiếp hay nhất mọi thời đại."],
-      ["The two concerts ended with {singing} together: “Do They Know It’s Christmas?” in London and “We Are the World” in America.", "Hai buổi hòa nhạc kết thúc bằng màn đồng ca: “Do They Know It’s Christmas?” ở London và “We Are the World” ở Mỹ."],
-      ["It was one of the biggest {musical} events in history.", "Đó là một trong những sự kiện âm nhạc lớn nhất lịch sử."]
+      ["And then there was Phil Collins.", "Và rồi có Phil Collins."],
+      ["He wanted to {perform} in both cities.", "Ông muốn biểu diễn ở cả hai thành phố."],
+      ["He played in London at about 3 p.m., and then he flew across the Atlantic on Concorde, a very fast plane.", "Ông diễn ở London lúc khoảng 3 giờ chiều, rồi bay qua Đại Tây Dương trên chiếc Concorde rất nhanh."],
+      ["At 8 p.m., he was on the stage in Philadelphia.", "Lúc 8 giờ tối, ông đã ở trên sân khấu Philadelphia."],
+      ["So he {performed=perform} in both cities on the same day, a {double} show on two sides of an ocean.", "Vậy là ông biểu diễn ở cả hai thành phố trong cùng một ngày, một buổi diễn kép ở hai bờ đại dương."],
+      ["Because of the heat, he made a mistake on his {instrument}, the piano.", "Vì trời nóng, ông đánh sai trên nhạc cụ của mình, cây đàn piano."],
+      ["Then he took a second {instrument}, the drums, and played with Led Zeppelin.", "Rồi ông chuyển sang nhạc cụ thứ hai, bộ trống, và chơi cùng ban Led Zeppelin."],
+      ["But many people say that the best {musical} moment of the day was in London.", "Nhưng nhiều người nói khoảnh khắc âm nhạc hay nhất trong ngày là ở London."],
+      ["The band Queen had only 21 minutes, and some people call it the greatest live show in history.", "Ban nhạc Queen chỉ có 21 phút, và có người gọi đó là buổi diễn trực tiếp hay nhất lịch sử."],
+      ["It was {excellent} music on a very long day.", "Đó là âm nhạc tuyệt vời trong một ngày rất dài."]
     ],
     [
-      ["At the {start}, the money came in slowly: after about seven hours, there was only about £1.2 million.", "Lúc đầu, tiền đến chậm: sau khoảng bảy giờ, mới chỉ có khoảng 1,2 triệu bảng."],
-      ["{As} this was not enough, Geldof went on BBC television with a {request}.", "Vì như vậy là chưa đủ, Geldof lên đài truyền hình BBC với một lời đề nghị."],
-      ["His {request} was simple: do not go to the {pub} tonight, and give the money to Ethiopia.", "Lời đề nghị của ông rất đơn giản: tối nay đừng đi quán, hãy gửi số tiền ấy cho Ethiopia."],
-      ["People {all} over the world called with gifts.", "Người dân khắp thế giới gọi điện quyên góp."],
-      ["The biggest gift was £1 million from Mohammed bin Rashid Al Maktoum of Dubai, who {promised=promise} it in a phone call with Geldof.", "Món quà lớn nhất là 1 triệu bảng của Mohammed bin Rashid Al Maktoum ở Dubai, người hứa tặng số tiền ấy trong một cuộc điện thoại với Geldof."],
-      ["In the end, Live Aid made about £40 million on the day, more than £100 million in today’s money.", "Cuối cùng, Live Aid quyên được khoảng 40 triệu bảng trong ngày, tương đương hơn 100 triệu bảng theo giá trị tiền ngày nay."],
-      ["Satellites made the concerts {available} to people {all} over the world, and they showed that {pop} music can help people far away.", "Vệ tinh đưa các buổi hòa nhạc đến với mọi người khắp thế giới, và chúng cho thấy nhạc pop có thể giúp đỡ những người ở rất xa."]
+      ["Music was only a part of the plan.", "Âm nhạc chỉ là một phần của kế hoạch."],
+      ["At the {start}, the money came in very slowly.", "Lúc đầu, tiền về rất chậm."],
+      ["After seven hours, there was only about £1.2 million.", "Sau bảy giờ, mới có khoảng 1,2 triệu bảng."],
+      ["{As} this was not enough, Geldof went on TV with a {request}.", "Vì chừng đó chưa đủ, Geldof lên truyền hình với một lời kêu gọi."],
+      ["His {request} was simple: do not go to the pub tonight, and give us your money.", "Lời kêu gọi của ông rất đơn giản: tối nay đừng tới quán rượu, và hãy đưa tiền cho chúng tôi."],
+      ["Then people {all} over the world called with gifts.", "Rồi người khắp thế giới gọi tới để đóng góp."],
+      ["The biggest gift was £1 million from a man in Dubai, who {promised=promise} it in a phone call.", "Món quà lớn nhất là 1 triệu bảng từ một người ở Dubai, ông hứa tặng qua điện thoại."]
+    ],
+    [
+      ["The day ended with {singing}, in both cities, and everybody was on the stage.", "Ngày hôm đó kết thúc bằng tiếng hát, ở cả hai thành phố, và mọi người đều lên sân khấu."],
+      ["Live Aid made about £40 million for {charity}.", "Live Aid thu được khoảng 40 triệu bảng cho từ thiện."],
+      ["It was one of the biggest {musical} events in history, and many people had a {role} in it.", "Đó là một trong những sự kiện âm nhạc lớn nhất lịch sử, và nhiều người đã có vai trò trong đó."],
+      ["And the {promise} that there would be only one?", "Còn lời hứa rằng sẽ chỉ có một lần duy nhất?"],
+      ["That {promise} did not last forever: in 2005, a DVD of the concerts came out.", "Lời hứa đó không giữ được mãi: năm 2005, một DVD của các buổi hòa nhạc ra mắt."],
+      ["Now you can watch it again, and see who really had the biggest {role} that day.", "Giờ bạn có thể xem lại, và xem ai mới thật sự có vai trò lớn nhất hôm đó."],
+      ["Perhaps it was the people at home with a phone in their hand.", "Có lẽ đó là những người ở nhà với chiếc điện thoại trên tay."]
     ]
   ],
-  gloss: { forever: 'mãi mãi', plus: 'cộng thêm', irish: 'người Ireland', famine: 'nạn đói', ethiopia: 'Ethiopia (nước ở châu Phi)', dishonest: 'không trung thực', risky: 'mạo hiểm', acts: 'tiết mục, nghệ sĩ biểu diễn', stadium: 'sân vận động', prince: 'hoàng tử, thái tử', princess: 'công chúa, công nương', sprayed: 'phun', microphone: 'micro', drummer: 'tay trống', drums: 'bộ trống', atlantic: 'Đại Tây Dương', satellites: 'vệ tinh', billion: 'tỷ', organizers: 'ban tổ chức' },
+  gloss: { 'forever': 'mãi mãi', 'irish': 'người Ireland', 'famine': 'nạn đói', 'ethiopia': 'Ethiopia (nước ở châu Phi)', 'dishonest': 'không trung thực', 'acts': 'tiết mục, nghệ sĩ biểu diễn', 'stadium': 'sân vận động', 'sprayed': 'phun', 'microphone': 'micro', 'drums': 'bộ trống', 'atlantic': 'Đại Tây Dương', 'satellites': 'vệ tinh', 'billion': 'tỷ', 'organizers': 'ban tổ chức' },
   grammar: [['past-simple', 'flew across the Atlantic on Concorde'], ['relative-clauses', 'who promised it in a phone call'], ['comparatives', 'The biggest gift was £1 million'], ['quantifiers', 'Not many tickets were available'], ['will-vs-going-to', 'there would be only one Live Aid'], ['purpose-and-patterns', 'came onto the stage to help him'], ['linking', 'As the heat was so strong'], ['modals-obligation', 'nobody could hear his singing']],
   practiceNote: 'Bài nhiều chi tiết và con số, nên phần hiểu bài có câu ghép con số với ý nghĩa, câu về Phil Collins và câu suy luận vì sao Geldof lên TV. Từ vựng: perform, promise (keep/break a promise), as = because, free (không trả tiền), request FOR, role. Ngữ pháp: so sánh nhất, mệnh đề quan hệ với who, as = because, would trong lời nói gián tiếp.',
   practice: [
     { t: 'mc', k: 'c:main', q: 'What is the story mainly about?', o: [['Live Aid, two charity concerts on one day in 1985 that people watched all over the world', 'Đúng: “a double concert, one in London and one in Philadelphia”, khoảng 1,9 tỷ người xem.'], ['The song “Do They Know It’s Christmas?” and the lives of the famous singers of Band Aid', 'Sai vì chỉ đúng một phần: bài hát là bước đầu (đoạn 2); phần lớn bài kể về hai buổi hòa nhạc.'], ['Queen’s show at Wembley', 'Sai: Queen chỉ là một khoảnh khắc nổi bật của ngày hôm đó.']], a: 0, why: 'Hai buổi hòa nhạc từ thiện ở London và Philadelphia, khoảng 1,9 tỷ người xem.', ref: 'it was a double concert' },
-    { t: 'mc', k: 'c:why', q: 'Why did Geldof start Band Aid and Live Aid?', o: [['He saw TV news about a famine in Ethiopia.', 'Đúng: “The idea came in 1984, when… Bob Geldof saw TV news about a terrible famine in Ethiopia.”'], ['He wanted to sell more tickets.', 'Sai: vé rất ít và tiền thu được dành cho từ thiện; mục đích là giúp người dân Ethiopia.'], ['Boy George asked him to do it for some friends.', 'Sai: bài chỉ nói “According to some people” Boy George có ý tưởng đầu tiên — không chắc chắn, và không phải lý do Geldof nêu.']], a: 0, why: 'Năm 1984, ông xem bản tin về nạn đói ở Ethiopia.', ref: 'saw TV news about a terrible famine in Ethiopia' },
-    { t: 'mc', k: 'c:strategy', q: 'What was Geldof’s strategy to get stars to perform?', o: [['He told some artists that other big names had already said yes.', 'Đúng: “when this was not true” — vì thế bài gọi chiến lược này là “a little dishonest”.'], ['He paid every artist a lot of money, and he paid them early.', 'Sai: ngược lại — “The artists played free.”'], ['He asked the BBC to choose the artists.', 'Sai: BBC chỉ xuất hiện khi Geldof lên TV kêu gọi quyên góp.']], a: 0, why: 'Ông nói với một số nghệ sĩ rằng những tên tuổi lớn khác đã đồng ý, dù chưa đúng.', ref: 'He told some artists that other big names had already said yes' },
+    { t: 'mc', k: 'c:why', q: 'Why did Geldof start Band Aid and Live Aid?', o: [['He saw TV news about a famine in Ethiopia.', 'Đúng: “In 1984, the Irish singer Bob Geldof saw TV news about a terrible famine in Ethiopia.”'], ['He wanted to sell more tickets.', 'Sai: vé rất ít và tiền thu được dành cho từ thiện; mục đích là giúp người dân Ethiopia.'], ['Boy George asked him to do it for some friends.', 'Sai: bài không nhắc tới Boy George; lý do là bản tin về nạn đói.']], a: 0, why: 'Năm 1984, ông xem bản tin về nạn đói ở Ethiopia.', ref: 'saw TV news about a terrible famine in Ethiopia' },
+    { t: 'mc', k: 'c:strategy', q: 'What was Geldof’s strategy to get stars to perform?', o: [['He told some artists that other big names had already said yes.', 'Đúng: “This was not true.” — vì thế bài gọi chiến lược này là “a little dishonest”.'], ['He paid every artist a lot of money, and he paid them early.', 'Sai: ngược lại — “they played free”'], ['He asked the BBC to choose the artists.', 'Sai: BBC chỉ xuất hiện khi Geldof lên TV kêu gọi quyên góp.']], a: 0, why: 'Ông nói với một số nghệ sĩ rằng những tên tuổi lớn khác đã đồng ý, dù chưa đúng.', ref: 'He told some artists that other big names had already said yes' },
     { t: 'match', k: 'c:numbers', q: 'Match each number with what it shows.', pairs: [['1.9 billion', 'people who watched on TV'], ['75', 'acts at the two concerts'], ['21 minutes', 'Queen’s time on stage'], ['£40 million', 'money on the day']], why: 'Các con số trong bài.' },
     { t: 'mc', k: 'c:who', q: 'What was special about Phil Collins?', o: [['He performed in London and Philadelphia on the same day.', 'Đúng: chơi ở Wembley khoảng 3 giờ chiều, bay Concorde, rồi chơi ở Philadelphia lúc 8 giờ tối.'], ['He organized Live Aid together with the BBC in London.', 'Sai: người tổ chức là Geldof, cùng Midge Ure.'], ['He gave £1 million.', 'Sai: món quà một triệu bảng là của Mohammed bin Rashid Al Maktoum ở Dubai.']], a: 0, why: 'Ông chơi ở Wembley, bay Concorde qua Đại Tây Dương, rồi chơi ở Philadelphia.', ref: 'he performed in both cities on the same day' },
     { t: 'mc', k: 'c:tf', q: 'True or false? “Geldof kept his promise: there was never a DVD of Live Aid.”', o: [['True', 'Sai: lời hứa “did not last forever: in 2005, a DVD of the concerts came out.”'], ['False', 'Đúng: hai mươi năm sau, năm 2005, DVD vẫn ra đời.']], a: 1, why: 'Các nghệ sĩ biểu diễn không lấy tiền.', ref: 'That promise did not last forever: in 2005, a DVD of the concerts came out.' },
@@ -117,6 +124,6 @@ EI.reading({
     { t: 'Saga Magazine — Live Aid at 40: facts and figures from that historic day', u: 'https://www.saga.co.uk/magazine/entertainment/live-aid-at-40' },
     { t: 'Britannica — Live Aid', u: 'https://www.britannica.com/event/Live-Aid' }
   ],
-  note: 'Phần lớn chi tiết theo Saga Magazine (một nguồn): ngày 13/7/1985; Geldof và Ure tổ chức, Boy George có ý tưởng đầu tiên; khoảng 10 tuần chuẩn bị; Band Aid 1984, đứng đầu năm tuần, 8 triệu bảng; chiến lược “nói dối” để mời nghệ sĩ; lời hứa chỉ có một lần, DVD năm 2005; 72.000 và 90.000 khán giả; giá vé; có thể bán hết nhiều lần; 75 tiết mục; Status Quo mở màn; nóng hơn 35°C, phun nước vào khán giả; Thái tử Charles và Công nương Diana; micro của McCartney hỏng hai phút; Phil Collins diễn ở cả hai nơi, bay Concorde, chơi sai piano vì nóng; Queen 21 phút; hai bài kết thúc; 1,2 triệu bảng sau khoảng bảy giờ, lời kêu gọi đừng đi pub; 1 triệu bảng của Al Maktoum qua điện thoại; khoảng 40 triệu bảng (hơn 100 triệu theo giá nay); 1,9 tỷ người xem, khoảng 150 nước, vệ tinh. Britannica: trang tham khảo chung về Live Aid (không mở được nội dung chi tiết trong phiên này). Kiến thức phổ thông, không lấy từ các nguồn trên: Geldof là người Ireland, xem bản tin về nạn đói năm 1984; ngày 13/7/1985 là thứ Bảy; Geldof và Ure viết bài hát; các nghệ sĩ không lấy tiền; người ở nhà xem miễn phí; Collins chơi trống với Led Zeppelin ở Philadelphia.',
+  note: 'RETOLD 2026-12-26: kể lại thành chuyện từ các nguồn đã ghi, không thêm chi tiết ngoài nguồn. Phần lớn chi tiết theo Saga Magazine (một nguồn): ngày 13/7/1985; Geldof và Ure tổ chức, Boy George có ý tưởng đầu tiên; khoảng 10 tuần chuẩn bị; Band Aid 1984, đứng đầu năm tuần, 8 triệu bảng; chiến lược “nói dối” để mời nghệ sĩ; lời hứa chỉ có một lần, DVD năm 2005; 72.000 và 90.000 khán giả; giá vé; có thể bán hết nhiều lần; 75 tiết mục; Status Quo mở màn; nóng hơn 35°C, phun nước vào khán giả; Thái tử Charles và Công nương Diana; micro của McCartney hỏng hai phút; Phil Collins diễn ở cả hai nơi, bay Concorde, chơi sai piano vì nóng; Queen 21 phút; hai bài kết thúc; 1,2 triệu bảng sau khoảng bảy giờ, lời kêu gọi đừng đi pub; 1 triệu bảng của Al Maktoum qua điện thoại; khoảng 40 triệu bảng (hơn 100 triệu theo giá nay); 1,9 tỷ người xem, khoảng 150 nước, vệ tinh. Britannica: trang tham khảo chung về Live Aid (không mở được nội dung chi tiết trong phiên này). Kiến thức phổ thông, không lấy từ các nguồn trên: Geldof là người Ireland, xem bản tin về nạn đói năm 1984; ngày 13/7/1985 là thứ Bảy; Geldof và Ure viết bài hát; các nghệ sĩ không lấy tiền; người ở nhà xem miễn phí; Collins chơi trống với Led Zeppelin ở Philadelphia.',
   verified: '2026-11-13'
 });

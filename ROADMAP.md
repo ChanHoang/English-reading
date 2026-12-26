@@ -240,3 +240,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.57** (2026-12-26): Listen and compare đổi những từ nhỏ như before/after, can/cannot nên phải nghe mới biết; bước Grammar và bước viết gọn hơn; trang Sentence frames mở nhanh hơn.
 - **v0.58** (2026-12-26): mười bài A2 đầu lộ trình được kể lại thành chuyện, câu ngắn và tự nhiên hơn (cái búa ở Hoxne, ngày 30 tháng 2, hội trường mang tên côn trùng, Velcro, Teyuna, giọt hắc ín, Bayeux, bóng rổ, N’Ko, Voyager).
 - **v0.59** (2026-12-26): thêm mười bài A2 được kể lại thành chuyện (làng Viking, hai anh em sinh đôi, cà ri thứ Sáu, bài tập không phải bài tập, tàu điện ngầm London, Quý bà Băng giá, Chaplin, Chamonix, hãng hàng không một ghế, Bertha Benz).
+- **v0.60** (2026-12-26): thêm bảy bài A2 được kể lại thành chuyện (voi gọi tên nhau, webcam và bình cà phê, mười một ngày của Agatha Christie, Live Aid, tổng thống và con gấu, lâu đài Neuschwanstein, người băng Ötzi).

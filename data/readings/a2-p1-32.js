@@ -15,7 +15,7 @@ fun|adj|/fʌn/|making you happy because you like doing it|Our team trip was real
 `);
 
 EI.reading({
-  id: 'a2-p1-32', level: 'A2', pass: 1, n: 32,
+  id: 'a2-p1-32', level: 'A2', pass: 1, n: 32, rev: 2,
   title: 'The President and the Bear',
   image: { q: 'teddy bear', auto: true },
   topic: 'history', era: '1902–1906', year: 1902, region: 'USA & Germany',
@@ -23,60 +23,71 @@ EI.reading({
   targets: ['bear', 'president', 'cartoon', 'store', 'gun', 'drawing', 'invitation', 'hit', 'adult', 'best', 'industry', 'fun'],
   text: [
     [
-      ["Almost every child knows a teddy {bear}, but not many people know where the name comes from.", "Hầu như đứa trẻ nào cũng biết gấu bông, nhưng không nhiều người biết cái tên “teddy bear” từ đâu mà có."],
-      ["It comes from an American {president}, Theodore “Teddy” Roosevelt, and a hunting trip in 1902.", "Nó đến từ một tổng thống Mỹ, Theodore “Teddy” Roosevelt, và một chuyến đi săn năm 1902."]
+      ["In November 1902, the {president} of the United States did not shoot a {bear}.", "Tháng 11 năm 1902, tổng thống Mỹ đã không bắn một con gấu."],
+      ["That does not sound like news.", "Nghe không giống một tin tức."],
+      ["But because of it, there is probably a small soft {bear} in your house, or in the house next door.", "Nhưng nhờ vậy mà có lẽ trong nhà bạn, hoặc nhà bên cạnh, có một con gấu bông nhỏ."],
+      ["Almost every child knows a teddy {bear}, but not many people know where the name comes from.", "Hầu như đứa trẻ nào cũng biết gấu bông, nhưng không nhiều người biết cái tên “teddy bear” từ đâu ra."],
+      ["It comes from an American {president}, Theodore “Teddy” Roosevelt.", "Nó đến từ một tổng thống Mỹ, Theodore “Teddy” Roosevelt."]
     ],
     [
-      ["In November 1902, Andrew Longino, the governor of Mississippi, asked {President=president} Roosevelt to come on a hunting trip.", "Tháng 11 năm 1902, Andrew Longino, thống đốc bang Mississippi, mời Tổng thống Roosevelt đến tham gia một chuyến đi săn."],
-      ["Roosevelt loved {hunting}, so he was happy to get the {invitation}.", "Roosevelt rất thích đi săn, nên ông vui vẻ nhận lời mời."],
-      ["The {invitation} was for a {bear} hunt near a small town called Smedes, in Mississippi.", "Lời mời ấy là cho một chuyến săn gấu gần một thị trấn nhỏ tên Smedes, ở Mississippi."],
-      ["The guide on the hunt was Holt Collier, a famous hunter who was born a slave.", "Người dẫn đường trong chuyến săn là Holt Collier, một thợ săn nổi tiếng sinh ra là nô lệ."],
-      ["Other hunters killed animals, but the {president} did not.", "Những thợ săn khác săn được thú, nhưng tổng thống thì không."],
-      ["So Collier and his dogs found an American black {bear}, and some of the men {hit} it and tied it to a tree.", "Vì vậy Collier cùng đàn chó của ông tìm ra một con gấu đen Mỹ, và vài người trong đoàn đánh nó rồi trói nó vào một cái cây."],
-      ["Then they asked Roosevelt to shoot it with his {gun}.", "Rồi họ mời Roosevelt bắn nó bằng súng của ông."],
+      ["Roosevelt loved hunting.", "Roosevelt mê săn bắn."],
+      ["So when an {invitation} came from the governor of Mississippi, he was happy.", "Nên khi có lời mời từ thống đốc Mississippi, ông rất vui."],
+      ["It was an {invitation} to hunt {bears=bear}.", "Đó là lời mời đi săn gấu."],
+      ["But there was a problem.", "Nhưng có một rắc rối."],
+      ["The other hunters killed animals, but the {president} did not.", "Những thợ săn khác bắn được thú, còn tổng thống thì không."],
+      ["What do you do when your most important guest has no luck?", "Bạn làm gì khi vị khách quan trọng nhất của mình không gặp may?"],
+      ["You look for a {bear} for him.", "Bạn đi tìm cho ông một con gấu."],
+      ["The guide, Holt Collier, and his dogs found a black one.", "Người dẫn đường, Holt Collier, và đàn chó của ông tìm thấy một con gấu đen."],
+      ["The men {hit} it and tied it to a tree.", "Mấy người kia đánh nó và trói nó vào một cái cây."],
+      ["Then they called Roosevelt: here is your {bear}, and here is your {gun}.", "Rồi họ gọi Roosevelt: đây là con gấu của ngài, và đây là súng của ngài."],
       ["He said no.", "Ông từ chối."],
-      ["In his {view}, it was not fair to shoot an animal that could not run away or fight.", "Theo ông, bắn một con vật không thể chạy trốn hay chống trả là không công bằng."],
-      ["Because the {bear} was badly hurt, he asked the men to kill it quickly, so it would not suffer more.", "Vì con gấu bị thương nặng, ông bảo những người kia giết nó thật nhanh để nó không đau đớn thêm."],
-      ["Not all stories agree on the details: some say that the {bear} was very young, and others say that it was very old.", "Không phải câu chuyện nào cũng giống nhau ở các chi tiết: có chuyện kể con gấu còn rất nhỏ, có chuyện lại nói nó đã rất già."]
+      ["In his view, it was not fair to shoot an animal that could not run away or fight.", "Theo ông, bắn một con vật không thể chạy trốn hay chống trả là không công bằng."],
+      ["The {bear} was badly hurt, so he asked the men to kill it quickly, so it would not suffer more.", "Con gấu bị thương nặng, nên ông bảo họ giết nó thật nhanh, để nó không đau đớn thêm."],
+      ["It is not a story for small children, but that is how it started.", "Đó không phải chuyện cho trẻ nhỏ, nhưng mọi thứ bắt đầu như vậy."]
     ],
     [
-      ["Newspapers wrote about the hunt, and on November 16, 1902, The Washington Post had a {cartoon} by Clifford Berryman.", "Báo chí viết về chuyến săn, và ngày 16 tháng 11 năm 1902, tờ The Washington Post đăng một bức tranh biếm họa của Clifford Berryman."],
-      ["Its name was “Drawing the Line in Mississippi.”", "Bức tranh tên là “Vạch ranh giới ở Mississippi”."],
-      ["In the {drawing}, Roosevelt has his {gun}, but he will not shoot the little {bear}.", "Trong bức vẽ, Roosevelt cầm súng, nhưng ông nhất định không bắn chú gấu nhỏ."],
-      ["People loved the {drawing}, and it was {fun} to see a {president} in this way.", "Mọi người thích bức vẽ, và thật thú vị khi thấy một vị tổng thống được vẽ theo cách này."],
-      ["Berryman later put the little {bear} into many more of his {cartoons=cartoon}.", "Về sau Berryman còn đưa chú gấu nhỏ vào rất nhiều bức tranh biếm họa khác của ông."]
+      ["A few days later, The Washington Post had a {cartoon} by Clifford Berryman.", "Vài ngày sau, tờ The Washington Post đăng một bức tranh biếm họa của Clifford Berryman."],
+      ["In the {drawing}, Roosevelt has his {gun}, but he will not shoot.", "Trong tranh, Roosevelt cầm súng, nhưng ông không chịu bắn."],
+      ["The {bear} in it is small and sweet, and nobody could shoot it.", "Con gấu trong tranh nhỏ và dễ thương, và chẳng ai nỡ bắn nó."],
+      ["People loved the {drawing}, and it was {fun} to see a {president} in this way.", "Mọi người mê bức tranh, và thật vui khi thấy một tổng thống như vậy."],
+      ["After that, Berryman put the little {bear} into many more of his {cartoons=cartoon}.", "Sau đó, Berryman đưa chú gấu nhỏ vào nhiều bức biếm họa khác."]
     ],
     [
-      ["In New York, Morris Michtom and his wife, Rose, saw the {cartoon}.", "Ở New York, Morris Michtom và vợ là Rose xem bức tranh biếm họa ấy."],
-      ["Morris had a small {store} that sold {sweets=sweet}, and at night, he made {toy} animals.", "Morris có một cửa hàng nhỏ bán kẹo, và ban đêm ông làm thú đồ chơi."],
-      ["The couple made a soft {toy} {bear} and put it in the window of their {store} with a sign: “Teddy’s Bear.”", "Hai vợ chồng làm một con gấu đồ chơi bằng vải mềm và bày nó ở cửa sổ cửa hàng với tấm biển: “Gấu của Teddy”."],
-      ["Michtom also sent a {bear} to Roosevelt and asked if he could use the {president}’s name.", "Michtom còn gửi một con gấu cho Roosevelt và xin phép dùng tên của tổng thống."],
-      ["The answer was yes, and the {toy} was a big {hit}.", "Câu trả lời là đồng ý, và món đồ chơi trở nên cực kỳ được ưa chuộng."],
-      ["The Michtoms started a company, the Ideal Novelty and Toy Company.", "Vợ chồng Michtom thành lập một công ty, Công ty Đồ chơi Ideal Novelty and Toy."]
+      ["In New York, Morris and Rose Michtom saw the {cartoon}, too.", "Ở New York, Morris và Rose Michtom cũng thấy bức biếm họa."],
+      ["Morris had a small {store} that sold sweets, and at night, he made toy animals.", "Morris có một cửa tiệm nhỏ bán kẹo, và ban đêm ông làm thú đồ chơi."],
+      ["They made a soft {bear} and put it in the window of the {store}, with a sign: “Teddy’s Bear.”", "Họ làm một con gấu bông và đặt nó ở cửa sổ tiệm, với tấm biển: “Gấu của Teddy”."],
+      ["But can you use the name of a {president} on a toy?", "Nhưng có được dùng tên một tổng thống cho món đồ chơi không?"],
+      ["Michtom sent a {bear} to Roosevelt and asked.", "Michtom gửi một con gấu cho Roosevelt và hỏi xin."],
+      ["The answer was yes, and the toy was a big {hit}.", "Câu trả lời là được, và món đồ chơi thành công lớn."],
+      ["Soon the couple with the sweet {store} had a toy company.", "Chẳng bao lâu, đôi vợ chồng bán kẹo có cả một công ty đồ chơi."]
     ],
     [
-      ["At the same time, in Germany, Margarete Steiff and her nephew Richard were also making soft {toy} {bears=bear}.", "Cùng lúc đó, ở Đức, bà Margarete Steiff và cháu trai Richard cũng đang làm gấu đồ chơi bằng vải mềm."],
-      ["Margarete Steiff started her company in 1880, and its first {toy} was a small soft elephant.", "Margarete Steiff thành lập công ty năm 1880, và món đồ chơi đầu tiên của công ty là một chú voi nhỏ bằng vải mềm."],
-      ["Because of an illness in her childhood, she could not walk, and she used a wheelchair all her life.", "Vì một căn bệnh thời thơ ấu, bà không đi lại được và phải ngồi xe lăn suốt đời."],
-      ["But she was an {excellent} businesswoman, and her company grew fast.", "Nhưng bà là một nữ doanh nhân xuất sắc, và công ty của bà phát triển nhanh."],
-      ["Steiff {bears=bear} first went on sale in Leipzig in 1903, and about 3,000 of them went to America that year.", "Gấu Steiff lần đầu được bán ở Leipzig năm 1903, và khoảng 3.000 con được đưa sang Mỹ trong năm đó."],
-      ["Since 1904, Steiff toys have a small metal button in one ear, so people can see that they are real.", "Từ năm 1904, đồ chơi Steiff có một chiếc cúc kim loại nhỏ ở một bên tai, để người ta biết đó là hàng thật."],
-      ["Nobody knows {definitely} who made the first teddy {bear}, the Michtoms or the Steiffs.", "Không ai biết chắc ai làm ra con gấu bông đầu tiên, gia đình Michtom hay gia đình Steiff."],
-      ["By 1906, many companies were making “Roosevelt Bears,” and the {toy} {industry} had a new star.", "Đến năm 1906, nhiều công ty sản xuất “Gấu Roosevelt”, và ngành đồ chơi có một ngôi sao mới."],
-      ["Roosevelt even used a {bear} in his campaign to be {president} again.", "Roosevelt thậm chí còn dùng hình con gấu trong chiến dịch tranh cử tổng thống nhiệm kỳ hai của mình."]
+      ["At the same time, on the other side of the ocean, Margarete Steiff and her nephew Richard were also making soft toy {bears=bear}.", "Cùng lúc đó, ở bên kia đại dương, Margarete Steiff và cháu trai Richard cũng đang làm gấu bông."],
+      ["Margarete Steiff started her company in 1880, and its first toy was a small soft elephant.", "Margarete Steiff lập công ty năm 1880, và món đồ chơi đầu tiên là một con voi bông nhỏ."],
+      ["She could not walk because of an illness in her childhood, so she did everything from a wheelchair.", "Bà không đi được vì một căn bệnh thời thơ ấu, nên làm mọi việc từ chiếc xe lăn."],
+      ["In 1903, she showed her {bears=bear} in Germany, and about 3,000 of them went to America that year.", "Năm 1903, bà trưng bày gấu của mình ở Đức, và năm đó khoảng 3.000 con sang Mỹ."],
+      ["Since 1904, every Steiff {bear} has a small metal button in one ear, so you know that it is real.", "Từ năm 1904, mỗi con gấu Steiff có một chiếc cúc kim loại nhỏ ở một bên tai, để bạn biết đó là hàng thật."],
+      ["So who made the first teddy {bear}, the Michtoms or the Steiffs?", "Vậy ai làm con gấu bông đầu tiên, nhà Michtom hay nhà Steiff?"],
+      ["Nobody knows for sure.", "Không ai biết chắc."]
     ],
     [
-      ["The funny thing is that Roosevelt did not like the name “Teddy” very much.", "Điều buồn cười là Roosevelt không thích cái tên “Teddy” cho lắm."],
-      ["But today, the teddy {bear} is one of the {best}-loved toys in the world.", "Nhưng ngày nay, gấu bông là một trong những món đồ chơi được yêu thích nhất thế giới."],
-      ["Many children love it {best} of all their toys.", "Nhiều đứa trẻ yêu nó nhất trong tất cả đồ chơi của mình."],
-      ["It is not only for children: it has many {adult} fans too.", "Nó không chỉ dành cho trẻ em: nó còn có nhiều người hâm mộ là người lớn."],
-      ["Some {adult} collectors pay a lot of money for old Steiff {bears=bear}.", "Một số nhà sưu tầm trả rất nhiều tiền cho những chú gấu Steiff cũ."],
-      ["Teddy {bears=bear} are still a big part of the {toy} {industry}, and they are still {fun} for children and parents.", "Gấu bông vẫn là một phần lớn của ngành đồ chơi, và vẫn mang lại niềm vui cho trẻ em lẫn cha mẹ."],
-      ["In 2002, when the teddy {bear} was 100 years old, the United States even made four special stamps.", "Năm 2002, khi gấu bông tròn 100 tuổi, nước Mỹ còn phát hành bốn con tem đặc biệt."],
-      ["Not bad for a {bear} that a {president} did not want to shoot!", "Không tệ đối với một con gấu mà một vị tổng thống không muốn bắn!"]
+      ["By 1906, the whole toy {industry} was making them.", "Đến năm 1906, cả ngành đồ chơi đều làm gấu bông."],
+      ["Roosevelt even used a {bear} when he wanted to be {president} again.", "Roosevelt thậm chí còn dùng chú gấu khi muốn làm tổng thống lần nữa."],
+      ["The funny thing is that Roosevelt did not like the name “Teddy” very much.", "Điều buồn cười là Roosevelt không thích cái tên “Teddy” lắm."],
+      ["Too late!", "Muộn rồi!"]
+    ],
+    [
+      ["Today, the teddy {bear} is one of the best-loved toys in the world.", "Ngày nay, gấu bông là một trong những món đồ chơi được yêu thích nhất thế giới."],
+      ["Many children love it {best} of all their toys.", "Nhiều đứa trẻ yêu nó nhất trong số mọi đồ chơi."],
+      ["An old one, with one eye and no hair, is often the one that they love {best}.", "Con gấu cũ, còn một mắt và trụi hết lông, thường lại là con chúng yêu nhất."],
+      ["There are {adult} fans, too, and some of them pay a lot of money for an old Steiff.", "Cũng có những người hâm mộ đã lớn, và vài người trả rất nhiều tiền cho một con Steiff cũ."],
+      ["And if you ask an {adult} friend quietly, you may hear that there is still a {bear} on a shelf at home.", "Và nếu bạn hỏi nhỏ một người bạn đã lớn, có thể bạn sẽ nghe rằng ở nhà vẫn còn một con gấu trên kệ."],
+      ["It is good business for the toy {industry}, and it is still {fun}.", "Đó là món làm ăn tốt cho ngành đồ chơi, và nó vẫn vui."],
+      ["In 2002, when the teddy {bear} was 100 years old, the United States made four special stamps for it.", "Năm 2002, khi gấu bông tròn 100 tuổi, nước Mỹ phát hành bốn con tem đặc biệt cho nó."],
+      ["Not bad for a {bear} that a {president} did not want to shoot!", "Không tệ cho một con gấu mà tổng thống không muốn bắn!"]
     ]
   ],
-  gloss: { hunter: 'thợ săn', slave: 'nô lệ', dogs: 'chó', childhood: 'thời thơ ấu', wheelchair: 'xe lăn', businesswoman: 'nữ doanh nhân', teddy: 'Teddy (tên gọi thân mật của Theodore)', hunting: 'việc đi săn', hunters: 'thợ săn', hunt: 'cuộc đi săn', governor: 'thống đốc (bang)', tied: 'trói (tie – tied)', shoot: 'bắn', suffer: 'chịu đau đớn', nephew: 'cháu trai (con của anh chị em)', novelty: 'đồ lạ, đồ mới', campaign: 'chiến dịch (tranh cử)', collectors: 'nhà sưu tầm', stamps: 'con tem', line: 'drawing the line = vạch ranh giới (không làm điều sai)' },
+  gloss: { 'dogs': 'chó', 'childhood': 'thời thơ ấu', 'wheelchair': 'xe lăn', 'teddy': 'Teddy (tên gọi thân mật của Theodore)', 'hunting': 'việc đi săn', 'hunters': 'thợ săn', 'hunt': 'cuộc đi săn', 'governor': 'thống đốc (bang)', 'tied': 'trói (tie – tied)', 'shoot': 'bắn', 'suffer': 'chịu đau đớn', 'nephew': 'cháu trai (con của anh chị em)', 'stamps': 'con tem' },
   grammar: [['past-simple', 'He said no.'], ['past-continuous', 'were also making soft toy bears'], ['relative-clauses', 'an animal that could not run away or fight'], ['relative-clauses', 'a bear that a president did not want to shoot'], ['comparatives', 'one of the best-loved toys in the world'], ['purpose-and-patterns', 'it was fun to see a president in this way'], ['quantifiers', 'not many people know'], ['linking', 'so it would not suffer more']],
   practiceNote: 'Câu chuyện ngắn, rõ ràng, có một chỗ các nguồn không thống nhất (con gấu non hay già; ai làm gấu bông đầu tiên), nên phần hiểu bài có câu về lý do Roosevelt không bắn, câu về bức tranh biếm họa và câu “ai biết chắc?”. Từ vựng: cartoon, drawing (cũng là “bản vẽ” trong công việc của bạn), store, a hit, like … best. Ngữ pháp: quá khứ tiếp diễn (were making), mệnh đề quan hệ that, one of the + so sánh nhất.',
   practice: [
@@ -105,6 +116,6 @@ EI.reading({
     { t: 'Theodore Roosevelt Center (Dickinson State University) — Teddy Bear', u: 'https://www.theodorerooseveltcenter.org/encyclopedia/culture-and-society/teddy-bear/' },
     { t: 'Mystic Stamp — This Day in History: Teddy Roosevelt and Teddy Bears', u: 'https://info.mysticstamp.com/this-day-in-history-november-16-1902/' }
   ],
-  note: 'Hai nguồn: chuyến săn tháng 11/1902 ở Mississippi, Roosevelt từ chối bắn con gấu (cả hai); tranh của Berryman trên The Washington Post ngày 16/11/1902 (cả hai); vợ chồng Michtom làm gấu và lập công ty Ideal (cả hai); Steiff ở Đức (cả hai). Một nguồn (Mystic Stamp): thống đốc Andrew Longino mời; thợ săn khác săn được, Roosevelt thì không; con gấu đen bị đánh và trói vào cây; Roosevelt bảo giết nó cho đỡ đau; Michtom bán kẹo ban ngày, làm thú nhồi bông ban đêm; gửi gấu cho Roosevelt xin dùng tên, được đồng ý; bán chạy ngay; Steiff giới thiệu ở hội chợ Leipzig tháng 3/1903; “Gấu Roosevelt” năm 1906 và dùng trong chiến dịch tái tranh cử; Roosevelt không thích biệt danh “Teddy”; bốn con tem năm 2002. Một nguồn (Theodore Roosevelt Center): thị trấn Smedes; các bản kể khác nhau về con gấu (non, già, bị thương); khoảng 3.000 gấu Steiff sang Mỹ năm 1903; nguồn gốc gấu bông “không hoàn toàn rõ ràng”; Rose Michtom cùng làm gấu và bày ở cửa hàng. Kiến thức phổ thông, không lấy từ các nguồn trên: người dẫn đường Holt Collier (sinh ra là nô lệ) và đàn chó của ông; con thú đầu tiên của Steiff là chú voi vải; Margarete Steiff ngồi xe lăn vì bệnh thời thơ ấu; chiếc cúc trên tai từ năm 1904; Roosevelt thích săn bắn; Berryman vẽ chú gấu trong nhiều tranh sau đó; người lớn sưu tầm gấu Steiff cũ với giá cao; gấu bông vẫn là phần lớn của ngành đồ chơi. Ghi chú: một số tài liệu cho rằng không tìm thấy lá thư của Michtom gửi Roosevelt; bài viết theo Mystic Stamp.',
+  note: 'RETOLD 2026-12-26: kể lại thành chuyện từ các nguồn đã ghi, không thêm chi tiết ngoài nguồn. Hai nguồn: chuyến săn tháng 11/1902 ở Mississippi, Roosevelt từ chối bắn con gấu (cả hai); tranh của Berryman trên The Washington Post ngày 16/11/1902 (cả hai); vợ chồng Michtom làm gấu và lập công ty Ideal (cả hai); Steiff ở Đức (cả hai). Một nguồn (Mystic Stamp): thống đốc Andrew Longino mời; thợ săn khác săn được, Roosevelt thì không; con gấu đen bị đánh và trói vào cây; Roosevelt bảo giết nó cho đỡ đau; Michtom bán kẹo ban ngày, làm thú nhồi bông ban đêm; gửi gấu cho Roosevelt xin dùng tên, được đồng ý; bán chạy ngay; Steiff giới thiệu ở hội chợ Leipzig tháng 3/1903; “Gấu Roosevelt” năm 1906 và dùng trong chiến dịch tái tranh cử; Roosevelt không thích biệt danh “Teddy”; bốn con tem năm 2002. Một nguồn (Theodore Roosevelt Center): thị trấn Smedes; các bản kể khác nhau về con gấu (non, già, bị thương); khoảng 3.000 gấu Steiff sang Mỹ năm 1903; nguồn gốc gấu bông “không hoàn toàn rõ ràng”; Rose Michtom cùng làm gấu và bày ở cửa hàng. Kiến thức phổ thông, không lấy từ các nguồn trên: người dẫn đường Holt Collier (sinh ra là nô lệ) và đàn chó của ông; con thú đầu tiên của Steiff là chú voi vải; Margarete Steiff ngồi xe lăn vì bệnh thời thơ ấu; chiếc cúc trên tai từ năm 1904; Roosevelt thích săn bắn; Berryman vẽ chú gấu trong nhiều tranh sau đó; người lớn sưu tầm gấu Steiff cũ với giá cao; gấu bông vẫn là phần lớn của ngành đồ chơi. Ghi chú: một số tài liệu cho rằng không tìm thấy lá thư của Michtom gửi Roosevelt; bài viết theo Mystic Stamp.',
   verified: '2026-11-13'
 });

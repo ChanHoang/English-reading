@@ -259,3 +259,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.76** (2026-12-26): Check my text thêm khoảng 60 luật, đo trên bảy đoạn văn mới; sửa ba nhận xét sai.
 - **v0.77** (2026-12-26): Check my text đọc cả đoạn: kể chuyện đã qua mà quên chia quá khứ thì được nhắc.
 - **v0.78** (2026-12-26): giọng đọc năm, giờ, tỉ số và số La Mã theo lối nói thật (1966 = nineteen sixty-six); 3.420 câu làm lại giọng.
+- **v0.79** (2026-12-26): trang ôn đầy câu đứng trước; giọng đọc thêm ngày tháng và khoảng 240 tên riêng.

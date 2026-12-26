@@ -572,6 +572,7 @@ function rvPages(keys) {
   keys.forEach(k => { const it = EI.reviewItem(k); if (!it) return; if (it.t === 'gap' && it.rv.ty !== 'G' && /_____/.test(it.q)) gap.push(k); else if (it.rv.ty === 'D') pair.push(k); else one.push(k); });
   // at most five sentences on a page, and never two where one sentence shows the answer to the other
   const G = []; gap.forEach(k => { const it = EI.reviewItem(k), a = [].concat(it.a).map(norm), q = ' ' + norm(it.q) + ' ', leak = (x, y) => x.a.some(w => y.q.includes(' ' + w + ' ')); const me = { k, a, q }, g = G.find(g => g.length < 5 && !g.some(o => leak(me, o) || leak(o, me))); if (g) g.push(me); else G.push([me]); });
+  G.sort((a, b) => b.length - a.length);   // a word that no other sentence can stand beside comes after the full pages
   const A1 = G.map(g => ['gap', g.map(x => x.k)]), B1 = cut(pair, 5).map(x => ['pair', x]), C1 = one.map(k => ['one', [k]]), out = [];
   while (A1.length || B1.length || C1.length) { if (A1.length) out.push(A1.shift()); if (B1.length) out.push(B1.shift()); if (C1.length) out.push(C1.shift()); }
   return out;

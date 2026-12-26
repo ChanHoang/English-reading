@@ -1423,6 +1423,11 @@ Yêu cầu của chủ dự án và cách làm:
 - Soát phần đổi chữ thành âm của giọng Kokoro trên cả 38.011 câu (chạy đúng chương trình mà máy làm giọng dùng). Lỗi lớn: mọi năm viết bằng số được đọc kiểu số đếm: 1966 thành “nineteen hundred sixty six”, 1066 thành “one thousand sixty six”, “the 1930s” thành “nineteen hundred thirty z”. Có 3.044 câu chứa năm. Tỉ số “6–1” đọc thành “six minus one”; “10:30” bị ngắt giữa chừng; “World War I” đọc là “war eye”; Louis XVI đọc là “Louis roman sixteen”.
 - `numbers()` trong tools/make-audio.py đổi các số này thành chữ trước khi làm giọng: nineteen sixty-six, ten sixty-six, nineteen oh five, two thousand eight, twenty nineteen, nineteen thirties, six to one, World War One, Louis the Sixteenth.
 - Từ một chữ hai âm: sửa khoảng 40 câu (read thì quá khứ, lead là chì hay dẫn đầu, live, lives, close, wind, suspect…). “used to”, “have to”, “has to”, “supposed to” đọc theo lối nói thật /juːstə/, /hæftə/, /hæstə/, /səˈpoʊstə/ như bài ngữ pháp đã dạy.
-- Khoảng 160 tên riêng và từ mượn có âm viết sẵn trong `names` của tools/audio-lexicon.json (Pepys /piːps/, Likert /ˈlɪkərt/, da Vinci, Lyon, Chamonix, Kyoto, Kipchoge, Eyam…); trước đó máy đoán theo chữ viết. Vài tên hiếm chỉ là phỏng đoán hợp lý, chưa có nguồn âm thanh để đối chiếu.
+- Khoảng 240 tên riêng và từ dễ đọc sai có âm viết sẵn trong `names` của tools/audio-lexicon.json (Pepys /piːps/, Likert /ˈlɪkərt/, da Vinci, Lyon, Chamonix, Kyoto, Kipchoge, Eyam…); trước đó máy đoán theo chữ viết. Vài tên hiếm chỉ là phỏng đoán hợp lý, chưa có nguồn âm thanh để đối chiếu.
 - Ngày tháng đọc bằng số thứ tự như trang Numbers đã dạy: “July 4” là July fourth, “5 July 1854” là the fifth of July.
-- Khoảng 4.000 câu được làm lại giọng. Chữ trên màn hình không đổi.
+- Đối chiếu trọng âm và nguyên âm của 11.803 từ với từ điển phát âm CMU: sửa các từ máy đọc sai như fifteenth, distribute, interrupt, southeast, và tên như Sagan, Levi, Linus, Picasso.
+- Khoảng 4.100 câu được làm lại giọng. Chữ trên màn hình không đổi.
+
+## 160. v0.79: trang ôn không bắt đầu bằng một câu lẻ (2026-12-26)
+
+- Khi một từ (thí dụ “king”) có mặt trong hầu hết câu của các từ khác, nó phải đứng riêng một trang vì câu khác sẽ lộ đáp án. Trước đây trang lẻ đó có thể đứng đầu; nay các trang đủ câu đứng trước. Lỗi này cũng làm bài kiểm tra tự động trên GitHub thỉnh thoảng báo đỏ.

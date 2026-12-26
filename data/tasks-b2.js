@@ -821,11 +821,11 @@ n: Takata · change · its reports · and · people · die = Takata changed its 
 n: in · end · company · not survive = In the end, the company did not survive.
 num: 2008 = the year of the first recall for driver air bags | 33.8 = the air bags in the big recall, in millions | 15 = the years of the scheme, more or less | 1 = the penalties in billions of dollars
 # b2-p3-13
-ask: A woman who works in a bank
-q: How long does it take at 6 percent? | About 12 years. | much
-q: How do I calculate it in my head? | Divide 72 by the rate. | am
-q: Does it work for a debt, too? | Yes, at 24 percent a debt doubles in three years. | is
-num: 72 = the number that you divide | 12 = the years at 6 percent | 9 = the years at 8 percent | 18 = the years in which prices double at 4 percent | 1494 = the year of the first book with the rule
+ask: A guide in the old town of Arles
+q: How much did he pay her every month? | 2,500 francs, more than many people earned. | many
+q: Did he ever live in the apartment? | No, he died before her, at the age of 77. | lived
+q: How did they check her age? | They spent about a year on old records and photographs. | was
+num: 47 = the age of the lawyer when he signed | 90 = the age of the lady when she signed | 2,500 = the francs that he paid every month | 77 = the age of the lawyer when he died | 122 = the years that the lady lived
 # b2-p3-14
 note: You write rules for a gauge study. Explain why the operators must not see the old results.
 n: first · number · that · you · see · change · your answer = The first number that you see changes your answer.

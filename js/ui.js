@@ -793,6 +793,9 @@ function pinGroups() {
   EI.PL.filter(p => p.la != null).map(p => ({ p, ids: mapIds(p), at: EI.xy(p) })).filter(x => x.ids.length).sort((a, b) => b.ids.length - a.ids.length).forEach(x => {
     const g = out.find(o => Math.hypot(o.at[0] - x.at[0], o.at[1] - x.at[1]) < o.r + 5 * u);
     if (!g) { out.push({ at: x.at, ps: [x], n: x.ids.length }); out[out.length - 1].r = rad(x.ids.length) * u; } else { g.ps.push(x); g.n += x.ids.length; g.r = rad(g.n) * u; } });
+  // a group grows while it collects pins and can reach another one: join those, too
+  for (let again = true; again;) { again = false; out.sort((a, b) => b.n - a.n);
+    for (let i = 0; i < out.length && !again; i++) for (let j = i + 1; j < out.length; j++) { const g = out[i], o = out[j]; if (Math.hypot(g.at[0] - o.at[0], g.at[1] - o.at[1]) < Math.max(g.r, o.r) + u) { g.ps.push(...o.ps); g.n += o.n; g.r = rad(g.n) * u; out.splice(j, 1); again = true; break; } } }
   return { u, out };
 }
 const rad = n => 6 + Math.min(16, Math.sqrt(n - 1) * 3);

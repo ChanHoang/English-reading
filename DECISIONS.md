@@ -1227,3 +1227,9 @@ Yêu cầu của chủ dự án và cách làm:
 ## 126. Giới hạn 1 GB của GitHub Pages (2026-12-26)
 
 - Bản đăng hiện khoảng 852 MB (giới hạn 1 GB). Khi vượt 930 MB, bước đăng tự bỏ bớt file giọng đọc khỏi bản đăng thay vì hỏng cả lần đăng. Các file đó vẫn nghe được qua R2, vì Worker lấy thẳng từ repo.
+
+## 127. v0.49.4: quy tắc 72 thành chuyện bà cụ 122 tuổi (2026-12-26)
+
+- b2-p3-13 là bài kiến thức sách giáo khoa về lãi kép. Thay bằng chuyện luật sư Raffray và bà Jeanne Calment. Giữ mã bài, 25 từ mục tiêu và ngữ pháp chính (unreal past).
+- Bài ngắn hơn chuẩn Pass 3 của B2 (khoảng 1.180 từ so với 1.600) vì chuyện chỉ dài chừng đó; không viết thêm cho đủ chữ.
+- Giả thuyết năm 2018 về việc con gái lấy tên mẹ được kể cùng lời phản bác của giới chuyên môn.

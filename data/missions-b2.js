@@ -1054,19 +1054,19 @@ fix: An air bag should save your life in a crash. But in thousands of cars, air 
 And there was a second problem: some of them had failed in tests, but the company had [published|changed|lost|bought|Công ty sửa báo cáo thử nghiệm.] the reports. A test report is only as good as the honesty of the person who writes it.
 # b2-p3-13
 chat: Loan
-> My bank gives me 6 percent a year. So my money doubles in about 17 years, right?
-+ No, sooner. Divide 72 by 6: about 12 years. | Đúng: vì lãi cũng sinh lãi.
-- No, later. About 60 years. | Sai.
-- Yes. 6 percent a year, 100 percent in total, so it’s about 17 years. | Sai: đó là lãi đơn.
-> Why is it faster than I thought?
-- Because banks like round numbers and add a little more every year. | Vô lý.
-+ Because next year you also earn interest on this year’s interest. | Đúng: lãi kép.
-- Because the money gets heavier. | Vô lý.
-> My credit card costs 24 percent a year. Does the rule work there too?
-- No, the rule only works for money that you save, not for money that you owe. | Sai.
-- Yes. The debt disappears in three years. | Sai: nợ tăng chứ không mất.
-+ Yes, sadly. If you pay nothing, the debt doubles in about three years. | Đúng: 72 chia 24 là 3.
-= Three years?! I’m going to pay it back this month.
+> The supplier says that the machine will probably be ready in May. So I will plan everything for May.
++ In 1965, a lawyer was sure that a lady of 90 would not live long. He paid her for thirty years! | Đúng: kết quả có vẻ chắc vẫn có thể sai.
+- Good. “Probably” means that nothing can go wrong. | Sai: cả câu chuyện nói điều ngược lại.
+- In 1965, a lawyer planned for May, and he got the apartment in June. | Sai: ông không bao giờ được ở căn hộ.
+> Thirty years? Did he at least get the apartment?
+- Yes, he moved in when she was 110 and went to live in a home for old people. | Sai: phòng để trống, nhưng ông vẫn chưa được nhận.
++ No. He died first, and his widow had to go on paying. | Đúng: bà cụ sống tới 122 tuổi.
+- No, because he stopped paying after five years. | Sai: ông trả suốt ba mươi năm.
+> So what should I do with my plan for May?
++ Ask what it will cost if they are late, and put a limit in the contract. | Đúng: câu hỏi là mình có trả nổi khi sai không.
+- Pay them more every month until the machine is ready. | Đó chính là sai lầm của ông luật sư.
+- Do not plan anything, because nobody can know the future. | Sai: bài không khuyên vậy.
+= Right. I will call them now and ask about June, July and August, too.
 # b2-p3-14
 fix: In the early 1970s, people in an experiment watched a wheel of fortune stop at a number. Then they were asked how many of the countries in the United Nations were African. The wheel had nothing to do with the question, but it was [broken|fixed|silent|new|Bánh xe được sắp đặt để dừng ở 10 hoặc 65.]: it always stopped at 10 or 65. People who saw the higher number gave [lower|higher|better|the same|Thấy số cao thì đoán cao hơn.] answers. This is called anchoring.
 It happens to experts, too: even the sentences of judges were affected by [music|dice|the weather|coffee|Thí nghiệm ở Đức dùng xúc xắc.]. So write down your own estimate [after|before|instead of|without|Ghi ước lượng của mình trước.] you see any other number.

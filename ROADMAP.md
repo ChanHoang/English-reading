@@ -225,3 +225,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.49.1** (2026-12-26): **What does it hear?** khi đọc theo một câu: từ nào máy không nghe ra thì được gạch dưới để nghe và nói lại.
 - **v0.49.2** (2026-12-26): **Say it first** có nút nói: nhìn tiếng Việt, nói tiếng Anh, thấy ngay từ nào khác lời kể mẫu.
 - **v0.49.3** (2026-12-26): trang Sounds: nói một từ trong cặp, máy viết ra từ nó nghe thấy.
+- **v0.49.4** (2026-12-26): bài về quy tắc 72 thành chuyện luật sư trả tiền ba mươi năm cho một bà cụ 90 tuổi; các chấm trên bản đồ không còn đè lên nhau.

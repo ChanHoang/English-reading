@@ -992,12 +992,13 @@ EI.missions(`
 ~ They had to change about sixty-seven million of them in America. | Ở Mỹ người ta phải thay khoảng sáu mươi bảy triệu cái.
 ~ And the worst part is that the company had seen it in its tests, and it changed the numbers. | Và tệ nhất là công ty đã thấy điều đó khi thử nghiệm, và sửa số liệu.
 # b2-p3-13
-~ You want to know how long it takes to double your money? | Bạn muốn biết bao lâu thì tiền tăng gấp đôi?
-~ Take seventy-two and divide it by the percent. | Lấy bảy mươi hai chia cho phần trăm lãi.
-~ At six percent, it is twelve years. | Lãi sáu phần trăm thì mười hai năm.
-~ This trick is in a book from 1494, and it was probably already old! | Mẹo này có trong cuốn sách năm 1494, và có lẽ khi đó đã cũ rồi!
-~ But it works for debts, too. | Nhưng nó cũng đúng với nợ.
-~ If you pay twenty-four percent, your debt doubles in three years. | Nếu lãi hai mươi tư phần trăm, nợ của bạn gấp đôi sau ba năm.
+~ A lawyer in France made a deal with a lady of ninety. | Một luật sư ở Pháp thỏa thuận với một bà cụ chín mươi tuổi.
+~ He pays her every month, and when she dies, he gets her apartment. | Ông trả tiền cho bà mỗi tháng, và khi bà mất, ông được căn hộ.
+~ It sounds easy, right? | Nghe dễ ăn, đúng không?
+~ But she did not die! | Nhưng bà không chết!
+~ She turned a hundred, then a hundred and ten, and she ate chocolate every week. | Bà tròn một trăm, rồi một trăm mười, và tuần nào cũng ăn sô-cô-la.
+~ He paid for thirty years, and then he died, and his wife had to go on paying. | Ông trả suốt ba mươi năm, rồi ông mất, và vợ ông phải trả tiếp.
+~ The old lady lived to a hundred and twenty-two, and nobody has ever lived longer. | Bà cụ sống tới một trăm hai mươi hai tuổi, và chưa ai sống lâu hơn thế.
 # b2-p3-14
 ~ They turned a wheel, and it stopped at ten. | Người ta quay một bánh xe, và nó dừng ở số mười.
 ~ Then they asked: how many countries of the United Nations are in Africa? | Rồi họ hỏi: bao nhiêu nước trong Liên Hợp Quốc là ở châu Phi?

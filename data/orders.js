@@ -99,7 +99,6 @@ Then the world of ships changed. | The world of ships then changed | The world o
 Now the buildings were in holes. | The buildings were now in holes | The buildings were in holes now | The buildings now were in holes
 Pencils also had real dangers in space. | In space pencils also had real dangers | Pencils had real dangers in space also | Pencils in space also had real dangers | Also pencils had real dangers in space
 Then the replacements started to fail. | The replacements then started to fail | The replacements started to fail then
-Compound growth also works against you. | Also compound growth works against you | Compound growth works against you also
 Anchoring is everywhere in daily life. | In daily life anchoring is everywhere
 Later studies pointed in the same direction. | Studies later pointed in the same direction | Studies pointed later in the same direction | Studies pointed in the same direction later
 After machining comes assembly. | Assembly comes after machining | After machining assembly comes

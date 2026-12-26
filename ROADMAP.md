@@ -275,3 +275,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.92** (2026-12-26): “Check my text”: lỗi trong thư xin việc và báo sự cố máy, chia động từ theo vế trước (was / were), bỏ báo nhầm với can, will là danh từ. Giọng đọc của toàn bộ 38.455 câu đã thu xong.
 - **v0.93** (2026-12-26): “Read an email” hiện lời nhờ rất ngắn cùng câu đứng trước; “Check my text” bắt thêm lỗi khi viết cảm nghĩ về chuyện.
 - **v0.94** (2026-12-26): “Check my text”: thêm lỗi về mạo từ (problem come from…), bị động (is press), câu hỏi How long you…, I and my family.
+- **v0.95** (2026-12-26): giao diện mới: menu là gáy sách màu chàm, vàng dạ quang cho chỗ đang ở và thứ cần nhớ, Today là bìa sách lớn, mỗi cấp một màu, font Literata và Be Vietnam Pro nằm sẵn trong web, biểu tượng ứng dụng mới (`DECISIONS.md` §176).

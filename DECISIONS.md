@@ -1518,3 +1518,13 @@ Yêu cầu của chủ dự án và cách làm:
 ## 175. v0.94: “Check my text”: một lượt thử nữa (2026-12-26)
 
 - Đoạn mới viết để thử (đồ gá, chuyến đi chơi, nhận xét chuyện): trước khi thêm quy tắc, máy bắt được 11 trong khoảng 26 lỗi. Con số này đúng với điều trang vẫn nói với người học: máy chỉ tìm được khoảng một nửa.
+
+## 176. v0.95: thiết kế lại giao diện (2026-12-26)
+
+- Chủ dự án: “hãy thiết kế lại site cho đẹp mắt”. Chỉ đổi hình thức; nội dung, tiến độ và cách học giữ nguyên.
+- **Ý chính:** một kệ chuyện có thật, đọc với cây bút dạ quang. Màu vàng chỉ có hai nghĩa: chỗ bạn đang ở (menu, bước, thẻ đang mở) và thứ cần nhớ (từ mục tiêu, ngày đã học). Không dùng vàng để trang trí. Xanh dương là bút ngữ pháp.
+- **Màu:** gáy sách chàm #262262, trang trắng, khung nhạt #f2f3fc cho chỗ cần làm gì đó, vàng #ffdd33. Mỗi cấp một màu: A2 xanh lá, B1 xanh dương, B2 tím, Career nâu vàng. Giao diện tối và giấy vàng có bảng màu riêng.
+- **Chữ:** Literata (font làm cho sách điện tử) cho tựa và bài đọc, Be Vietnam Pro cho giao diện vì dấu tiếng Việt rõ. Font nằm trong `css/fonts` (khoảng 0,4 MB), không gọi Google Fonts nữa, nên không có mạng vẫn đúng chữ.
+- **Today** là bìa sách: ảnh một bên, tựa lớn trên nền chàm. Lịch ba tuần và phần lưu offline chuyển sang lề phải (trên điện thoại nằm dưới), vì trước đây lịch chiếm cả một cột gần như trống.
+- Bốn bước của bài được đánh số vì là một trình tự thật. Bỏ chữ in hoa giãn cách, bớt khung viền, bỏ hiệu ứng phóng ảnh khi rê chuột.
+- Kiểm tra: 23 màn hình × 3 giao diện, chữ đều đạt tương phản 4,5:1 (3:1 với chữ lớn); không tràn ngang ở 320 px.

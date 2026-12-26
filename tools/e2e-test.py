@@ -117,10 +117,10 @@ with sync_playwright() as pw:
     p.on('pageerror', lambda e: errs.append(str(e)))
     p.clock.install(time=T0); p.goto(URL); up(p)
     # ---- Today: Start goes straight into a story
-    ok('Today shows the story of the day, without a time estimate', 'min' not in p.inner_text('.card h2') and p.locator('[data-a=start]').count() == 1)
+    ok('Today shows the story of the day, without a time estimate', 'min' not in p.inner_text('.today h1') and p.locator('[data-a=start]').count() == 1)
     dt = p.evaluate("() => new Date().toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' })")
     ok('Today: the title and the date each appear once', p.inner_text('.shell').count(dt) == 1 and not [h for h in p.locator('h1, h2').all_inner_texts() if h.strip() == 'Today'], p.locator('h1, h2').all_inner_texts())
-    ok('Back / forward arrows sit at the top of the list column, not in the menu', p.locator('.list [data-a=navBack]').is_visible() and p.locator('.rail [data-a=navBack]').count() == 0)
+    ok('Back / forward arrows sit above the page, not in the menu', p.locator('.lbar [data-a=navBack]').is_visible() and p.locator('.rail [data-a=navBack]').count() == 0)
     shot(p, '01-today-desktop')
     p.click('[data-a=start]'); p.wait_for_selector('[data-a=guess]')
     rid = p.evaluate("() => EI.S.cur.rid"); R = p.evaluate("id => { const r = EI.rById(id); return {targets: EI.focus(r), all: r.targets, n: EI.practiceQueue(r).length} }", rid)   # targets = focus words (v0.11)

@@ -261,3 +261,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.78** (2026-12-26): giọng đọc năm, giờ, tỉ số và số La Mã theo lối nói thật (1966 = nineteen sixty-six); 3.420 câu làm lại giọng.
 - **v0.79** (2026-12-26): trang ôn đầy câu đứng trước; giọng đọc thêm ngày tháng và khoảng 240 tên riêng.
 - **v0.80** (2026-12-26): 62 chuyện có đoạn mở đầu mới, đặt người đọc vào giữa chuyện; hai số trong bài tập được sửa.
+- **v0.81** (2026-12-26): “Check my text” bắt thêm khoảng 90 loại lỗi hay gặp trong thư công việc và nhật ký.

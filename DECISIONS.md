@@ -1439,3 +1439,9 @@ Yêu cầu của chủ dự án và cách làm:
 - Giới hạn độ dài nới nhẹ cho đoạn này: A2 820, B1 1.050, B2 1.340 từ.
 - Hai số trong bài tập “con số” không có trong bài (40 giây ở b1-p1-06, năm 1934 ở b1-p2-35) đã thay bằng số có trong bài.
 - Kiểm thử “Half-minute reads” chờ nội dung thẻ tải xong (trước đó chờ cứng 100 ms, lỗi trên máy chậm).
+
+## 162. v0.81: “Check my text” bắt thêm khoảng 90 loại lỗi (2026-12-26)
+
+- Viết năm đoạn thử mới theo kiểu lỗi người Việt hay mắc: thư gửi khách hàng, bước đo trong MSOP, giới thiệu công ty, nhật ký, cảm nghĩ sau khi đọc chuyện. Khoảng hai phần năm số lỗi chưa bị bắt; nay hầu hết đã có lời nhắc đúng (check whether the drawing has…, prepare to ship, there is no need to…, at the beginning of March, have doubts about, does not affect, two kilograms of oranges, my wife and I…).
+- Sửa hai lời nhắc sai: “they work hard” sau “and” bị đổi thành “their”; “if we will not receive” được sửa thành “if we not”.
+- 1.598 cặp câu thử đều đúng; báo nhầm vẫn 26 trên 30.241 câu đúng, và không thêm báo nhầm nào trên 5.098 đoạn văn đúng.

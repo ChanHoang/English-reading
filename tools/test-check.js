@@ -12,7 +12,114 @@ EI.PH.forEach(g => g.ls.forEach(l => { n++; const t = l[0].replace(/[[\]]/g, '')
 console.log(Object.entries(by).sort((a, b) => b[1] - a[1]).map(x => x[1] + ' ' + x[0]).join('\n'));
 let hit = 0, all = 0; EI.G.forEach(g => g.errors.forEach(e => { const s = e[0].replace(/\s*\(.*\)$/, ''); all++; const xs = EI.check(s).filter(x => x.n); if (xs.length) hit++; else if (verb) console.log('MISSED ' + g.id + ' | ' + s); }));
 // common wrong sentences: the first remark must give exactly the right sentence; an empty right side means that the sentence is already correct
-const PAIRS = `When I arrived, everybody already in the meeting room.|When I arrived, everybody was already in the meeting room.
+const PAIRS = `In that night, he was in a small room.|That night, he was in a small room.
+The computer told that they were in danger.|The computer said that they were in danger.
+He thought America was attack them.|He thought America was attacking them.
+Five is not enough for start a war.|Five is not enough to start a war.
+The world would destroyed.|The world would be destroyed.
+What I like most in this story is he not a hero.|What I like most in this story is that he is not a hero.
+He saved a lot of people life.|He saved a lot of people's lives.
+I understand how tired is it.|I understand how tired it is.
+Sometimes the light is red but nothing wrong.|Sometimes the light is red but nothing is wrong.
+When the alarm ring, we must stop.|When the alarm rings, we must stop.
+We should not trust to the machine.|We should not trust the machine.
+I want to tell this story for my friends.|I want to tell this story to my friends.
+We talk in the lunch time.|We talk at lunchtime.
+I with my wife went to the park.|My wife and I went to the park.
+I want to buy some thing for Tet.|I want to buy something for Tet.
+There were very crowded so we waited.|It was very crowded so we waited.
+The price of everything are high.|The price of everything is high.
+We bought two kilograms orange.|We bought two kilograms of oranges.
+At evening, my friend came to my house.|In the evening, my friend came to my house.
+I am writing this diary by English.|I am writing this diary in English.
+I will try better next time.|I will try harder next time.
+I have ever worked at night.|I have worked at night.
+On that evening, he was at home.|
+I hope you doing well.|I hope you are doing well.
+The average is near to upper limit.|The average is near the upper limit.
+The main reason come from the mold.|The main reason comes from the mold.
+We changed the tolerance from 0.05 become 0.08.|We changed the tolerance from 0.05 to 0.08.
+This dimension is not effect to the function.|This dimension does not affect the function.
+It is not critical, so no need to measure it.|It is not critical, so there is no need to measure it.
+We are waiting the approval from our customer.|We are waiting for the approval from our customer.
+We are waiting the approval from our customer since last week.|We have been waiting for the approval from our customer since last week.
+Please support to push the supplier.|Please help us push the supplier.
+We will push them reply sooner.|We will push them to reply sooner.
+Production will start in the begin of March.|Production will start at the beginning of March.
+Please review it and give comment if have.|Please review it and give us your comments if you have any.
+We doubt about the fixture.|We have doubts about the fixture.
+It was bend when it fell.|It was bent when it fell.
+He promised finish it before the weekend.|He promised to finish it before the weekend.
+At the present, we use the new one.|At present, we use the new one.
+We use the new one to instead of the old one.|We use the new one instead of the old one.
+What is the different between position and profile?|What is the difference between position and profile?
+As I know, this is correct.|As far as I know, this is correct.
+Runout is combine of roundness and concentricity.|Runout is a combination of roundness and concentricity.
+Put it in the box which have a label.|Put it in the box which has a label.
+My teacher is a friendly people.|My teacher is a friendly person.
+I don't have enough time for practice speaking.|I don't have enough time to practice speaking.
+I can learn many new vocabulary.|I can learn a lot of new vocabulary.
+She teaches very interesting.|She teaches in a very interesting way.
+The mold needed repair.|
+We have finish measuring the part.|We have finished measuring the part.
+There are 2 dimension are not pass.|There are 2 dimensions that do not pass.
+It is hard to assembly the cover.|It is hard to assemble the cover.
+They said it take five days.|They said it took five days.
+Please help us sign on the waiver.|Please help us sign the waiver.
+Our team has no the color sample.|Our team has no color sample.
+The mean of this symbol is not clear.|The meaning of this symbol is not clear.
+It is the distance to the theory center.|It is the distance to the theoretical center.
+This part is thicker than other area.|This part is thicker than other areas.
+We changed the pressure but it's not effect.|We changed the pressure but it is not effective.
+The sink mark still appear on the surface.|The sink mark still appears on the surface.
+Please tell us which datum we should use it.|Please tell us which datum we should use.
+Let me introduce about my company.|Let me introduce my company.
+We are specialize in plastic parts.|We specialize in plastic parts.
+We clean it one time per month.|We clean it once a month.
+She is the person who responsible for this.|She is the person who is responsible for this.
+I read about a man who he walked in front of the car.|I read about a man who walked in front of the car.
+I was very nervous and can't say anything.|I was very nervous and couldn't say anything.
+I want to speak English fluent.|I want to speak English fluently.
+I had to stand until come to the office.|I had to stand until I came to the office.
+Yours faithful,|Yours faithfully,
+I am Kai, quality engineer from Goodview.|I am Kai, a quality engineer from Goodview.
+The part is bad because the mold temperature too high.|The part is bad because the mold temperature is too high.
+We already discuss the problem.|We have already discussed the problem.
+Can you check this drawing have the new revision or not?|Can you check whether this drawing has the new revision?
+We need two days to prepare for ship the parts.|We need two days to prepare to ship the parts.
+If we will not receive your answer, we will stop.|If we do not receive your answer, we will stop.
+Thank you for your quickly reply.|Thank you for your quick reply.
+The two result is different.|The two results are different.
+I think the CMM only touch 8 points.|I think the CMM only touches 8 points.
+Yesterday have 3 parts with flash.|Yesterday there were 3 parts with flash.
+We will more careful with this problem.|We will be more careful with this problem.
+Are you free on that time?|Are you free at that time?
+Yesterday I have a meeting with the customer.|Yesterday I had a meeting with the customer.
+My boss told me rewrite it.|My boss told me to rewrite it.
+Please check it and send to me.|Please check it and send it to me.
+I can't understand all what they say.|I can't understand everything they say.
+If I had more time, I will study every day.|If I had more time, I would study every day.
+They are farmers and they work hard.|
+Clean the part by dry cloth.|Clean the part with a dry cloth.
+Do not press too strong.|Do not press too hard.
+The part need keep in the room.|The part needs to be kept in the room.
+I am learning English since two months ago.|I have been learning English for two months.
+We stayed in there for two nights.|We stayed there for two nights.
+We ate many delicious food.|We ate a lot of delicious food.
+When I am child, I lived in Hue.|When I was a child, I lived in Hue.
+My parents is farmers.|My parents are farmers.
+They work hard for give me money.|They work hard to give me money.
+The customer requested us improve the surface.|The customer requested us to improve the surface.
+The price is not change.|The price does not change.
+We will send a car to pick up you.|We will send a car to pick you up.
+We have some difficult to measure this radius.|We have some difficulty measuring this radius.
+Please tell us how to do.|Please tell us how to do it.
+We have re-measure the part.|We have re-measured the part.
+The result still same as before.|The result is still the same as before.
+We went to the market and eat many good things.|We went to the market and ate many good things.
+Many food companies use this machine.|
+The mold needs repair.|
+When I arrived, everybody already in the meeting room.|When I arrived, everybody was already in the meeting room.
 It was the best film I ever see.|It was the best film I have ever seen.
 The food was not expensive as in the city.|The food was not as expensive as in the city.
 There were some games between the department.|There were some games between the departments.
@@ -667,7 +774,7 @@ Who will responsible for this action?|Who will be responsible for this action?
 We should make a training for all operators.|We should do some training for all operators.
 I think this plan is reasonable, how do you think?|I think this plan is reasonable, what do you think?
 The tolerance is so tight, it make the mold very expensive.|The tolerance is so tight, it makes the mold very expensive.
-If you agree, please sign on the drawing and send back us.|If you agree, please sign on the drawing and send it back to us.
+If you agree, please sign the drawing and send back us.|If you agree, please sign the drawing and send it back to us.
 We don't have any CMM report from supplier, only have the photo.|We don't have any CMM report from the supplier, only have the photo.
 The photo is not clear enough to seeing the crack.|The photo is not clear enough to see the crack.
 The hotel is near from the factory.|The hotel is near the factory.

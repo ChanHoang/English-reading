@@ -393,7 +393,13 @@ with sync_playwright() as pw:
     ok('A B1 story offers its easy one-minute version, closed at first', p.evaluate("() => !document.querySelector('#easy').open && document.querySelectorAll('#easy li').length >= 4"))
     ok('Every story outside Career has a one-minute retelling', p.evaluate("() => EI.R.filter(r => r.level !== 'CAREER' && !(EI.ms(r).tell || []).length).length") == 0)
     p.evaluate("() => { EI.radio.set(['a2-p1-03'], 'tell'); }"); ok('One-minute stories play the retelling, not the reading', p.evaluate("() => { const r = EI.rById('a2-p1-03'), t = EI.ms(r).tell; const a = EI.radio.lines(r) === t; EI.radio.set(['a2-p1-03']); return a && EI.radio.lines(r) === r.S; }"))
+    # speech to text, with a stand-in for the recognition of the browser
+    p.evaluate("() => { window.webkitSpeechRecognition = window.SpeechRecognition = class { start() { window.__sr = this; } stop() { this.onend && this.onend(); } abort() {} }; window.__hear = (t, f) => __sr.onresult({ results: [Object.assign([{ transcript: t }], { isFinal: f })] }); }")
     p.evaluate("() => EIui.go({v:'reading', level:'A2', rid:'a2-p1-03'})"); p.wait_for_selector('#retell')
+    p.fill('#wr', 'Kept.'); p.click('[data-a=hear]'); p.evaluate("() => { __hear('they put the', false); __hear('they put the heart in a big box', true); __sr.onend(); __hear('and i like it', true); }"); p.click('[data-a=hear]')
+    ok('Say it, see the text: each phrase becomes a sentence, and the written text is kept', p.input_value('#said') == 'They put the heart in a big box. And I like it.' and p.input_value('#wr') == 'Kept.', p.input_value('#said'))
+    ok('The spoken text can be checked like a written one, or cleared', p.locator('.ck[data-ck=said]').count() == 1)
+    shot(p, '16-said'); p.click('[data-a=hearClear]'); ok('Clear removes the spoken text only', p.locator('#said').count() == 0 and p.input_value('#wr') == 'Kept.')
     shot(p, '16-retell')
     ok('No JavaScript errors on desktop', not errs, errs[:3])
     ctx.close()

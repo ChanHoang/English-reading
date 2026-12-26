@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b2-p2-63', level: 'B2', pass: 2, n: 63,
   title: 'The Drummer Who Taught the World to Sing',
-  image: { q: 'karaoke machine Japan 1970s | karaoke box Japan | karaoke microphone', auto: true },
+  image: { q: 'karaoke room Japan | karaoke bar singing | karaoke microphone', auto: true },
   topic: 'culture', era: '1969–2004', year: 1971, region: 'Kobe, Japan',
   predict: { q: 'Người làm ra chiếc máy karaoke bán chạy đầu tiên kiếm được bao nhiêu tiền bản quyền sáng chế?', o: ['Không đồng nào, vì ông không đăng ký', 'Khoảng một trăm triệu đô la mỗi năm', 'Đủ để mua một đội bóng chày'] },
   targets: ['lyric', 'project~v', 'globalization', 'punk', 'therapist', 'gaming', 'sexy'],

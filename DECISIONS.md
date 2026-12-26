@@ -1214,3 +1214,9 @@ Yêu cầu của chủ dự án và cách làm:
 
 - **Lỗi:** mỗi lần hỏi một câu có giọng đọc hay không, ứng dụng đếm lại toàn bộ danh sách giọng đọc (hơn 34.000 dòng). Trang Today hỏi hàng trăm lần cho mục “Take it with you”, nên điện thoại đứng hình khoảng chín giây sau khi mở (đo với CPU chậm 4 lần).
 - **Sửa:** chỉ đếm một lần cho mỗi danh sách. Tác vụ dài nhất còn khoảng 0,3 giây. Có thêm bài kiểm thử để lỗi này không quay lại.
+
+## 125. v0.49: nói rồi thấy chữ (2026-12-26)
+
+- Cuối Practice có thêm **Say it, see the text**: người học kể lại chuyện, trình duyệt đổi tiếng nói thành chữ (Web Speech API có sẵn của Chrome, Edge, Safari), rồi dùng Check my text như bài viết. Đây là phản hồi thật đầu tiên cho phần nói: máy nghe ra từ nào khác thì từ đó cần nói lại.
+- Tùy chọn, không chấm điểm. Trang nói rõ giọng nói được gửi tới máy chủ của hãng làm trình duyệt. Trình duyệt không hỗ trợ thì nút không hiện.
+- Nhận từng cụm một (không bật chế độ liên tục) vì điện thoại hay lặp từ ở chế độ đó. Rời trang thì micro tắt.

@@ -1451,3 +1451,12 @@ Yêu cầu của chủ dự án và cách làm:
 - Thêm năm đoạn thử nữa (mẫu T2, thuyết trình kết quả FAI, gọi điện, giới thiệu bản thân khi xin việc, cảm nghĩ sau khi đọc). Mỗi đoạn mới vẫn lộ ra 40–60% lỗi chưa bắt được trước khi thêm quy tắc, nên công cụ này không bao giờ là “đã kiểm tra hết lỗi”; trang Check my text giữ nguyên lời báo đó.
 - Khoảng 100 loại lỗi mới: I am calling to confirm, have 5 years of experience in measuring, know how to read drawings, apply for this position, difficult to control, the problem will be solved, a coffee shop that has a very nice view, I like measuring, my duty is to handle, the first part is…
 - 1.706 cặp câu thử đều đúng, báo nhầm vẫn 26 trên 30.241 câu đúng.
+
+## 164. v0.83: “Check my text”, đợt ba; bấm ngẫu nhiên 2.800 lần không lỗi (2026-12-26)
+
+- Thêm khoảng 60 loại lỗi, chủ yếu trong thư trả lời OOS, GR&R, mẫu T3 và nhật ký: did not put the part into the fixture correctly, note 5 of the drawing says, all radii are, has increased by 0.03 mm, in charge of, contact me directly, so that we can, not good enough, older and older.
+- Đo trên đoạn thư hoàn toàn mới viết trước khi thêm quy tắc: bắt được 21 trên 33 lỗi (sáng nay khoảng một nửa). Lời báo “máy thường chỉ tìm ra khoảng một nửa” giữ nguyên vì đoạn thử do chính người viết quy tắc soạn.
+- Đã thử sửa lần lượt mọi gợi ý rồi kiểm tra lại (tới bốn lượt) trên mười đoạn thử: câu cuối cùng đúng, không có gợi ý đi vòng. Động từ sau suggest / recommend that giữ dạng nguyên mẫu.
+- Kiểm thử bấm ngẫu nhiên (điện thoại và máy tính, có và không có bài đã học, gõ chữ lạ, tải lại trang): 2.800 thao tác, không có lỗi JavaScript. Mở thẳng trang Review khi chưa có danh sách từ nay cũng chạy.
+- Giọng đọc: đối chiếu độ dài 38.011 tệp với độ dài câu, không có tệp nào hụt hay hỏng.
+- Bấm vào từ: trên 355.552 chữ của mọi bài chỉ còn ba từ thiếu nghĩa (pastor, whisky, e-mail), đã thêm.

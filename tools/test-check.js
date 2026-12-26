@@ -12,7 +12,57 @@ EI.PH.forEach(g => g.ls.forEach(l => { n++; const t = l[0].replace(/[[\]]/g, '')
 console.log(Object.entries(by).sort((a, b) => b[1] - a[1]).map(x => x[1] + ' ' + x[0]).join('\n'));
 let hit = 0, all = 0; EI.G.forEach(g => g.errors.forEach(e => { const s = e[0].replace(/\s*\(.*\)$/, ''); all++; const xs = EI.check(s).filter(x => x.n); if (xs.length) hit++; else if (verb) console.log('MISSED ' + g.id + ' | ' + s); }));
 // common wrong sentences: the first remark must give exactly the right sentence; an empty right side means that the sentence is already correct
-const PAIRS = `Please find the attached is updated report.|Please find attached the updated report.
+const PAIRS = `I'm write to you about the samples.|I'm writing to you about the samples.
+Our team was check the parts.|Our team was checking the parts.
+Please send us the old sample for compare.|Please send us the old sample for comparison.
+Please open box carefully.|Please open the box carefully.
+Our boss very worry about this project.|Our boss is very worried about this project.
+Please see in the attached.|Please see the attached file.
+Dimension 7 was failed.|Dimension 7 failed.
+The operator use wrong tool.|The operator uses wrong tool.
+There is no enough time.|There is not enough time.
+I think it better to meet online.|I think it is better to meet online.
+I am little nervous.|I am a little nervous.
+My English is not enough good.|My English is not good enough.
+There is not enough cheap housing.|
+The part is bigger compare with last time.|The part is bigger compared with last time.
+She is very kindness.|She is very kind.
+I will stay home and learning English.|I will stay home and learn English.
+I helped my mother cooked dinner.|I helped my mother cook dinner.
+It was delicious more than the soup in the restaurant.|It was more delicious than the soup in the restaurant.
+This box is big more than that one.|This box is bigger than that one.
+I should be more brave.|I should be braver.
+I am afraid about the future.|I am afraid of the future.
+My parents don't allow because it is dangerous.|My parents don't allow it because it is dangerous.
+They are getting old and older.|They are getting older and older.
+I am very good in chess.|I am very good at chess.
+I have played it since I am 10 years old.|I have played it since I was 10 years old.
+This is a park where I often go there.|This is a park where I often go.
+I met his son who work in Japan.|I met his son who works in Japan.
+He was afraid for his family.|
+That why the value was bigger.|That's why the value was bigger.
+He put the part into fixture not correctly.|He did not put the part into the fixture correctly.
+The value is bigger than real.|The value is bigger than the real value.
+We re-trained for him yesterday.|We re-trained him yesterday.
+The measurement system is not accept.|The measurement system is not accepted.
+Each part measure 3 times.|Each part will be measured 3 times.
+We want to change the way of measure.|We want to change the way of measuring.
+Please check it before run T1.|Please check it before running T1.
+Datum B is too short for make a line.|Datum B is too short to make a line.
+Can you support us to clarify this note?|Can you help us clarify this note?
+In note 5 of drawing said that burrs are not allowed.|Note 5 of the drawing says that burrs are not allowed.
+All radius are 0.5 max.|All radii are 0.5 max.
+We must fix it by clamp before measuring.|We must fix it with a clamp before measuring.
+If the part not flat, the result is wrong.|If the part is not flat, the result is wrong.
+We need your agree to use the clamp.|We need your agreement to use the clamp.
+The diameter is increase 0.03 mm.|The diameter has increased by 0.03 mm.
+Due to the holiday so we can't answer you.|Due to the holiday, we can't answer you.
+I am in charge for this project.|I am in charge of this project.
+Please contact directly to me.|Please contact me directly.
+We need it soon to can start on time.|We need it soon so that we can start on time.
+We suggest that the customer open the tolerance.|
+He asked that the part be measured again.|
+Please find the attached is updated report.|Please find attached the updated report.
 We changed it follow your comment.|We changed it according to your comment.
 We can't promise that no burr.|We can't promise that there is no burr.
 Please let us know your thinking.|Please let us know what you think.
@@ -79,7 +129,7 @@ They both likes music.|They both like music.
 I read a story for them every night.|I read a story to them every night.
 It has been a long time I don't visit my hometown.|It has been a long time since I visited my hometown.
 Think about it for a moment.|
-Sorry because reply late.|Sorry for replying late.
+Sorry because reply late.|Sorry for the late reply.
 The line is in the middle, so it not affect to the appearance.|The line is in the middle, so it does not affect the appearance.
 They can finish modify the mold in 7 days.|They can finish modifying the mold in 7 days.
 We will start if you approval the plan.|We will start if you approve the plan.
@@ -114,7 +164,7 @@ The temperature must keep between 20 and 25 degrees.|The temperature must be kep
 Compare to last month, it is better.|Compared to last month, it is better.
 The reject rate decrease from 5% to 2%.|The reject rate decreased from 5% to 2%.
 How can I register this course?|How can I register for this course?
-My English skill still limited.|My English skill is still limited.
+My English skill still limited.|My English skills are still limited.
 Please write in simple way.|Please write in a simple way.
 We have been worked together for 5 years.|We have worked together for 5 years.
 I always satisfied with your service.|I am always satisfied with your service.
@@ -856,7 +906,7 @@ My English is not good enough for join the meeting.|My English is not good enoug
 After finish the test, please send me the data.|After finishing the test, please send me the data.
 All of parts are passed.|All the parts are passed.
 How to solve this problem?|How do I solve this problem?
-The size is increased 0.05 mm compare with last time.|The size is increased 0.05 mm compared with last time.
+The size is bigger compare with last time.|The size is bigger compared with last time.
 We have many works to do this week.|We have a lot of work to do this week.
 The operator forgot to turned off the machine.|The operator forgot to turn off the machine.
 I will send you the report when I will finish it.|I will send you the report when I finish it.

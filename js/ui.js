@@ -579,7 +579,7 @@ function rvPages(keys) {
 }
 const rvLog = (key, res, it) => { const c = S.cur; EI.answer(key, res, it.rv.ty, it.rv.si); (c.log || (c.log = {}))[key] = res; };
 function vReview() {
-  const c = S.cur, title = c.tag === 'end' ? 'Quick recall' : 'Review';
+  const c = S.cur, title = c.tag === 'end' ? 'Quick recall' : 'Review'; if (!c.q && !c.pages) { c.q = EI.plan().rev; c.i = 0; }
   if (!c.pages) { c.pages = rvPages(c.q.slice(c.i || 0)); c.i = 0; c.log = {}; c.n = c.pages.reduce((n, x) => n + x[1].length, 0); EI.save(); }
   if (!rvm || rvm.i !== c.i || rvm.c !== c.pages) {
     rvm = null;   // words already answered are left out, so a page that was checked before closing the app is not asked again
@@ -725,7 +725,7 @@ const GTH = [
   ['One verb after another', 'Động từ đi với động từ', 'purpose-and-patterns gerund-infinitive reported-speech verb-patterns-meaning reporting-verbs'],
   ['Which one, how much', 'Cái nào, bao nhiêu, so sánh', 'articles quantifiers comparatives so-such too-enough quantifiers-b2'],
   ['For speaking and for effect', 'Hỏi lại và nhấn mạnh', 'question-tags cleft-sentences inversion']];
-/* four steps: met in a story, practised, mostly right, steady */
+/* four steps: met in a story, practiced, mostly right, steady */
 const GST = ['Not met yet', 'Met in a story', 'Practising', 'Mostly right', 'Steady'];
 const gAcc = id => { const x = (S.gstat || {})[id]; return x && x.h.length ? x.h.reduce((a, b) => a + b, 0) / x.h.length : null; };
 function gMetSet() { const m = new Set(); EI.R.forEach(r => { if (EI.lessonDone(r.id)) r.gs.forEach(g => m.add(g)); }); return m; }
@@ -749,7 +749,7 @@ function vGramHome() {
   let h = '<div class="ph"><h1>Grammar</h1><p class="muted">' + EI.G.length + ' points · ' + cnt(k => k === 4) + ' steady · ' + cnt(k => k === 2 || k === 3) + ' in practice · ' + cnt(k => k === 1) + ' met in stories</p></div>';
   h += '<div class="g2up">'; if (nx) h += '<section class="card gnext"><div class="gpic">' + gArt(nx[0]) + '</div><div class="tt"><p class="eyebrow">Next for you · ' + nx[0].level + '</p><h2>' + esc(nx[0].title) + '</h2><p class="vi">' + esc(nx[0].vi) + '. ' + esc(nx[1]) + '</p><div class="rowg"><button class="btn primary" data-a="gram" data-id="' + nx[0].id + '">' + nx[2] + '</button></div></div></section>';
   h += '<section class="card gnext"><div class="gpic">' + EI.tenseArt('pf') + '</div><div class="tt"><h2>The verb machine</h2><p class="vi">Chọn người, việc và thời gian; máy dựng câu đúng, vẽ trục thời gian và đọc cho bạn nghe. Xem một câu chạy qua đủ 12 thì.</p><div class="rowg"><button class="btn" data-a="go" data-v="verbs">Open the machine</button><button class="btn ghost" data-a="go" data-v="forms">Irregular verbs</button></div></div></section></div>';
-  h += '<div class="rowg">' + ['', ...GLV].map(x => '<button class="chip' + (lv === x ? ' on' : '') + '" data-a="gLv" data-lv="' + x + '">' + (x || 'All levels') + '</button>').join('') + '<span class="gkey small muted">' + gDots(1) + ' met ' + gDots(2) + ' practising ' + gDots(3) + ' mostly right ' + gDots(4) + ' steady</span></div>';
+  h += '<div class="rowg">' + ['', ...GLV].map(x => '<button class="chip' + (lv === x ? ' on' : '') + '" data-a="gLv" data-lv="' + x + '">' + (x || 'All levels') + '</button>').join('') + '<span class="gkey small muted">' + gDots(1) + ' met ' + gDots(2) + ' practicing ' + gDots(3) + ' mostly right ' + gDots(4) + ' steady</span></div>';
   GTH.forEach(t => { const gs = t[2].split(' ').map(EI.gById).filter(g => g && (!lv || g.level === lv)); if (!gs.length) return;
     h += '<section class="gth"><h2>' + t[0] + ' <span class="vi">' + t[1] + '</span></h2><div class="gcs">' + gs.map(g => '<button class="gc s' + st[g.id] + '" data-a="gram" data-id="' + g.id + '"><span class="gpic">' + gArt(g) + '</span><b>' + esc(g.title) + '</b><span class="vi">' + esc(g.vi) + '</span><span class="gm2"><span>' + g.level + '</span>' + gDots(st[g.id]) + '</span></button>').join('') + '</div></section>'; });
   return '<div class="page wide">' + h + '</div>';

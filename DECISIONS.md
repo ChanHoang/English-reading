@@ -1405,3 +1405,9 @@ Yêu cầu của chủ dự án và cách làm:
 - Người học ở Việt Nam thường học chính tả Anh. Gõ “neighbourhood”, “centre”, “travelled”, “mould” nay được chấm đúng, kèm một dòng cho biết trang viết kiểu Mỹ. `EI.us` đưa cả hai phía về chính tả Mỹ trước khi so.
 - Câu nghe chép: “twenty-seven” và “27”, “21st” và “21” là như nhau (`EI.num`).
 - Rà bài đọc: 24 file còn lẫn chính tả Anh (travelled, cancelled, grey, ploughs) đã chuyển sang chính tả Mỹ. Giữ nguyên trong lời trích, tên riêng và hai chuyện nói về khác biệt Anh – Mỹ (a2-p1-27, b2-p1-55).
+
+## 157. v0.76: Check my text, đo trên đoạn mới (2026-12-26)
+
+- Viết bảy đoạn văn kiểu người Việt trình độ A2 (ngày làm việc, thư cho khách, kể phim, kể nhà mới, bạn thân; khoảng 240 lỗi) mà bộ luật chưa từng thấy. Trước khi sửa, công cụ bắt được khoảng 70–75% số lỗi. Sau đó thêm khoảng 60 luật cho các lỗi bị bỏ sót.
+- Sửa ba nhận xét sai: “I hope you enjoyed the party last night” bị đòi đổi thành hoped; “I very miss” bị đòi thành “I am very miss”; “for improve” sau “What should I do” nay thành “to improve”.
+- Báo nhầm giữ ở 26 trên 30.034 câu đúng (0,09%); 1.483 cặp câu mẫu đều đạt.

@@ -12,7 +12,74 @@ EI.PH.forEach(g => g.ls.forEach(l => { n++; const t = l[0].replace(/[[\]]/g, '')
 console.log(Object.entries(by).sort((a, b) => b[1] - a[1]).map(x => x[1] + ' ' + x[0]).join('\n'));
 let hit = 0, all = 0; EI.G.forEach(g => g.errors.forEach(e => { const s = e[0].replace(/\s*\(.*\)$/, ''); all++; const xs = EI.check(s).filter(x => x.n); if (xs.length) hit++; else if (verb) console.log('MISSED ' + g.id + ' | ' + s); }));
 // common wrong sentences: the first remark must give exactly the right sentence; an empty right side means that the sentence is already correct
-const PAIRS = `Two thief ran away.|Two thieves ran away.
+const PAIRS = `We known each other for ten years.|We have known each other for ten years.
+Nam help me a lot.|Nam helps me a lot.
+A good friend is who always listen to you.|A good friend is someone who always listens to you.
+We don't meet often like before.|We don't meet as often as before.
+I like autumn because weather is cool.|I like autumn because the weather is cool.
+The leafs are yellow.|The leaves are yellow.
+I like walking in the park and see the trees.|I like walking in the park and seeing the trees.
+My wife prefers summer than autumn.|My wife prefers summer to autumn.
+She likes swim in the sea.|She likes swimming in the sea.
+They eat ice cream even it is cold.|They eat ice cream even when it is cold.
+There was no electricity so we used candle.|There was no electricity so we used candles.
+He asked me why I late.|He asked me why I was late.
+I said sorry to him and start work.|I said sorry to him and started work.
+There were eight people joined the meeting.|There were eight people who joined the meeting.
+The wall can broken easily.|The wall can break easily.
+After meeting, I called the supplier.|After the meeting, I called the supplier.
+I got an email of a supplier.|I got an email from a supplier.
+We ate noodle in the canteen.|We ate noodles in the canteen.
+She told me about her trip in Japan.|She told me about her trip to Japan.
+I measured twenty part this morning.|I measured twenty parts this morning.
+One part was failed.|One part failed.
+My son was already slept.|My son was already asleep.
+We moved here since two months ago.|We moved here two months ago.
+The children play with they friends.|The children play with their friends.
+One of my friend cannot come.|One of my friends cannot come.
+Please bring light clothe.|Please bring light clothes.
+There was a lot of plate in the kitchen.|There was a lot of plates in the kitchen.
+He never went to foreign country.|He never went to a foreign country.
+My town is very quiet and have many trees.|My town is very quiet and has many trees.
+I like there because the air is fresh.|I like it there because the air is fresh.
+My mother cooked many food for us.|My mother cooked a lot of food for us.
+I very miss my parents.|I really miss my parents.
+I want to thanks everyone in the team.|I want to thank everyone in the team.
+I listen to the story in 20 minutes every night.|I listen to the story for 20 minutes every night.
+The machine is broken since last week.|The machine has been broken since last week.
+My son likes dinosaur.|My son likes dinosaurs.
+I bought for him a new book.|I bought him a new book.
+We found that the part is too small.|We found that the part was too small.
+The supplier promised to fixing the mold.|The supplier promised to fix the mold.
+It takes two hours to finished the report.|It takes two hours to finish the report.
+My wife cook dinner every day.|My wife cooks dinner every day.
+My friend advised me should listen more.|My friend advised me to listen more.
+I hope I can speak same him one day.|I hope I can speak like him one day.
+We are plan to visit Da Nang.|We are planning to visit Da Nang.
+We will test it on next Monday.|We will test it next Monday.
+She asked me the sea is how big.|She asked me how big the sea was.
+I was on business trip last week.|I was on a business trip last week.
+In additional, the box was broken.|In addition, the box was broken.
+Please check that this is latest version.|Please check that this is the latest version.
+His father dead when he was five.|His father died when he was five.
+There had many people in the room.|There were many people in the room.
+They found a box of gold and become rich.|They found a box of gold and became rich.
+He plays game every night.|He plays games every night.
+I come from a small city of Vietnam.|I come from a small city in Vietnam.
+He was lived in England for ten years.|He lived in England for ten years.
+The machine was stop suddenly.|The machine stopped suddenly.
+You cannot go in without ticket.|You cannot go in without tickets.
+He broke both his leg.|He broke both his legs.
+He fell from the tower and broken his arm.|He fell from the tower and broke his arm.
+Sometime I forget a word.|Sometimes I forget a word.
+She asks me what does this word mean.|She asks me what this word means.
+They check the cable and found the problem.|They checked the cable and found the problem.
+The people in the past were very brave.|
+The people in the past was very brave.|The people in the past were very brave.
+What should I do for improve my speaking?|What should I do to improve my speaking?
+I hope you enjoyed the party last night.|
+I think the train left an hour ago.|
+Two thief ran away.|Two thieves ran away.
 After fifty year, he died.|After fifty years, he died.
 He sent letters to all doctor in Britain.|He sent letters to all doctors in Britain.
 A doctor send letters to people.|A doctor sends letters to people.
@@ -488,7 +555,7 @@ There is a different between two report.|There is a difference between two repor
 Could you explain more clearly for me?|Could you explain it to me more clearly?
 We are not understand the note number 3.|We do not understand the note number 3.
 Is the tolerance apply for all holes?|Does the tolerance apply for all holes?
-The surface has many scratch and it look not good.|The surface has many scratch and it looks not good.
+The surface has many scratch and it look not good.|The surface has many scratches and it look not good.
 Please remind the operator wear gloves.|Please remind the operator to wear gloves.
 The meeting will start on 9 am tomorrow.|The meeting will start at 9 am tomorrow.
 Who is join the meeting?|Who will join the meeting?

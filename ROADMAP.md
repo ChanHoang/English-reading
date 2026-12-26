@@ -256,3 +256,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.73** (2026-12-26): kể lại bốn chuyện B1 (cỗ máy đánh cờ, Thomas Cook, gia đình von Trapp, Nhà hát Opera Sydney).
 - **v0.74** (2026-12-26): gõ một từ khác cùng nghĩa hoặc cùng gốc không còn bị tính là quên; được thử lại.
 - **v0.75** (2026-12-26): chính tả Anh và số viết bằng chữ được chấm đúng; bài đọc dùng thống nhất chính tả Mỹ.
+- **v0.76** (2026-12-26): Check my text thêm khoảng 60 luật, đo trên bảy đoạn văn mới; sửa ba nhận xét sai.

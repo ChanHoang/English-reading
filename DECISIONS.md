@@ -1475,3 +1475,10 @@ Yêu cầu của chủ dự án và cách làm:
 ## 167. v0.86: thêm 10 cuộc gọi để tập nói (2026-12-26)
 
 - **Practice a call** từ 18 lên 28 cuộc. Bảy cuộc ở chỗ làm: so chuẩn đo với khách, đo nhầm bản vẽ cũ, GR&R 32%, khách đòi kiểm tra từng chi tiết, xin nghỉ một ngày, hỏi giá chốt đo, đồng nghiệp mới. Ba cuộc ngoài đời: đi taxi, sửa điện thoại, đặt bàn. Người, công ty và con số đều là tưởng tượng.
+
+## 168. v0.87: “Check my text”, đợt bốn (2026-12-26)
+
+- Hai đoạn thử mới (kể về công việc, cảm nghĩ sau khi đọc): thêm khoảng 30 loại lỗi: wait for it to warm up, forgive me if I am wrong, every day there is something new to learn, told me that I had to, traveling by plane is very common, many times cheaper than before, like A more than B.
+- Sửa một báo nhầm có từ lâu: câu đúng “This is the first time I have worked with it” bị đề nghị đổi.
+- Lần kiểm tra đầu tiên phải chuẩn bị khoảng hai nghìn quy tắc (khoảng 0,7 giây trên máy thử, lâu hơn trên điện thoại yếu), nên nút hiện “Checking…”; các lần sau chạy ngay.
+- Tổng số trong ngày: 1.483 → 1.790 cặp câu thử, đều đúng; báo nhầm vẫn 26 trên hơn 30.000 câu đúng.

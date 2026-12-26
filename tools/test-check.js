@@ -12,7 +12,41 @@ EI.PH.forEach(g => g.ls.forEach(l => { n++; const t = l[0].replace(/[[\]]/g, '')
 console.log(Object.entries(by).sort((a, b) => b[1] - a[1]).map(x => x[1] + ' ' + x[0]).join('\n'));
 let hit = 0, all = 0; EI.G.forEach(g => g.errors.forEach(e => { const s = e[0].replace(/\s*\(.*\)$/, ''); all++; const xs = EI.check(s).filter(x => x.n); if (xs.length) hit++; else if (verb) console.log('MISSED ' + g.id + ' | ' + s); }));
 // common wrong sentences: the first remark must give exactly the right sentence; an empty right side means that the sentence is already correct
-const PAIRS = `I'm write to you about the samples.|I'm writing to you about the samples.
+const PAIRS = `This is the first time I have worked with this machine.|
+This is the first time I see it.|This is the first time I have seen it.
+He dared to not follow the rule.|He dared not to follow the rule.
+He had only five minutes for decide.|He had only five minutes to decide.
+This makes me remember about my first day.|This makes me remember my first day.
+The alarm rang but there is no fire.|The alarm rang but there was no fire.
+I was busying with my report.|I was busy with my report.
+He told me that must go out.|He told me that I had to go out.
+The lesson is that don't believe the computer.|The lesson is that we should not believe the computer.
+My eyes is not good.|My eyes are not good.
+Nowadays, people travel by plane is very common.|Nowadays, traveling by plane is very common.
+It is cheaper than before many times.|It is many times cheaper than before.
+In the past, a letter need one month to arrive.|In the past, a letter needs one month to arrive.
+Technology is helpful, but it also have some bad effects.|Technology is helpful, but it also has some bad effects.
+Children play phone too much.|Children play on the phone too much.
+He can play for 30 minutes one day.|He can play for 30 minutes a day.
+There was 28 men on the ice.|There were 28 men on the ice.
+I like this story than the last one.|I like this story more than the last one.
+I recommend you should read it.|I recommend that you read it.
+A ticket cost one dollar.|
+Please forgive if I wrong.|Please forgive me if I am wrong.
+We must wait it cool down.|We must wait for it to cool down.
+I need to know what dimension are important.|I need to know what dimensions are important.
+The drawing is very complicate.|The drawing is very complicated.
+I use the CMM because it more accurate.|I use the CMM because it is more accurate.
+I found that all the parts was small.|I found that all the parts were small.
+We waited one day and measure it again.|We waited one day and measured it again.
+Every day have a new problem.|Every day there is a new problem.
+There is always new thing to learn.|There is always something new to learn.
+The customer needs the report hurry.|The customer needs the report urgently.
+I want to become to a team leader.|I want to become a team leader.
+I want to be a team leader and can speak English well.|I want to be a team leader and be able to speak English well.
+The part comes out from the mold.|The part comes out of the mold.
+We now have a monthly check.|
+I'm write to you about the samples.|I'm writing to you about the samples.
 Our team was check the parts.|Our team was checking the parts.
 Please send us the old sample for compare.|Please send us the old sample for comparison.
 Please open box carefully.|Please open the box carefully.

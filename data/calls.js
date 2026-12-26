@@ -354,4 +354,184 @@ EI.callsAdd(`
 + An aisle seat, please. And what happens to my suitcase? | Cho tôi ghế lối đi. Còn va li của tôi thì sao?
 + A window seat, please. Will my suitcase be on the same flight? | Cho tôi ghế cửa sổ. Va li của tôi có đi cùng chuyến không?
 > Your suitcase will go on the new flight, too. Here is your boarding pass. | Va li của anh cũng sẽ đi chuyến mới. Thẻ lên máy bay của anh đây.
+# datum | Which datum did you use? | Ms. Park, a customer | Ms. Park thấy độ vị trí của bạn lớn hơn của họ. Chị hỏi bạn dựng hệ tọa độ thế nào. | work
+> Hello, Kai. Your position result for hole five is much bigger than ours. Can we talk about it? | Chào Kai. Kết quả độ vị trí lỗ số năm của bạn lớn hơn của chúng tôi nhiều. Mình nói về chuyện đó được không?
+? Đồng ý, và nhờ chị cho biết con số của họ.
++ Of course. What result did you get? | Tất nhiên rồi. Bên chị ra kết quả bao nhiêu?
++ Yes, let's compare. What was your number? | Vâng, mình so thử nhé. Số của chị là bao nhiêu?
+> We got zero point zero eight. You got zero point one five. Which datums did you use? | Chúng tôi ra 0,08. Bạn ra 0,15. Bạn dùng chuẩn nào?
+? Nói chuẩn A, B, C theo bản vẽ, và bạn đo B bằng mấy điểm.
++ We used A, B and C, as the drawing says. We measured datum B with four points. | Chúng tôi dùng A, B và C như bản vẽ ghi. Chuẩn B chúng tôi đo bốn điểm.
++ A first, then B, then C. For B, we took four points on the long edge. | A trước, rồi B, rồi C. Với B, chúng tôi lấy bốn điểm trên cạnh dài.
+> I see. We used only two points on B, near the ends. The edge may not be straight. | Tôi hiểu rồi. Chúng tôi chỉ lấy hai điểm trên B, gần hai đầu. Có thể cạnh đó không thẳng.
+? Đề nghị cả hai bên đo lại cùng một cách.
++ Then let's both measure it again with the same points. I'll send you a picture. | Vậy hai bên cùng đo lại với các điểm giống nhau nhé. Tôi sẽ gửi chị một hình.
++ That could be the reason. Shall we agree on the points and measure again? | Có thể đó là lý do. Mình thống nhất các điểm rồi đo lại nhé?
+> Good idea. Can you send me the picture today? | Ý hay đấy. Hôm nay bạn gửi hình cho tôi được không?
+? Hứa gửi, nói giờ cụ thể.
++ Yes. I'll send it before four o'clock. | Vâng. Tôi sẽ gửi trước bốn giờ.
++ Sure. You will have it this afternoon. | Được ạ. Chiều nay chị sẽ có.
+> Thank you, Kai. Talk to you soon. | Cảm ơn Kai. Hẹn nói chuyện sau.
+# revision | The wrong drawing | Mark, a customer | Mark nói bản vẽ của bạn đã cũ. Bạn cần biết bản nào mới và cái gì đã đổi. | work
+> Hi, Kai. I think you measured the parts with the old drawing. | Chào Kai. Tôi nghĩ bạn đã đo theo bản vẽ cũ.
+? Ngạc nhiên lịch sự, nói bạn đang dùng bản C.
++ Oh, really? We are using revision C. | Ồ, thật vậy sao? Chúng tôi đang dùng bản C.
++ I'm sorry to hear that. The drawing we have is revision C. | Tôi rất tiếc. Bản vẽ chúng tôi có là bản C.
+> The latest one is revision D. We changed it two weeks ago. | Bản mới nhất là bản D. Chúng tôi đổi cách đây hai tuần.
+? Nói bạn chưa nhận được, và hỏi cái gì đã đổi.
++ We didn't receive it. What changed? | Chúng tôi chưa nhận được. Có gì thay đổi vậy?
++ I haven't seen that one. Which dimensions are different? | Tôi chưa thấy bản đó. Những kích thước nào khác?
+> Only two dimensions, twelve and fifteen. The tolerance is tighter now. | Chỉ hai kích thước, số 12 và số 15. Giờ dung sai chặt hơn.
+? Nhờ gửi bản D, và nói bạn sẽ kiểm tra lại hai kích thước.
++ Please send me revision D. I'll check those two dimensions again. | Anh gửi tôi bản D nhé. Tôi sẽ kiểm tra lại hai kích thước đó.
++ Could you email me the new one? Then we'll compare our results with it. | Anh gửi email bản mới cho tôi được không? Rồi chúng tôi sẽ đối chiếu kết quả.
+> I'll send it now. When can you send the new report? | Tôi gửi ngay. Khi nào bạn gửi được báo cáo mới?
+? Hẹn ngày mai, và xin báo trước khi bản vẽ đổi lần sau.
++ Tomorrow morning. And please tell us when the drawing changes next time. | Sáng mai. Và lần sau bản vẽ có đổi thì xin báo cho chúng tôi.
++ By noon tomorrow. Next time, could you add me to the email list? | Trước trưa mai. Lần sau anh thêm tôi vào danh sách email được không?
+> Fair enough. I'll make sure you get it. Bye, Kai. | Hợp lý. Tôi sẽ lo để bạn nhận được. Chào Kai.
+# grr | The gauge study failed | Mr. Weber, an auditor | GR&R ra 32%. Ông Weber hỏi vì sao và bạn sẽ làm gì. | work
+> I see a gauge study here with thirty-two percent. Is that good? | Tôi thấy ở đây có một nghiên cứu GR&R 32 phần trăm. Như vậy có tốt không?
+? Nói thẳng là chưa đạt: trên 30%.
++ No, it isn't. Over thirty percent is not acceptable. | Dạ không. Trên 30 phần trăm là không chấp nhận được.
++ Not really. We want it under ten percent, and thirty is the limit. | Thật ra là không. Chúng tôi muốn dưới 10 phần trăm, còn 30 là giới hạn.
+> So what was the problem? | Vậy vấn đề là gì?
+? Nói lý do: ba người giữ chi tiết ba kiểu khác nhau.
++ Three people held the part in three different ways. | Ba người giữ chi tiết theo ba cách khác nhau.
++ The part was not clamped, so every operator got a different number. | Chi tiết không được kẹp, nên mỗi người vận hành ra một số khác.
+> And what did you do about it? | Rồi các anh đã làm gì?
+? Nói đã làm đồ gá và viết lại hướng dẫn đo.
++ We made a simple fixture and wrote the method again. | Chúng tôi làm một đồ gá đơn giản và viết lại phương pháp đo.
++ Now there is a fixture, and there are pictures in the instructions. | Giờ đã có đồ gá, và trong hướng dẫn có hình.
+> Good. Did you repeat the study? | Tốt. Các anh đã làm lại nghiên cứu chưa?
+? Nói đang làm, thứ Sáu có kết quả.
++ We are repeating it this week. The result will be ready on Friday. | Tuần này chúng tôi đang làm lại. Thứ Sáu sẽ có kết quả.
++ Not yet. We will finish it by Friday, and I can send it to you. | Chưa ạ. Thứ Sáu chúng tôi sẽ xong, và tôi có thể gửi cho ông.
+> Please do. That is all I needed. Thank you. | Nhờ anh gửi nhé. Tôi chỉ cần vậy thôi. Cảm ơn.
+# sort | Check every part, please | Laura, a customer | Khách tìm thấy ba chi tiết có bavia và muốn kiểm tra toàn bộ lô hàng. | work
+> Kai, we found three parts with flash in the last shipment. It cut a worker's finger. | Kai, chúng tôi tìm thấy ba chi tiết có bavia trong lô hàng vừa rồi. Nó cắt vào ngón tay một công nhân.
+? Xin lỗi, hỏi thăm người công nhân.
++ I'm very sorry. Is the worker all right? | Tôi rất xin lỗi. Người công nhân có sao không?
++ I'm so sorry to hear that. I hope the finger is not too bad. | Tôi thật sự rất tiếc. Mong là ngón tay không nặng lắm.
+> It's a small cut, thank you. But we need you to check every part before you ship again. | Vết cắt nhỏ thôi, cảm ơn anh. Nhưng chúng tôi cần các anh kiểm tra từng chi tiết trước khi giao tiếp.
+? Đồng ý, và hỏi số lô.
++ Of course. We'll check all of them. What is the lot number? | Tất nhiên rồi. Chúng tôi sẽ kiểm tra hết. Số lô là gì vậy chị?
++ Yes, we will. Could you give me the lot number? | Vâng, chúng tôi sẽ làm. Chị cho tôi số lô được không?
+> It's on the photo that I sent you. How long will it take? | Nó ở trong tấm ảnh tôi gửi anh. Sẽ mất bao lâu?
+? Nói có 2.000 cái, mất hai ngày.
++ There are two thousand parts here, so we need two days. | Ở đây có hai nghìn cái, nên chúng tôi cần hai ngày.
++ About two days. We have two thousand pieces in the warehouse. | Khoảng hai ngày. Trong kho chúng tôi có hai nghìn cái.
+> All right. And what about the mold? | Được rồi. Còn khuôn thì sao?
+? Nói sẽ sửa khuôn tuần này và gửi mẫu mới.
++ We'll repair the mold this week and send you new samples. | Tuần này chúng tôi sẽ sửa khuôn và gửi chị mẫu mới.
++ The toolmaker will look at it tomorrow. After that, I'll send you new samples. | Mai thợ khuôn sẽ xem. Sau đó tôi gửi chị mẫu mới.
+> Thanks for the quick answer, Kai. | Cảm ơn anh đã trả lời nhanh, Kai.
+# dayoff | A day off | David, your manager | Bạn cần nghỉ thứ Sáu để đi thi ở trường. Xin sếp bằng tiếng Anh. | work
+> Come in, Kai. What's up? | Vào đi Kai. Có chuyện gì vậy?
+? Hỏi xem sếp có rảnh một phút, rồi xin nghỉ thứ Sáu.
++ Do you have a minute? I'd like to take Friday off. | Anh rảnh một phút không? Tôi muốn xin nghỉ thứ Sáu.
++ Hi, David. Could I have a day off this Friday? | Chào anh David. Thứ Sáu này tôi xin nghỉ một ngày được không?
+> This Friday? Is everything OK? | Thứ Sáu này à? Mọi chuyện ổn chứ?
+? Nói ổn, bạn có bài thi ở trường.
++ Yes, everything is fine. I have an exam at school. | Vâng, mọi chuyện ổn. Tôi có bài thi ở trường.
++ Yes, thank you. I study in the evenings, and my exam is on Friday. | Vâng, cảm ơn anh. Tôi học buổi tối, và thứ Sáu tôi thi.
+> I see. But the T2 report is due on Friday. | Tôi hiểu. Nhưng báo cáo T2 đến hạn vào thứ Sáu.
+? Trấn an: bạn sẽ làm xong trước thứ Năm.
++ Don't worry. I'll finish it by Thursday evening. | Anh yên tâm. Tối thứ Năm tôi sẽ làm xong.
++ I've already done half of it. It will be ready on Thursday. | Tôi làm được một nửa rồi. Thứ Năm sẽ xong.
+> And if the customer calls? | Còn nếu khách hàng gọi thì sao?
+? Nói ai sẽ thay bạn.
++ Lan knows the project. She can answer for me. | Lan nắm dự án này. Cô ấy trả lời thay tôi được.
++ I'll ask Lan to take my calls. She has all the files. | Tôi sẽ nhờ Lan nghe điện thoại thay. Cô ấy có đủ file.
+> Sounds good. Good luck with your exam! | Nghe được đấy. Chúc anh thi tốt!
+# quote | A price for a gauge | Sofia, a gauge supplier | Bạn cần mua một chốt đo go/no-go. Hỏi giá và thời gian giao. | work
+> Good morning. How can I help you? | Chào buổi sáng. Tôi giúp gì được cho anh?
+? Nói bạn cần một chốt đo cho lỗ 6 mm.
++ Good morning. I need a go/no-go gauge for a six-millimeter hole. | Chào chị. Tôi cần một chốt đo go/no-go cho lỗ sáu mi-li-mét.
++ Hello. I'm looking for a pin gauge for a hole of six millimeters. | Chào chị. Tôi đang tìm chốt đo cho lỗ sáu mi-li-mét.
+> No problem. What is the tolerance of the hole? | Không vấn đề gì. Dung sai của lỗ là bao nhiêu?
+? Nói cộng 0,05, trừ 0.
++ Plus zero point zero five, minus zero. | Cộng 0,05, trừ 0.
++ The hole can be from six to six point zero five. | Lỗ được phép từ 6 đến 6,05.
+> Good. We can make that. It's forty-five dollars. | Được. Chúng tôi làm được. Giá là 45 đô.
+? Hỏi giá có gồm giấy chứng nhận hiệu chuẩn không.
++ Does the price include a calibration certificate? | Giá đó có gồm giấy chứng nhận hiệu chuẩn không?
++ Is the calibration certificate included? | Có kèm giấy chứng nhận hiệu chuẩn không ạ?
+> The certificate is ten dollars more. | Giấy chứng nhận thêm mười đô.
+? Đồng ý, và hỏi bao lâu thì giao.
++ That's fine. How long will it take? | Được ạ. Mất bao lâu?
++ OK. When can you deliver it? | Vâng. Khi nào chị giao được?
+> About two weeks. I'll send you a quotation today. | Khoảng hai tuần. Hôm nay tôi sẽ gửi anh báo giá.
+# newhire | Your first day here? | Nina, a new colleague | Nina mới vào làm, chưa biết gì. Bạn chỉ cho cô ấy. | work
+> Excuse me. I'm new here. Is this the measuring room? | Xin lỗi. Tôi mới vào làm. Đây có phải phòng đo không?
+? Chào mừng cô ấy và giới thiệu mình.
++ Yes, it is. Welcome! I'm Kai. | Đúng rồi. Chào mừng bạn! Tôi là Kai.
++ That's right. Nice to meet you. I'm Kai, a quality engineer. | Đúng vậy. Rất vui được gặp bạn. Tôi là Kai, kỹ sư chất lượng.
+> Nice to meet you, Kai. I'm Nina. Do I need special shoes in here? | Rất vui được gặp anh, Kai. Tôi là Nina. Vào đây có cần giày đặc biệt không?
+? Nói không cần, nhưng phải đóng cửa vì nhiệt độ.
++ No, but please keep the door closed. The room must stay at twenty degrees. | Không, nhưng bạn nhớ đóng cửa. Phòng phải giữ ở 20 độ.
++ Not here. But close the door behind you, because of the temperature. | Ở đây thì không. Nhưng nhớ đóng cửa lại, vì nhiệt độ.
+> OK. And what is that big machine? | Vâng. Còn cái máy to kia là gì?
+? Giải thích CMM bằng một câu dễ.
++ That's a CMM. It touches the part and measures it in three directions. | Đó là máy CMM. Nó chạm vào chi tiết và đo theo ba chiều.
++ It's our measuring machine. A small ball touches the part and finds the size. | Đó là máy đo của chúng tôi. Một viên bi nhỏ chạm vào chi tiết để tìm kích thước.
+> Wow. Where can I eat lunch around here? | Ồ. Quanh đây ăn trưa ở đâu được?
+? Rủ cô ấy đi ăn cùng.
++ The canteen is downstairs. Come with us at noon! | Căng tin ở tầng dưới. Trưa đi cùng chúng tôi nhé!
++ Do you want to join us? We go at twelve. | Bạn đi cùng chúng tôi không? Chúng tôi đi lúc mười hai giờ.
+> I'd love to. Thank you, Kai! | Hay quá. Cảm ơn anh, Kai!
+# taxi | In a taxi | a taxi driver | Bạn ở nước ngoài, đi taxi tới nhà máy khách hàng và đang vội. | life
+> Hello! Where are you going? | Xin chào! Anh đi đâu?
+? Đưa địa chỉ, nói đó là một nhà máy.
++ Hello. To this address, please. It's a factory. | Chào anh. Cho tôi tới địa chỉ này. Đó là một nhà máy.
++ Hi. Can you take me to this factory? Here is the address. | Chào anh. Anh chở tôi tới nhà máy này được không? Địa chỉ đây.
+> Sure. It's a bit far. Are you in a hurry? | Được. Hơi xa đấy. Anh có vội không?
+? Nói có, bạn có cuộc họp lúc mười giờ.
++ Yes, a little. My meeting is at ten. | Vâng, hơi vội. Tôi họp lúc mười giờ.
++ I have to be there at ten. How long will it take? | Tôi phải tới đó lúc mười giờ. Đi mất bao lâu?
+> With this traffic, about forty minutes. | Đường thế này thì khoảng bốn mươi phút.
+? Hỏi có đường nào nhanh hơn không.
++ Is there a faster way? | Có đường nào nhanh hơn không?
++ Can we take another road? | Mình đi đường khác được không?
+> We can take the highway, but you have to pay four dollars more. | Đi đường cao tốc được, nhưng anh phải trả thêm bốn đô.
+? Đồng ý, và hỏi trả bằng thẻ được không.
++ That's fine. Can I pay by card? | Được ạ. Tôi trả bằng thẻ được không?
++ OK, let's do that. Do you take cards? | Vâng, đi vậy đi. Anh có nhận thẻ không?
+> Yes, no problem. Put on your seat belt, please. | Được, không vấn đề gì. Anh thắt dây an toàn giúp tôi.
+# phonefix | A broken phone | a shop assistant | Màn hình điện thoại của bạn bị vỡ. Vào tiệm sửa hỏi giá. | life
+> Hi there. What's the problem? | Chào anh. Có vấn đề gì vậy?
+? Nói bạn làm rơi điện thoại và màn hình vỡ.
++ I dropped my phone, and the screen is broken. | Tôi làm rơi điện thoại, và màn hình bị vỡ.
++ The screen broke when my phone fell. | Điện thoại rơi nên màn hình vỡ.
+> Let me see. Does it still turn on? | Để tôi xem. Nó còn lên không?
+? Nói còn lên, nhưng góc dưới không bấm được.
++ Yes, but I can't use the bottom of the screen. | Có, nhưng phần dưới màn hình không bấm được.
++ It turns on, but the bottom part does not work. | Nó lên, nhưng phần dưới không chạy.
+> We can change the screen. It's ninety dollars. | Chúng tôi thay màn hình được. Chín mươi đô.
+? Nói hơi đắt, hỏi có loại rẻ hơn không.
++ That's a little expensive. Do you have a cheaper one? | Hơi đắt. Anh có loại rẻ hơn không?
++ Hmm, that's a lot. Is there a cheaper screen? | Ừm, nhiều quá. Có màn hình nào rẻ hơn không?
+> There is one for sixty, but the colors are not as good. | Có loại sáu mươi, nhưng màu không đẹp bằng.
+? Chọn một loại, và hỏi khi nào lấy được.
++ I'll take the cheaper one. When can I pick it up? | Tôi lấy loại rẻ. Khi nào tôi tới lấy được?
++ I'd rather have the good one. How long does it take? | Tôi thích loại tốt hơn. Mất bao lâu?
+> Come back at five. It will be ready. | Năm giờ anh quay lại. Sẽ xong.
+# table | A table for eight | a restaurant | Bạn gọi đặt bàn ăn tối với khách nước ngoài. | life
+> Good afternoon, Green Garden. How can I help you? | Chào buổi chiều, nhà hàng Green Garden. Tôi giúp gì được cho anh?
+? Đặt bàn cho tám người, tối thứ Tư.
++ Hello. I'd like to book a table for eight on Wednesday evening. | Chào chị. Tôi muốn đặt bàn cho tám người vào tối thứ Tư.
++ Hi. Do you have a table for eight people on Wednesday night? | Chào chị. Tối thứ Tư còn bàn cho tám người không?
+> Yes, we do. What time would you like to come? | Còn ạ. Anh muốn tới lúc mấy giờ?
+? Bảy giờ, và hỏi có phòng yên tĩnh không.
++ At seven. Do you have a quiet room? | Bảy giờ. Chị có phòng yên tĩnh không?
++ Around seven, please. Could we sit somewhere quiet? | Khoảng bảy giờ. Chúng tôi ngồi chỗ yên tĩnh được không?
+> There is a small room upstairs. Is there anything that your guests can't eat? | Có một phòng nhỏ trên lầu. Khách của anh có món nào không ăn được không?
+? Nói một người không ăn thịt, một người không ăn được đậu phộng.
++ One guest doesn't eat meat, and one can't have peanuts. | Một khách không ăn thịt, và một khách không ăn được đậu phộng.
++ Yes. One person is a vegetarian, and another is allergic to peanuts. | Có. Một người ăn chay, và một người khác dị ứng đậu phộng.
+> Thank you for telling me. May I have your name and phone number? | Cảm ơn anh đã cho biết. Cho tôi xin tên và số điện thoại.
+? Đọc tên, đánh vần, và nói sẽ gọi nếu có thay đổi.
++ It's Kai, K, A, I. I'll call you if anything changes. | Tên tôi là Kai, K, A, I. Có gì thay đổi tôi sẽ gọi.
++ My name is Kai. I'll send you my number in a message. | Tôi tên Kai. Tôi sẽ nhắn số cho chị.
+> Perfect. See you on Wednesday, Kai. | Tuyệt. Hẹn gặp anh thứ Tư, Kai.
 `);

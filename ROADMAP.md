@@ -266,3 +266,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.83** (2026-12-26): “Check my text” thêm khoảng 60 loại lỗi trong thư OOS, GR&R, mẫu thử và nhật ký; ba từ thiếu nghĩa được thêm.
 - **v0.84** (2026-12-26): “Practice it later” trong “Check my text”: câu của mình đã sửa quay lại trong Review, chỗ từng sai để trống.
 - **v0.85** (2026-12-26): 108 câu ngắn để nói ở chỗ làm; “How do people say it?” đưa ra câu gần nhất khi không có câu khớp hẳn.
+- **v0.86** (2026-12-26): thêm 10 cuộc gọi trong “Practice a call”: chuẩn đo, bản vẽ cũ, GR&R, kiểm tra 100%, xin nghỉ, hỏi giá, đồng nghiệp mới, taxi, sửa điện thoại, đặt bàn.

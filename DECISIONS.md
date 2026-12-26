@@ -1471,3 +1471,7 @@ Yêu cầu của chủ dự án và cách làm:
 
 - **Lines for talking at work** (Practice a call, cuối trang): 14 nhóm, 108 câu ngắn song ngữ do Claude soạn cho đúng việc của Kai: họp, dời lịch, tăng ca và nghỉ phép, chưa hiểu, nhờ đồng nghiệp, bên máy đo, thử khuôn, giao mẫu, báo giá, khách và đánh giá, đồng ý và không đồng ý, xin lỗi, xã giao, cảm ơn. Không phải bài Career mới; chỉ là câu để nghe và nói theo.
 - **How do people say it?** Trước đây gõ “xin lỗi vì trả lời trễ” hay “dời lịch họp” thì không ra câu nào. Nay khi không có câu khớp hẳn, trang đưa ra tối đa 12 câu gần nhất (chung nhiều từ và cặp từ nhất, từ hiếm tính nặng hơn), gõ không dấu cũng được. Khi đang gõ chỉ tìm câu khớp hẳn, nửa giây sau mới tìm câu gần nhất, để máy yếu không khựng.
+
+## 167. v0.86: thêm 10 cuộc gọi để tập nói (2026-12-26)
+
+- **Practice a call** từ 18 lên 28 cuộc. Bảy cuộc ở chỗ làm: so chuẩn đo với khách, đo nhầm bản vẽ cũ, GR&R 32%, khách đòi kiểm tra từng chi tiết, xin nghỉ một ngày, hỏi giá chốt đo, đồng nghiệp mới. Ba cuộc ngoài đời: đi taxi, sửa điện thoại, đặt bàn. Người, công ty và con số đều là tưởng tượng.

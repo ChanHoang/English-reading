@@ -1529,7 +1529,7 @@ Yêu cầu của chủ dự án và cách làm:
 - Bốn bước của bài được đánh số vì là một trình tự thật. Bỏ chữ in hoa giãn cách, bớt khung viền, bỏ hiệu ứng phóng ảnh khi rê chuột.
 - Kiểm tra: 23 màn hình × 3 giao diện, chữ đều đạt tương phản 4,5:1 (3:1 với chữ lớn); không tràn ngang ở 320 px.
 
-## 177. v0.96: bố cục cho màn hình máy tính (2026-12-27)
+## 177. v0.96: bố cục cho màn hình máy tính (2026-12-26)
 
 - Chủ dự án (kèm ảnh trang Settings trên màn hình rộng khoảng 2.500 px): “web dường như chỉ đổi màu. các phần như thế này nhìn như dành cho điện thoại”. Đúng: 26 trên 36 màn hình dùng chung một cột rộng 46rem, và bản trước chủ yếu được xem ở 1.280 px. Từ nay mọi thay đổi giao diện phải xem ở 390, 1.440, 1.920 và 2.500 px.
 - **Chữ lớn theo màn hình:** 16 px tới 1.280, 18 px ở 1.920, khoảng 20 px ở 2.500. Cỡ chữ trong Settings nhân thêm vào đó.

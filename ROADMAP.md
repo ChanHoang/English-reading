@@ -276,4 +276,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.93** (2026-12-26): “Read an email” hiện lời nhờ rất ngắn cùng câu đứng trước; “Check my text” bắt thêm lỗi khi viết cảm nghĩ về chuyện.
 - **v0.94** (2026-12-26): “Check my text”: thêm lỗi về mạo từ (problem come from…), bị động (is press), câu hỏi How long you…, I and my family.
 - **v0.95** (2026-12-26): giao diện mới: menu là gáy sách màu chàm, vàng dạ quang cho chỗ đang ở và thứ cần nhớ, Today là bìa sách lớn, mỗi cấp một màu, font Literata và Be Vietnam Pro nằm sẵn trong web, biểu tượng ứng dụng mới (`DECISIONS.md` §176).
-- **v0.96** (2026-12-27): bố cục cho máy tính: chữ lớn theo màn hình, hai việc cạnh nhau (soạn và câu mẫu, thư và việc được nhờ, nhập và kết quả), Settings và Progress nhiều cột, Vocabulary mở ra là các công cụ (`DECISIONS.md` §177).
+- **v0.96** (2026-12-26): bố cục cho máy tính: chữ lớn theo màn hình, hai việc cạnh nhau (soạn và câu mẫu, thư và việc được nhờ, nhập và kết quả), Settings và Progress nhiều cột, Vocabulary mở ra là các công cụ (`DECISIONS.md` §177).

@@ -1482,3 +1482,8 @@ Yêu cầu của chủ dự án và cách làm:
 - Sửa một báo nhầm có từ lâu: câu đúng “This is the first time I have worked with it” bị đề nghị đổi.
 - Lần kiểm tra đầu tiên phải chuẩn bị khoảng hai nghìn quy tắc (khoảng 0,7 giây trên máy thử, lâu hơn trên điện thoại yếu), nên nút hiện “Checking…”; các lần sau chạy ngay.
 - Tổng số trong ngày: 1.483 → 1.790 cặp câu thử, đều đúng; báo nhầm vẫn 26 trên hơn 30.000 câu đúng.
+
+## 169. v0.88: thử “Check my text” trên tiếng Anh công việc đúng (2026-12-26)
+
+- Bộ câu đúng trước đây chủ yếu là chuyện kể. Nay chạy thêm trên 3.389 đoạn tiếng Anh đúng kiểu công việc và trò chuyện (28 cuộc gọi, email mẫu, câu soạn sẵn, 25 đoạn thư viết riêng để thử): 10 báo nhầm, sửa còn 4 (đều do câu trong bài kể gọn). Đã bỏ các đề nghị sai như “its copies → copy”, “if it will still be → if it stills”, “more light → lighter”, “half past five possible → possibles”.
+- Bài kiểm thử trang ôn thỉnh thoảng đỏ trên máy của GitHub (chưa lặp lại được ở đây): nay in ra đủ các trang để tìm nguyên nhân, và chỉ đòi có ít nhất một trang từ hai câu trở lên.

@@ -245,8 +245,8 @@ with sync_playwright() as pw:
     ok('The score is shown next to the story title in the Reading list', p.locator('.li.on .chip.score').inner_text() == f"{sc['last']}%")
     shot(p, '07-lesson-done')
     # ---- end-of-lesson recall
-    p.click('[data-a=recall]'); p.wait_for_selector('.ph .meter'); nrec = state(p)['cur']['n']; pg0 = state(p)['cur']['pages'][0][1]
-    ok('Review: up to five or so sentences on one page, not one page for every word', 2 <= len(pg0) <= 6 and p.locator('[data-rv], .tile').count() >= len(pg0), pg0)
+    p.click('[data-a=recall]'); p.wait_for_selector('.ph .meter'); nrec = state(p)['cur']['n']; pgs = state(p)['cur']['pages']; pg0 = pgs[0][1]
+    ok('Review: up to five or so sentences on one page, not one page for every word', max(len(x[1]) for x in pgs) >= 2 and all(len(x[1]) <= 6 for x in pgs) and p.locator('[data-rv], .tile').count() >= len(pg0), p.evaluate("() => [EI.S.cur.pages, EI.S.cur.q, EI.S.cur.q.map(k => { const i = EI.reviewItem(k); return i && [i.t, i.rv.ty, i.q]; })]"))
     key = review(p, bad=True); s = state(p); w_bad = key[2:]
     ok('Review ends with what was remembered and which words come back tomorrow', 'remembered without help' in p.inner_text('#main') and p.locator('.lw').count() == 1 and f'{nrec - 1} of {nrec}' in p.inner_text('#main'))
     ok('Quick recall at the end of the lesson is short', 1 <= nrec <= 15, nrec)

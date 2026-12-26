@@ -12,7 +12,13 @@ EI.PH.forEach(g => g.ls.forEach(l => { n++; const t = l[0].replace(/[[\]]/g, '')
 console.log(Object.entries(by).sort((a, b) => b[1] - a[1]).map(x => x[1] + ' ' + x[0]).join('\n'));
 let hit = 0, all = 0; EI.G.forEach(g => g.errors.forEach(e => { const s = e[0].replace(/\s*\(.*\)$/, ''); all++; const xs = EI.check(s).filter(x => x.n); if (xs.length) hit++; else if (verb) console.log('MISSED ' + g.id + ' | ' + s); }));
 // common wrong sentences: the first remark must give exactly the right sentence; an empty right side means that the sentence is already correct
-const PAIRS = `This is the first time I have worked with this machine.|
+const PAIRS = `Paris defined it, and its copies slowly became different.|
+Is half past five possible?|
+Can we agree before the next build?|
+Nobody knows if it will still be there.|
+What do you need to measure it?|
+He wanted to have more light in the evening.|
+This is the first time I have worked with this machine.|
 This is the first time I see it.|This is the first time I have seen it.
 He dared to not follow the rule.|He dared not to follow the rule.
 He had only five minutes for decide.|He had only five minutes to decide.

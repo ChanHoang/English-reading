@@ -1445,3 +1445,9 @@ Yêu cầu của chủ dự án và cách làm:
 - Viết năm đoạn thử mới theo kiểu lỗi người Việt hay mắc: thư gửi khách hàng, bước đo trong MSOP, giới thiệu công ty, nhật ký, cảm nghĩ sau khi đọc chuyện. Khoảng hai phần năm số lỗi chưa bị bắt; nay hầu hết đã có lời nhắc đúng (check whether the drawing has…, prepare to ship, there is no need to…, at the beginning of March, have doubts about, does not affect, two kilograms of oranges, my wife and I…).
 - Sửa hai lời nhắc sai: “they work hard” sau “and” bị đổi thành “their”; “if we will not receive” được sửa thành “if we not”.
 - 1.598 cặp câu thử đều đúng; báo nhầm vẫn 26 trên 30.241 câu đúng, và không thêm báo nhầm nào trên 5.098 đoạn văn đúng.
+
+## 163. v0.82: “Check my text”, đợt hai (2026-12-26)
+
+- Thêm năm đoạn thử nữa (mẫu T2, thuyết trình kết quả FAI, gọi điện, giới thiệu bản thân khi xin việc, cảm nghĩ sau khi đọc). Mỗi đoạn mới vẫn lộ ra 40–60% lỗi chưa bắt được trước khi thêm quy tắc, nên công cụ này không bao giờ là “đã kiểm tra hết lỗi”; trang Check my text giữ nguyên lời báo đó.
+- Khoảng 100 loại lỗi mới: I am calling to confirm, have 5 years of experience in measuring, know how to read drawings, apply for this position, difficult to control, the problem will be solved, a coffee shop that has a very nice view, I like measuring, my duty is to handle, the first part is…
+- 1.706 cặp câu thử đều đúng, báo nhầm vẫn 26 trên 30.241 câu đúng.

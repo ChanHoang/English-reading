@@ -12,7 +12,115 @@ EI.PH.forEach(g => g.ls.forEach(l => { n++; const t = l[0].replace(/[[\]]/g, '')
 console.log(Object.entries(by).sort((a, b) => b[1] - a[1]).map(x => x[1] + ' ' + x[0]).join('\n'));
 let hit = 0, all = 0; EI.G.forEach(g => g.errors.forEach(e => { const s = e[0].replace(/\s*\(.*\)$/, ''); all++; const xs = EI.check(s).filter(x => x.n); if (xs.length) hit++; else if (verb) console.log('MISSED ' + g.id + ' | ' + s); }));
 // common wrong sentences: the first remark must give exactly the right sentence; an empty right side means that the sentence is already correct
-const PAIRS = `In that night, he was in a small room.|That night, he was in a small room.
+const PAIRS = `Please find the attached is updated report.|Please find attached the updated report.
+We changed it follow your comment.|We changed it according to your comment.
+We can't promise that no burr.|We can't promise that there is no burr.
+Please let us know your thinking.|Please let us know what you think.
+If you need we do 100% inspection, tell us.|If you need us to do 100% inspection, tell us.
+The sample will be delay two days.|The sample will be delayed by two days.
+I call to confirm about the meeting.|I am calling to confirm the meeting.
+Please tell her call me back.|Please tell her to call me back.
+My name is Kai, 28 years old.|My name is Kai, and I am 28 years old.
+I have experience 5 years in quality.|I have 5 years of experience in quality.
+I have experience in measurement plastic parts.|I have experience in measuring plastic parts.
+I can use Excel good.|I can use Excel well.
+I also know read drawings.|I also know how to read drawings.
+My strong point is careful.|My strong point is that I am careful.
+I want to apply this position.|I want to apply for this position.
+It is a shark which live 400 years.|It is a shark which lives 400 years.
+They looked at it eyes.|They looked at its eyes.
+It is a place, where is very cold.|It is a place where it is very cold.
+It lives long because it live slowly.|It lives long because it lives slowly.
+It swims very slow.|It swims very slowly.
+We want to make people life better.|We want to make people's lives better.
+I wonder what do it eat.|I wonder what it eats.
+But he read it again with a friend.|
+I sent it two days ago but still not get your reply.|I sent it two days ago but I still have not received your reply.
+We can't scan it because of the clamp blocks the way.|We can't scan it because the clamp blocks the way.
+Our suggestion is scan it two times.|Our suggestion is to scan it two times.
+The attached is some pictures.|Attached are some pictures.
+The certificate will expired next week.|The certificate will expire next week.
+There are different between your result and our result.|There is a difference between your result and our result.
+You was right.|You were right.
+I started working here since 2021.|I started working here in 2021.
+My duty is handle the documents.|My duty is to handle the documents.
+We must handle the customer complain.|We must handle the customer complaint.
+The job was so stress.|The job was so stressful.
+I like measure things.|I like measuring things.
+The most difficult thing for me is communicate by English.|The most difficult thing for me is communicating in English.
+My friend advised me to not translate every word.|My friend advised me not to translate every word.
+I understand about 70 percents of the story.|I understand about 70 percent of the story.
+I hope I can get a salary higher.|I hope I can get a higher salary.
+Let go to the park.|Let's go to the park.
+I know a coffee shop have a nice view.|I know a coffee shop that has a nice view.
+The room has very nice view.|The room has a very nice view.
+When customers complain, they are often right.|
+I will talk about the result of new project.|I will talk about the result of the new project.
+First part is about the drawing.|The first part is about the drawing.
+We have total 45 dimensions.|We have a total of 45 dimensions.
+This dimension is difficult control.|This dimension is difficult to control.
+We suggest customer to open the tolerance.|We suggest that the customer open the tolerance.
+Anyone have question?|Does anyone have any questions?
+If no, I will continue.|If not, I will continue.
+Let's go to next page.|Let's go to the next page.
+I couldn't hear you clear.|I couldn't hear you clearly.
+I need to ask idea from my manager.|I need to ask my manager for ideas.
+Could you speak more slower?|Could you speak more slowly?
+Thank you for understand.|Thank you for understanding.
+The problem will solve before Friday.|The problem will be solved before Friday.
+Our engineers are try their best.|Our engineers are trying their best.
+The meeting will start from 9 o'clock.|The meeting will start at 9 o'clock.
+He lived alone in island for four years.|He lived alone on an island for four years.
+He almost couldn't speak.|He could hardly speak.
+If it was me, I can't live there.|If it was me, I couldn't live there.
+I was happy but it just a dream.|I was happy but it was just a dream.
+I have two childrens.|I have two children.
+They both likes music.|They both like music.
+I read a story for them every night.|I read a story to them every night.
+It has been a long time I don't visit my hometown.|It has been a long time since I visited my hometown.
+Think about it for a moment.|
+Sorry because reply late.|Sorry for replying late.
+The line is in the middle, so it not affect to the appearance.|The line is in the middle, so it does not affect the appearance.
+They can finish modify the mold in 7 days.|They can finish modifying the mold in 7 days.
+We will start if you approval the plan.|We will start if you approve the plan.
+In attachment file, you can see the result.|In the attached file, you can see the result.
+The red color mean out of spec.|The red color means out of spec.
+We will replace it by other sample.|We will replace it with another sample.
+We can wait for next shipment.|We can wait for the next shipment.
+Please be noted that our company will close tomorrow.|Please note that our company will close tomorrow.
+Have nice weekend!|Have a nice weekend!
+The story was so interested that I read it again.|The story was so interesting that I read it again.
+There were about 80 thousands people cross the bridge.|There were about 80 thousand people crossing the bridge.
+They spent five million pound to fix it.|They spent five million pounds to fix it.
+It is more expensive than I think.|It is more expensive than I thought.
+I like these stories, especially are the mistakes.|I like these stories, especially the mistakes.
+My brother is taller me 5 cm.|My brother is 5 cm taller than me.
+He is not strong as me.|He is not as strong as me.
+If I am you, I will study harder.|If I were you, I would study harder.
+The wound was kept clean.|
+We have an urgent issue need to discuss.|We have an urgent issue to discuss.
+There are some point need to improve.|There are some points to improve.
+Please feedback to me before 5 pm.|Please give me feedback before 5 pm.
+We need to know who responsible about this.|We need to know who is responsible for this.
+We should change to other type of box.|We should change to another type of box.
+He goes to the warehouse for check all the parts.|He goes to the warehouse to check all the parts.
+Please check the remain stock.|Please check the remaining stock.
+If find any broken parts, tell me.|If you find any broken parts, tell me.
+Why did these problem happen?|Why did these problems happen?
+The pins is used to locate the part.|The pins are used to locate the part.
+Don't use hammer to hit it.|Don't use a hammer to hit it.
+Keep it between 20 to 25 degrees.|Keep it between 20 and 25 degrees.
+The temperature must keep between 20 and 25 degrees.|The temperature must be kept between 20 and 25 degrees.
+Compare to last month, it is better.|Compared to last month, it is better.
+The reject rate decrease from 5% to 2%.|The reject rate decreased from 5% to 2%.
+How can I register this course?|How can I register for this course?
+My English skill still limited.|My English skill is still limited.
+Please write in simple way.|Please write in a simple way.
+We have been worked together for 5 years.|We have worked together for 5 years.
+I always satisfied with your service.|I am always satisfied with your service.
+I would like to thank everyone who support me.|I would like to thank everyone who supports me.
+Learning the marks is important.|
+In that night, he was in a small room.|That night, he was in a small room.
 The computer told that they were in danger.|The computer said that they were in danger.
 He thought America was attack them.|He thought America was attacking them.
 Five is not enough for start a war.|Five is not enough to start a war.

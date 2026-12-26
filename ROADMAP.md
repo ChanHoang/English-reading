@@ -236,3 +236,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.53** (2026-12-26): Reading → Time: mọi chuyện theo dòng lịch sử, 17 thời kỳ; The story in time: các mốc năm của một chuyện trên một trục; Sentence frames: 52 khung câu với câu thật, và Borrow a sentence from the story ở cuối mỗi bài; hình ngữ pháp hiện khi trả lời sai.
 - **v0.54** (2026-12-26): My book: các chuyện đã đọc và bài tự viết thành một cuốn sách để in hoặc lưu PDF; bổ sung nghĩa cho 35 từ mà bài đọc dùng nghĩa khác với mục từ.
 - **v0.55** (2026-12-26): Say your answer: trả lời tin nhắn và cuộc gọi bằng giọng nói, máy nghe rồi chọn đúng câu đó.
+- **v0.56** (2026-12-26): Half-minute reads: lướt từng chuyện trong sáu câu dễ, bấm câu để nghe, hay thì mở đọc cả bài.

@@ -1292,3 +1292,8 @@ Yêu cầu của chủ dự án và cách làm:
 - Tin nhắn trong Practice và **Practice a call** có thêm nút **Say your answer**: người học nói một trong các câu trả lời, trình duyệt đổi thành chữ, ứng dụng chọn câu khớp nhất. Trắc nghiệm vì vậy thành bài nói. Vẫn bấm được như cũ.
 - So khớp theo số từ chung tính từ hai phía; nếu hai câu quá giống nhau hoặc máy nghe không rõ thì không chọn bừa mà báo lại điều máy nghe được. Kiểm thử: cả 2.299 câu trả lời của mọi tin nhắn và cuộc gọi đều phân biệt được với nhau.
 - Trên điện thoại, tên chuyện trong bài học nhỏ lại một chút để nội dung lên cao hơn.
+
+## 137. v0.56: Half-minute reads (2026-12-26)
+
+- Một dòng thẻ chuyện để lướt: hình, tên, sáu câu tiếng Anh dễ (bản kể nửa phút đã có sẵn), bấm câu để nghe. Dùng khi chỉ có hai phút, hoặc để chọn chuyện muốn đọc. Chuyện chưa xem và chưa đọc đứng trước; hai chuyện liền nhau khác chủ đề.
+- Không tính là đã đọc, không cộng từ, không có câu hỏi. Thẻ đã xem được nhớ trên máy này để lần sau không lặp lại (không đồng bộ).

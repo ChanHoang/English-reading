@@ -1460,3 +1460,9 @@ Yêu cầu của chủ dự án và cách làm:
 - Kiểm thử bấm ngẫu nhiên (điện thoại và máy tính, có và không có bài đã học, gõ chữ lạ, tải lại trang): 2.800 thao tác, không có lỗi JavaScript. Mở thẳng trang Review khi chưa có danh sách từ nay cũng chạy.
 - Giọng đọc: đối chiếu độ dài 38.011 tệp với độ dài câu, không có tệp nào hụt hay hỏng.
 - Bấm vào từ: trên 355.552 chữ của mọi bài chỉ còn ba từ thiếu nghĩa (pastor, whisky, e-mail), đã thêm.
+
+## 165. v0.84: ôn lại đúng câu mình từng viết sai (2026-12-26)
+
+- Mỗi gợi ý của “Check my text” có nút **Practice it later**. Câu được giữ là câu đã sửa hết lỗi máy thấy; hôm sau nó quay lại trong Review, chỗ từng sai để trống, kèm “You wrote: …” và lý do. Đúng năm lần cách quãng (lần cuối cách hơn một tháng) thì câu tự rời danh sách. Tối đa 60 câu.
+- Không phải flashcard hay bài kiểm tra rời: câu là của chính người học và gắn với chủ điểm ngữ pháp của lỗi đó.
+- Riêng tư: chữ trong Writing desk vẫn không lưu. Chỉ câu người học bấm mới được giữ, trong máy; nếu bật đồng bộ thì đi cùng tiến độ tới máy chủ đồng bộ của chính chủ. Danh sách và nút remove ở Progress → My writing.

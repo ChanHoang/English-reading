@@ -585,6 +585,11 @@ with sync_playwright() as pw:
     w.evaluate("() => EIui.go({v:'vocab', lv:'A2', w:'death'})"); ok('Word page: the sounds to watch in this word', 'Âm /θ/' in w.inner_text('#main'))
     w.evaluate("() => EIui.go({v:'desk'})"); w.fill('#deskt', 'Dear Ms. Lee,'); w.click('.phr >> nth=1'); w.click('.phr[open] [data-a=deskAdd] >> nth=2')
     ok('Writing desk: a ready line for work emails goes into the text', w.input_value('#deskt') == 'Dear Ms. Lee,\nAll dimensions are within tolerance.', w.input_value('#deskt'))
+    w.evaluate("() => { EI.S.own = {}; EIui.go({v:'desk'}); }"); w.fill('#deskt', 'Hi Tom. I am agree with you but the part are not good.\nSee you soon.'); w.click('[data-a=ck]'); w.wait_for_selector('[data-a=ckKeep]'); w.click('[data-a=ckKeep] >> nth=0')
+    ow = w.evaluate("() => { const o = Object.values(EI.S.own); return [o.length, o[0] && o[0].s, o[0] && EI.ownItem('o|' + Object.keys(EI.S.own)[0]).q, document.querySelectorAll('.ckl .chip').length]; }")
+    ok('Check my text: a corrected sentence is kept only when asked, with every mistake put right', ow == [1, 'I agree with you but the part is not good.', 'I _____ with you but the part is not good.', 1], ow)
+    w.evaluate("() => { const k = Object.keys(EI.S.own)[0]; EI.S.own[k].due = EI.today(); EIui.go({v:'review', q:['o|' + k], i:0}); }"); w.fill('#main input[type=text]', 'agree'); w.click('[data-a=check]')
+    ok('Review: a corrected sentence of the learner comes back with the mistake as the gap', 'You wrote' in w.inner_text('#main') and w.evaluate("() => Object.values(EI.S.own)[0].step === 1 && Object.values(EI.S.own)[0].due > EI.today()")); w.evaluate("() => { EI.S.own = {}; EI.save(); }")
     ok('No JavaScript errors in writing and themes', not wer, wer[:3]); cx.close()
     # ---- a slow connection: the page works before the text of the stories has arrived (published form only)
     cx = b.new_context(viewport={'width': 1280, 'height': 860}, service_workers='block'); sl = cx.new_page(); serr = []; sl.on('pageerror', lambda x: serr.append(str(x))); held = []

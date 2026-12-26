@@ -264,3 +264,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.81** (2026-12-26): “Check my text” bắt thêm khoảng 90 loại lỗi hay gặp trong thư công việc và nhật ký.
 - **v0.82** (2026-12-26): “Check my text” thêm khoảng 100 loại lỗi nữa: xin việc, gọi điện, thuyết trình, thư báo kết quả đo.
 - **v0.83** (2026-12-26): “Check my text” thêm khoảng 60 loại lỗi trong thư OOS, GR&R, mẫu thử và nhật ký; ba từ thiếu nghĩa được thêm.
+- **v0.84** (2026-12-26): “Practice it later” trong “Check my text”: câu của mình đã sửa quay lại trong Review, chỗ từng sai để trống.

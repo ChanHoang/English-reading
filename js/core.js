@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.83';
+EI.VERSION = 'v0.84';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -237,7 +237,7 @@ EI.blank = () => ({
   v: 1, created: EI.today(), lastExport: null, lastKind: null,
   settings: { theme: 'system', fs: 1, cap: 15, replayKey: 'Alt+R', keys: null, seek: 5, voice: '', vsrc: 'ai', rate: 1, hl: true,
     topics: { history: 2, science: 1, engineering: 1, nature: 1, body: 1, space: 1, life: 1, work: 1, travel: 1, food: 1, culture: 1, sport: 1, language: 1 } },
-  words: {}, gq: {}, lessons: {}, gram: {}, days: {}, errors: [], facts: [], sentences: [], scanned: {}, scores: {}, mine: {}, gstat: {}, skip: {}, trail: {}, calls: {}, slips: {},
+  words: {}, gq: {}, lessons: {}, gram: {}, days: {}, errors: [], facts: [], sentences: [], scanned: {}, scores: {}, mine: {}, gstat: {}, skip: {}, trail: {}, calls: {}, slips: {}, own: {},
   cur: { v: 'today' }
 });
 EI.load = () => {
@@ -338,6 +338,10 @@ EI.answer = (key, res, ty, si) => {
   if (key[0] === 'm') {
     const r = S.mine[key.slice(2)]; if (!r) return;
     EI.schedule(r, res, false); r.lt = ty; EI.met(r, [t, ty, res]);
+  } else if (key[0] === 'o') {
+    const r = (S.own || {})[key.slice(2)]; if (!r) return;
+    EI.schedule(r, res, false); EI.met(r, [t, 'O', res]);
+    if (r.step >= 5) delete S.own[key.slice(2)]; // put right over a month apart: no need to ask again
   } else if (key[0] === 'w') {
     const w = key.slice(2), r = S.words[w]; if (!r || r.s !== 'srs') return;
     EI.schedule(r, res, EI.W[w] && EI.W[w].diff === 1);
@@ -357,6 +361,7 @@ EI.due = () => {
   for (const w in S.words) { const r = S.words[w]; if (r.s === 'srs' && r.due <= t && EI.W[w]) out.push({ k: 'w|' + w, p: pri(r) }); }
   for (const k in S.gq) { const r = S.gq[k]; if (r.due <= t && EI.gItem(k)) out.push({ k, p: pri(r) }); }
   for (const k in S.mine) { const r = S.mine[k]; if (r.due <= t && (EI.has(r.rid) ? EI.mineSent(r) : EI.rById(r.rid))) out.push({ k: 'm|' + k, p: pri(r) }); }
+  for (const k in S.own || {}) { const r = S.own[k]; if (r.due <= t) out.push({ k: 'o|' + k, p: pri(r) }); }
   const soon = EI.soon(); out.forEach(x => { if (soon.has(x.k)) x.p *= 0.4; });
   return out.sort((a, b) => b.p - a.p).map(x => x.k);
 };
@@ -372,6 +377,7 @@ EI.forecast = () => {
   for (const w in S.words) if (S.words[w].s === 'srs') add(S.words[w]);
   for (const k in S.gq) add(S.gq[k]);
   for (const k in S.mine) add(S.mine[k]);
+  for (const k in S.own || {}) add(S.own[k]);
   return out;
 };
 EI.gItem = key => { const [, gid, i] = key.split('|'), g = EI.gById(gid); return g && g.q[+i] ? { g, it: g.q[+i] } : null; };
@@ -412,7 +418,26 @@ EI.mineItem = key => {
   if (ty === 'E') return { t: 'write', q: 'Write your own sentence with “' + m.surf.toLowerCase() + '”.', model: x.o.plain, why, self: true, rv, head: 'Your word · use it' };
   return { t: 'gap', q: cloze, sv: ty === 'C' ? '' : x.o.vi, a: [m.surf], why, rv, audio: ty === 'C' ? x.o.plain : null, head: ty === 'A' ? 'Your word · from “' + x.r.title + '” · type the missing word' : 'Your word · listen, then type the missing word' };
 };
+/* A sentence of the learner that Check my text put right, kept only when the learner asks for it (v0.84): the corrected words are the gap.
+   { s: the right sentence, i, n: place of the corrected words, b: what was written, vi: why, g: grammar lesson } */
+EI.keepOwn = (text, x) => {
+  if (!EI.check || !x || !x.fix || !x.n || x.fix.length > 48) return null;
+  let a = Math.max(...['.', '!', '?', '\n'].map(c => { let k = x.i; while ((k = text.lastIndexOf(c, k - 1)) > 0 && c === '.' && /\d/.test(text[k + 1] || '')) ; return k; })) + 1, b = text.slice(x.i + x.n).search(/[.!?](?=\s|$)|\n/);
+  b = b < 0 ? text.length : x.i + x.n + b + (text[x.i + x.n + b] === '\n' ? 0 : 1); while (/\s/.test(text[a] || '')) a++;
+  let s = text.slice(a, x.i) + '\u0001' + x.fix + '\u0002' + text.slice(x.i + x.n, b);   // the other mistakes of the sentence are put right too, so it is a good sentence to remember
+  for (let k = 0; k < 4; k++) {
+    const p = s.indexOf('\u0001'), q = s.indexOf('\u0002') - 1, cl = s.replace(/[\u0001\u0002]/g, ''), ys = EI.check(cl).filter(y => y.n && y.fix != null); if (!ys.length) break;
+    let t = cl, P = p, Q = q; ys.sort((m, n) => n.i - m.i).forEach(y => { const fx = EI.checkFix(t, y), d = fx.length - t.length; t = fx; if (y.i + y.n <= P) { P += d; Q += d; } else if (y.i < Q) { P = Math.min(P, y.i); Q = Math.max(Q, y.i + y.n) + d; } }); s = t.slice(0, P) + '\u0001' + t.slice(P, Q) + '\u0002' + t.slice(Q);
+  }
+  const i = s.indexOf('\u0001'), n = s.indexOf('\u0002') - i - 1; s = s.replace(/[\u0001\u0002]/g, '');
+  return s.length > 260 || s.split(/\s+/).length < 3 ? null : { s, i, n, b: text.slice(x.i, x.i + x.n), vi: x.vi, g: x.g || null, step: 0, due: EI.today() + 1, m: 1, lap: 0, h: [], first: EI.today() };
+};
+EI.ownItem = key => {
+  const o = (EI.S.own || {})[key.slice(2)]; if (!o) return null; const g = o.g && EI.gById(o.g);
+  return { t: 'gap', q: o.s.slice(0, o.i) + '_____' + o.s.slice(o.i + o.n), sub: 'You wrote: “' + o.b + '”', a: [o.s.slice(o.i, o.i + o.n)], why: o.vi, rv: { key, ty: 'G' }, head: 'A sentence of yours' + (g ? ' · ' + g.title : '') };
+};
 EI.reviewItem = key => {
+  if (key[0] === 'o') return EI.ownItem(key);
   if (key[0] === 'm') return EI.mineItem(key);
   if (key[0] === 'g') { const x = EI.gItem(key); return x ? Object.assign({}, x.it, { rv: { key, ty: 'G' }, head: 'Grammar · ' + x.g.title }) : null; }
   const w = key.slice(2), e = EI.W[w], rec = EI.S.words[w]; if (!e || !rec) return null;
@@ -1018,6 +1043,7 @@ EI.importState = (o, mode) => {
   S.errors = uniq([...S.errors, ...(inc.errors || [])], x => x.d + '|' + x.k + '|' + x.q).slice(-300);
   Object.assign(S.scanned, inc.scanned || {});
   S.mine = S.mine || {}; for (const k in inc.mine || {}) { const a = S.mine[k], b = inc.mine[k]; if (!a || more(b, a)) S.mine[k] = b; }
+  S.own = S.own || {}; for (const k in inc.own || {}) { const a = S.own[k], b = inc.own[k]; if (!a || more(b, a)) S.own[k] = b; }
   S.skip = S.skip || {}; for (const k in inc.skip || {}) { const a = S.skip[k], b = inc.skip[k]; if (!a || b[1] > a[1]) S.skip[k] = b; }
   S.gstat = S.gstat || {}; for (const k in inc.gstat || {}) { const a = S.gstat[k], b = inc.gstat[k]; if (!a || b.n > a.n) S.gstat[k] = b; }
   S.calls = S.calls || {}; for (const k in inc.calls || {}) if (!S.calls[k] || inc.calls[k] > S.calls[k]) S.calls[k] = inc.calls[k];
@@ -1033,7 +1059,7 @@ EI.importState = (o, mode) => {
 EI.SYNC_URL = 'https://ei-sync.chanhoang226.workers.dev';   // the deployed Worker (empty = sync hidden)
 (function () {
   const Y = EI.sync = {}, CK = 'ei.sync', AL = '0123456789ABCDEFGHJKMNPQRSTVWXYZ';
-  const FIELDS = ['created', 'words', 'gq', 'lessons', 'scores', 'gram', 'days', 'facts', 'sentences', 'errors', 'scanned', 'mine', 'gstat', 'skip', 'trail', 'calls', 'slips'];
+  const FIELDS = ['created', 'words', 'gq', 'lessons', 'scores', 'gram', 'days', 'facts', 'sentences', 'errors', 'scanned', 'mine', 'gstat', 'skip', 'trail', 'calls', 'slips', 'own'];
   const ls = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { /* storage blocked */ } return null; };
   Y.url = () => (ls('ei.syncUrl') || EI.SYNC_URL || '').replace(/\/+$/, '');   // ei.syncUrl: override for tests
   Y.available = () => !EI.inlined && !!Y.url() && typeof fetch === 'function' && !!(window.crypto && crypto.getRandomValues);

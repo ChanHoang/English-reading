@@ -183,6 +183,7 @@ with sync_playwright() as pw:
     ok('Player shows a time bar: time heard / total, and can be moved', p.locator('#pseek').count() == 1 and re.match(r'^0:00 / ~?\d+:\d\d$', p.inner_text('#ptime')) and float(p.get_attribute('#pseek', 'max')) > 30, p.inner_text('#ptime'))
     p.evaluate("() => { const b = document.querySelector('#pseek'); b.value = b.max / 2; b.dispatchEvent(new Event('change', {bubbles: true})); }")
     ok('Moving the time bar goes to the sentence at that time', p.evaluate("() => document.querySelector('.sn.now') && +document.querySelector('.sn.now').dataset.si > 3"))
+    ok('Reading speeds: 0.8 and 0.9 are there, 0.5 is not', p.locator('#prate option').evaluate_all("xs => xs.map(x => x.value).join()") == '0.75,0.8,0.9,1,1.25,1.5,2')
     ok('Version is shown next to Info', p.locator('.rail .ver').inner_text().startswith('v0.'))
     p.click('#reader .tk.tg >> nth=0'); p.wait_for_selector('.sheet')
     ok('Tapping a word opens meaning, IPA and a listen button', p.locator('.sheet .def').count() == 1 and p.locator('.sheet .ipa').count() == 1 and p.locator('.sheet [data-a=say]').count() == 1)

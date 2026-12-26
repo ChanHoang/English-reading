@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.98';
+EI.VERSION = 'v0.99';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -247,6 +247,7 @@ EI.load = () => {
   EI.S = Object.assign(b, s || {});
   EI.S.settings = Object.assign(EI.blank().settings, (s && s.settings) || {});
   EI.S.settings.topics = Object.assign(EI.blank().settings.topics, (s && s.settings && s.settings.topics) || {});
+  if (EI.S.settings.rate < 0.75) EI.S.settings.rate = 0.75;   // 0.5 is no longer offered
   if (s && !(s.settings || {}).paper && EI.S.settings.theme === 'system') EI.S.settings.theme = 'sepia';   // v0.97: paper is the default; “Follow the device” was only the old default. Light and Dark were chosen, so they stay
   if (!EI.S.settings.keys) {   // keyboard shortcuts are chosen by the learner; the old fixed "hear again" key carries over
     const k = EI.S.settings.replayKey;

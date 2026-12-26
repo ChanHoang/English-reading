@@ -172,6 +172,7 @@ function mainHTML() {
   }
   return '';
 }
+const RATES = [0.75, 0.8, 0.9, 1, 1.25, 1.5, 2];   // speeds of the voice, the same in a story and in a trail
 const page = h => '<div class="page">' + h + '</div>';
 // pages for a computer screen: `wide` fills the width; `duo` puts two pieces of work side by side when there is room, one under the other on a phone
 const wide = (h, k) => '<div class="page wide' + (k ? ' ' + k : '') + '">' + h + '</div>', duo = (a, b, k) => '<div class="duo' + (k ? ' ' + k : '') + '"><div>' + a + '</div><div>' + b + '</div></div>';
@@ -1063,7 +1064,7 @@ function vListen() {
   h += '<section class="card lnow">' + (im && im.f ? '<img src="img/' + esc(im.f) + '?v=' + esc(im.v) + '" alt="" decoding="async">' : '') + '<div class="nowt"><p class="eyebrow">' + lvName(r.level) + ' · ' + (X.i + 1) + ' of ' + q.length + '</p><h2>' + esc(r.title) + '</h2><p class="small muted num" id="ltime"></p></div>' +
     '<div class="meter" id="lbar"><i></i></div><div id="lline"></div>' +
     '<div class="lctl"><button class="btn icon" data-a="lGo" data-d="-1" aria-label="Previous story">' + ic('prev') + '</button><button class="btn" data-a="lStep" data-d="-1">− sentence</button><button class="btn primary" id="lplay" data-a="lPlay" aria-label="Play or pause"></button><button class="btn" data-a="lStep" data-d="1">+ sentence</button><button class="btn icon" data-a="lGo" data-d="1" aria-label="Next story"' + (X.i + 1 >= q.length ? ' disabled' : '') + '>' + ic('next') + '</button></div>' +
-    '<div class="rowg"><button class="chip' + (tx > 0 ? ' on' : '') + '" data-a="lText" data-n="' + (tx > 0 ? 0 : 1) + '">Text</button><button class="chip' + (tx > 1 ? ' on' : '') + '" data-a="lText" data-n="' + (tx > 1 ? 1 : 2) + '">Tiếng Việt</button><select id="lrate" aria-label="Speed">' + [0.75, 1, 1.25, 1.5].map(x => '<option value="' + x + '"' + (S.settings.rate === x ? ' selected' : '') + '>' + x + '×</option>').join('') + '</select></div></section>';
+    '<div class="rowg"><button class="chip' + (tx > 0 ? ' on' : '') + '" data-a="lText" data-n="' + (tx > 0 ? 0 : 1) + '">Text</button><button class="chip' + (tx > 1 ? ' on' : '') + '" data-a="lText" data-n="' + (tx > 1 ? 1 : 2) + '">Tiếng Việt</button><select id="lrate" aria-label="Speed">' + RATES.map(x => '<option value="' + x + '"' + (S.settings.rate === x ? ' selected' : '') + '>' + x + '×</option>').join('') + '</select></div></section>';
   h += '<section class="plain">' + q.map((id, i) => { const y = EI.rById(id);
     return '<button class="li' + (i === X.i ? ' on' : '') + '" data-a="lAt" data-i="' + i + '"><span class="t">' + esc(y.title) + '</span><span class="m"><span>' + lvName(y.level) + '</span><span>' + esc(y.era) + '</span></span></button>'; }).join('') + '</section>';
   return page(h);
@@ -1401,7 +1402,7 @@ function seekTo(sec) {
 function playerHTML() {
   return '<div class="player" role="group" aria-label="Audio player">' +
     '<div class="ptrack"><input type="range" id="pseek" min="0" max="1" step="0.1" value="0" aria-label="Position in the story"><span id="ptime" class="ptime">0:00 / 0:00</span>' +
-    '<select id="prate" aria-label="Speed">' + [0.5, 0.75, 1, 1.25, 1.5, 2].map(x => '<option value="' + x + '"' + (S.settings.rate === x ? ' selected' : '') + '>' + x + '×</option>').join('') + '</select></div>' +
+    '<select id="prate" aria-label="Speed">' + RATES.map(x => '<option value="' + x + '"' + (S.settings.rate === x ? ' selected' : '') + '>' + x + '×</option>').join('') + '</select></div>' +
     '<div class="pctl">' + ic('phones') +
     '<button class="btn icon" data-a="pPrev" aria-label="Previous sentence">' + ic('prev') + '</button>' +
     '<button class="btn icon" id="pplay" data-a="pPlay" aria-label="Play or pause">' + ic('play') + '</button>' +

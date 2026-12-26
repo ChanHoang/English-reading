@@ -1550,3 +1550,7 @@ Yêu cầu của chủ dự án và cách làm:
 - Learn words: thẻ từ đứng nguyên chỗ, thu gọn, có nút **See it again** và **Undo: learn this word**. Dưới nhóm từ có danh sách các từ đã Known của chuyện đó. Khung từ khi đọc và khung xem từ có nút **Undo Known**. Vocabulary và Progress → Words có mục **Known** liệt kê các từ đã đánh dấu.
 - Hoàn tác một từ chưa từng ôn thì từ đó trở về New (trước đây thành Learning và bị hỏi ngay hôm đó). Từ đang có lịch ôn thì quay lại lịch.
 - **Lỗi có từ trước:** khi bật đồng bộ, từ chưa có lần ôn nào mà hoàn tác Known sẽ bị bản trên mạng đổi lại thành Known. Nay mỗi lần bấm có ghi giờ, giữa hai máy thì lần bấm sau cùng thắng.
+
+## 180. v0.99: tốc độ đọc 0,8 và 0,9 (2026-12-27)
+
+- Theo yêu cầu của chủ dự án: bỏ 0,5×, thêm 0,8× và 0,9×. Các mức: 0,75 · 0,8 · 0,9 · 1 · 1,25 · 1,5 · 2, giống nhau ở bài đọc và khi nghe mạch chuyện. Máy đang để 0,5× chuyển sang 0,75×.

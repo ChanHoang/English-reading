@@ -18,13 +18,19 @@ touch~n|n|/tʌtʃ/|the sense that you use to feel things with your skin; also th
 whenever|conjunction|/wenˈevər/|at any time that; every time that|Call me {whenever} you need help.|whenever + clause|bất cứ khi nào, mỗi khi|2||
 `);
 EI.reading({
-  id: 'b1-p1-36', level: 'B1', pass: 1, n: 36,
+  id: 'b1-p1-36', level: 'B1', pass: 1, n: 36, told: 1,
   title: 'The Dance of the Bees',
   image: { q: 'honey bees honeycomb', auto: true },
   topic: 'nature', era: '1910s–1973', year: 1973, region: 'Austria / Germany',
   predict: { q: 'Khi một con ong tìm thấy hoa có mật, nó báo cho các con ong khác bằng cách nào?', o: ['Nhảy một điệu nhảy trong tổ', 'Bay vòng quanh tổ thật nhiều lần', 'Phát ra âm thanh lớn'] },
   targets: ['analyze', 'bee', 'colored', 'diagram', 'direct~adv', 'empty~v', 'except~conj', 'experiment~v', 'indirect', 'level~adj', 'plus', 'relate', 'shake~n', 'till', 'touch~n', 'whenever'],
   text: [
+    [   // opening
+      ["A {bee} comes home, and in the dark hive she starts to dance.", "Một con ong về tổ, và trong tổ tối om nó bắt đầu nhảy múa."],
+      ["The other {bees=bee} follow her closely, and then they fly out and find the right flowers, although they have never been there.", "Những con ong khác bám sát theo nó, rồi bay ra và tìm đúng những bông hoa ấy, dù chưa từng tới đó."],
+      ["How did she tell them the way?", "Nó đã chỉ đường cho chúng bằng cách nào?"],
+      ["One man spent years on this question, and when he had the answer, some scientists did not believe him.", "Một người bỏ ra nhiều năm cho câu hỏi này, và khi ông có câu trả lời, một số nhà khoa học không tin ông."]
+    ],
     [
       ["Karl von Frisch was born in Vienna, Austria, on November 20, 1886.", "Karl von Frisch sinh ở Vienna, Áo, ngày 20 tháng 11 năm 1886."],
       ["His uncle, Sigmund Exner, was an expert on how insects see, and young Karl became interested in animals early.", "Chú của ông, Sigmund Exner, là chuyên gia về cách côn trùng nhìn, và cậu bé Karl sớm say mê động vật."],

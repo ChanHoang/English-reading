@@ -19,13 +19,18 @@ tongue|n|/tʌŋ/|the soft part inside your mouth that moves when you speak or ea
 will|n|/wɪl/|the strong wish and ability to do what you want, even when it is hard|She has a very strong {will}.|a strong will; against somebody’s will|ý chí|2|will cũng là danh từ: di chúc.|
 `);
 EI.reading({
-  id: 'b1-p1-28', level: 'B1', pass: 1, n: 28,
+  id: 'b1-p1-28', level: 'B1', pass: 1, n: 28, told: 1,
   title: 'Water in One Hand',
   image: { q: 'Helen Keller Anne Sullivan', auto: true },
   topic: 'language', era: '1880–1968', year: 1887, region: 'United States',
   predict: { q: 'Helen Keller bị mù và điếc từ khi 19 tháng tuổi. Bạn đoán cô hiểu ra “mọi thứ đều có tên” nhờ thứ gì?', o: ['Nước chảy qua tay', 'Một cuốn sách in nổi', 'Một bản nhạc'] },
   targets: ['confuse', 'continuous', 'cottage', 'definition', 'dislike', 'educate', 'educated', 'happiness', 'intelligence', 'kick', 'lip', 'place', 'pleasure', 'spoken', 'throat', 'tongue', 'will'],
   text: [
+    [   // opening
+      ["How do you teach a word to a child who cannot see and cannot hear?", "Làm sao bạn dạy một từ cho một đứa trẻ không nhìn thấy và không nghe thấy?"],
+      ["You cannot show her a picture, and you cannot say the word to her.", "Bạn không thể cho em xem tranh, và cũng không thể nói từ đó cho em nghe."],
+      ["In the spring of 1887, a young teacher found a way, and all she needed was cold water.", "Mùa xuân năm 1887, một cô giáo trẻ tìm ra cách, và tất cả những gì cô cần là nước lạnh."]
+    ],
     [
       ["Helen Keller was born in Tuscumbia, Alabama, on June 27, 1880.", "Helen Keller sinh ở Tuscumbia, bang Alabama, ngày 27 tháng 6 năm 1880."],
       ["When she was 19 months old, an illness left her deaf and blind.", "Khi cô mới 19 tháng tuổi, một trận bệnh khiến cô bị điếc và mù."],

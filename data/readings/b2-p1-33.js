@@ -26,13 +26,18 @@ stall|n|/stɔːl/|a situation in which a plane loses the speed or the angle that
 upwards|adv|/ˈʌpwərdz/|toward a higher place or position|The smoke rose {upwards}.|move/point upwards|hướng lên trên|2||
 `);
 EI.reading({
-  id: 'b2-p1-33', level: 'B2', pass: 1, n: 33,
+  id: 'b2-p1-33', level: 'B2', pass: 1, n: 33, told: 1,
   title: 'Too Much to Remember',
   image: { q: 'Boeing Model 299', auto: true },
   topic: 'engineering', era: '1901–1945', year: 1935, region: 'United States (Ohio)',
   predict: { q: 'Năm 1935, nguyên mẫu máy bay ném bom hiện đại nhất của Boeing rơi ngay khi cất cánh dù phi công rất giàu kinh nghiệm. Theo bạn, vụ tai nạn đã dẫn đến phát minh nào?', o: ['Bảng kiểm tra (checklist) cho phi công', 'Ghế phóng thoát hiểm cho phi công', 'Hộp đen ghi dữ liệu chuyến bay'] },
   targets: ['activate', 'component', 'contract', 'distract', 'enable', 'enhance', 'evaluation', 'exclude', 'expertise', 'finding', 'firmly', 'fully', 'incorporate', 'multiple', 'otherwise', 'phase', 'precede', 'relevant', 'senior', 'severely', 'significant', 'specialist', 'stall', 'upwards'],
   text: [
+    [   // opening
+      ["Before every flight, two pilots who have done this thousands of times take out a list and read it aloud, line by line.", "Trước mỗi chuyến bay, hai phi công từng làm việc này hàng nghìn lần lấy ra một danh sách và đọc to từng dòng."],
+      ["They do not do it because they are bad pilots.", "Họ không làm vậy vì họ kém."],
+      ["They do it because of a clear morning in October 1935, when one of the best pilots in the army forgot one small thing.", "Họ làm vậy vì một buổi sáng tháng 10/1935, khi một trong những phi công giỏi nhất của quân đội quên một việc nhỏ."]
+    ],
     [
       ["In 1934, the United States Army Air Corps asked aircraft companies to design a new long-range bomber.", "Năm 1934, Không đoàn Lục quân Hoa Kỳ yêu cầu các hãng máy bay thiết kế một máy bay ném bom tầm xa mới."],
       ["The winner would receive a large {contract}, and for a company like Boeing, which was not yet the giant that it is today, the competition was extremely {significant}.", "Người thắng sẽ nhận một hợp đồng lớn, và với một công ty như Boeing, khi đó chưa phải là gã khổng lồ như ngày nay, cuộc cạnh tranh này cực kỳ quan trọng."],

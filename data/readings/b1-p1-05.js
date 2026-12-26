@@ -26,13 +26,19 @@ tent|n|/tent/|a small cloth house that you can carry and put up outside|We slept
 unable|adj|/ʌnˈeɪbl/|not able to do something|The machine was {unable} to read the barcode.|be unable to do something|không thể|2|be unable to + V (trang trọng hơn can’t).|able (adj)
 `);
 EI.reading({
-  id: 'b1-p1-05', level: 'B1', pass: 1, n: 5,
+  id: 'b1-p1-05', level: 'B1', pass: 1, n: 5, told: 1,
   title: 'What the Ice Gets, the Ice Keeps',
   image: { q: 'Endurance ship ice Shackleton', auto: true },
   topic: 'travel', era: '1914–1916', year: 1915, region: 'Antarctica',
   predict: { q: 'Năm 1915, con tàu Endurance của Ernest Shackleton bị băng ép nát ở Nam Cực. 28 người kẹt lại trên băng. Kết cục ra sao?', o: ['Cả 28 người đều sống sót', 'Chỉ Shackleton và năm người sống sót', 'Không ai sống sót'] },
   targets: ['ahead', 'aim', 'brave', 'calm', 'captain', 'confident', 'edge', 'escape', 'expedition', 'explore', 'freeze', 'frozen', 'lack', 'lonely', 'mental', 'path', 'remote', 'rough', 'sink', 'southern', 'spirit', 'strength', 'tent', 'unable'],
   text: [
+    [   // opening
+      ["What do you do when your ship is gone and you are standing on ice in the middle of a {frozen} sea?", "Bạn làm gì khi con tàu của mình đã mất và bạn đang đứng trên băng, giữa một vùng biển đóng băng?"],
+      ["You have three small boats, and nobody in the world knows where you are.", "Bạn có ba chiếc xuồng nhỏ, và không ai trên đời biết bạn đang ở đâu."],
+      ["In 1915, that really happened to 28 men.", "Năm 1915, chuyện đó đã thật sự xảy ra với 28 người."],
+      ["People still tell their story, because of the way it ended.", "Người ta vẫn kể chuyện của họ, vì cái cách nó kết thúc."]
+    ],
     [
       ["In August 1914, a ship called Endurance left England for Antarctica with a very ambitious plan.", "Tháng 8 năm 1914, một con tàu tên Endurance rời nước Anh đến châu Nam Cực với một kế hoạch đầy tham vọng."],
       ["The leader of the {expedition}, Ernest Shackleton, wanted to cross the whole continent on foot, from one coast to the other.", "Người dẫn đầu cuộc thám hiểm, Ernest Shackleton, muốn đi bộ băng qua cả lục địa, từ bờ biển này sang bờ biển kia."],

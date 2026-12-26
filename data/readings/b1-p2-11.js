@@ -1,11 +1,16 @@
 EI.reading({
-  id: 'b1-p2-11', level: 'B1', pass: 2, n: 11,
+  id: 'b1-p2-11', level: 'B1', pass: 2, n: 11, told: 1,
   title: 'The Wolves Come Home',
   image: { q: 'gray wolf Yellowstone', auto: true },
   topic: 'nature', era: '1926–2023', year: 1995, region: 'United States & Canada',
   predict: { q: 'Năm 1995, người ta đưa chó sói từ Canada về công viên Yellowstone (Mỹ), 70 năm sau khi sói biến mất ở đó. Theo bạn, điều gì đã thay đổi sau đó?', o: ['Số nai sừng tấm giảm, và một số loài cây mọc lại', 'Sói giết gần hết bò của nông dân sống quanh công viên', 'Không có gì thay đổi'] },
   targets: ['hunt', 'poison', 'impact', 'influence', 'complex', 'release', 'native', 'court', 'legal', 'expected', 'currently', 'previously', 'reaction', 'supporter'],
   text: [
+    [   // opening
+      ["In 1926, a park in the United States killed its last wolves, because farmers and the government wanted to be free of them.", "Năm 1926, một công viên ở Hoa Kỳ giết những con sói cuối cùng, vì nông dân và chính phủ muốn hết sói."],
+      ["In 1995, the same park brought 14 wolves from another country, and nobody was allowed to hurt them there.", "Năm 1995, cũng công viên ấy đưa 14 con sói từ một nước khác về, và ở đó không ai được phép làm hại chúng."],
+      ["What had happened in those 69 years?", "Điều gì đã xảy ra trong 69 năm đó?"]
+    ],
     [
       ["Gray wolves are {native} to Yellowstone, the oldest national park in the United States.", "Sói xám là loài bản địa ở Yellowstone, công viên quốc gia lâu đời nhất của Mỹ."],
       ["They lived there for thousands of years, long before the park existed.", "Chúng sống ở đó hàng nghìn năm, từ rất lâu trước khi có công viên."],

@@ -1,11 +1,17 @@
 EI.reading({
-  id: 'b1-p2-12', level: 'B1', pass: 2, n: 12,
+  id: 'b1-p2-12', level: 'B1', pass: 2, n: 12, told: 1,
   title: 'Five Dollars a Day',
   image: { q: 'Ford Highland Park assembly line', auto: true },
   topic: 'work', era: '1908–1927', year: 1914, region: 'United States',
   predict: { q: 'Năm 1914, hãng Ford tăng lương công nhân lên 5 đô la một ngày, gấp đôi mức cũ. Theo bạn, lý do chính là gì?', o: ['Quá nhiều công nhân bỏ việc vì công việc trên dây chuyền quá nhàm chán', 'Chính phủ ra luật bắt các hãng xe lớn tăng lương cho công nhân dây chuyền', 'Công ty sắp đóng cửa'] },
   targets: ['production', 'employment', 'afford', 'economy', 'profit', 'quit', 'staff', 'require', 'alcohol', 'headline', 'leisure', 'repeated', 'typically'],
   text: [
+    [   // opening
+      ["In January 1914, thousands of men stood in front of a car factory near Detroit in the freezing cold.", "Tháng 1/1914, hàng nghìn người đứng trước một nhà máy ô tô gần Detroit trong giá rét."],
+      ["They had read three words in the newspaper: five dollars a day.", "Họ đã đọc được một điều trên báo: năm đô la một ngày."],
+      ["It was more than double the usual pay.", "Mức đó cao hơn gấp đôi lương thông thường."],
+      ["Why would a boss want to do that?", "Vì sao một ông chủ lại muốn làm vậy?"]
+    ],
     [
       ["Henry Ford was born in 1863 on a farm in Michigan.", "Henry Ford sinh năm 1863 trong một trang trại ở bang Michigan."],
       ["As a young man, he worked as an engineer for an electric company in Detroit, and in 1896 he built his first car, the Quadricycle, in his free time.", "Khi còn trẻ, ông làm kỹ sư cho một công ty điện ở Detroit, và năm 1896 ông chế tạo chiếc ô tô đầu tiên, chiếc Quadricycle, vào thời gian rảnh."],

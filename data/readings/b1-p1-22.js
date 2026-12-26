@@ -20,13 +20,17 @@ tax|n|/tæks/|money that you must pay to the government|We pay {tax} on our inco
 union|n|/ˈjuːniən/|an organization or a group that joins people or groups together|A credit {union} is a kind of small bank owned by its members.|a credit union; a trade union; the European Union|hiệp hội, liên minh, công đoàn|2||
 `);
 EI.reading({
-  id: 'b1-p1-22', level: 'B1', pass: 1, n: 22,
+  id: 'b1-p1-22', level: 'B1', pass: 1, n: 22, told: 1,
   title: 'The Sauce from a Berlin Street Corner',
   image: { q: 'Currywurst Berlin stand', auto: true },
   topic: 'food', era: '1949–2026', year: 1949, region: 'Germany (Berlin)',
   predict: { q: 'Món xúc xích sốt cà ri (currywurst), món ăn đường phố nổi tiếng nhất nước Đức, ra đời năm 1949 ở Berlin. Theo bạn, bột cà ri khi đó từ đâu đến?', o: ['Từ lính Anh đóng ở Berlin', 'Từ một nhà hàng Ấn Độ ở London', 'Từ một nhà máy ở Hamburg'] },
   targets: ['branch', 'fry', 'grain', 'importance', 'located', 'mix', 'mixture', 'pan', 'poverty', 'powder', 'prepared', 'prisoner', 'quit', 'repeated', 'retire', 'spicy', 'tax', 'union'],
   text: [
+    [   // opening
+      ["Every year, Germans eat about 800 million plates of a dish that no famous chef invented.", "Mỗi năm, người Đức ăn khoảng 800 triệu phần của một món mà không đầu bếp nổi tiếng nào nghĩ ra."],
+      ["People say that it began on a slow day in Berlin, at a small food stand, because the owner did not have many customers.", "Người ta kể rằng nó bắt đầu vào một ngày vắng ở Berlin, tại một quầy đồ ăn nhỏ, vì chủ quầy không có mấy khách."]
+    ],
     [
       ["In 1949, Berlin was still a city of ruins.", "Năm 1949, Berlin vẫn là một thành phố đổ nát."],
       ["The war had ended four years earlier, and many people lived in {poverty}.", "Chiến tranh đã kết thúc bốn năm trước, và nhiều người sống trong cảnh nghèo đói."],

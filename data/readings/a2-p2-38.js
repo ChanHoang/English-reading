@@ -1,11 +1,16 @@
 EI.reading({
-  id: 'a2-p2-38', level: 'A2', pass: 2, n: 38,
+  id: 'a2-p2-38', level: 'A2', pass: 2, n: 38, told: 1,
   title: 'A Very Interesting Taxi Number',
   image: { q: 'vintage London taxi | London taxi', auto: true },
   topic: 'science', era: '1913–1920', year: 1917, region: 'India / England',
   predict: { q: 'Một nhà toán học người Anh đi taxi số 1729 đến thăm bạn ở bệnh viện và nói con số này “thật nhàm chán”. Người bạn đáp thế nào?', o: ['Đó là con số nhỏ nhất có thể viết thành tổng hai lập phương theo hai cách', 'Đó là năm sinh của một nhà toán học Ấn Độ rất nổi tiếng thời xưa', 'Đó là số phòng bệnh của ông'] },
   targets: ['maths', 'god'],
   text: [
+    [   // opening
+      ["What is special about the number 1729?", "Số 1729 có gì đặc biệt?"],
+      ["Most people would say, “Nothing at all.”", "Phần lớn mọi người sẽ nói: “Chẳng có gì cả.”"],
+      ["But a very ill man in a hospital bed knew the answer at once, and people who love numbers still talk about it.", "Nhưng một người đang ốm nặng trên giường bệnh biết ngay câu trả lời, và những ai yêu các con số đến nay vẫn nhắc chuyện đó."]
+    ],
     [
       ["In January 1913, a famous {math=maths} professor at Cambridge University in England got a long letter from India.", "Tháng 1 năm 1913, một giáo sư toán nổi tiếng ở Đại học Cambridge, Anh, nhận được một lá thư dài từ Ấn Độ."],
       ["The professor was G. H. Hardy.", "Vị giáo sư là G. H. Hardy."],

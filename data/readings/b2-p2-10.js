@@ -1,11 +1,16 @@
 EI.reading({
-  id: 'b2-p2-10', level: 'B2', pass: 2, n: 10,
+  id: 'b2-p2-10', level: 'B2', pass: 2, n: 10, told: 1,
   title: 'The Missing Line Over the R',
   image: { q: 'Atlas Agena rocket launch 1962', auto: true },
   topic: 'space', era: '1962', year: 1962, region: 'USA',
   predict: { q: 'Năm 1962, tên lửa mang tàu thăm dò Mariner 1 bay lệch hướng và phải bị phá hủy. Báo chí đổ lỗi cho một “dấu gạch nối” bị thiếu. Thực ra thiếu gì?', o: ['Một dấu gạch ngang phía trên chữ R trong một công thức', 'Cả một trang chương trình bị bỏ quên khi in ra thẻ đục lỗ', 'Một bu lông trong động cơ'] },
   targets: ['launch', 'failure', 'solar', 'crash', 'inquiry', 'blame', 'attempt', 'temporary', 'deliberate', 'destruction', 'exploration', 'threat', 'operate', 'activate', 'input', 'interrupt', 'edit', 'bug', 'programming', 'rocket'],
   text: [
+    [   // opening
+      ["Imagine the letter R with one short line above it.", "Hãy hình dung chữ R có một gạch ngắn ở trên."],
+      ["If you copied a whole page by hand, you could easily miss that line.", "Nếu chép tay cả một trang giấy, bạn rất dễ bỏ sót cái gạch ấy."],
+      ["In July 1962, somebody probably did, and it cost 18.5 million dollars.", "Tháng 7/1962, có lẽ ai đó đã bỏ sót, và nó tốn 18,5 triệu đô la."]
+    ],
     [
       ["In the early 1960s, the United States began to look beyond the Moon.", "Đầu những năm 1960, nước Mỹ bắt đầu nhìn xa hơn Mặt Trăng."],
       ["NASA gave the job of the {exploration} of the planets to the Jet Propulsion Laboratory, or JPL, in Pasadena, California, and the first target was Venus, the planet that comes closest to Earth.", "NASA giao nhiệm vụ thám hiểm các hành tinh cho Phòng thí nghiệm Sức đẩy Phản lực (JPL) ở Pasadena, California, và mục tiêu đầu tiên là Sao Kim, hành tinh đến gần Trái Đất nhất."],

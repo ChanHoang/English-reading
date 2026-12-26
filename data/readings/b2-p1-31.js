@@ -26,13 +26,18 @@ thus|adv|/ðʌs/|as a result of this; also in this way|The new tool is lighter, 
 undergo|v|/ˌʌndərˈɡoʊ/|to experience something, especially a change or a medical test|The part {underwent} three tests before approval.|undergo tests/changes/treatment|trải qua|2||undergo – underwent – undergone.|
 `);
 EI.reading({
-  id: 'b2-p1-31', level: 'B2', pass: 1, n: 31,
+  id: 'b2-p1-31', level: 'B2', pass: 1, n: 31, told: 1,
   title: 'The Loneliest Creature in the World',
   image: { q: 'Lonesome George tortoise', auto: true },
   topic: 'nature', era: '1961–1990', year: 1971, region: 'Ecuador (Galápagos Islands)',
   predict: { q: 'Năm 1971, một nhà khoa học tìm thấy một con rùa khổng lồ trên một hòn đảo ở Galápagos, nơi loài rùa này được cho là đã tuyệt chủng. Theo bạn, vì sao gần như không còn con nào?', o: ['Con người săn bắt chúng, rồi đàn dê được thả lên đảo ăn hết cây cỏ', 'Một ngọn núi lửa phun trào và phủ kín hòn đảo trong nhiều năm', 'Chúng bị bệnh do khí hậu lạnh'] },
   targets: ['anniversary', 'attachment', 'awareness', 'biological', 'creature', 'distinct', 'elderly', 'evolution', 'evolve', 'extensively', 'gene', 'genetic', 'habitat', 'icon', 'inherit', 'invade', 'mate', 'nearby', 'seek', 'species', 'surround', 'sustainable', 'thus', 'undergo'],
   text: [
+    [   // opening
+      ["Imagine that you are the last one of your kind.", "Hãy tưởng tượng bạn là cá thể cuối cùng của loài mình."],
+      ["There is nobody like you anywhere on Earth, and people come from many countries to look at you.", "Không còn ai giống bạn ở bất kỳ đâu trên Trái Đất, và người ta từ nhiều nước tới ngắm bạn."],
+      ["For about forty years, this was the life of a large, slow animal that people called George.", "Suốt khoảng bốn mươi năm, đó là cuộc đời của một con vật to lớn, chậm chạp mà người ta gọi là George."]
+    ],
     [
       ["The Galápagos Islands lie in the Pacific Ocean, about a thousand kilometers off the coast of Ecuador.", "Quần đảo Galápagos nằm ở Thái Bình Dương, cách bờ biển Ecuador khoảng một nghìn ki-lô-mét."],
       ["They are famous for their giant tortoises, which can live for more than a hundred years.", "Quần đảo nổi tiếng với loài rùa khổng lồ, có thể sống hơn một trăm năm."],

@@ -12,13 +12,18 @@ soil|n|/sɔɪl/|the top layer of the ground, in which plants grow|Tomatoes grow 
 wool|n|/wʊl/|the soft hair of sheep, or the material made from it|This sweater is made of {wool}.|sheep’s wool; pure wool|len, lông cừu|2||woollen (adj)
 `);
 EI.reading({
-  id: 'b1-p1-31', level: 'B1', pass: 1, n: 31,
+  id: 'b1-p1-31', level: 'B1', pass: 1, n: 31, told: 1,
   title: 'The Rabbit That Saved the Hills',
   image: { q: 'Hill Top Beatrix Potter', auto: true },
   topic: 'nature', era: '1866–1943', year: 1905, region: 'England',
   predict: { q: 'Beatrix Potter, tác giả “Peter Rabbit”, để lại một món quà lớn cho nước Anh khi bà mất năm 1943. Đó là gì?', o: ['Hơn 4.000 mẫu Anh đất và nhiều trang trại', 'Một bảo tàng đồ chơi và tranh vẽ ở London', 'Một trường vẽ'] },
   targets: ['appreciate', 'countryside', 'decorate', 'environmental', 'folk', 'leisure', 'net', 'pot', 'soil', 'wool'],
   text: [
+    [   // opening
+      ["The most famous rabbit in English books wears a jacket and steals vegetables from a garden.", "Chú thỏ nổi tiếng nhất trong sách tiếng Anh mặc áo khoác và ăn trộm rau trong vườn."],
+      ["He also helped to save some of the most beautiful hills in England, with their farms and their sheep.", "Chú còn góp phần cứu một số ngọn đồi đẹp nhất nước Anh, cùng những trang trại và đàn cừu ở đó."],
+      ["How can a rabbit in a picture book do that?", "Làm sao một chú thỏ trong truyện tranh làm được chuyện đó?"]
+    ],
     [
       ["Helen Beatrix Potter was born in London on July 28, 1866, into a rich family.", "Helen Beatrix Potter sinh ở London ngày 28 tháng 7 năm 1866, trong một gia đình giàu có."],
       ["She did not go to school; a governess taught her at home, and she had few friends.", "Bà không đi học ở trường; một cô gia sư dạy bà ở nhà, và bà có ít bạn bè."],

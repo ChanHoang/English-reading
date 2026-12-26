@@ -13,13 +13,19 @@ shade|n|/ʃeɪd/|an area that is darker and cooler because the sun does not reac
 tonne|n|/tʌn/|a unit for measuring weight, equal to 1,000 kilograms|The truck can carry ten {tonnes}.|a tonne of steel; ten tonnes|tấn (1.000 kg)|2|American English often uses “metric ton” for the same weight.|
 `);
 EI.reading({
-  id: 'b2-p1-51', level: 'B2', pass: 1, n: 51,
+  id: 'b2-p1-51', level: 'B2', pass: 1, n: 51, told: 1,
   title: 'Who Cut Down the Trees?',
   image: { q: 'Moai Rapa Nui', auto: true },
   topic: 'nature', era: 'c. 1200 · 1722 · today', year: 1722, region: 'Easter Island (Rapa Nui), Pacific Ocean',
   predict: { q: 'Đảo Phục Sinh (Rapa Nui) từng có rừng cọ lớn, nhưng khi người châu Âu đến năm 1722 thì gần như không còn cây. Nhiều nhà khoa học hiện cho rằng có một “thủ phạm” quan trọng ngoài con người. Theo bạn, đó là gì?', o: ['Chuột ăn hạt cọ', 'Núi lửa phun trào', 'Một cơn sóng thần'] },
   targets: ['bush', 'chop', 'craft', 'decoration', 'dot', 'fossil', 'hook', 'palm', 'rat', 'shade', 'tonne'],
   text: [
+    [   // opening
+      ["Somebody cut down the last tree on the island.", "Ai đó đã chặt cái cây cuối cùng trên đảo."],
+      ["What was he thinking at that moment?", "Lúc đó người ấy nghĩ gì?"],
+      ["Writers have asked this question many times, and it is a very good question.", "Các nhà văn đã hỏi câu này nhiều lần, và đó là một câu hỏi rất hay."],
+      ["The trouble is that he may never have existed.", "Rắc rối ở chỗ có thể người ấy chưa từng tồn tại."]
+    ],
     [
       ["In the middle of the Pacific Ocean, more than 3,500 kilometers from the coast of Chile, there is a small island.", "Giữa Thái Bình Dương, cách bờ biển Chile hơn 3.500 ki-lô-mét, có một hòn đảo nhỏ."],
       ["On a map of the world, it is only a {dot}.", "Trên bản đồ thế giới, nó chỉ là một chấm nhỏ."],

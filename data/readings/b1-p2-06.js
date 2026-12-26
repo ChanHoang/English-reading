@@ -1,11 +1,16 @@
 EI.reading({
-  id: 'b1-p2-06', level: 'B1', pass: 2, n: 6,
+  id: 'b1-p2-06', level: 'B1', pass: 2, n: 6, told: 1,
   title: 'Six Prisoners and a Royal Experiment',
   image: { q: 'Newgate Prison London 18th century', auto: true },
   topic: 'body', era: '1718–1727', year: 1721, region: 'England & Turkey',
   predict: { q: 'Năm 1721, sáu tù nhân bị kết án tử hình ở London được hứa tha tội nếu họ đồng ý tham gia một thí nghiệm y học. Thí nghiệm đó là gì?', o: ['Cấy một ít bệnh đậu mùa nhẹ để phòng bệnh nặng', 'Thử một loại thuốc ngủ mới của bác sĩ nhà vua', 'Sống một tháng không ăn'] },
   targets: ['symptom', 'suffer', 'victim', 'treatment', 'theory', 'investigate', 'conclusion', 'risk', 'official', 'worldwide', 'prisoner', 'mild', 'percentage', 'decade', 'essential', 'award~v', 'consequence'],
   text: [
+    [   // opening
+      ["In the summer of 1721, six people in a London prison were waiting to die.", "Mùa hè năm 1721, sáu người trong một nhà tù ở London đang chờ chết."],
+      ["Then they got a strange offer: they could go free.", "Rồi họ nhận được một đề nghị kỳ lạ: họ có thể được thả tự do."],
+      ["They only had to let a doctor give them one of the most dangerous diseases in the world.", "Họ chỉ cần để một bác sĩ truyền cho mình một trong những căn bệnh nguy hiểm nhất thế giới."]
+    ],
     [
       ["In the early 1700s, smallpox was one of the most dangerous diseases in the world.", "Đầu những năm 1700, bệnh đậu mùa là một trong những căn bệnh nguy hiểm nhất thế giới."],
       ["People who caught it {suffered=suffer} high fever and terrible spots all over the body, and many of them died.", "Người mắc bệnh phải chịu sốt cao và những nốt mụn khủng khiếp khắp người, và nhiều người đã chết."],

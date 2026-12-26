@@ -26,13 +26,18 @@ urgent|adj|/ˈɜːrdʒənt/|needing attention or action immediately|This is an {
 vital|adj|/ˈvaɪtl/|necessary or extremely important|Good data is {vital} for a correct decision.|vital for/to something; a vital part/role|thiết yếu, cực kỳ quan trọng|2||
 `);
 EI.reading({
-  id: 'b2-p1-23', level: 'B2', pass: 1, n: 23,
+  id: 'b2-p1-23', level: 'B2', pass: 1, n: 23, told: 1,
   title: 'Four Men, One Medicine and a Lot of Anger',
   image: { q: 'Banting Best insulin', auto: true },
   topic: 'body', era: '1920–1923', year: 1922, region: 'Canada (Toronto)',
   predict: { q: 'Năm 1922, một cậu bé 14 tuổi ở Toronto (Canada) trở thành người đầu tiên được tiêm insulin. Trước đó, cách điều trị duy nhất cho trẻ bị tiểu đường type 1 là gì?', o: ['Ăn cực ít để kéo dài sự sống thêm vài tháng', 'Uống thuốc từ thảo dược', 'Phẫu thuật tụy'] },
   targets: ['anger', 'anxious', 'assign', 'clinic', 'demand', 'desperately', 'extract', 'fever', 'heal', 'inevitable', 'lifetime', 'mixed', 'organ', 'patience', 'promising', 'pure', 'purely', 'recruit', 'sufficiently', 'surgeon', 'therapy', 'tough', 'urgent', 'vital'],
   text: [
+    [   // opening
+      ["In January 1922, a boy of fourteen was in a hospital in Toronto, and he weighed only 65 pounds, which is less than 30 kilograms.", "Tháng 1/1922, một cậu bé mười bốn tuổi nằm ở một bệnh viện ở Toronto, và cậu chỉ nặng 65 pound, tức chưa tới 30 ki-lô-gam."],
+      ["His doctors had a new medicine, and nobody knew if it would work.", "Các bác sĩ có một loại thuốc mới, và không ai biết nó có tác dụng hay không."],
+      ["The four men who had made it could hardly stand being in the same room.", "Bốn người làm ra nó thì hầu như không chịu nổi việc ở chung một phòng."]
+    ],
     [
       ["In 1921, a child who developed type 1 diabetes was almost certain to die.", "Năm 1921, một đứa trẻ mắc tiểu đường type 1 gần như chắc chắn sẽ chết."],
       ["The body of a person with this disease cannot use sugar from food, because a small {organ} behind the stomach, the pancreas, does not produce a {vital} hormone.", "Cơ thể người mắc bệnh này không dùng được đường từ thức ăn, vì một cơ quan nhỏ nằm sau dạ dày, tuyến tụy, không sản xuất một loại hormone thiết yếu."],

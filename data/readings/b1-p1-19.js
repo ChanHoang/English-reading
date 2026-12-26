@@ -22,13 +22,18 @@ rent|v|/rent/|to pay money to use a house, a car and so on that belongs to someb
 violent|adj|/ˈvaɪələnt/|very strong and causing damage; also using force to hurt people|A {violent} storm destroyed many houses.|a violent storm; violent crime; become violent|dữ dội; hung bạo|2||violence (n)
 `);
 EI.reading({
-  id: 'b1-p1-19', level: 'B1', pass: 1, n: 19,
+  id: 'b1-p1-19', level: 'B1', pass: 1, n: 19, told: 1,
   title: 'A Ghost Story for a Rainy Summer',
   image: { q: 'Villa Diodati', auto: true },
   topic: 'language', era: '1815–1831', year: 1816, region: 'Switzerland',
   predict: { q: 'Năm 1816, một nhóm nhà văn trẻ bị kẹt trong nhà vì mưa và thi nhau viết truyện ma. Người viết được tác phẩm nổi tiếng nhất là ai?', o: ['Một cô gái 18 tuổi', 'Nhà thơ nổi tiếng nhất trong nhóm', 'Vị bác sĩ của nhóm'] },
   targets: ['atmosphere', 'cruel', 'ghost', 'host', 'indoors', 'kind', 'literature', 'marriage', 'muscle', 'narrative', 'pale', 'passion', 'plot', 'poem', 'poet', 'poetry', 'portrait', 'quotation', 'rent', 'violent'],
   text: [
+    [   // opening
+      ["How can a volcano in Indonesia give the world a monster?", "Làm sao một ngọn núi lửa ở Indonesia lại tạo ra cho thế giới một con quái vật?"],
+      ["You need a year without a summer, a house near a lake and a few bored young people.", "Bạn cần một năm không có mùa hè, một ngôi nhà gần hồ và vài người trẻ đang buồn chán."],
+      ["One of them was 18 years old, and for days she could not think of anything to write.", "Một người trong số họ 18 tuổi, và nhiều ngày liền cô không nghĩ ra được gì để viết."]
+    ],
     [
       ["In April 1815, a volcano called Mount Tambora, in what is now Indonesia, had one of the biggest eruptions in human history.", "Tháng 4 năm 1815, một ngọn núi lửa tên là Tambora, ở vùng nay là Indonesia, phun trào với một trong những vụ phun lớn nhất lịch sử loài người."],
       ["It threw huge amounts of ash and gas high into the {atmosphere}, and the cloud spread around the world.", "Nó phun một lượng tro và khí khổng lồ lên cao vào bầu khí quyển, và đám mây lan khắp thế giới."],

@@ -10,13 +10,19 @@ shift|n|/ʃɪft/|a period of time that workers work, for example at night|I work
 warn|v|/wɔːrn/|to tell somebody about a danger or a problem that may happen|The signs {warn} drivers about the sharp bend.|warn somebody about/of something; warn somebody to do something|cảnh báo|2||warning (n)
 `);
 EI.reading({
-  id: 'b1-p1-32', level: 'B1', pass: 1, n: 32,
+  id: 'b1-p1-32', level: 'B1', pass: 1, n: 32, told: 1,
   title: 'Five Minutes in 1983',
   image: { q: 'Stanislav Petrov', auto: true },
   topic: 'science', era: '1983–2017', year: 1983, region: 'Soviet Union',
   predict: { q: 'Đêm 26/9/1983, máy tính báo Mỹ vừa phóng 5 tên lửa hạt nhân vào Liên Xô. Sĩ quan trực Stanislav Petrov đã làm gì?', o: ['Báo cáo đó là lỗi hệ thống', 'Báo ngay lên cấp trên để phản công', 'Bỏ chạy khỏi hầm'] },
   targets: ['assignment', 'documentary', 'far', 'fire', 'nuclear', 'relation', 'shift', 'warn'],
   text: [
+    [   // opening
+      ["A little after midnight on September 26, 1983, an alarm started in an underground room near Moscow.", "Quá nửa đêm một chút, ngày 26/9/1983, chuông báo động vang lên trong một căn phòng dưới lòng đất gần Moscow."],
+      ["The computer said that American {nuclear} missiles were on their way.", "Máy tính báo rằng tên lửa hạt nhân của Mỹ đang bay tới."],
+      ["The officer on duty had to pick up the phone and tell his commanders.", "Sĩ quan trực phải nhấc điện thoại báo cho các chỉ huy."],
+      ["But he sat there and thought, and that is perhaps why you can read this story today.", "Nhưng ông ngồi đó và suy nghĩ, và có lẽ nhờ vậy mà hôm nay bạn đọc được câu chuyện này."]
+    ],
     [
       ["In 1983, {relations=relation} between the United States and the Soviet Union were very bad.", "Năm 1983, quan hệ giữa Hoa Kỳ và Liên Xô rất xấu."],
       ["Both countries had thousands of {nuclear} weapons, and each was afraid that the other would attack first.", "Cả hai nước đều có hàng nghìn vũ khí hạt nhân, và bên nào cũng sợ bên kia tấn công trước."],

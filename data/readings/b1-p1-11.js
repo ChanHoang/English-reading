@@ -24,13 +24,18 @@ therefore|adv|/ˈðerfɔːr/|for that reason|The part is too long; {therefore}, 
 wing|n|/wɪŋ/|one of the two long, flat parts on the sides of a plane or a bird|The plane has two engines under its {wings}.|a plane’s wing; a bird’s wings|cánh|1||
 `);
 EI.reading({
-  id: 'b1-p1-11', level: 'B1', pass: 1, n: 11,
+  id: 'b1-p1-11', level: 'B1', pass: 1, n: 11, told: 1,
   title: 'Two Hundred Seconds over New York',
   image: { q: 'US Airways Flight 1549 Hudson', auto: true },
   topic: 'travel', era: '2009', year: 2009, region: 'United States',
   predict: { q: 'Năm 2009, một máy bay chở 155 người đâm phải đàn ngỗng và mất cả hai động cơ ngay trên New York. Phi công đã làm gì?', o: ['Hạ cánh xuống sông Hudson', 'Quay về hạ cánh ở sân bay vừa cất cánh', 'Bay ra biển'] },
   targets: ['analysis', 'bend', 'conclude', 'confirm', 'dressed', 'experienced', 'fasten', 'flood', 'frightening', 'grateful', 'hurry', 'intention', 'judge', 'occasion', 'perfectly', 'properly', 'recommendation', 'row', 'seriously', 'smooth', 'therefore', 'wing'],
   text: [
+    [   // opening
+      ["What can you do in 200 seconds?", "Bạn làm được gì trong 200 giây?"],
+      ["You can brush your teeth, or you can wait at a red light.", "Bạn có thể đánh răng, hoặc chờ đèn đỏ."],
+      ["On a cold afternoon in 2009, a captain had about 200 seconds to save 155 people, and one of them was himself.", "Một buổi chiều lạnh năm 2009, một cơ trưởng có khoảng 200 giây để cứu 155 người, trong đó có chính ông."]
+    ],
     [
       ["On the afternoon of January 15, 2009, it was a cold, clear day in New York, and the air temperature was about −7 °C.", "Chiều ngày 15 tháng 1 năm 2009, New York lạnh và trời quang, nhiệt độ không khí khoảng −7 °C."],
       ["At about 3:25 p.m., US Airways Flight 1549, an Airbus A320, left LaGuardia Airport for Charlotte, North Carolina.", "Khoảng 3 giờ 25 chiều, chuyến bay 1549 của US Airways, một chiếc Airbus A320, rời sân bay LaGuardia đi Charlotte, bang North Carolina."],

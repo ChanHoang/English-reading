@@ -26,13 +26,20 @@ stock|n|/stɑːk/|shares in a company; also goods that a shop or a factory has a
 trading|n|/ˈtreɪdɪŋ/|the activity of buying and selling goods or shares|{Trading} on the market was slow today.|share trading; trading company|việc buôn bán, giao dịch|2||trade (n)
 `);
 EI.reading({
-  id: 'b2-p1-41', level: 'B2', pass: 1, n: 41,
+  id: 'b2-p1-41', level: 'B2', pass: 1, n: 41, told: 1,
   title: 'The Year Everyone Wanted Shares',
   image: { q: 'South Sea Bubble', auto: true },
   topic: 'work', era: '1701–1800', year: 1720, region: 'England (London)',
   predict: { q: 'Năm 1720, giá cổ phiếu của Công ty Biển Nam ở London tăng từ khoảng 128 bảng lên hơn 1.000 bảng chỉ trong vài tháng. Đến tháng 12 năm đó, theo bạn giá còn bao nhiêu?', o: ['Khoảng 124 bảng', 'Khoảng 5.000 bảng', 'Vẫn khoảng 1.000 bảng'] },
   targets: ['bargain', 'bet', 'bias', 'certificate', 'conspiracy', 'corporation', 'decent', 'delighted', 'dishonest', 'economist', 'finance', 'fool', 'golden', 'grand', 'hollow', 'illustration', 'impress', 'lottery', 'offender', 'parallel', 'saving', 'seeker', 'stock', 'trading'],
   text: [
+    [   // opening
+      ["Your neighbor bought some shares in spring, and now he has a new carriage.", "Hàng xóm của bạn mua ít cổ phiếu hồi mùa xuân, và giờ ông ta có xe ngựa mới."],
+      ["Your cousin bought some, too, and she is thinking about a bigger house.", "Em họ bạn cũng mua, và cô ấy đang nghĩ tới một căn nhà lớn hơn."],
+      ["Nobody can explain exactly what the company does, but the price goes up every day.", "Không ai giải thích được chính xác công ty đó làm gì, nhưng giá thì ngày nào cũng lên."],
+      ["Would you wait?", "Bạn có chịu đứng ngoài không?"],
+      ["In London, in the summer of 1720, very few people did.", "Ở London, mùa hè năm 1720, rất ít người làm được."]
+    ],
     [
       ["In the early eighteenth century, Britain had a big problem with money.", "Đầu thế kỷ 18, nước Anh gặp một vấn đề lớn về tiền bạc."],
       ["Long wars had left the government with a huge national debt, and the state needed new ways to {finance} it.", "Những cuộc chiến kéo dài đã để lại cho chính phủ một khoản nợ quốc gia khổng lồ, và nhà nước cần những cách mới để có tiền trả nợ."],

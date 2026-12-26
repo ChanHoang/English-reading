@@ -20,13 +20,18 @@ still|adj|/stɪl/|not moving|Please keep {still} while I take the photo.|keep/st
 vote|v|/voʊt/|to show which person or idea you choose, for example in an election|The workers {voted} for a shorter lunch break.|vote for/against something; vote on something|bỏ phiếu|2|vote cũng là danh từ: lá phiếu.|vote (n)
 `);
 EI.reading({
-  id: 'b1-p1-23', level: 'B1', pass: 1, n: 23,
+  id: 'b1-p1-23', level: 'B1', pass: 1, n: 23, told: 1,
   title: 'The Biggest Diamond Went by Post',
   image: { q: 'Cullinan Diamond', auto: true },
   topic: 'history', era: '1905–1908', year: 1905, region: 'South Africa',
   predict: { q: 'Năm 1905, viên kim cương thô lớn nhất từng được tìm thấy phải được đưa từ Nam Phi sang Anh. Người ta gửi viên thật bằng cách nào?', o: ['Gửi bưu điện trong một hộp bình thường', 'Trên một tàu chiến có lính canh ngày đêm', 'Do nhà vua tự mang về'] },
   targets: ['arrival', 'cut', 'departure', 'destination', 'diamond', 'highlight', 'location', 'operation', 'percentage', 'powerful', 'prince', 'private', 'represent', 'resource', 'security', 'shine', 'still', 'vote'],
   text: [
+    [   // opening
+      ["You have to send the biggest {diamond} in the world from South Africa to London.", "Bạn phải gửi viên kim cương lớn nhất thế giới từ Nam Phi tới London."],
+      ["It is 1905, there are no flights yet, and all the newspapers are writing about it.", "Đó là năm 1905, chưa có đường bay, và báo nào cũng viết về nó."],
+      ["Would you put it on a ship with police officers, or would you put a stamp on it?", "Bạn sẽ đưa nó lên tàu cùng cảnh sát, hay dán một con tem lên?"]
+    ],
     [
       ["South Africa is rich in natural {resources=resource}, especially gold and {diamonds=diamond}.", "Nam Phi giàu tài nguyên thiên nhiên, đặc biệt là vàng và kim cương."],
       ["One of its most important {diamond} mines was the Premier Mine, about 40 kilometers east of Pretoria.", "Một trong những mỏ kim cương quan trọng nhất của nước này là mỏ Premier, cách Pretoria khoảng 40 ki-lô-mét về phía đông."],

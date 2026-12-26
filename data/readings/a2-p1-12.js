@@ -1,11 +1,16 @@
 EI.reading({
-  id: 'a2-p1-12', level: 'A2', pass: 1, n: 12,
+  id: 'a2-p1-12', level: 'A2', pass: 1, n: 12, told: 1,
   title: 'The Doctor Who Asked Doctors to Wash Their Hands',
   image: { q: 'Ignaz Semmelweis', auto: true },
   topic: 'science', era: '1847', year: 1847, region: 'Austria',
   predict: { q: 'Năm 1847, một bác sĩ ở Vienna tìm ra cách làm giảm mạnh số sản phụ tử vong. Theo bạn, các đồng nghiệp đã phản ứng thế nào?', o: ['Họ cảm ơn và làm theo ngay', 'Phần lớn không tin và không làm theo', 'Họ trao cho ông một giải thưởng'] },
   targets: ['birth', 'rate', 'knife', 'colleague', 'professor', 'director', 'accept', 'refuse', 'argument', 'suggest', 'drop', 'smell', 'dead', 'unhappy', 'connect', 'clearly', 'support', 'worried', 'beat', 'training', 'soap', 'permission', 'single'],
   text: [
+    [   // opening
+      ["Today, every doctor and every nurse in the world washes their hands again and again.", "Ngày nay, bác sĩ và y tá nào trên thế giới cũng rửa tay hết lần này đến lần khác."],
+      ["Nobody thinks that this is strange.", "Không ai thấy chuyện đó lạ."],
+      ["But one of the first doctors who told other doctors to do it lost his job.", "Nhưng một trong những bác sĩ đầu tiên bảo các bác sĩ khác làm vậy thì đã mất việc."]
+    ],
     [
       ["In the 1840s, the biggest hospital in Vienna had a strange problem.", "Vào những năm 1840, bệnh viện lớn nhất ở Vienna gặp một vấn đề kỳ lạ."],
       ["It had two {clinics=clinic} where women came to give {birth}.", "Bệnh viện có hai khoa nơi phụ nữ đến sinh con."],

@@ -26,13 +26,18 @@ instance|n|/ˈɪnstəns/|an example of something; also used in a phrase with “
 workplace|n|/ˈwɜːrkpleɪs/|the place where people work, such as an office or a factory|Safety in the {workplace} is everyone’s job.|a safe workplace; in the workplace|nơi làm việc|2||
 `);
 EI.reading({
-  id: 'b2-p1-40', level: 'B2', pass: 1, n: 40,
+  id: 'b2-p1-40', level: 'B2', pass: 1, n: 40, told: 1,
   title: 'The Bridge That Fell Twice',
   image: { file: 'Quebec bridge (HS85-10-18815).jpg', cap: 'The first Quebec Bridge under construction in 1907, before it fell.', alt: 'A long steel bridge, only half built, over a wide river' },
   topic: 'engineering', era: '1901–1945', year: 1907, region: 'Canada (Quebec)',
   predict: { q: 'Năm 1907, cây cầu Quebec ở Canada sập khi đang xây, làm chết 75 công nhân. Theo bạn, nguyên nhân chính là gì?', o: ['Trọng lượng thực của cầu lớn hơn tính toán, và các cảnh báo về thanh thép bị cong không được xử lý kịp', 'Một trận động đất', 'Một con tàu đâm vào chân cầu'] },
   targets: ['actual', 'basically', 'bent', 'consult', 'firm', 'headquarters', 'inch', 'insert', 'joint', 'lane', 'manufacture', 'margin', 'outstanding', 'participant', 'pause', 'prime', 'pursuit', 'rail', 'satisfied', 'tone', 'useless', 'via', 'instance', 'workplace'],
   text: [
+    [   // opening
+      ["On the morning of August 29, 1907, a young engineer was on a train to New York, and he was carrying some very bad news.", "Sáng ngày 29/8/1907, một kỹ sư trẻ ngồi trên tàu tới New York, mang theo một tin rất xấu."],
+      ["It was only a few numbers, but they were growing every week.", "Đó chỉ là vài con số, nhưng tuần nào chúng cũng lớn thêm."],
+      ["They told him that the steel of a giant bridge was slowly bending.", "Chúng cho ông biết thép của một cây cầu khổng lồ đang cong dần."]
+    ],
     [
       ["At the beginning of the twentieth century, Quebec City had a problem: it had no bridge across the St. Lawrence River, so trains from the south shore could not reach it directly by {rail}.", "Đầu thế kỷ 20, thành phố Quebec có một vấn đề: không có cầu bắc qua sông St. Lawrence, nên tàu hỏa từ bờ nam không thể đến thẳng thành phố bằng đường sắt."],
       ["The city was finding it hard to compete economically, and a bridge was a {prime} part of its plans for the future.", "Thành phố đang khó cạnh tranh về kinh tế, và một cây cầu là phần chính trong kế hoạch tương lai của nó."],

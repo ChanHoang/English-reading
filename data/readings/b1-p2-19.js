@@ -1,11 +1,17 @@
 EI.reading({
-  id: 'b1-p2-19', level: 'B1', pass: 2, n: 19,
+  id: 'b1-p2-19', level: 'B1', pass: 2, n: 19, told: 1,
   title: 'The Women Who Put Down Their Matches',
   image: { q: 'matches | matchbox', auto: true },
   topic: 'work', era: '1888–1910', year: 1888, region: 'United Kingdom',
   predict: { q: 'Năm 1888, công nhân một nhà máy diêm ở London có thể bị phạt tiền vì điều gì?', o: ['Vì chân bẩn', 'Vì đi làm quá sớm', 'Vì mua diêm của hãng khác'] },
   targets: ['union', 'poisonous', 'young', 'youth', 'cheap', 'fancy', 'fashionable', 'luxury', 'neighborhood', 'cruel', 'cheerful', 'glad', 'better~n', 'shy', 'worst~adv', 'pack~n'],
   text: [
+    [   // opening
+      ["If you talk, you lose money.", "Bạn nói chuyện thì mất tiền."],
+      ["If your table is untidy, you lose money.", "Bàn của bạn bừa bộn thì mất tiền."],
+      ["If your feet are dirty, you lose money.", "Chân bạn bẩn cũng mất tiền."],
+      ["These were real rules in a London factory in 1888, until one day the women who worked there had had enough.", "Đó là những quy định có thật ở một nhà máy tại London năm 1888, cho đến một ngày những phụ nữ làm ở đó không chịu nổi nữa."]
+    ],
     [
       ["In the 1880s, almost every home in Britain needed matches, because people used them for lamps, fires and stoves.", "Vào những năm 1880, gần như nhà nào ở Anh cũng cần diêm, vì người ta dùng nó để thắp đèn, nhóm lửa và nhóm bếp."],
       ["They were sold {cheap} on every street, and nobody thought much about a {pack=pack~n} of matches.", "Diêm được bán rẻ trên mọi con phố, và không ai nghĩ nhiều về một bao diêm."],

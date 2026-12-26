@@ -1,11 +1,17 @@
 EI.reading({
-  id: 'b2-p2-30', level: 'B2', pass: 2, n: 30,
+  id: 'b2-p2-30', level: 'B2', pass: 2, n: 30, told: 1,
   title: 'The Error Inside the Meter',
   image: { q: 'Montjuïc castle Barcelona', auto: true },
   topic: 'science', era: '1791–1804', year: 1794, region: 'France / Spain',
   predict: { q: 'Mét được định nghĩa năm 1791 bằng một phần mười triệu khoảng cách từ cực Bắc đến xích đạo. Hai nhà thiên văn được cử đi đo. Điều gì đã xảy ra với một trong hai người?', o: ['Ông thấy hai kết quả đo không khớp nhau và giấu chuyện đó suốt đời', 'Ông đo hoàn hảo, không sai số nào', 'Ông bỏ việc ngay từ đầu'] },
   targets: ['unconscious', 'desperate', 'silence', 'awkward', 'chase', 'encounter', 'accompany', 'probability', 'abstract', 'root', 'ethical', 'unfold', 'zone', 'anxiety', 'trouble~v', 'figure~v', 'shape~v', 'conscious', 'desire', 'govern'],
   text: [
+    [   // opening
+      ["A scientist finds a small mistake in his own numbers.", "Một nhà khoa học tìm thấy một sai lệch nhỏ trong chính số liệu của mình."],
+      ["Nobody else has seen it, and a new unit for the whole world depends on his work.", "Chưa ai khác nhìn thấy, và một đơn vị mới cho cả thế giới phụ thuộc vào công việc của ông."],
+      ["Does he tell the others, or does he keep silent?", "Ông sẽ nói với những người khác, hay im lặng?"],
+      ["Anyone who has ever filled in a measurement report knows this feeling.", "Ai từng điền báo cáo đo lường đều biết cảm giác này."]
+    ],
     [
       ["In 1791, during the French Revolution, the French Academy of Sciences proposed a new unit of length for all people and all time.", "Năm 1791, trong thời Cách mạng Pháp, Viện Hàn lâm Khoa học Pháp đề xuất một đơn vị đo chiều dài mới cho mọi người và mọi thời đại."],
       ["The meter would be one ten-millionth of the distance from the North Pole to the equator, measured along the line of longitude that passes through Paris.", "Mét sẽ bằng một phần mười triệu khoảng cách từ cực Bắc đến xích đạo, đo dọc theo đường kinh tuyến đi qua Paris."],

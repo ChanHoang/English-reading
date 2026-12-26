@@ -1,11 +1,16 @@
 EI.reading({
-  id: 'b2-p2-28', level: 'B2', pass: 2, n: 28,
+  id: 'b2-p2-28', level: 'B2', pass: 2, n: 28, told: 1,
   title: 'The City That Lifted Itself',
   image: { q: 'raising of Chicago | screw jack', auto: true },
   topic: 'engineering', era: '1854–1870s', year: 1860, region: 'Chicago, United States',
   predict: { q: 'Vào những năm 1850–1860, trung tâm Chicago đã làm một việc khác thường để xây cống thoát nước. Đó là gì?', o: ['Nâng cả đường phố và những tòa nhà gạch lên cao hơn bằng hàng nghìn kích vít', 'Dời cả thành phố sang một ngọn đồi', 'Đào kênh quanh mỗi tòa nhà'] },
   targets: ['infrastructure', 'council', 'permit', 'workforce', 'fund', 'risky', 'miserable', 'suffering', 'installation', 'pause', 'lively', 'trading', 'partnership', 'brick', 'urban', 'besides', 'cue', 'impress', 'transportation', 'whoever'],
   text: [
+    [   // opening
+      ["You are staying in a hotel, and over a few days the steps in front of the door seem to get higher.", "Bạn đang ở khách sạn, và trong vài ngày, bậc thềm trước cửa hình như cứ cao dần."],
+      ["You are not going crazy.", "Bạn không điên đâu."],
+      ["Under your feet, hundreds of men are lifting the whole building, a little at a time, and nobody has asked you to leave.", "Dưới chân bạn, hàng trăm người đang nâng cả tòa nhà lên, mỗi lần một chút, và không ai yêu cầu bạn dọn đi."]
+    ],
     [
       ["In the 1850s, Chicago was one of the fastest-growing cities in America, but it had been built on low, marshy ground beside Lake Michigan.", "Vào những năm 1850, Chicago là một trong những thành phố phát triển nhanh nhất nước Mỹ, nhưng nó được xây trên vùng đất trũng, lầy lội cạnh hồ Michigan."],
       ["The city stood only a few feet above the level of the lake, so water had nowhere to go.", "Thành phố chỉ cao hơn mực nước hồ vài foot, nên nước không có chỗ nào để thoát."],

@@ -26,13 +26,18 @@ tunnel|n|/ˈtʌnl/|a long passage under the ground or through a mountain, for a 
 unique|adj|/juˈniːk/|being the only one of its kind; very special or unusual|Each mold has a {unique} number on its plate.|unique to somebody/something; a unique opportunity/design|độc nhất, độc đáo, có một không hai|2||
 `);
 EI.reading({
-  id: 'b2-p1-09', level: 'B2', pass: 1, n: 9,
+  id: 'b2-p1-09', level: 'B2', pass: 1, n: 9, told: 1,
   title: 'The Ship Under the Field',
   image: { q: 'Sutton Hoo helmet', auto: true },
   topic: 'history', era: 'c. 625 / 1939', year: 1939, region: 'England (Suffolk)',
   predict: { q: 'Năm 1939, một người đào khảo cổ tự học tìm thấy dưới một gò đất ở Anh hình dạng của một con thuyền dài 27 mét. Theo bạn, con thuyền đó được làm bằng gì khi người ta tìm thấy?', o: ['Gần như không còn gỗ, chỉ còn hình in trong cát và đinh sắt', 'Gỗ sồi còn nguyên vẹn, vì cát giữ cho gỗ không bị mục suốt 1.300 năm', 'Hoàn toàn bằng vàng'] },
   targets: ['acknowledge', 'ancestor', 'contemporary', 'credit', 'empire', 'era', 'estate', 'fragment', 'helmet', 'initially', 'insight', 'loyal', 'modest', 'numerous', 'outline', 'precious', 'professional', 'rank', 'significance', 'sophisticated', 'status', 'stunning', 'tunnel', 'unique'],
   text: [
+    [   // opening
+      ["There were some strange low hills on her land, and she wanted to know what was inside.", "Trên đất của bà có mấy gò đất thấp kỳ lạ, và bà muốn biết bên trong có gì."],
+      ["Perhaps there was nothing but sand.", "Có thể chẳng có gì ngoài cát."],
+      ["In 1938, she decided to find out, and she gave the job to a local man who had learned most things from books.", "Năm 1938, bà quyết định tìm hiểu, và giao việc đó cho một người địa phương học được phần lớn kiến thức từ sách."]
+    ],
     [
       ["In the 1930s, a woman named Edith Pretty lived in a large house on an {estate} called Sutton Hoo, near the town of Woodbridge in Suffolk, in the east of England.", "Vào những năm 1930, một phụ nữ tên Edith Pretty sống trong một ngôi nhà lớn trên một điền trang tên là Sutton Hoo, gần thị trấn Woodbridge ở Suffolk, miền đông nước Anh."],
       ["Her husband had died in 1934, and she was left with a young son and about 400 acres of land.", "Chồng bà mất năm 1934, để lại bà với một cậu con trai nhỏ và khoảng 400 mẫu Anh đất đai."],

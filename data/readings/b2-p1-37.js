@@ -26,13 +26,18 @@ undertake|v|/ˌʌndərˈteɪk/|to start or to agree to do a difficult or long pi
 violence|n|/ˈvaɪələns/|physical force that is used to hurt people or to damage things|The protest ended without {violence}.|use violence; acts of violence|bạo lực|2||violent (adj)
 `);
 EI.reading({
-  id: 'b2-p1-37', level: 'B2', pass: 1, n: 37,
+  id: 'b2-p1-37', level: 'B2', pass: 1, n: 37, told: 1,
   title: 'The Army That Did Not Fight',
   image: { q: 'Qissa Khwani Bazaar Peshawar', auto: true },
   topic: 'history', era: '1890–1988', year: 1930, region: 'British India (Peshawar)',
   predict: { q: 'Năm 1929, một người Pashtun ở vùng biên giới Ấn Độ thuộc Anh lập một “đội quân” khoảng 100.000 người. Điều gì làm đội quân này đặc biệt?', o: ['Các thành viên thề không bao giờ dùng bạo lực', 'Họ chỉ chiến đấu vào ban đêm', 'Họ đều là phụ nữ có chồng là lính Anh'] },
   targets: ['advance', 'alongside', 'aspect', 'cite', 'civil', 'considerably', 'defend', 'desire', 'emphasis', 'engage', 'ethical', 'excessive', 'harm', 'independence', 'jail', 'justify', 'leadership', 'negotiate', 'negotiation', 'settle', 'strengthen', 'unacceptable', 'undertake', 'violence'],
   text: [
+    [   // opening
+      ["What do you call an army without a single gun?", "Bạn gọi một đội quân không có lấy một khẩu súng là gì?"],
+      ["In 1930, tens of thousands of men in red shirts belonged to one, in a place where almost every man owned a gun.", "Năm 1930, hàng chục nghìn người mặc áo đỏ thuộc về một đội quân như thế, ở một nơi gần như người đàn ông nào cũng có súng."],
+      ["Each of them had made the same promise: he would never hit back.", "Mỗi người trong số họ đã hứa cùng một điều: sẽ không bao giờ đánh trả."]
+    ],
     [
       ["Most people who learn about India’s struggle for {independence} hear about Mahatma Gandhi.", "Hầu hết những người tìm hiểu cuộc đấu tranh giành độc lập của Ấn Độ đều nghe về Mahatma Gandhi."],
       ["Far fewer have heard of his close friend Abdul Ghaffar Khan, a Pashtun man from the North-West Frontier, the mountainous region that is now part of Pakistan.", "Ít người hơn nhiều từng nghe về người bạn thân của ông, Abdul Ghaffar Khan, một người Pashtun đến từ vùng Biên giới Tây Bắc, vùng núi nay thuộc Pakistan."],

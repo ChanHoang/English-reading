@@ -22,13 +22,19 @@ stuff|n|/stʌf/|things, when you do not know their names or when the names are n
 tend|v|/tend/|with “to”, to usually do something, or to be likely to do it|Plastic parts {tend} to shrink after molding.|tend to do something|có xu hướng, thường hay|2||tendency (n)
 `);
 EI.reading({
-  id: 'b1-p1-26', level: 'B1', pass: 1, n: 26,
+  id: 'b1-p1-26', level: 'B1', pass: 1, n: 26, told: 1,
   title: 'The Island at America’s Door',
   image: { q: 'Ellis Island immigrants', auto: true },
   topic: 'travel', era: '1892–1954', year: 1892, region: 'United States',
   predict: { q: 'Từ năm 1892 đến 1954, hơn 12 triệu người nhập cư vào Mỹ qua đảo Ellis. Bạn đoán bao nhiêu phần trăm bị từ chối?', o: ['Khoảng 2%', 'Khoảng 25%', 'Khoảng 50%'] },
   targets: ['absolutely', 'account', 'addition', 'apart', 'bride', 'category', 'ceiling', 'consist', 'currency', 'difficulty', 'disadvantage', 'engaged', 'entrance', 'kiss', 'move', 'necessarily', 'primary', 'romantic', 'stuff', 'tend'],
   text: [
+    [   // opening
+      ["You have crossed an ocean, and everything you own is in one bag.", "Bạn đã vượt đại dương, và mọi thứ bạn có nằm trong một chiếc túi."],
+      ["Now a doctor looks at you for a moment, takes a piece of chalk and writes a letter on your coat.", "Giờ một bác sĩ nhìn bạn một thoáng, cầm viên phấn và viết một chữ cái lên áo khoác của bạn."],
+      ["You do not know what the letter means, and you cannot ask, because you do not speak his language.", "Bạn không biết chữ đó nghĩa là gì, và cũng không hỏi được, vì bạn không nói tiếng của ông."],
+      ["This happened to many people on a small island near New York.", "Chuyện này đã xảy ra với nhiều người trên một hòn đảo nhỏ gần New York."]
+    ],
     [
       ["Between 1892 and 1954, more than 12 million immigrants arrived in the United States through a small island in New York Harbor: Ellis Island.", "Từ năm 1892 đến 1954, hơn 12 triệu người nhập cư đến Hoa Kỳ qua một hòn đảo nhỏ ở cảng New York: đảo Ellis."],
       ["Experts believe that about 40 percent of Americans today are related to somebody who passed through it.", "Các chuyên gia cho rằng khoảng 40 phần trăm người Mỹ ngày nay có họ hàng với một người từng đi qua đảo này."],

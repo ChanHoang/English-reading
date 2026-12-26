@@ -23,13 +23,19 @@ weekly|adj|/ˈwiːkli/|happening or done once a week or every week|We have a {we
 welfare|n|/ˈwelfer/|the health and happiness of people; also help given by the state to people who need it|The {welfare} of the workers is important.|public welfare; animal welfare|phúc lợi; sự an sinh|2||
 `);
 EI.reading({
-  id: 'b2-p1-47', level: 'B2', pass: 1, n: 47,
+  id: 'b2-p1-47', level: 'B2', pass: 1, n: 47, told: 1,
   title: 'The Cow That Did Not Do It',
   image: { q: 'Great Chicago Fire 1871', auto: true },
   topic: 'history', era: '1801–1900', year: 1871, region: 'United States (Chicago)',
   predict: { q: 'Năm 1871, một đám cháy lớn thiêu rụi phần lớn Chicago. Suốt hơn 100 năm, người ta đổ lỗi cho con bò của bà O’Leary đá đổ chiếc đèn. Theo bạn, câu chuyện con bò đến từ đâu?', o: ['Một phóng viên bịa ra, và sau này thừa nhận', 'Bà O’Leary tự kể với cảnh sát ngay đêm hôm đó', 'Lính cứu hỏa thấy tận mắt'] },
   targets: ['brick', 'dairy', 'depressing', 'downtown', 'drought', 'editorial', 'elementary', 'firefighter', 'housing', 'immigration', 'insurance', 'ladder', 'martial', 'mayor', 'nasty', 'settler', 'spill', 'troop', 'urban', 'weekly', 'welfare'],
   text: [
+    [   // opening
+      ["Almost every child in Chicago knows who burned down the city: it was a cow.", "Gần như đứa trẻ nào ở Chicago cũng biết ai đã thiêu rụi thành phố: một con bò."],
+      ["She kicked over a lamp in Mrs. O’Leary’s barn, people say, and there are even songs about her.", "Người ta kể rằng nó đá đổ một chiếc đèn trong chuồng của bà O’Leary, và còn có cả bài hát về nó."],
+      ["The cow never got a chance to answer.", "Con bò chưa bao giờ có cơ hội trả lời."],
+      ["Neither, for most of her life, did Mrs. O’Leary.", "Và gần như cả đời mình, bà O’Leary cũng vậy."]
+    ],
     [
       ["In 1871, Chicago was one of the fastest-growing cities in the world.", "Năm 1871, Chicago là một trong những thành phố phát triển nhanh nhất thế giới."],
       ["When the first {settlers=settler} built their homes there in the 1830s, it was a small place on the edge of Lake Michigan.", "Khi những người định cư đầu tiên dựng nhà ở đó vào những năm 1830, nơi này chỉ là một chốn nhỏ bên bờ hồ Michigan."],

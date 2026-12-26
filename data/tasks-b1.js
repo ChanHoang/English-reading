@@ -35,7 +35,7 @@ note: Your company makes a plan for fires. Tell this story from your notes.
 n: earthquake · occur · 5:12 · morning = The earthquake occurred at 5:12 in the morning.
 n: woman · cook · breakfast · in · house · with · damaged · chimney = A woman cooked breakfast in a house with a damaged chimney.
 n: fires · burn · for · four · days · because · there · no · water = The fires burned for four days because there was no water.
-num: 400,000 = the people in the city | 5:12 = the time of the earthquake | 7.9 = the magnitude | 40 = the seconds of shaking | 4 = the days of fire
+num: 400,000 = the people in the city | 5:12 = the time of the earthquake | 7.9 = the magnitude | 3,000 = the volunteers who stopped the fire, more or less | 4 = the days of fire
 # b1-p1-07
 ask: A guide in the chess room
 q: What are the pieces made of? | Most of them are carved from walrus teeth. | does
@@ -524,7 +524,7 @@ ask: A guide in Halifax
 q: How do the eyes stay clean? | Rainwater in the box washes the glass when a car drives over it. | does
 q: Why were they important in the war? | Street lights were switched off. | was
 q: What did the Queen give him? | A medal. | gave
-num: 13 = his age when he left school | 1934 = the year of his invention | 2 = the rows of lights that you see | Halifax = his town in the north of England | Shaw = the man who made them
+num: 13 = his age when he left school | 1935 = the year when he started his company | 2 = the rows of lights that you see | Halifax = his town in the north of England | Shaw = the man who made them
 # b1-p2-36
 note: Your team wants to vote for a name. Warn them with this story.
 n: organization · ask · public · for · names = An organization asked the public for names.

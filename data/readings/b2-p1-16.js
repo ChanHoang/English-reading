@@ -26,13 +26,18 @@ wage|n|/weɪdʒ/|money that you get, usually every week or month, for the work y
 workforce|n|/ˈwɜːrkfɔːrs/|all the people who work in a company, an industry or a country|Most of the {workforce} are women.|a skilled workforce; the local workforce|lực lượng lao động|2||
 `);
 EI.reading({
-  id: 'b2-p1-16', level: 'B2', pass: 1, n: 16,
+  id: 'b2-p1-16', level: 'B2', pass: 1, n: 16, told: 1,
   title: 'One Cent per Tail',
   image: { q: 'Rattus norvegicus | brown rat', auto: true },
   topic: 'history', era: '1897–1906', year: 1902, region: 'Vietnam (Hanoi)',
   predict: { q: 'Năm 1902, chính quyền thuộc địa Pháp ở Hà Nội trả 1 xu cho mỗi cái đuôi chuột để diệt chuột. Theo bạn, kết quả ra sao?', o: ['Số chuột không giảm, vì người ta cắt đuôi rồi thả chuột và còn nuôi chuột để lấy đuôi', 'Hà Nội hết sạch chuột chỉ sau một tháng', 'Không ai tham gia vì tiền thưởng quá ít'] },
   targets: ['boost', 'capture', 'colony', 'consequently', 'evident', 'exploit', 'genuinely', 'hidden', 'household', 'illusion', 'incentive', 'infrastructure', 'inspector', 'intended', 'mass', 'racial', 'remark', 'reward', 'rid', 'strike', 'tackle', 'trap', 'wage', 'workforce'],
   text: [
+    [   // opening
+      ["You want fewer rats in your city, so you pay people one cent for every tail that they bring you.", "Bạn muốn thành phố có ít chuột hơn, nên bạn trả cho người dân một xu cho mỗi cái đuôi họ mang tới."],
+      ["Thousands of tails arrive every day, and your numbers look wonderful.", "Mỗi ngày có hàng nghìn cái đuôi được mang tới, và các con số của bạn trông thật tuyệt."],
+      ["Then, one day, somebody sees a healthy rat in the street, and it has no tail.", "Rồi một ngày, có người thấy một con chuột khỏe mạnh trên phố, và nó không có đuôi."]
+    ],
     [
       ["In the 1880s, France took control of northern Vietnam, and Hanoi became part of a French {colony}.", "Vào những năm 1880, Pháp nắm quyền kiểm soát miền Bắc Việt Nam, và Hà Nội trở thành một phần của thuộc địa Pháp."],
       ["In 1897, a new governor-general, Paul Doumer, arrived with big plans.", "Năm 1897, một toàn quyền mới, Paul Doumer, đến với những kế hoạch lớn."],

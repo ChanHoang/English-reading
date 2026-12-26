@@ -26,13 +26,19 @@ universal|adj|/ˌjuːnɪˈvɜːrsl/|done by or connected with everybody; true or
 vision|n|/ˈvɪʒn/|an idea of the future, especially a good future that you hope for; also the ability to see|The founder had a {vision} of a factory with no paper at all.|a vision of the future; a clear vision; poor/good vision|tầm nhìn, viễn cảnh; thị lực|2||
 `);
 EI.reading({
-  id: 'b2-p1-11', level: 'B2', pass: 1, n: 11,
+  id: 'b2-p1-11', level: 'B2', pass: 1, n: 11, told: 1,
   title: 'The Doctor Who Hoped',
   image: { q: 'L. L. Zamenhof', auto: true },
   topic: 'language', era: '1859–today', year: 1887, region: 'Poland / world',
   predict: { q: 'Năm 1887, một bác sĩ mắt ở Warsaw công bố một ngôn ngữ mới do ông tự tạo, chỉ với 16 quy tắc ngữ pháp. Theo bạn, ông muốn đạt được điều gì?', o: ['Giúp những người khác dân tộc hiểu nhau và sống hòa bình', 'Thay thế tất cả các ngôn ngữ khác', 'Làm một mật mã để quân đội Nga không đọc được thư của người Ba Lan'] },
   targets: ['adopt', 'artificial', 'barrier', 'conflict', 'consistent', 'devote', 'diverse', 'dominant', 'enthusiasm', 'enthusiastic', 'ethnic', 'exception', 'forbid', 'ideal~n', 'logical', 'minority', 'neutral', 'oppose', 'optimistic', 'principle', 'roughly', 'tension', 'universal', 'vision'],
   text: [
+    [   // opening
+      ["A boy grows up in a town where people speak four different languages.", "Một cậu bé lớn lên ở một thị trấn nơi người ta nói bốn thứ tiếng khác nhau."],
+      ["They live close together, but they do not trust each other.", "Họ sống gần nhau, nhưng không tin nhau."],
+      ["Most children would get used to it.", "Phần lớn trẻ con rồi sẽ quen."],
+      ["This one decided to make a language for all of them, and he was still at school when he began.", "Cậu bé này thì quyết định tạo ra một ngôn ngữ cho tất cả, và cậu bắt đầu khi còn đi học."]
+    ],
     [
       ["Ludwik Zamenhof was born in 1859 in Białystok, a town that is now in Poland but was then part of the Russian Empire.", "Ludwik Zamenhof sinh năm 1859 ở Białystok, một thị trấn nay thuộc Ba Lan nhưng khi đó là một phần của Đế quốc Nga."],
       ["It was a {diverse} town, where Poles, Russians, Germans and Jews lived side by side, but they did not live in peace.", "Đó là một thị trấn đa dạng, nơi người Ba Lan, người Nga, người Đức và người Do Thái sống cạnh nhau, nhưng họ không sống hòa bình."],

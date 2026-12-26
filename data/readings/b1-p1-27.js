@@ -20,13 +20,18 @@ stadium|n|/ˈsteɪdiəm/|a large sports ground with seats around it|The new {sta
 win|n|/wɪn/|the result of being the best in a game or a competition|It was the team’s third {win} this year.|a big/easy win; a win against somebody|chiến thắng, trận thắng|2|win cũng là động từ (A1).|win (v)
 `);
 EI.reading({
-  id: 'b1-p1-27', level: 'B1', pass: 1, n: 27,
+  id: 'b1-p1-27', level: 'B1', pass: 1, n: 27, told: 1,
   title: 'Under Four Minutes',
   image: { q: 'Roger Bannister four minute mile 1954', auto: true },
   topic: 'sport', era: '1945–2018', year: 1954, region: 'England',
   predict: { q: 'Năm 1954, Roger Bannister là người đầu tiên chạy 1 dặm (khoảng 1,6 km) dưới 4 phút. Khi đó anh đang làm gì?', o: ['Học y', 'Làm lính', 'Làm giáo viên thể dục'] },
   targets: ['ambition', 'balance', 'bell', 'champion', 'current', 'expected', 'friendship', 'injure', 'outdoor', 'outdoors', 'painful', 'pleasant', 'racing', 'retired', 'secondary', 'slow', 'stadium', 'win'],
   text: [
+    [   // opening
+      ["Four minutes is not a long time: you can make a cup of tea.", "Bốn phút không dài: bạn pha được một tách trà."],
+      ["But in 1954, no runner in the world had ever run a mile in less than four minutes, and some people thought that nobody ever would.", "Nhưng đầu năm 1954, chưa vận động viên nào trên thế giới từng chạy một dặm dưới bốn phút, và có người nghĩ sẽ không bao giờ có ai làm được."],
+      ["Then, on a wet and windy day, a medical student tried.", "Rồi, vào một ngày ẩm ướt và nhiều gió, một sinh viên y khoa đã thử."]
+    ],
     [
       ["In 1945, a 16-year-old boy called Roger Bannister went with his father to White City {stadium} in London to watch a famous runner, Sydney Wooderson.", "Năm 1945, một cậu bé 16 tuổi tên Roger Bannister cùng bố đến sân vận động White City ở London để xem một vận động viên chạy nổi tiếng, Sydney Wooderson."],
       ["Years later, Bannister said: “I made up my mind then when I got to Oxford, I would take up running seriously.”", "Nhiều năm sau, Bannister kể: “Ngay lúc đó tôi đã quyết định rằng khi vào Oxford, tôi sẽ chạy bộ một cách nghiêm túc.”"],

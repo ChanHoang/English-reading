@@ -17,13 +17,18 @@ vitamin|n|/ˈvaɪtəmɪn/|a natural substance in food that the body needs in sma
 worm|n|/wɜːrm/|a small creature with a long soft body and no legs|There were {worms} in the old apple.|an earthworm; worms in food|con giun, con sâu|2||
 `);
 EI.reading({
-  id: 'b2-p1-49', level: 'B2', pass: 1, n: 49,
+  id: 'b2-p1-49', level: 'B2', pass: 1, n: 49, told: 1,
   title: 'Two Oranges and a Lemon',
   image: { q: 'James Lind scurvy', auto: true },
   topic: 'body', era: '1701–1800', year: 1747, region: 'At sea (off the coast of England and France)',
   predict: { q: 'Năm 1747, bác sĩ hải quân James Lind chia 12 thủy thủ bị bệnh scorbut (thiếu vitamin C) thành sáu cặp và cho mỗi cặp một cách chữa khác nhau. Theo bạn, cặp nào khỏi nhanh nhất?', o: ['Cặp ăn cam và chanh', 'Cặp uống nước biển', 'Cặp uống giấm'] },
   targets: ['compound', 'cruise', 'delivery', 'goodness', 'herb', 'immune', 'nursing', 'organic', 'packet', 'protein', 'spice', 'spoil', 'sticky', 'vitamin', 'worm'],
   text: [
+    [   // opening
+      ["First your gums hurt, and then your teeth become loose.", "Đầu tiên lợi của bạn đau, rồi răng bạn lung lay."],
+      ["Your legs feel heavy, and old wounds open again.", "Chân bạn nặng trĩu, và những vết thương cũ lại há miệng."],
+      ["You are in the middle of the ocean, and what could save you costs almost nothing, but nobody on the ship knows it.", "Bạn đang ở giữa đại dương, và thứ cứu được bạn gần như chẳng tốn kém gì, nhưng không ai trên tàu biết điều đó."]
+    ],
     [
       ["For hundreds of years, sailors on long voyages feared a disease called scurvy.", "Trong hàng trăm năm, thủy thủ trên những chuyến đi biển dài sợ một căn bệnh tên là scorbut."],
       ["It usually began after a few weeks at sea.", "Bệnh thường bắt đầu sau vài tuần lênh đênh trên biển."],

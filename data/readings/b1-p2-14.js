@@ -1,11 +1,16 @@
 EI.reading({
-  id: 'b1-p2-14', level: 'B1', pass: 2, n: 14,
+  id: 'b1-p2-14', level: 'B1', pass: 2, n: 14, told: 1,
   title: 'Water in the Deepest Cave',
   image: { q: 'Veryovkina cave', auto: true },
   topic: 'travel', era: '1968–2018', year: 2018, region: 'Abkhazia (Caucasus)',
   predict: { q: 'Năm 2018, một nhóm thám hiểm đang ở sâu hơn 2.000 mét dưới lòng đất trong hang sâu nhất thế giới thì nước bắt đầu dâng. Theo bạn, điều gì cứu họ?', o: ['Họ leo dây thật nhanh lên một trại cao hơn và thay phiên canh nước', 'Một chiếc trực thăng thả dây xuống hang', 'Họ bơi qua một hồ nước ngầm và ra được bờ biển gần đó sau hai ngày'] },
   targets: ['expedition', 'edge', 'path', 'tent', 'climb', 'unable', 'attraction', 'local', 'gather', 'fitness', 'sudden', 'flow', 'highlight', 'shine'],
   text: [
+    [   // opening
+      ["Imagine that you are asleep in a {tent}, more than two kilometers under the ground.", "Hãy tưởng tượng bạn đang ngủ trong lều, sâu hơn hai ki-lô-mét dưới lòng đất."],
+      ["You wake up because you hear a train.", "Bạn thức giấc vì nghe tiếng tàu hỏa."],
+      ["But there are no trains in a cave.", "Nhưng trong hang làm gì có tàu."]
+    ],
     [
       ["High in the Caucasus Mountains, near the Black Sea, there is a small hole in the ground that does not look special at all.", "Trên cao trong dãy núi Kavkaz, gần Biển Đen, có một cái lỗ nhỏ trên mặt đất trông chẳng có gì đặc biệt."],
       ["It is the entrance to Veryovkina, which is one of the deepest known caves on Earth.", "Đó là lối vào hang Veryovkina, một trong những hang sâu nhất được biết đến trên Trái Đất."],

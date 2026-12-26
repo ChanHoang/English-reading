@@ -1,11 +1,16 @@
 EI.reading({
-  id: 'b2-p2-14', level: 'B2', pass: 2, n: 14,
+  id: 'b2-p2-14', level: 'B2', pass: 2, n: 14, told: 1,
   title: 'Rubber That Did Not Melt',
   image: { q: 'vulcanized rubber sheet', auto: true },
   topic: 'engineering', era: '1830s–1860', year: 1839, region: 'USA',
   predict: { q: 'Vào những năm 1830, đồ cao su ở Mỹ chảy nhão vào mùa hè và cứng giòn vào mùa đông. Charles Goodyear đã tìm ra cách sửa bằng gì?', o: ['Trộn lưu huỳnh vào cao su rồi gia nhiệt', 'Thêm nước rồi làm lạnh', 'Phủ một lớp sơn chống nước lên bề mặt'] },
   targets: ['owe', 'jail', 'loan', 'investor', 'sticky', 'spill', 'accidentally', 'nasty', 'stiff', 'exhibit', 'honor', 'desperately', 'struggle', 'fortune', 'regret', 'collapse', 'crisis', 'conduct', 'cancel', 'apparently'],
   text: [
+    [   // opening
+      ["There is a name on millions of car tires around the world: Goodyear.", "Có một cái tên trên hàng triệu chiếc lốp xe khắp thế giới: Goodyear."],
+      ["You might think that Mr. Goodyear died a very rich man.", "Bạn có thể nghĩ ông Goodyear chết trong giàu sang."],
+      ["In fact, he never saw that company, he never got a cent from it, and he knew the inside of a {jail} very well.", "Thật ra ông chưa bao giờ thấy công ty đó, chưa từng nhận một xu từ nó, và ông biết rất rõ bên trong nhà tù trông thế nào."]
+    ],
     [
       ["In the early 1830s, rubber was a new and interesting material in the United States.", "Đầu những năm 1830, cao su là một vật liệu mới và hấp dẫn ở Mỹ."],
       ["Companies made shoes, coats and covers from it, because it kept water out.", "Các công ty làm giày, áo khoác và tấm phủ từ nó, vì nó không thấm nước."],

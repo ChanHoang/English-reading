@@ -1431,3 +1431,11 @@ Yêu cầu của chủ dự án và cách làm:
 ## 160. v0.79: trang ôn không bắt đầu bằng một câu lẻ (2026-12-26)
 
 - Khi một từ (thí dụ “king”) có mặt trong hầu hết câu của các từ khác, nó phải đứng riêng một trang vì câu khác sẽ lộ đáp án. Trước đây trang lẻ đó có thể đứng đầu; nay các trang đủ câu đứng trước. Lỗi này cũng làm bài kiểm tra tự động trên GitHub thỉnh thoảng báo đỏ.
+
+## 161. v0.80: 62 chuyện có đoạn mở đầu mới (2026-12-26)
+
+- Nhiều bài chưa kể lại mở đầu bằng ngày sinh, bối cảnh hay số dân. Thay vì viết lại cả bài, thêm một đoạn mở đầu 2–5 câu đặt người đọc vào giữa chuyện (một cảnh, một câu hỏi, một điều trái ngược), rồi bài cũ tiếp tục nguyên vẹn: 10 bài A2, 28 bài B1, 24 bài B2. Câu hỏi, ngữ pháp, từ mục tiêu không đổi. Tiến độ giữ nguyên (`told: 1`).
+- Đoạn mở đầu chỉ dùng chi tiết đã có trong bài, trong ghi chú nguồn hoặc kiến thức phổ thông (vài chiến hạm Anh chìm năm 1707, hơn một nghìn người chết). Cảnh tưởng tượng luôn xưng “you”/“imagine”, không gán suy nghĩ hay lời nói cho người thật.
+- Giới hạn độ dài nới nhẹ cho đoạn này: A2 820, B1 1.050, B2 1.340 từ.
+- Hai số trong bài tập “con số” không có trong bài (40 giây ở b1-p1-06, năm 1934 ở b1-p2-35) đã thay bằng số có trong bài.
+- Kiểm thử “Half-minute reads” chờ nội dung thẻ tải xong (trước đó chờ cứng 100 ms, lỗi trên máy chậm).

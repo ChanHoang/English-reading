@@ -1,11 +1,16 @@
 EI.reading({
-  id: 'a2-p2-62', level: 'A2', pass: 2, n: 62,
+  id: 'a2-p2-62', level: 'A2', pass: 2, n: 62, told: 1,
   title: 'The Cat Who Ran a Station',
   image: { q: 'Tama cat stationmaster Kishi Station | Kishi Station Wakayama cat roof', auto: true },
   topic: 'work', era: '2007', year: 2007, region: 'Kinokawa, Japan',
   predict: { q: 'Năm 2007, một ga tàu nhỏ ở Nhật không còn nhân viên nào. Công ty tìm được một trưởng ga mới. Lương của trưởng ga là gì?', o: ['Thức ăn cho mèo', 'Vé tàu miễn phí cả năm', 'Một căn nhà nhỏ'] },
   targets: ['pet', 'feed', 'own', 'clever', 'since', 'low'],
   text: [
+    [   // opening
+      ["The new boss of the station was very popular.", "Sếp mới của nhà ga rất được yêu mến."],
+      ["She worked hard, she had a nice hat, and she slept a lot.", "Cô làm việc chăm chỉ, có chiếc mũ xinh, và ngủ rất nhiều."],
+      ["She also had four legs.", "Cô còn có bốn chân."]
+    ],
     [
       ["Kishi is the last station on a short train line in the west of Japan.", "Kishi là ga cuối của một tuyến tàu ngắn ở miền tây nước Nhật."],
       ["The line is only fourteen kilometers long, and it goes past fields and small houses.", "Tuyến này chỉ dài mười bốn ki-lô-mét, chạy qua ruộng đồng và những ngôi nhà nhỏ."],

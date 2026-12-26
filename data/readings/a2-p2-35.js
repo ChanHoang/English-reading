@@ -1,11 +1,15 @@
 EI.reading({
-  id: 'a2-p2-35', level: 'A2', pass: 2, n: 35,
+  id: 'a2-p2-35', level: 'A2', pass: 2, n: 35, told: 1,
   title: 'Exactly Fifty-Six Curls',
   image: { q: 'Shirley Temple Hollywood Walk of Fame star', auto: true },
   topic: 'culture', era: '1931–1992', year: 1934, region: 'USA',
   predict: { q: 'Trong những năm 1930, mẹ của một ngôi sao nhí Hollywood làm tóc cho con theo một quy tắc rất chính xác. Quy tắc gì?', o: ['Mỗi kiểu tóc có đúng 56 lọn xoăn', 'Tóc luôn dài đúng 30 cm', 'Tóc phải được cắt vào đúng ngày đầu tháng'] },
   targets: ['star', 'curly', 'divorced', 'cry'],
   text: [
+    [   // opening
+      ["What can a six-year-old girl do for a country that has no money and no work?", "Một cô bé sáu tuổi làm được gì cho một đất nước không có tiền và không có việc làm?"],
+      ["She can dance, she can sing, and she can make people smile for an hour.", "Cô bé biết nhảy, biết hát, và làm người ta mỉm cười được một tiếng."]
+    ],
     [
       ["In the 1930s, life in America was very hard.", "Vào những năm 1930, cuộc sống ở Mỹ rất khó khăn."],
       ["Many people had no work and very little money.", "Nhiều người không có việc làm và có rất ít tiền."],

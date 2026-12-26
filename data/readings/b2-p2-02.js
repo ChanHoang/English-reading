@@ -1,11 +1,16 @@
 EI.reading({
-  id: 'b2-p2-02', level: 'B2', pass: 2, n: 2,
+  id: 'b2-p2-02', level: 'B2', pass: 2, n: 2, told: 1,
   title: 'A Clock That Could Find the Sea',
   image: { q: 'Harrison H4 marine timekeeper', auto: true },
   topic: 'history', era: '1714–1776', year: 1761, region: 'England / Jamaica',
   predict: { q: 'Ở thế kỷ 18, vì sao một chiếc đồng hồ thật chính xác lại giúp thủy thủ biết tàu đang ở đâu trên biển?', o: ['Chênh lệch giờ địa phương với giờ ở cảng xuất phát cho biết kinh độ', 'Đồng hồ cho biết tàu đã đi bao nhiêu giờ, nên tính được khoảng cách', 'Đồng hồ đo được tốc độ gió'] },
   targets: ['navigation', 'estimate', 'via', 'trial', 'crew', 'permanent', 'satisfy', 'approval', 'certainty', 'astonishing', 'distant', 'grant', 'reward', 'determination', 'recognition', 'portion', 'capable', 'observation', 'patience', 'globe'],
   text: [
+    [   // opening
+      ["On an October night in 1707, several ships of the British navy hit the rocks and went down, and more than a thousand men drowned.", "Một đêm tháng 10/1707, mấy chiến hạm Anh đâm vào đá và chìm, và hơn một nghìn người chết đuối."],
+      ["The ships were not old, and their officers were not stupid.", "Tàu không cũ, và các sĩ quan không ngu ngốc."],
+      ["They simply did not know where they were, and at that time nobody at sea did.", "Đơn giản là họ không biết mình đang ở đâu, và thời đó trên biển không ai biết cả."]
+    ],
     [
       ["For centuries, sailors could find out how far north or south they were, but not how far east or west.", "Suốt nhiều thế kỷ, thủy thủ có thể biết mình ở bao xa về phía bắc hay nam, nhưng không biết bao xa về phía đông hay tây."],
       ["Latitude was easy: by measuring the height of the Sun at noon or of certain stars at night, a ship’s officer could work it out.", "Vĩ độ thì dễ: bằng cách đo độ cao của Mặt Trời lúc giữa trưa hoặc của một số ngôi sao ban đêm, sĩ quan trên tàu có thể tính ra."],

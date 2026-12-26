@@ -14,13 +14,18 @@ relaxing|adj|/rɪˈlæksɪŋ/|helping you to rest and feel calm|We had a {relaxi
 written|adj|/ˈrɪtn/|expressed in writing, not only in speech|Please send us a {written} report.|a written report/record/test|bằng văn bản, viết|2||write (v)
 `);
 EI.reading({
-  id: 'b1-p1-30', level: 'B1', pass: 1, n: 30,
+  id: 'b1-p1-30', level: 'B1', pass: 1, n: 30, told: 1,
   title: 'Into the Eye of the Storm',
   image: { q: 'AT-6 Texan aircraft', auto: true },
   topic: 'nature', era: '1943–1946', year: 1943, region: 'United States',
   predict: { q: 'Năm 1943, viên phi công Joe Duckworth lần đầu cố ý bay vào một cơn bão lớn. Bạn đoán vì sao ông làm vậy?', o: ['Vì một vụ cá cược', 'Vì được lệnh của tướng chỉ huy', 'Vì máy bay bị lạc'] },
   targets: ['annoy', 'bother', 'careless', 'fancy', 'fighting', 'glad', 'helicopter', 'hurricane', 'locate', 'mad', 'relaxing', 'written'],
   text: [
+    [   // opening
+      ["On a summer day in 1943, a pilot flew into the middle of a {hurricane} on purpose.", "Một ngày hè năm 1943, một phi công cố ý bay vào giữa cơn bão."],
+      ["Nobody had ordered him to go, and he did not ask if he could.", "Không ai ra lệnh cho ông đi, và ông cũng không hỏi xem mình có được phép không."],
+      ["He went because some other pilots had made jokes about his plane, and he wanted to win a drink.", "Ông đi vì mấy phi công khác đã đem máy bay của ông ra đùa, và ông muốn thắng một ly rượu."]
+    ],
     [
       ["In July 1943, a {hurricane} was moving across the Gulf of Mexico toward the coast of Texas, but almost nobody knew how strong it was.", "Tháng 7 năm 1943, một cơn bão lớn đang di chuyển qua vịnh Mexico về phía bờ biển Texas, nhưng hầu như không ai biết nó mạnh đến mức nào."],
       ["The United States was in the Second World War, and although the {fighting} was far away in Europe and Asia, German submarines were in the Gulf.", "Nước Mỹ đang ở trong Chiến tranh thế giới thứ hai, và dù chiến sự diễn ra xa tận châu Âu và châu Á, tàu ngầm Đức vẫn có mặt trong vịnh."],

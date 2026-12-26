@@ -1,11 +1,17 @@
 EI.reading({
-  id: 'b2-p2-25', level: 'B2', pass: 2, n: 25,
+  id: 'b2-p2-25', level: 'B2', pass: 2, n: 25, told: 1,
   title: 'Boiling Water Without Fire',
   image: { q: 'cannon boring machine 18th century', auto: true },
   topic: 'science', era: '1753–1840s', year: 1798, region: 'Bavaria (Germany)',
   predict: { q: 'Năm 1798, một sĩ quan ở Munich làm nước sôi mà không cần lửa. Ông dùng cách nào?', o: ['Dùng ngựa quay một mũi khoan cùn bên trong nòng pháo ngâm trong nước', 'Đặt nước dưới ánh nắng mặt trời', 'Trộn hai chất hóa học trong một thùng nước lớn ở xưởng làm pháo của ông'] },
   targets: ['loyal', 'revolution', 'colony', 'armed', 'cast', 'labor', 'beg', 'raw', 'welfare', 'nutrition', 'useless', 'inner', 'gain', 'opposed', 'disagreement', 'viewpoint', 'somehow', 'delight', 'pursuit', 'outstanding'],
   text: [
+    [   // opening
+      ["Can you boil water without a fire?", "Bạn có đun sôi nước mà không cần lửa được không?"],
+      ["In Munich, in the 1790s, a man did it in front of a surprised crowd, and all he used was cold metal and the strength of horses.", "Ở Munich, vào những năm 1790, một người đã làm được trước đám đông kinh ngạc, và ông chỉ dùng kim loại nguội và sức ngựa."],
+      ["He did not do it to show a trick.", "Ông không làm vậy để biểu diễn trò lạ."],
+      ["He wanted to prove that almost everybody was wrong about heat.", "Ông muốn chứng minh rằng gần như mọi người đều hiểu sai về nhiệt."]
+    ],
     [
       ["In the 1790s, workers at the arsenal in Munich, in Bavaria, made cannons by boring out a hole in a solid piece of metal.", "Vào những năm 1790, công nhân ở xưởng vũ khí tại Munich, xứ Bavaria, làm pháo bằng cách khoét một lỗ trong một khối kim loại đặc."],
       ["The man in charge of the Bavarian {armed} forces noticed something strange: the metal and the chips that came out of the hole became very hot.", "Người phụ trách lực lượng vũ trang Bavaria để ý một điều lạ: kim loại và phoi bật ra từ lỗ khoan trở nên rất nóng."],

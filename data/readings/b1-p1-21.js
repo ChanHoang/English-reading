@@ -21,13 +21,19 @@ young|n|/jʌŋ/|people who are not old, as a group|Music is very important to th
 youth|n|/juːθ/|young people as a group; also the time of life when you are young|The city has many clubs for {youth}.|youth culture; in his youth|tuổi trẻ, thanh niên|2||
 `);
 EI.reading({
-  id: 'b1-p1-21', level: 'B1', pass: 1, n: 21,
+  id: 'b1-p1-21', level: 'B1', pass: 1, n: 21, told: 1,
   title: 'Two Immigrants and a Pair of Pants',
   image: { q: 'Levi Strauss jeans rivets', auto: true },
   topic: 'work', era: '1853–1890s', year: 1873, region: 'United States',
   predict: { q: 'Quần jean nổi tiếng của Levi Strauss được cấp bằng sáng chế năm 1873. Ai đã nghĩ ra ý tưởng gắn đinh tán kim loại vào quần?', o: ['Một thợ may ở Nevada', 'Chính Levi Strauss', 'Một người thợ mỏ'] },
   targets: ['ban', 'client', 'costume', 'cotton', 'export', 'forever', 'hire', 'immigrant', 'leather', 'mine', 'nail', 'needle', 'profession', 'smart', 'successfully', 'uncomfortable', 'western', 'young', 'youth'],
   text: [
+    [   // opening
+      ["Look at the front pockets of your jeans.", "Hãy nhìn túi trước của chiếc quần jeans bạn mặc."],
+      ["Do you see the small round pieces of metal in the corners?", "Bạn có thấy những miếng kim loại tròn nhỏ ở góc túi không?"],
+      ["They are not there to look nice.", "Chúng không nằm đó để cho đẹp."],
+      ["They are the reason why jeans were invented, and the man who first put them there is not on the label.", "Chúng là lý do quần jeans ra đời, và người đầu tiên gắn chúng vào lại không có tên trên nhãn."]
+    ],
     [
       ["Jeans are perhaps the most popular pants in the world.", "Quần jean có lẽ là loại quần phổ biến nhất thế giới."],
       ["Students, farmers, engineers and pop stars all wear them.", "Học sinh, nông dân, kỹ sư và ngôi sao nhạc pop đều mặc chúng."],

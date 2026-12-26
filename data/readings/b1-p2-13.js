@@ -1,11 +1,16 @@
 EI.reading({
-  id: 'b1-p2-13', level: 'B1', pass: 2, n: 13,
+  id: 'b1-p2-13', level: 'B1', pass: 2, n: 13, told: 1,
   title: 'A Little Bit of Scruff',
   image: { q: 'Jocelyn Bell Burnell', auto: true },
   topic: 'science', era: '1943–2018', year: 1967, region: 'United Kingdom',
   predict: { q: 'Năm 1967, nghiên cứu sinh Jocelyn Bell thấy một tín hiệu lạ đều đặn từ bầu trời. Lúc đầu nhóm của cô đùa rằng nó đến từ đâu?', o: ['Từ “những người xanh nhỏ bé” (người ngoài hành tinh)', 'Từ một đài phát thanh bí mật của Liên Xô ở vùng cực', 'Từ Mặt Trăng'] },
   targets: ['analysis', 'analyze', 'regularly', 'aware', 'confirm', 'attach', 'frame', 'upset', 'graduate', 'encourage', 'concentrate', 'tiny', 'odd', 'wonder'],
   text: [
+    [   // opening
+      ["It was a {tiny} mark on a very long piece of paper, only about half a centimeter long.", "Đó là một vết nhỏ xíu trên một cuộn giấy rất dài, chỉ khoảng nửa xăng-ti-mét."],
+      ["Most people would not have noticed it.", "Phần lớn mọi người sẽ không để ý."],
+      ["But one student did, and she did not stop until she knew what it was.", "Nhưng một sinh viên đã để ý, và cô không dừng lại cho đến khi biết nó là gì."]
+    ],
     [
       ["Jocelyn Bell was born in 1943 in Lurgan, a small town in Northern Ireland.", "Jocelyn Bell sinh năm 1943 ở Lurgan, một thị trấn nhỏ ở Bắc Ireland."],
       ["As a child, she did not pass the exam that chose students for the best local schools, so her parents sent her to a school in York, in England.", "Khi còn nhỏ, cô không đỗ kỳ thi chọn học sinh vào các trường tốt nhất ở địa phương, nên cha mẹ gửi cô sang một trường ở York, nước Anh."],

@@ -10,13 +10,18 @@ sponsorship|n|/ˈspɑːnsərʃɪp/|money or other support that a person or an or
 target~v|v|/ˈtɑːrɡɪt/|to aim something at a particular group, place or thing|The campaign {targets} young drivers.|target a group/a market; be targeted at…|nhắm vào, hướng tới|2||target (n)
 `);
 EI.reading({
-  id: 'b2-p1-62', level: 'B2', pass: 1, n: 62,
+  id: 'b2-p1-62', level: 'B2', pass: 1, n: 62, told: 1,
   title: 'A March of Dimes',
   image: { q: 'Jonas Salk', auto: true },
   topic: 'science', era: '1938 · 1954 · 1955', year: 1954, region: 'United States',
   predict: { q: 'Năm 1938, người Mỹ gửi đến Nhà Trắng hơn hai triệu rưỡi đồng xu 10 xu (dime). Tiền đó dùng để làm gì?', o: ['Chống bệnh bại liệt', 'Xây một bảo tàng', 'Mua máy bay cho quân đội'] },
   targets: ['aids~n', 'badge', 'depression', 'envelope', 'participation', 'patient~adj', 'sponsorship', 'target~v'],
   text: [
+    [   // opening
+      ["In January 1938, the mail room of the White House had a problem.", "Tháng 1/1938, phòng thư của Nhà Trắng gặp rắc rối."],
+      ["Bag after bag of letters arrived, and in almost every {envelope} there was a small coin.", "Hết bao thư này đến bao thư khác được chuyển tới, và gần như phong bì nào cũng có một đồng xu nhỏ."],
+      ["All these coins were for one thing: the fight against a disease that every parent feared.", "Tất cả những đồng xu ấy dành cho một việc: chống lại một căn bệnh mà cha mẹ nào cũng sợ."]
+    ],
     [
       ["In the first half of the twentieth century, polio was one of the most feared diseases in the United States.", "Trong nửa đầu thế kỷ 20, bại liệt là một trong những căn bệnh đáng sợ nhất ở Mỹ."],
       ["It came in waves, usually in summer, and nobody knew where it would strike next.", "Nó đến theo từng đợt, thường vào mùa hè, và không ai biết nó sẽ tấn công nơi nào tiếp theo."],

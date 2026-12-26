@@ -28,13 +28,18 @@ somewhere|adv, pronoun|/ˈsʌmwer/|in, at or to a place that you do not know or 
 `);
 
 EI.reading({
-  id: 'a2-p1-29', level: 'A2', pass: 1, n: 29,
+  id: 'a2-p1-29', level: 'A2', pass: 1, n: 29, told: 1,
   title: 'The Day the Mona Lisa Disappeared',
   image: { q: 'Mona Lisa Louvre empty wall 1911', auto: true },
   topic: 'history', era: '1911–1914', year: 1911, region: 'France & Italy',
   predict: { q: 'Năm 1911, bức Mona Lisa bị trộm khỏi bảo tàng Louvre. Tên trộm là ai?', o: ['Một người thợ từng làm việc ở bảo tàng', 'Một họa sĩ nổi tiếng', 'Một nhóm trộm chuyên nghiệp từ nước Đức'] },
   targets: ['thief', 'crime', 'prison', 'uniform', 'media', 'journalist', 'reporter', 'detective', 'crowded', 'poster', 'closed', 'question', 'lady', 'smile', 'view', 'celebrity', 'stair', 'after', 'before', 'blank', 'advertisement', 'photograph', 'usual', 'nowhere', 'somewhere'],
   text: [
+    [   // opening
+      ["How do you steal the most famous painting in the world?", "Làm sao để ăn trộm bức tranh nổi tiếng nhất thế giới?"],
+      ["You do not need a gun or a fast car.", "Bạn không cần súng hay xe chạy nhanh."],
+      ["In 1911, one man needed only a white coat and a quiet Monday.", "Năm 1911, một người chỉ cần một chiếc áo khoác trắng và một ngày thứ Hai yên tĩnh."]
+    ],
     [
       ["On the morning of Monday, August 21, 1911, the Louvre museum in Paris was {closed}, as {usual} on a Monday.", "Sáng thứ Hai, ngày 21 tháng 8 năm 1911, bảo tàng Louvre ở Paris đóng cửa như thường lệ vào thứ Hai."],
       ["Inside, a small man in white work clothes walked into a quiet room.", "Bên trong, một người đàn ông nhỏ con mặc đồ làm việc màu trắng bước vào một căn phòng yên tĩnh."],

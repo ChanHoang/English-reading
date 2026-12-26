@@ -26,13 +26,19 @@ treasure|n|/ˈtreʒər/|a collection of gold, silver and other valuable things; 
 wealth|n|/welθ/|a large amount of money, property or other valuable things that somebody owns|The family’s {wealth} came from the cloth trade.|great wealth; the wealth of a country|sự giàu có, của cải|2||wealthy (adj)
 `);
 EI.reading({
-  id: 'b2-p1-02', level: 'B2', pass: 1, n: 2,
+  id: 'b2-p1-02', level: 'B2', pass: 1, n: 2, told: 1,
   title: 'Not Even One Pig',
   image: { q: 'Domesday Book', auto: true },
   topic: 'history', era: '1085–1086', year: 1086, region: 'England',
   predict: { q: 'Năm 1086, vua William của Anh cho ghi lại mọi mảnh đất, mọi chiếc cày, mọi cối xay trong vương quốc. Theo bạn, tại sao người dân lại gọi cuốn sổ đó là “Domesday” (ngày phán xét)?', o: ['Vì những gì ghi trong sổ là cuối cùng, không thể khiếu nại', 'Vì sổ được viết xong đúng vào ngày người ta tin là tận thế', 'Vì nhà vua chết ngay sau khi sổ xong'] },
   targets: ['administration', 'appeal', 'assess', 'assessment', 'commission', 'county', 'detailed', 'display', 'estimate', 'extraordinary', 'impose', 'inhabitant', 'invasion', 'lord', 'military', 'ownership', 'preserve', 'regard', 'survey~v', 'territory', 'thorough', 'threat', 'treasure', 'wealth'],
   text: [
+    [   // opening
+      ["Who owns this land?", "Ai sở hữu mảnh đất này?"],
+      ["How many plows are there, how many mills, how many places to fish?", "Có bao nhiêu cái cày, bao nhiêu cối xay, bao nhiêu chỗ đánh cá?"],
+      ["And how many pigs?", "Và bao nhiêu con lợn?"],
+      ["In 1086, almost every village in England had to answer questions like these, and people hated them so much that they compared the king’s book to the end of the world.", "Năm 1086, gần như làng nào ở Anh cũng phải trả lời những câu hỏi như vậy, và người ta ghét chúng đến mức ví cuốn sách của nhà vua với ngày tận thế."]
+    ],
     [
       ["In 1066, William, Duke of Normandy, crossed the sea from France, won the Battle of Hastings and became king of England.", "Năm 1066, William, Công tước xứ Normandy, vượt biển từ Pháp, thắng trận Hastings và trở thành vua nước Anh."],
       ["His {invasion} changed the country completely.", "Cuộc xâm lược của ông đã thay đổi đất nước hoàn toàn."],

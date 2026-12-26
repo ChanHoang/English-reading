@@ -11,13 +11,19 @@ sexual|adj|/ˈsekʃuəl/|connected with the way in which a male and a female ani
 `);
 
 EI.reading({
-  id: 'b1-p1-41', level: 'B1', pass: 1, n: 41,
+  id: 'b1-p1-41', level: 'B1', pass: 1, n: 41, told: 1,
   title: 'The Shark That Was Born Before Newton',
   image: { q: 'Greenland shark Somniosus microcephalus', auto: true },
   topic: 'nature', era: '2010–2016', year: 2016, region: 'Greenland',
   predict: { q: 'Năm 2016, các nhà khoa học tính tuổi của cá mập Greenland bằng cách nhìn vào một bộ phận của nó. Bộ phận nào?', o: ['Mắt', 'Răng', 'Vây đuôi'] },
   targets: ['age~v', 'average~v', 'chest', 'clear~v', 'deep~adv', 'next~n', 'normal~n', 'sexual'],
   text: [
+    [   // opening
+      ["How long can an animal with eyes, a heart and a brain live?", "Một con vật có mắt, có tim, có não sống được bao lâu?"],
+      ["Eighty years?", "Tám mươi năm?"],
+      ["Two hundred?", "Hai trăm?"],
+      ["In 2016, scientists looked into the eyes of some slow gray fish, and the answer surprised the whole world.", "Năm 2016, các nhà khoa học nhìn vào mắt của mấy con cá xám chậm chạp, và câu trả lời làm cả thế giới ngạc nhiên."]
+    ],
     [
       ["In the cold, dark water of the North Atlantic and the Arctic Ocean lives a large, slow shark: the Greenland shark.", "Trong làn nước lạnh và tối của Bắc Đại Tây Dương và Bắc Băng Dương có một loài cá mập lớn và chậm chạp: cá mập Greenland."],
       ["It can grow to more than five meters long, but few people have ever seen one alive.", "Nó có thể dài hơn năm mét, nhưng ít người từng thấy một con còn sống."],

@@ -1,11 +1,17 @@
 EI.reading({
-  id: 'b1-p2-09', level: 'B1', pass: 2, n: 9,
+  id: 'b1-p2-09', level: 'B1', pass: 2, n: 9, told: 1,
   title: 'Fish That Froze in the Air',
   image: { q: 'Clarence Birdseye', auto: true },
   topic: 'food', era: '1912–1930', year: 1930, region: 'Canada & United States',
   predict: { q: 'Clarence Birdseye học được cách làm thực phẩm đông lạnh ngon ở vùng Labrador (Canada). Theo bạn, bí quyết là gì?', o: ['Làm lạnh thật nhanh ở nhiệt độ rất thấp', 'Ướp thật nhiều muối trước khi làm lạnh', 'Làm lạnh thật chậm trong nhiều ngày'] },
   targets: ['freeze', 'frozen', 'consumer', 'package', 'marketing', 'brand', 'supply', 'convenient', 'container', 'store~v', 'invest', 'technique', 'remote', 'fur', 'surface', 'promote', 'ad', 'worth'],
   text: [
+    [   // opening
+      ["A young American is standing on the ice in the north of Canada, and it is minus 40 degrees.", "Một chàng trai Mỹ đang đứng trên băng ở miền bắc Canada, và trời âm 40 độ."],
+      ["Somebody pulls a fish out of a hole, and it {freezes=freeze} almost at once.", "Có người kéo một con cá lên từ cái lỗ trên băng, và nó đông cứng gần như ngay lập tức."],
+      ["Most of us would only think about our cold hands.", "Phần lớn chúng ta chỉ nghĩ tới đôi tay lạnh cóng của mình."],
+      ["He thought about dinner, and that is why there is {frozen} fish in the supermarket today.", "Anh thì nghĩ tới bữa tối, và nhờ vậy ngày nay siêu thị có cá đông lạnh."]
+    ],
     [
       ["In 1912, a young American named Clarence Birdseye went to Labrador, a {remote} part of northeastern Canada.", "Năm 1912, một thanh niên người Mỹ tên Clarence Birdseye đến Labrador, một vùng xa xôi ở đông bắc Canada."],
       ["He was 25 years old, and he had left college because his family did not have enough money.", "Anh 25 tuổi, và đã bỏ đại học vì gia đình không đủ tiền."],

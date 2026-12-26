@@ -1,11 +1,17 @@
 EI.reading({
-  id: 'b2-p2-20', level: 'B2', pass: 2, n: 20,
+  id: 'b2-p2-20', level: 'B2', pass: 2, n: 20, told: 1,
   title: 'A Ship Made of Ice',
   image: { q: 'Patricia Lake Jasper', auto: true },
   topic: 'engineering', era: '1942–1943', year: 1943, region: 'Britain & Canada',
   predict: { q: 'Năm 1942–1943, Anh từng nghiên cứu đóng một tàu sân bay dài 600 mét làm từ vật liệu gì?', o: ['Băng trộn bột gỗ', 'Bê tông cốt thép rỗng', 'Gỗ ép'] },
   targets: ['aircraft', 'landing', 'budget', 'proposal', 'deck', 'load', 'stable', 'fantasy', 'ultimate', 'withdraw', 'mount', 'secure', 'shocking', 'split', 'plain', 'inevitably', 'nightmare', 'bound', 'motion', 'exotic'],
   text: [
+    [   // opening
+      ["How do you build a ship when you do not have enough steel?", "Bạn đóng tàu thế nào khi không có đủ thép?"],
+      ["In 1942, a man in London had an answer, and it sounds like a joke.", "Năm 1942, một người ở London có câu trả lời, và nó nghe như chuyện đùa."],
+      ["You build it from ice.", "Bạn đóng nó bằng băng."],
+      ["The strange thing is that the most powerful people in Britain listened to him, and that a small one really floated on a lake in Canada.", "Điều lạ là những người quyền lực nhất nước Anh đã nghe ông, và một chiếc nhỏ đã thật sự nổi trên một hồ nước ở Canada."]
+    ],
     [
       ["In 1942, German submarines were a {nightmare} for the Allies in the Atlantic Ocean.", "Năm 1942, tàu ngầm Đức là cơn ác mộng của phe Đồng minh trên Đại Tây Dương."],
       ["They attacked ships {bound} for Britain with food, fuel and weapons.", "Chúng tấn công những con tàu đang trên đường đến Anh chở lương thực, nhiên liệu và vũ khí."],

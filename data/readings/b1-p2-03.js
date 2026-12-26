@@ -1,11 +1,16 @@
 EI.reading({
-  id: 'b1-p2-03', level: 'B1', pass: 2, n: 3,
+  id: 'b1-p2-03', level: 'B1', pass: 2, n: 3, told: 1,
   title: 'Around the World With One Small Bag',
   image: { q: 'Nellie Bly 1890', auto: true },
   topic: 'travel', era: '1887–1890', year: 1889, region: 'United States & the world',
   predict: { q: 'Năm 1889, nhà báo Nellie Bly đi vòng quanh thế giới để thắng thời gian của một nhân vật trong tiểu thuyết (80 ngày). Theo bạn, cô mất bao nhiêu ngày?', o: ['72 ngày', '79 ngày', '95 ngày'] },
   targets: ['editor', 'departure', 'arrival', 'competitor', 'challenge', 'imaginary', 'excitement', 'ahead', 'tight', 'rough', 'private', 'mental', 'pretend', 'doubt', 'port', 'reality', 'destination'],
   text: [
+    [   // opening
+      ["On a November morning in 1889, a young woman got on a ship with one small bag.", "Một sáng tháng 11/1889, một cô gái bước lên tàu với một chiếc túi nhỏ."],
+      ["She was not going on vacation.", "Cô không đi nghỉ."],
+      ["She was going around the whole world, and she wanted to be faster than a man who did not exist.", "Cô đi vòng quanh cả thế giới, và cô muốn nhanh hơn một người đàn ông không có thật."]
+    ],
     [
       ["In 1873, the French writer Jules Verne wrote a novel called Around the World in Eighty Days.", "Năm 1873, nhà văn Pháp Jules Verne viết cuốn tiểu thuyết “Vòng quanh thế giới trong tám mươi ngày”."],
       ["Its hero, Phileas Fogg, was an {imaginary} Englishman who traveled around the whole world in 80 days.", "Nhân vật chính, Phileas Fogg, là một người Anh tưởng tượng đã đi vòng quanh cả thế giới trong 80 ngày."],

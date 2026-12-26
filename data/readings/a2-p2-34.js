@@ -1,11 +1,16 @@
 EI.reading({
-  id: 'a2-p2-34', level: 'A2', pass: 2, n: 34,
+  id: 'a2-p2-34', level: 'A2', pass: 2, n: 34, told: 1,
   title: 'A Hotel With Ascending Rooms',
   image: { q: 'Savoy Hotel London Strand entrance', auto: true },
   topic: 'history', era: '1246–1930', year: 1889, region: 'London, England',
   predict: { q: 'Năm 1889, khách sạn Savoy ở London có một thứ mới lạ mà người ta gọi là “phòng đi lên”. Đó là gì?', o: ['Thang máy chạy điện', 'Cầu thang tự chuyển động', 'Phòng có mái mở'] },
   targets: ['palace', 'sir', 'bar', 'upstairs', 'suit', 'reception'],
   text: [
+    [   // opening
+      ["Thirteen friends are sitting at a table in a very good hotel, and there is one more guest.", "Mười ba người bạn đang ngồi quanh bàn ở một khách sạn rất sang, và còn thêm một vị khách nữa."],
+      ["He has a plate and a glass, but he does not eat and he does not talk.", "Vị này có đĩa và ly, nhưng không ăn và không nói."],
+      ["He is a cat, and he is made of wood.", "Đó là một con mèo, và nó làm bằng gỗ."]
+    ],
     [
       ["Near the River Thames in London, there is a famous hotel called the Savoy.", "Gần sông Thames ở London có một khách sạn nổi tiếng tên là Savoy."],
       ["Its name is very old.", "Cái tên của nó rất cổ."],

@@ -26,13 +26,18 @@ transportation|n|/ˌtrænspərˈteɪʃn/|the act or the system of moving people 
 wire|n|/ˈwaɪər/|thin metal in the form of a long, narrow piece; also a piece of this used to carry electricity|The windows were covered with fine metal {wire}.|copper/steel wire; electrical wires|dây kim loại, dây điện|2||
 `);
 EI.reading({
-  id: 'b2-p1-26', level: 'B2', pass: 1, n: 26,
+  id: 'b2-p1-26', level: 'B2', pass: 1, n: 26, told: 1,
   title: 'The Smallest Enemy of the Biggest Project',
   image: { q: 'Panama Canal construction Culebra Cut', auto: true },
   topic: 'engineering', era: '1881–1914', year: 1914, region: 'Panama',
   predict: { q: 'Người Pháp đã thất bại khi đào kênh đào Panama vào những năm 1880. Theo bạn, kẻ thù lớn nhất của họ là gì?', o: ['Muỗi mang bệnh sốt vàng da và sốt rét', 'Những ngọn núi đá quá cứng so với máy thời đó', 'Bão biển'] },
   targets: ['approval', 'asset', 'canal', 'chief', 'construct', 'deadline', 'disappoint', 'dump', 'exceed', 'float', 'investment', 'investor', 'mechanical', 'mount', 'obstacle', 'operator', 'pursue', 'resign', 'slope', 'steam', 'strictly', 'sweep', 'transportation', 'wire'],
   text: [
+    [   // opening
+      ["In the French hospital in Panama, the legs of the beds stood in small bowls of water, so that insects could not climb up to the patients.", "Trong bệnh viện của người Pháp ở Panama, chân giường được đặt trong những bát nước nhỏ, để côn trùng không bò được lên chỗ bệnh nhân."],
+      ["It was a careful idea, and it helped a deadly fever to spread.", "Đó là một ý tưởng chu đáo, và nó giúp một cơn sốt chết người lan rộng."],
+      ["Nobody understood why until many years later.", "Mãi nhiều năm sau người ta mới hiểu vì sao."]
+    ],
     [
       ["Look at a map of the Americas, and you will see why people dreamed of a {canal} in Panama.", "Hãy nhìn bản đồ châu Mỹ, và bạn sẽ hiểu vì sao người ta mơ về một kênh đào ở Panama."],
       ["At its narrowest point, only about 50 miles of land separate the Atlantic Ocean from the Pacific.", "Ở chỗ hẹp nhất, chỉ khoảng 50 dặm đất ngăn cách Đại Tây Dương với Thái Bình Dương."],

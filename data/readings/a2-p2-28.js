@@ -1,11 +1,16 @@
 EI.reading({
-  id: 'a2-p2-28', level: 'A2', pass: 2, n: 28,
+  id: 'a2-p2-28', level: 'A2', pass: 2, n: 28, told: 1,
   title: 'Two Golf Balls on the Moon',
   image: { q: 'Alan Shepard Apollo 14 golf', auto: true },
   topic: 'space', era: '1971', year: 1971, region: 'USA / space',
   predict: { q: 'Năm 1971, một phi hành gia Mỹ mang theo một thứ bí mật lên Mặt Trăng. Đó là gì?', o: ['Một cây gậy golf và hai quả bóng', 'Một chiếc đàn guitar nhỏ và một bản nhạc', 'Một con mèo'] },
   targets: ['golf', 'sock', 'physics', 'gift', 'celebrity', 'any'],
   text: [
+    [   // opening
+      ["Astronauts can take only a few small things to the Moon.", "Phi hành gia chỉ được mang vài món nhỏ lên Mặt Trăng."],
+      ["Some take a photo or a ring.", "Có người mang một tấm ảnh hay một chiếc nhẫn."],
+      ["One man took two {golf} balls, and he put them in his {sock}.", "Có một người mang hai quả bóng golf, và ông nhét chúng vào tất."]
+    ],
     [
       ["On February 6, 1971, a man stood on the Moon and hit a {golf} ball.", "Ngày 6 tháng 2 năm 1971, một người đứng trên Mặt Trăng và đánh một quả bóng golf."],
       ["His name was Alan Shepard, and he was the commander of Apollo 14.", "Tên ông là Alan Shepard, và ông là chỉ huy của tàu Apollo 14."],

@@ -1,11 +1,16 @@
 EI.reading({
-  id: 'b2-p2-18', level: 'B2', pass: 2, n: 18,
+  id: 'b2-p2-18', level: 'B2', pass: 2, n: 18, told: 1,
   title: 'The Melon That Went to War',
   image: { q: 'Northern Regional Research Laboratory Peoria', auto: true },
   topic: 'science', era: '1941–2021', year: 1943, region: 'USA (Peoria, Illinois)',
   predict: { q: 'Phần lớn penicillin trên thế giới hiện nay được sản xuất từ một dòng nấm mốc tìm thấy năm 1943. Theo bạn, nó được tìm thấy ở đâu?', o: ['Trên một quả dưa lưới mốc ở chợ', 'Trong phòng thí nghiệm của Fleming ở London', 'Trong đất ở một hòn đảo xa'] },
   targets: ['cure', 'infection', 'bacteria', 'wound', 'heal', 'surgeon', 'troop', 'crop', 'agriculture', 'gene', 'genetic', 'species', 'overseas', 'fever', 'notebook', 'boost', 'tank', 'acquire', 'agency', 'funding'],
   text: [
+    [   // opening
+      ["In 1943, somebody bought an old melon with mold on it at a market in Peoria, Illinois.", "Năm 1943, có người mua một quả dưa cũ bị mốc ở một khu chợ tại Peoria, bang Illinois."],
+      ["Nobody would want to eat it.", "Chẳng ai muốn ăn nó."],
+      ["But the mold on that melon may have saved more lives than any weapon in the war.", "Nhưng lớp mốc trên quả dưa đó có thể đã cứu nhiều mạng người hơn bất kỳ vũ khí nào trong cuộc chiến."]
+    ],
     [
       ["In 1928, Alexander Fleming noticed that a mold growing in his laboratory in London killed the {bacteria} around it.", "Năm 1928, Alexander Fleming nhận thấy một loại nấm mốc mọc trong phòng thí nghiệm của ông ở London đã giết chết vi khuẩn xung quanh nó."],
       ["The substance it made, penicillin, could stop many {infections=infection} that killed people at that time.", "Chất mà nó tạo ra, penicillin, có thể chặn nhiều bệnh nhiễm trùng gây chết người thời đó."],

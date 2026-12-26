@@ -1,11 +1,17 @@
 EI.reading({
-  id: 'b1-p2-04', level: 'B1', pass: 2, n: 4,
+  id: 'b1-p2-04', level: 'B1', pass: 2, n: 4, told: 1,
   title: 'The Architect Who Read the Clay',
   image: { q: 'Linear B clay tablet Knossos', auto: true },
   topic: 'language', era: '1450–1200 BC · 1900–1956', year: 1952, region: 'Greece & Britain',
   predict: { q: 'Năm 1952, một kiến trúc sư người Anh đọc được một loại chữ cổ trên những tấm đất sét ở Hy Lạp mà các chuyên gia chịu thua suốt 50 năm. Theo bạn, ngôn ngữ ẩn trong đó là gì?', o: ['Một dạng tiếng Hy Lạp rất cổ', 'Tiếng Ai Cập cổ', 'Một ngôn ngữ chưa ai biết'] },
   targets: ['translation', 'translate', 'royal', 'religion', 'religious', 'version', 'comparison', 'similarity', 'clue', 'mystery', 'originally', 'spoken', 'written', 'literature', 'bomb', 'attract', 'request~v'],
   text: [
+    [   // opening
+      ["If you could read a text that nobody had read for 3,000 years, what would you hope to find?", "Nếu bạn đọc được một văn bản mà suốt 3.000 năm chưa ai đọc, bạn mong tìm thấy điều gì?"],
+      ["A poem?", "Một bài thơ?"],
+      ["A letter from a king?", "Một lá thư của nhà vua?"],
+      ["In 1952, a young man in London got this chance, and the answer was a little different.", "Năm 1952, một chàng trai trẻ ở London có cơ hội đó, và câu trả lời hơi khác."]
+    ],
     [
       ["On July 1, 1952, a 29-year-old English architect named Michael Ventris gave a short talk on BBC radio.", "Ngày 1 tháng 7 năm 1952, một kiến trúc sư người Anh 29 tuổi tên là Michael Ventris có một buổi nói chuyện ngắn trên đài phát thanh BBC."],
       ["He said that he could read Linear B, a {mystery} that experts had failed to solve for half a century.", "Anh nói rằng mình đọc được Linear B, một điều bí ẩn mà các chuyên gia đã không giải được suốt nửa thế kỷ."],

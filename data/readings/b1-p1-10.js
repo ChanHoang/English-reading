@@ -24,13 +24,19 @@ update|v|/ʌpˈdeɪt/|to make something more modern or add new information to it
 warning|n|/ˈwɔːrnɪŋ/|something that tells people about a possible danger|There is a {warning} on the box: “Keep away from children.”|a warning about something; a warning light; without warning|cảnh báo, lời cảnh báo|2||warn (v)
 `);
 EI.reading({
-  id: 'b1-p1-10', level: 'B1', pass: 1, n: 10,
+  id: 'b1-p1-10', level: 'B1', pass: 1, n: 10, told: 1,
   title: 'A Square Peg in a Round Hole',
   image: { q: 'Apollo 13', auto: true },
   topic: 'space', era: '1970', year: 1970, region: 'United States',
   predict: { q: 'Năm 1970, một bình oxy trên tàu Apollo 13 phát nổ khi tàu đang trên đường lên Mặt Trăng. Ba phi hành gia dùng thứ gì làm “xuồng cứu sinh”?', o: ['Tàu đổ bộ Mặt Trăng', 'Một tàu cứu hộ được phóng lên', 'Bộ đồ phi hành gia'] },
   targets: ['alarm', 'attach', 'battery', 'breath', 'breathing', 'combine', 'concentrate', 'container', 'duty', 'element', 'fuel', 'limit', 'mood', 'poisonous', 'silent', 'suitable', 'switch', 'tape', 'technical', 'unnecessary', 'update', 'warning'],
   text: [
+    [   // opening
+      ["In April 1970, some engineers in Houston had a very strange job.", "Tháng 4/1970, vài kỹ sư ở Houston có một công việc rất lạ."],
+      ["They had plastic bags, cardboard and {tape}, and with those things they had to connect a square box to a round hole.", "Họ có túi ni lông, bìa cứng và băng dính, và với những thứ đó họ phải nối một cái hộp vuông với một cái lỗ tròn."],
+      ["It sounds like a game for children.", "Nghe như một trò chơi trẻ con."],
+      ["But if they failed, three men could die in space.", "Nhưng nếu họ thất bại, ba người có thể chết trong vũ trụ."]
+    ],
     [
       ["On April 11, 1970, Apollo 13 left Florida for the Moon.", "Ngày 11 tháng 4 năm 1970, Apollo 13 rời Florida lên Mặt Trăng."],
       ["It was the seventh Apollo mission with people on board, and the plan was to land in an area of the Moon called Fra Mauro.", "Đó là chuyến Apollo có người thứ bảy, và kế hoạch là hạ cánh xuống một vùng trên Mặt Trăng tên là Fra Mauro."],

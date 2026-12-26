@@ -1,11 +1,15 @@
 EI.reading({
-  id: 'a2-p2-32', level: 'A2', pass: 2, n: 32,
+  id: 'a2-p2-32', level: 'A2', pass: 2, n: 32, told: 1,
   title: 'The Goalie Who Wanted a Face',
   image: { q: 'Jacques Plante goalie mask Hockey Hall of Fame', auto: true },
   topic: 'sport', era: '1930–1974', year: 1959, region: 'Canada / USA',
   predict: { q: 'Trước năm 1959, thủ môn khúc côn cầu trên băng ở giải NHL chơi mà không có thứ gì mà ngày nay ai cũng có?', o: ['Mặt nạ bảo vệ mặt', 'Giày trượt băng', 'Găng tay'] },
   targets: ['hockey', 'personality', 'behaviour', 'guy'],
   text: [
+    [   // opening
+      ["Would you stand in front of a net while people shoot hard rubber at your face?", "Bạn có chịu đứng trước khung lưới trong khi người ta bắn cao su cứng vào mặt mình không?"],
+      ["For many years, some men did this every week, and they had nothing on their faces.", "Suốt nhiều năm, có những người đàn ông làm vậy hằng tuần, và trên mặt họ không có gì che."]
+    ],
     [
       ["Ice {hockey} is a fast and dangerous game.", "Khúc côn cầu trên băng là một môn thể thao nhanh và nguy hiểm."],
       ["Players hit a small, hard black disc, the puck, with long sticks, and it can fly at more than 150 kilometers per hour.", "Các cầu thủ dùng gậy dài đánh một chiếc đĩa đen nhỏ và cứng, gọi là puck, và nó có thể bay hơn 150 km/h."],

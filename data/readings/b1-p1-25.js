@@ -26,13 +26,19 @@ unemployed|adj|/ˌʌnɪmˈplɔɪd/|without a job|He has been {unemployed} for si
 unemployment|n|/ˌʌnɪmˈplɔɪmənt/|the situation when people want a job but cannot find one; also the number of people without a job|{Unemployment} is low in this city.|high unemployment; unemployment benefit|nạn thất nghiệp; tỷ lệ thất nghiệp|2||employment (n)
 `);
 EI.reading({
-  id: 'b1-p1-25', level: 'B1', pass: 1, n: 25,
+  id: 'b1-p1-25', level: 'B1', pass: 1, n: 25, told: 1,
   title: 'Three Hundred Miles for Work',
   image: { q: 'Jarrow March 1936', auto: true },
   topic: 'work', era: '1930s', year: 1936, region: 'England',
   predict: { q: 'Năm 1936, 200 người đàn ông thất nghiệp ở thị trấn Jarrow (Anh) đi bộ gần 300 dặm đến London. Họ muốn gì?', o: ['Việc làm cho thị trấn', 'Đất để làm nông', 'Tiền thưởng chiến tranh'] },
   targets: ['accommodation', 'cheerful', 'coal', 'complaint', 'determine', 'disappointed', 'disappointing', 'due', 'employment', 'fairly', 'fixed', 'frequently', 'intend', 'involved', 'length', 'living', 'local', 'neither', 'nor', 'organized', 'planning', 'though', 'unemployed', 'unemployment'],
   text: [
+    [   // opening
+      ["On Monday, October 5, 1936, 200 men said goodbye to their families and started to walk to London.", "Thứ Hai, ngày 5/10/1936, 200 người đàn ông chào tạm biệt gia đình và bắt đầu đi bộ tới London."],
+      ["It was almost 300 miles away.", "London cách đó gần 300 dặm."],
+      ["They were not soldiers, and they were not on vacation.", "Họ không phải lính, và cũng không đi nghỉ."],
+      ["They only wanted one thing: work.", "Họ chỉ muốn một điều: việc làm."]
+    ],
     [
       ["Jarrow is a small town on the River Tyne, in the north-east of England.", "Jarrow là một thị trấn nhỏ bên sông Tyne, ở vùng đông bắc nước Anh."],
       ["In the early 1800s, {coal} mines brought the first workers there, and in 1821 about 3,500 people lived in the town.", "Đầu những năm 1800, các mỏ than đưa những người công nhân đầu tiên đến đây, và năm 1821 thị trấn có khoảng 3.500 người."],

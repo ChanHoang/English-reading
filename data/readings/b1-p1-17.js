@@ -23,13 +23,19 @@ studio|n|/ˈstuːdioʊ/|a room where radio or TV programs are made or music is r
 upset|adj|/ʌpˈset/|unhappy or worried because something bad has happened|She was {upset} when she lost her bag.|upset about something; get upset|buồn bực, lo lắng|2|upset cũng là động từ: làm ai buồn.|upset (v)
 `);
 EI.reading({
-  id: 'b1-p1-17', level: 'B1', pass: 1, n: 17,
+  id: 'b1-p1-17', level: 'B1', pass: 1, n: 17, told: 1,
   title: 'The Night the Martians Did Not Land',
   image: { q: 'War of the Worlds Orson Welles radio 1938', auto: true },
   topic: 'culture', era: '1938', year: 1938, region: 'United States',
   predict: { q: 'Năm 1938, một chương trình radio kể rằng người sao Hỏa đang tấn công nước Mỹ. Báo chí hôm sau viết rằng cả nước hoảng loạn. Theo bạn, thật sự có bao nhiêu người hoảng loạn?', o: ['Ít hơn nhiều so với báo chí viết', 'Hàng triệu người bỏ nhà chạy trốn', 'Không ai nghe chương trình'] },
   targets: ['ad', 'confused', 'editor', 'entertain', 'entertainment', 'episode', 'excitement', 'imaginary', 'impression', 'live', 'obviously', 'performance', 'pretend', 'producer', 'quote', 'script', 'sensible', 'setting', 'silly', 'studio', 'upset'],
   text: [
+    [   // opening
+      ["Perhaps you have heard this story: one evening in 1938, the radio said that Martians were attacking America, and the whole country ran into the streets.", "Có thể bạn từng nghe chuyện này: một tối năm 1938, đài phát thanh nói người Sao Hỏa đang tấn công nước Mỹ, và cả nước đổ ra đường."],
+      ["The newspapers told it the next morning, and people still love it today.", "Báo chí kể chuyện ấy ngay sáng hôm sau, và đến nay người ta vẫn thích nó."],
+      ["There is only one problem.", "Chỉ có một vấn đề."],
+      ["Most of it never happened.", "Phần lớn chuyện đó chưa từng xảy ra."]
+    ],
     [
       ["In 1938, there was no television in most American homes.", "Năm 1938, phần lớn các gia đình Mỹ chưa có ti vi."],
       ["The radio was the center of {entertainment}: families sat around it in the evening and listened to music, news, comedy and plays.", "Radio là trung tâm giải trí: các gia đình ngồi quanh nó vào buổi tối để nghe nhạc, tin tức, hài kịch và kịch."],

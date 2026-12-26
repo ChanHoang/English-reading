@@ -26,13 +26,17 @@ warming|n|/ˈwɔːrmɪŋ/|the process of becoming warmer, especially of the Eart
 zone|n|/zoʊn/|an area that has a particular use or quality|This is a no-parking {zone}.|a danger/time/industrial zone|vùng, khu vực|2||
 `);
 EI.reading({
-  id: 'b2-p1-38', level: 'B2', pass: 1, n: 38,
+  id: 'b2-p1-38', level: 'B2', pass: 1, n: 38, told: 1,
   title: 'Never Again',
   image: { q: 'Oosterscheldekering Delta Works', auto: true },
   topic: 'engineering', era: '1946–1960', year: 1953, region: 'Netherlands (Zeeland)',
   predict: { q: 'Sau trận lụt năm 1953 làm chết 1.836 người, Hà Lan xây một hệ thống đê đập khổng lồ. Theo bạn, phải mất bao lâu thì hệ thống này mới hoàn thành?', o: ['Hơn 40 năm', 'Khoảng 5 năm', 'Một năm'] },
   targets: ['accomplish', 'anticipate', 'comprehensive', 'comprise', 'core', 'decrease', 'dependent', 'expectation', 'facility', 'flexible', 'furthermore', 'indication', 'industrial', 'inform', 'installation', 'limitation', 'long-term', 'predictable', 'preparation', 'prospect', 'realistic', 'regional', 'warming', 'zone'],
   text: [
+    [   // opening
+      ["At night, the Dutch radio stopped, and the people in the villages by the sea went to sleep.", "Ban đêm, đài phát thanh Hà Lan ngừng phát, và người dân các làng ven biển đi ngủ."],
+      ["On the last night of January 1953, that silence was deadly, because the water was already coming and nobody could warn them.", "Đêm cuối cùng của tháng 1/1953, sự im lặng ấy gây chết người, vì nước đã tràn tới mà không ai báo được cho họ."]
+    ],
     [
       ["About a quarter of the Netherlands lies below sea level, and much of the rest is only just above it.", "Khoảng một phần tư diện tích Hà Lan nằm dưới mực nước biển, và phần lớn phần còn lại chỉ cao hơn một chút."],
       ["For centuries, the Dutch have been {dependent} on dikes, long walls of earth that keep the sea out.", "Hàng thế kỷ nay, người Hà Lan phụ thuộc vào đê, những bức tường đất dài ngăn biển lại."],

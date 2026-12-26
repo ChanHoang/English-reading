@@ -5,13 +5,18 @@ princess|n|/ˈprɪnses/|a daughter of a king or queen, or the wife of a prince|T
 wave~v|v|/weɪv/|to move your hand from side to side in the air to say hello or goodbye or to get attention|The children {waved} at the train.|wave at/to somebody; wave goodbye|vẫy tay|2|wave (n) = sóng (A2).|wave (n)
 `);
 EI.reading({
-  id: 'b1-p1-48', level: 'B1', pass: 1, n: 48,
+  id: 'b1-p1-48', level: 'B1', pass: 1, n: 48, told: 1,
   title: 'An Appointment at Three O’Clock',
   image: { q: 'Grace Kelly Prince Rainier', auto: true },
   topic: 'life', era: '1929–1956', year: 1956, region: 'Monaco',
   predict: { q: 'Năm 1955, ngôi sao Hollywood Grace Kelly gặp Hoàng tử Rainier của Monaco lần đầu. Cuộc gặp đó do ai sắp xếp?', o: ['Một tạp chí ảnh của Pháp', 'Bố mẹ của hai người', 'Một hãng phim Hollywood'] },
   targets: ['appointment', 'princess', 'wave~v'],
   text: [
+    [   // opening
+      ["There was no electricity in the hotel, her hair was wet, and she could not iron her dress.", "Khách sạn mất điện, tóc cô còn ướt, và cô không là được váy."],
+      ["In a short time, she had to meet a prince.", "Chẳng bao lâu nữa, cô phải gặp một hoàng tử."],
+      ["It was not a good day for a photo, but that photo changed her life.", "Đó không phải ngày đẹp để chụp ảnh, nhưng tấm ảnh ấy đã thay đổi đời cô."]
+    ],
     [
       ["In May 1955, the American film star Grace Kelly was in Cannes, in the south of France, for the famous film festival.", "Tháng 5 năm 1955, ngôi sao điện ảnh Mỹ Grace Kelly đang ở Cannes, miền nam nước Pháp, dự liên hoan phim nổi tiếng."],
       ["She was there to talk about her new film, To Catch a Thief.", "Cô ở đó để giới thiệu bộ phim mới của mình, To Catch a Thief."],

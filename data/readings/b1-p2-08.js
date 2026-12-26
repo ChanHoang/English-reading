@@ -1,11 +1,17 @@
 EI.reading({
-  id: 'b1-p2-08', level: 'B1', pass: 2, n: 8,
+  id: 'b1-p2-08', level: 'B1', pass: 2, n: 8, told: 1,
   title: 'The Woman Who Finished the Bridge',
   image: { q: 'Brooklyn Bridge 1883', auto: true },
   topic: 'engineering', era: '1869–1884', year: 1883, region: 'United States',
   predict: { q: 'Cầu Brooklyn ở New York khánh thành năm 1883. Theo bạn, ai là người đầu tiên đi qua cầu?', o: ['Vợ của kỹ sư trưởng, Emily Roebling', 'Tổng thống Mỹ', 'Một đàn voi 21 con của rạp xiếc Barnum'] },
   targets: ['engineering', 'pressure', 'management', 'assist', 'communication', 'politician', 'persuade', 'belief', 'technical', 'painful', 'ceremony', 'celebration', 'injured', 'connection', 'safety', 'frightened', 'deliver'],
   text: [
+    [   // opening
+      ["In May 1883, before anybody else, a woman crossed a new bridge in a carriage.", "Tháng 5/1883, trước tất cả mọi người, một phụ nữ đi xe ngựa qua một cây cầu mới."],
+      ["In her lap, there was a rooster.", "Trên lòng bà là một con gà trống."],
+      ["She was not an engineer, at least not on paper.", "Bà không phải kỹ sư, ít ra là trên giấy tờ."],
+      ["But without her, perhaps nobody would have crossed that bridge at all.", "Nhưng nếu không có bà, có lẽ chẳng ai qua được cây cầu ấy."]
+    ],
     [
       ["In the 1860s, there was no bridge between Manhattan and Brooklyn, two parts of what is now New York City.", "Vào những năm 1860, chưa có cây cầu nào nối Manhattan với Brooklyn, hai khu của nơi mà ngày nay là thành phố New York."],
       ["People crossed the East River by boat, and in winter the ice made the trip slow and dangerous.", "Người ta qua sông East River bằng thuyền, và mùa đông băng làm chuyến đi chậm và nguy hiểm."],

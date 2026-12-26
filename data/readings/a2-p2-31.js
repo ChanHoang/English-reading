@@ -1,11 +1,18 @@
 EI.reading({
-  id: 'a2-p2-31', level: 'A2', pass: 2, n: 31,
+  id: 'a2-p2-31', level: 'A2', pass: 2, n: 31, told: 1,
   title: 'The Man Who Walked in Front of the Car',
   image: { q: 'London to Brighton Veteran Car Run', auto: true },
   topic: 'history', era: '1865–1896', year: 1896, region: 'England',
   predict: { q: 'Ở Anh thế kỷ 19, luật bắt các xe chạy bằng máy trên đường phải làm một việc rất lạ. Việc gì?', o: ['Có một người đi bộ phía trước xe để cảnh báo mọi người', 'Xe phải dừng lại mỗi khi thấy một con ngựa ở phía trước', 'Xe phải sơn màu đỏ'] },
   targets: ['allow', 'lorry', 'motorcycle', 'hill'],
   text: [
+    [   // opening
+      ["Imagine that you have a new machine with four wheels and a steam engine.", "Hãy tưởng tượng bạn có một cỗ máy mới có bốn bánh và động cơ hơi nước."],
+      ["You are driving it to town, and a man is walking in front of you with a red flag.", "Bạn đang lái nó vào thị trấn, và có một người đi bộ phía trước bạn, tay cầm cờ đỏ."],
+      ["You cannot drive faster than he walks.", "Bạn không được chạy nhanh hơn người ấy đi."],
+      ["Is it a bad dream?", "Đây có phải ác mộng không?"],
+      ["No, in Britain, it was once the law.", "Không, ở Anh, có thời đó là luật."]
+    ],
     [
       ["In the 1860s, there were no cars on the roads of Britain.", "Vào những năm 1860, trên đường phố nước Anh chưa có ô tô."],
       ["People walked, rode horses or traveled in carriages that horses pulled.", "Người ta đi bộ, cưỡi ngựa hoặc đi những cỗ xe do ngựa kéo."],

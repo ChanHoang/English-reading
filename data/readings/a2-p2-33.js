@@ -1,11 +1,16 @@
 EI.reading({
-  id: 'a2-p2-33', level: 'A2', pass: 2, n: 33,
+  id: 'a2-p2-33', level: 'A2', pass: 2, n: 33, told: 1,
   title: 'A Kitchen Designed Like a Factory',
   image: { q: 'Frankfurt kitchen Schütte-Lihotzky', auto: true },
   topic: 'engineering', era: '1926–1930', year: 1926, region: 'Germany',
   predict: { q: 'Năm 1926, một nữ kiến trúc sư thiết kế căn bếp cho 10.000 căn hộ ở Frankfurt (Đức). Bà học cách làm từ đâu?', o: ['Từ cách nhà máy đo thời gian và số bước đi của công nhân', 'Từ những căn bếp lớn trong các lâu đài cổ của nước Đức', 'Từ bếp ngoài trời của nông dân'] },
   targets: ['cooker', 'cupboard'],
   text: [
+    [   // opening
+      ["How many steps do you take when you make dinner?", "Bạn đi bao nhiêu bước khi nấu bữa tối?"],
+      ["Most people have never counted.", "Phần lớn mọi người chưa bao giờ đếm."],
+      ["But in the 1920s, one young woman in Germany counted all of them, and your kitchen is perhaps a little like hers.", "Nhưng vào những năm 1920, một phụ nữ trẻ ở Đức đã đếm hết, và căn bếp của bạn có lẽ hơi giống căn bếp cô vẽ."]
+    ],
     [
       ["After the First World War, many German cities did not have enough homes.", "Sau Chiến tranh Thế giới thứ nhất, nhiều thành phố ở Đức không có đủ nhà ở."],
       ["In Frankfurt, the head architect of the city, Ernst May, started a big plan to build new homes that workers could pay for.", "Ở Frankfurt, kiến trúc sư trưởng của thành phố, Ernst May, khởi động một kế hoạch lớn xây những căn hộ mới mà người lao động có thể trả nổi."],

@@ -1368,10 +1368,15 @@ const recRedraw = () => { if (sh) drawSheet(); else keep(); };
 A.rtPlay = () => { if (rec.url) new Audio(rec.url).play().catch(() => {}); };
 A.tellShow = () => { const L = S.lessons[S.cur.rid]; keepText(L); L.tell = L.tell ? 0 : 1; EI.audio.stop(); EI.save(); keep(); };
 /* The story in one minute, in easy spoken English (data/tells-*.js) */
-const tellHTML = (r, cue) => { const T = EI.ms(r).tell || []; return '<div class="tell" data-r="' + esc(r.id) + '"><div class="rowg"><button class="btn" data-a="tellPlay" data-id="' + esc(r.id) + '">' + ic('play') + 'Play all</button><button class="chip' + (S.settings.tellvi ? ' on' : '') + '" data-a="tellVi">Tiếng Việt</button>' + (cue ? '<button class="chip' + (S.settings.tellcue ? ' on' : '') + '" data-a="tellCue">Say it first</button>' : '') + '</div>' + (cue && S.settings.tellcue ? '<p class="small muted">Nhìn tiếng Việt, nói câu tiếng Anh thành tiếng, rồi bấm vào dòng để so.</p>' : '') + '<ol class="exl' + (cue && S.settings.tellcue ? ' cue' : '') + '">' + T.map((o, i) => '<li data-i="' + i + '"><button class="btn icon ghost wsay" data-a="tellPlay" data-id="' + esc(r.id) + '" data-i="' + i + '" data-one="1" aria-label="Hear the sentence">' + ic('phones') + '</button>' + (cue && S.settings.tellcue ? '<button class="cueb" data-a="cueShow">' + esc(o.vi) + '<b>' + esc(o.plain) + '</b></button>' : '<div>' + esc(o.plain) + (S.settings.tellvi ? '<span>' + esc(o.vi) + '</span>' : '') + '</div>') + '</li>').join('') + '</ol></div>'; };
+const tellHTML = (r, cue) => { const T = EI.ms(r).tell || []; return '<div class="tell" data-r="' + esc(r.id) + '"><div class="rowg"><button class="btn" data-a="tellPlay" data-id="' + esc(r.id) + '">' + ic('play') + 'Play all</button><button class="chip' + (S.settings.tellvi ? ' on' : '') + '" data-a="tellVi">Tiếng Việt</button>' + (cue ? '<button class="chip' + (S.settings.tellcue ? ' on' : '') + '" data-a="tellCue">Say it first</button>' : '') + '</div>' + (cue && S.settings.tellcue ? '<p class="small muted">Nhìn tiếng Việt, nói câu tiếng Anh thành tiếng, rồi bấm vào dòng để so.' + (SR() ? ' Bấm Say it thì trình duyệt nghe và chỉ ra từ nào khác lời mẫu; nói cách khác mà vẫn đúng thì không sao.' : '') + '</p>' : '') + '<ol class="exl' + (cue && S.settings.tellcue ? ' cuel' : '') + '">' + T.map((o, i) => '<li data-i="' + i + '"><button class="btn icon ghost wsay" data-a="tellPlay" data-id="' + esc(r.id) + '" data-i="' + i + '" data-one="1" aria-label="Hear the sentence">' + ic('phones') + '</button>' + (cue && S.settings.tellcue ? '<div><button class="cueb" data-a="cueShow">' + esc(o.vi) + '<b>' + esc(o.plain) + '</b></button>' + (SR() ? '<div class="cuem"><button class="btn small ghost" data-a="cueHear" data-id="' + esc(r.id) + '" data-i="' + i + '">' + ic('mic') + 'Say it</button></div>' : '') + '</div>' : '<div>' + esc(o.plain) + (S.settings.tellvi ? '<span>' + esc(o.vi) + '</span>' : '') + '</div>') + '</li>').join('') + '</ol></div>'; };
 A.tellVi = () => { S.settings.tellvi = S.settings.tellvi ? 0 : 1; const L = S.lessons[S.cur.rid]; if (L) keepText(L); const d = $('#easy'), o = d && d.open; EI.save(); keep(); if (o && $('#easy')) $('#easy').open = true; };
 A.tellCue = () => { S.settings.tellcue = S.settings.tellcue ? 0 : 1; const L = S.lessons[S.cur.rid]; if (L) keepText(L); EI.audio.stop(); EI.save(); keep(); };
-A.cueShow = (d, el) => { el.classList.add('open'); el.parentNode.querySelector('.wsay').click(); };
+A.cueHear = (d, el) => {   // say the line from its Vietnamese; the words that were not heard are marked in the English line
+  if (HEAR.on) { try { HEAR.x.stop(); } catch (e) { /* already stopped */ } return; }
+  const o = EI.ms(EI.rById(d.id)).tell[+d.i], box = el.parentNode, lab = t => { el.lastChild.textContent = t; };
+  hearOnce(o.plain, () => lab('Listening…'), (said, err) => { if (!box.isConnected) return; lab(said ? 'Say it again' : 'Say it'); let x = box.querySelector('.hrd,.err'); if (x) x.remove(); box.insertAdjacentHTML('beforeend', err ? '<p class="small err" style="color:var(--bad)">' + esc(err) + '</p>' : said ? heardBox(o.plain, said) : ''); });
+};
+A.cueShow = (d, el) => { el.classList.add('open'); el.closest('li').querySelector('.wsay').click(); };
 A.tellPlay = d => { const T = EI.ms(EI.rById(d.id)).tell, one = d.one; let i = +d.i || 0;
   const mark = k => document.querySelectorAll('.tell li').forEach(x => x.classList.toggle('now', +x.dataset.i === k)), st = () => { if (i >= T.length) { mark(-1); return; } mark(i); EI.audio.say(T[i].plain, { next: T[i + 1] && !one ? [T[i + 1].plain] : null, onend: () => { i = one ? T.length : i + 1; st(); } }); };
   st(); };
@@ -1383,20 +1388,23 @@ A.shSay = () => { P.seq++; P.on = false; paintPlayer(); EI.audio.say(sh.o.plain)
 A.shSave = () => { const en = sh.o.plain, i = S.sentences.findIndex(x => x.kind === 'saved' && x.en === en); if (i >= 0) S.sentences.splice(i, 1); else S.sentences.push({ en, vi: sh.o.vi, kind: 'saved', d: EI.today(), src: sh.r.title }); EI.save(); drawSheet(); };
 A.shShadow = () => { sh.shadow = !sh.shadow; drawSheet(); };
 /* one sentence: the words that the recognition of the browser did not hear are marked */
-const heardHTML = () => { if (HEAR.err && !HEAR.on) return '<p class="small" style="color:var(--bad)">' + esc(HEAR.err) + '</p>'; if (!sh || !sh.said || HEAR.on) return '';
-  const ws = EI.heard(sh.o.plain, sh.said), miss = ws.filter(w => w.ok === 0);
-  return '<div class="hrd"><p class="exq">' + ws.map(w => w.ok === 0 ? '<button data-a="say" data-t="' + esc(w.t.replace(/[^A-Za-z’'-]/g, '')) + '">' + esc(w.t) + '</button>' : '<span' + (w.ok ? '' : ' class="muted"') + '>' + esc(w.t) + '</span>').join(' ') + '</p><p class="small">' + (miss.length ? '<span class="vi">Máy nghe: “' + esc(sh.said) + '”. Bấm vào từ có vạch để nghe lại rồi nói lại cả câu.' : '<span class="vi">Máy nghe ra đủ các từ.') + '</span></p></div>'; };
+const heardBox = (plain, said) => { const ws = EI.heard(plain, said), miss = ws.filter(w => w.ok === 0);
+  return '<div class="hrd"><p class="exq">' + ws.map(w => w.ok === 0 ? '<button data-a="say" data-t="' + esc(w.t.replace(/[^A-Za-z’'-]/g, '')) + '">' + esc(w.t) + '</button>' : '<span' + (w.ok ? '' : ' class="muted"') + '>' + esc(w.t) + '</span>').join(' ') + '</p><p class="vi small">' + (miss.length ? 'Máy nghe: “' + esc(said) + '”. Bấm vào từ có vạch để nghe lại rồi nói lại cả câu.' : 'Máy nghe ra đủ các từ.') + '</p></div>'; };
+const heardHTML = () => HEAR.err && !HEAR.on ? '<p class="small" style="color:var(--bad)">' + esc(HEAR.err) + '</p>' : sh && sh.said && !HEAR.on ? heardBox(sh.o.plain, sh.said) : '';
 const hearErr = e => e === 'network' ? 'Cần mạng để đổi tiếng nói thành chữ.' : e === 'no-speech' ? 'Chưa nghe thấy gì. Bấm nút rồi nói ngay.' : 'Trình duyệt không cho dùng micro hoặc không nhận được giọng nói ở đây.';
+const hearOnce = (plain, start, end) => {
+  EI.audio.stop(); let said = '', err = '';
+  const x = HEAR.x = new (SR())(); x.lang = 'en-US'; x.interimResults = false; x.continuous = false; x.maxAlternatives = 3;
+  // of up to three guesses, take the one closest to the sentence: the aim is to be understood, not to beat the machine
+  x.onresult = e => { const n = t => EI.heard(plain, t).filter(w => w.ok).length; said = [...e.results[0]].map(a => a.transcript).sort((a, b) => n(b) - n(a))[0].trim(); };
+  x.onerror = e => { if (e.error !== 'aborted') err = hearErr(e.error); };
+  x.onend = () => { HEAR.on = 0; end(said, err); };
+  HEAR.on = 1; start(); try { x.start(); } catch (e) { HEAR.on = 0; end('', hearErr('')); }
+};
 A.hear1 = () => {
   if (HEAR.on) { try { HEAR.x.stop(); } catch (e) { /* already stopped */ } return; }
-  EI.audio.stop(); P.seq++; P.on = false; paintPlayer(); const o = sh.o; HEAR.err = ''; sh.said = '';
-  const x = HEAR.x = new (SR())(); x.lang = 'en-US'; x.interimResults = false; x.continuous = false; x.maxAlternatives = 3;
-  const mine = () => sh && sh.o === o;
-  // of up to three guesses, take the one closest to the sentence: the aim is to be understood, not to beat the machine
-  x.onresult = e => { if (!mine()) return; const n = t => EI.heard(o.plain, t).filter(w => w.ok).length; sh.said = [...e.results[0]].map(a => a.transcript).sort((a, b) => n(b) - n(a))[0].trim(); };
-  x.onerror = e => { if (e.error !== 'aborted') HEAR.err = hearErr(e.error); };
-  x.onend = () => { HEAR.on = 0; if (mine()) drawSheet(); };
-  HEAR.on = 1; drawSheet(); try { x.start(); } catch (e) { HEAR.on = 0; drawSheet(); }
+  P.seq++; P.on = false; paintPlayer(); const o = sh.o; HEAR.err = ''; sh.said = '';
+  hearOnce(o.plain, drawSheet, (said, err) => { if (!sh || sh.o !== o) return; sh.said = said; HEAR.err = err; drawSheet(); });
 };
 /* Speech to text: what did the machine hear? Uses the recognition of the browser (Chrome, Edge, Safari); the browser sends the voice to its own maker. */
 const SR = () => window.SpeechRecognition || window.webkitSpeechRecognition, HEAR = { on: 0, x: null, err: '' };

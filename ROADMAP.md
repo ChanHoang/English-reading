@@ -223,3 +223,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.48.1** (2026-12-26): hết đứng hình vài giây sau khi mở ứng dụng trên điện thoại.
 - **v0.49** (2026-12-26): **Say it, see the text**: kể lại chuyện bằng miệng, trình duyệt gõ lại thành chữ, rồi kiểm tra câu như bài viết.
 - **v0.49.1** (2026-12-26): **What does it hear?** khi đọc theo một câu: từ nào máy không nghe ra thì được gạch dưới để nghe và nói lại.
+- **v0.49.2** (2026-12-26): **Say it first** có nút nói: nhìn tiếng Việt, nói tiếng Anh, thấy ngay từ nào khác lời kể mẫu.

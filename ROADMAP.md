@@ -278,3 +278,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.95** (2026-12-26): giao diện mới: menu là gáy sách màu chàm, vàng dạ quang cho chỗ đang ở và thứ cần nhớ, Today là bìa sách lớn, mỗi cấp một màu, font Literata và Be Vietnam Pro nằm sẵn trong web, biểu tượng ứng dụng mới (`DECISIONS.md` §176).
 - **v0.96** (2026-12-26): bố cục cho máy tính: chữ lớn theo màn hình, hai việc cạnh nhau (soạn và câu mẫu, thư và việc được nhờ, nhập và kết quả), Settings và Progress nhiều cột, Vocabulary mở ra là các công cụ (`DECISIONS.md` §177).
 - **v0.97** (2026-12-27): nền giấy (Paper) là giao diện mặc định; Light và Dark đã tự chọn thì giữ nguyên (`DECISIONS.md` §178).
+- **v0.98** (2026-12-27): từ bấm Known không biến mất nữa: đứng nguyên chỗ, xem lại hoặc hoàn tác được, có danh sách trong Vocabulary; sửa lỗi hoàn tác bị đồng bộ đổi ngược lại (`DECISIONS.md` §179).

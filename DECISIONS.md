@@ -1543,3 +1543,10 @@ Yêu cầu của chủ dự án và cách làm:
 
 - Chủ dự án: “hãy để display paper làm mặc định”. Máy mới mở web ra là nền giấy; ô chọn trong Settings và nút Aa xếp Paper đứng đầu. Màu thanh trình duyệt đổi theo nền đang dùng.
 - Máy đang để “Follow the device” (mặc định cũ) được chuyển sang Paper một lần. Máy đã tự chọn Light hoặc Dark thì giữ nguyên.
+
+## 179. v0.98: từ đã bấm Known vẫn xem lại được (2026-12-27)
+
+- Chủ dự án: “các từ tôi nhấn known khi đọc thì nó biến mất luôn muốn xem lại cũng không được”. Trước đây thẻ từ biến mất ngay, chỗ hoàn tác nằm trong một mục đóng ở cuối trang.
+- Learn words: thẻ từ đứng nguyên chỗ, thu gọn, có nút **See it again** và **Undo: learn this word**. Dưới nhóm từ có danh sách các từ đã Known của chuyện đó. Khung từ khi đọc và khung xem từ có nút **Undo Known**. Vocabulary và Progress → Words có mục **Known** liệt kê các từ đã đánh dấu.
+- Hoàn tác một từ chưa từng ôn thì từ đó trở về New (trước đây thành Learning và bị hỏi ngay hôm đó). Từ đang có lịch ôn thì quay lại lịch.
+- **Lỗi có từ trước:** khi bật đồng bộ, từ chưa có lần ôn nào mà hoàn tác Known sẽ bị bản trên mạng đổi lại thành Known. Nay mỗi lần bấm có ghi giờ, giữa hai máy thì lần bấm sau cùng thắng.

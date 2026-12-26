@@ -146,8 +146,11 @@ with sync_playwright() as pw:
     ok('The same button, in the same place, hides the meaning', abs(bx1['x'] - bx0['x']) < 2 and abs(bx1['y'] - bx0['y']) < 2, (bx0, bx1))
     p.click('.lw [data-a=lVi] >> nth=-1'); ok('Hide meaning closes it again', p.locator('.lw .vim').count() == 0)
     kw = p.locator('.lw [data-a=lKnown] >> nth=2'); kid = kw.get_attribute('data-w'); kw.scroll_into_view_if_needed(); y1 = top(); kw.click()
-    ok('Known takes the word out of the set and keeps the scroll position', abs(top() - y1) < 5 and p.locator('.lw').count() == n1 - 1, (y1, top()))
-    p.click('.also summary'); p.click(f'.alsol [data-a=lKnown][data-w="{kid}"]'); ok('A word marked Known by mistake can be brought back', p.locator('.lw').count() == n1)
+    ok('Known: the word stays in its place, marked, and the page does not jump', abs(top() - y1) < 5 and p.locator('.lw').count() == n1 and p.locator('.lw.known').count() == 1 and p.evaluate("w => EI.status(w)", kid) == 'Known', (y1, top()))
+    p.click('.lw.known [data-a=peek]'); ok('Known: the word can be looked at again', p.locator('#modal .exq').count() == 1); p.click('#modal [data-a=closeModal]'); p.click('.lw.known [data-a=lKnown]')
+    ok('Known: Undo brings the word back as a new word', p.locator('.lw.known').count() == 0 and p.evaluate("w => EI.status(w)", kid) == 'New')
+    p.click(f'.lw [data-a=lKnown][data-w="{kid}"]'); p.click('.knw .chip >> nth=0'); p.click('#modal [data-a=unKnown]'); p.click('#modal [data-a=closeModal]'); ok('Known: the list under the set also brings it back', p.locator('.lw.known').count() == 0 and p.locator('.lw').count() == n1)
+    ok('Known or not: between two devices the last choice wins', p.evaluate("""() => { const K = JSON.stringify(EI.S), w = Object.keys(EI.W).find(x => !EI.S.words[x]), out = []; EI.setKnown(w, true); const far = JSON.parse(JSON.stringify(EI.S)); far.words[w].kt -= 5; EI.setKnown(w, false); EI.importState({ state: far }, 'merge'); out.push(EI.status(w)); const f2 = JSON.parse(JSON.stringify(EI.S)); f2.words[w].s = 'known'; f2.words[w].kt += 9e6; EI.importState({ state: f2 }, 'merge'); out.push(EI.status(w)); const old = JSON.parse(K); Object.keys(EI.S).forEach(k => { EI.S[k] = old[k]; }); return out.join(); }""") == 'New,Known')
     # ---- hear and find, then write, set after set; one missed word comes back in the next set
     def hear():
         for k in range(20):

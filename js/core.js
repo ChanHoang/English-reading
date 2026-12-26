@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.97';
+EI.VERSION = 'v0.98';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -282,7 +282,7 @@ EI.streak = () => {
 EI.IV = [0, 1, 3, 7, 14, 30, 60, 120];
 EI.status = w => {
   const r = EI.S.words[w];
-  if (!r) return 'New';
+  if (!r || r.s === 'new') return 'New';
   if (r.s === 'known') return 'Known';
   return r.step <= 1 ? 'Learning' : r.step <= 3 ? 'Familiar' : r.step <= 5 ? 'Strong' : 'Mastered';
 };
@@ -291,8 +291,13 @@ const newRec = (w, due) => {
   const e = EI.W[w] || { diff: 2 };
   return { s: 'srs', step: 0, due, m: e.diff === 1 ? 1.25 : e.diff === 3 ? 0.8 : 1, lap: 0, lt: '', ls: -1, h: [], enc: 0, first: EI.today() };
 };
-EI.enroll = (w, due) => { const S = EI.S; if (!S.words[w] || S.words[w].s !== 'srs') S.words[w] = newRec(w, due == null ? EI.today() : due); return S.words[w]; };
-EI.setKnown = (w, on) => { if (on) EI.S.words[w] = Object.assign(EI.S.words[w] || newRec(w, 0), { s: 'known' }); else if (EI.S.words[w]) { EI.S.words[w].s = 'srs'; EI.S.words[w].due = EI.today(); } };
+EI.enroll = (w, due) => { const S = EI.S, o = S.words[w]; if (!o || o.s !== 'srs') { S.words[w] = newRec(w, due == null ? EI.today() : due); if (o) S.words[w].kt = Date.now(); } return S.words[w]; };
+// Known and back again. kt = when it was changed, so that the newest choice wins between two devices; nw = the word had no place in the plan before, so it goes back to New
+EI.setKnown = (w, on) => {
+  const S = EI.S, o = S.words[w], kt = Date.now();
+  if (on) S.words[w] = Object.assign(o || newRec(w, 0), { s: 'known', kt, nw: o && o.s === 'srs' ? 0 : 1 });
+  else if (o && o.s === 'known') { o.s = o.nw && !(o.h || []).length ? 'new' : 'srs'; o.due = EI.today(); o.kt = kt; delete o.nw; }
+};
 // res: 'ok' (recalled, no hint) | 'hint' (needed a hint) | 'bad'
 EI.schedule = (r, res, easy) => {
   const t = EI.today();
@@ -1041,7 +1046,8 @@ EI.importState = (o, mode) => {
   const oldStory = id => { const r = EI.rById(id), b = (inc.lessons || {})[id]; return !!(r && r.rev && !(b && (b.rev || 1) >= r.rev)); };   // the other device has only studied the story that was replaced
   // merge: for every item keep the copy that was met more often (then: more recently); nothing is deleted
   const last = r => ((r.h || [])[(r.h || []).length - 1] || [0])[0], more = (b, a) => EI.times(b) > EI.times(a) || EI.times(b) === EI.times(a) && last(b) > last(a);
-  for (const w in inc.words) { const a = S.words[w], b = inc.words[w]; if (!a || more(b, a) || (a.s !== 'known' && b.s === 'known' && !(a.h || []).length)) S.words[w] = b; }
+  for (const w in inc.words) { const a = S.words[w], b = inc.words[w]; if (!a || more(b, a) || (a.s !== 'known' && b.s === 'known' && !(a.h || []).length && !a.kt)) S.words[w] = b;
+    const ka = (a && a.kt) || 0, kb = b.kt || 0, x = S.words[w], z = kb > ka ? b : a; if (a && ka !== kb && x.s !== z.s) S.words[w] = Object.assign({}, x, { s: z.s, due: z.due, kt: z.kt, nw: z.nw }); }   // Known or not: the choice made last
   for (const k in inc.gq || {}) { const a = S.gq[k], b = inc.gq[k]; if (!a || more(b, a)) S.gq[k] = b; }
   for (const id in inc.lessons || {}) { if (oldStory(id)) continue; const a = S.lessons[id], b = inc.lessons[id]; if (!a || (b.doneDay && !a.doneDay) || !a.doneDay === !b.doneDay && (b.at || 0) > (a.at || 0)) S.lessons[id] = b; }   // finished wins; otherwise the copy that was changed last
   for (const id in inc.scores || {}) { if (oldStory(id)) continue; const a = S.scores[id], b = inc.scores[id]; if (!a || b.n > a.n) S.scores[id] = b; else a.best = Math.max(a.best, b.best); }

@@ -7,7 +7,7 @@ between|prep, adv|/bɪˈtwiːn/|in the space or time that separates two things o
 `);
 
 EI.reading({
-  id: 'a2-p1-51', level: 'A2', pass: 1, n: 51,
+  id: 'a2-p1-51', level: 'A2', pass: 1, n: 51, rev: 2,
   title: 'The First Airline',
   image: { q: 'Benoist XIV airboat 1914 St. Petersburg', auto: true },
   topic: 'travel', era: '1914', year: 1914, region: 'Florida, USA',
@@ -15,60 +15,66 @@ EI.reading({
   targets: ['airline', 'direct', 'gate', 'between'],
   text: [
     [
-      ["Today, millions of people travel by plane every day.", "Ngày nay, mỗi ngày có hàng triệu người đi lại bằng máy bay."],
-      ["They buy a ticket from an {airline}, wait at the {gate} and then get on the plane.", "Họ mua vé của một hãng hàng không, chờ ở cửa ra máy bay rồi lên máy bay."],
-      ["But when did the first {airline} start, and what was it like?", "Nhưng hãng hàng không đầu tiên bắt đầu khi nào, và nó trông ra sao?"],
-      ["The answer is surprising: it started on January 1, 1914, in Florida, in the United States, and it was very small.", "Câu trả lời thật bất ngờ: nó bắt đầu ngày 1 tháng 1 năm 1914, ở Florida, Hoa Kỳ, và nó rất nhỏ."]
+      ["In 1914, flying was an adventure for one brave person at a time.", "Năm 1914, đi máy bay là cuộc phiêu lưu mỗi lần cho một người can đảm."],
+      ["Today, flying is very different.", "Ngày nay, đi máy bay rất khác."],
+      ["Every day, millions of people do it.", "Mỗi ngày, hàng triệu người làm việc đó."],
+      ["They buy a ticket from an {airline}, wait at the {gate} and get on the plane.", "Họ mua vé của một hãng hàng không, chờ ở cổng rồi lên máy bay."],
+      ["The first {airline} in the world had no {gate}, no airport and only one seat for a passenger.", "Hãng hàng không đầu tiên trên thế giới không có cổng ra máy bay, không có sân bay, và chỉ có một ghế cho hành khách."],
+      ["But it had a very good reason to fly: it started on January 1, 1914, in Florida, because of a bay.", "Nhưng nó có một lý do rất hay để bay: nó bắt đầu ngày 1 tháng 1 năm 1914, ở Florida, vì một cái vịnh."]
     ],
     [
-      ["St. Petersburg and Tampa are two cities in Florida, and there is a big bay {between} them.", "St. Petersburg và Tampa là hai thành phố ở Florida, và giữa chúng là một vịnh lớn."],
-      ["In 1913, the trip {between} the two cities was very slow.", "Năm 1913, chuyến đi giữa hai thành phố rất chậm."],
-      ["By boat, it took about two hours, and by train, it took from four to twelve hours.", "Đi tàu thủy mất khoảng hai giờ, còn đi tàu hỏa mất từ bốn đến mười hai giờ."],
-      ["By car, people had to drive all the way around the bay, and the trip took about 20 hours.", "Đi ô tô, người ta phải lái vòng hết quanh vịnh, và chuyến đi mất khoảng 20 giờ."],
-      ["A flight across the water was much more {direct}: it went straight from one city to the other.", "Một chuyến bay ngang qua mặt nước thì thẳng hơn nhiều: nó đi thẳng từ thành phố này sang thành phố kia."]
+      ["St. Petersburg and Tampa are two cities in Florida, and there is a big bay {between} them.", "St. Petersburg và Tampa là hai thành phố ở Florida, và giữa chúng có một cái vịnh lớn."],
+      ["In 1913, the trip by boat took about two hours.", "Năm 1913, đi bằng thuyền mất khoảng hai giờ."],
+      ["By train, it took from four to twelve hours.", "Đi tàu hỏa mất từ bốn đến mười hai giờ."],
+      ["And by car, people had to drive all the way around the bay: about 20 hours!", "Còn đi ô tô, người ta phải lái vòng quanh cả cái vịnh: khoảng 20 giờ!"],
+      ["You could almost see the other city, but you could not get there.", "Bạn gần như nhìn thấy thành phố bên kia, nhưng không sao tới được."]
     ],
     [
-      ["Percival Fansler, an engineer from Jacksonville, Florida, had an idea: an {airline} with flights across the bay.", "Percival Fansler, một kỹ sư ở Jacksonville, Florida, có một ý tưởng: một hãng hàng không với các chuyến bay ngang qua vịnh."],
-      ["He became the manager of the new company.", "Ông trở thành người quản lý của công ty mới."],
-      ["A man called Thomas Benoist built the planes, and a young pilot called Tony Jannus flew them.", "Một người tên Thomas Benoist đóng máy bay, và một phi công trẻ tên Tony Jannus lái chúng."],
-      ["The planes were “airboats”: they took off from the water and landed on the water.", "Những chiếc máy bay này là “thuyền bay”: chúng cất cánh từ mặt nước và hạ cánh xuống mặt nước."],
-      ["This was important, because St. Petersburg had a lot of water but no airport.", "Điều này rất quan trọng, vì St. Petersburg có nhiều mặt nước nhưng không có sân bay."],
-      ["The first airboat was small: it had room for the pilot and only one passenger.", "Chiếc thuyền bay đầu tiên rất nhỏ: chỉ đủ chỗ cho phi công và một hành khách."],
-      ["It was about 8 meters long, and its top speed was about 100 kilometers an hour.", "Nó dài khoảng 8 mét, và tốc độ tối đa khoảng 100 km/giờ."],
-      ["Later, a second, bigger airboat had room for two passengers.", "Về sau, một chiếc thuyền bay thứ hai, lớn hơn, có chỗ cho hai hành khách."]
+      ["An engineer called Percival Fansler had an idea.", "Một kỹ sư tên Percival Fansler có một ý tưởng."],
+      ["A flight across the water was much more {direct}.", "Một chuyến bay ngang qua mặt nước thì thẳng hơn nhiều."],
+      ["Thomas Benoist built the planes for him, and a young pilot, Tony Jannus, flew them.", "Thomas Benoist đóng máy bay cho ông, và một phi công trẻ, Tony Jannus, lái chúng."],
+      ["They were “airboats”: they took off from the water, and they landed on it.", "Đó là những “thuyền bay”: chúng cất cánh từ mặt nước và đáp xuống mặt nước."],
+      ["This was clever, because St. Petersburg had a lot of water but no airport.", "Như vậy rất thông minh, vì St. Petersburg có rất nhiều nước nhưng không có sân bay."],
+      ["The airboat was about 8 meters long, and its top speed was about 100 kilometers an hour.", "Chiếc thuyền bay dài khoảng 8 mét, và tốc độ tối đa khoảng 100 ki-lô-mét một giờ."],
+      ["There was room for the pilot and one passenger.", "Trên đó có chỗ cho phi công và một hành khách."]
     ],
     [
-      ["On January 1, 1914, about 3,000 people came to the pier in St. Petersburg to watch the first flight.", "Ngày 1 tháng 1 năm 1914, khoảng 3.000 người đến cầu tàu ở St. Petersburg để xem chuyến bay đầu tiên."],
-      ["At that time, only about 7,000 people lived in the city all year.", "Khi ấy, chỉ khoảng 7.000 người sống ở thành phố này quanh năm."],
-      ["The first ticket was sold at an auction, and a former mayor of the city, Abram Pheil, paid $400 for it.", "Tấm vé đầu tiên được bán đấu giá, và một cựu thị trưởng của thành phố, Abram Pheil, đã trả 400 đô la cho nó."],
-      ["That was a lot of money: it is about $10,000 in today’s money.", "Đó là một khoản tiền lớn: tương đương khoảng 10.000 đô la theo thời giá bây giờ."],
-      ["Jannus and Pheil flew low over the bay, only about 15 meters above the water.", "Jannus và Pheil bay thấp trên vịnh, chỉ cách mặt nước khoảng 15 mét."],
-      ["On the way, they landed on the water for a short time because Jannus had to fix the chain that turned the propeller.", "Giữa đường, họ hạ xuống mặt nước một lúc vì Jannus phải sửa sợi xích làm quay cánh quạt."],
-      ["The whole trip took only 23 minutes, and in Tampa, about 3,500 people were waiting for them.", "Cả chuyến đi chỉ mất 23 phút, và ở Tampa, khoảng 3.500 người đang chờ họ."]
+      ["Who would be the first?", "Ai sẽ là người đầu tiên?"],
+      ["The first ticket was sold at an auction, and Abram Pheil, a former mayor of the city, paid $400 for it.", "Tấm vé đầu tiên được bán đấu giá, và Abram Pheil, một cựu thị trưởng của thành phố, trả 400 đô la cho nó."],
+      ["That is about $10,000 in today’s money.", "Số đó tương đương khoảng 10.000 đô la ngày nay."],
+      ["On New Year’s Day, about 3,000 people came to the pier in St. Petersburg to watch the first flight.", "Vào ngày đầu năm mới, khoảng 3.000 người tới cầu tàu ở St. Petersburg để xem chuyến bay đầu tiên."],
+      ["Only about 7,000 people lived in the city all year, so it was almost half of them.", "Cả thành phố chỉ có khoảng 7.000 người sống quanh năm, nên số đó gần bằng một nửa."],
+      ["Jannus and Pheil flew only about 15 meters above the water.", "Jannus và Pheil bay chỉ cao khoảng 15 mét trên mặt nước."],
+      ["Then something went wrong.", "Rồi có chuyện trục trặc."],
+      ["On the way, they landed on the water for a short time because Jannus had to fix the chain that turned the propeller.", "Trên đường đi, họ đáp xuống mặt nước một lúc vì Jannus phải sửa sợi xích làm quay cánh quạt."],
+      ["The pilot was also the mechanic, and there was nobody else to call.", "Phi công cũng là thợ máy, và chẳng có ai khác để gọi."],
+      ["Then they flew on.", "Rồi họ bay tiếp."],
+      ["In Tampa, about 3,500 people were waiting for them.", "Ở Tampa, khoảng 3.500 người đang chờ họ."],
+      ["The whole trip took only 23 minutes.", "Cả chuyến đi chỉ mất 23 phút."]
     ],
     [
-      ["After that day, the {airline} had at least two flights a day.", "Sau ngày hôm đó, hãng có ít nhất hai chuyến bay mỗi ngày."],
-      ["A ticket cost $5 each way, and the airboats also carried things, for example newspapers and hams.", "Một vé giá 5 đô la mỗi chiều, và những chiếc thuyền bay cũng chở hàng, ví dụ báo và thịt đùi muối."],
-      ["The company hoped for a lot of passengers from the tourists who spent the winter in Florida.", "Công ty hy vọng có nhiều hành khách từ những du khách sang Florida nghỉ đông."],
-      ["Thomas Benoist said that there were about 30,000 tourists in the area at that time.", "Thomas Benoist nói rằng lúc đó có khoảng 30.000 du khách trong vùng."],
-      ["Some business people in St. Petersburg also gave money to help the new company.", "Một số doanh nhân ở St. Petersburg cũng góp tiền để giúp công ty mới."],
-      ["In about four months, more than 1,000 passengers flew with the {airline}.", "Trong khoảng bốn tháng, hơn 1.000 hành khách đã bay với hãng."],
-      ["But at the end of March, the tourists went home to the north, so there were fewer passengers.", "Nhưng đến cuối tháng Ba, du khách về lại miền bắc, nên hành khách ít đi."],
-      ["The ticket money was not enough, and the {airline} stopped its flights in the spring of 1914.", "Tiền vé không đủ, và hãng ngừng các chuyến bay vào mùa xuân năm 1914."]
+      ["After that, there were at least two flights a day {between} the two cities.", "Sau đó, có ít nhất hai chuyến bay mỗi ngày giữa hai thành phố."],
+      ["A ticket cost $5, and a second, bigger airboat had room for two passengers.", "Một tấm vé giá 5 đô la, và chiếc thuyền bay thứ hai, to hơn, có chỗ cho hai hành khách."],
+      ["The airboats also carried newspapers and hams.", "Những chiếc thuyền bay còn chở báo và giăm bông."],
+      ["Perhaps the hams were good passengers, because they never complained.", "Có lẽ giăm bông là những hành khách tốt, vì chúng không bao giờ phàn nàn."],
+      ["In a few months, more than 1,000 people flew with the {airline}.", "Trong vài tháng, hơn 1.000 người bay cùng hãng."],
+      ["Many of them were tourists who spent the winter in warm Florida.", "Nhiều người trong số đó là du khách tới Florida ấm áp nghỉ đông."],
+      ["But at the end of March, the tourists went home to the north, so there were fewer passengers.", "Nhưng cuối tháng 3, du khách trở về miền bắc, nên có ít hành khách hơn."],
+      ["The ticket money was not enough, and in the spring of 1914, the first {airline} in the world stopped flying.", "Tiền vé không đủ, và mùa xuân năm 1914, hãng hàng không đầu tiên trên thế giới ngừng bay."]
     ],
     [
-      ["Tony Jannus did not live long: he died in 1916, when he was training pilots for Russia.", "Tony Jannus không sống được lâu: ông mất năm 1916, khi đang huấn luyện phi công cho Nga."],
-      ["In 1964, a group in his name was started to remember him and the first {airline}.", "Năm 1964, một hội mang tên ông được lập ra để tưởng nhớ ông và hãng hàng không đầu tiên."]
-    ],
-    [
-      ["Today, flying is very different.", "Ngày nay, việc đi máy bay đã rất khác."],
-      ["At a big airport, there are many {gates=gate}, and a screen tells you which {gate} your plane leaves from.", "Ở một sân bay lớn có nhiều cửa ra máy bay, và một màn hình cho bạn biết máy bay của bạn khởi hành từ cửa nào."],
-      ["Planes are much bigger and faster, and a {direct} flight from Hanoi to Ho Chi Minh City takes about two hours.", "Máy bay lớn hơn và nhanh hơn nhiều, và một chuyến bay thẳng từ Hà Nội vào TP. Hồ Chí Minh mất khoảng hai giờ."],
-      ["The first {airline} lived for only a few months, but it showed that people were happy to pay for a flight {between} two cities.", "Hãng hàng không đầu tiên chỉ tồn tại vài tháng, nhưng nó cho thấy người ta sẵn lòng trả tiền cho một chuyến bay giữa hai thành phố."],
-      ["Every big {airline} today has the same simple idea at its start: a faster way from one place to another.", "Mọi hãng hàng không lớn ngày nay đều bắt đầu từ cùng một ý tưởng đơn giản: một đường đi nhanh hơn từ nơi này đến nơi khác."]
+      ["Tony Jannus did not live long: he died in 1916, when he was training pilots for Russia.", "Tony Jannus không sống lâu: ông mất năm 1916, khi đang huấn luyện phi công cho Nga."],
+      ["His planes were small and slow.", "Máy bay của ông nhỏ và chậm."],
+      ["Planes are much bigger and faster now.", "Giờ máy bay lớn hơn và nhanh hơn nhiều."],
+      ["At a big airport, a screen tells you which {gate} you need.", "Ở một sân bay lớn, màn hình cho biết bạn cần ra cổng nào."],
+      ["And a {direct} flight from Hanoi to Ho Chi Minh City takes about two hours.", "Và một chuyến bay thẳng từ Hà Nội tới Thành phố Hồ Chí Minh mất khoảng hai giờ."],
+      ["The {airline} with one seat was not a success, but it was not a mistake either.", "Hãng hàng không một ghế không thành công, nhưng cũng không phải một sai lầm."],
+      ["It showed that people were happy to pay for a flight {between} two cities.", "Nó cho thấy người ta sẵn lòng trả tiền cho một chuyến bay giữa hai thành phố."],
+      ["So the next time your flight is an hour late, think of Mr. Pheil.", "Vậy lần sau khi chuyến bay của bạn trễ một tiếng, hãy nghĩ tới ông Pheil."],
+      ["He paid $400 for 23 minutes, and he had to wait on the water while his pilot fixed the plane.", "Ông trả 400 đô la cho 23 phút, và phải chờ trên mặt nước trong lúc phi công sửa máy bay."]
     ]
   ],
-  gloss: { bay: 'vịnh', pier: 'cầu tàu', auction: 'cuộc bán đấu giá', former: 'cựu, trước đây', mayor: 'thị trưởng', chain: 'sợi xích', propeller: 'cánh quạt (máy bay)', airboats: 'thuyền bay (thủy phi cơ)', hams: 'đùi lợn muối', airboat: 'thuyền bay (thủy phi cơ)', tourists: 'du khách', fewer: 'ít hơn (đếm được)', florida: 'bang Florida (Mỹ)' },
+  gloss: { 'bay': 'vịnh', 'pier': 'cầu tàu', 'auction': 'cuộc bán đấu giá', 'former': 'cựu, trước đây', 'mayor': 'thị trưởng', 'chain': 'sợi xích', 'propeller': 'cánh quạt (máy bay)', 'airboats': 'thuyền bay (thủy phi cơ)', 'hams': 'đùi lợn muối', 'airboat': 'thuyền bay (thủy phi cơ)', 'tourists': 'du khách', 'fewer': 'ít hơn (đếm được)', 'florida': 'bang Florida (Mỹ)' },
   grammar: [['past-simple', 'The whole trip took only 23 minutes'], ['passive', 'The first ticket was sold at an auction'], ['past-continuous', 'about 3,500 people were waiting for them'], ['past-continuous', 'when he was training pilots for Russia'], ['comparatives', 'A flight across the water was much more direct'], ['comparatives', 'Planes are much bigger and faster'], ['quantifiers', 'so there were fewer passengers'], ['relative-clauses', 'the chain that turned the propeller'], ['purpose-and-patterns', 'came to the pier in St. Petersburg to watch the first flight'], ['linking', 'because St. Petersburg had a lot of water but no airport']],
   practiceNote: 'Bài về du lịch và lịch sử hàng không, nhiều số liệu (giờ, giá vé, số người), nên phần hiểu bài hỏi về con số và nguyên nhân (vì sao bay thẳng nhanh hơn, vì sao hãng ngừng bay). Từ vựng: airline, gate (cửa ra máy bay), direct (bay thẳng — lưu ý direct flight khác nonstop flight), between. Ngữ pháp: so sánh much more direct / much bigger, bị động was sold, quá khứ tiếp diễn were waiting, fewer + danh từ đếm được.',
   practice: [
@@ -102,6 +108,6 @@ EI.reading({
     { t: 'Space.com — The world’s first commercial airline', u: 'https://www.space.com/16657-worlds-first-commercial-airline-the-greatest-moments-in-flight.html' },
     { t: 'Vintage Aviation News — Start of the World’s First Scheduled Airline', u: 'https://vintageaviationnews.com/warbird-articles/today-in-aviation-history-start-of-the-worlds-first-scheduled-airline.html' }
   ],
-  note: 'IATA: chuyến bay chở khách theo lịch đầu tiên ngày 1/1/1914 từ Municipal Pier ở St. Petersburg sang Tampa; Percival Fansler, kỹ sư điện ở Jacksonville, nghĩ ra hãng và làm quản lý; Thomas Benoist đóng thuyền bay; Tony Jannus là phi công chính; thuyền bay cất và hạ cánh trên nước vì St. Petersburg có nước nhưng không có sân bay; chiếc No. 43 chở phi công và một khách; bay thấp khoảng 50 feet (≈15 m), dừng xuống mặt vịnh để chỉnh xích truyền động cánh quạt; 23 phút; khoảng 3.000 người xem ở thành phố khoảng 7.000 dân thường trú, khoảng 3.500 người đón ở Tampa; vé đầu tiên đấu giá từ thiện 400 USD (≈10.000 USD nay), Abram Pheil cựu thị trưởng St. Petersburg (Space.com cũng nói cựu thị trưởng St. Petersburg; Vintage Aviation News lại ghi “Tampa’s mayor” — bài theo IATA và Space.com); vé 5 USD mỗi chiều; hàng hóa gồm thịt đùi Swift và báo St. Petersburg Daily Times; Benoist: “khoảng 30.000 du khách trong vùng”; ít nhất hai chuyến khứ hồi mỗi ngày; không hòa vốn; ngừng hoạt động hằng ngày ngày 31/3/1914 khi mùa du lịch kết thúc; chiếc No. 45 lớn hơn, chở hai khách; doanh nhân địa phương (L.A. Whitney, Noel Mitchell và các nhà đầu tư khác) góp tiền hỗ trợ; Tony Jannus mất năm 1916 khi đang huấn luyện phi công Nga cho hãng Curtiss; Tony Jannus Distinguished Aviation Society lập năm 1964. Benoist XIV dài 26 feet (≈8 m), tốc độ tối đa 64 mph (≈103 km/h): Space.com. Thời gian đi tàu thủy ~2 giờ, tàu hỏa đến 12 giờ (Vintage Aviation News: 4–12 giờ), ô tô vòng quanh vịnh ~20 giờ: Space.com và Vintage Aviation News. “Hơn 1.000 hành khách” chỉ theo Space.com (1.205). Ngày chuyến cuối khác nhau giữa các nguồn (27/4 hay 5/5/1914), nên bài chỉ ghi “mùa xuân năm 1914”. Chuyến Hà Nội – TP.HCM khoảng hai giờ: kiến thức phổ thông.',
+  note: 'RETOLD 2026-12-26: kể lại thành chuyện từ các nguồn đã ghi, không thêm chi tiết ngoài nguồn. IATA: chuyến bay chở khách theo lịch đầu tiên ngày 1/1/1914 từ Municipal Pier ở St. Petersburg sang Tampa; Percival Fansler, kỹ sư điện ở Jacksonville, nghĩ ra hãng và làm quản lý; Thomas Benoist đóng thuyền bay; Tony Jannus là phi công chính; thuyền bay cất và hạ cánh trên nước vì St. Petersburg có nước nhưng không có sân bay; chiếc No. 43 chở phi công và một khách; bay thấp khoảng 50 feet (≈15 m), dừng xuống mặt vịnh để chỉnh xích truyền động cánh quạt; 23 phút; khoảng 3.000 người xem ở thành phố khoảng 7.000 dân thường trú, khoảng 3.500 người đón ở Tampa; vé đầu tiên đấu giá từ thiện 400 USD (≈10.000 USD nay), Abram Pheil cựu thị trưởng St. Petersburg (Space.com cũng nói cựu thị trưởng St. Petersburg; Vintage Aviation News lại ghi “Tampa’s mayor” — bài theo IATA và Space.com); vé 5 USD mỗi chiều; hàng hóa gồm thịt đùi Swift và báo St. Petersburg Daily Times; Benoist: “khoảng 30.000 du khách trong vùng”; ít nhất hai chuyến khứ hồi mỗi ngày; không hòa vốn; ngừng hoạt động hằng ngày ngày 31/3/1914 khi mùa du lịch kết thúc; chiếc No. 45 lớn hơn, chở hai khách; doanh nhân địa phương (L.A. Whitney, Noel Mitchell và các nhà đầu tư khác) góp tiền hỗ trợ; Tony Jannus mất năm 1916 khi đang huấn luyện phi công Nga cho hãng Curtiss; Tony Jannus Distinguished Aviation Society lập năm 1964. Benoist XIV dài 26 feet (≈8 m), tốc độ tối đa 64 mph (≈103 km/h): Space.com. Thời gian đi tàu thủy ~2 giờ, tàu hỏa đến 12 giờ (Vintage Aviation News: 4–12 giờ), ô tô vòng quanh vịnh ~20 giờ: Space.com và Vintage Aviation News. “Hơn 1.000 hành khách” chỉ theo Space.com (1.205). Ngày chuyến cuối khác nhau giữa các nguồn (27/4 hay 5/5/1914), nên bài chỉ ghi “mùa xuân năm 1914”. Chuyến Hà Nội – TP.HCM khoảng hai giờ: kiến thức phổ thông.',
   verified: '2026-11-13'
 });

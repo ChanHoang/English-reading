@@ -10,7 +10,7 @@ zero|number|/ˈzɪroʊ/|the number 0|Set the caliper to {zero} before you measur
 `);
 
 EI.reading({
-  id: 'a2-p1-24', level: 'A2', pass: 1, n: 24,
+  id: 'a2-p1-24', level: 'A2', pass: 1, n: 24, rev: 2,
   title: 'One Twin in Space, One Twin on Earth',
   image: { q: 'Scott Kelly Mark Kelly twins', auto: true },
   topic: 'body', era: '2015–2019', year: 2015, region: 'USA / space',
@@ -18,70 +18,82 @@ EI.reading({
   targets: ['twin', 'flu', 'virus', 'focus', 'worse', 'stress', 'zero'],
   text: [
     [
-      ["How does a long time in space change the human body?", "Một thời gian dài trong không gian thay đổi cơ thể con người như thế nào?"],
-      ["NASA wants to send people to Mars one day, so this question is very important.", "NASA muốn một ngày nào đó đưa con người lên sao Hỏa, nên câu hỏi này rất quan trọng."],
-      ["To answer this question, scientists need people who go to space for a long time.", "Để trả lời câu hỏi này, các nhà khoa học cần những người ở trong không gian thật lâu."],
-      ["But they also need somebody to compare them with: a person who is almost the same but stays on Earth.", "Nhưng họ cũng cần một người để so sánh: một người gần như giống hệt nhưng ở lại Trái Đất."],
-      ["In 2015, NASA found the perfect pair: the {twins} Scott and Mark Kelly.", "Năm 2015, NASA tìm được một cặp hoàn hảo: anh em sinh đôi Scott và Mark Kelly."]
+      ["What does a long time in space do to your body?", "Ở lâu trong vũ trụ sẽ làm gì với cơ thể bạn?"],
+      ["NASA wants to send people to Mars one day, so it really needs the answer.", "NASA muốn một ngày nào đó đưa người lên sao Hỏa, nên họ rất cần câu trả lời."],
+      ["Here is the perfect test: send one person into space, and keep a second person, almost the same, at home.", "Đây là bài kiểm tra hoàn hảo: đưa một người vào vũ trụ, và giữ một người thứ hai, gần như y hệt, ở nhà."],
+      ["That sounds like a film.", "Nghe như phim."],
+      ["But NASA had Scott and Mark Kelly.", "Nhưng NASA có Scott và Mark Kelly."],
+      ["They are identical {twins=twin}, so their DNA is almost the same.", "Họ là anh em sinh đôi cùng trứng, nên DNA gần như giống nhau."],
+      ["And both of them were astronauts.", "Và cả hai đều là phi hành gia."]
     ],
     [
-      ["Scott and Mark are identical {twins}, so their DNA is almost the same.", "Scott và Mark là anh em sinh đôi cùng trứng, nên DNA của họ gần như giống hệt nhau."],
-      ["Both of them were astronauts, and both had already flown in space before.", "Cả hai đều là phi hành gia, và cả hai đều đã từng bay vào không gian trước đó."],
-      ["From March 2015 to March 2016, Scott lived for 340 days on the International Space Station.", "Từ tháng 3 năm 2015 đến tháng 3 năm 2016, Scott sống 340 ngày trên Trạm Vũ trụ Quốc tế."],
-      ["Mark had already retired, and he stayed at home in the United States.", "Mark đã nghỉ hưu, và ông ở nhà tại nước Mỹ."],
-      ["In a way, Mark was Scott’s double on Earth.", "Theo một cách nào đó, Mark là “bản sao” của Scott ở Trái Đất."],
-      ["Both brothers gave blood and other samples many times.", "Cả hai anh em đã nhiều lần cho mẫu máu và các mẫu khác."],
-      ["Ten teams of {researchers} studied the two brothers before, during and after Scott’s year in space, and each team {focused=focus} on a different question.", "Mười nhóm nghiên cứu theo dõi hai anh em trước, trong và sau năm Scott ở trong không gian, và mỗi nhóm tập trung vào một câu hỏi khác nhau."]
+      ["In March 2015, Scott flew to the International Space Station.", "Tháng 3 năm 2015, Scott bay lên Trạm Vũ trụ Quốc tế."],
+      ["Mark had already stopped flying, and he stayed on Earth.", "Mark đã thôi bay, và ông ở lại Trái Đất."],
+      ["In a way, he was his brother’s double.", "Theo một nghĩa nào đó, ông là bản sao của người anh em mình."],
+      ["Scott lived for 340 days on the station.", "Scott sống 340 ngày trên trạm."],
+      ["One brother was at home, and the other one was flying around the Earth.", "Một người ở nhà, người kia đang bay quanh Trái Đất."],
+      ["But both had the same small job: they gave blood and other samples, again and again.", "Nhưng cả hai có chung một việc nhỏ: cho mẫu máu và các mẫu khác, hết lần này đến lần khác."],
+      ["Ten teams of researchers studied them before, during and after the trip, and each team {focused=focus} on a different question.", "Mười nhóm nghiên cứu theo dõi họ trước, trong và sau chuyến đi, và mỗi nhóm tập trung vào một câu hỏi khác nhau."]
     ],
     [
-      ["Life in space puts a lot of {stress} on the body.", "Cuộc sống trong không gian gây rất nhiều áp lực lên cơ thể."],
-      ["On the space station, there is almost {zero} gravity, so people float, and their blood moves differently in the body.", "Trên trạm vũ trụ, trọng lực gần như bằng không, nên con người trôi lơ lửng, và máu di chuyển khác đi trong cơ thể."],
-      ["There is also more radiation than on Earth.", "Ở đó cũng có nhiều bức xạ hơn trên Trái Đất."],
-      ["So what happened to Scott after almost a year of this {stress}?", "Vậy điều gì đã xảy ra với Scott sau gần một năm chịu áp lực ấy?"]
+      ["Space is not a healthy place.", "Vũ trụ không phải nơi tốt cho sức khỏe."],
+      ["There is almost {zero} gravity, so people float, and their blood moves differently.", "Ở đó gần như không có trọng lực, nên người ta trôi lơ lửng, và máu di chuyển khác đi."],
+      ["There is also more radiation than on Earth, and you cannot open a window.", "Bức xạ cũng nhiều hơn trên Trái Đất, và bạn không mở cửa sổ được."],
+      ["All this puts a lot of {stress} on the body.", "Tất cả gây nhiều căng thẳng cho cơ thể."],
+      ["So what happened to Scott?", "Vậy chuyện gì đã xảy ra với Scott?"]
     ],
     [
-      ["The results came out in April 2019 in the journal Science.", "Kết quả được công bố vào tháng 4 năm 2019 trên tạp chí Science."],
-      ["Some of them were {surprising}.", "Một số kết quả rất đáng ngạc nhiên."],
-      ["Our DNA has small parts at the ends called telomeres, and they usually get shorter as we get older.", "DNA của chúng ta có những phần nhỏ ở đầu mút gọi là telomere, và chúng thường ngắn lại khi ta già đi."],
-      ["They are a little like the plastic ends of shoelaces: they {protect} the DNA.", "Chúng hơi giống những đầu nhựa của dây giày: chúng bảo vệ DNA."],
-      ["But in space, Scott’s telomeres got longer.", "Nhưng trong không gian, telomere của Scott lại dài ra."],
-      ["Then, within 48 hours of his return to Earth, they quickly became shorter again.", "Rồi trong vòng 48 giờ sau khi ông trở về Trái Đất, chúng nhanh chóng ngắn lại."],
-      ["The activity of many of his genes also changed in space: some genes switched on, and others switched off.", "Hoạt động của nhiều gen cũng thay đổi trong không gian: một số gen bật lên, số khác tắt đi."],
-      ["More than 1,000 of his genes had new chemical {marks} that were not there before the trip.", "Hơn 1.000 gen của ông có những dấu hiệu hóa học mới không có trước chuyến đi."],
-      ["His body’s defense {system} was on high alert, as if it was trying to understand the new place.", "Hệ thống phòng vệ của cơ thể ông luôn trong tình trạng báo động cao, như thể nó đang cố hiểu nơi ở mới."]
+      ["First, something strange.", "Trước hết là một điều lạ."],
+      ["At the ends of our DNA, there are small parts called telomeres, like the plastic ends of a shoelace.", "Ở hai đầu DNA của chúng ta có những đoạn nhỏ gọi là telomere, giống như đầu nhựa của dây giày."],
+      ["They protect the DNA, and they usually get shorter as we get older.", "Chúng bảo vệ DNA, và thường ngắn lại khi ta già đi."],
+      ["But in space, Scott’s telomeres got longer.", "Nhưng trong vũ trụ, telomere của Scott dài ra."],
+      ["Is space a trip back to your childhood?", "Vũ trụ có phải chuyến đi trở về tuổi thơ không?"],
+      ["Sorry, no: within 48 hours of his return, they were getting shorter again.", "Tiếc là không: trong vòng 48 giờ sau khi về, chúng lại ngắn đi."],
+      ["There were also some small changes in his eyes.", "Mắt ông cũng có vài thay đổi nhỏ."],
+      ["Many of his genes changed, too: some switched on, and others switched off.", "Nhiều gen của ông cũng thay đổi: một số bật lên, một số tắt đi."],
+      ["More than 1,000 of them had new chemical marks.", "Hơn 1.000 gen có dấu hóa học mới."],
+      ["His body’s defense system was on high alert, as if it was asking: where am I?", "Hệ phòng vệ của cơ thể ông ở mức báo động cao, như thể nó đang hỏi: mình đang ở đâu?"]
     ],
     [
-      ["The scientists wanted to know if his body could still fight a {virus} in space.", "Các nhà khoa học muốn biết liệu cơ thể ông còn chống được vi-rút trong không gian không."],
-      ["So they gave Scott a {flu} shot on the space station.", "Vì thế họ tiêm cho Scott một mũi phòng cúm trên trạm vũ trụ."],
-      ["{Flu} is caused by a {virus}, and the shot helps the body to fight that {virus}.", "Cúm do một loại vi-rút gây ra, và mũi tiêm giúp cơ thể chống lại vi-rút đó."],
-      ["The good news was that the shot worked as well in space as on Earth.", "Tin tốt là mũi tiêm có tác dụng trong không gian tốt như ở Trái Đất."],
-      ["Scott also did tests of {memory} and thinking.", "Scott cũng làm các bài kiểm tra trí nhớ và tư duy."],
-      ["In space, he did well, but after he came back, his results were {worse}: he was slower, and he made more mistakes.", "Trong không gian, ông làm tốt, nhưng sau khi trở về, kết quả của ông kém hơn: ông chậm hơn và mắc nhiều lỗi hơn."],
-      ["Why were they {worse}?", "Vì sao chúng lại kém hơn?"],
-      ["Perhaps because, on Earth, many more things wanted his attention, so it was harder to {focus}.", "Có lẽ vì ở Trái Đất có nhiều thứ đòi ông chú ý hơn, nên khó tập trung hơn."]
+      ["Can a body like that still fight a {virus}?", "Một cơ thể như vậy còn chống được vi-rút không?"],
+      ["{Flu} is caused by a {virus}.", "Bệnh cúm do vi-rút gây ra."],
+      ["So the scientists gave Scott a {flu} shot on the space station.", "Vì vậy các nhà khoa học tiêm cho Scott một mũi ngừa cúm trên trạm vũ trụ."],
+      ["The good news: it worked as well as it does on Earth.", "Tin tốt: nó có tác dụng như ở Trái Đất."]
     ],
     [
-      ["Scientists also saw some changes in the back of his eyes.", "Các nhà khoa học cũng thấy một số thay đổi ở phía sau mắt ông."],
-      ["After a year at almost {zero} gravity, even walking can be hard for an astronaut at first.", "Sau một năm gần như không trọng lực, ngay cả việc đi bộ cũng có thể khó khăn với phi hành gia lúc đầu."],
-      ["Six months after his return, most of Scott’s body was back to {normal}.", "Sáu tháng sau khi trở về, phần lớn cơ thể Scott đã trở lại bình thường."],
-      ["About 91 percent of the genes that had changed in space were working normally again.", "Khoảng 91% số gen đã thay đổi trong không gian hoạt động bình thường trở lại."],
-      ["But one pair of {twins} cannot prove everything, the scientists said.", "Nhưng một cặp sinh đôi không thể chứng minh mọi thứ, các nhà khoa học nói."],
-      ["A trip to Mars will take about two and a half to three years, much longer than Scott’s year.", "Một chuyến đi tới sao Hỏa sẽ mất khoảng hai năm rưỡi đến ba năm, lâu hơn nhiều so với một năm của Scott."],
-      ["Astronauts will need better ways to {protect} their bodies from radiation.", "Các phi hành gia sẽ cần những cách tốt hơn để bảo vệ cơ thể khỏi bức xạ."],
-      ["Before this, scientists had never had such a complete picture of how the human body {responds=respond} to space.", "Trước đó, giới khoa học chưa từng có bức tranh đầy đủ như vậy về cách cơ thể con người phản ứng với không gian."],
-      ["One of them, Susan Bailey, said that it was the best one so far.", "Một người trong số họ, Susan Bailey, nói rằng đây là bức tranh tốt nhất cho tới nay."],
-      ["Another, Michael Snyder, said that there is still a lot that we do not know.", "Một người khác, Michael Snyder, nói rằng vẫn còn rất nhiều điều chúng ta chưa biết."],
-      ["Before the first trip to Mars, the story of these two brothers will help.", "Trước chuyến đi đầu tiên tới sao Hỏa, câu chuyện của hai anh em này sẽ giúp ích."]
+      ["In March 2016, Scott came home.", "Tháng 3 năm 2016, Scott trở về."],
+      ["After a year at almost {zero} gravity, even walking can be hard work.", "Sau một năm gần như không trọng lực, ngay cả đi bộ cũng có thể vất vả."],
+      ["Then he did some tests of memory and thinking.", "Rồi ông làm vài bài kiểm tra trí nhớ và tư duy."],
+      ["In space, he had done well.", "Khi ở trong vũ trụ, ông làm tốt."],
+      ["Now, on Earth, his results were {worse}: he was slower, and he made more mistakes.", "Giờ ở Trái Đất, kết quả lại kém hơn: ông chậm hơn, và mắc nhiều lỗi hơn."],
+      ["Why was it {worse} at home?", "Vì sao ở nhà lại kém hơn?"],
+      ["Perhaps because on Earth, many more people and things wanted his attention, so it was harder to {focus}.", "Có lẽ vì ở Trái Đất, có nhiều người và nhiều việc cần ông chú ý hơn, nên khó tập trung hơn."],
+      ["You may know this kind of {stress} from your first day back at work after a long holiday.", "Có thể bạn biết kiểu căng thẳng này từ ngày đầu đi làm lại sau một kỳ nghỉ dài."]
+    ],
+    [
+      ["But the body is good at going home.", "Nhưng cơ thể rất giỏi trong việc trở về."],
+      ["Six months after his return, most of Scott’s body was back to normal.", "Sáu tháng sau khi về, phần lớn cơ thể Scott đã trở lại bình thường."],
+      ["About 91 percent of the genes that had changed in space were working normally again.", "Khoảng 91 phần trăm số gen từng thay đổi trong vũ trụ đã hoạt động bình thường trở lại."],
+      ["The results came out in 2019, and one of the scientists called it the most complete picture so far.", "Kết quả được công bố năm 2019, và một nhà khoa học gọi đó là bức tranh đầy đủ nhất cho tới lúc ấy."]
+    ],
+    [
+      ["So can we go to Mars now?", "Vậy giờ ta lên sao Hỏa được chưa?"],
+      ["Not yet.", "Chưa."],
+      ["A trip to Mars will take about two and a half to three years, much longer than Scott’s year.", "Một chuyến đi sao Hỏa sẽ mất khoảng hai năm rưỡi đến ba năm, dài hơn nhiều so với một năm của Scott."],
+      ["Astronauts will need better ways to protect their bodies from radiation.", "Các phi hành gia sẽ cần những cách tốt hơn để bảo vệ cơ thể khỏi bức xạ."],
+      ["And the scientists say that one pair of {twins=twin} cannot prove everything.", "Và các nhà khoa học nói rằng một cặp sinh đôi không thể chứng minh mọi thứ."],
+      ["But one day, when a person walks on Mars, two brothers will have a small part in it.", "Nhưng một ngày nào đó, khi có người đi trên sao Hỏa, hai anh em này sẽ có một phần nhỏ trong đó."],
+      ["One of them did his part at home.", "Một người trong số họ đã góp phần ngay tại nhà."]
     ]
   ],
-  gloss: { dna: 'DNA (vật chất di truyền)', identical: 'giống hệt (sinh đôi cùng trứng)', astronauts: 'phi hành gia', astronaut: 'phi hành gia', retired: 'đã nghỉ hưu', gravity: 'trọng lực', float: 'trôi lơ lửng', radiation: 'bức xạ', journal: 'tạp chí khoa học', telomeres: 'telomere (phần đầu mút của nhiễm sắc thể)', genes: 'gen (đơn vị di truyền)', defense: 'phòng vệ (hệ miễn dịch)', alert: 'báo động, cảnh giác', shot: 'mũi tiêm', percent: 'phần trăm', prove: 'chứng minh', samples: 'mẫu (xét nghiệm)', shoelaces: 'dây giày', chemical: 'hóa học', complete: 'đầy đủ, hoàn chỉnh' },
+  gloss: { 'dna': 'DNA (vật chất di truyền)', 'identical': 'giống hệt (sinh đôi cùng trứng)', 'astronauts': 'phi hành gia', 'gravity': 'trọng lực', 'float': 'trôi lơ lửng', 'radiation': 'bức xạ', 'telomeres': 'telomere (phần đầu mút của nhiễm sắc thể)', 'genes': 'gen (đơn vị di truyền)', 'defense': 'phòng vệ (hệ miễn dịch)', 'alert': 'báo động, cảnh giác', 'shot': 'mũi tiêm', 'percent': 'phần trăm', 'prove': 'chứng minh', 'chemical': 'hóa học', 'complete': 'đầy đủ, hoàn chỉnh', 'shoelace': 'dây giày' },
   grammar: [['comparatives', 'his results were worse'], ['comparatives', 'much longer than Scott’s year'], ['passive', 'Flu is caused by a virus'], ['past-simple', 'Scott’s telomeres got longer'], ['will-vs-going-to', 'A trip to Mars will take about two and a half to three years'], ['relative-clauses', 'the genes that had changed in space'], ['linking', 'so it was harder to focus'], ['present-simple-vs-continuous', 'they usually get shorter as we get older'], ['quantifiers', 'most of Scott’s body was back to normal']],
   practiceNote: 'Bài khoa học có nhiều thuật ngữ được chú giải (gene, telomere, DNA), nên phần hiểu bài nhiều câu nhân quả (vì sao cần cặp sinh đôi, vì sao kết quả sau khi về kém hơn) và một câu nhận ra giới hạn của nghiên cứu. Từ vựng mục tiêu ít (8) nhưng là các từ khó dùng: worse (bất quy tắc), focus on, flu/virus, zero; mỗi từ một câu. Ngữ pháp: so sánh (worse, much longer than) và bị động “is caused by” mỗi điểm một câu.',
   practice: [
-    { t: 'mc', k: 'c:main', q: 'Why were Scott and Mark Kelly perfect for this study?', o: [['They are identical twins, so scientists could compare a man in space with almost the same man on Earth.', 'Đúng: “their DNA is almost the same” — Scott ở trên trạm, Mark ở Trái Đất làm người đối chứng.'], ['They both lived in space for a year.', 'Sai: chỉ Scott ở trên trạm 340 ngày; Mark đã nghỉ hưu và ở nhà.'], ['Mark had never flown in space, and he had always lived in a different country from Scott.', 'Sai: “both had already flown in space before”. Mark là người đối chứng vì DNA gần giống hệt và năm đó ở lại Trái Đất.']], a: 0, why: 'DNA gần như giống hệt nhau: Scott ở trong không gian, Mark ở Trái Đất làm đối chứng.', ref: 'their DNA is almost the same' },
-    { t: 'match', k: 'c:results', q: 'Match each result with what happened.', pairs: [['Telomeres', 'got longer in space, then shorter again on Earth'], ['The flu shot', 'worked as well in space as on Earth'], ['Memory and thinking tests', 'were worse after he came back'], ['Genes', 'about 91 percent were normal again after six months']], why: 'Bốn kết quả chính của nghiên cứu.' },
-    { t: 'mc', k: 'c:why', q: 'Why were Scott’s test results worse on Earth, according to the text?', o: [['Perhaps more things wanted his attention, so it was harder to focus.', 'Đúng: “Perhaps because, on Earth, many more things wanted his attention” — perhaps cho thấy đây là phỏng đoán.'], ['Because the flu shot made him ill for almost all of the year.', 'Sai: mũi tiêm cúm “worked as well in space as on Earth”; bài không nói nó làm ông bệnh.'], ['Because his telomeres got longer.', 'Sai: telomere dài ra TRONG không gian; bài không nối nó với kết quả kiểm tra trí nhớ.']], a: 0, why: 'Bài viết “Perhaps” — có lẽ vì nhiều thứ đòi ông chú ý hơn.', ref: 'so it was harder to focus' },
-    { t: 'mc', k: 'c:detail', q: 'How long did Scott live on the space station?', o: [['340 days', 'Đúng: “Scott lived for 340 days on the International Space Station”.'], ['48 hours', 'Sai: 48 giờ là thời gian telomere ngắn lại sau khi ông trở về.'], ['Three years', 'Sai: 2,5–3 năm là thời gian dự kiến của chuyến đi sao Hỏa.']], a: 0, why: 'Từ tháng 3/2015 đến tháng 3/2016: 340 ngày.', ref: 'Scott lived for 340 days' },
+    { t: 'mc', k: 'c:main', q: 'Why were Scott and Mark Kelly perfect for this study?', o: [['They are identical twins, so scientists could compare a man in space with almost the same man on Earth.', 'Đúng: “their DNA is almost the same” — Scott ở trên trạm, Mark ở Trái Đất làm người đối chứng.'], ['They both lived in space for a year.', 'Sai: chỉ Scott ở trên trạm 340 ngày; Mark đã nghỉ hưu và ở nhà.'], ['Mark had never flown in space, and he had always lived in a different country from Scott.', 'Sai: “both of them were astronauts”. Mark là người đối chứng vì DNA gần giống hệt và năm đó ở lại Trái Đất.']], a: 0, why: 'DNA gần như giống hệt nhau: Scott ở trong không gian, Mark ở Trái Đất làm đối chứng.', ref: 'their DNA is almost the same' },
+    { t: 'match', k: 'c:results', q: 'Match each result with what happened.', pairs: [['Telomeres', 'got longer in space, then shorter again on Earth'], ['The flu shot', 'it worked as well as it does on Earth'], ['Memory and thinking tests', 'were worse after he came back'], ['Genes', 'about 91 percent were normal again after six months']], why: 'Bốn kết quả chính của nghiên cứu.' },
+    { t: 'mc', k: 'c:why', q: 'Why were Scott’s test results worse on Earth, according to the text?', o: [['Perhaps more things wanted his attention, so it was harder to focus.', 'Đúng: “Perhaps because on Earth, many more people and things wanted his attention” — perhaps cho thấy đây là phỏng đoán.'], ['Because the flu shot made him ill for almost all of the year.', 'Sai: mũi tiêm cúm “it worked as well as it does on Earth”; bài không nói nó làm ông bệnh.'], ['Because his telomeres got longer.', 'Sai: telomere dài ra TRONG không gian; bài không nối nó với kết quả kiểm tra trí nhớ.']], a: 0, why: 'Bài viết “Perhaps” — có lẽ vì nhiều thứ đòi ông chú ý hơn.', ref: 'so it was harder to focus' },
+    { t: 'mc', k: 'c:detail', q: 'How long did Scott live on the space station?', o: [['340 days', 'Đúng: “Scott lived for 340 days on the station”.'], ['48 hours', 'Sai: 48 giờ là thời gian telomere ngắn lại sau khi ông trở về.'], ['Three years', 'Sai: 2,5–3 năm là thời gian dự kiến của chuyến đi sao Hỏa.']], a: 0, why: 'Từ tháng 3/2015 đến tháng 3/2016: 340 ngày.', ref: 'Scott lived for 340 days' },
     { t: 'mc', k: 'c:infer', q: 'What do the scientists want to say with “one pair of twins cannot prove everything”?', o: [['A study of only two people is not enough to be sure about all the risks.', 'Đúng: chỉ một cặp sinh đôi thì chưa đủ để chắc chắn về mọi điều xảy ra với cơ thể.'], ['Twins are not good for science.', 'Sai: một nhà khoa học còn gọi đây là “the most complete picture” từng có; vấn đề là số người quá ít.'], ['Mark’s results were not useful, because he stayed at home and did not do the tests.', 'Sai: Mark là người đối chứng cần thiết; câu này nói về số lượng, không chê ai.']], a: 0, why: 'Chỉ một cặp sinh đôi thì chưa đủ để kết luận chắc chắn về mọi rủi ro.', ref: 'one pair of twins cannot prove everything' },
     { t: 'mc', k: 'c:tf', q: 'True or false? “Six months after his return, all of Scott’s changed genes were working normally again.”', o: [['True', 'Sai: chỉ “About 91 percent” — gần hết nhưng không phải tất cả.'], ['False', 'Đúng: khoảng 91% gen đã thay đổi trở lại bình thường; phần còn lại thì chưa.']], a: 1, why: 'Most (phần lớn) và 91 percent không phải all (tất cả).', ref: 'About 91 percent of the genes that had changed in space were working normally again.' },
     { t: 'dict', k: 'c:listen', a: 'Flu is caused by a virus.', why: 'virus /ˈvaɪrəs/ — âm “vai”, không đọc “vi-rút”. caused /kɔːzd/: -ed đọc /d/.' },
@@ -101,7 +113,7 @@ EI.reading({
     { t: 'Science News Explores — How a year in space affected Scott Kelly’s health (2019)', u: 'https://www.snexplores.org/article/how-year-space-affected-scott-kellys-health' },
     { t: 'STAT News (AP) — NASA twins study on Scott Kelly’s year in space (2019)', u: 'https://www.statnews.com/2019/04/11/nasa-twins-study-scott-kelly-space-travel/' }
   ],
-  note: 'Hai nguồn: Scott và Mark Kelly là sinh đôi cùng trứng; Scott ở 340 ngày trên Trạm Vũ trụ Quốc tế, Mark ở Trái Đất (Mark nghỉ hưu — Science News Explores; “cựu phi hành gia” — STAT); mười nhóm nghiên cứu; kết quả đăng trên Science tháng 4/2019; telomere dài ra trong không gian; hoạt động gen thay đổi và phần lớn trở lại bình thường; hệ miễn dịch ở trạng thái “báo động cao”; sau khi về, kết quả kiểm tra tư duy chậm hơn; chuyến đi sao Hỏa dài 30 tháng (Science News Explores) hay ba năm (STAT) — bài viết “hai năm rưỡi đến ba năm”; cần bảo vệ tốt hơn trước bức xạ (Science News Explores; STAT nhắc giới hạn của chuyến đi sao Hỏa). '
+  note: 'RETOLD 2026-12-26: kể lại thành chuyện từ các nguồn đã ghi, không thêm chi tiết ngoài nguồn. Hai nguồn: Scott và Mark Kelly là sinh đôi cùng trứng; Scott ở 340 ngày trên Trạm Vũ trụ Quốc tế, Mark ở Trái Đất (Mark nghỉ hưu — Science News Explores; “cựu phi hành gia” — STAT); mười nhóm nghiên cứu; kết quả đăng trên Science tháng 4/2019; telomere dài ra trong không gian; hoạt động gen thay đổi và phần lớn trở lại bình thường; hệ miễn dịch ở trạng thái “báo động cao”; sau khi về, kết quả kiểm tra tư duy chậm hơn; chuyến đi sao Hỏa dài 30 tháng (Science News Explores) hay ba năm (STAT) — bài viết “hai năm rưỡi đến ba năm”; cần bảo vệ tốt hơn trước bức xạ (Science News Explores; STAT nhắc giới hạn của chuyến đi sao Hỏa). '
     + 'Một nguồn: telomere ngắn lại trong vòng 48 giờ sau khi về, 91% gen trở lại bình thường sau sáu tháng, Scott về tháng 3/2016, kém chính xác hơn trong bài kiểm tra trí nhớ ngắn hạn (Science News Explores); mũi tiêm cúm có tác dụng như trên Trái Đất, lời giải thích “nhiều thứ cạnh tranh sự chú ý”, “một cặp sinh đôi không chứng minh được rủi ro” (STAT). Kiến thức phổ thông: telomere thường ngắn lại khi già đi; trong không gian gần như không trọng lực nên máu dịch chuyển khác; ở đó nhiều bức xạ hơn; cúm do vi-rút gây ra. Chữ “double” theo cách STAT gọi Mark là “DNA double”. Thêm từ Science News Explores: hơn 1.000 gen có dấu hiệu hóa học mới; lời Susan Bailey (“bức tranh toàn diện nhất”) và Michael Snyder (“còn rất nhiều điều ta chưa biết”). Thêm từ STAT: thay đổi ở cấu trúc mắt. Kiến thức phổ thông: cả hai từng bay vào không gian trước đó (cả hai nguồn gọi họ là “brother astronauts”/“former astronaut”); so sánh telomere với đầu nhựa dây giày; phi hành gia đi lại khó khăn lúc mới về; hai anh em cho mẫu máu nhiều lần (STAT và Science News Explores nói về các mẫu được thu thập). Không mở được trang của NASA (trang chặn truy cập tự động).',
   verified: '2026-11-13'
 });

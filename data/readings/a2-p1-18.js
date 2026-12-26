@@ -22,7 +22,7 @@ brilliant|adj|/ˈbrɪliənt/|extremely clever or extremely good|That is a {brill
 `);
 
 EI.reading({
-  id: 'a2-p1-18', level: 'A2', pass: 1, n: 18,
+  id: 'a2-p1-18', level: 'A2', pass: 1, n: 18, rev: 2,
   title: 'The Viking Village and the Storm on the Sun',
   image: { q: 'L\'Anse aux Meadows', auto: true },
   topic: 'history', era: '1021', year: 1021, region: 'Canada',
@@ -30,69 +30,74 @@ EI.reading({
   targets: ['storm', 'ring', 'data', 'mark', 'possibility', 'grass', 'couple', 'inside', 'adventure', 'least', 'typical', 'item', 'certainly', 'consider', 'surprising', 'link', 'mention', 'sort', 'brilliant'],
   text: [
     [
-      ["Who were the first Europeans in America?", "Ai là những người châu Âu đầu tiên đến châu Mỹ?"],
-      ["Many people say Christopher Columbus, in 1492.", "Nhiều người sẽ nói là Christopher Columbus, vào năm 1492."],
-      ["But almost 500 years before him, Vikings from the north of Europe had already {crossed=cross} the Atlantic {Ocean}.", "Nhưng gần 500 năm trước ông, người Viking từ Bắc Âu đã vượt Đại Tây Dương."],
-      ["In 2021, scientists found the {exact} year when the Vikings were there.", "Năm 2021, các nhà khoa học tìm ra chính xác năm người Viking có mặt ở đó."],
+      ["Who were the first Europeans in America?", "Ai là những người châu Âu đầu tiên ở châu Mỹ?"],
+      ["Many people learn one name at school: Christopher Columbus, in 1492.", "Nhiều người học một cái tên ở trường: Christopher Columbus, năm 1492."],
+      ["But almost 500 years before him, there was a small village in the north of Canada, and the people in it came from Europe.", "Nhưng gần 500 năm trước ông, có một ngôi làng nhỏ ở phía bắc Canada, và người trong làng đến từ châu Âu."],
+      ["We even know the exact year now.", "Giờ ta còn biết cả năm chính xác."],
       ["The answer came from a {surprising} place: a {storm} on the Sun.", "Câu trả lời đến từ một nơi đáng ngạc nhiên: một cơn bão trên Mặt Trời."]
     ],
     [
-      ["For a long time, the only {link} between the Vikings and America was a group of old stories from Iceland, the sagas.", "Suốt một thời gian dài, mối liên hệ duy nhất giữa người Viking và châu Mỹ là một nhóm truyện cổ của Iceland, gọi là saga."],
-      ["Writers in Iceland put them on paper in the 1200s.", "Những người viết ở Iceland chép chúng ra giấy vào những năm 1200."],
-      ["The sagas tell {adventures} at sea, and they {mention} a man called Leif Erikson.", "Các saga kể những cuộc phiêu lưu trên biển, và nhắc đến một người tên là Leif Erikson."],
-      ["They also {mention} a land called Vinland.", "Chúng cũng nhắc đến một vùng đất tên là Vinland."],
-      ["But nobody knew where Vinland was, so for years, a Viking trip to America was only a {possibility} in a story.", "Nhưng không ai biết Vinland ở đâu, nên trong nhiều năm, chuyến đi của người Viking tới châu Mỹ chỉ là một khả năng trong truyện."]
+      ["It started with old stories.", "Mọi chuyện bắt đầu từ những câu chuyện cổ."],
+      ["In the 1200s, writers in Iceland put them on paper, and we call them the sagas.", "Vào những năm 1200, những người viết ở Iceland ghi chúng ra giấy, và ta gọi chúng là các saga."],
+      ["They are full of {adventures=adventure} at sea, and they {mention} a Viking called Leif Erikson.", "Chúng đầy những cuộc phiêu lưu trên biển, và nhắc tới một người Viking tên Leif Erikson."],
+      ["They also {mention} a land called Vinland, far away in the west.", "Chúng cũng nhắc tới một vùng đất tên là Vinland, xa tít ở phía tây."],
+      ["For a long time, these stories were the only {link} between the Vikings and America.", "Suốt một thời gian dài, những câu chuyện này là mối liên hệ duy nhất giữa người Viking và châu Mỹ."],
+      ["But nobody knew where Vinland was, so for years, a Viking trip to America was only a {possibility}.", "Nhưng không ai biết Vinland ở đâu, nên suốt nhiều năm, chuyến đi của người Viking tới châu Mỹ chỉ là một khả năng."]
     ],
     [
-      ["In 1960, a Norwegian explorer, Helge Ingstad, came to the north of Newfoundland, an island in Canada.", "Năm 1960, một nhà thám hiểm người Na Uy, Helge Ingstad, đến miền bắc Newfoundland, một hòn đảo ở Canada."],
-      ["A local man, George Decker, {led=lead} him to a {field} of {grass} with some strange bumps in it.", "Một người địa phương, George Decker, dẫn ông đến một bãi cỏ có vài gò đất lạ."],
-      ["For the next eight years, Ingstad and his wife, the archaeologist Anne Stine Ingstad, worked there with a team.", "Trong tám năm sau đó, Ingstad và vợ ông, nhà khảo cổ học Anne Stine Ingstad, làm việc ở đó cùng một nhóm."],
-      ["Under the {grass}, the {couple} found the walls of eight buildings from the 1000s.", "Dưới lớp cỏ, hai vợ chồng tìm thấy tường của tám ngôi nhà từ những năm 1000 (thế kỷ 11)."],
-      ["They were {typical} Viking buildings, like the ones in Iceland and Greenland.", "Đó là những ngôi nhà Viking điển hình, giống những ngôi nhà ở Iceland và Greenland."],
-      ["There were three houses, a place for working with iron and four workshops.", "Có ba ngôi nhà ở, một chỗ rèn sắt và bốn xưởng làm việc."],
-      ["The {couple} also found small {items}: a {typical} Viking pin for clothes and a small stone, a {sort} of wheel for making thread.", "Hai vợ chồng còn tìm thấy những món đồ nhỏ: một chiếc ghim cài áo điển hình của người Viking và một hòn đá nhỏ, một kiểu bánh xe để se sợi."],
-      ["This second {item} shows, the archaeologists say, that not all the Vikings there were men.", "Theo các nhà khảo cổ, món đồ thứ hai này cho thấy không phải tất cả người Viking ở đó đều là đàn ông."],
-      ["In 1978, the {site} became a UNESCO World Heritage Site, and experts {consider} it the first known place where Europeans lived in America.", "Năm 1978, nơi này trở thành Di sản Thế giới của UNESCO, và giới chuyên môn coi đây là nơi đầu tiên được biết đến mà người châu Âu từng sống ở châu Mỹ."]
+      ["In 1960, a Norwegian explorer, Helge Ingstad, came to the north of Newfoundland, an island in Canada.", "Năm 1960, một nhà thám hiểm Na Uy, Helge Ingstad, tới phía bắc Newfoundland, một hòn đảo ở Canada."],
+      ["A local man, George Decker, took him to a field of {grass} with some strange bumps in it.", "Một người địa phương, George Decker, dẫn ông tới một bãi cỏ có vài chỗ gồ lên kỳ lạ."],
+      ["It did not look like much: some small hills and a lot of wind.", "Trông nó chẳng có gì đặc biệt: vài mô đất nhỏ và rất nhiều gió."],
+      ["But Ingstad and his wife, the archaeologist Anne Stine Ingstad, worked there with a team for eight years.", "Nhưng Ingstad và vợ, nhà khảo cổ Anne Stine Ingstad, đã làm việc ở đó cùng một nhóm suốt tám năm."],
+      ["Under the {grass}, the {couple} found the walls of eight buildings.", "Dưới lớp cỏ, hai vợ chồng tìm thấy tường của tám ngôi nhà."],
+      ["They were {typical} Viking buildings, like the ones in Iceland and Greenland.", "Đó là những ngôi nhà Viking điển hình, giống như ở Iceland và Greenland."],
+      ["The {couple} also found small things.", "Hai vợ chồng còn tìm thấy những món đồ nhỏ."],
+      ["One {item} was a {typical} Viking pin for clothes.", "Một món là chiếc ghim cài áo điển hình của người Viking."],
+      ["Another {item} was a small stone, a {sort} of wheel for making thread, so probably not all the Vikings there were men.", "Một món khác là một hòn đá nhỏ, một kiểu bánh xe để se sợi, nên có lẽ không phải tất cả người Viking ở đó đều là đàn ông."],
+      ["Today, experts {consider} it the first known place where Europeans lived in America.", "Ngày nay, các chuyên gia coi đó là nơi đầu tiên được biết đến mà người châu Âu sống ở châu Mỹ."]
     ],
     [
-      ["But when {exactly} were the Vikings there?", "Nhưng chính xác thì người Viking ở đó khi nào?"],
-      ["For many years, scientists could only say “around the year 1000.”", "Nhiều năm liền, các nhà khoa học chỉ có thể nói “khoảng năm 1000”."],
-      ["Then two scientists from the University of Groningen, in the Netherlands, Margot Kuitems and Michael Dee, had a {brilliant} idea.", "Rồi hai nhà khoa học của Đại học Groningen ở Hà Lan, Margot Kuitems và Michael Dee, có một ý tưởng xuất sắc."],
-      ["Every year, a tree grows a new {ring} of wood {inside} its trunk.", "Mỗi năm, cây mọc thêm một vòng gỗ mới bên trong thân."],
-      ["So the {rings} are a {sort} of calendar: if you {count} them, you can find the age of the tree.", "Vậy các vòng năm là một kiểu cuốn lịch: nếu đếm chúng, bạn có thể biết tuổi của cây."],
-      ["In 993, a big {storm} on the Sun sent a lot of {energy} to the Earth.", "Năm 993, một cơn bão lớn trên Mặt Trời gửi rất nhiều năng lượng tới Trái Đất."],
-      ["Because of this {storm}, trees that were {alive} in 993 have a special {ring} for that year, with more carbon-14 than usual.", "Vì cơn bão ấy, những cây còn sống vào năm 993 có một vòng năm đặc biệt cho năm đó, chứa nhiều carbon-14 hơn bình thường."],
-      ["The {storm} left a {mark} {inside} the trees, like a {mark} in a calendar.", "Cơn bão để lại một dấu vết bên trong thân cây, như một dấu đánh trên cuốn lịch."]
+      ["But when were they there?", "Nhưng họ ở đó khi nào?"],
+      ["For many years, the only answer was “around the year 1000.”", "Suốt nhiều năm, câu trả lời duy nhất là “khoảng năm 1000”."],
+      ["Then two scientists in the Netherlands, Margot Kuitems and Michael Dee, had a {brilliant} idea.", "Rồi hai nhà khoa học ở Hà Lan, Margot Kuitems và Michael Dee, có một ý tưởng tuyệt vời."],
+      ["Every year, a tree grows a new {ring} of wood.", "Mỗi năm, một cái cây mọc thêm một vòng gỗ mới."],
+      ["So the {rings=ring} are a {sort} of calendar: if you count them, you can find the age of the tree.", "Vì vậy các vòng gỗ là một kiểu lịch: nếu bạn đếm chúng, bạn có thể biết tuổi của cây."],
+      ["And one page of this calendar has a {mark} on it.", "Và một trang của cuốn lịch này có một dấu vết."],
+      ["In 993, a great {storm} on the Sun sent a lot of energy to the Earth.", "Năm 993, một cơn bão lớn trên Mặt Trời gửi rất nhiều năng lượng tới Trái Đất."],
+      ["Because of it, trees that were alive in 993 have a special {ring} for that year, with more carbon-14 than usual.", "Vì vậy, những cái cây sống vào năm 993 có một vòng gỗ đặc biệt cho năm đó, với nhiều carbon-14 hơn bình thường."],
+      ["The Sun left its {mark} {inside} the wood.", "Mặt Trời đã để lại dấu vết bên trong thớ gỗ."]
     ],
     [
-      ["The scientists studied pieces of wood from the Viking {site}.", "Các nhà khoa học nghiên cứu những mẩu gỗ từ khu di tích Viking."],
-      ["Each piece had {marks} from {metal} {tools}, and in America at that time, only the Vikings used {metal} {tools}.", "Mỗi mẩu gỗ có vết của dụng cụ kim loại, mà ở châu Mỹ thời đó chỉ người Viking dùng dụng cụ kim loại."],
-      ["In three pieces, they found the {ring} from 993, then they {counted=count} the {rings} after it, one by one.", "Trong ba mẩu gỗ, họ tìm thấy vòng năm của năm 993, rồi đếm từng vòng năm sau đó."],
-      ["The {data} gave a clear answer: the trees were cut in 1021.", "Dữ liệu cho một câu trả lời rõ ràng: những cây đó bị chặt vào năm 1021."],
-      ["So the Vikings were {certainly} in America in 1021, exactly 1,000 years before the study and 471 years before Columbus.", "Vậy người Viking chắc chắn đã ở châu Mỹ vào năm 1021, đúng 1.000 năm trước nghiên cứu này và 471 năm trước Columbus."],
-      ["It was a {brilliant} way to find a date: with {data} from the Sun.", "Đó là một cách xác định niên đại tuyệt vời: bằng dữ liệu từ Mặt Trời."]
+      ["The scientists took some pieces of wood from the village.", "Các nhà khoa học lấy vài mẩu gỗ từ ngôi làng."],
+      ["Somebody had cut them with metal tools, and in America at that time, only the Vikings had those.", "Có người đã chặt chúng bằng dụng cụ kim loại, và ở châu Mỹ lúc đó, chỉ người Viking có thứ này."],
+      ["In three pieces, they found the {ring} from 993.", "Trong ba mẩu, họ tìm thấy vòng gỗ của năm 993."],
+      ["Then they counted the {rings=ring} after it, one by one, to the last one.", "Rồi họ đếm các vòng sau nó, từng vòng một, tới vòng cuối cùng."],
+      ["The {data} gave a clear answer: the trees were cut in 1021.", "Dữ liệu cho câu trả lời rõ ràng: những cái cây bị chặt năm 1021."],
+      ["It was a {brilliant} answer to an old question, exactly 1,000 years later.", "Đó là câu trả lời tuyệt vời cho một câu hỏi cũ, đúng 1.000 năm sau."],
+      ["It is {surprising} what an old piece of wood can remember, and what {data} from the Sun can tell us about people.", "Thật đáng ngạc nhiên khi một mẩu gỗ cũ nhớ được chừng ấy, và dữ liệu từ Mặt Trời kể được cho ta chuyện về con người."]
     ],
     [
-      ["There are still questions.", "Vẫn còn những câu hỏi."],
-      ["Nobody knows how long the Vikings stayed, or when they first arrived.", "Không ai biết người Viking ở lại bao lâu, hay họ đến lần đầu khi nào."],
-      ["There is a {possibility} that they came earlier: the study only shows that they were there at {least} by 1021.", "Có khả năng họ đến sớm hơn: nghiên cứu chỉ cho thấy họ đã có mặt ở đó muộn nhất là năm 1021."],
-      ["They {certainly} did not build a city: it was a small village.", "Họ chắc chắn không xây một thành phố: đó chỉ là một ngôi làng nhỏ."],
-      ["Was this the Vinland of the sagas, or a door to it?", "Đây có phải là Vinland trong các saga, hay là cửa ngõ dẫn đến đó?"],
-      ["Many experts {consider} it part of Vinland, but they cannot be completely sure.", "Nhiều chuyên gia coi nơi này là một phần của Vinland, nhưng họ không thể hoàn toàn chắc chắn."],
-      ["At {least} one thing is {clear}: some of the {adventures} in the old stories really happened.", "Ít nhất có một điều rõ ràng: một số cuộc phiêu lưu trong những câu chuyện cổ đã thật sự xảy ra."],
-      ["And it is {surprising} that the {link} between them and real history came from a {storm} on the Sun.", "Và thật đáng ngạc nhiên là mối liên hệ giữa chúng với lịch sử thật lại đến từ một cơn bão trên Mặt Trời."]
+      ["So the Vikings were {certainly} in America in 1021, but there are still questions.", "Vậy chắc chắn người Viking đã ở châu Mỹ năm 1021, nhưng vẫn còn những câu hỏi."],
+      ["Did they come earlier?", "Họ có tới sớm hơn không?"],
+      ["That is a {possibility}: the study only shows that they were there at {least} by 1021.", "Đó là một khả năng: nghiên cứu chỉ cho thấy ít nhất tới năm 1021 họ đã ở đó."],
+      ["How long did they stay?", "Họ ở lại bao lâu?"],
+      ["Nobody knows, but it was {certainly} not a city, only a small village.", "Không ai biết, nhưng chắc chắn đó không phải một thành phố, chỉ là một ngôi làng nhỏ."],
+      ["Was it the Vinland of the sagas, or only a door to it?", "Nó là Vinland trong các saga, hay chỉ là cánh cửa dẫn tới đó?"],
+      ["Many experts {consider} it a part of Vinland, but they cannot be sure.", "Nhiều chuyên gia coi nó là một phần của Vinland, nhưng họ không thể chắc chắn."],
+      ["At {least} one thing is clear: some of the {adventures=adventure} in the old stories really happened.", "Ít nhất có một điều rõ ràng: vài cuộc phiêu lưu trong những câu chuyện cổ đã thật sự xảy ra."],
+      ["And the {link} between them and real history was hidden {inside} a tree.", "Và mối liên hệ giữa chúng với lịch sử thật nằm giấu bên trong một cái cây."]
     ]
   ],
-  gloss: { vikings: 'người Viking (người Bắc Âu đi biển thời Trung cổ)', viking: 'thuộc người Viking', sagas: 'saga (truyện cổ của Iceland)', explorer: 'nhà thám hiểm', norwegian: 'người Na Uy', bumps: 'gò, chỗ nhô lên', archaeologist: 'nhà khảo cổ học', archaeologists: 'nhà khảo cổ học', iron: 'sắt', workshops: 'xưởng', pin: 'ghim, kim cài', thread: 'sợi chỉ', trunk: 'thân cây', calendar: 'lịch', carbon: 'carbon', 'carbon-': 'carbon-14: một dạng carbon dùng để xác định tuổi' },
+  gloss: { 'vikings': 'người Viking (người Bắc Âu đi biển thời Trung cổ)', 'viking': 'thuộc người Viking', 'sagas': 'saga (truyện cổ của Iceland)', 'explorer': 'nhà thám hiểm', 'norwegian': 'người Na Uy', 'bumps': 'gò, chỗ nhô lên', 'archaeologist': 'nhà khảo cổ học', 'pin': 'ghim, kim cài', 'thread': 'sợi chỉ', 'calendar': 'lịch', 'carbon': 'carbon', 'carbon-': 'carbon-14: một dạng carbon dùng để xác định tuổi' },
   grammar: [['past-simple', 'they found the ring from 993'], ['passive', 'the trees were cut in 1021'], ['relative-clauses', 'trees that were alive in 993'], ['relative-clauses', 'the first known place where Europeans lived'], ['first-conditional', 'if you count them, you can find the age'], ['comparatives', 'more carbon-14 than usual'], ['quantifiers', 'not all the Vikings there were men'], ['linking', 'so for years, a Viking trip to America was only a possibility'], ['present-simple-vs-continuous', 'a tree grows a new ring']],
   practiceNote: 'Bài có một cơ chế khoa học (vòng năm + dấu vết bão Mặt Trời năm 993) nên phần hiểu bài có câu xếp các bước của phương pháp và câu suy luận “by at least 1021” nghĩa là gì. Từ vựng: các từ trừu tượng (possibility, link, consider, least) và cặp dễ nhầm surprising/surprised, mention (không có about), consider + V-ing nên mỗi từ một câu; các từ cụ thể (grass, ring, item) để phần điền từ tự động lo. Ngữ pháp: bị động quá khứ và mệnh đề quan hệ “that/where” mỗi điểm 1–2 câu.',
   practice: [
-    { t: 'mc', k: 'c:main', q: 'What did the 2021 study show?', o: [['Vikings were in America in 1021, cutting trees with metal tools.', 'Đúng: tìm vòng năm 993 rồi đếm tiếp — “the trees were cut in 1021”, và gỗ có vết dụng cụ kim loại.'], ['Columbus was the first European in America.', 'Sai: ngược lại — người Viking đã ở đó năm 1021, “471 years before Columbus”.'], ['The Vikings built a big city in Canada and lived there for 500 years.', 'Sai: “They certainly did not build a city: it was a small village” — chỉ có tám tòa nhà.']], a: 0, why: 'Nhờ vòng năm 993 và việc đếm vòng năm, họ biết cây bị chặt năm 1021 bằng dụng cụ kim loại.', ref: 'the trees were cut in 1021' },
+    { t: 'mc', k: 'c:main', q: 'What did the 2021 study show?', o: [['Vikings were in America in 1021, cutting trees with metal tools.', 'Đúng: tìm vòng năm 993 rồi đếm tiếp — “the trees were cut in 1021”, và gỗ có vết dụng cụ kim loại.'], ['Columbus was the first European in America.', 'Sai: ngược lại — người Viking đã ở đó năm 1021, “almost 500 years before him”.'], ['The Vikings built a big city in Canada and lived there for 500 years.', 'Sai: “it was certainly not a city, only a small village” — chỉ có tám tòa nhà.']], a: 0, why: 'Nhờ vòng năm 993 và việc đếm vòng năm, họ biết cây bị chặt năm 1021 bằng dụng cụ kim loại.', ref: 'the trees were cut in 1021' },
     { t: 'match', k: 'c:steps', q: 'Match each step of the method with what it means.', pairs: [['A storm on the Sun in 993', 'left a special ring in trees'], ['Counting the rings after 993', 'gave the year when the tree was cut'], ['Marks from metal tools', 'showed that Vikings cut the wood']], why: 'Ba bước: tìm vòng năm 993 → đếm vòng năm sau đó → vết dụng cụ kim loại cho biết người Viking đã chặt cây.' },
-    { t: 'mc', k: 'c:infer', q: '“They were there at least by 1021.” What does this mean?', o: [['They arrived in 1021 or before 1021.', 'Đúng: at least by 1021 = muộn nhất là năm 1021; “There is a possibility that they came earlier”.'], ['They arrived after 1021.', 'Sai: ngược nghĩa — at least by 1021 nghĩa là KHÔNG muộn hơn 1021.'], ['They left in 1021 and never came back.', 'Sai: 1021 là năm cây bị chặt, không phải năm họ rời đi; “Nobody knows how long the Vikings stayed”.']], a: 0, why: 'at least by 1021 = muộn nhất là năm 1021; có thể họ đã đến trước đó.', ref: 'they were there at least by 1021' },
-    { t: 'mc', k: 'c:who', q: 'Who led Helge Ingstad to the site?', o: [['George Decker, a local man', 'Đúng: “A local man, George Decker, led him to a field of grass”.'], ['Anne Stine Ingstad', 'Sai: bà là vợ ông và cùng làm việc ở đó tám năm, nhưng người dẫn đường là người địa phương.'], ['Margot Kuitems, a student', 'Sai: Kuitems là nhà khoa học của nghiên cứu năm 2021, không có mặt năm 1960.']], a: 0, why: 'Năm 1960, George Decker dẫn Ingstad đến bãi cỏ có những gò đất lạ.', ref: 'A local man, George Decker' },
-    { t: 'mc', k: 'c:detail', q: 'What does the small stone for making thread show?', o: [['That not all the Vikings there were men.', 'Đúng: “This second item shows, the archaeologists say, that not all the Vikings there were men.”'], ['That the Vikings worked with iron.', 'Sai: việc làm sắt có bằng chứng riêng (một nơi làm sắt); viên đá là dụng cụ kéo sợi.'], ['That the Vikings came in 993.', 'Sai: 993 là năm có bão Mặt Trời; viên đá không cho biết năm nào.']], a: 0, why: 'Theo các nhà khảo cổ, món đồ này cho thấy trong nhóm có cả phụ nữ.', ref: 'not all the Vikings there were men' },
-    { t: 'mc', k: 'c:why', q: 'Why was the Viking trip only a possibility for many years?', o: [['Because it was only in the sagas, and nobody knew where Vinland was.', 'Đúng: “nobody knew where Vinland was, so for years, a Viking trip to America was only a possibility in a story.”'], ['Because the sagas said the Vikings never left Iceland.', 'Sai: ngược lại — các saga kể “adventures at sea” và nhắc đến vùng đất Vinland.'], ['Because Columbus wrote about it.', 'Sai: bài không nói Columbus viết gì về người Viking; ông đến gần 500 năm sau.']], a: 0, why: 'Trước năm 1960, bằng chứng duy nhất là các saga, và không ai biết Vinland ở đâu.', ref: 'nobody knew where Vinland was' },
+    { t: 'mc', k: 'c:infer', q: '“They were there at least by 1021.” What does this mean?', o: [['They arrived in 1021 or before 1021.', 'Đúng: at least by 1021 = muộn nhất là năm 1021; “Did they come earlier? That is a possibility”.'], ['They arrived after 1021.', 'Sai: ngược nghĩa — at least by 1021 nghĩa là KHÔNG muộn hơn 1021.'], ['They left in 1021 and never came back.', 'Sai: 1021 là năm cây bị chặt, không phải năm họ rời đi; “How long did they stay? Nobody knows”.']], a: 0, why: 'at least by 1021 = muộn nhất là năm 1021; có thể họ đã đến trước đó.', ref: 'they were there at least by 1021' },
+    { t: 'mc', k: 'c:who', q: 'Who led Helge Ingstad to the site?', o: [['George Decker, a local man', 'Đúng: “A local man, George Decker, took him to a field of grass”.'], ['Anne Stine Ingstad', 'Sai: bà là vợ ông và cùng làm việc ở đó tám năm, nhưng người dẫn đường là người địa phương.'], ['Margot Kuitems, a student', 'Sai: Kuitems là nhà khoa học của nghiên cứu năm 2021, không có mặt năm 1960.']], a: 0, why: 'Năm 1960, George Decker dẫn Ingstad đến bãi cỏ có những gò đất lạ.', ref: 'A local man, George Decker' },
+    { t: 'mc', k: 'c:detail', q: 'What does the small stone for making thread show?', o: [['That not all the Vikings there were men.', 'Đúng: “so probably not all the Vikings there were men.”'], ['That the Vikings worked with iron.', 'Sai: việc làm sắt có bằng chứng riêng (một nơi làm sắt); viên đá là dụng cụ kéo sợi.'], ['That the Vikings came in 993.', 'Sai: 993 là năm có bão Mặt Trời; viên đá không cho biết năm nào.']], a: 0, why: 'Theo các nhà khảo cổ, món đồ này cho thấy trong nhóm có cả phụ nữ.', ref: 'not all the Vikings there were men' },
+    { t: 'mc', k: 'c:why', q: 'Why was the Viking trip only a possibility for many years?', o: [['Because it was only in the sagas, and nobody knew where Vinland was.', 'Đúng: “nobody knew where Vinland was, so for years, a Viking trip to America was only a possibility.”'], ['Because the sagas said the Vikings never left Iceland.', 'Sai: ngược lại — các saga kể “adventures at sea” và nhắc đến vùng đất Vinland.'], ['Because Columbus wrote about it.', 'Sai: bài không nói Columbus viết gì về người Viking; ông đến gần 500 năm sau.']], a: 0, why: 'Trước năm 1960, bằng chứng duy nhất là các saga, và không ai biết Vinland ở đâu.', ref: 'nobody knew where Vinland was' },
     { t: 'mc', k: 'c:tf', q: 'True or false? “The scientists found the ring from 993 in every piece of wood from the site.”', o: [['True', 'Sai: họ tìm thấy vòng năm 993 “in three pieces” — chỉ ba mẩu gỗ.'], ['False', 'Đúng: chỉ ba mẩu có vòng năm 993; từ đó họ đếm từng vòng đến năm 1021.']], a: 1, why: 'Không ai biết họ ở lại bao lâu hay đến lần đầu khi nào.', ref: 'In three pieces, they found the ring from 993' },
     { t: 'dict', k: 'c:listen', a: 'The data gave a clear answer: the trees were cut in 1021.', why: 'data /ˈdætə/ hoặc /ˈdeɪtə/ đều đúng. Năm 1021 đọc là “ten twenty-one”.' },
     { t: 'mc', k: 'w:surprising', q: 'The answer came from a ______ place: a storm on the Sun.', o: [['surprising', 'Đúng: surprising = gây ngạc nhiên — mô tả sự việc, nơi chốn.'], ['surprised', 'Sai: surprised = (người) cảm thấy ngạc nhiên; nơi chốn không “cảm thấy” được.'], ['surprise', 'Sai từ loại: surprise chủ yếu là danh từ (It was a big surprise); để mô tả place cần tính từ surprising.']], a: 0, why: 'surprising = gây ngạc nhiên (mô tả sự việc, nơi chốn). surprised = cảm thấy ngạc nhiên (mô tả người).', ref: 'a surprising place' },
@@ -117,7 +122,7 @@ EI.reading({
     { t: 'Britannica — L’Anse aux Meadows', u: 'https://www.britannica.com/place/LAnse-aux-Meadows' },
     { t: 'Medievalists.net — L’Anse aux Meadows site celebrates 50 years since discovery', u: 'https://www.medievalists.net/2010/07/lanse-aux-meadows-site-celebrates-50-years-since-discovery/' }
   ],
-  note: 'Hai nguồn trở lên: năm 1021, bão Mặt Trời năm 993, đếm vòng năm, vết dụng cụ kim loại, Kuitems và Dee của Đại học Groningen (Science News, CBC); câu hỏi chưa có lời đáp về thời gian ở lại và lần đến đầu tiên (Science News, CBC); Helge Ingstad đến năm 1960, George Decker dẫn đường (Parks Canada, Medievalists.net); tám công trình thế kỷ 11 (Parks Canada, UNESCO, Medievalists.net); ba nhà ở (UNESCO, Science News); giống nhà Viking ở Greenland và Iceland (UNESCO; CBC ghi “giống kiến trúc Bắc Âu ở Iceland”); các saga Iceland thế kỷ 13 nhắc Vinland và Leif Erikson (Science News, Britannica, UNESCO); Di sản Thế giới năm 1978 (Britannica; Parks Canada gọi là Di sản UNESCO); nơi người châu Âu sống đầu tiên được biết đến ở châu Mỹ (Britannica, UNESCO). '
+  note: 'RETOLD 2026-12-26: kể lại thành chuyện từ các nguồn đã ghi, không thêm chi tiết ngoài nguồn. Hai nguồn trở lên: năm 1021, bão Mặt Trời năm 993, đếm vòng năm, vết dụng cụ kim loại, Kuitems và Dee của Đại học Groningen (Science News, CBC); câu hỏi chưa có lời đáp về thời gian ở lại và lần đến đầu tiên (Science News, CBC); Helge Ingstad đến năm 1960, George Decker dẫn đường (Parks Canada, Medievalists.net); tám công trình thế kỷ 11 (Parks Canada, UNESCO, Medievalists.net); ba nhà ở (UNESCO, Science News); giống nhà Viking ở Greenland và Iceland (UNESCO; CBC ghi “giống kiến trúc Bắc Âu ở Iceland”); các saga Iceland thế kỷ 13 nhắc Vinland và Leif Erikson (Science News, Britannica, UNESCO); Di sản Thế giới năm 1978 (Britannica; Parks Canada gọi là Di sản UNESCO); nơi người châu Âu sống đầu tiên được biết đến ở châu Mỹ (Britannica, UNESCO). '
     + 'Một nguồn: lò rèn và bốn xưởng (UNESCO); ghim cài áo bằng đồng và vòng quay se sợi, suy ra không phải tất cả là đàn ông (Parks Canada); tám năm khai quật do vợ chồng Ingstad dẫn đầu (Parks Canada); chỉ người Viking dùng dụng cụ kim loại ở đó (CBC); ba trong bốn mẩu gỗ có vòng năm 993 (Science News). Britannica ghi “a large base”; CBC ghi “a small Norse village” — bài viết “a small village” theo CBC và số công trình. Con số 471 năm và “đúng 1.000 năm trước nghiên cứu” là phép tính. Câu “cây mọc thêm một vòng mỗi năm” là kiến thức phổ thông. “Khoảng năm 1000” trước nghiên cứu theo Britannica. Britannica còn cho rằng nơi người Viking gặp châu Mỹ đầu tiên có thể là New Brunswick — bài không nêu.',
   verified: '2026-11-12'
 });

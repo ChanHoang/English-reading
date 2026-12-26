@@ -11,7 +11,7 @@ term|n|/tɜːrm/|a word or a group of words with a special meaning; also a part 
 `);
 
 EI.reading({
-  id: 'a2-p1-47', level: 'A2', pass: 1, n: 47,
+  id: 'a2-p1-47', level: 'A2', pass: 1, n: 47, rev: 2,
   title: 'Eleven Days of Snow and Ice',
   image: { q: '1924 Winter Olympics Chamonix', auto: true },
   topic: 'sport', era: '1924', year: 1924, region: 'France',
@@ -19,63 +19,72 @@ EI.reading({
   targets: ['ski', 'skiing', 'hockey', 'final', 'professional', 'target', 'second', 'term'],
   text: [
     [
+      ["In January 1924, athletes from 16 countries came to Chamonix, a small French town in the mountains.", "Tháng 1 năm 1924, vận động viên từ 16 nước tới Chamonix, một thị trấn nhỏ của Pháp trên núi."],
+      ["There was an “International Sports Week” in the snow.", "Ở đó có một “Tuần lễ Thể thao Quốc tế” trên tuyết."],
+      ["It lasted eleven days, and nobody called it the Winter Olympics.", "Nó kéo dài mười một ngày, và không ai gọi nó là Thế vận hội Mùa đông."],
+      ["Only later, people used a new {term} for it: the first Olympic Winter Games.", "Mãi sau này, người ta mới dùng một cách gọi mới cho nó: Thế vận hội Mùa đông đầu tiên."],
+      ["Why so careful with one {term}?", "Vì sao lại dè dặt với một cách gọi như vậy?"],
+      ["Because Pierre de Coubertin, the man who started the modern Olympics, was not sure that snow and ice were a good idea.", "Vì Pierre de Coubertin, người khởi xướng Thế vận hội hiện đại, không chắc tuyết và băng là một ý hay."],
+      ["In that year, Paris already had the summer Olympics, and winter sports were a small extra before them.", "Năm đó Paris đã có Thế vận hội mùa hè, và các môn mùa đông chỉ là một phần nhỏ thêm vào trước đó."]
+    ],
+    [
+      ["There were 258 athletes: 245 men and only 13 women.", "Có 258 vận động viên: 245 nam và chỉ 13 nữ."],
+      ["The women could only take part in one sport, figure skating.", "Phụ nữ chỉ được dự một môn, trượt băng nghệ thuật."],
+      ["There was also another rule: {professional} players could not take part.", "Còn một quy định nữa: vận động viên chuyên nghiệp không được tham gia."],
+      ["So these were students, workers and other people with normal jobs, and everything happened outside, on real snow and real ice.", "Vì vậy đó là những sinh viên, công nhân và những người có công việc bình thường, và mọi thứ diễn ra ngoài trời, trên tuyết thật và băng thật."]
+    ],
+    [
+      ["The first gold medal went to a skater, Charles Jewtraw from America.", "Huy chương vàng đầu tiên thuộc về một vận động viên trượt băng, Charles Jewtraw của Mỹ."],
+      ["In {skiing}, the star was Thorleif Haug from Norway, who won the long races.", "Trong môn trượt tuyết, ngôi sao là Thorleif Haug của Na Uy, người thắng các cuộc đua đường dài."],
+      ["People from Norway {ski} very well, and everybody knew it before the start.", "Người Na Uy trượt tuyết rất giỏi, và ai cũng biết điều đó từ trước khi thi."],
+      ["There was even a race for soldiers.", "Còn có cả một cuộc đua dành cho lính."],
+      ["The soldiers had to {ski} a long way and then shoot at {targets=target}.", "Những người lính phải trượt tuyết một quãng dài rồi bắn vào bia."],
+      ["Try it: run up a hill, and then hit a small {target} with your heart going boom, boom, boom.", "Thử mà xem: chạy lên một ngọn đồi, rồi bắn trúng một tấm bia nhỏ trong khi tim đang đập thình thịch."]
+    ],
+    [
+      ["Then came the {hockey}.", "Rồi tới môn khúc côn cầu."],
+      ["Canada sent nine men from one club in Toronto, and they were not {professional}, but they were terribly good.", "Canada cử chín người từ một câu lạc bộ ở Toronto, và họ không phải dân chuyên nghiệp, nhưng giỏi kinh khủng."],
+      ["They scored 110 goals in five games.", "Họ ghi 110 bàn trong năm trận."],
+      ["The other teams together scored three.", "Tất cả các đội kia cộng lại ghi được ba bàn."],
+      ["In the {final}, Canada played the United States and won 6–1.", "Trong trận chung kết, Canada gặp Mỹ và thắng 6–1."],
+      ["The {final} was the hardest game for them.", "Trận chung kết là trận khó nhất với họ."],
+      ["One player, Harry Watson, scored 37 goals in Chamonix, and {hockey} fans in Canada still know his name.", "Một cầu thủ, Harry Watson, ghi 37 bàn ở Chamonix, và người hâm mộ khúc côn cầu ở Canada vẫn nhớ tên anh."],
+      ["Canada had only one gold medal in Chamonix, and this was it.", "Canada chỉ có một huy chương vàng ở Chamonix, và chính là nó."],
+      ["There was one more first: the figure skater Cecil Smith was the first woman from Canada at the Olympics.", "Còn một cái đầu tiên nữa: vận động viên trượt băng nghệ thuật Cecil Smith là người phụ nữ đầu tiên của Canada tại Thế vận hội."],
+      ["In the end, Norway finished first in the medal table and Finland {second}.", "Cuối cùng, Na Uy đứng đầu bảng huy chương và Phần Lan đứng thứ hai."]
+    ],
+    [
+      ["But two small stories from Chamonix are even better than the medals.", "Nhưng có hai chuyện nhỏ ở Chamonix còn hay hơn cả huy chương."],
+      ["The first one is about a number.", "Chuyện thứ nhất là về một con số."],
+      ["In {ski} jumping, Haug finished third and got the bronze medal.", "Ở môn nhảy trượt tuyết, Haug về thứ ba và nhận huy chương đồng."],
+      ["Fifty years later, in 1974, a sports historian looked at the old papers and found a mistake.", "Năm mươi năm sau, năm 1974, một nhà sử học thể thao xem lại giấy tờ cũ và tìm ra một lỗi."],
+      ["Somebody had counted wrong, and the real third place belonged to an American, Anders Haugen.", "Ai đó đã tính sai, và vị trí thứ ba thật ra thuộc về một người Mỹ, Anders Haugen."],
+      ["So Haug’s family gave the bronze medal to Haugen, who was then 83 years old.", "Vì vậy gia đình Haug trao tấm huy chương đồng cho Haugen, lúc đó đã 83 tuổi."],
+      ["It was only fifty years late.", "Nó chỉ trễ có năm mươi năm."],
+      ["If you think that your numbers at work are not important, tell this story.", "Nếu bạn nghĩ những con số ở chỗ làm không quan trọng, hãy kể chuyện này."]
+    ],
+    [
+      ["The {second} story is about a girl.", "Chuyện thứ hai là về một cô bé."],
+      ["Sonja Henie from Norway was only 11, and she finished last in figure skating.", "Sonja Henie của Na Uy mới 11 tuổi, và cô về cuối ở môn trượt băng nghệ thuật."],
+      ["Last!", "Cuối cùng!"],
+      ["At the end of the day, there is always one name at the bottom of the list, and it was hers.", "Cuối ngày, lúc nào cũng có một cái tên ở cuối danh sách, và đó là tên cô."],
+      ["Many children would go home and never do it again.", "Nhiều đứa trẻ sẽ về nhà và không bao giờ tập nữa."],
+      ["Four years later, she won the gold medal.", "Bốn năm sau, cô giành huy chương vàng."],
+      ["She won it again in 1932, and again in 1936.", "Cô giành tiếp năm 1932, và lại giành nữa năm 1936."],
+      ["So your first result is not your last.", "Vậy nên kết quả đầu tiên của bạn không phải kết quả cuối cùng."]
+    ],
+    [
       ["Today, the Winter Olympics are one of the biggest sports events in the world.", "Ngày nay, Thế vận hội Mùa đông là một trong những sự kiện thể thao lớn nhất thế giới."],
-      ["But at the start, they did not even have that name.", "Nhưng lúc đầu, chúng thậm chí còn chưa có cái tên đó."],
-      ["In 1924, Paris had the summer Olympics.", "Năm 1924, Paris tổ chức Thế vận hội mùa hè."],
-      ["Before them, from January 25 to February 5, the small French town of Chamonix had an “International Sports Week” in the snow.", "Trước đó, từ 25 tháng 1 đến 5 tháng 2, thị trấn nhỏ Chamonix của Pháp tổ chức “Tuần lễ Thể thao Quốc tế” trên tuyết."],
-      ["Later, people used a new {term} for it: the first Olympic Winter Games.", "Về sau, người ta dùng một thuật ngữ mới cho nó: Thế vận hội Mùa đông lần thứ nhất."],
-      ["The {term} came after the event, not before it.", "Thuật ngữ ấy xuất hiện sau sự kiện, chứ không phải trước."]
-    ],
-    [
-      ["Speed skating, figure skating, {skiing} and ice {hockey} were all there, and the athletes did them outside, on snow and ice from nature.", "Trượt băng tốc độ, trượt băng nghệ thuật, trượt tuyết và khúc côn cầu trên băng đều có mặt, và các vận động viên thi đấu ngoài trời, trên tuyết và băng tự nhiên."],
-      ["There were no big halls with ice inside at that time.", "Thời đó chưa có những nhà thi đấu lớn có băng bên trong."],
-      ["Not everybody wanted winter sports in the Olympics.", "Không phải ai cũng muốn các môn thể thao mùa đông có mặt ở Thế vận hội."],
-      ["Pierre de Coubertin, the man who started the modern Olympics, was not sure about the idea.", "Pierre de Coubertin, người khởi xướng Thế vận hội hiện đại, không chắc về ý tưởng này."],
-      ["But in 1921, the people who ran the Olympics said yes to it.", "Nhưng năm 1921, những người điều hành Thế vận hội đã đồng ý."],
-      ["In Chamonix, 258 athletes from 16 countries took part: 245 men and only 13 women.", "Ở Chamonix có 258 vận động viên từ 16 nước tham gia: 245 nam và chỉ 13 nữ."],
-      ["Women could only take part in one sport, figure skating.", "Phụ nữ chỉ được tham gia một môn, trượt băng nghệ thuật."],
-      ["All the athletes were amateurs: at that time, {professional} players could not take part in the Olympics.", "Tất cả vận động viên đều là nghiệp dư: thời đó, vận động viên chuyên nghiệp không được tham gia Thế vận hội."],
-      ["Today, many {professional} players come to the Games, but in 1924, the rules were very different.", "Ngày nay, nhiều vận động viên chuyên nghiệp đến Thế vận hội, nhưng năm 1924, luật lệ rất khác."]
-    ],
-    [
-      ["The first gold medal went to Charles Jewtraw, an American, in the 500-meter speed skating race.", "Huy chương vàng đầu tiên thuộc về Charles Jewtraw, người Mỹ, ở nội dung trượt băng tốc độ 500 mét."],
-      ["The Finnish skater Clas Thunberg won five medals, and in one race, he came {second}.", "Vận động viên trượt băng người Phần Lan Clas Thunberg đoạt năm huy chương, và ở một cuộc đua, anh về thứ hai."],
-      ["In {skiing}, the star was Thorleif Haug from Norway.", "Ở môn trượt tuyết, ngôi sao là Thorleif Haug của Na Uy."],
-      ["Haug won the long cross-country {skiing} races, and he showed how fast a person can {ski} over long distances.", "Haug thắng các cuộc đua trượt tuyết băng đồng đường dài, và cho thấy con người có thể trượt tuyết nhanh đến mức nào trên những quãng đường dài."],
-      ["Norway and Finland were the best teams in the snow, and in the end, Norway finished first and Finland {second}.", "Na Uy và Phần Lan là những đội mạnh nhất trên tuyết, và cuối cùng Na Uy đứng đầu, Phần Lan về thứ hai."],
-      ["There was also a race for soldiers called the military patrol.", "Còn có một cuộc đua dành cho binh lính gọi là tuần tra quân sự."],
-      ["The soldiers had to {ski} a long way and then shoot at {targets=target}.", "Các binh sĩ phải trượt tuyết một quãng đường dài rồi bắn vào bia."],
-      ["Today, the biathlon is like it: athletes {ski} and stop to shoot at small {targets=target}.", "Ngày nay, môn hai môn phối hợp cũng giống vậy: vận động viên trượt tuyết rồi dừng lại bắn vào những tấm bia nhỏ."]
-    ],
-    [
-      ["The most famous team was the Canadian ice {hockey} team.", "Đội nổi tiếng nhất là đội khúc côn cầu trên băng của Canada."],
-      ["Its nine players came from one club in Toronto, and they were not {professional}: they were students, workers and businessmen.", "Chín cầu thủ của đội đến từ một câu lạc bộ ở Toronto, và họ không phải dân chuyên nghiệp: họ là sinh viên, công nhân và doanh nhân."],
-      ["They won all five of their games, and they scored 110 goals and let in only 3.", "Họ thắng cả năm trận, ghi 110 bàn và chỉ để thủng lưới 3 bàn."],
-      ["In the {final}, Canada played the United States and won 6–1.", "Ở trận chung kết, Canada gặp Mỹ và thắng 6–1."],
-      ["The {final} was the hardest game for them, but they still won easily.", "Trận chung kết là trận khó nhất với họ, nhưng họ vẫn thắng dễ dàng."],
-      ["Their star, Harry Watson, scored 37 goals in Chamonix, and {hockey} fans in Canada still remember his name.", "Ngôi sao của họ, Harry Watson, ghi 37 bàn ở Chamonix, và người hâm mộ khúc côn cầu ở Canada vẫn nhớ tên ông."]
-    ],
-    [
-      ["There was also a strange story in {ski} jumping.", "Còn có một câu chuyện lạ ở môn nhảy cầu trượt tuyết."],
-      ["Haug finished third in it, but 50 years later, in 1974, a man who studied sports history found a mistake in the numbers.", "Haug về thứ ba, nhưng 50 năm sau, năm 1974, một nhà sử học thể thao phát hiện một lỗi trong các con số."],
-      ["The real third place belonged to Anders Haugen, an American.", "Vị trí thứ ba thật sự thuộc về Anders Haugen, một người Mỹ."],
-      ["So Haug’s family gave the bronze medal to Haugen, who was then 83 years old.", "Vì thế gia đình Haug trao huy chương đồng cho Haugen, khi ấy đã 83 tuổi."],
-      ["Canada sent 12 athletes to Chamonix, and the figure skater Cecil Smith was its first woman at the Olympics.", "Canada cử 12 vận động viên đến Chamonix, và vận động viên trượt băng nghệ thuật Cecil Smith là người phụ nữ đầu tiên của nước này dự Thế vận hội."],
-      ["She skated with a partner, Melville Rogers, and Canada finished ninth in the medal table, with one gold.", "Cô trượt đôi cùng Melville Rogers, và Canada xếp thứ chín trên bảng huy chương, với một huy chương vàng."],
-      ["One more athlete in Chamonix later became very famous.", "Một vận động viên khác ở Chamonix về sau trở nên rất nổi tiếng."],
-      ["Sonja Henie, a Norwegian girl, was only 11 years old, and she finished last in figure skating.", "Sonja Henie, một cô bé người Na Uy, mới 11 tuổi, và xếp cuối cùng ở môn trượt băng nghệ thuật."],
-      ["Four years later, she won the gold medal, and she won it again in 1932 and 1936.", "Bốn năm sau, cô đoạt huy chương vàng, và giành lại nó vào năm 1932 và 1936."],
-      ["She was a good example of a simple idea: your first result is not your last.", "Cô là một ví dụ tốt cho một ý đơn giản: kết quả đầu tiên không phải là kết quả cuối cùng."],
-      ["Today, the Winter Olympics have thousands of athletes and more than a hundred events, and women take part in every sport.", "Ngày nay, Thế vận hội Mùa đông có hàng nghìn vận động viên và hơn một trăm nội dung thi đấu, và phụ nữ thi đấu ở mọi môn."],
-      ["It all started with eleven days of snow and ice in a small French town.", "Tất cả bắt đầu từ mười một ngày tuyết và băng ở một thị trấn nhỏ của Pháp."]
+      ["There are more than a hundred events, from {skiing} to {hockey}, {professional} players are welcome, and women are everywhere.", "Có hơn một trăm nội dung, từ trượt tuyết tới khúc côn cầu, vận động viên chuyên nghiệp được chào đón, và phụ nữ có mặt ở khắp nơi."],
+      ["It all began with a sports week that did not know its own name.", "Tất cả bắt đầu từ một tuần lễ thể thao còn chưa biết tên mình là gì."]
     ]
   ],
-  gloss: { de: 'de (trong tên Pierre de Coubertin)', businessmen: 'doanh nhân', jumping: 'ski jumping = nhảy cầu trượt tuyết', belonged: 'thuộc về', bronze: 'đồng (huy chương đồng)', partner: 'bạn diễn, người cùng cặp', skated: 'trượt băng', table: 'bảng (medal table = bảng huy chương)', ninth: 'thứ chín', olympics: 'Thế vận hội', olympic: 'thuộc Thế vận hội', athletes: 'vận động viên', athlete: 'vận động viên', skating: 'môn trượt băng (figure skating = trượt băng nghệ thuật)', skater: 'vận động viên trượt băng', amateurs: 'người nghiệp dư', medal: 'huy chương', medals: 'huy chương', finnish: 'người Phần Lan', norwegian: 'người Na Uy', military: 'quân sự', patrol: 'cuộc tuần tra', shoot: 'bắn', biathlon: 'môn hai môn phối hợp (trượt tuyết và bắn súng)', goals: 'bàn thắng', events: 'nội dung thi đấu' },
+  gloss: { 'de': 'de (trong tên Pierre de Coubertin)', 'jumping': 'ski jumping = nhảy cầu trượt tuyết', 'belonged': 'thuộc về', 'bronze': 'đồng (huy chương đồng)', 'table': 'bảng (medal table = bảng huy chương)', 'olympics': 'Thế vận hội', 'olympic': 'thuộc Thế vận hội', 'athletes': 'vận động viên', 'skating': 'môn trượt băng (figure skating = trượt băng nghệ thuật)', 'skater': 'vận động viên trượt băng', 'medal': 'huy chương', 'medals': 'huy chương', 'shoot': 'bắn', 'goals': 'bàn thắng', 'events': 'nội dung thi đấu' },
   grammar: [['passive', 'people used a new term for it'], ['modals-obligation', 'The soldiers had to ski a long way'], ['modals-obligation', 'professional players could not take part'], ['relative-clauses', 'the man who started the modern Olympics'], ['comparatives', 'The final was the hardest game for them'], ['comparatives', 'one of the biggest sports events in the world'], ['quantifiers', 'only 13 women'], ['past-simple', 'she finished last in figure skating']],
   practiceNote: 'Bài thể thao có nhiều con số và tên riêng, nên phần hiểu bài có câu ghép người/đội với thành tích, câu về luật nghiệp dư thời đó, câu về trận chung kết và câu suy luận từ câu chuyện của Sonja Henie. Từ vựng: ski (danh từ và động từ), skiing, hockey (Anh-Mỹ là khúc côn cầu trên băng), the final, professional (trái nghĩa amateur), target (cũng là “mục tiêu” trong công việc), finish second, term (thuật ngữ). Ngữ pháp: had to, could not, so sánh nhất.',
   practice: [
     { t: 'mc', k: 'c:main', q: 'What is the story mainly about?', o: [['The first Winter Olympics in Chamonix in 1924', 'Đúng: mười một ngày ở Chamonix sau này được gọi là “the first Olympic Winter Games”.'], ['How to learn skiing', 'Sai: trượt tuyết chỉ là một trong các môn thi.'], ['The history of ice hockey in Canada, from 1924 to today', 'Sai: đội khúc côn cầu Canada chỉ là một phần của câu chuyện.']], a: 0, why: 'Bài kể về Thế vận hội Mùa đông đầu tiên ở Chamonix năm 1924.', ref: 'the first Olympic Winter Games' },
-    { t: 'mc', k: 'c:name', q: 'What was the event called in 1924?', o: [['An “International Sports Week”', 'Đúng: năm 1924 nó là “International Sports Week”; tên gọi Thế vận hội Mùa đông có sau.'], ['The Winter Olympics, as it is called today', 'Sai: “The term came after the event, not before it.”'], ['The Paris Games', 'Sai: Paris tổ chức Thế vận hội MÙA HÈ năm đó.']], a: 0, why: 'Ban đầu gọi là “Tuần lễ Thể thao Quốc tế”; tên Thế vận hội Mùa đông có sau.', ref: 'an “International Sports Week” in the snow' },
+    { t: 'mc', k: 'c:name', q: 'What was the event called in 1924?', o: [['An “International Sports Week”', 'Đúng: năm 1924 nó là “International Sports Week”; tên gọi Thế vận hội Mùa đông có sau.'], ['The Winter Olympics, as it is called today', 'Sai: “Only later, people used a new term for it”'], ['The Paris Games', 'Sai: Paris tổ chức Thế vận hội MÙA HÈ năm đó.']], a: 0, why: 'Ban đầu gọi là “Tuần lễ Thể thao Quốc tế”; tên Thế vận hội Mùa đông có sau.', ref: 'an “International Sports Week” in the snow' },
     { t: 'mc', k: 'c:women', q: 'How many women took part, and in which sport?', o: [['13, in figure skating', 'Đúng: chỉ 13 nữ, và họ chỉ được thi môn trượt băng nghệ thuật.'], ['245, in skiing', 'Sai: 245 là số vận động viên nam.'], ['16, in ice hockey and skiing', 'Sai: 16 là số quốc gia tham gia.']], a: 0, why: '13 nữ, chỉ ở môn trượt băng nghệ thuật.', ref: 'only 13 women' },
     { t: 'match', k: 'c:athletes', q: 'Match each athlete or team with the result.', pairs: [['Charles Jewtraw', 'the first gold medal'], ['Canadian hockey team', '110 goals and only 3 let in'], ['Thorleif Haug', 'the star of skiing'], ['Sonja Henie', 'last in 1924, gold four years later']], why: 'Đoạn 3, 4 và 5.' },
     { t: 'mc', k: 'c:tf', q: 'True or false? “In 1974, Anders Haugen gave his bronze medal to Thorleif Haug’s family.”', o: [['True', 'Sai: đảo ngược — gia đình Haug trao huy chương đồng cho HAUGEN, khi ông đã 83 tuổi.'], ['False', 'Đúng: người ta phát hiện sai sót, và hạng ba thật sự thuộc về Haugen.']], a: 1, why: 'Tất cả là nghiệp dư; dân chuyên nghiệp không được tham gia.', ref: 'So Haug’s family gave the bronze medal to Haugen, who was then 83 years old' },
@@ -99,6 +108,6 @@ EI.reading({
   sources: [
     { t: 'The Canadian Encyclopedia — Canada at the 1924 Olympic Winter Games', u: 'https://thecanadianencyclopedia.ca/en/article/canada-at-the-1924-olympic-winter-games' }
   ],
-  note: 'Theo The Canadian Encyclopedia (một nguồn): 25/1–5/2/1924 ở Chamonix; gọi là “International Sports Week”, mừng Thế vận hội Paris cùng năm; sau này mới gọi là Thế vận hội Mùa đông thứ nhất; năm 1921 Đại hội Olympic bỏ phiếu ủng hộ dù Coubertin còn băn khoăn; 258 vận động viên, 16 nước, 245 nam, 13 nữ; nữ chỉ thi trượt băng nghệ thuật; Charles Jewtraw (Mỹ) đoạt vàng đầu tiên, 500 m; Clas Thunberg (Phần Lan) năm huy chương; Thorleif Haug (Na Uy) thống trị trượt tuyết Bắc Âu; đội Canada chín người từ Granite Club Toronto, thắng cả năm trận, 110–3, chung kết thắng Mỹ 6–1; Harry Watson ghi 37 bàn; Sonja Henie 11 tuổi xếp cuối, vàng năm 1928. Thêm từ nguồn: Canada cử 12 vận động viên; Cecil Smith là nữ vận động viên Olympic đầu tiên của Canada, trượt đôi với Melville Rogers; Canada xếp thứ 9, một vàng. Kiến thức phổ thông, không lấy từ nguồn trên: chuyện huy chương đồng nhảy cầu (Haug về thứ ba; năm 1974 phát hiện lỗi tính điểm; Anders Haugen, 83 tuổi, nhận huy chương từ gia đình Haug); vận động viên chuyên nghiệp không được dự Thế vận hội thời đó; Thunberg có một huy chương bạc; Haug thắng các cuộc đua đường dài; Na Uy đứng đầu bảng huy chương, Phần Lan thứ hai; cuộc đua tuần tra quân sự (trượt tuyết và bắn) giống môn biathlon ngày nay; cầu thủ Canada là sinh viên, công nhân, doanh nhân; Henie đoạt vàng tiếp năm 1932, 1936; Thế vận hội Mùa đông ngày nay có hơn một trăm nội dung.',
+  note: 'RETOLD 2026-12-26: kể lại thành chuyện từ các nguồn đã ghi, không thêm chi tiết ngoài nguồn. Theo The Canadian Encyclopedia (một nguồn): 25/1–5/2/1924 ở Chamonix; gọi là “International Sports Week”, mừng Thế vận hội Paris cùng năm; sau này mới gọi là Thế vận hội Mùa đông thứ nhất; năm 1921 Đại hội Olympic bỏ phiếu ủng hộ dù Coubertin còn băn khoăn; 258 vận động viên, 16 nước, 245 nam, 13 nữ; nữ chỉ thi trượt băng nghệ thuật; Charles Jewtraw (Mỹ) đoạt vàng đầu tiên, 500 m; Clas Thunberg (Phần Lan) năm huy chương; Thorleif Haug (Na Uy) thống trị trượt tuyết Bắc Âu; đội Canada chín người từ Granite Club Toronto, thắng cả năm trận, 110–3, chung kết thắng Mỹ 6–1; Harry Watson ghi 37 bàn; Sonja Henie 11 tuổi xếp cuối, vàng năm 1928. Thêm từ nguồn: Canada cử 12 vận động viên; Cecil Smith là nữ vận động viên Olympic đầu tiên của Canada, trượt đôi với Melville Rogers; Canada xếp thứ 9, một vàng. Kiến thức phổ thông, không lấy từ nguồn trên: chuyện huy chương đồng nhảy cầu (Haug về thứ ba; năm 1974 phát hiện lỗi tính điểm; Anders Haugen, 83 tuổi, nhận huy chương từ gia đình Haug); vận động viên chuyên nghiệp không được dự Thế vận hội thời đó; Thunberg có một huy chương bạc; Haug thắng các cuộc đua đường dài; Na Uy đứng đầu bảng huy chương, Phần Lan thứ hai; cuộc đua tuần tra quân sự (trượt tuyết và bắn) giống môn biathlon ngày nay; cầu thủ Canada là sinh viên, công nhân, doanh nhân; Henie đoạt vàng tiếp năm 1932, 1936; Thế vận hội Mùa đông ngày nay có hơn một trăm nội dung.',
   verified: '2026-11-13'
 });

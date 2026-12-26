@@ -7,7 +7,7 @@ deal|v|/diːl/|(used with “with”) to do what is needed to solve a problem or
 `);
 
 EI.reading({
-  id: 'a2-p1-53', level: 'A2', pass: 1, n: 53,
+  id: 'a2-p1-53', level: 'A2', pass: 1, n: 53, rev: 2,
   title: 'Two Wheels, Three Wheels',
   image: { q: 'Benz Patent-Motorwagen', auto: true },
   topic: 'engineering', era: '1885–1888', year: 1885, region: 'Germany',
@@ -15,70 +15,77 @@ EI.reading({
   targets: ['motorcycle', 'wheel', 'forward', 'deal'],
   text: [
     [
-      ["Today, there are millions of cars and {motorcycles=motorcycle} on the roads of Vietnam.", "Ngày nay, trên đường phố Việt Nam có hàng triệu ô tô và xe máy."],
-      ["But the first ones were very different.", "Nhưng những chiếc đầu tiên thì rất khác."],
-      ["Two of their early stories come from the south-west of Germany, in the 1880s.", "Hai câu chuyện đầu tiên của chúng đến từ vùng tây nam nước Đức, vào những năm 1880."]
+      ["Karl Benz woke up on an August morning in 1888, and his wife was not there.", "Karl Benz thức dậy vào một buổi sáng tháng Tám năm 1888, và vợ ông không có ở nhà."],
+      ["His two sons were not there, and his new car was not there either.", "Hai con trai không có, và chiếc xe mới của ông cũng không."],
+      ["There was only a note that said they were going to visit her mother.", "Chỉ có một mẩu giấy viết rằng họ đi thăm mẹ bà."],
+      ["To understand this note, we must go back three years.", "Để hiểu mẩu giấy này, ta phải quay lại ba năm trước."]
     ],
     [
-      ["In 1885, two German engineers, Gottlieb Daimler and Wilhelm Maybach, wanted to test a small new engine.", "Năm 1885, hai kỹ sư người Đức, Gottlieb Daimler và Wilhelm Maybach, muốn thử một động cơ nhỏ mới."],
-      ["They put it on a wooden machine with two {wheels=wheel}, and they called it the “Reitwagen,” or “riding car.”", "Họ đặt nó lên một cỗ máy bằng gỗ có hai bánh, và gọi nó là “Reitwagen”, tức “xe để cưỡi”."],
-      ["Today, many people call it the first {motorcycle} with a petrol engine.", "Ngày nay, nhiều người gọi nó là chiếc mô tô chạy xăng đầu tiên."],
-      ["Its {wheels=wheel} were made of wood with iron on the outside.", "Bánh xe làm bằng gỗ, bọc sắt bên ngoài."],
-      ["There were two small {wheels=wheel} at the sides, so the machine did not fall over.", "Có hai bánh nhỏ ở hai bên để cỗ máy không bị đổ."],
-      ["On November 10, 1885, Daimler’s son Paul, who was 17, rode it from Cannstatt to Untertürkheim and back.", "Ngày 10 tháng 11 năm 1885, Paul, con trai 17 tuổi của Daimler, cưỡi nó từ Cannstatt đến Untertürkheim rồi quay về."],
-      ["The ride was only a few kilometers, and the speed was about 12 kilometers an hour.", "Chuyến đi chỉ vài cây số, và tốc độ khoảng 12 km/giờ."],
-      ["It was not a nice ride: a very hot part of the engine was under the seat.", "Đó không phải chuyến đi dễ chịu: một bộ phận rất nóng của động cơ nằm ngay dưới yên."],
-      ["On the way back, the seat caught fire!", "Trên đường về, cái yên bốc cháy!"],
-      ["Soon after that, Daimler stopped working on it because he wanted to build cars with four {wheels=wheel}.", "Ít lâu sau, Daimler ngừng làm nó vì ông muốn chế tạo xe bốn bánh."],
-      ["The real Reitwagen was lost in a fire in 1903, but there are copies of it today.", "Chiếc Reitwagen thật bị mất trong một vụ cháy năm 1903, nhưng ngày nay vẫn còn các bản sao."]
+      ["Cars and {motorcycles=motorcycle} are everywhere today.", "Ngày nay ô tô và xe máy có ở khắp nơi."],
+      ["Two of their early stories come from the south-west of Germany.", "Hai câu chuyện thuở đầu của chúng đến từ tây nam nước Đức."],
+      ["In 1885, two engineers, Gottlieb Daimler and Wilhelm Maybach, wanted to test a small new engine.", "Năm 1885, hai kỹ sư Gottlieb Daimler và Wilhelm Maybach muốn thử một động cơ nhỏ mới."],
+      ["They put it on a wooden machine with two {wheels=wheel}.", "Họ lắp nó lên một cỗ máy bằng gỗ có hai bánh."],
+      ["Its {wheels=wheel} were made of wood, with iron on the outside.", "Bánh xe làm bằng gỗ, bọc sắt bên ngoài."],
+      ["There was one more small {wheel} on each side, so it did not fall over.", "Mỗi bên có thêm một bánh nhỏ để xe không đổ."],
+      ["Today, many people call it the first {motorcycle} with a petrol engine.", "Ngày nay, nhiều người gọi nó là chiếc xe máy đầu tiên chạy bằng động cơ xăng."],
+      ["On November 10, Daimler’s son Paul, who was 17, rode it to the next town and back.", "Ngày 10 tháng 11, con trai của Daimler là Paul, 17 tuổi, lái nó sang thị trấn bên cạnh rồi quay về."],
+      ["The speed was about 12 kilometers an hour, and a very hot part of the engine was right under the seat.", "Tốc độ khoảng 12 ki-lô-mét một giờ, và một bộ phận rất nóng của động cơ nằm ngay dưới yên."],
+      ["On the way back, the seat caught fire.", "Trên đường về, cái yên bốc cháy."],
+      ["Paul probably remembered that ride for a long time.", "Có lẽ Paul nhớ chuyến đi đó rất lâu."],
+      ["His father soon decided that four {wheels=wheel} were better.", "Chẳng bao lâu, cha anh quyết định rằng bốn bánh thì tốt hơn."],
+      ["Its name was the Reitwagen, the “riding car”.", "Tên của nó là Reitwagen, “xe cưỡi”."],
+      ["The real Reitwagen was lost in a fire in 1903.", "Chiếc Reitwagen thật mất trong một vụ cháy năm 1903."]
     ],
     [
-      ["Not far away, in Mannheim, Karl Benz built a car with three {wheels=wheel}, and in 1886, he got a patent for it.", "Cách đó không xa, ở Mannheim, Karl Benz chế tạo một chiếc ô tô ba bánh, và năm 1886, ông được cấp bằng sáng chế cho nó."],
+      ["In the city of Mannheim, Karl Benz built a car with three {wheels=wheel}, and in 1886, he got a patent for it.", "Ở thành phố Mannheim, Karl Benz đóng một chiếc xe ba bánh, và năm 1886, ông có bằng sáng chế cho nó."],
       ["But Karl was not sure about his invention.", "Nhưng Karl không chắc chắn về phát minh của mình."],
-      ["His wife, Bertha, wanted to show that the car was good for everyday use.", "Vợ ông, Bertha, muốn chứng tỏ rằng chiếc xe dùng tốt cho đời sống hằng ngày."],
-      ["Early on the morning of August 5, 1888, she took the car with her two sons, Eugen, 15, and Richard, 13.", "Sáng sớm ngày 5 tháng 8 năm 1888, bà lấy chiếc xe đi cùng hai con trai, Eugen 15 tuổi và Richard 13 tuổi."],
+      ["His wife Bertha was.", "Vợ ông, Bertha, thì chắc."],
+      ["She wanted to show that the car was good for everyday use, so somebody had to use it.", "Bà muốn chứng minh rằng chiếc xe dùng tốt hằng ngày, nên phải có người dùng nó."],
+      ["On August 5, 1888, before the sun was up, she took the car with her two sons, Eugen, 15, and Richard, 13.", "Ngày 5 tháng 8 năm 1888, trước khi mặt trời mọc, bà lấy xe đi cùng hai con trai, Eugen 15 tuổi và Richard 13 tuổi."],
       ["She did not tell Karl.", "Bà không nói với Karl."],
-      ["She only left a note that said they were going to visit her mother in Pforzheim, about 100 kilometers away.", "Bà chỉ để lại một mẩu giấy nói rằng họ đi thăm mẹ bà ở Pforzheim, cách đó khoảng 100 km."],
-      ["Karl thought that they went by train, and he only understood what really happened later that day.", "Karl tưởng họ đi tàu hỏa, và mãi đến cuối ngày hôm đó ông mới hiểu chuyện gì đã thật sự xảy ra."]
+      ["Her mother lived in Pforzheim, about 100 kilometers away, and no car had ever made such a long trip.", "Mẹ bà sống ở Pforzheim, cách khoảng 100 ki-lô-mét, và chưa từng có chiếc ô tô nào đi xa như vậy."],
+      ["Karl read the note and thought that they went by train.", "Karl đọc mẩu giấy và nghĩ họ đi bằng tàu hỏa."]
     ],
     [
-      ["On the way, there were many problems, and Bertha {dealt=deal} with them herself.", "Dọc đường có rất nhiều trục trặc, và Bertha tự mình xử lý."],
-      ["The car had no petrol tank, so she bought fuel at a pharmacy in Wiesloch, where people usually bought it to clean things.", "Chiếc xe không có bình xăng, nên bà mua nhiên liệu ở một hiệu thuốc tại Wiesloch, nơi người ta thường mua nó để tẩy rửa đồ đạc."],
-      ["Today, people call that pharmacy the first petrol station in the world.", "Ngày nay, người ta gọi hiệu thuốc ấy là trạm xăng đầu tiên trên thế giới."],
-      ["Later, she bought more fuel in other towns, for example in Bruchsal.", "Về sau, bà mua thêm nhiên liệu ở các thị trấn khác, ví dụ ở Bruchsal."],
-      ["When a fuel pipe was blocked, she cleaned it with the pin from her hat.", "Khi một ống nhiên liệu bị tắc, bà thông nó bằng chiếc ghim cài mũ."],
-      ["She used her garter to fix a problem with an electric wire.", "Bà dùng nịt bít tất để sửa một chỗ hỏng ở dây điện."],
-      ["A blacksmith fixed the chain, and a shoemaker put new leather on the brakes.", "Một người thợ rèn sửa sợi xích, và một người thợ giày bọc da mới cho phanh."],
-      ["The engine was not strong enough for big hills, so the boys got out and pushed the car {forward}.", "Động cơ không đủ khỏe để leo những con dốc lớn, nên hai cậu con trai xuống xe đẩy xe về phía trước."],
-      ["The engine also needed a lot of water, and they got it from pubs and small rivers on the way.", "Động cơ cũng cần nhiều nước, và họ lấy nước ở các quán rượu và những con suối dọc đường."],
-      ["The {wheels=wheel} did not have air in them.", "Bánh xe không có hơi."],
-      ["The back ones had iron on the outside, and the front one was made of hard rubber.", "Hai bánh sau bọc sắt bên ngoài, còn bánh trước làm bằng cao su đặc."]
+      ["On the road, there was one problem after another, and Bertha {dealt=deal} with them herself.", "Trên đường, hết rắc rối này tới rắc rối khác, và Bertha tự mình giải quyết."],
+      ["The car needed fuel, but there were no petrol stations in the world.", "Xe cần nhiên liệu, nhưng trên thế giới chưa có trạm xăng nào."],
+      ["So she went to a pharmacy in Wiesloch, where people bought the same liquid to clean their clothes.", "Vì vậy bà vào một hiệu thuốc ở Wiesloch, nơi người ta mua chính chất lỏng đó để tẩy quần áo."],
+      ["Today, people call it the first petrol station in the world.", "Ngày nay, người ta gọi đó là trạm xăng đầu tiên trên thế giới."],
+      ["When a fuel pipe was blocked, she cleaned it with the pin from her hat.", "Khi ống nhiên liệu bị tắc, bà thông nó bằng chiếc ghim cài mũ."],
+      ["When there was a problem with an electric wire, she used her garter.", "Khi một sợi dây điện có vấn đề, bà dùng tới chiếc nịt bít tất."],
+      ["A shoemaker put new leather on the brakes, and the water for the engine came from pubs and small rivers.", "Một người thợ giày thay miếng da mới cho phanh, và nước cho động cơ thì lấy từ quán rượu và suối nhỏ."],
+      ["Then came the hills.", "Rồi tới những con dốc."],
+      ["The engine was too weak for them, so the boys got out and pushed the car {forward}.", "Động cơ quá yếu, nên hai cậu con trai xuống xe và đẩy xe lên phía trước."]
     ],
     [
-      ["In the evening, they arrived in Pforzheim, and Bertha sent a telegram to Karl to tell him that they were safe.", "Đến tối, họ tới Pforzheim, và Bertha gửi điện tín cho Karl báo rằng họ an toàn."],
-      ["After the trip, she told Karl that the car needed another gear for hills, and he added one.", "Sau chuyến đi, bà nói với Karl rằng chiếc xe cần thêm một số để leo dốc, và ông đã thêm vào."],
-      ["Her trip was a big step {forward} for the car, and after it, Karl believed more in his invention.", "Chuyến đi của bà là một bước tiến lớn cho ô tô, và sau chuyến đi, Karl tin tưởng hơn vào phát minh của mình."],
-      ["Some writers say that in less than ten years, his company was the biggest car company in the world.", "Một số tác giả nói rằng chỉ trong mười năm, công ty của ông đã là hãng ô tô lớn nhất thế giới."]
+      ["In the evening, they arrived in Pforzheim.", "Buổi tối, họ tới Pforzheim."],
+      ["Bertha sent Karl a telegram to tell him that they were safe.", "Bertha gửi cho Karl một bức điện báo rằng họ an toàn."],
+      ["By then, he knew.", "Lúc đó thì ông đã biết."],
+      ["What do you say to your wife after a day like that?", "Bạn nói gì với vợ mình sau một ngày như vậy?"],
+      ["We do not know, but we know what she told him: the car needed another gear for hills.", "Ta không biết, nhưng ta biết bà nói gì với ông: xe cần thêm một số nữa để leo dốc."],
+      ["He added one.", "Ông lắp thêm một số."],
+      ["After that trip, Karl believed in his car, and it was a big step {forward}.", "Sau chuyến đi đó, Karl tin vào chiếc xe của mình, và đó là một bước tiến lớn."],
+      ["Some writers say that in less than ten years, his company was the biggest car company in the world.", "Một số tác giả viết rằng chưa đầy mười năm sau, công ty của ông là hãng xe lớn nhất thế giới."]
     ],
     [
-      ["So the next time you ride a {motorcycle}, remember Paul Daimler on his hot seat.", "Vậy lần tới khi bạn đi xe máy, hãy nhớ đến Paul Daimler trên chiếc yên nóng."],
-      ["And when you sit in a car, remember Bertha Benz with her hat pin.", "Và khi ngồi trên ô tô, hãy nhớ đến Bertha Benz với chiếc ghim cài mũ."],
-      ["In a factory, too, a good engineer does not wait for somebody else when there is a problem.", "Trong nhà máy cũng vậy, một kỹ sư giỏi không chờ người khác khi có trục trặc."],
-      ["Like Bertha, a good engineer looks at the problem, {deals=deal} with it and moves {forward}.", "Giống như Bertha, một kỹ sư giỏi nhìn vào vấn đề, xử lý nó và tiến về phía trước."]
+      ["So when you ride a {motorcycle}, think of Paul on his hot seat.", "Vậy khi bạn đi xe máy, hãy nghĩ tới Paul trên cái yên nóng."],
+      ["And when something breaks on a long day at work, think of Bertha.", "Và khi có thứ gì hỏng trong một ngày làm việc dài, hãy nghĩ tới Bertha."],
+      ["She did not wait for the engineer.", "Bà không chờ kỹ sư."],
+      ["A person like that looks at the problem, {deals=deal} with it and moves {forward}, with a hat pin if she has to.", "Một người như vậy nhìn vào vấn đề, giải quyết nó và đi tiếp, bằng ghim cài mũ nếu cần."]
     ]
   ],
-  gloss: { tank: 'bình (chứa)', patent: 'bằng sáng chế', pharmacy: 'hiệu thuốc', fuel: 'nhiên liệu', pipe: 'ống', blocked: 'bị tắc', pin: 'ghim', garter: 'nịt bít tất', wire: 'dây (điện)', blacksmith: 'thợ rèn', chain: 'sợi xích', shoemaker: 'thợ giày', leather: 'da (thuộc)', brakes: 'phanh', rubber: 'cao su', telegram: 'điện tín', gear: 'số (của xe)', iron: 'sắt', reitwagen: 'Reitwagen (tiếng Đức: xe để cưỡi)' },
+  gloss: { 'patent': 'bằng sáng chế', 'pharmacy': 'hiệu thuốc', 'fuel': 'nhiên liệu', 'pipe': 'ống', 'blocked': 'bị tắc', 'pin': 'ghim', 'garter': 'nịt bít tất', 'wire': 'dây (điện)', 'shoemaker': 'thợ giày', 'leather': 'da (thuộc)', 'brakes': 'phanh', 'telegram': 'điện tín', 'gear': 'số (của xe)', 'iron': 'sắt', 'reitwagen': 'Reitwagen (tiếng Đức: xe để cưỡi)' },
   grammar: [['past-simple', 'she took the car with her two sons'], ['passive', 'Its wheels were made of wood'], ['passive', 'The real Reitwagen was lost in a fire in 1903'], ['passive', 'When a fuel pipe was blocked'], ['relative-clauses', 'Daimler’s son Paul, who was 17'], ['relative-clauses', 'a note that said they were going to visit her mother'], ['linking', 'so the boys got out and pushed the car forward'], ['comparatives', 'the biggest car company in the world'], ['purpose-and-patterns', 'to tell him that they were safe']],
   practiceNote: 'Bài kỹ thuật kể hai “lần đầu”: chiếc mô tô Reitwagen (1885) và chuyến đi dài của Bertha Benz (1888). Phần hiểu bài hỏi về các trục trặc và cách Bertha xử lý (ghép vấn đề với cách sửa), và phân biệt hai chiếc xe (hai bánh / ba bánh). Từ vựng: motorcycle, wheel, forward (push forward, a step forward), deal with (dealt — bất quy tắc). Ngữ pháp: bị động were made / was lost / was blocked, mệnh đề quan hệ who/that, so + kết quả.',
   practice: [
     { t: 'mc', k: 'c:main', q: 'What is the story mainly about?', o: [['An early motorcycle and the first long trip in a car', 'Đúng: chiếc Reitwagen năm 1885 và chuyến đi của Bertha Benz năm 1888.'], ['How to repair a modern motorcycle and a car at home', 'Sai: bài kể chuyện thế kỷ 19, không hướng dẫn sửa xe.'], ['The history of trains in Germany', 'Sai: tàu hỏa chỉ là thứ Karl tưởng gia đình mình đã đi.']], a: 0, why: 'Bài kể về chiếc Reitwagen (1885) và chuyến đi của Bertha Benz (1888).', ref: 'Two of their early stories come from the south-west of Germany' },
     { t: 'mc', k: 'c:reitwagen', q: 'Why did Daimler and Maybach build the Reitwagen?', o: [['To test a small new engine', 'Đúng: “wanted to test a small new engine.”'], ['To win a race', 'Sai: bài không nhắc đến cuộc đua nào.'], ['To sell it to Karl Benz', 'Sai: Benz tự làm xe riêng ở Mannheim.']], a: 0, why: 'Họ muốn thử một động cơ nhỏ mới.', ref: 'wanted to test a small new engine' },
-    { t: 'mc', k: 'c:seat', q: 'What happened to Paul Daimler’s seat?', o: [['It caught fire because a hot part of the engine was under it.', 'Đúng: “a very hot part of the engine was under the seat, and… the seat caught fire!”'], ['It was lost in a big fire in 1903, and nobody has found it since.', 'Sai: năm 1903 cả chiếc Reitwagen thật mất trong một vụ cháy; còn yên xe của Paul bốc cháy ngay trên đường về năm 1885.'], ['It was made of iron.', 'Sai: sắt bọc ngoài bánh xe gỗ, không phải yên.']], a: 0, why: 'Bộ phận nóng của động cơ nằm dưới yên; trên đường về, yên bốc cháy.', ref: 'the seat caught fire' },
+    { t: 'mc', k: 'c:seat', q: 'What happened to Paul Daimler’s seat?', o: [['It caught fire because a hot part of the engine was under it.', 'Đúng: “a very hot part of the engine was right under the seat. … the seat caught fire.”'], ['It was lost in a big fire in 1903, and nobody has found it since.', 'Sai: năm 1903 cả chiếc Reitwagen thật mất trong một vụ cháy; còn yên xe của Paul bốc cháy ngay trên đường về năm 1885.'], ['It was made of iron.', 'Sai: sắt bọc ngoài bánh xe gỗ, không phải yên.']], a: 0, why: 'Bộ phận nóng của động cơ nằm dưới yên; trên đường về, yên bốc cháy.', ref: 'the seat caught fire' },
     { t: 'mc', k: 'c:wheels', q: 'How many wheels did Karl Benz’s car have?', o: [['Three', 'Đúng: “Karl Benz built a car with three wheels”.'], ['Two', 'Sai: hai bánh chính là chiếc Reitwagen của Daimler.'], ['Four', 'Sai: xe bốn bánh là thứ Daimler muốn làm sau Reitwagen.']], a: 0, why: 'Karl Benz chế tạo xe ba bánh (Reitwagen có hai bánh chính và hai bánh nhỏ bên hông).', ref: 'Karl Benz built a car with three wheels' },
-    { t: 'mc', k: 'c:why-trip', q: 'Why did Bertha take the car on a long trip?', o: [['To show that the car was good for everyday use', 'Đúng: “Bertha, wanted to show that the car was good for everyday use.”'], ['To sell the car in Pforzheim', 'Sai: bà đi thăm mẹ, không đi bán xe.'], ['Because the trains were not working', 'Sai: Karl TƯỞNG họ đi tàu; bài không nói tàu ngừng chạy.']], a: 0, why: 'Bà muốn chứng tỏ chiếc xe dùng được hằng ngày.', ref: 'wanted to show that the car was good for everyday use' },
+    { t: 'mc', k: 'c:why-trip', q: 'Why did Bertha take the car on a long trip?', o: [['To show that the car was good for everyday use', 'Đúng: “She wanted to show that the car was good for everyday use”'], ['To sell the car in Pforzheim', 'Sai: bà đi thăm mẹ, không đi bán xe.'], ['Because the trains were not working', 'Sai: Karl TƯỞNG họ đi tàu; bài không nói tàu ngừng chạy.']], a: 0, why: 'Bà muốn chứng tỏ chiếc xe dùng được hằng ngày.', ref: 'wanted to show that the car was good for everyday use' },
     { t: 'match', k: 'c:fixes', q: 'Match each problem with how it was fixed.', pairs: [['no petrol tank', 'fuel from a pharmacy'], ['a blocked fuel pipe', 'the pin from her hat'], ['a problem with an electric wire', 'her garter'], ['steep hills', 'the boys pushed the car']], why: 'Đoạn 4.' },
     { t: 'mc', k: 'c:tf', q: 'True or false? “Karl Benz did not know about the trip when it started.”', o: [['True', 'Đúng: bà không nói với Karl, chỉ để lại mẩu giấy.'], ['False', 'Sai: câu này đúng với bài. Bà không nói với Karl, chỉ để lại mẩu giấy.']], a: 0, why: 'Bà không nói với Karl, chỉ để lại mẩu giấy.', ref: 'She did not tell Karl' },
-    { t: 'mc', k: 'c:after', q: 'What did Karl add to the car after the trip?', o: [['Another gear for hills', 'Đúng: Bertha nói xe cần thêm một số để leo dốc, “and he added one.”'], ['Two small wheels at the sides', 'Sai: hai bánh nhỏ hai bên là của chiếc Reitwagen (1885), để nó không đổ; thứ Karl thêm sau chuyến đi của Bertha là một số để leo dốc.'], ['A bigger seat', 'Sai: chiếc yên bị cháy là của Reitwagen, không phải xe của Benz.']], a: 0, why: 'Bertha nói xe cần thêm một số để leo dốc, và Karl thêm vào.', ref: 'the car needed another gear for hills' },
+    { t: 'mc', k: 'c:after', q: 'What did Karl add to the car after the trip?', o: [['Another gear for hills', 'Đúng: Bertha nói xe cần thêm một số để leo dốc, “He added one.”'], ['Two small wheels at the sides', 'Sai: hai bánh nhỏ hai bên là của chiếc Reitwagen (1885), để nó không đổ; thứ Karl thêm sau chuyến đi của Bertha là một số để leo dốc.'], ['A bigger seat', 'Sai: chiếc yên bị cháy là của Reitwagen, không phải xe của Benz.']], a: 0, why: 'Bertha nói xe cần thêm một số để leo dốc, và Karl thêm vào.', ref: 'the car needed another gear for hills' },
     { t: 'dict', k: 'c:listen', a: 'But Karl was not sure about his invention.', why: 'sure /ʃʊr/; invention /ɪnˈvenʃn/, nhấn âm 2.' },
     { t: 'mc', k: 'w:motorcycle', q: 'Many people in Hanoi go to work by ______.', o: [['motorcycle', 'Đúng: by motorcycle = bằng xe máy.'], ['a motorcycle', 'Sai: sau by chỉ phương tiện không dùng a (by car, by motorcycle); có a thì nói on a motorcycle.'], ['wheel', 'Sai: wheel = bánh xe (một bộ phận); sau by cần tên phương tiện (by motorcycle, by bus).']], a: 0, why: 'by motorcycle = bằng xe máy (không có a/the).', ref: 'ride a motorcycle' },
     { t: 'mc', k: 'w:wheel', q: 'A bike has two ______: one at the front and one at the back.', o: [['wheels', 'Đúng: wheel = bánh xe — xe đạp có bánh trước và bánh sau.'], ['seats', 'Sai: xe đạp thường có một yên, không phải một trước một sau.'], ['engines', 'Sai: xe đạp không có động cơ.']], a: 0, why: 'wheel = bánh xe.', ref: 'a car with three wheels' },
@@ -101,6 +108,6 @@ EI.reading({
     { t: 'German Patent and Trade Mark Office (DPMA) — Bertha Benz', u: 'https://web.archive.org/web/20260313134100/https://dpma.de/english/our_office/publications/ingeniouswomen/berthabenz_1/index.html' },
     { t: 'Amusing Planet — Bertha Benz’s Historic Car Ride', u: 'https://www.amusingplanet.com/2021/11/bertha-benzs-historic-car-ride.html' }
   ],
-  note: 'Reitwagen: Hagley — ngày 10/11/1885, Paul con trai 17 tuổi của Gottlieb Daimler, Cannstatt đến Untertürkheim và quay về, khung và bánh bằng gỗ, là xe thử để chứng minh động cơ chạy được; automotivehistory.org — Maybach cùng thiết kế, bánh gỗ có mặt sắt và hai bánh phụ có lò xo để giữ thăng bằng, tốc độ 3,1–7,5 mph (≈5–12 km/h), yên bốc cháy vì bộ đánh lửa ống nóng ngay bên dưới, năm 1886 Daimler chuyển sang xe bốn bánh, bản gốc cháy năm 1903, còn nhiều bản sao; Catawiki — 3 km, 12 km/h, bánh xe gỗ bọc sắt, hai bánh nhỏ hai bên, yên cháy trên đường về, cháy kho Cannstatt năm 1903. “Mô tô chạy xăng đầu tiên” là cách gọi phổ biến (kiến thức phổ thông). Bertha Benz: DPMA — 5/8/1888, rời Mannheim trước bình minh, Pforzheim cách khoảng 100 km, hai con Eugen (15) và Richard (13), Carl không biết trước, xe ba bánh Patent-Motorwagen số 3, bằng sáng chế DE 37435 năm 1886, Carl không chắc về phát minh, bà muốn chứng minh xe dùng được hằng ngày, mua ligroin (chất tẩy rửa) ở hiệu thuốc Wiesloch — “trạm xăng đầu tiên thế giới”, ghim mũ thông ống nhiên liệu, nịt bít tất sửa đánh lửa, thợ rèn sửa xích, thợ giày thay da má phanh, lấy nước làm mát ở giếng, quán rượu, mương, đôi khi đẩy xe lên dốc, chuyến đi giúp Carl tự tin hơn, bà đề nghị thêm số và Carl làm theo; Amusing Planet — để lại mẩu giấy nói đi thăm mẹ, Karl tưởng họ đi tàu và đến cuối ngày mới biết, đổ thêm nhiên liệu ở Wiesloch, Langenbrücken và Bruchsal, xe không có bình xăng (4,5 lít trong bộ chế hòa khí), động cơ không đủ khỏe cho dốc cao nên mọi người đẩy, lấy nước ở quán rượu và suối, bánh sau bọc vành sắt, bánh trước cao su đặc, đến Pforzheim lúc chạng vạng và đánh điện báo an toàn, Karl thêm số thấp để leo dốc, trong mười năm Benz & Cie “được cho là” hãng ô tô lớn nhất thế giới. Hàng triệu ô tô và xe máy ở Việt Nam: kiến thức phổ thông.',
+  note: 'RETOLD 2026-12-26: kể lại thành chuyện từ các nguồn đã ghi, không thêm chi tiết ngoài nguồn. Reitwagen: Hagley — ngày 10/11/1885, Paul con trai 17 tuổi của Gottlieb Daimler, Cannstatt đến Untertürkheim và quay về, khung và bánh bằng gỗ, là xe thử để chứng minh động cơ chạy được; automotivehistory.org — Maybach cùng thiết kế, bánh gỗ có mặt sắt và hai bánh phụ có lò xo để giữ thăng bằng, tốc độ 3,1–7,5 mph (≈5–12 km/h), yên bốc cháy vì bộ đánh lửa ống nóng ngay bên dưới, năm 1886 Daimler chuyển sang xe bốn bánh, bản gốc cháy năm 1903, còn nhiều bản sao; Catawiki — 3 km, 12 km/h, bánh xe gỗ bọc sắt, hai bánh nhỏ hai bên, yên cháy trên đường về, cháy kho Cannstatt năm 1903. “Mô tô chạy xăng đầu tiên” là cách gọi phổ biến (kiến thức phổ thông). Bertha Benz: DPMA — 5/8/1888, rời Mannheim trước bình minh, Pforzheim cách khoảng 100 km, hai con Eugen (15) và Richard (13), Carl không biết trước, xe ba bánh Patent-Motorwagen số 3, bằng sáng chế DE 37435 năm 1886, Carl không chắc về phát minh, bà muốn chứng minh xe dùng được hằng ngày, mua ligroin (chất tẩy rửa) ở hiệu thuốc Wiesloch — “trạm xăng đầu tiên thế giới”, ghim mũ thông ống nhiên liệu, nịt bít tất sửa đánh lửa, thợ rèn sửa xích, thợ giày thay da má phanh, lấy nước làm mát ở giếng, quán rượu, mương, đôi khi đẩy xe lên dốc, chuyến đi giúp Carl tự tin hơn, bà đề nghị thêm số và Carl làm theo; Amusing Planet — để lại mẩu giấy nói đi thăm mẹ, Karl tưởng họ đi tàu và đến cuối ngày mới biết, đổ thêm nhiên liệu ở Wiesloch, Langenbrücken và Bruchsal, xe không có bình xăng (4,5 lít trong bộ chế hòa khí), động cơ không đủ khỏe cho dốc cao nên mọi người đẩy, lấy nước ở quán rượu và suối, bánh sau bọc vành sắt, bánh trước cao su đặc, đến Pforzheim lúc chạng vạng và đánh điện báo an toàn, Karl thêm số thấp để leo dốc, trong mười năm Benz & Cie “được cho là” hãng ô tô lớn nhất thế giới. Hàng triệu ô tô và xe máy ở Việt Nam: kiến thức phổ thông.',
   verified: '2026-11-13'
 });

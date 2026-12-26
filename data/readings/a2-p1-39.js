@@ -13,7 +13,7 @@ home|adj|/hoʊm/|of the place or the country where you live or come from|I call 
 `);
 
 EI.reading({
-  id: 'a2-p1-39', level: 'A2', pass: 1, n: 39,
+  id: 'a2-p1-39', level: 'A2', pass: 1, n: 39, rev: 2,
   title: 'The Ice Lady',
   image: { q: 'refrigerator railroad car', auto: true },
   topic: 'science', era: '1872–1952', year: 1907, region: 'USA',
@@ -21,72 +21,75 @@ EI.reading({
   targets: ['chemistry', 'female', 'degree', 'award', 'cycle', 'vehicle', 'van', 'first', 'unit', 'home'],
   text: [
     [
-      ["When Mary Engle Pennington was twelve, she found a book about {chemistry} and medicine.", "Khi Mary Engle Pennington mười hai tuổi, cô tìm thấy một cuốn sách về hóa học và y học."],
-      ["She did not understand all of it, so she went to the University of Pennsylvania and asked a professor to explain it.", "Cô không hiểu hết, nên cô đến Đại học Pennsylvania và nhờ một giáo sư giải thích."],
-      ["Later, in 1890, she started to study {chemistry} there.", "Sau đó, năm 1890, cô bắt đầu học hóa ở đó."],
-      ["In 1892 she finished all the work for a {degree}, but she did not get one.", "Năm 1892 cô hoàn thành mọi yêu cầu để lấy bằng, nhưng cô không được nhận bằng."],
-      ["At that time the university did not give {degrees=degree} to women, so she got a “certificate” instead.", "Thời đó trường không cấp bằng cho phụ nữ, nên cô chỉ nhận được một “giấy chứng nhận”."]
+      ["A woman is on the roof of a train.", "Một người phụ nữ đang ở trên nóc một toa tàu."],
+      ["It is about 1910, and she is not a railway worker: she is a scientist.", "Lúc đó khoảng năm 1910, và bà không phải công nhân đường sắt: bà là nhà khoa học."],
+      ["Under her feet, in the train, there is food, and there is a lot of ice.", "Dưới chân bà, trong toa tàu, là thực phẩm và rất nhiều nước đá."],
+      ["She wants to know how cold it is in there.", "Bà muốn biết trong đó lạnh tới mức nào."],
+      ["People called her “the Ice Lady”, and she is one reason why your milk is safe to drink.", "Người ta gọi bà là “Quý bà Băng giá”, và bà là một lý do khiến ly sữa của bạn uống được an toàn."]
     ],
     [
-      ["Her teachers saw that she was very good, and they found a way to help her.", "Các thầy giáo thấy cô rất giỏi, và họ tìm cách giúp cô."],
-      ["They let her study for a higher {degree}, a PhD, even without a normal {degree}.", "Họ cho cô học lên bằng cao hơn, bằng tiến sĩ, dù không có bằng cử nhân."],
-      ["In 1895, when she was only 22, she got her PhD in {chemistry}.", "Năm 1895, khi mới 22 tuổi, cô nhận bằng tiến sĩ hóa học."],
-      ["She was one of only twelve women who got a PhD in {chemistry} in the United States before 1900.", "Cô là một trong chỉ mười hai phụ nữ có bằng tiến sĩ hóa học ở Mỹ trước năm 1900."],
-      ["She was not the {first}, but she was among the very early ones.", "Cô không phải là người đầu tiên, nhưng cô thuộc nhóm những người rất sớm."],
-      ["{Female=female} scientists were still rare at that time.", "Thời đó nhà khoa học nữ vẫn còn hiếm."]
+      ["Her name was Mary Engle Pennington.", "Tên bà là Mary Engle Pennington."],
+      ["When she was twelve, she found a book about {chemistry} and medicine.", "Năm mười hai tuổi, bà tìm thấy một cuốn sách về hóa học và y học."],
+      ["She did not understand all of it, so she went to the University of Pennsylvania and asked a professor to explain it.", "Bà không hiểu hết, nên tới Đại học Pennsylvania và nhờ một giáo sư giải thích."],
+      ["In 1890, she was back, and she started to study {chemistry} there.", "Năm 1890, bà quay lại, và bắt đầu học hóa ở đó."],
+      ["Two years later, she had finished all the work for a {degree}.", "Hai năm sau, bà đã hoàn thành mọi yêu cầu để lấy bằng."],
+      ["But there was one problem: the university did not give {degrees=degree} to women, so she got a “certificate” instead.", "Nhưng có một rắc rối: trường không cấp bằng cho phụ nữ, nên bà chỉ nhận một “giấy chứng nhận”."]
     ],
     [
-      ["Pennington became interested in a different problem: bad food.", "Pennington quan tâm đến một vấn đề khác: thực phẩm hỏng."],
-      ["Around 1900, milk, eggs, meat and fish often went bad before people could eat them.", "Khoảng năm 1900, sữa, trứng, thịt và cá thường bị hỏng trước khi người ta kịp ăn."],
-      ["Many people got sick, especially children who drank bad milk.", "Nhiều người bị bệnh, đặc biệt là trẻ em uống phải sữa hỏng."],
-      ["She studied the very small living things in food that make it go bad, and she saw that cold was the answer.", "Cô nghiên cứu những sinh vật tí hon trong thức ăn làm nó bị hỏng, và cô thấy rằng lạnh chính là câu trả lời."],
-      ["Cold does not kill them, but it makes them grow very slowly.", "Lạnh không giết chúng, nhưng làm chúng sinh sôi rất chậm."],
-      ["Food must stay cold during the whole {cycle}, from the farm to the shop to the kitchen.", "Thực phẩm phải được giữ lạnh trong suốt cả chu trình, từ trang trại đến cửa hàng rồi đến nhà bếp."],
-      ["If one part of the {cycle} is warm, the food can go bad.", "Nếu một khâu trong chu trình bị ấm, thực phẩm có thể hỏng."]
+      ["Her teachers did not think that this was right.", "Các thầy của bà không cho rằng như vậy là đúng."],
+      ["They let her study for a PhD, a higher {degree}, without the normal one.", "Họ để bà học tiến sĩ, một bằng cao hơn, mà không cần bằng thông thường."],
+      ["In 1895, when she was only 22, she had it.", "Năm 1895, khi mới 22 tuổi, bà đã có nó."],
+      ["A {female} scientist was a rare thing then.", "Lúc đó, một nhà khoa học nữ là chuyện hiếm."],
+      ["She was not the {first}, but she was very early.", "Bà không phải người đầu tiên, nhưng bà rất sớm."],
+      ["Before 1900, she was one of only twelve women who got a PhD in {chemistry} in the United States.", "Trước năm 1900, bà là một trong chỉ mười hai phụ nữ có bằng tiến sĩ hóa học ở Mỹ."]
     ],
     [
-      ["In 1907, the government asked her to lead its new Food Research Laboratory.", "Năm 1907, chính phủ đề nghị bà lãnh đạo Phòng thí nghiệm Nghiên cứu Thực phẩm mới."],
+      ["Then she found her big question: why does food go bad?", "Rồi bà tìm ra câu hỏi lớn của mình: vì sao thức ăn bị hỏng?"],
+      ["In 1900, milk, eggs, meat and fish were often old and dangerous before they came to the kitchen.", "Năm 1900, sữa, trứng, thịt và cá thường đã cũ và nguy hiểm trước khi tới nhà bếp."],
+      ["Many people got ill, especially children who drank bad milk.", "Nhiều người bị bệnh, nhất là trẻ em uống phải sữa hỏng."],
+      ["Pennington looked at the very small living things that grow in food.", "Pennington nghiên cứu những sinh vật rất nhỏ lớn lên trong thức ăn."],
+      ["Cold does not kill them, but it makes them very slow.", "Lạnh không giết chúng, nhưng làm chúng rất chậm."],
+      ["So food must stay cold during the whole {cycle}, from the farm to the train, to the shop, to the kitchen.", "Vì vậy thức ăn phải được giữ lạnh trong cả chu trình, từ trang trại tới tàu, tới cửa hàng, tới nhà bếp."],
+      ["If one part of the {cycle} is warm, all the other work was for nothing.", "Nếu một khâu của chu trình bị ấm, mọi công sức khác đều vô ích."]
+    ],
+    [
+      ["In 1907, the government needed somebody to lead its new Food Research Laboratory, and it asked her.", "Năm 1907, chính phủ cần người lãnh đạo Phòng thí nghiệm Nghiên cứu Thực phẩm mới, và họ mời bà."],
       ["She became the {first} {female} chief of a government food lab.", "Bà trở thành nữ trưởng phòng đầu tiên của một phòng thí nghiệm thực phẩm của chính phủ."],
-      ["Her small {unit} of scientists went to farms, markets and train stations.", "Nhóm nhỏ các nhà khoa học của bà đến trang trại, chợ và nhà ga."],
-      ["They tested food at every step and wrote rules for keeping eggs, chicken and milk safe.", "Họ kiểm tra thực phẩm ở từng bước và viết ra quy định để giữ trứng, thịt gà và sữa an toàn."]
+      ["Her small {unit} of scientists did not stay in the laboratory.", "Đơn vị khoa học nhỏ của bà không ngồi yên trong phòng thí nghiệm."],
+      ["They went to farms, markets and train stations, and they tested food at every step.", "Họ tới trang trại, chợ và nhà ga, và kiểm tra thực phẩm ở từng khâu."]
     ],
     [
-      ["In those days, most food traveled by train.", "Thời đó, phần lớn thực phẩm được chở bằng tàu hỏa."],
-      ["The trains had special cars full of ice, but many of them did not stay cold enough.", "Tàu có những toa đặc biệt chứa đầy đá, nhưng nhiều toa không giữ đủ lạnh."],
-      ["While the trains were traveling, the ice was slowly melting.", "Trong khi tàu đang chạy, đá đang tan dần."],
-      ["Pennington climbed on top of these cars to take samples and to check how cold it was inside.", "Pennington trèo lên nóc những toa này để lấy mẫu và kiểm tra bên trong lạnh đến mức nào."],
-      ["She found better ways to move cold air around the food, and she helped to write rules for cold train cars.", "Bà tìm ra cách tốt hơn để luân chuyển khí lạnh quanh thực phẩm, và giúp viết ra quy định cho toa tàu lạnh."],
-      ["Later, the same ideas were used in every {vehicle} that carries cold food.", "Sau này, những ý tưởng đó được dùng trong mọi phương tiện chở thực phẩm lạnh."],
-      ["Today, a delivery {van} with a cold box on the back works in the same way.", "Ngày nay, một chiếc xe tải giao hàng có thùng lạnh phía sau cũng hoạt động theo cách đó."]
+      ["In those days, most food traveled by train.", "Thời đó, hầu hết thực phẩm đi bằng tàu hỏa."],
+      ["There were special train cars with ice, but many of them did not stay cold enough.", "Có những toa tàu đặc biệt chứa đá, nhưng nhiều toa không đủ lạnh."],
+      ["The train moved on, the sun was hot, and the ice was slowly melting.", "Tàu chạy tiếp, trời nắng nóng, và đá từ từ tan."],
+      ["So Pennington climbed on top of these cars to take samples and to check how cold it was inside.", "Vì vậy Pennington trèo lên nóc các toa này để lấy mẫu và kiểm tra bên trong lạnh tới đâu."],
+      ["She found better ways to move cold air around the food, and she helped to write the rules for cold train cars.", "Bà tìm ra những cách tốt hơn để đưa khí lạnh đi quanh thực phẩm, và góp phần viết quy định cho toa tàu lạnh."],
+      ["She had to fight for every change, because new machines cost money, and many companies did not want to pay.", "Bà phải đấu tranh cho từng thay đổi, vì máy mới thì tốn tiền, và nhiều công ty không muốn trả."]
     ],
     [
-      ["Pennington also thought about {home} kitchens.", "Pennington cũng nghĩ đến nhà bếp gia đình."],
-      ["Many families still kept food in a box with a block of ice.", "Nhiều gia đình vẫn giữ thức ăn trong một chiếc hộp có một khối đá."],
-      ["A block of ice like this only lasts a few days.", "Một khối đá như vậy chỉ giữ được vài ngày."],
-      ["Her research also helped families to keep food safe in {home} refrigerators.", "Nghiên cứu của bà cũng giúp các gia đình giữ thực phẩm an toàn trong tủ lạnh gia đình."],
-      ["Each {unit} in a fridge has a job: one part is colder for meat, and another part is fine for vegetables.", "Mỗi bộ phận trong tủ lạnh có một nhiệm vụ: một phần lạnh hơn cho thịt, phần khác hợp cho rau."],
-      ["She had to fight for every change, because many companies did not want to spend money on new machines.", "Bà phải đấu tranh cho từng thay đổi, vì nhiều công ty không muốn tốn tiền cho máy móc mới."]
+      ["She thought about the {home} kitchen, too.", "Bà cũng nghĩ tới căn bếp gia đình."],
+      ["Many families kept their food in a box with a block of ice, and after a few days, there was only water.", "Nhiều gia đình giữ thức ăn trong một cái thùng có tảng đá, và sau vài ngày, chỉ còn lại nước."],
+      ["Her work helped to make the {home} refrigerator a safe place for food.", "Công trình của bà góp phần biến chiếc tủ lạnh gia đình thành nơi an toàn cho thức ăn."],
+      ["It was only a small {unit} in the corner of the kitchen, but it could save a life.", "Nó chỉ là một thiết bị nhỏ ở góc bếp, nhưng có thể cứu một mạng người."]
     ],
     [
-      ["In 1940, the American Chemical Society gave her the Garvan Medal, its highest {award} for women chemists.", "Năm 1940, Hội Hóa học Hoa Kỳ trao cho bà Huy chương Garvan, giải thưởng cao nhất của hội dành cho nữ nhà hóa học."],
-      ["Many years after her death, she received another {award}: a place in the National Inventors Hall of Fame.", "Nhiều năm sau khi bà mất, bà nhận thêm một vinh danh: một vị trí trong Đại sảnh Danh vọng các Nhà phát minh Quốc gia."],
-      ["People called her “the Ice Lady”.", "Người ta gọi bà là “Quý bà Băng giá”."],
-      ["Her ideas are now used all over the world.", "Ngày nay những ý tưởng của bà được dùng trên khắp thế giới."],
-      ["Today, every cold {van} on the road and every fridge in a supermarket uses ideas from her work.", "Ngày nay, mọi chiếc xe tải lạnh trên đường và mọi tủ lạnh trong siêu thị đều dùng những ý tưởng từ công trình của bà."],
-      ["The next time you open a fridge, think of this woman.", "Lần tới khi mở tủ lạnh, hãy nghĩ đến người phụ nữ này."],
-      ["She did not get a {degree}, but she became the {first} expert on cold food.", "Bà không được nhận bằng cử nhân, nhưng đã trở thành chuyên gia hàng đầu về thực phẩm lạnh."],
-      ["She did not travel in a fast {vehicle} or win great prizes when she was young.", "Bà không đi những phương tiện nhanh hay giành giải lớn khi còn trẻ."],
-      ["But her work is still with us every day.", "Nhưng công trình của bà vẫn ở bên chúng ta mỗi ngày."]
+      ["In 1940, the American Chemical Society gave her its highest {award} for women, the Garvan Medal.", "Năm 1940, Hội Hóa học Mỹ trao cho bà giải thưởng cao nhất dành cho phụ nữ, Huy chương Garvan."],
+      ["Another {award} came many years after her death: a place in the National Inventors Hall of Fame.", "Một giải thưởng khác tới nhiều năm sau khi bà mất: một chỗ trong Đại sảnh Danh vọng các Nhà phát minh Quốc gia."],
+      ["But you do not have to go to a museum to see her work.", "Nhưng bạn không cần tới bảo tàng để thấy công trình của bà."],
+      ["Every {vehicle} that carries cold food today uses the same ideas.", "Mọi phương tiện chở thực phẩm lạnh ngày nay đều dùng những ý tưởng ấy."],
+      ["A {van} with a cold box on the back works in the same way as her trains.", "Một chiếc xe tải nhỏ có thùng lạnh phía sau hoạt động giống như những toa tàu của bà."],
+      ["The next time a {vehicle} like that stops in front of you, look at it for a second.", "Lần sau khi một chiếc xe như thế dừng trước mặt bạn, hãy nhìn nó một giây."],
+      ["There is fish in the {van}, it is a hot day, and nobody is worried.", "Trong xe có cá, trời thì nóng, và không ai lo lắng cả."]
     ]
   ],
-  gloss: { professor: 'giáo sư', explain: 'giải thích', certificate: 'giấy chứng nhận', phd: 'bằng tiến sĩ', eggs: 'trứng', sick: 'ốm', 'go bad': 'bị hỏng (thức ăn)', 'went bad': 'đã bị hỏng', government: 'chính phủ', research: 'nghiên cứu', laboratory: 'phòng thí nghiệm', lab: 'phòng thí nghiệm', chief: 'trưởng, người đứng đầu', scientists: 'các nhà khoa học', markets: 'chợ', samples: 'mẫu', delivery: 'giao hàng', refrigerators: 'tủ lạnh', fridge: 'tủ lạnh', block: 'khối', society: 'hội', medal: 'huy chương', chemists: 'nhà hóa học', inventors: 'nhà phát minh', fame: 'danh tiếng', supermarket: 'siêu thị', expert: 'chuyên gia', prizes: 'giải thưởng', companies: 'công ty', melting: 'tan chảy', ideas: 'ý tưởng', lasts: 'kéo dài', rules: 'quy định', rare: 'hiếm' },
+  gloss: { 'professor': 'giáo sư', 'explain': 'giải thích', 'certificate': 'giấy chứng nhận', 'phd': 'bằng tiến sĩ', 'eggs': 'trứng', 'go bad': 'bị hỏng (thức ăn)', 'went bad': 'đã bị hỏng', 'government': 'chính phủ', 'research': 'nghiên cứu', 'laboratory': 'phòng thí nghiệm', 'lab': 'phòng thí nghiệm', 'chief': 'trưởng, người đứng đầu', 'scientists': 'các nhà khoa học', 'markets': 'chợ', 'samples': 'mẫu', 'block': 'khối', 'society': 'hội', 'medal': 'huy chương', 'inventors': 'nhà phát minh', 'fame': 'danh tiếng', 'companies': 'công ty', 'melting': 'tan chảy', 'ideas': 'ý tưởng', 'rules': 'quy định', 'rare': 'hiếm', 'refrigerator': 'tủ lạnh' },
   grammar: [['past-simple', 'she started to study chemistry there'], ['past-continuous', 'the ice was slowly melting'], ['relative-clauses', 'one of only twelve women who got a PhD'], ['relative-clauses', 'every vehicle that carries cold food'], ['modals-obligation', 'She had to fight for every change'], ['purpose-and-patterns', 'to take samples and to check how cold it was inside'], ['quantifiers', 'many of them did not stay cold enough'], ['linking', 'so she got a “certificate” instead']],
   practiceNote: '11 câu. Chuyện về một nhà hóa học nữ không được nhận bằng cử nhân nhưng có bằng tiến sĩ năm 22 tuổi, rồi trở thành chuyên gia đầu tiên về thực phẩm lạnh (toa tàu lạnh, tủ lạnh gia đình). Từ dễ nhầm: degree (bằng / độ), unit, cycle, first (danh từ: người đầu tiên). Ngữ pháp: mệnh đề quan hệ, had to, quantifiers.',
   practice: [
     { t: 'mc', k: 'c:main', q: 'Why was Pennington called “the Ice Lady”?', o: [['Her work showed how to keep food cold and safe.', 'Đúng: bà nghiên cứu cách giữ lạnh thực phẩm từ trang trại đến nhà bếp.'], ['She lived in a very cold country for many years.', 'Sai: bài không nói vậy.'], ['She sold ice in the street.', 'Sai: bài không nói vậy.']], a: 0, why: 'Ý chính của bài.', ref: 'People called her “the Ice Lady”' },
-    { t: 'mc', k: 'c:why', q: 'Why did she get a certificate and not a degree in 1892?', o: [['The university did not give degrees to women.', 'Đúng: “At that time the university did not give degrees to women”.'], ['She was ill and did not finish all her work.', 'Sai ngược: bài nói cô hoàn thành mọi yêu cầu.'], ['She failed chemistry.', 'Sai: bài không nói vậy.']], a: 0, why: 'Phụ nữ không được cấp bằng thời đó.', ref: 'the university did not give degrees to women' },
+    { t: 'mc', k: 'c:why', q: 'Why did she get a certificate and not a degree in 1892?', o: [['The university did not give degrees to women.', 'Đúng: “the university did not give degrees to women”.'], ['She was ill and did not finish all her work.', 'Sai ngược: bài nói cô hoàn thành mọi yêu cầu.'], ['She failed chemistry.', 'Sai: bài không nói vậy.']], a: 0, why: 'Phụ nữ không được cấp bằng thời đó.', ref: 'the university did not give degrees to women' },
     { t: 'match', k: 'c:years', q: 'Match each year with what happened.', pairs: [['1892', 'she got a certificate, not a degree'], ['1895', 'she got her PhD'], ['1907', 'she became chief of the Food Research Laboratory'], ['1940', 'she received the Garvan Medal']], why: 'Bốn mốc năm trong bài.' },
-    { t: 'mc', k: 'c:cycle', q: 'What does “the whole cycle” mean in the text?', o: [['Every step from the farm to the shop to the kitchen', 'Đúng: “from the farm to the shop to the kitchen”.'], ['A long bicycle trip from the farm to a big city', 'Sai trong câu này: cycle còn là động từ “đạp xe”, nhưng ở đây là danh từ “chu trình”.'], ['One year', 'Sai: bài không nói vậy.']], a: 0, why: 'cycle (n) = chu trình.', ref: 'during the whole cycle' },
+    { t: 'mc', k: 'c:cycle', q: 'What does “the whole cycle” mean in the text?', o: [['Every step from the farm to the kitchen', 'Đúng: “from the farm to the train, to the shop, to the kitchen”.'], ['A long bicycle trip from the farm to a big city', 'Sai trong câu này: cycle còn là động từ “đạp xe”, nhưng ở đây là danh từ “chu trình”.'], ['One year', 'Sai: bài không nói vậy.']], a: 0, why: 'cycle (n) = chu trình.', ref: 'during the whole cycle' },
     { t: 'mc', k: 'c:trains', q: 'Why did she climb on top of train cars?', o: [['To take samples and to check how cold it was inside', 'Đúng: đoạn 5.'], ['To clean them', 'Sai: bài không nói vậy.'], ['To travel for free from one side of the country to the other', 'Sai: bài không nói vậy.']], a: 0, why: 'Lấy mẫu và đo nhiệt độ.', ref: 'to take samples and to check how cold it was inside' },
     { t: 'mc', k: 'c:tf', q: 'True or false? “Pennington was the first woman in the US to earn a PhD in chemistry.”', o: [['True', 'Sai: bài nói “She was not the first”, nhưng bà là một trong 12 phụ nữ đầu tiên trước năm 1900.'], ['False', 'Đúng: đoạn 2.']], a: 1, why: 'Một trong những người rất sớm.', ref: 'She was not the first' },
     { t: 'mc', k: 'c:infer', q: 'Why does a delivery van with a cold box “work in the same way”?', o: [['It keeps food cold while it moves, like her cold train cars.', 'Đúng: câu hỏi suy luận — cùng ý tưởng giữ lạnh khi vận chuyển.'], ['It uses big blocks of ice that come from trains every morning.', 'Sai: bài không nói vậy.'], ['It was invented by Pennington.', 'Sai: bài nói ý tưởng của bà được dùng, không nói bà phát minh xe tải.']], a: 0, why: 'Ý tưởng chuỗi lạnh.', ref: 'works in the same way' },
@@ -112,6 +115,6 @@ EI.reading({
     { t: 'National Inventors Hall of Fame — Mary Engle Pennington', u: 'https://invent.org/inductees/mary-engle-pennington' },
     { t: 'Encyclopedia.com — Pennington, Mary Engle (1872–1952)', u: 'https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/pennington-mary-engle-1872-1952' }
   ],
-  note: 'Bài thay thế (2026-12-13): chuyện Marie Curie là kiến thức phổ thông (sách giáo khoa), nên a2-p1-39 được viết lại thành chuyện Mary Engle Pennington; giữ nguyên 10 từ mục tiêu. Nguồn (kết quả tìm kiếm): Penn Gazette, Philadelphia Citizen — năm 12 tuổi say mê một cuốn sách hóa học y khoa, đến Đại học Pennsylvania đòi giáo sư giải thích; ảnh bà quỳ trên nóc toa tàu lấy mẫu thực phẩm (khoảng 1910); năm bằng sáng chế, có một cho cách đông lạnh trứng. Wikipedia, ChemistryViews, Philadelphia Citizen — học hóa từ 1890, hoàn thành yêu cầu cử nhân năm 1892 nhưng nhận “certificate of proficiency” vì trường không cấp bằng cho phụ nữ; tiến sĩ 1895. Science History Institute — các giáo sư, nhất là Edgar Fahs Smith, nhận bà vào chương trình tiến sĩ không cần bằng cử nhân; là một trong 12 phụ nữ có tiến sĩ hóa học ở Mỹ trước năm 1900; người đầu tiên là Rachel Holloway Lloyd. FDA — trưởng phòng thí nghiệm nữ đầu tiên của FDA dưới thời Harvey Wiley sau Đạo luật 1906; giữ vi khuẩn thấp trong trứng, sữa, phô mai lạnh; bắt đầu từ làm sạch kem bán cho học sinh bằng cách hướng dẫn nông dân xử lý sữa tươi. UVM — năm 1907 nhận chức trưởng Phòng thí nghiệm Nghiên cứu Thực phẩm; Huy chương Garvan-Olin là giải cao nhất cho phụ nữ của Hội Hóa học Hoa Kỳ. ChemistryViews — Huy chương Garvan–Olin năm 1940; biệt danh “The Ice Lady”. Encyclopedia.com — đặt tiêu chuẩn cho toa tàu lạnh. National Inventors Hall of Fame — được vinh danh (sau khi mất). Women of the Hall — khu thực phẩm lạnh và đông lạnh trong siêu thị là kết quả từ công trình của bà. Kiến thức phổ thông: khoảng năm 1900 thực phẩm chủ yếu chở bằng tàu hỏa có toa chứa đá; nhiều gia đình dùng thùng đá; xe tải lạnh ngày nay. Câu “nghiên cứu của bà giúp gia đình giữ thực phẩm an toàn trong tủ lạnh” là nhận xét của bài viết dựa trên FDA và Women of the Hall.',
+  note: 'RETOLD 2026-12-26: kể lại thành chuyện từ các nguồn đã ghi, không thêm chi tiết ngoài nguồn. Bài thay thế (2026-12-13): chuyện Marie Curie là kiến thức phổ thông (sách giáo khoa), nên a2-p1-39 được viết lại thành chuyện Mary Engle Pennington; giữ nguyên 10 từ mục tiêu. Nguồn (kết quả tìm kiếm): Penn Gazette, Philadelphia Citizen — năm 12 tuổi say mê một cuốn sách hóa học y khoa, đến Đại học Pennsylvania đòi giáo sư giải thích; ảnh bà quỳ trên nóc toa tàu lấy mẫu thực phẩm (khoảng 1910); năm bằng sáng chế, có một cho cách đông lạnh trứng. Wikipedia, ChemistryViews, Philadelphia Citizen — học hóa từ 1890, hoàn thành yêu cầu cử nhân năm 1892 nhưng nhận “certificate of proficiency” vì trường không cấp bằng cho phụ nữ; tiến sĩ 1895. Science History Institute — các giáo sư, nhất là Edgar Fahs Smith, nhận bà vào chương trình tiến sĩ không cần bằng cử nhân; là một trong 12 phụ nữ có tiến sĩ hóa học ở Mỹ trước năm 1900; người đầu tiên là Rachel Holloway Lloyd. FDA — trưởng phòng thí nghiệm nữ đầu tiên của FDA dưới thời Harvey Wiley sau Đạo luật 1906; giữ vi khuẩn thấp trong trứng, sữa, phô mai lạnh; bắt đầu từ làm sạch kem bán cho học sinh bằng cách hướng dẫn nông dân xử lý sữa tươi. UVM — năm 1907 nhận chức trưởng Phòng thí nghiệm Nghiên cứu Thực phẩm; Huy chương Garvan-Olin là giải cao nhất cho phụ nữ của Hội Hóa học Hoa Kỳ. ChemistryViews — Huy chương Garvan–Olin năm 1940; biệt danh “The Ice Lady”. Encyclopedia.com — đặt tiêu chuẩn cho toa tàu lạnh. National Inventors Hall of Fame — được vinh danh (sau khi mất). Women of the Hall — khu thực phẩm lạnh và đông lạnh trong siêu thị là kết quả từ công trình của bà. Kiến thức phổ thông: khoảng năm 1900 thực phẩm chủ yếu chở bằng tàu hỏa có toa chứa đá; nhiều gia đình dùng thùng đá; xe tải lạnh ngày nay. Câu “nghiên cứu của bà giúp gia đình giữ thực phẩm an toàn trong tủ lạnh” là nhận xét của bài viết dựa trên FDA và Women of the Hall.',
   verified: '2026-12-13'
 });

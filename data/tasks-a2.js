@@ -141,7 +141,7 @@ note: Your friend wants to go to Mars. Tell this story from your notes.
 n: Scott · live · 340 days · space station = Scott lived for 340 days on the space station.
 n: brother · stay · Earth = His brother stayed on Earth.
 n: six months · after · return · most · body · be · normal = Six months after his return, most of his body was normal.
-num: 340 = the days in space | 10 = the teams of researchers | 1,000 = the genes with new chemical marks | 48 = the hours before he became shorter again | 91 = the percent of changed genes that were normal again
+num: 340 = the days in space | 10 = the teams of researchers | 1,000 = the genes with new chemical marks | 48 = the hours before the ends of his DNA got shorter again | 91 = the percent of changed genes that were normal again
 # a2-p1-25
 ask: A teacher in Guinea
 q: Why did he make a new alphabet? | He wanted people to write their own language correctly. | made

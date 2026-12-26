@@ -1309,3 +1309,8 @@ Yêu cầu của chủ dự án và cách làm:
 
 - Đọc lại từng bài A2 Pass 1 như người học: các bài viết ngày 13 tháng 12 đúng sự thật nhưng kể như mục từ bách khoa (định nghĩa, danh sách, câu tóm ý). Mười bài được viết lại phần chữ: a2-p1-11, 14, 15, 16, 17, 19, 21, 23, 25, 26. Mở bằng một cảnh, một câu hỏi hoặc một điều lạ; câu ngắn; bỏ câu chỉ để nhét từ mục tiêu.
 - Chỉ dùng chi tiết đã ghi nguồn trong `note` của từng bài, không thêm chi tiết mới; giữ nguyên từ mục tiêu, câu hỏi, nhiệm vụ và nguồn. Lời giải thích trích câu cũ được sửa theo câu mới.
+
+## 140. v0.59: thêm mười bài A2 Pass 1 được kể lại (2026-12-26)
+
+- a2-p1-18, 24, 33, 37, 38, 39, 43, 47, 51, 53, theo cùng cách ở mục 139. Bài 33 trước đây nhắc bác sĩ Takaki trước khi giới thiệu ông; bài 47 và 38 chỉ là danh sách sự kiện.
+- Đổi nhãn sai trong nhiệm vụ Numbers and names của bài hai anh em sinh đôi (“before he became shorter” là nói về DNA, không phải chiều cao).

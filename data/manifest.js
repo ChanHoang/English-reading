@@ -5,6 +5,7 @@ EI.files = [
   'data/irregular.js',
   'data/verbs.js',
   'data/lens.js',
+  'data/frames.js',
   'data/gramart.js',
   'data/grammar-a2.js',
   'data/readings/a2-p1-01.js',

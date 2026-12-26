@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.52';
+EI.VERSION = 'v0.53';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -775,6 +775,9 @@ EI.mailRead = src => {
   });
   return { ps, ask, when, n, old: cl.old, words: [...words.values()] };
 };
+EI.FR = [];
+EI.frames = t => { let g = null; t.trim().split('\n').forEach(l => { l = l.trim(); if (!l) return; if (l[0] === '#') { const [a, b] = l.slice(1).split(' | ').map(x => x.trim()); g = { t: a, vi: b, ls: [] }; EI.FR.push(g); return; } const c = l.split(' | ').map(x => x.trim()); g.ls.push({ id: EI.FR.length + '-' + g.ls.length, f: c[0], vi: c[1], use: c[2], re: new RegExp(c.slice(3, -1).join(' | ')), ex: c[c.length - 1] }); }); };
+EI.frame = id => EI.FR.flatMap(g => g.ls).find(x => x.id === id);
 let SENTS = null;
 EI.sentAll = () => {
   if (SENTS) return SENTS; const out = [], seen = new Set(), add = (en, vi, r, src) => { if (!en || !vi || seen.has(en)) return; seen.add(en); out.push({ en, vi, r, src, lo: low(en) }); };

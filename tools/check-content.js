@@ -244,6 +244,7 @@ for (const r of EI.R) {
   rows.push([r.id, r.wc, r.targets.length, (r.targets.length / r.wc * 100).toFixed(1) + '%', dens.toFixed(1) + '%', r.targets.filter(w => occ[w] && sents[w].size >= 2).length + '/' + r.targets.length, ab.toFixed(1) + '%', inc.toFixed(1) + '%', Q.length + ' (' + parts.c + '/' + parts.w + '/' + parts.g + ')', r.est + ' min']);
   if (only) console.log('  above level (glossed unless noted): ' + Object.keys(above).join(', '));
 }
+EI.FR.forEach(g => g.ls.forEach(f => { if (!f.re.test(f.ex)) E('frame ' + f.f, 'its own example does not match the pattern'); const n = EI.R.reduce((n, r) => n + r.S.filter(o => f.re.test(o.plain)).length, 0); if (n < 5) E('frame ' + f.f, 'only ' + n + ' sentences of the stories'); }));
 console.log('\n id          words  targets  new/words  target-tokens  in≥2 sent.  above-level  (incidental)  test items (c/w/g)  lesson');
 rows.forEach(x => console.log(' ' + x[0].padEnd(11) + String(x[1]).padStart(6) + String(x[2]).padStart(9) + x[3].padStart(11) + x[4].padStart(15) + x[5].padStart(12) + x[6].padStart(13) + x[7].padStart(14) + String(x[8]).padStart(20) + x[9].padStart(9)));
 console.log('\n' + errors + ' error(s), ' + warns + ' warning(s)');

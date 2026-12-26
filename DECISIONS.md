@@ -1268,3 +1268,15 @@ Yêu cầu của chủ dự án và cách làm:
 - **Three forms:** 138 động từ bất quy tắc xếp theo cách biến đổi (sing, sang, sung…), nghĩa tiếng Việt viết riêng cho động từ, kèm câu trong chuyện đã đọc. Không có bài kiểm tra ở trang này.
 - Bảng động từ bất quy tắc chuyển sang `data/irregular.js`, dùng chung cho Check my text, lens và trang này.
 
+## 133. v0.53: các chuyện theo dòng thời gian (2026-12-26)
+
+- **Reading → Time:** mọi chuyện xếp theo năm, chia thành 17 thời kỳ; cột nào có nhiều chuyện, cột nào đã đọc nhìn thấy ngay. Hai chuyện cùng năm đứng cạnh nhau, vì vậy thấy được những việc xảy ra cùng lúc ở hai nơi.
+- **The story in time:** cuối bài đọc nào có từ bốn mốc năm trở lên thì các mốc hiện trên một trục, kèm đúng câu trong bài. Tự tạo từ văn bản, không viết thêm nội dung. Dùng để kể lại chuyện theo thứ tự.
+
+## 134. v0.53: khung câu (2026-12-26)
+
+- **Sentence frames** (`data/frames.js`): 52 khung câu (There is no…, It took… to…, The next time you…) xếp theo việc cần nói. Mỗi khung có nghĩa, lúc dùng, một câu đời thường, và câu thật tự tìm trong các chuyện (chuyện đã đọc đứng trước). Người học viết một câu của mình, kiểm tra bằng Check my text rồi lưu vào My sentences. Không phải bài kiểm tra.
+- Chỗ dùng chính là cuối bài đọc: **Borrow a sentence from the story** đưa ra tối đa bốn khung có trong chính chuyện vừa đọc, khung ít gặp đứng trước; bấm Use it thì khung vào bài viết, con trỏ đứng ở chỗ trống.
+- `check-content.js` kiểm tra mỗi khung có ít nhất năm câu thật và câu mẫu khớp với khung.
+- Trả lời sai câu ngữ pháp thì hình của chủ điểm hiện ngay dưới lời giải thích.
+

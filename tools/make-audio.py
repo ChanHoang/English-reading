@@ -73,7 +73,7 @@ def numbers(s):
     s = re.sub(r'(?<=\d)-(?=\d)', ' ', s)                             # 50-50, 4-9-4
     return re.sub(r'Ø ?(?=\d)', 'diameter ', s)
 
-def spoken(text, rules, het=(), phon=(), words={}):
+def spoken(text, rules, het=(), phon=(), words={}, names={}):
     if text in words:
         return '/' + words[text] + '/'   # sounds instead of letters
     s = numbers(text)
@@ -87,6 +87,9 @@ def spoken(text, rules, het=(), phon=(), words={}):
         s = re.sub(r'\b(?:' + w + r')\b', one, s, flags=re.I)
     s = re.sub(r'<spell>(.*?)</spell>', lambda m: ' '.join('eigh' if c == 'A' else c for c in m.group(1)), s)   # a letter A alone would be read as the article “a”
     fix = ''.join('⦃' + a + '>' + b + '⦄' for pat, a, b in phon if re.search(pat, s, re.I))   # applied to the sounds in render()
+    if names:   # a name with its own sounds: ⟪…⟫ goes to the voice as it is; ’s is added in sounds, too
+        pat = r'(?<![\w-])(' + '|'.join(re.escape(n) for n in sorted(names, key=len, reverse=True)) + r')(’s)?(?!\w)'
+        s = re.sub(pat, lambda m: '⟪' + names[m.group(1)] + (('s' if names[m.group(1)][-1] in 'ptkfθ' else 'ᵻz' if names[m.group(1)][-1] in 'szʃʒ' else 'z') if m.group(2) else '') + '⟫', s)
     return re.sub(r'\s+', ' ', s).strip() + fix
 
 def pieces(s, original=None):
@@ -142,8 +145,8 @@ def render(k, text, voice, original=None):
     parts, sr = [], 24000
     fix = re.findall('⦃(.*?)>(.*?)⦄', text); text = re.sub('⦃.*?⦄', '', text)
     for t, pause in ([(text, PAUSE_WORD)] if text.startswith('/') and text.endswith('/') else pieces(text, original)):
-        if t.startswith('/') or fix:
-            ph = t.strip('/') if t.startswith('/') else k.tokenizer.phonemize(t, 'en-us')
+        if t.startswith('/') or fix or '⟪' in t:
+            ph = t.strip('/') if t.startswith('/') else ''.join(x[1:-1] if x[0] == '⟪' else (' ' if x[0] == ' ' else '') + k.tokenizer.phonemize(x, 'en-us') + (' ' if x[-1] == ' ' and x.strip() else '') for x in re.split('(⟪.*?⟫)', t) if x)
             for a0, b0 in fix:
                 ph = ph.replace(a0, b0)
             a, sr = k.create(ph, voice=VOICES[voice], speed=SPEED, lang='en-us', is_phonemes=True)
@@ -192,7 +195,7 @@ def main():
         man.update(json.load(open(os.path.join(AUDIO, f))))
     want = {}
     for it in items:
-        sp = spoken(it['text'], rules, het, lex.get('phonemes', []), lex.get('words', {}))
+        sp = spoken(it['text'], rules, het, lex.get('phonemes', []), lex.get('words', {}), lex.get('names', {}))
         want[it['key']] = dict(v=it['voice'], t=it['text'], s=sp, src=it['src'], h=hashlib.sha1((sp + '|' + it['voice'] + '|' + CFG).encode()).hexdigest()[:10])
     todo = [k for k, w in want.items() if man.get(k, {}).get('h') != w['h'] or not os.path.exists(os.path.join(AUDIO, k + '.mp3'))]
     stale = [k for k in man if k not in want]

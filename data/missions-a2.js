@@ -1472,4 +1472,45 @@ chat: Hà
 # a2-p2-63
 fix: Many books say that George Crum made the first potato chips in 1853, because a rich man was not happy with his [soup|potatoes|fish|coffee|Ông khách trả lại món khoai tây.]. But that summer, the rich man was traveling in [Asia|Europe|Africa|Canada|Hè 1853, ông ở châu Âu.] with his family. In 1817, a [cook|doctor|hunter|sailor|Người viết sách nấu ăn là một bác sĩ.] in England had already written about thin slices of fried potato.
 George Crum was a real cook, but he never said that the chips were his idea. In 1976, people put up a sign to thank him, and soon somebody [painted|stole|read|bought|Tấm biển bị lấy trộm.] it.
+# a2-p2-64
+fix: About a thousand years ago, a monk called Eilmer jumped from a tower with wings on his hands and feet. He flew about [twenty|200|2,000|five|Ông bay khoảng 200 mét.] meters, and then he fell and broke both his [arms|legs|wings|hands|Ông gãy cả hai chân.]. Later, he said that he had forgotten to make a [map|tail|hat|seat|Ông quên làm cái đuôi.].
+Eilmer lived for many years. In 1066, he saw a [bird|comet|fire|plane|Năm 1066 ông thấy một ngôi sao chổi.] in the sky, and he said that he had not seen it for a long time.
+# a2-p2-65
+ev: Three friends have an idea about a castle. / The first stones are laid in a forest. / Visitors begin to pay for the workers. / There is a fire in Notre-Dame in Paris. / Some people from the castle go to work on Notre-Dame.
+chat: Linh
+> I am in France! Is there anything to see that is not in every travel book?
++ Yes, a new castle in a forest. People build it with the tools of the thirteenth century. | Đúng: lâu đài Guédelon, khởi công năm 1997.
+- Yes, a very old castle in a forest. A king lives there. | Sai: lâu đài mới, và vị lãnh chúa không có thật.
+- Yes, a factory in a forest. It makes stones for castles. | Sai: ở đó không có nhà máy.
+> How do they get the stones up there?
+- With a big engine behind the wall. | Sai: không có động cơ.
++ Two people walk inside a wooden wheel, and a rope pulls the stone up. | Đúng: nâng được khoảng 450 ký.
+- The visitors carry them. | Sai: khách chỉ hỏi và trả tiền vé.
+> When will it be finished?
++ In ten or twenty years, perhaps. They are not in a hurry. | Đúng: học được quan trọng hơn làm xong.
+- Next summer. The last tower is almost ready. | Sai: còn cần mười tới hai mươi năm.
+- Never. They stopped after the fire. | Sai: cháy ở Paris, không phải ở đây.
+= Great, I will go on Saturday. And I will turn off my phone!
+# a2-p2-66
+fix: In 1325, two cities in Italy fought each other. Many people say that the war began because of a stolen [horse|bucket|crown|bell|Chuyện kể về một cái xô.]. In fact, soldiers from Modena took it [before|after|without|during the night before|Cái xô bị lấy sau trận đánh.] the battle, from a well outside Bologna.
+The real cause was a [church|castle|market|ship|Modena chiếm một lâu đài của Bologna.] on a hill between the two cities. About three hundred years later, a [soldier|poet|king|cook|Một nhà thơ ở Modena viết bài thơ hài về cái xô.] from Modena wrote a funny poem, and people began to tell the story in the wrong order.
+# a2-p2-67
+ev: Artists in France begin to draw knights and snails. / The same pictures appear in books from England. / After about two hundred years, the snails disappear. / Lilian Randall writes a famous essay about them. / A scientist counts twenty-six ideas.
+chat: Huy
+> I saw a crazy picture from an old book. A knight is fighting with a snail! Is it real?
++ Yes, there are many of them. Artists began to draw them around 1290. | Đúng: bắt đầu ở miền bắc nước Pháp.
+- No, somebody made it with a computer. | Sai: có trong sách thật từ khoảng năm 1290.
+- Yes, but there is only one, in Lyon. | Sai: có rất nhiều; ở Lyon là bức bằng đá.
+> And the knight wins, right?
+- Of course. He has a sword, and the snail has nothing. | Sai: trông anh không giống người thắng.
++ Not always. Sometimes he drops his sword and goes down on his knees. | Đúng.
+- We do not know. The end of the picture is missing. | Sai: bài không nói vậy.
+> But why a snail?
++ Nobody knows. There are at least twenty-six ideas. | Đúng: một nhà khoa học đã đếm.
+- Because snails were dangerous at that time. | Sai: bài không nói vậy.
+- Because a queen asked for them. | Sai: nữ hoàng chỉ là chủ của một cuốn sách.
+= Ha! In 700 years, somebody will ask the same thing about my cat pictures.
+# a2-p2-68
+fix: Roland had a house and about 110 [cows|acres|soldiers|books|Ông có khoảng 110 mẫu Anh đất.] of land in the village of Hemingstone. For this, he had to work for the king only one day a [week|year|month|life|Mỗi năm một lần.]. At Christmas, he jumped, whistled, and farted at the same [table|time|window|door|Ba việc phải xảy ra cùng lúc.].
+We know about him because the government kept a serious [song|list|picture|joke|Book of Fees là một danh sách.] of land and jobs.
 `);

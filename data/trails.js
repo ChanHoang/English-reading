@@ -373,6 +373,7 @@ b2-p2-22 | Hóa thạch mà các nhà khoa học mong chờ từ lâu.
 = Sáu trăm người cùng vặn một vòng ốc, cả làng cùng ở lại, cả thị trấn cùng trát một bức tường.
 a2-p1-42 | Ngày đầu chỉ có hai người, và một bãi biển ngập nhựa.
 a2-p2-14 | Cả một đất nước bỏ túi nhựa cùng một ngày.
+a2-p2-65 | Họ xây một lâu đài bằng tay, và không ai vội.
 b1-p1-25 | Hai trăm người đi bộ ba trăm dặm với một chiếc hộp gỗ.
 b2-p1-34 | Dịch tới làng, và cả làng quyết định ở lại.
 b2-p1-62 | Mỗi người chỉ gửi mười xu tới Nhà Trắng.
@@ -381,4 +382,18 @@ b2-p2-28 | Nâng cả thành phố lên mà cửa hàng vẫn mở cửa.
 b2-p2-64 | Mỗi năm một buổi sáng, ai cũng dính bùn.
 ? One person could not … , but together they … ; Everybody did a small part: … ; In my team, we …
 ! In Chicago, six hundred men turned big screws at the same time, and a whole building went up. In America, millions of people sent ten cents each, and the money helped to pay for a vaccine. In Djenné, everybody repairs the mosque in one morning. Each person did only a small thing. But the small things had to happen together, at the right time. I think that this is true in a factory, too: one careful worker is not enough.
+
+# strange | The Strange Middle Ages | Were people in the Middle Ages so different from us? | Người thời Trung cổ có khác ta nhiều không?
+= Không có rồng. Chỉ có ốc sên, một cái xô, vài con chuột ra tòa, và những người khá giống bạn.
+a2-p2-67 | Trong lề sách, hiệp sĩ gặp một kẻ thù rất chậm.
+a2-p2-68 | Công việc một ngày mỗi năm, trước mặt nhà vua.
+a2-p2-64 | Đôi cánh tự làm, một ngọn tháp, và thứ bị quên.
+a2-p2-66 | Hai thành phố và một cái xô sau lớp kính.
+b1-p2-50 | Hai đứa trẻ bên một cái hố, và màu da của chúng.
+b1-p2-49 | Nửa đêm ngày xưa có một khoảng mà ta đã quên.
+b1-p2-48 | Thân chủ bốn chân không tới tòa. Luật sư đứng dậy.
+b2-p1-02 | Nhà vua muốn biết mọi thứ, tới từng con lợn.
+b2-p1-21 | Ông kể chỉ một nửa những gì đã thấy. Người ta có tin không?
+? People at that time … , and today we … ; The story about … shows that … ; I was surprised that …
+! In old books, a knight fights a snail, and the knight is losing. Today we send each other funny pictures of cats. A monk jumped from a tower with homemade wings, and when he fell, he asked what was missing. An engineer today asks the same question. Their world was colder and darker than ours, but they laughed, they were curious, and they liked a good story more than the truth. So I think that they were not so different.
 `);

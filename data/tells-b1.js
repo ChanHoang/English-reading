@@ -833,4 +833,32 @@ EI.missions(`
 ~ So somebody just changed the number on the paper! | Thế là có người sửa luôn con số trên giấy!
 ~ They did it for years, and more than six hundred customers got that metal. | Họ làm vậy nhiều năm, và hơn sáu trăm khách hàng nhận loại kim loại đó.
 ~ Nothing broke, but nobody could trust the paper any more. | Không có gì vỡ, nhưng không ai còn tin tờ giấy đó nữa.
+# b1-p2-48
+~ A town in France took its rats to court because they had eaten all the barley. | Một thị trấn ở Pháp đưa lũ chuột ra tòa vì chúng ăn hết lúa mạch.
+~ The rats didn’t come, of course. | Dĩ nhiên lũ chuột không tới.
+~ So their lawyer said, how can they come, with all those cats on the road? | Thế là luật sư của chúng nói, làm sao tới được, với ngần ấy con mèo trên đường?
+~ I love that story, but there’s a problem. | Tôi mê chuyện đó, nhưng có một vấn đề.
+~ Somebody looked for the papers, and there aren’t any. | Có người đi tìm giấy tờ, và chẳng có tờ nào.
+~ Trials of animals were real, but this one may be just a good story. | Các phiên tòa xử động vật có thật, nhưng vụ này có thể chỉ là một chuyện hay.
+# b1-p2-49
+~ Do you ever wake up at three in the morning? | Bạn có bao giờ thức giấc lúc ba giờ sáng không?
+~ A historian found two strange words in an old court paper: first sleep. | Một nhà sử học thấy hai chữ lạ trong giấy tòa án cũ: giấc đầu.
+~ He thinks that many people used to sleep twice every night. | Ông nghĩ rằng ngày xưa nhiều người ngủ hai lần mỗi đêm.
+~ In the middle they prayed, or ate something, or just talked. | Ở giữa họ cầu nguyện, ăn chút gì đó, hoặc chỉ nói chuyện.
+~ Other historians aren’t so sure. | Các nhà sử học khác thì không chắc lắm.
+~ But I like the idea, because now I don’t worry so much at three o’clock. | Nhưng tôi thích ý đó, vì giờ tôi bớt lo lúc ba giờ.
+# b1-p2-50
+~ About nine hundred years ago, two children appeared near a village in England. | Khoảng chín trăm năm trước, hai đứa trẻ xuất hiện gần một ngôi làng ở Anh.
+~ Their skin was green, and nobody understood their language. | Da chúng màu xanh, và không ai hiểu tiếng của chúng.
+~ They didn’t eat anything for days, and then they ate raw beans. | Mấy ngày liền chúng không ăn gì, rồi chúng ăn đậu sống.
+~ The boy died, but the girl grew up and learned English. | Cậu bé mất, còn cô bé lớn lên và học tiếng Anh.
+~ She said that her country had no sun. | Cô nói xứ của cô không có mặt trời.
+~ Two people wrote it down as a true story, and nobody knows what really happened. | Hai người ghi lại như chuyện thật, và không ai biết thật ra chuyện gì đã xảy ra.
+# b1-p2-51
+~ Who invented glasses? | Ai phát minh ra mắt kính?
+~ In 1306, a monk said, I know the man, I’ve talked to him. | Năm 1306, một tu sĩ nói, tôi biết người đó, tôi từng nói chuyện với ông ấy.
+~ But nobody asked him for the name! | Nhưng không ai hỏi ông cái tên!
+~ So hundreds of years later, a writer in Florence simply made one up. | Thế là hàng trăm năm sau, một tác giả ở Florence cứ thế bịa ra một cái.
+~ He even described a gravestone that nobody else had ever seen. | Ông ta còn tả một tấm bia mộ mà không ai khác từng thấy.
+~ And you can still find that false name on the internet today. | Và ngày nay bạn vẫn gặp cái tên giả đó trên mạng.
 `);

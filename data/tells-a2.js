@@ -950,4 +950,40 @@ EI.missions(`
 ~ And a doctor in England had written about them many years before. | Và một bác sĩ ở Anh đã viết về món này từ nhiều năm trước.
 ~ So who was first? | Vậy ai là người đầu tiên?
 ~ Nobody knows, but I like to think that it was Eliza. | Không ai biết, nhưng mình thích nghĩ rằng đó là Eliza.
+# a2-p2-64
+~ A thousand years ago, a monk jumped off a tower with wings on his arms and legs. | Một nghìn năm trước, một tu sĩ nhảy khỏi tháp với cánh ở tay và chân.
+~ And it worked, for about two hundred meters! | Và nó bay được thật, khoảng hai trăm mét!
+~ Then the wind got too strong, and he fell and broke both his legs. | Rồi gió mạnh quá, ông ngã và gãy cả hai chân.
+~ He wasn’t angry; he just said, I forgot the tail. | Ông không giận; ông chỉ nói, tôi quên cái đuôi.
+~ And he was right, because every plane has one. | Và ông đúng, vì máy bay nào cũng có đuôi.
+~ He wanted to try again, but his boss said no. | Ông muốn thử lại, nhưng sếp ông không cho.
+# a2-p2-65
+~ In a forest in France, people are building a new castle. | Trong một khu rừng ở Pháp, người ta đang xây một lâu đài mới.
+~ They use only old tools, no engines and no phones. | Họ chỉ dùng dụng cụ xưa, không động cơ, không điện thoại.
+~ Two people walk inside a big wheel, and it pulls the stones up. | Hai người đi trong một bánh xe lớn, và nó kéo đá lên.
+~ They started in 1997, and they’re still not finished! | Họ bắt đầu năm 1997, và tới giờ vẫn chưa xong!
+~ It sounds crazy, but then Notre-Dame burned. | Nghe thì điên, nhưng rồi nhà thờ Đức Bà cháy.
+~ And who knew how to build an old roof by hand? | Và ai biết làm mái nhà kiểu xưa bằng tay?
+~ They did. | Chính họ.
+# a2-p2-66
+~ People say that two cities in Italy had a war over a bucket. | Người ta nói hai thành phố ở Ý đánh nhau vì một cái xô.
+~ A few soldiers stole it, and then thousands of men fought. | Vài người lính lấy trộm nó, rồi hàng nghìn người đánh nhau.
+~ It’s a great story, but the order is wrong. | Chuyện rất hay, nhưng sai thứ tự.
+~ First they fought about a castle. | Đầu tiên họ đánh nhau vì một lâu đài.
+~ The winners had a big party, and then they took the bucket home, just for fun. | Phe thắng mở tiệc lớn, rồi họ lấy cái xô mang về, chỉ để cho vui.
+~ And it’s still there today, behind glass! | Và ngày nay nó vẫn ở đó, sau lớp kính!
+# a2-p2-67
+~ In very old books, you can find a strange little picture. | Trong những cuốn sách rất cổ, bạn có thể thấy một bức hình nhỏ kỳ lạ.
+~ A knight is fighting a snail, and the knight is losing! | Một hiệp sĩ đánh nhau với ốc sên, và hiệp sĩ đang thua!
+~ It’s not just one book; they’re everywhere, in France and in England. | Không chỉ một cuốn; chúng ở khắp nơi, ở Pháp và ở Anh.
+~ Why a snail? | Sao lại là ốc sên?
+~ Nobody knows, and there are twenty-six different ideas. | Không ai biết, và có hai mươi sáu giả thuyết khác nhau.
+~ I think it was just a joke, like the cat pictures on our phones. | Tôi nghĩ đó chỉ là trò đùa, như mấy tấm hình mèo trong điện thoại mình.
+# a2-p2-68
+~ Long ago in England, there was a man who had a house and a lot of land. | Ngày xưa ở Anh, có một người có nhà và rất nhiều đất.
+~ He had to work for the king only one day a year. | Ông chỉ phải làm cho vua một ngày mỗi năm.
+~ At Christmas, he stood in front of everybody and did three things at once. | Vào Giáng sinh, ông đứng trước mặt mọi người và làm ba việc cùng một lúc.
+~ He jumped, he whistled, and he farted. | Ông nhảy, huýt sáo, và đánh rắm.
+~ That was the whole job! | Cả công việc chỉ có thế!
+~ And it’s true, because it’s in a very serious government list. | Và chuyện có thật, vì nó nằm trong một danh sách rất nghiêm túc của chính quyền.
 `);

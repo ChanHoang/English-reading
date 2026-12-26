@@ -1223,4 +1223,42 @@ chat: Trang
 - No, everybody laughed until the end. | Sai: sau đó cả khán đài hò reo.
 - Yes, the judges pushed him to the wall. | Sai: bài không nói vậy.
 = OK, I will do it. But you must sit in the first row and shout.
+# b1-p2-48
+fix: Many people tell the story of a French lawyer who defended a group of [cats|rats|wolves|dogs|Thân chủ của ông là lũ chuột.] in 1522. They had eaten the [cheese|barley|apples|bread|Lúa mạch ngoài đồng.] of the town. He explained that his clients could not come because the [weather|cats|priests|river|Trên đường có quá nhiều mèo.] on the road were dangerous.
+But a modern writer could not find the file of the case. The earliest book with the story came out about thirty years [before|after|during|without|Khoảng ba mươi năm sau khi luật sư mất.] the lawyer’s death. Trials of animals did happen, but there is no proof of this one.
+# b1-p2-49
+ev: People in Europe talk about their first sleep in letters and court papers. / Electric light and factories change the night. / The two words are forgotten. / Roger Ekirch finds them in an old court paper. / A British researcher asks if he was right.
+chat: Thảo
+> I woke up at three again last night. I looked at my phone for two hours. Is something wrong with me?
++ Probably not. Many people wake in the night, and long ago some of them slept in two parts. | Đúng: thường khá bình thường, miễn là tổng cộng ngủ đủ.
+- Yes. Nobody ever woke at night before there were phones. | Sai: nhiều người xưa thức giữa đêm.
+- Yes. You must never sleep again after three. | Sai: bài không nói vậy.
+> In two parts? Really? Everybody?
+- Yes, everybody in the world, until last year. | Sai: các nhà sử học không đồng ý với nhau.
++ Some people did. Historians do not agree on how many. | Đúng: câu hỏi vẫn còn để ngỏ.
+- No, only one girl in London. | Sai: Jane chỉ là người đầu tiên mà Ekirch đọc thấy.
+> And what should I do at three in the morning?
++ Leave the phone alone, keep the light low, and do something quiet. | Đúng: lời khuyên của các nhà khoa học về giấc ngủ.
+- Turn on all the lights and check your email. | Sai: ngược với lời khuyên trong bài.
+- Go to work earlier. | Vô lý.
+= OK. Tonight the phone sleeps in the kitchen. If it goes on for weeks, I will see a doctor.
+# b1-p2-50
+fix: In the twelfth century, people in the village of Woolpit found two children with [blue|green|golden|silver|Da của hai đứa trẻ màu xanh lá.] skin. For days, they ate nothing, and then they ate fresh [apples|beans|fish|bread|Chúng ăn đậu sống.]. The boy died, but the girl learned [Latin|English|Flemish|French|Cô bé học được tiếng Anh.] and stayed in the area.
+She said that there was no [water|sun|food|night|Xứ của cô không có mặt trời.] in her country. Two men wrote the story down, and nobody has fully explained it.
+# b1-p2-51
+ev: Somebody in Italy makes the first pair of glasses. / A monk talks about them in a church in Florence. / A writer describes a gravestone that nobody else has seen. / Florence gets a real stone with the name on it. / An American historian explains all the tricks and mistakes.
+chat: Minh
+> Quiz tonight! Who invented glasses? The internet says Salvino degli Armati.
++ That name is not right. A writer in Florence made up the story in 1684. | Đúng: không ai khác từng thấy tấm bia.
+- Correct. You can see his glasses in Florence. | Sai: Salvino được dựng lên.
+- No, it was Giordano, the monk. | Sai: Giordano chỉ nói rằng đã gặp người phát minh.
+> So who was it?
+- Alessandro della Spina. He sold them to everybody. | Sai: ông làm lại theo người khác, và tặng cho mọi người.
++ Nobody knows. A monk had met him, but he did not say the name. | Đúng: và có vẻ không ai hỏi.
+- A doctor from Pisa, in the seventeenth century. | Sai: mắt kính có từ khoảng năm 1286.
+> But there is a stone with his name in a church!
++ There is, but people in Florence did not write like that in 1317. | Đúng: chữ trên bia không hợp thời đó.
+- Then it must be true. Stones do not lie. | Sai: đó chính là điều câu chuyện cảnh báo.
+- It is a stone for a different invention. | Sai: bia ghi người phát minh mắt kính.
+= Then I will write “unknown” and hope that the quiz master reads old books.
 `);

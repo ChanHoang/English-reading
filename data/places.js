@@ -24,7 +24,7 @@ Cambridge, England | 52.21 | 0.12 | a2-p1-22 b1-p2-13
 Springfield, Massachusetts | 42.10 | -72.59 | a2-p1-23
 Kankan, Guinea | 10.39 | -9.31 | a2-p1-25
 Connecticut | 41.76 | -72.68 | a2-p2-37 b2-p2-27
-London | 51.51 | -0.13 | a2-p1-30 a2-p1-31 a2-p1-38 a2-p1-43 a2-p1-49 a2-p2-22 a2-p2-24 a2-p2-27 a2-p2-31 a2-p2-34 a2-p3-13 b1-p1-01 b1-p1-03 b1-p1-04 b1-p1-12 b1-p2-06 b1-p2-07 b1-p2-19 b1-p2-26 b2-p1-04 b2-p1-19 b2-p1-24 b2-p1-25 b2-p1-29 b2-p1-41 b2-p1-57 b2-p1-66 b2-p2-01 b2-p2-02 b2-p2-20 b2-p2-43 b2-p2-49 b2-p2-26 b1-p2-36 b1-p2-42
+London | 51.51 | -0.13 | a2-p1-30 a2-p1-31 a2-p1-38 a2-p1-43 a2-p1-49 a2-p2-22 a2-p2-24 a2-p2-27 a2-p2-31 a2-p2-34 a2-p3-13 b1-p1-01 b1-p1-03 b1-p1-04 b1-p1-12 b1-p2-06 b1-p2-07 b1-p2-19 b1-p2-26 b2-p1-04 b2-p1-19 b2-p1-24 b2-p1-25 b2-p1-29 b2-p1-41 b2-p1-57 b2-p1-66 b2-p2-01 b2-p2-02 b2-p2-20 b2-p2-43 b2-p2-49 b2-p2-26 b1-p2-36 b1-p2-42 a2-p2-67 b1-p2-49
 Paris | 48.86 | 2.35 | a2-p1-29 a2-p2-13 a2-p2-26 b2-p1-13 b2-p1-60 b2-p1-67 b2-p2-33 b2-p2-39 b2-p2-47 b2-p2-51 b2-p3-01
 Mississippi | 32.9 | -90.9 | a2-p1-32
 Yokosuka, Japan | 35.28 | 139.67 | a2-p1-33
@@ -76,7 +76,7 @@ Stockholm, Sweden (H-Day) | 59.33 | 18.07 | a2-p2-56
 Gävle, Sweden | 60.67 | 17.14 | a2-p2-57
 Ansons Bay, Tasmania | -41.05 | 148.27 | a2-p2-58
 Dubrovnik, Croatia | 42.64 | 18.11 | a2-p2-59
-Florence, Italy | 43.77 | 11.26 | a2-p2-60
+Florence, Italy | 43.77 | 11.26 | a2-p2-60 b1-p2-51
 Glasgow, Scotland | 55.86 | -4.25 | a2-p2-61
 Gaithersburg, Maryland | 39.14 | -77.22 | b1-p2-43
 Laufenburg, on the Rhine | 47.56 | 8.06 | b1-p2-44
@@ -240,4 +240,10 @@ Cologne, Germany | 50.94 | 6.95 | a2-p1-50
 Battle Creek, Michigan | 42.32 | -85.18 | a2-p1-28
 space | | | a2-p1-07 a2-p1-24 a2-p1-26 a2-p1-40 a2-p2-18 a2-p2-28 b1-p1-10 b1-p2-01 b2-p1-01 b2-p2-29
 everywhere | | | a2-p3-14 b1-p3-03 b1-p3-18 b1-p3-19 b2-p3-14
+Malmesbury, England | 51.58 | -2.10 | a2-p2-64
+Treigny, France | 47.58 | 3.16 | a2-p2-65
+Modena, Italy | 44.65 | 10.93 | a2-p2-66
+Hemingstone, England | 52.14 | 1.13 | a2-p2-68
+Autun, France | 46.95 | 4.30 | b1-p2-48
+Woolpit, England | 52.22 | 0.89 | b1-p2-50
 `);

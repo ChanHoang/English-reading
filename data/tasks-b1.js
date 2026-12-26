@@ -718,4 +718,36 @@ q: How long did he train before the Games? | Only a few months, in a small hotel
 q: Why was he alone in the water? | The other two swimmers started too early, so the judges sent them away. | did
 q: What does he do now? | He works for an oil company and coaches the young swimmers of his country. | is
 num: 22 = his age in Sydney | 50 = the length of the pool in meters | 17,000 = the people who watched him | 52.72 = the seconds after the first minute | 57 = the seconds that he needed four years later, or a little less
+# b1-p2-48
+ask: A guide in the old town of Autun
+q: What did the lawyer say about the cats? | He said that they made the road too dangerous for his clients. | was
+q: Did the trial really happen? | We have no file, so nobody can say for sure. | was
+q: Were there other trials like this one? | Yes. In 1488, there was a trial of slugs. | did
+num: 1488 = the year of the trial of the slugs | 1531 = the year of the lawyer’s guide to trials of animals | 1570 = the year of the earliest book with the story | 1742 = the year when a judge called it a beautiful tale | 1906 = the year of the book that gave us the date
+note: A friend shared a story online that sounds too good to be true. Write to them politely and ask three questions about it.
+n: it · be · great story · but · I · have · three questions = It is a great story, but I have three questions.
+n: who · write · it down · first = Who wrote it down first?
+n: be · there · any papers · from that time = Are there any papers from that time?
+# b1-p2-49
+ask: A woman who works in an archive in London
+q: Who was Jane Rowth? | A nine-year-old girl who told a court about one evening in 1697. | did
+q: What did people do between the two sleeps? | Some prayed, some took medicine, and some talked quietly. | were
+q: Why did the second sleep disappear? | People went to bed later, but work still began early. | was
+num: 9 = the age of the girl | 500 = the examples in the first book | 2,000 = the examples that he has now | 15 = the times that “second sleep” was found in a big collection | 7 = the hours that people in Antwerp slept
+# b1-p2-50
+ask: A guide in the village of Woolpit
+q: Where did the name of the village come from? | From the deep holes that people had dug to catch wolves. | was
+q: What did the girl say about her country? | She said that there was no sun, only a soft light. | is
+q: What happened to her later? | She worked in the knight’s house and then married a man from a town by the sea. | did
+num: 1154 = the year before which it all happened, if William is right | 1173 = the year of the fighting | 1189 = the year when William wrote about it | 1998 = the year of the answer by Paul Harris
+note: Imagine that you are a villager. Write a short letter to your sister about the two children at the wolf hole.
+n: yesterday · we · find · two children · beside · wolf hole = Yesterday we found two children beside the wolf hole.
+n: their skin · be · green · and · nobody · understand · them = Their skin is green, and nobody understands them.
+n: they · not eat · anything · since · they · arrive = They have not eaten anything since they arrived.
+# b1-p2-51
+ask: A guide in a museum of glasses in Italy
+q: How do we know when glasses were invented? | A monk said in 1306 that they were less than twenty years old. | was
+q: Was Salvino a real person? | A man with that name died in 1340, but he had nothing to do with glasses. | did
+q: Who made up the story? | A writer from Florence, in 1684. | was
+num: 1306 = the year when the monk spoke about glasses | 20 = the years that glasses had existed, or a little less | 1340 = the year when a simple worker called Salvino died | 1684 = the year of the false gravestone in a book | 1956 = the year when a historian explained everything
 `);

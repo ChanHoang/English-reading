@@ -1251,3 +1251,12 @@ Yêu cầu của chủ dự án và cách làm:
 - Hình cũng đứng đầu bước Grammar của mỗi bài đọc, ngay trên các câu của chính chuyện đó; quy tắc đứng sau.
 - **The verb machine** (`data/verbs.js`): 35 động từ × 12 thì × khẳng định/phủ định/câu hỏi × chủ động/bị động. Không phải bài tập, không chấm điểm: đổi một thứ và nhìn câu đổi theo. Động từ chỉ một khoảnh khắc (open, lose…) không có thì tiếp diễn dài. Có trong bài ngữ pháp về thì và một trang riêng. `tools/test-verbs.js` kiểm 33 câu mẫu.
 - Câu của máy dùng giọng trình duyệt (1.854 dạng câu nhân 8 chủ ngữ, không thu sẵn).
+
+## 131. v0.51: thời Trung cổ kỳ lạ (2026-12-26)
+
+- Chín chuyện mới ở Pass 2 (a2-p2-64 … 68, b1-p2-48 … 51), không có từ mới, dùng các từ A2 và B1 chưa làm từ mục tiêu ở Pass 2. Mạch chuyện thứ 29, **The Strange Middle Ages**, hỏi: người thời đó có khác ta nhiều không?
+- Chọn chuyện theo hai tiêu chí: có thật (hoặc được ghi lại thật), và người học khó đoán trước kết thúc. Ba chuyện nổi tiếng được kể rồi kiểm tra lại: cái xô không gây ra chiến tranh; vụ luật sư của lũ chuột không có hồ sơ; người phát minh mắt kính trên tấm bia là do người đời sau dựng lên.
+- Giấc ngủ hai lần được kể cùng lời phản bác năm 2023 của giới sử học. Không đưa lời khuyên y tế.
+- b1-p2-51 dựa trên phần trích của các nguồn, không mở trọn trang; ghi rõ trong phần nguồn của bài.
+- Từ “fart” là từ suồng sã, có ghi chú khi nào dùng.
+- Câu hỏi ngữ pháp trong Practice của từng bài khớp với chủ điểm chính mà ứng dụng chọn cho bài đó.

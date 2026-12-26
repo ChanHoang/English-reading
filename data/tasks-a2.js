@@ -809,4 +809,42 @@ q: Where was the rich man in 1853? | In Europe. He was not at the lake. | did
 q: Who was this woman called Eliza? | A cook. A newspaper wrote about her potatoes in 1849. | is
 q: Why did people put up a sign? | They wanted to thank George Crum. | do
 num: 1817 = the year of the doctor's book | 1849 = the year when a newspaper wrote about Eliza | 1853 = the year of the famous dinner | 1860 = the year when George opened his restaurant | 1976 = the year of the sign
+# a2-p2-64
+ask: A guide at the abbey in Malmesbury
+q: Who wrote about Eilmer? | William, another monk of the abbey, about a century later. | did
+q: What was the mistake? | He had no tail, so he could not stay straight in the air. | is
+q: Did he try again? | No. People say that the head of the abbey did not let him. | tried
+num: 200 = the meters that he flew | 989 = the year of the famous comet | 1018 = the year of another bright comet | 1066 = the year when he saw a comet as an old man | 2026 = the year of a new study about his flight
+# a2-p2-65
+ask: A guide at the castle in the forest
+q: Why are there no potatoes in the garden? | Nobody in France knew them in the Middle Ages. | do
+q: How much can the wheel lift? | About 450 kilos, with two people inside it. | does
+q: Who pays the workers? | The visitors do, with their tickets. | is
+num: 1997 = the year of the first stones | 100 = the workers, more or less | 300,000 = the visitors in one year | 15 = the colors that the painter makes | 1,100 = the heat of the fire in degrees
+note: You visited the castle yesterday. Tell a friend about it: what the workers do, and what surprised you.
+n: yesterday · I · visit · new castle · France = Yesterday I visited a new castle in France.
+n: the workers · make · everything · by hand = The workers make everything by hand.
+n: two people · walk · inside · big wheel = Two people walk inside a big wheel.
+# a2-p2-66
+ask: A guide in the city hall of Modena
+q: Is this really the bucket from the story? | People here say so. It came from a well near Bologna. | does
+q: Did they fight because of it? | No. They took it after the battle. | was
+q: Why did Bologna lose? | Its men stood in a long, thin line. | were
+num: 1325 = the year of the battle | 30,000 = the men of Bologna | 2 = the soldiers who opened the gate | 2,000 = the men of Bologna who were killed or hurt | 1772 = the year of the opera
+# a2-p2-67
+ask: A woman who works with old books in London
+q: When did the snails appear? | Around 1290, in the north of France. | were
+q: Does the knight ever win? | Sometimes, but often he drops his sword. | is
+q: What do the snails mean? | We do not know. There are twenty-six ideas. | are
+num: 1290 = the year when the pictures began | 26 = the ideas about the snail | 200 = the years before the snails were gone, more or less | 700 = the age of the books, more or less
+note: You work in a library. Write a short message to a friend about the funniest picture that you found in an old book.
+n: I · find · funny picture · old book = I found a funny picture in an old book.
+n: a knight · be · afraid · of · snail = A knight is afraid of a snail.
+n: nobody · know · what · it · mean = Nobody knows what it means.
+# a2-p2-68
+ask: A teacher of history in Suffolk
+q: What did Roland have to do for his land? | One jump, one whistle, and one fart, every Christmas. | was
+q: How do we know that? | It is in the Book of Fees, a list from the thirteenth century. | are
+q: Who had the land after him? | His son, and later his grandson. | did
+num: 1 = the days of work in a year | 110 = the acres that Roland had | 30 = the acres of a rich farmer | 5 = the acres of a poor farmer | 1205 = the year when Agnes and her husband had the land
 `);

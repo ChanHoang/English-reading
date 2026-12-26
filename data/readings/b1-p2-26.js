@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Thumb on the Wet Paint',
   image: { q: 'fingerprints | fingerprint', auto: true },
   topic: 'history', era: '1860–1909', year: 1902, region: 'United Kingdom',
-  predict: { q: 'Năm 1902, một tên trộm ở London bị kết tội vì để lại thứ gì trên khung cửa sổ?', o: ['Dấu ngón tay cái trên lớp sơn còn mới', 'Danh thiếp của mình', 'Chiếc giày bên trái'] },
+  predict: { q: 'Năm 1902, một tên trộm ở London bị kết tội vì để lại thứ gì trên khung cửa sổ?', o: ['Dấu ngón tay cái trên lớp sơn còn mới', 'Danh thiếp của mình', 'Một chiếc giày bên trái rơi ngoài cửa sổ'] },
   targets: ['criminal~adj', 'murder', 'rule', 'receipt', 'eastern', 'toe', 'covered~adj', 'knock~n', 'since~adv', 'need~modal'],
   text: [
     [

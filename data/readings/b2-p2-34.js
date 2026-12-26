@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Sheet That Never Changes Shape',
   image: { q: 'paper sheets stack | A4 paper', auto: true },
   topic: 'work', era: '1786–1975', year: 1922, region: 'Germany',
-  predict: { q: 'Vì sao tờ A4 có kích thước lẻ 210 × 297 mm?', o: ['Vì gấp đôi vẫn giữ nguyên hình dạng', 'Vì vừa khổ máy in đầu tiên', 'Vì bằng khổ sách Kinh Thánh cổ'] },
+  predict: { q: 'Vì sao tờ A4 có kích thước lẻ 210 × 297 mm?', o: ['Vì gấp đôi vẫn giữ nguyên hình dạng', 'Vì vừa khổ của chiếc máy in đầu tiên', 'Vì bằng khổ sách Kinh Thánh cổ'] },
   targets: ['clerk', 'envelope', 'leaflet', 'file~v', 'fold~n', 'certificate', 'signature', 'publishing', 'grand', 'liter', 'association', 'domestic', 'matching~adj', 'accountant', 'division', 'integrate', 'dot'],
   text: [
     [

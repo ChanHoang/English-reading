@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Farmer Who Caught Snowflakes',
   image: { q: 'Wilson Bentley snowflake photographs plate', auto: true },
   topic: 'nature', era: '1865–1931', year: 1885, region: 'USA',
-  predict: { q: 'Làm sao để chụp ảnh một bông tuyết trước khi nó tan?', o: ['Làm việc trong nhà kho không sưởi và nín thở', 'Cho nó vào nước ấm', 'Vẽ lại theo trí nhớ'] },
+  predict: { q: 'Làm sao để chụp ảnh một bông tuyết trước khi nó tan?', o: ['Làm việc trong nhà kho không sưởi và nín thở', 'Cho nó vào một ly nước đá rồi chụp qua mặt kính', 'Vẽ lại theo trí nhớ'] },
   targets: ['cool', 'warm', 'outdoors', 'outdoor', 'indoors', 'countryside', 'leaf', 'pale', 'breathing', 'glove', 'touch~n', 'go~n', 'presentation', 'aged', 'yard'],
   text: [
     [

@@ -30,7 +30,7 @@ EI.reading({
   title: 'The Doctor Who Sent Words From a Locked Room',
   image: { q: 'Oxford English Dictionary James Murray', auto: true },
   topic: 'language', era: '1872–1928', year: 1891, region: 'UK (England)',
-  predict: { q: 'Một trong những người đóng góp nhiều nhất cho bộ Từ điển Oxford đầu tiên đã làm việc đó từ đâu?', o: ['Từ một bệnh viện tâm thần dành cho người phạm tội', 'Từ một thư viện ở Oxford', 'Từ một tàu chiến trên biển'] },
+  predict: { q: 'Một trong những người đóng góp nhiều nhất cho bộ Từ điển Oxford đầu tiên đã làm việc đó từ đâu?', o: ['Từ một bệnh viện tâm thần dành cho người phạm tội', 'Từ một thư viện lớn ngay trong trường Đại học Oxford', 'Từ một tàu chiến trên biển'] },
   targets: ['cell', 'constant', 'contribute', 'contribution', 'deeply', 'disorder', 'draft', 'edit', 'edition', 'former', 'index', 'intellectual', 'literary', 'motivate', 'occupy', 'pile', 'publishing', 'regret', 'sequence', 'steady', 'stream', 'sympathetic', 'usage', 'wisdom'],
   text: [
     [

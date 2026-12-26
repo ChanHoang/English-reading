@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Man Who Sent Himself Home',
   image: { q: 'Heathrow Airport 1960s cargo aircraft | wooden shipping crate | London Heathrow 1964', auto: true },
   topic: 'travel', era: '1964', year: 1964, region: 'London to Perth, Australia',
-  predict: { q: 'Năm 1964, một vận động viên Úc hết tiền ở London và muốn về nhà. Anh lên máy bay bằng cách nào?', o: ['Tự đóng mình vào thùng gỗ gửi hàng', 'Giả làm phi công', 'Trốn trong phòng vệ sinh'] },
+  predict: { q: 'Năm 1964, một vận động viên Úc hết tiền ở London và muốn về nhà. Anh lên máy bay bằng cách nào?', o: ['Tự đóng mình vào thùng gỗ gửi hàng', 'Giả làm phi công', 'Trốn trong phòng vệ sinh của máy bay suốt 12 giờ'] },
   targets: ['board~v', 'charge', 'fasten', 'confident', 'immediate', 'injure', 'lack', 'priest'],
   text: [
     [

@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Bones in the Birthday Cake',
   image: { q: 'baking powder can | baking soda | muffins', auto: true },
   topic: 'food', era: '1840s–1890s', year: 1856, region: 'USA',
-  predict: { q: 'Trước khi có bột nở, làm một ổ bánh mì phồng lên thường mất bao lâu?', o: ['Từ 12 tiếng trở lên', 'Khoảng 20 phút', 'Đúng một tuần'] },
+  predict: { q: 'Trước khi có bột nở, làm một ổ bánh mì phồng lên thường mất bao lâu?', o: ['Từ 12 tiếng trở lên', 'Khoảng 20 phút, nếu trời ấm', 'Đúng một tuần'] },
   targets: ['flour', 'bake', 'powder', 'grain', 'slice', 'pan', 'fry', 'tin', 'bubble', 'liquid', 'market', 'cloth~n', 'pot', 'till', 'shake~n'],
   text: [
     [

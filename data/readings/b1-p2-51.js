@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Man Who Did Not Invent Glasses',
   image: { q: 'Hugh of Saint-Cher spectacles | Tommaso da Modena Treviso | apostle spectacles altar', auto: true },
   topic: 'science', era: 'c. 1286–1956', year: 1306, region: 'Florence, Italy',
-  predict: { q: 'Một tấm bia ở Florence ghi tên người phát minh ra mắt kính. Tấm bia đó có gì sai?', o: ['Người đó chưa từng tồn tại như bia viết', 'Người đó bị mù', 'Người đó sống ở Trung Quốc'] },
+  predict: { q: 'Một tấm bia ở Florence ghi tên người phát minh ra mắt kính. Tấm bia đó có gì sai?', o: ['Người đó chưa từng tồn tại như bia viết', 'Người đó bị mù', 'Người đó chỉ bán mắt kính, không làm ra chúng'] },
   targets: ['cheat', 'importance', 'annoyed', 'commercial', 'represent', 'reflect'],
   text: [
     [

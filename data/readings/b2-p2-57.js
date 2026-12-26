@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Signal from the Kitchen',
   image: { q: 'Parkes radio telescope | Parkes Observatory', auto: true },
   topic: 'science', era: '1998–2015', year: 2015, region: 'Parkes, Australia',
-  predict: { q: 'Suốt nhiều năm, một kính viễn vọng lớn ở Úc bắt được tín hiệu lạ. Năm 2015, người ta tìm ra nguồn. Đó là gì?', o: ['Lò vi sóng trong nhà bếp', 'Một ngôi sao đang nổ', 'Tàu vũ trụ'] },
+  predict: { q: 'Suốt nhiều năm, một kính viễn vọng lớn ở Úc bắt được tín hiệu lạ. Năm 2015, người ta tìm ra nguồn. Đó là gì?', o: ['Lò vi sóng trong nhà bếp', 'Một ngôi sao đang nổ', 'Một chiếc tàu vũ trụ bay qua'] },
   targets: ['alien', 'being', 'emission', 'spring~v', 'seeker', 'frequency', 'sensitive', 'unknown'],
   text: [
     [

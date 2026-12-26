@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Army Made of Rubber',
   image: { q: 'inflatable dummy tank World War II', auto: true },
   topic: 'history', era: '1944–2022', year: 1945, region: 'Europe',
-  predict: { q: 'Trong Thế chiến II, quân đội Mỹ có một đơn vị khoảng 1.100 người, phần lớn là họa sĩ và nhà thiết kế. Theo bạn, họ dùng “vũ khí” gì?', o: ['Xe tăng bơm hơi, loa phát tiếng động và tin vô tuyến giả', 'Tranh tuyên truyền thả từ máy bay', 'Họ chỉ vẽ bản đồ cho quân đội'] },
+  predict: { q: 'Trong Thế chiến II, quân đội Mỹ có một đơn vị khoảng 1.100 người, phần lớn là họa sĩ và nhà thiết kế. Theo bạn, họ dùng “vũ khí” gì?', o: ['Xe tăng bơm hơi, loa phát tiếng động và tin vô tuyến giả', 'Hàng triệu tờ tranh vui thả từ máy bay xuống chỗ lính Đức', 'Họ chỉ vẽ bản đồ cho quân đội'] },
   targets: ['balloon', 'artwork', 'artistic', 'creativity', 'commander', 'military', 'victory', 'opponent', 'broadcast', 'spectator', 'stage~v', 'casual', 'command', 'illustration', 'openly', 'weird', 'defeat', 'fellow', 'courage', 'shock'],
   text: [
     [

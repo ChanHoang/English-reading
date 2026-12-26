@@ -3,7 +3,7 @@ EI.reading({
   title: 'OK Started as a Joke',
   image: { q: 'Martin Van Buren', auto: true },
   topic: 'language', era: '1839 – today', year: 1839, region: 'United States',
-  predict: { q: 'Chữ “OK” ban đầu là viết tắt của cụm nào?', o: ['“oll korrect” — cách viết sai cố ý của “all correct”', '“Old Kitchen”', '“Only Kids”'] },
+  predict: { q: 'Chữ “OK” ban đầu là viết tắt của cụm nào?', o: ['“oll korrect” — cách viết sai cố ý của “all correct”', '“Old Kitchen”', '“Only Kidding” — câu đùa của một tổng thống trẻ'] },
   targets: ['author', 'column', 'population', 'laughter', 'comedy', 'text', 'digital', 'borrow', 'compete', 'detective', 'adventure', 'advertise', 'cash', 'lend', 'diary', 'invitation'],
   text: [
     [

@@ -3,7 +3,7 @@ EI.reading({
   title: 'A Way to Write Cherokee',
   image: { q: 'Cherokee syllabary', auto: true },
   topic: 'language', era: '1809–1830s', year: 1821, region: 'USA',
-  predict: { q: 'Năm 1821, một người Cherokee không biết đọc biết viết đã tạo ra chữ viết cho ngôn ngữ của mình. Người đầu tiên học được bộ chữ đó là ai?', o: ['Cô con gái sáu tuổi của ông', 'Một giáo sư đại học', 'Tổng thống Mỹ'] },
+  predict: { q: 'Năm 1821, một người Cherokee không biết đọc biết viết đã tạo ra chữ viết cho ngôn ngữ của mình. Người đầu tiên học được bộ chữ đó là ai?', o: ['Cô con gái sáu tuổi của ông', 'Một giáo sư ngôn ngữ ở trường đại học', 'Tổng thống Mỹ'] },
   targets: ['pronounce', 'term', 'refer', 'context', 'speech', 'print', 'printer', 'explanation', 'particular', 'specific', 'variety', 'unusual', 'introduction', 'professor', 'instructor', 'firstly', 'secondly', 'although', 'among', 'especially', 'guide', 'mostly', 'usual', 'differently', 'already'],
   text: [
     [

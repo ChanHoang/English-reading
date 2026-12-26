@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Forty-Five Minutes That Ended a Company',
   image: { q: 'New York Stock Exchange trading floor', auto: true },
   topic: 'work', era: '2003 – 2012', year: 2012, region: 'United States',
-  predict: { q: 'Ngày 1/8/2012, công ty giao dịch Knight Capital mất khoảng 440 triệu đô la trong 45 phút. Nguyên nhân chính là gì?', o: ['Một máy chủ trong tám máy chưa được cài mã mới, và một đoạn mã cũ bị kích hoạt', 'Tin tặc', 'Một nhân viên cố ý gian lận'] },
+  predict: { q: 'Ngày 1/8/2012, công ty giao dịch Knight Capital mất khoảng 440 triệu đô la trong 45 phút. Nguyên nhân chính là gì?', o: ['Một máy chủ trong tám máy chưa được cài mã mới, và một đoạn mã cũ bị kích hoạt', 'Tin tặc vào được hệ thống và gửi hàng triệu lệnh mua giả trong giờ mở cửa thị trường', 'Một nhân viên cố ý gian lận'] },
   targets: ['apologize', 'frightening', 'label', 'client', 'contrast', 'tiny', 'worth', 'advanced', 'proper', 'retire', 'define', 'security', 'global', 'powerful', 'competitor', 'issue', 'profit', 'connection', 'responsible', 'development', 'reference', 'rarely', 'emergency', 'exchange', 'locate'],
   text: [
     [

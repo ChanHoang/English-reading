@@ -28,7 +28,7 @@ EI.reading({
   title: 'So Funny That It Was Banned',
   image: { q: 'Monastir Ribat Tunisia | Ribat of Monastir | Aberystwyth seafront', auto: true },
   topic: 'life', era: '1975–2009', year: 1979, region: 'Britain and Tunisia',
-  predict: { q: 'Năm 1979, một áp phích phim ở Thụy Điển quảng cáo bộ phim bằng lý do gì?', o: ['Phim hài tới mức bị cấm ở Na Uy', 'Phim đắt nhất lịch sử nước Anh', 'Phim được nhà thờ khuyên xem'] },
+  predict: { q: 'Năm 1979, một áp phích phim ở Thụy Điển quảng cáo bộ phim bằng lý do gì?', o: ['Phim hài tới mức bị cấm ở Na Uy', 'Phim có kinh phí lớn nhất lịch sử nước Anh', 'Phim được nhà thờ khuyên xem'] },
   targets: ['affair', 'appropriately', 'cry~n', 'democratic', 'feel~n', 'firework', 'gay', 'gorgeous', 'hilarious', 'lately', 'making~n', 'offensive', 'punk', 'racism', 'racist', 'sense~v', 'sexy', 'slave', 'subject~adj', 'terms~n', 'terrorism', 'terrorist'],
   text: [
     [

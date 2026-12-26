@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Man Who Bought Almost Every Ticket',
   image: { q: 'lottery balls | Lottery', auto: true },
   topic: 'work', era: '1960s–1992', year: 1992, region: 'Virginia, USA',
-  predict: { q: 'Năm 1992, một nhóm nhà đầu tư định mua mọi tổ hợp số của một kỳ xổ số ở Virginia: hơn 7 triệu vé. Kết quả thế nào?', o: ['Không kịp mua hết, nhưng vẫn trúng', 'Mua hết trong một buổi sáng', 'Không mua được vé nào'] },
+  predict: { q: 'Năm 1992, một nhóm nhà đầu tư định mua mọi tổ hợp số của một kỳ xổ số ở Virginia: hơn 7 triệu vé. Kết quả thế nào?', o: ['Không kịp mua hết, nhưng vẫn trúng', 'Mua hết trong một buổi sáng nhờ máy tính', 'Không mua được vé nào'] },
   targets: ['calculate', 'combination', 'sum', 'scheme', 'income', 'investigation', 'deadline', 'automatically', 'exceed', 'entire', 'logical', 'optimistic'],
   text: [
     [

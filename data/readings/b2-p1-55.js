@@ -28,7 +28,7 @@ EI.reading({
   title: 'The President Who Wanted to Spell It “Thru”',
   image: { q: 'Theodore Roosevelt simplified spelling cartoon 1906 | Government Printing Office Washington 1900s | Sagamore Hill Oyster Bay', auto: true },
   topic: 'life', era: '1906–1920', year: 1906, region: 'United States',
-  predict: { q: 'Tháng 8 năm 1906, tổng thống Mỹ ra một mệnh lệnh khiến báo chí cả hai bờ đại dương cười nhạo. Lệnh gì?', o: ['Viết 300 từ tiếng Anh theo cách mới, ngắn hơn', 'Mọi trường học phải dạy tiếng Pháp', 'Mỗi tờ báo chỉ được in bốn trang'] },
+  predict: { q: 'Tháng 8 năm 1906, tổng thống Mỹ ra một mệnh lệnh khiến báo chí cả hai bờ đại dương cười nhạo. Lệnh gì?', o: ['Viết 300 từ tiếng Anh theo cách mới, ngắn hơn', 'Mọi trường học phải dạy tiếng Pháp', 'Mỗi tờ báo chỉ được in tối đa bốn trang một ngày'] },
   targets: ['academic~n', 'accent', 'clerk', 'colorful', 'curriculum', 'defense', 'favor~v', 'flavor', 'fulfill', 'harbor', 'honor', 'humor', 'judgment', 'labor', 'license', 'liter', 'offense', 'print~n', 'term~v', 'title~v', 'very~adj', 'way~adv'],
   text: [
     [

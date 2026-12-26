@@ -30,7 +30,7 @@ EI.reading({
   title: 'The Doctor Who Hoped',
   image: { q: 'L. L. Zamenhof', auto: true },
   topic: 'language', era: '1859–today', year: 1887, region: 'Poland / world',
-  predict: { q: 'Năm 1887, một bác sĩ mắt ở Warsaw công bố một ngôn ngữ mới do ông tự tạo, chỉ với 16 quy tắc ngữ pháp. Theo bạn, ông muốn đạt được điều gì?', o: ['Giúp những người khác dân tộc hiểu nhau và sống hòa bình', 'Thay thế tất cả các ngôn ngữ khác', 'Làm một mật mã bí mật cho quân đội'] },
+  predict: { q: 'Năm 1887, một bác sĩ mắt ở Warsaw công bố một ngôn ngữ mới do ông tự tạo, chỉ với 16 quy tắc ngữ pháp. Theo bạn, ông muốn đạt được điều gì?', o: ['Giúp những người khác dân tộc hiểu nhau và sống hòa bình', 'Thay thế tất cả các ngôn ngữ khác', 'Làm một mật mã để quân đội Nga không đọc được thư của người Ba Lan'] },
   targets: ['adopt', 'artificial', 'barrier', 'conflict', 'consistent', 'devote', 'diverse', 'dominant', 'enthusiasm', 'enthusiastic', 'ethnic', 'exception', 'forbid', 'ideal~n', 'logical', 'minority', 'neutral', 'oppose', 'optimistic', 'principle', 'roughly', 'tension', 'universal', 'vision'],
   text: [
     [

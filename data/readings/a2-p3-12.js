@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Lunch Men of Mumbai',
   image: { q: 'Mumbai dabbawala', auto: true },
   topic: 'work', era: '1890 – today', year: 1890, region: 'India',
-  predict: { q: 'Mỗi ngày ở Mumbai, khoảng 5.000 người giao gần 200.000 hộp cơm trưa tận bàn làm việc. Họ dùng công cụ chính nào?', o: ['Tàu hỏa và một mã ký hiệu vẽ trên hộp', 'Ứng dụng điện thoại', 'Xe tải và máy tính'] },
+  predict: { q: 'Mỗi ngày ở Mumbai, khoảng 5.000 người giao gần 200.000 hộp cơm trưa tận bàn làm việc. Họ dùng công cụ chính nào?', o: ['Tàu hỏa và một mã ký hiệu vẽ trên hộp', 'Một ứng dụng trên điện thoại do sinh viên viết', 'Xe tải và máy tính'] },
   targets: ['survey', 'arrange', 'energy', 'score', 'mention', 'network', 'international', 'tradition', 'direct', 'correctly', 'per', 'review', 'code', 'serve', 'variety', 'daily', 'guide', 'stress', 'vehicle', 'discussion', 'anybody'],
   text: [
     [

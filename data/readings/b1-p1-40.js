@@ -16,7 +16,7 @@ EI.reading({
   title: 'A Moon Suit From an Underwear Factory',
   image: { q: 'Apollo A7L spacesuit', auto: true },
   topic: 'space', era: '1932–1969', year: 1969, region: 'United States',
-  predict: { q: 'Bộ đồ Neil Armstrong mặc khi đặt chân lên Mặt Trăng năm 1969 do công ty nào may?', o: ['Một công ty sản xuất đồ lót', 'Một hãng máy bay lớn', 'Một xưởng may quân phục'] },
+  predict: { q: 'Bộ đồ Neil Armstrong mặc khi đặt chân lên Mặt Trăng năm 1969 do công ty nào may?', o: ['Một công ty sản xuất đồ lót', 'Một hãng máy bay lớn', 'Một xưởng may quân phục của quân đội'] },
   targets: ['close~adv', 'cloth~n', 'covered~adj', 'glove', 'pull~n', 'push~n', 'shell', 'suit~v', 'underwear', 'used~adj'],
   text: [
     [

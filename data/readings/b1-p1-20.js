@@ -28,7 +28,7 @@ EI.reading({
   title: 'The Store Where You Helped Yourself',
   image: { q: 'Piggly Wiggly store 1918', auto: true },
   topic: 'work', era: '1916–1923', year: 1916, region: 'United States',
-  predict: { q: 'Trước năm 1916, khi vào một cửa hàng tạp hóa ở Mỹ, người mua phải làm gì?', o: ['Đưa danh sách cho nhân viên lấy hàng', 'Tự lấy hàng trên kệ', 'Đặt hàng qua điện thoại'] },
+  predict: { q: 'Trước năm 1916, khi vào một cửa hàng tạp hóa ở Mỹ, người mua phải làm gì?', o: ['Đưa danh sách cho nhân viên lấy hàng', 'Tự lấy hàng trên kệ', 'Đặt hàng từ hôm trước qua điện thoại'] },
   targets: ['brand', 'cheap', 'consumer', 'convenient', 'cool', 'effective', 'fence', 'flour', 'goods', 'improvement', 'mall', 'market', 'marketing', 'package', 'practical', 'promote', 'share', 'shelf', 'spending', 'tin', 'trend', 'typically'],
   text: [
     [

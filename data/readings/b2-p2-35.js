@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Spring on the Map',
   image: { q: 'Aberfan memorial garden | Aberfan cemetery | Aberfan', auto: true },
   topic: 'engineering', era: '1939–1997', year: 1966, region: 'Wales, United Kingdom',
-  predict: { q: 'Sau thảm họa, người đứng đầu ngành than nói không ai có thể biết có mạch nước dưới bãi thải. Sự thật là gì?', o: ['Mạch nước có trên bản đồ từ thế kỷ 19', 'Mạch nước chỉ xuất hiện đêm trước đó', 'Không hề có mạch nước nào'] },
+  predict: { q: 'Sau thảm họa, người đứng đầu ngành than nói không ai có thể biết có mạch nước dưới bãi thải. Sự thật là gì?', o: ['Mạch nước có trên bản đồ từ thế kỷ 19', 'Mạch nước chỉ xuất hiện sau trận mưa đêm trước', 'Không hề có mạch nước nào'] },
   targets: ['concern', 'chairman', 'miner', 'steep', 'pupil', 'elementary', 'donation', 'sympathy', 'hearing', 'justice', 'furious', 'parliament', 'slip', 'forgive', 'hurt~n', 'wrong~n', 'spokesman'],
   text: [
     [

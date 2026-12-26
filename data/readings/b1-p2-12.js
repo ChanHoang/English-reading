@@ -3,7 +3,7 @@ EI.reading({
   title: 'Five Dollars a Day',
   image: { q: 'Ford Highland Park assembly line', auto: true },
   topic: 'work', era: '1908–1927', year: 1914, region: 'United States',
-  predict: { q: 'Năm 1914, hãng Ford tăng lương công nhân lên 5 đô la một ngày, gấp đôi mức cũ. Theo bạn, lý do chính là gì?', o: ['Quá nhiều công nhân bỏ việc vì công việc trên dây chuyền quá nhàm chán', 'Chính phủ bắt buộc tăng lương', 'Công ty sắp đóng cửa'] },
+  predict: { q: 'Năm 1914, hãng Ford tăng lương công nhân lên 5 đô la một ngày, gấp đôi mức cũ. Theo bạn, lý do chính là gì?', o: ['Quá nhiều công nhân bỏ việc vì công việc trên dây chuyền quá nhàm chán', 'Chính phủ ra luật bắt các hãng xe lớn tăng lương cho công nhân dây chuyền', 'Công ty sắp đóng cửa'] },
   targets: ['production', 'employment', 'afford', 'economy', 'profit', 'quit', 'staff', 'require', 'alcohol', 'headline', 'leisure', 'repeated', 'typically'],
   text: [
     [

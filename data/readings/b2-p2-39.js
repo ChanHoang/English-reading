@@ -3,7 +3,7 @@ EI.reading({
   title: 'Twenty-Five Locks from a Box of Parts',
   image: { q: 'flintlock musket lock | flintlock', auto: true },
   topic: 'engineering', era: '1723–1824', year: 1785, region: 'France / United States',
-  predict: { q: 'Năm 1785, thợ súng Honoré Blanc lấy ngẫu nhiên các chi tiết từ hộp và lắp chúng lại. Vì sao người xem kinh ngạc?', o: ['Vì chưa ai thấy chi tiết lắp lẫn được cho nhau', 'Vì ông lắp mà nhắm mắt', 'Vì các chi tiết làm bằng vàng'] },
+  predict: { q: 'Năm 1785, thợ súng Honoré Blanc lấy ngẫu nhiên các chi tiết từ hộp và lắp chúng lại. Vì sao người xem kinh ngạc?', o: ['Vì chưa ai thấy chi tiết lắp lẫn được cho nhau', 'Vì ông lắp mà nhắm mắt', 'Vì các chi tiết đều được làm bằng vàng thật'] },
   targets: ['arms~n', 'mechanic', 'whom', 'rub', 'hook', 'terror', 'swear', 'finance', 'sympathetic', 'protester', 'even~adj', 'rob', 'shot~n', 'cell', 'negotiate', 'invasion', 'register'],
   text: [
     [

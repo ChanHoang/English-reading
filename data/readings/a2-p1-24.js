@@ -14,7 +14,7 @@ EI.reading({
   title: 'One Twin in Space, One Twin on Earth',
   image: { q: 'Scott Kelly Mark Kelly twins', auto: true },
   topic: 'body', era: '2015–2019', year: 2015, region: 'USA / space',
-  predict: { q: 'Sau gần một năm trên trạm vũ trụ, cơ thể của phi hành gia Scott Kelly thay đổi thế nào so với người anh em sinh đôi ở Trái Đất?', o: ['Phần lớn thay đổi trở lại bình thường sau khi về', 'Ông già đi mười tuổi', 'Không có gì thay đổi'] },
+  predict: { q: 'Sau gần một năm trên trạm vũ trụ, cơ thể của phi hành gia Scott Kelly thay đổi thế nào so với người anh em sinh đôi ở Trái Đất?', o: ['Phần lớn thay đổi trở lại bình thường sau khi về', 'Ông già đi mười tuổi và không bao giờ hồi phục', 'Không có gì thay đổi'] },
   targets: ['twin', 'flu', 'virus', 'focus', 'worse', 'stress', 'zero'],
   text: [
     [

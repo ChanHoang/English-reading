@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Screw That Fits Every Nut',
   image: { q: 'Maudslay screw-cutting lathe', auto: true },
   topic: 'engineering', era: '1797–1964', year: 1841, region: 'England',
-  predict: { q: 'Trước khoảng năm 1800, ốc vít ở Anh được làm bằng tay. Điều gì xảy ra khi bạn lấy một đai ốc từ xưởng này lắp vào bu lông của xưởng khác?', o: ['Thường không vừa, vì mỗi xưởng có ren riêng', 'Luôn vừa, vì ren nào cũng giống nhau', 'Không ai dùng bu lông và đai ốc'] },
+  predict: { q: 'Trước khoảng năm 1800, ốc vít ở Anh được làm bằng tay. Điều gì xảy ra khi bạn lấy một đai ốc từ xưởng này lắp vào bu lông của xưởng khác?', o: ['Thường không vừa, vì mỗi xưởng có ren riêng', 'Luôn vừa, vì thợ cả nước học chung một cách làm', 'Không ai dùng bu lông và đai ốc'] },
   targets: ['manufacture', 'manufacturing', 'mechanical', 'innovation', 'parallel', 'inch', 'workshop', 'master', 'reputation', 'consistent', 'rail', 'industrial', 'adopt', 'proportion', 'remarkable', 'dare', 'spare', 'insert', 'angle', 'expertise'],
   text: [
     [

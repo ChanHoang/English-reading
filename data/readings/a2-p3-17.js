@@ -3,7 +3,7 @@ EI.reading({
   title: 'Why the Keys Say QWERTY',
   image: { q: 'Sholes and Glidden typewriter', auto: true },
   topic: 'engineering', era: '1868 – today', year: 1873, region: 'United States',
-  predict: { q: 'Có một câu chuyện phổ biến rằng bàn phím QWERTY được thiết kế để làm người gõ chậm lại. Theo hai nhà nghiên cứu Nhật Bản, câu chuyện này…', o: ['Là chuyện vô lý; bàn phím liên quan đến điện báo', 'Hoàn toàn đúng', 'Đúng một nửa: nó giúp gõ nhanh hơn'] },
+  predict: { q: 'Có một câu chuyện phổ biến rằng bàn phím QWERTY được thiết kế để làm người gõ chậm lại. Theo hai nhà nghiên cứu Nhật Bản, câu chuyện này…', o: ['Là chuyện vô lý; bàn phím liên quan đến điện báo', 'Là đúng; người phát minh đã tự viết như vậy trong thư', 'Đúng một nửa: nó giúp gõ nhanh hơn'] },
   targets: ['little', 'better', 'belong', 'instrument', 'link', 'secretary', 'employee', 'train', 'reply', 'app', 'social', 'united', 'earn', 'lock', 'jump', 'good', 'novel', 'essay', 'plastic'],
   text: [
     [

@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Duke with a Cone on His Head',
   image: { q: 'Duke of Wellington statue Glasgow cone | Equestrian statue of the Duke of Wellington, Glasgow', auto: true },
   topic: 'culture', era: '1844–today', year: 2013, region: 'Glasgow, Scotland',
-  predict: { q: 'Ở Glasgow có tượng một vị công tước nổi tiếng. Trên đầu ông thường có gì?', o: ['Một cọc tiêu giao thông màu cam', 'Một con chim', 'Một cái vương miện vàng'] },
+  predict: { q: 'Ở Glasgow có tượng một vị công tước nổi tiếng. Trên đầu ông thường có gì?', o: ['Một cọc tiêu giao thông màu cam', 'Một con chim', 'Một cái vương miện bằng vàng thật'] },
   targets: ['soldier', 'serious', 'exact', 'anybody', 'corner'],
   text: [
     [

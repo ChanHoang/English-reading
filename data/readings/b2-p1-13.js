@@ -30,7 +30,7 @@ EI.reading({
   title: 'Food for Pigs, Flowers for a Queen',
   image: { q: 'Antoine-Augustin Parmentier potato', auto: true },
   topic: 'food', era: '1756–1813', year: 1772, region: 'France',
-  predict: { q: 'Giữa thế kỷ 18, phần lớn người Pháp không chịu ăn khoai tây. Theo bạn, vì sao?', o: ['Họ coi khoai tây là thức ăn cho lợn và tin rằng nó gây bệnh', 'Khoai tây quá đắt', 'Pháp không trồng được khoai tây'] },
+  predict: { q: 'Giữa thế kỷ 18, phần lớn người Pháp không chịu ăn khoai tây. Theo bạn, vì sao?', o: ['Họ coi khoai tây là thức ăn cho lợn và tin rằng nó gây bệnh', 'Khoai tây khi đó rất đắt vì phải chở bằng tàu từ Nam Mỹ sang', 'Pháp không trồng được khoai tây'] },
   targets: ['agriculture', 'armed', 'consumption', 'contest', 'convincing', 'crop', 'curious', 'declare', 'deserve', 'grant', 'hunger', 'nutrition', 'popularity', 'prohibit', 'publicity', 'recall', 'resist', 'revolution', 'scheme', 'shortage', 'starve', 'theft', 'wheat', 'widespread'],
   text: [
     [

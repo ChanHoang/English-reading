@@ -245,6 +245,14 @@ for (const r of EI.R) {
   if (only) console.log('  above level (glossed unless noted): ' + Object.keys(above).join(', '));
 }
 EI.FR.forEach(g => g.ls.forEach(f => { if (!f.re.test(f.ex)) E('frame ' + f.f, 'its own example does not match the pattern'); const n = EI.R.reduce((n, r) => n + r.S.filter(o => f.re.test(o.plain)).length, 0); if (n < 5) E('frame ' + f.f, 'only ' + n + ' sentences of the stories'); }));
+// answers that give themselves away (v0.72): over a level, True and False must be mixed, and the right guess before a story must not usually be the longest line
+if (!only) ['A2', 'B1', 'B2'].forEach(l => {
+  const rs = EI.R.filter(r => r.level === l), tx = o => Array.isArray(o) ? o[0] : o;
+  [1, 2, 3].forEach(p => { const q = rs.filter(r => r.pass === p).flatMap(r => [...r.practice, ...(r.extra || [])]).filter(i => i.t === 'mc' && i.o.length === 2 && i.o.some(o => tx(o) === 'True')), t = q.filter(i => tx(i.o[i.a]) === 'True').length / (q.length || 1);
+    if (q.length > 9 && (t < .35 || t > .65)) Wn(l + ' pass ' + p, 'true-or-false questions: ' + Math.round(t * 100) + '% are True (keep it between 35% and 65%)'); });
+  const g = rs.filter(r => { const n = r.predict.o.map(o => tx(o).length); return n[r.predict.a || 0] === Math.max(...n); }).length / (rs.length || 1);
+  if (g > .5) Wn(l, 'the right guess before the story is the longest option in ' + Math.round(g * 100) + '% of the stories (keep it under 50%)');
+});
 console.log('\n id          words  targets  new/words  target-tokens  in≥2 sent.  above-level  (incidental)  test items (c/w/g)  lesson');
 rows.forEach(x => console.log(' ' + x[0].padEnd(11) + String(x[1]).padStart(6) + String(x[2]).padStart(9) + x[3].padStart(11) + x[4].padStart(15) + x[5].padStart(12) + x[6].padStart(13) + x[7].padStart(14) + String(x[8]).padStart(20) + x[9].padStart(9)));
 console.log('\n' + errors + ' error(s), ' + warns + ' warning(s)');

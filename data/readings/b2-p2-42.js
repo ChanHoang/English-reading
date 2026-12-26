@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Chip That Was Designed Like a Bridge',
   image: { q: 'Pringles chips | potato chips stack', auto: true },
   topic: 'food', era: '1956–2009', year: 1968, region: 'United States',
-  predict: { q: 'Vì sao lát Pringles có hình yên ngựa?', o: ['Vì hình cong hai chiều vừa cứng vừa xếp chồng được', 'Vì khuôn đầu tiên bị cong do lỗi', 'Vì hình đó giữ được nhiều muối hơn'] },
+  predict: { q: 'Vì sao lát Pringles có hình yên ngựa?', o: ['Vì hình cong hai chiều vừa cứng vừa xếp chồng được', 'Vì khuôn đầu tiên bị cong do lỗi và không ai muốn làm lại', 'Vì hình đó giữ được nhiều muối hơn'] },
   targets: ['feedback', 'logo', 'cute', 'spoil', 'organic', 'novelist', 'house~v', 'make-up', 'produce~n', 'super~adj', 'retirement', 'moving~adj', 'pick~n', 'hilarious', 'subject~adj', 'feel~n', 'impressed~adj'],
   text: [
     [

@@ -16,7 +16,7 @@ EI.reading({
   title: 'The Spider Who Went to Space',
   image: { q: 'Phidippus johnsoni jumping spider', auto: true },
   topic: 'space', era: '2012', year: 2012, region: 'Egypt & International Space Station',
-  predict: { q: 'Năm 2012, một học sinh 18 tuổi ở Ai Cập đề xuất gửi một con nhện nhảy lên Trạm Vũ trụ Quốc tế. Câu hỏi của cậu là gì?', o: ['Con nhện có bắt được mồi khi không có trọng lực không?', 'Con nhện có thể bay không?', 'Con nhện có thích âm nhạc không?'] },
+  predict: { q: 'Năm 2012, một học sinh 18 tuổi ở Ai Cập đề xuất gửi một con nhện nhảy lên Trạm Vũ trụ Quốc tế. Câu hỏi của cậu là gì?', o: ['Con nhện có bắt được mồi khi không có trọng lực không?', 'Con nhện có lớn nhanh hơn khi sống ngoài không gian không?', 'Con nhện có thích âm nhạc không?'] },
   targets: ['fly', 'monkey', 'frog', 'spider', 'pet', 'teenage', 'feed', 'biology', 'sense'],
   text: [
     [

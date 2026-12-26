@@ -3,7 +3,7 @@ EI.reading({
   title: 'Where Does 3.4 Come From?',
   image: { q: 'normal distribution standard deviation sigma', auto: true },
   topic: 'work', era: '1924–1998', year: 1986, region: 'USA',
-  predict: { q: 'Six Sigma hứa “3,4 lỗi trên một triệu cơ hội”. Nếu một quá trình thật sự có biên độ 6 sigma mỗi bên, con số lỗi lẽ ra còn nhỏ hơn nhiều. Vì sao lại là 3,4?', o: ['Vì Motorola giả định tâm quá trình có thể trôi 1,5 sigma', 'Vì đó là số lỗi của năm 1986', 'Vì 3,4 là số ngẫu nhiên dễ nhớ'] },
+  predict: { q: 'Six Sigma hứa “3,4 lỗi trên một triệu cơ hội”. Nếu một quá trình thật sự có biên độ 6 sigma mỗi bên, con số lỗi lẽ ra còn nhỏ hơn nhiều. Vì sao lại là 3,4?', o: ['Vì Motorola giả định tâm quá trình có thể trôi 1,5 sigma', 'Vì đó là số lỗi thật của nhà máy Motorola năm 1986', 'Vì 3,4 là số ngẫu nhiên dễ nhớ'] },
   targets: ['concept', 'evaluate', 'transform', 'steadily', 'fault', 'guideline', 'predictable', 'eliminate', 'consistently', 'interval', 'analyst', 'justify', 'tackle', 'temporarily', 'exception', 'primarily', 'embrace', 'implication', 'clarify', 'decrease', 'vary', 'procedure', 'significance', 'electronics', 'unacceptable'],
   text: [
     [

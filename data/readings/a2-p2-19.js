@@ -3,7 +3,7 @@ EI.reading({
   title: 'Forty-Four Times',
   image: { q: 'Enrico Caruso', auto: true },
   topic: 'life', era: '1907', year: 1907, region: 'Italy',
-  predict: { q: 'Năm 1907, một bác sĩ mở một căn phòng cho 50 đứa trẻ nghèo ở Rome. Bà phát hiện ra điều gì?', o: ['Trẻ nhỏ có thể tập trung rất lâu vào việc chúng tự chọn', 'Trẻ nhỏ chỉ thích chơi đồ chơi', 'Trẻ nhỏ cần ngồi yên cả ngày để học'] },
+  predict: { q: 'Năm 1907, một bác sĩ mở một căn phòng cho 50 đứa trẻ nghèo ở Rome. Bà phát hiện ra điều gì?', o: ['Trẻ nhỏ có thể tập trung rất lâu vào việc chúng tự chọn', 'Trẻ nhỏ chỉ thích chơi đồ chơi', 'Trẻ nhỏ chỉ học được khi có người lớn ngồi cạnh nhắc từng việc'] },
   targets: ['education', 'teaching', 'degree', 'lecture', 'kid', 'instruction', 'mathematics', 'biology', 'learning', 'understanding', 'thinking', 'thought', 'tidy', 'movement', 'focus', 'attention', 'creative', 'ability', 'able', 'lazy', 'easily', 'pleased', 'following'],
   text: [
     [

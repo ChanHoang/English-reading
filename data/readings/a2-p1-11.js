@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Lost Hammer',
   image: { q: 'Hoxne Hoard British Museum', auto: true },
   topic: 'history', era: 'about AD 408 · found 1992', year: 1992, region: 'England (Suffolk)',
-  predict: { q: 'Năm 1992, một người đàn ông ở Anh dùng máy dò kim loại để tìm một cái búa bị mất. Ông đã tìm thấy gì?', o: ['Kho báu La Mã gồm gần 15.000 đồng xu', 'Một chiếc xe hơi cũ', 'Chỉ cái búa'] },
+  predict: { q: 'Năm 1992, một người đàn ông ở Anh dùng máy dò kim loại để tìm một cái búa bị mất. Ông đã tìm thấy gì?', o: ['Kho báu La Mã gồm gần 15.000 đồng xu', 'Một chiếc xe ngựa cổ chôn cùng người chủ', 'Chỉ cái búa'] },
   targets: ['ancient', 'figure', 'individual', 'bright', 'separate', 'exact', 'technology', 'system', 'criminal', 'steal', 'surprise', 'united', 'secret', 'underground', 'level', 'possession', 'chance', 'original', 'major', 'field', 'dark', 'empty'],
   text: [
     [

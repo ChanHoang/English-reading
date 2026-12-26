@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Best Restaurant That Never Opened',
   image: { q: 'garden shed London | wooden garden shed', auto: true },
   topic: 'life', era: '2017', year: 2017, region: 'Dulwich, London',
-  predict: { q: 'Năm 2017, nhà hàng số một London trên một trang đánh giá thật ra là gì?', o: ['Một cái nhà kho nhỏ trong vườn', 'Một tiệm bánh cũ', 'Một chiếc xe tải bán đồ ăn'] },
+  predict: { q: 'Năm 2017, nhà hàng số một London trên một trang đánh giá thật ra là gì?', o: ['Một cái nhà kho nhỏ trong vườn', 'Một tiệm bánh cũ', 'Một chiếc xe tải bán đồ ăn trên phố'] },
   targets: ['accommodation', 'appointment', 'water~v', 'shoot', 'clause', 'ours', 'rare', 'recommendation', 'trick'],
   text: [
     [

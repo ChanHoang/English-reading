@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Bridge That Fell in the Storm',
   image: { q: 'Tay Bridge old piers Dundee', auto: true },
   topic: 'engineering', era: '1878–2002', year: 1879, region: 'Scotland',
-  predict: { q: 'Năm 1879, cây cầu dài nhất thế giới khi đó ở Scotland sập trong bão khi một đoàn tàu đang chạy qua. Theo các nghiên cứu sau này, ngoài gió bão còn có nguyên nhân nào?', o: ['Các chi tiết gang đúc kém, mối nối lỏng và nứt mỏi', 'Tàu chở quá nặng', 'Sét đánh vào cầu'] },
+  predict: { q: 'Năm 1879, cây cầu dài nhất thế giới khi đó ở Scotland sập trong bão khi một đoàn tàu đang chạy qua. Theo các nghiên cứu sau này, ngoài gió bão còn có nguyên nhân nào?', o: ['Các chi tiết gang đúc kém, mối nối lỏng và nứt mỏi', 'Đoàn tàu chở quá nặng và chạy nhanh hơn mức cho phép', 'Sét đánh vào cầu'] },
   targets: ['tragedy', 'tragic', 'survivor', 'dive', 'tension', 'external', 'speed~v', 'sweep', 'darkness', 'deadly', 'witness', 'foundation', 'regard', 'passage', 'spite', 'wire', 'joint', 'convey', 'excuse', 'prime'],
   text: [
     [

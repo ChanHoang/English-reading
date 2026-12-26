@@ -25,7 +25,7 @@ EI.reading({
   title: 'Curry on Friday',
   image: { q: 'Yokosuka navy curry', auto: true },
   topic: 'food', era: '1884–today', year: 1908, region: 'Japan',
-  predict: { q: 'Thủy thủ hải quân Nhật ăn cà ri vào mỗi thứ Sáu. Theo bạn, vì sao?', o: ['Để biết hôm nay là ngày nào khi ở lâu trên biển', 'Vì cà ri là món rẻ nhất', 'Vì luật cấm nấu cơm vào thứ Sáu'] },
+  predict: { q: 'Thủy thủ hải quân Nhật ăn cà ri vào mỗi thứ Sáu. Theo bạn, vì sao?', o: ['Để biết hôm nay là ngày nào khi ở lâu trên biển', 'Để nhớ ngày thành lập hải quân, vốn là một thứ Sáu', 'Vì luật cấm nấu cơm vào thứ Sáu'] },
   targets: ['beef', 'bean', 'sauce', 'spoon', 'chef', 'cook', 'traditional', 'corner', 'recommend', 'shoulder', 'farming', 'everywhere', 'quantity', 'close', 'use', 'background', 'particular', 'introduction'],
   text: [
     [

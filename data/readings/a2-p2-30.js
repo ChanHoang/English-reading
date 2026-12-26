@@ -3,7 +3,7 @@ EI.reading({
   title: 'Two Rings and Two Carrots',
   image: { q: 'carrots vegetable garden harvest', auto: true },
   topic: 'life', era: '1995–2017', year: 2011, region: 'Sweden / Canada',
-  predict: { q: 'Hai người phụ nữ ở Thụy Điển và Canada làm mất nhẫn, rồi hơn mười năm sau tìm lại được. Nhẫn ở đâu?', o: ['Quanh một củ cà rốt mọc trong vườn', 'Trong túi một chiếc áo cũ', 'Dưới đáy một chiếc hồ'] },
+  predict: { q: 'Hai người phụ nữ ở Thụy Điển và Canada làm mất nhẫn, rồi hơn mười năm sau tìm lại được. Nhẫn ở đâu?', o: ['Quanh một củ cà rốt mọc trong vườn', 'Trong túi một chiếc áo cũ', 'Trong bụng một con cá mua ngoài chợ'] },
   targets: ['ring', 'wedding', 'jewellery', 'discover'],
   text: [
     [

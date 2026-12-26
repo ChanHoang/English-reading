@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Number That Was Too Big',
   image: { q: 'Ariane 5 rocket launch Kourou', auto: true },
   topic: 'engineering', era: '1996', year: 1996, region: 'French Guiana / Europe',
-  predict: { q: 'Năm 1996, tên lửa Ariane 5 nổ tung 39 giây sau khi cất cánh trong chuyến bay đầu tiên. Nguyên nhân gốc nằm ở đâu?', o: ['Một đoạn phần mềm dùng lại từ Ariane 4 gặp con số quá lớn', 'Động cơ bị cháy', 'Thời tiết xấu'] },
+  predict: { q: 'Năm 1996, tên lửa Ariane 5 nổ tung 39 giây sau khi cất cánh trong chuyến bay đầu tiên. Nguyên nhân gốc nằm ở đâu?', o: ['Một đoạn phần mềm dùng lại từ Ariane 4 gặp con số quá lớn', 'Một vòng đệm bị cứng lại vì trời lạnh trong đêm trước đó', 'Thời tiết xấu'] },
   targets: ['admit', 'judge', 'attitude', 'effectively', 'reliable', 'worldwide', 'mystery', 'account', 'loss', 'relate', 'unable', 'similarity', 'generation', 'impression', 'limit', 'successfully', 'simply', 'valuable', 'base', 'leading', 'latest', 'ambitious', 'commercial', 'proud', 'silly'],
   text: [
     [

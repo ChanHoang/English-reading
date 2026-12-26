@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Washing Machine That Made a City Dance',
   image: { q: 'Dance-O-Mat Christchurch', auto: true },
   topic: 'life', era: '2010–2026', year: 2012, region: 'New Zealand',
-  predict: { q: 'Ở Christchurch (New Zealand), bỏ 2 đô la vào một chiếc máy giặt cũ ngoài trời thì chuyện gì xảy ra?', o: ['Đèn và loa bật lên để bạn nhảy', 'Quần áo được giặt miễn phí', 'Một ly cà phê chạy ra'] },
+  predict: { q: 'Ở Christchurch (New Zealand), bỏ 2 đô la vào một chiếc máy giặt cũ ngoài trời thì chuyện gì xảy ra?', o: ['Đèn và loa bật lên để bạn nhảy', 'Quần áo được giặt miễn phí', 'Máy chạy và một ly cà phê nóng đi ra'] },
   targets: ['earthquake', 'coin', 'pipe', 'mall', 'organizer', 'lay', 'prince', 'album', 'tour~v', 'relaxing', 'campus', 'center~v', 'queue'],
   text: [
     [

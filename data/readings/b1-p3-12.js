@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Man Who Counted Lead',
   image: { q: 'leaded gasoline | gasoline pump antique', auto: true },
   topic: 'science', era: '1948–1986', year: 1956, region: 'USA',
-  predict: { q: 'Clair Patterson muốn đo tuổi Trái Đất bằng cách đếm nguyên tử chì trong một mảnh thiên thạch. Điều gì làm ông mất nhiều năm?', o: ['Chì từ không khí và bụi làm bẩn mẫu của ông', 'Ông không có máy đo', 'Thiên thạch bị mất'] },
+  predict: { q: 'Clair Patterson muốn đo tuổi Trái Đất bằng cách đếm nguyên tử chì trong một mảnh thiên thạch. Điều gì làm ông mất nhiều năm?', o: ['Chì từ không khí và bụi làm bẩn mẫu của ông', 'Các viện bảo tàng không cho ông cắt mẫu thiên thạch', 'Thiên thạch bị mất'] },
   targets: ['encourage', 'decade', 'chemical', 'spread', 'dust', 'dirt', 'remote', 'frozen', 'lack', 'aim', 'expedition', 'environmental', 'achievement', 'afford', 'store~v', 'mixture', 'giant', 'scientific', 'southern', 'central', 'production', 'explore', 'escape', 'symptom', 'meanwhile'],
   text: [
     [

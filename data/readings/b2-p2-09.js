@@ -3,7 +3,7 @@ EI.reading({
   title: 'Five Signs in Sixty Seconds',
   image: { q: 'newborn baby hospital', auto: true },
   topic: 'body', era: '1949–today', year: 1952, region: 'USA',
-  predict: { q: 'Năm 1952, một bác sĩ gây mê ở New York đề xuất cách chấm điểm em bé ngay sau khi sinh. Bài kiểm tra đó mất bao lâu?', o: ['Khoảng một phút, chỉ bằng mắt và tay', 'Vài giờ, cần xét nghiệm máu', 'Một ngày, cần nhiều máy móc'] },
+  predict: { q: 'Năm 1952, một bác sĩ gây mê ở New York đề xuất cách chấm điểm em bé ngay sau khi sinh. Bài kiểm tra đó mất bao lâu?', o: ['Khoảng một phút, chỉ bằng mắt và tay', 'Vài giờ, vì cần xét nghiệm máu của em bé', 'Một ngày, cần nhiều máy móc'] },
   targets: ['assessment', 'monitor', 'oxygen', 'surgery', 'emotional', 'potential', 'widespread', 'priority', 'medication', 'guarantee', 'brief', 'timing', 'significant', 'emphasis', 'screening', 'pregnant', 'healthcare', 'grade~v', 'rating', 'junior'],
   text: [
     [

@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Room Where Nobody Can See Your Choice',
   image: { q: 'polling booth | ballot box', auto: true },
   topic: 'history', era: '1843–1910', year: 1856, region: 'Australia',
-  predict: { q: 'Trước năm 1856, người ta bầu cử ở nhiều nơi như thế nào?', o: ['Nói to tên người mình chọn trước mặt mọi người', 'Gửi thư cho nhà vua', 'Bỏ phiếu trong buồng kín như ngày nay'] },
+  predict: { q: 'Trước năm 1856, người ta bầu cử ở nhiều nơi như thế nào?', o: ['Nói to tên người mình chọn trước mặt mọi người', 'Gửi thư cho nhà vua', 'Bỏ phiếu một mình trong buồng kín như ngày nay'] },
   targets: ['vote', 'election', 'campaign', 'politics', 'favor', 'drunk', 'alcoholic', 'gentleman', 'lie', 'agent', 'whatever', 'fighting', 'servant', 'now~conj', 'punish', 'drum'],
   text: [
     [

@@ -3,7 +3,7 @@ EI.reading({
   title: 'A Clock That Could Find the Sea',
   image: { q: 'Harrison H4 marine timekeeper', auto: true },
   topic: 'history', era: '1714–1776', year: 1761, region: 'England / Jamaica',
-  predict: { q: 'Ở thế kỷ 18, vì sao một chiếc đồng hồ thật chính xác lại giúp thủy thủ biết tàu đang ở đâu trên biển?', o: ['Chênh lệch giờ địa phương với giờ ở cảng xuất phát cho biết kinh độ', 'Đồng hồ có la bàn bên trong', 'Đồng hồ đo được tốc độ gió'] },
+  predict: { q: 'Ở thế kỷ 18, vì sao một chiếc đồng hồ thật chính xác lại giúp thủy thủ biết tàu đang ở đâu trên biển?', o: ['Chênh lệch giờ địa phương với giờ ở cảng xuất phát cho biết kinh độ', 'Đồng hồ cho biết tàu đã đi bao nhiêu giờ, nên tính được khoảng cách', 'Đồng hồ đo được tốc độ gió'] },
   targets: ['navigation', 'estimate', 'via', 'trial', 'crew', 'permanent', 'satisfy', 'approval', 'certainty', 'astonishing', 'distant', 'grant', 'reward', 'determination', 'recognition', 'portion', 'capable', 'observation', 'patience', 'globe'],
   text: [
     [

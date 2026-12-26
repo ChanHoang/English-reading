@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Peanut Butter That Nobody May Eat',
   image: { q: 'peanut butter jar | Peanut butter', auto: true },
   topic: 'science', era: '1910–today', year: 2015, region: 'Gaithersburg, Maryland',
-  predict: { q: 'Một viện của chính phủ Mỹ bán bơ đậu phộng giá 761 đô la. Người ta mua về làm gì?', o: ['Để kiểm tra xem máy đo của mình có đúng không', 'Để ăn trong các bữa tiệc sang', 'Để nuôi chuột thí nghiệm'] },
+  predict: { q: 'Một viện của chính phủ Mỹ bán bơ đậu phộng giá 761 đô la. Người ta mua về làm gì?', o: ['Để kiểm tra xem máy đo của mình có đúng không', 'Để so sánh vị của nó với các loại bơ bán trong siêu thị', 'Để nuôi chuột thí nghiệm'] },
   targets: ['sample', 'laboratory', 'label', 'value', 'reference', 'content', 'simply'],
   text: [
     [

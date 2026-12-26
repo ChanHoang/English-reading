@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Cat Who Ran a Station',
   image: { q: 'Tama cat stationmaster Kishi Station | Kishi Station Wakayama cat roof', auto: true },
   topic: 'work', era: '2007', year: 2007, region: 'Kinokawa, Japan',
-  predict: { q: 'Năm 2007, một ga tàu nhỏ ở Nhật không còn nhân viên nào. Công ty tìm được một trưởng ga mới. Lương của trưởng ga là gì?', o: ['Thức ăn cho mèo', 'Vé tàu miễn phí', 'Một căn nhà nhỏ'] },
+  predict: { q: 'Năm 2007, một ga tàu nhỏ ở Nhật không còn nhân viên nào. Công ty tìm được một trưởng ga mới. Lương của trưởng ga là gì?', o: ['Thức ăn cho mèo', 'Vé tàu miễn phí cả năm', 'Một căn nhà nhỏ'] },
   targets: ['pet', 'feed', 'own', 'clever', 'since', 'low'],
   text: [
     [

@@ -3,7 +3,7 @@ EI.reading({
   title: 'Ten Minutes Late',
   image: { q: 'Jupiter Io moon | Io Jupiter', auto: true },
   topic: 'science', era: '1671–1727', year: 1676, region: 'France / Denmark',
-  predict: { q: 'Năm 1676, nhờ đâu một nhà thiên văn trẻ biết ánh sáng có tốc độ?', o: ['Một mặt trăng của Sao Mộc xuất hiện muộn mười phút', 'Tiếng sấm luôn đến sau tia chớp', 'Bóng của Trái Đất trên Mặt Trăng bị lệch'] },
+  predict: { q: 'Năm 1676, nhờ đâu một nhà thiên văn trẻ biết ánh sáng có tốc độ?', o: ['Một mặt trăng của Sao Mộc xuất hiện muộn mười phút', 'Tiếng sấm luôn đến sau tia chớp', 'Bóng của Trái Đất trên Mặt Trăng đến sớm mười phút'] },
   targets: ['disc', 'stare', 'outline', 'detail~v', 'address~v', 'issue~v', 'assure', 'peer', 'stance', 'annually', 'depart', 'discourage', 'conservative', 'wise', 'wander', 'faith', 'passionate', 'close~n', 'divide~n'],
   text: [
     [

@@ -3,7 +3,7 @@ EI.reading({
   title: 'Six Pages About a Cup of Tea',
   image: { q: 'tea tasting cups professional | Tea tasting', auto: true },
   topic: 'work', era: '1980–today', year: 1980, region: 'London, England',
-  predict: { q: 'Năm 1980, tổ chức tiêu chuẩn quốc tế ISO công bố một tài liệu sáu trang về việc pha trà. Để làm gì?', o: ['Để so sánh các loại trà với nhau', 'Để dạy người Anh pha trà ngon', 'Để bán ấm trà mới'] },
+  predict: { q: 'Năm 1980, tổ chức tiêu chuẩn quốc tế ISO công bố một tài liệu sáu trang về việc pha trà. Để làm gì?', o: ['Để so sánh các loại trà với nhau', 'Để dạy người Anh cách pha một ly trà ngon hơn', 'Để bán ấm trà mới'] },
   targets: ['standard', 'properly', 'slightly', 'fixed', 'equally'],
   text: [
     [

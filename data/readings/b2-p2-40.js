@@ -3,7 +3,7 @@ EI.reading({
   title: 'Two Railroads, One Platform',
   image: { q: 'broad gauge locomotive Great Western Railway | broad gauge railway Didcot', auto: true },
   topic: 'engineering', era: '1835–1892', year: 1845, region: 'United Kingdom',
-  predict: { q: 'Ở ga Gloucester thập niên 1840, vì sao mọi hành khách và hàng hóa phải đổi tàu?', o: ['Hai công ty dùng hai khổ đường ray khác nhau', 'Cầu phía trước bị hỏng', 'Tàu chỉ chạy ban ngày'] },
+  predict: { q: 'Ở ga Gloucester thập niên 1840, vì sao mọi hành khách và hàng hóa phải đổi tàu?', o: ['Hai công ty dùng hai khổ đường ray khác nhau', 'Cầu phía trước bị lũ cuốn trôi trong đêm hôm trước', 'Tàu chỉ chạy ban ngày'] },
   targets: ['invade', 'territory', 'fare', 'shelter', 'battle~v', 'scream', 'drag', 'canal', 'exit', 'comic', 'line~v', 'unity', 'grab', 'negotiation', 'appeal'],
   text: [
     [

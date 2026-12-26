@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Physicist Who Dropped Pieces of Paper',
   image: { q: 'Trinity test 1945 | Trinity test', auto: true },
   topic: 'science', era: '1945–today', year: 1945, region: 'USA',
-  predict: { q: 'Năm 1945, nhà vật lý Enrico Fermi thả những mẩu giấy nhỏ để ước tính sức mạnh của một vụ nổ thử nghiệm. Ước tính của ông so với con số đo đạc sau này thế nào?', o: ['Cùng bậc độ lớn — khoảng một nửa con số sau này', 'Sai gấp một nghìn lần', 'Đúng đến từng tấn'] },
+  predict: { q: 'Năm 1945, nhà vật lý Enrico Fermi thả những mẩu giấy nhỏ để ước tính sức mạnh của một vụ nổ thử nghiệm. Ước tính của ông so với con số đo đạc sau này thế nào?', o: ['Cùng bậc độ lớn — khoảng một nửa con số sau này', 'Sai gấp một nghìn lần — ông nhầm đơn vị', 'Đúng đến từng tấn'] },
   targets: ['deeply', 'objective', 'interpretation', 'precious', 'modest', 'picture~v', 'prospect', 'roughly', 'screen~v', 'calculate', 'catch~n', 'differ', 'logical', 'confusion', 'derive', 'existence', 'isolate', 'contribute', 'curious', 'forecast', 'widely', 'settle', 'impose', 'inspector', 'output'],
   text: [
     [
@@ -155,7 +155,7 @@ EI.reading({
     { t: 'mc', k: 'c:cancel', q: 'Why do rough steps often give a useful final answer?', o: [['If there is no consistent bias, errors in different directions partly cancel out.', 'Đúng: đoạn 8.'], ['Because every step is exact', 'Sai: mỗi bước có thể sai gấp đôi.'], ['Because all of the errors go in the same direction and become very small', 'Sai ngược: lúc đó sai số không triệt tiêu.']], a: 0, why: 'Khoảng gấp 8 thay vì hơn 500.', ref: 'many of the errors cancel out' },
     { t: 'mc', k: 'c:factory', q: 'A mold has four cavities and a 30-second cycle. About how many parts does it make per hour?', o: [['About 480', 'Đúng: đoạn 11 (120 chu kỳ × 4).'], ['About 120', 'Sai: đó là số chu kỳ, chưa nhân số lòng khuôn.'], ['About 10,000', 'Chưa đúng ở đây: đó là số mỗi ngày nếu chạy liên tục.']], a: 0, why: '3.600 ÷ 30 × 4 = 480.', ref: 'it makes roughly 480 parts an hour' },
     { t: 'mc', k: 'c:screen', q: 'What do numbers that are off by a factor of ten usually show?', o: [['Mistakes in units, decimal points or copying', 'Đúng: đoạn 12.'], ['Normal measurement error that cannot be avoided', 'Sai: sai số đo hiếm khi lớn gấp mười lần.'], ['A broken part', 'Sai: bài không nói vậy.']], a: 0, why: 'Sàng lọc theo độ lớn trước khi xem chi tiết.', ref: 'mistakes in units, decimal points or copying' },
-    { t: 'mc', k: 'c:tf', q: 'True or false? “A quick estimate should be treated as the final answer.”', o: [['True', 'Sai: nó chỉ là đáp số đầu tiên.'], ['False', 'Đúng: đoạn 14.']], a: 1, why: 'Ước tính phải được thay bằng phép đo tốt hơn.', ref: 'It was only a first answer' },
+    { t: 'mc', k: 'c:tf', q: 'True or false? “After a quick estimate, better numbers should follow.”', o: [['True', 'Đúng: ước tính chỉ là đáp số đầu tiên, phải được thay bằng phép đo tốt hơn.'], ['False', 'Sai: câu này đúng với bài. Ước tính chỉ là đáp số đầu tiên, phải được thay bằng phép đo tốt hơn.']], a: 0, why: 'Ước tính chỉ là đáp số đầu tiên, phải được thay bằng phép đo tốt hơn.', ref: 'It was only a first answer' },
     { t: 'order', k: 'c:order', a: 'Fermi had prepared some small pieces of paper.', why: 'Câu mở đoạn 2 (quá khứ hoàn thành).', ref: 'Fermi had prepared some small pieces of paper' },
     { t: 'dict', k: 'c:listen', a: 'A calculator never asks whether the answer makes sense; a person must.', why: 'make sense = hợp lý.' }
   ],

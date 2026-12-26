@@ -30,7 +30,7 @@ EI.reading({
   title: 'Choosing Zero',
   image: { q: 'Greenwich prime meridian line Royal Observatory', auto: true },
   topic: 'science', era: '1876–1914', year: 1884, region: 'USA (Washington, D.C.) / UK / France',
-  predict: { q: 'Năm 1884, đại diện của 26 nước họp ở Washington để chọn kinh tuyến 0° cho cả thế giới. Nước nào không bỏ phiếu cho Greenwich?', o: ['Pháp và Brazil bỏ phiếu trắng, San Domingo phản đối', 'Tất cả đều đồng ý', 'Mỹ phản đối vì muốn chọn Washington'] },
+  predict: { q: 'Năm 1884, đại diện của 26 nước họp ở Washington để chọn kinh tuyến 0° cho cả thế giới. Nước nào không bỏ phiếu cho Greenwich?', o: ['Pháp và Brazil bỏ phiếu trắng, San Domingo phản đối', 'Tất cả đều đồng ý', 'Mỹ phản đối, vì muốn kinh tuyến gốc đi qua Washington'] },
   targets: ['absolute', 'broad', 'classify', 'consideration', 'criterion', 'critically', 'emotionally', 'institution', 'loose', 'membership', 'objective', 'offend', 'opposed', 'opposition', 'passionate', 'perspective', 'representative', 'resolution', 'revision', 'session', 'stance', 'tendency', 'viewpoint', 'voting'],
   text: [
     [

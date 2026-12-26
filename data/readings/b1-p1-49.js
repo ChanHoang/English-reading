@@ -8,7 +8,7 @@ EI.reading({
   title: 'The White Sails of Sydney',
   image: { q: 'Sydney Opera House', auto: true },
   topic: 'engineering', era: '1954–2008', year: 1973, region: 'Australia',
-  predict: { q: 'Kiến trúc sư Jørn Utzon thiết kế Nhà hát Opera Sydney. Ông có được thấy công trình hoàn thành không?', o: ['Không, ông rời Úc năm 1966 và không bao giờ quay lại', 'Có, ông cắt băng khánh thành năm 1973', 'Có, ông sống ở đó đến cuối đời'] },
+  predict: { q: 'Kiến trúc sư Jørn Utzon thiết kế Nhà hát Opera Sydney. Ông có được thấy công trình hoàn thành không?', o: ['Không, ông rời Úc năm 1966 và không bao giờ quay lại', 'Có, ông đứng cạnh Nữ hoàng Anh trong ngày khánh thành năm 1973', 'Có, ông sống ở đó đến cuối đời'] },
   targets: ['cream~adj', 'sail~n'],
   text: [
     [

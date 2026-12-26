@@ -3,7 +3,7 @@ EI.reading({
   title: 'One Jump, One Whistle, and One Fart',
   image: { q: 'medieval jester manuscript | medieval feast manuscript | Hemingstone church', auto: true },
   topic: 'culture', era: 'c. 1100–1205', year: 1159, region: 'Hemingstone, England',
-  predict: { q: 'Thế kỷ 12, một người Anh được giữ hơn bốn mươi héc-ta đất nhờ làm một việc mỗi năm một lần trước mặt vua. Việc gì?', o: ['Nhảy, huýt sáo và đánh rắm cùng một lúc', 'Đánh nhau với một con gấu', 'Nấu bữa tối Giáng sinh'] },
+  predict: { q: 'Thế kỷ 12, một người Anh được giữ hơn bốn mươi héc-ta đất nhờ làm một việc mỗi năm một lần trước mặt vua. Việc gì?', o: ['Nhảy, huýt sáo và đánh rắm cùng một lúc', 'Đánh nhau với một con gấu', 'Tự tay nấu và dọn bữa tối Giáng sinh cho vua'] },
   targets: ['king', 'musician', 'seat', 'included', 'human', 'promise'],
   text: [
     [

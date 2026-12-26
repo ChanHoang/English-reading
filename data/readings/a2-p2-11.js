@@ -3,7 +3,7 @@ EI.reading({
   title: 'A Country on Two Legs',
   image: { q: 'Roughs Tower Sealand fort', auto: true },
   topic: 'history', era: '1967–2012', year: 1967, region: 'England (North Sea)',
-  predict: { q: 'Năm 1967, một người Anh chiếm một pháo đài cũ giữa biển và tuyên bố nó là một “quốc gia”. Một tòa án Anh năm 1968 nói gì về nơi này?', o: ['Nó nằm ngoài lãnh hải Anh, nên tòa không xử được', 'Nó là một phần của London', 'Nó phải bị phá bỏ ngay'] },
+  predict: { q: 'Năm 1967, một người Anh chiếm một pháo đài cũ giữa biển và tuyên bố nó là một “quốc gia”. Một tòa án Anh năm 1968 nói gì về nơi này?', o: ['Nó nằm ngoài lãnh hải Anh, nên tòa không xử được', 'Nó là đất của nước Anh, nên người đàn ông phải rời đi', 'Nó phải bị phá bỏ ngay'] },
   targets: ['castle', 'half', 'peace', 'fight', 'gun', 'roof', 'united', 'role', 'argue', 'argument', 'lawyer', 'belong', 'avoid', 'present', 'later', 'yet', 'while', 'whose', 'wish', 'act', 'please', 'refuse', 'light'],
   text: [
     [

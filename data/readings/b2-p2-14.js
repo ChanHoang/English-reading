@@ -3,7 +3,7 @@ EI.reading({
   title: 'Rubber That Did Not Melt',
   image: { q: 'vulcanized rubber sheet', auto: true },
   topic: 'engineering', era: '1830s–1860', year: 1839, region: 'USA',
-  predict: { q: 'Vào những năm 1830, đồ cao su ở Mỹ chảy nhão vào mùa hè và cứng giòn vào mùa đông. Charles Goodyear đã tìm ra cách sửa bằng gì?', o: ['Trộn lưu huỳnh vào cao su rồi gia nhiệt', 'Thêm nước rồi làm lạnh', 'Phủ một lớp sơn lên bề mặt'] },
+  predict: { q: 'Vào những năm 1830, đồ cao su ở Mỹ chảy nhão vào mùa hè và cứng giòn vào mùa đông. Charles Goodyear đã tìm ra cách sửa bằng gì?', o: ['Trộn lưu huỳnh vào cao su rồi gia nhiệt', 'Thêm nước rồi làm lạnh', 'Phủ một lớp sơn chống nước lên bề mặt'] },
   targets: ['owe', 'jail', 'loan', 'investor', 'sticky', 'spill', 'accidentally', 'nasty', 'stiff', 'exhibit', 'honor', 'desperately', 'struggle', 'fortune', 'regret', 'collapse', 'crisis', 'conduct', 'cancel', 'apparently'],
   text: [
     [

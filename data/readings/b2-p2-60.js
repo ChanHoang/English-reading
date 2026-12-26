@@ -3,7 +3,7 @@ EI.reading({
   title: 'Halfway to Hell',
   image: { q: 'Golden Gate Bridge construction 1936 | Golden Gate Bridge construction | Golden Gate Bridge fog', auto: true },
   topic: 'engineering', era: '1933–1937', year: 1937, region: 'San Francisco',
-  predict: { q: 'Mười chín người thợ xây cầu Golden Gate lập một câu lạc bộ. Muốn vào câu lạc bộ, phải làm gì?', o: ['Rơi khỏi cầu và còn sống', 'Leo lên đỉnh tháp', 'Bơi qua vịnh'] },
+  predict: { q: 'Mười chín người thợ xây cầu Golden Gate lập một câu lạc bộ. Muốn vào câu lạc bộ, phải làm gì?', o: ['Rơi khỏi cầu và còn sống', 'Leo lên đỉnh tháp mà không dùng dây', 'Bơi qua vịnh'] },
   targets: ['trip~v', 'hire~n', 'heaven', 'id'],
   text: [
     [

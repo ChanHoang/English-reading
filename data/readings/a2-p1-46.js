@@ -16,7 +16,7 @@ EI.reading({
   title: 'Half a Lottery Ticket',
   image: { q: 'New York pizzeria interior | pizzeria New York | pizza restaurant New York', auto: true },
   topic: 'work', era: '1984', year: 1984, region: 'Yonkers, New York',
-  predict: { q: 'Năm 1984, một cảnh sát Mỹ ăn tối xong và nói đùa với cô phục vụ. Thay vì tiền boa, ông đề nghị cho cô thứ gì?', o: ['Một nửa tờ vé số của ông', 'Chiếc xe cũ của ông', 'Một chiếc bánh pizza'] },
+  predict: { q: 'Năm 1984, một cảnh sát Mỹ ăn tối xong và nói đùa với cô phục vụ. Thay vì tiền boa, ông đề nghị cho cô thứ gì?', o: ['Một nửa tờ vé số của ông', 'Chiếc xe cũ mà ông đang lái', 'Một chiếc bánh pizza'] },
   targets: ['cash', 'credit', 'check', 'tip', 'apply', 'arrangement', 'any', 'better', 'attractive'],
   text: [
     [

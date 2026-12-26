@@ -30,7 +30,7 @@ EI.reading({
   title: 'What the Ice Gets, the Ice Keeps',
   image: { q: 'Endurance ship ice Shackleton', auto: true },
   topic: 'travel', era: '1914–1916', year: 1915, region: 'Antarctica',
-  predict: { q: 'Năm 1915, con tàu Endurance của Ernest Shackleton bị băng ép nát ở Nam Cực. 28 người kẹt lại trên băng. Kết cục ra sao?', o: ['Cả 28 người đều sống sót', 'Chỉ Shackleton sống sót', 'Không ai sống sót'] },
+  predict: { q: 'Năm 1915, con tàu Endurance của Ernest Shackleton bị băng ép nát ở Nam Cực. 28 người kẹt lại trên băng. Kết cục ra sao?', o: ['Cả 28 người đều sống sót', 'Chỉ Shackleton và năm người sống sót', 'Không ai sống sót'] },
   targets: ['ahead', 'aim', 'brave', 'calm', 'captain', 'confident', 'edge', 'escape', 'expedition', 'explore', 'freeze', 'frozen', 'lack', 'lonely', 'mental', 'path', 'remote', 'rough', 'sink', 'southern', 'spirit', 'strength', 'tent', 'unable'],
   text: [
     [

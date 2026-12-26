@@ -30,7 +30,7 @@ EI.reading({
   title: 'The Loneliest Creature in the World',
   image: { q: 'Lonesome George tortoise', auto: true },
   topic: 'nature', era: '1961–1990', year: 1971, region: 'Ecuador (Galápagos Islands)',
-  predict: { q: 'Năm 1971, một nhà khoa học tìm thấy một con rùa khổng lồ trên một hòn đảo ở Galápagos, nơi loài rùa này được cho là đã tuyệt chủng. Theo bạn, vì sao gần như không còn con nào?', o: ['Con người săn bắt chúng, rồi đàn dê được thả lên đảo ăn hết cây cỏ', 'Một ngọn núi lửa phun trào', 'Chúng bị bệnh do khí hậu lạnh'] },
+  predict: { q: 'Năm 1971, một nhà khoa học tìm thấy một con rùa khổng lồ trên một hòn đảo ở Galápagos, nơi loài rùa này được cho là đã tuyệt chủng. Theo bạn, vì sao gần như không còn con nào?', o: ['Con người săn bắt chúng, rồi đàn dê được thả lên đảo ăn hết cây cỏ', 'Một ngọn núi lửa phun trào và phủ kín hòn đảo trong nhiều năm', 'Chúng bị bệnh do khí hậu lạnh'] },
   targets: ['anniversary', 'attachment', 'awareness', 'biological', 'creature', 'distinct', 'elderly', 'evolution', 'evolve', 'extensively', 'gene', 'genetic', 'habitat', 'icon', 'inherit', 'invade', 'mate', 'nearby', 'seek', 'species', 'surround', 'sustainable', 'thus', 'undergo'],
   text: [
     [

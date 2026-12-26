@@ -3,7 +3,7 @@ EI.reading({
   title: 'Measuring the Earth with a Stick',
   image: { q: 'Aswan Nile Egypt', auto: true },
   topic: 'science', era: 'c. 240 BC', year: -240, region: 'Egypt',
-  predict: { q: 'Khoảng năm 240 trước Công nguyên, Eratosthenes tính chu vi Trái Đất mà không rời Ai Cập. Ông cần những gì?', o: ['Bóng của một cây gậy và khoảng cách giữa hai thành phố', 'Một con tàu đi vòng quanh thế giới', 'Một kính viễn vọng lớn'] },
+  predict: { q: 'Khoảng năm 240 trước Công nguyên, Eratosthenes tính chu vi Trái Đất mà không rời Ai Cập. Ông cần những gì?', o: ['Bóng của một cây gậy và khoảng cách giữa hai thành phố', 'Một con tàu và một thuyền trưởng đi vòng quanh châu Phi', 'Một kính viễn vọng lớn'] },
   targets: ['assume', 'survey~v', 'depth', 'shadow', 'scale', 'multiply', 'vertical', 'civilization', 'intellectual', 'literary', 'elsewhere', 'formerly', 'seek', 'probable', 'accomplish', 'upwards', 'likewise', 'tale', 'upper', 'subsequently'],
   text: [
     [

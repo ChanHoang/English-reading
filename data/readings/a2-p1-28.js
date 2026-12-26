@@ -35,7 +35,7 @@ EI.reading({
   title: 'The Funeral of the Six-Hour Day',
   image: { q: 'Kellogg factory Battle Creek | Kellogg company Battle Creek Michigan | corn flakes factory 1930s', auto: true },
   topic: 'work', era: '1930–1985', year: 1930, region: 'Battle Creek, Michigan',
-  predict: { q: 'Giữa những năm 1980, một nhóm công nhân làm đám tang trong quán rượu. Trong chiếc quan tài có gì?', o: ['Ngày làm việc sáu tiếng của họ', 'Ông chủ cũ', 'Chiếc máy đầu tiên của nhà máy'] },
+  predict: { q: 'Giữa những năm 1980, một nhóm công nhân làm đám tang trong quán rượu. Trong chiếc quan tài có gì?', o: ['Ngày làm việc sáu tiếng của họ', 'Bộ quần áo cũ của ông chủ nhà máy', 'Chiếc máy đầu tiên của nhà máy'] },
   targets: ['employee', 'employer', 'employ', 'salary', 'pay', 'boss', 'schedule', 'task', 'organization', 'survey', 'per cent', 'benefit', 'advantage', 'working', 'lifestyle', 'option', 'choice', 'depend', 'affect', 'factor', 'achieve', 'involve', 'less', 'care', 'service', 'suggestion', 'experience', 'organize'],
   text: [
     [

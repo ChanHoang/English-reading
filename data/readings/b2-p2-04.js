@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Leviathan of Parsonstown',
   image: { q: 'Leviathan of Parsonstown telescope Birr Castle', auto: true },
   topic: 'space', era: '1839–1917', year: 1845, region: 'Ireland',
-  predict: { q: 'Từ năm 1845 đến 1917, kính thiên văn lớn nhất thế giới không nằm ở London hay Paris. Nó nằm ở đâu?', o: ['Trong khuôn viên một lâu đài ở vùng nông thôn Ireland', 'Trên đỉnh một ngọn núi ở Thụy Sĩ', 'Trên một con tàu giữa biển'] },
+  predict: { q: 'Từ năm 1845 đến 1917, kính thiên văn lớn nhất thế giới không nằm ở London hay Paris. Nó nằm ở đâu?', o: ['Trong khuôn viên một lâu đài ở vùng nông thôn Ireland', 'Trên đỉnh một ngọn núi ở Thụy Sĩ', 'Trên đỉnh một ngọn núi cao ở Thụy Sĩ, gần một tu viện cổ'] },
   targets: ['observer', 'inherit', 'unexpected', 'visual', 'naked', 'universe', 'magnificent', 'spectacular', 'wealthy', 'lord', 'massive', 'debate', 'imagination', 'contemporary', 'status', 'furthermore', 'assistance', 'chief', 'equip', 'construct'],
   text: [
     [

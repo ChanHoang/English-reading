@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Letter That Everybody Opened',
   image: { q: 'ILOVEYOU computer worm | computer keyboard 2000 | Manila 2000', auto: true },
   topic: 'science', era: '2000–2020', year: 2000, region: 'Philippines',
-  predict: { q: 'Vì sao người viết ra virus máy tính ILOVEYOU không bị xử phạt?', o: ['Khi đó Philippines chưa có luật về tội phạm mạng', 'Không ai biết đó là ai', 'Anh ta đã trốn sang nước khác'] },
+  predict: { q: 'Vì sao người viết ra virus máy tính ILOVEYOU không bị xử phạt?', o: ['Khi đó Philippines chưa có luật về tội phạm mạng', 'Không ai biết đó là ai', 'Anh ta đã trốn sang nước khác trước khi cảnh sát tới'] },
   targets: ['password', 'delete', 'thesis', 'disk', 'romance', 'privacy', 'curriculum', 'forum', 'info', 'robbery', 'worm', 'scholarship', 'monster', 'spokesperson', 'pity', 'seminar'],
   text: [
     [

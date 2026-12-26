@@ -3,7 +3,7 @@ EI.reading({
   title: 'A Ship Made of Ice',
   image: { q: 'Patricia Lake Jasper', auto: true },
   topic: 'engineering', era: '1942–1943', year: 1943, region: 'Britain & Canada',
-  predict: { q: 'Năm 1942–1943, Anh từng nghiên cứu đóng một tàu sân bay dài 600 mét làm từ vật liệu gì?', o: ['Băng trộn bột gỗ', 'Bê tông cốt thép', 'Gỗ ép'] },
+  predict: { q: 'Năm 1942–1943, Anh từng nghiên cứu đóng một tàu sân bay dài 600 mét làm từ vật liệu gì?', o: ['Băng trộn bột gỗ', 'Bê tông cốt thép rỗng', 'Gỗ ép'] },
   targets: ['aircraft', 'landing', 'budget', 'proposal', 'deck', 'load', 'stable', 'fantasy', 'ultimate', 'withdraw', 'mount', 'secure', 'shocking', 'split', 'plain', 'inevitably', 'nightmare', 'bound', 'motion', 'exotic'],
   text: [
     [

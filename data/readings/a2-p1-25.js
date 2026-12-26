@@ -16,7 +16,7 @@ EI.reading({
   title: 'The Alphabet Called “I Say”',
   image: { q: 'Nko alphabet script', auto: true },
   topic: 'history', era: '1949 · today', year: 1949, region: 'Guinea / Côte d’Ivoire',
-  predict: { q: 'Năm 1949, một người buôn bán ở Tây Phi tự tạo ra một bảng chữ cái mới. Vì sao ông làm việc đó?', o: ['Vì ông đọc một cuốn sách nói rằng ngôn ngữ châu Phi không thể viết ra được', 'Vì ông muốn học tiếng Pháp', 'Vì nhà vua ra lệnh'] },
+  predict: { q: 'Năm 1949, một người buôn bán ở Tây Phi tự tạo ra một bảng chữ cái mới. Vì sao ông làm việc đó?', o: ['Vì ông đọc một cuốn sách nói rằng ngôn ngữ châu Phi không thể viết ra được', 'Vì ông muốn học tiếng Pháp', 'Vì nhà vua muốn gửi thư mật mà người Pháp không đọc được'] },
   targets: ['celebrate', 'national', 'straight', 'pronounce', 'express', 'society', 'learning', 'text', 'smartphone'],
   text: [
     [

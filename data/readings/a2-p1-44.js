@@ -16,7 +16,7 @@ EI.reading({
   title: 'The Guest Who Asked for Eighteen Towels',
   image: { q: 'New Yorker Hotel Manhattan | Hotel New Yorker building | Wyndham New Yorker Hotel', auto: true },
   topic: 'life', era: '1933–1943', year: 1933, region: 'New York',
-  predict: { q: 'Một vị khách nợ tiền khách sạn và để lại một cái hộp, dặn rằng nó sẽ nổ nếu mở sai. Nhiều năm sau người ta mở ra. Trong đó có gì?', o: ['Một dụng cụ đo điện cũ, bình thường', 'Một quả bom', 'Rất nhiều tiền'] },
+  predict: { q: 'Một vị khách nợ tiền khách sạn và để lại một cái hộp, dặn rằng nó sẽ nổ nếu mở sai. Nhiều năm sau người ta mở ra. Trong đó có gì?', o: ['Một dụng cụ đo điện cũ, bình thường', 'Một quả bom thật, còn nổ được', 'Rất nhiều tiền'] },
   targets: ['reception', 'towel', 'lamp', 'included', 'pack', 'shut', 'need', 'tidy', 'number'],
   text: [
     [

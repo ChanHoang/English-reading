@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Riot That Grew Every Year',
   image: { q: 'The Rite of Spring ballet | Théâtre des Champs-Élysées', auto: true },
   topic: 'culture', era: '1913–1987', year: 1913, region: 'France',
-  predict: { q: 'Chuyện gì thật sự xảy ra ở buổi công diễn đầu của The Rite of Spring năm 1913?', o: ['Khán giả la hét và cãi nhau, nhưng vở diễn vẫn diễn tới hết', 'Nhà hát bị đốt', 'Cảnh sát bắt nhạc trưởng ngay trên sân khấu'] },
+  predict: { q: 'Chuyện gì thật sự xảy ra ở buổi công diễn đầu của The Rite of Spring năm 1913?', o: ['Khán giả la hét và cãi nhau, nhưng vở diễn vẫn diễn tới hết', 'Khán giả bỏ về gần hết, và vở diễn phải dừng sau mười phút', 'Cảnh sát bắt nhạc trưởng ngay trên sân khấu'] },
   targets: ['ballet', 'composer', 'orchestra', 'compose', 'tune', 'opera', 'offend', 'offensive', 'cry~n', 'rhythm', 'beat~n', 'progressive', 'genre', 'heel', 'tribe', 'formation', 'violence', 'bill~v', 'gig', 'emotionally'],
   text: [
     [

@@ -3,7 +3,7 @@ EI.reading({
   title: 'A Yellow Line from the Sun',
   image: { q: 'Lockyer spectroscope helium', auto: true },
   topic: 'science', era: '1868–1895', year: 1868, region: 'India / England / Scotland',
-  predict: { q: 'Năm 1868, các nhà thiên văn nhìn thấy một vạch vàng lạ trong ánh sáng Mặt Trời. Nguyên tố tạo ra vạch đó được tìm thấy trên Trái Đất vào năm nào?', o: ['27 năm sau, trong một khoáng vật chứa urani', 'Ngay năm đó, trong nước biển', 'Chưa bao giờ'] },
+  predict: { q: 'Năm 1868, các nhà thiên văn nhìn thấy một vạch vàng lạ trong ánh sáng Mặt Trời. Nguyên tố tạo ra vạch đó được tìm thấy trên Trái Đất vào năm nào?', o: ['27 năm sau, trong một khoáng vật chứa urani', 'Ngay năm đó, trong nước biển lấy ở vịnh Bengal', 'Chưa bao giờ'] },
   targets: ['hypothesis', 'presence', 'confidence', 'bold', 'classify', 'criterion', 'obtain', 'pure', 'mineral', 'deny', 'praise', 'fame', 'genius', 'textbook', 'acknowledge', 'revision', 'evident', 'consequently', 'whereas', 'distinguish'],
   text: [
     [

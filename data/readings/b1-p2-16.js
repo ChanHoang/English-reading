@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Machine That Laughed',
   image: { q: 'vintage television set | old television', auto: true },
   topic: 'work', era: '1946–2010', year: 1953, region: 'USA',
-  predict: { q: 'Trong nhiều phim hài Mỹ cũ, bạn nghe khán giả cười rất to. Ai đang cười?', o: ['Một cái máy chứa hàng trăm tiếng cười thu sẵn', 'Diễn viên đứng sau máy quay', 'Khán giả đang xem ở nhà, qua điện thoại'] },
+  predict: { q: 'Trong nhiều phim hài Mỹ cũ, bạn nghe khán giả cười rất to. Ai đang cười?', o: ['Một cái máy chứa hàng trăm tiếng cười thu sẵn', 'Diễn viên đứng sau máy quay', 'Khán giả đang xem ở nhà, được thu tiếng qua điện thoại'] },
   targets: ['live', 'studio', 'viewer', 'episode', 'producer', 'script', 'entertainment', 'entertain', 'keyboard', 'gentle', 'nor', 'act~n', 'relaxed', 'still'],
   text: [
     [

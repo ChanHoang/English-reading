@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Real Murphy',
   image: { q: 'Stapp rocket sled deceleration', auto: true },
   topic: 'engineering', era: '1949', year: 1949, region: 'USA',
-  predict: { q: '“Murphy’s law” (cái gì có thể hỏng thì sẽ hỏng) được cho là bắt nguồn từ một thí nghiệm năm 1949. Sự cố trong thí nghiệm đó là gì?', o: ['Các cảm biến đo bị lắp sai hướng nên không ghi được gì', 'Một máy bay rơi', 'Một tên lửa nổ trên bệ'] },
+  predict: { q: '“Murphy’s law” (cái gì có thể hỏng thì sẽ hỏng) được cho là bắt nguồn từ một thí nghiệm năm 1949. Sự cố trong thí nghiệm đó là gì?', o: ['Các cảm biến đo bị lắp sai hướng nên không ghi được gì', 'Một chiếc máy bay thử nghiệm rơi vì hết nhiên liệu giữa đường', 'Một tên lửa nổ trên bệ'] },
   targets: ['organized', 'wrong', 'participate', 'quote', 'quotation', 'state~v', 'smart', 'fasten', 'experiment~v', 'result', 'prepared', 'consist', 'further~adv', 'current', 'hand', 'original~n', 'resource', 'rough', 'surely', 'convenient', 'backwards', 'headline', 'annoy', 'bother', 'summarize'],
   text: [
     [

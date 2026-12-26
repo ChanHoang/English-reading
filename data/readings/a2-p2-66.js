@@ -3,7 +3,7 @@ EI.reading({
   title: 'The War Over a Wooden Bucket',
   image: { q: 'Secchia rapita Modena | Ghirlandina Modena | Battle of Zappolino', auto: true },
   topic: 'history', era: '1325–1772', year: 1325, region: 'Modena, Italy',
-  predict: { q: 'Người ta kể rằng năm 1325, hai thành phố Ý đánh nhau vì một cái xô gỗ bị lấy trộm. Sự thật thế nào?', o: ['Cái xô bị lấy sau khi trận đánh đã xong', 'Cái xô làm bằng vàng', 'Không hề có trận đánh nào'] },
+  predict: { q: 'Người ta kể rằng năm 1325, hai thành phố Ý đánh nhau vì một cái xô gỗ bị lấy trộm. Sự thật thế nào?', o: ['Cái xô bị lấy sau khi trận đánh đã xong', 'Cái xô ấy thật ra làm bằng vàng', 'Không hề có trận đánh nào'] },
   targets: ['war', 'attack', 'cause', 'kill', 'hold'],
   text: [
     [

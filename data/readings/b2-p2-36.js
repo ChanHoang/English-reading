@@ -3,7 +3,7 @@ EI.reading({
   title: 'Three Millimeters',
   image: { q: 'Silver Bridge Point Pleasant | Silver Memorial Bridge', auto: true },
   topic: 'engineering', era: '1928–1971', year: 1967, region: 'United States',
-  predict: { q: 'Vì sao cây cầu này sập khi tải trọng còn chưa tới một nửa mức thiết kế?', o: ['Một vết nứt sâu khoảng 3 mm ở chỗ không ai nhìn thấy', 'Một chiếc tàu đâm vào trụ cầu', 'Nước lũ cuốn trôi móng cầu'] },
+  predict: { q: 'Vì sao cây cầu này sập khi tải trọng còn chưa tới một nửa mức thiết kế?', o: ['Một vết nứt sâu khoảng 3 mm ở chỗ không ai nhìn thấy', 'Một chiếc tàu chở hàng đâm vào trụ cầu giữa sông', 'Nước lũ cuốn trôi móng cầu'] },
   targets: ['highway', 'lane', 'bear~v', 'ladder', 'county', 'governor', 'thumb', 'motor', 'hold~n', 'worst~n', 'positive~n', 'terrify', 'narrow~v', 'lately', 'monthly'],
   text: [
     [

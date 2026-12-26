@@ -3,7 +3,7 @@ EI.reading({
   title: 'A Little Girl in the Mail',
   image: { q: 'parcel post child 1913', auto: true },
   topic: 'life', era: '1913–1915', year: 1914, region: 'USA',
-  predict: { q: 'Năm 1914, cha mẹ một bé gái gần sáu tuổi ở bang Idaho (Mỹ) gửi con đến nhà ông bà theo một cách rất lạ. Cách nào?', o: ['Gửi qua bưu điện như một bưu kiện, dán tem lên áo', 'Cho bé đi xe đạp một mình', 'Gửi bé đi máy bay'] },
+  predict: { q: 'Năm 1914, cha mẹ một bé gái gần sáu tuổi ở bang Idaho (Mỹ) gửi con đến nhà ông bà theo một cách rất lạ. Cách nào?', o: ['Gửi qua bưu điện như một bưu kiện, dán tem lên áo', 'Cho bé đi xe đạp một mình', 'Gửi bé đi cùng một đoàn người bán hàng bằng xe ngựa'] },
   targets: ['stamp', 'mail', 'clothing'],
   text: [
     [

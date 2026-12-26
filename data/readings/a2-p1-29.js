@@ -32,7 +32,7 @@ EI.reading({
   title: 'The Day the Mona Lisa Disappeared',
   image: { q: 'Mona Lisa Louvre empty wall 1911', auto: true },
   topic: 'history', era: '1911–1914', year: 1911, region: 'France & Italy',
-  predict: { q: 'Năm 1911, bức Mona Lisa bị trộm khỏi bảo tàng Louvre. Tên trộm là ai?', o: ['Một người thợ từng làm việc ở bảo tàng', 'Một họa sĩ nổi tiếng', 'Một nhóm lính Đức'] },
+  predict: { q: 'Năm 1911, bức Mona Lisa bị trộm khỏi bảo tàng Louvre. Tên trộm là ai?', o: ['Một người thợ từng làm việc ở bảo tàng', 'Một họa sĩ nổi tiếng', 'Một nhóm trộm chuyên nghiệp từ nước Đức'] },
   targets: ['thief', 'crime', 'prison', 'uniform', 'media', 'journalist', 'reporter', 'detective', 'crowded', 'poster', 'closed', 'question', 'lady', 'smile', 'view', 'celebrity', 'stair', 'after', 'before', 'blank', 'advertisement', 'photograph', 'usual', 'nowhere', 'somewhere'],
   text: [
     [

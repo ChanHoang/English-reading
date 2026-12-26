@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Dentist and the Laughing Gas',
   image: { q: 'dentist chair | dentist', auto: true },
   topic: 'body', era: '1844–1846', year: 1844, region: 'USA',
-  predict: { q: 'Năm 1844, một nha sĩ ở Mỹ xem một buổi biểu diễn “khí gây cười” và nảy ra một ý tưởng. Ý tưởng gì?', o: ['Dùng khí này để nhổ răng mà không đau', 'Dùng khí này để làm bệnh nhân vui hơn', 'Bán khí này ở chợ'] },
+  predict: { q: 'Năm 1844, một nha sĩ ở Mỹ xem một buổi biểu diễn “khí gây cười” và nảy ra một ý tưởng. Ý tưởng gì?', o: ['Dùng khí này để nhổ răng mà không đau', 'Dùng khí này để làm bệnh nhân vui hơn', 'Dùng khí này để làm bệnh nhân vui trước khi mổ'] },
   targets: ['dentist'],
   text: [
     [

@@ -32,7 +32,7 @@ EI.reading({
   title: 'One Missing Word',
   image: { q: 'Wicked Bible 1631', auto: true },
   topic: 'history', era: '1611–today', year: 1631, region: 'England',
-  predict: { q: 'Năm 1631, hai thợ in hoàng gia ở London in một cuốn Kinh Thánh bị thiếu đúng một chữ. Chuyện gì xảy ra với họ?', o: ['Họ bị phạt nặng và mất quyền in Kinh Thánh', 'Họ được thưởng vì in nhanh', 'Không ai để ý đến lỗi đó'] },
+  predict: { q: 'Năm 1631, hai thợ in hoàng gia ở London in một cuốn Kinh Thánh bị thiếu đúng một chữ. Chuyện gì xảy ra với họ?', o: ['Họ bị phạt nặng và mất quyền in Kinh Thánh', 'Họ được nhà vua tha vì đã in nhanh và rẻ hơn mọi người', 'Không ai để ý đến lỗi đó'] },
   targets: ['printing', 'press', 'production', 'invest', 'profit', 'court', 'loss', 'approximately', 'pour', 'liquid', 'spread', 'value', 'valuable', 'eventually', 'throughout', 'translation', 'religious', 'supply', 'chapter', 'remain', 'survive', 'damage', 'decade'],
   text: [
     [

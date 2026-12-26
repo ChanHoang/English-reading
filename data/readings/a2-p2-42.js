@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Internet in a Bag',
   image: { q: 'Havana street residential buildings', auto: true },
   topic: 'culture', era: '2008–2017', year: 2016, region: 'Havana, Cuba',
-  predict: { q: 'Ở Cuba, khi hầu hết mọi người không có internet, họ xem phim và nghe nhạc mới bằng cách nào?', o: ['Mỗi tuần có người mang một ổ cứng tới nhà', 'Mỗi tuần họ bay sang nước khác', 'Họ nghe hàng xóm kể lại'] },
+  predict: { q: 'Ở Cuba, khi hầu hết mọi người không có internet, họ xem phim và nghe nhạc mới bằng cách nào?', o: ['Mỗi tuần có người mang một ổ cứng tới nhà', 'Mỗi tuần họ bay sang nước khác', 'Họ nghe hàng xóm kể lại nội dung phim'] },
   targets: ['copy', 'connect', 'several', 'including', 'program'],
   text: [
     [

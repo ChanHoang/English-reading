@@ -9,7 +9,7 @@ EI.reading({
   title: 'The Man Who Gave Paper Life',
   image: { q: 'Akira Yoshizawa origami', auto: true },
   topic: 'culture', era: '1797–2012', year: 1954, region: 'Japan',
-  predict: { q: 'Akira Yoshizawa, bậc thầy origami (gấp giấy) Nhật Bản, lần đầu dùng origami vào việc gì?', o: ['Dạy hình học cho công nhân mới trong nhà máy', 'Trang trí cửa hàng bánh kẹo', 'Làm đồ chơi để bán ở chợ'] },
+  predict: { q: 'Akira Yoshizawa, bậc thầy origami (gấp giấy) Nhật Bản, lần đầu dùng origami vào việc gì?', o: ['Dạy hình học cho công nhân mới trong nhà máy', 'Trang trí tủ kính cho một cửa hàng bánh kẹo ở Tokyo', 'Làm đồ chơi để bán ở chợ'] },
   targets: ['double~adv', 'educational', 'fold'],
   text: [
     [

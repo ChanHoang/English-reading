@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Farmer Who Fed the Termites',
   image: { q: 'termite mound Burkina Faso', auto: true },
   topic: 'nature', era: '1980–2020', year: 1980, region: 'Gourga, Burkina Faso',
-  predict: { q: 'Hàng xóm nghĩ người nông dân này bị điên. Ông đào hố trên đất chết rồi bỏ gì vào đó?', o: ['Phân gia súc, để gọi mối tới', 'Nước mua từ thành phố', 'Xi măng và sắt'] },
+  predict: { q: 'Hàng xóm nghĩ người nông dân này bị điên. Ông đào hố trên đất chết rồi bỏ gì vào đó?', o: ['Phân gia súc, để gọi mối tới', 'Nước ngọt chở từ thành phố về', 'Xi măng và sắt'] },
   targets: ['field', 'dead', 'whole', 'nearly', 'finally'],
   text: [
     [

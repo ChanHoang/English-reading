@@ -3,7 +3,7 @@ EI.reading({
   title: 'A House of Cards',
   image: { q: 'Ronan Point | tower block London', auto: true },
   topic: 'engineering', era: '1945–1986', year: 1968, region: 'United Kingdom',
-  predict: { q: 'Một vụ nổ gas nhỏ ở tầng 18 làm sập cả một góc tòa nhà 22 tầng. Vì sao?', o: ['Các tấm bê tông chỉ xếp lên nhau, không có khung đỡ', 'Vụ nổ lan ra mọi tầng', 'Tòa nhà đang được phá dỡ'] },
+  predict: { q: 'Một vụ nổ gas nhỏ ở tầng 18 làm sập cả một góc tòa nhà 22 tầng. Vì sao?', o: ['Các tấm bê tông chỉ xếp lên nhau, không có khung đỡ', 'Đám cháy sau vụ nổ lan qua ống dẫn khí tới mọi tầng', 'Tòa nhà đang được phá dỡ'] },
   targets: ['housing', 'panel', 'complex~n', 'blow~n', 'corridor', 'elderly', 'bombing', 'short-term', 'litter', 'desert~v', 'appropriately', 'administration'],
   text: [
     [

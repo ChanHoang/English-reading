@@ -3,7 +3,7 @@ EI.reading({
   title: 'One Marshmallow or Two?',
   image: { q: 'roasted marshmallow | marshmallow campfire', auto: true },
   topic: 'science', era: '1967 – 2018', year: 2018, region: 'United States',
-  predict: { q: 'Một nghiên cứu năm 2012 cho thấy trẻ chờ được lâu gấp 4 lần trong bài kiểm tra kẹo dẻo nếu…', o: ['…ngay trước đó người lớn giữ đúng lời hứa với trẻ', '…trẻ được ăn no trước', '…phòng có tivi'] },
+  predict: { q: 'Một nghiên cứu năm 2012 cho thấy trẻ chờ được lâu gấp 4 lần trong bài kiểm tra kẹo dẻo nếu…', o: ['…ngay trước đó người lớn giữ đúng lời hứa với trẻ', '…trước đó trẻ được ăn một bữa thật no cùng bố mẹ', '…phòng có tivi'] },
   targets: ['originally', 'addition', 'due', 'economic', 'consequence', 'slightly', 'element', 'financial', 'previously', 'strength', 'seriously', 'attract', 'balance', 'unlike', 'risk', 'similarly', 'various', 'convince', 'currently', 'stranger', 'impact', 'belief', 'eventually', 'claim', 'disappointing'],
   text: [
     [

@@ -17,7 +17,7 @@ EI.reading({
   title: 'Have You Ever Met the Queen?',
   image: { q: 'Balmoral Castle Aberdeenshire | Balmoral estate Cairngorms | River Dee Aberdeenshire', auto: true },
   topic: 'life', era: '2022', year: 2022, region: 'Scotland',
-  predict: { q: 'Hai du khách Mỹ gặp một bà cụ đi dạo ở vùng đồi Scotland. Họ không biết đó là Nữ hoàng Anh. Một người đưa máy ảnh cho bà. Để làm gì?', o: ['Nhờ bà chụp ảnh ông với người vệ sĩ', 'Nhờ bà sửa giúp', 'Tặng bà làm quà'] },
+  predict: { q: 'Hai du khách Mỹ gặp một bà cụ đi dạo ở vùng đồi Scotland. Họ không biết đó là Nữ hoàng Anh. Một người đưa máy ảnh cho bà. Để làm gì?', o: ['Nhờ bà chụp ảnh ông với người vệ sĩ', 'Nhờ bà xem hộ vì sao chiếc máy bị hỏng', 'Tặng bà làm quà'] },
   targets: ['polite', 'rude', 'manner', 'invite', 'please', 'pleased', 'sir', 'welcome', 'shake', 'touch'],
   text: [
     [

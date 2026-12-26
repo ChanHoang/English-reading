@@ -3,7 +3,7 @@ EI.reading({
   title: 'Thirteen Empty Places',
   image: { q: 'Isabella Stewart Gardner Museum empty frame', auto: true },
   topic: 'culture', era: '1990', year: 1990, region: 'USA',
-  predict: { q: 'Đêm 18/3/1990, hai người đàn ông mặc đồng phục cảnh sát vào một bảo tàng ở Boston và lấy đi 13 tác phẩm nghệ thuật. Đến nay chuyện gì đã xảy ra với chúng?', o: ['Vẫn chưa tìm lại được tác phẩm nào', 'Tất cả đã được trả lại năm 1991', 'Chúng được bán công khai ở Paris'] },
+  predict: { q: 'Đêm 18/3/1990, hai người đàn ông mặc đồng phục cảnh sát vào một bảo tàng ở Boston và lấy đi 13 tác phẩm nghệ thuật. Đến nay chuyện gì đã xảy ra với chúng?', o: ['Vẫn chưa tìm lại được tác phẩm nào', 'Tất cả đã được trả lại năm 1991', 'Một nửa được tìm thấy trong một nhà kho ở Paris'] },
   targets: ['thief', 'steal', 'criminal', 'prison', 'gallery', 'painter', 'original', 'detective', 'lock', 'closed', 'hall', 'case', 'mention', 'reporter', 'journalist', 'secret', 'based', 'background', 'almost', 'badly', 'somewhere', 'comment', 'before'],
   text: [
     [

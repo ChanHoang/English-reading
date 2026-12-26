@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Woman on the Reference Card',
   image: { q: 'Kodak film | Kodak color film', auto: true },
   topic: 'work', era: '1950s–2014', year: 1955, region: 'USA',
-  predict: { q: 'Nhiều thập kỷ, các phòng in ảnh dùng một tấm ảnh mẫu tên “Shirley” để chỉnh màu máy in. Theo bạn, vấn đề của tấm mẫu đó là gì?', o: ['Màu da trên mẫu chỉ là một kiểu, nên ảnh của người da sẫm màu thường bị sai', 'Tấm mẫu quá đắt', 'Tấm mẫu chỉ có hai màu đen trắng'] },
+  predict: { q: 'Nhiều thập kỷ, các phòng in ảnh dùng một tấm ảnh mẫu tên “Shirley” để chỉnh màu máy in. Theo bạn, vấn đề của tấm mẫu đó là gì?', o: ['Màu da trên mẫu chỉ là một kiểu, nên ảnh của người da sẫm màu thường bị sai', 'Tấm mẫu quá đắt', 'Tấm mẫu bị phai màu theo thời gian, nên mỗi phòng in cho ra một màu khác'] },
   targets: ['racial', 'dominate', 'dominant', 'corporate', 'corporation', 'technological', 'awareness', 'diversity', 'expose', 'lighting', 'print~n', 'ethnic', 'minority', 'norm', 'flash', 'virtual', 'submit', 'evolve', 'reporting', 'gorgeous'],
   text: [
     [

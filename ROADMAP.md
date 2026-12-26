@@ -252,3 +252,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.69** (2026-12-26): bài đang học dở theo bạn sang máy khác; Then and now đặt bài viết đầu tiên cạnh bài mới nhất.
 - **v0.70** (2026-12-26): Check my text nhận ra nhiều lỗi hơn hẳn (chủ ngữ số ít + động từ, số nhiều, danh từ đứng trơ, like drink, should not afraid…), không tăng báo sai.
 - **v0.71** (2026-12-26): trang Info theo lịch ôn mới, sửa tràn ngang ở một chuyện, sửa hai chi tiết trong lời kể mẫu.
+- **v0.72** (2026-12-26): câu True or false và câu đoán trước khi đọc không còn tự lộ đáp án (291 câu được viết lại).

@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Slowest Winner',
   image: { q: 'Sydney International Aquatic Centre pool | Olympic swimming pool 50 m', auto: true },
   topic: 'sport', era: '2000', year: 2000, region: 'Sydney, Australia',
-  predict: { q: 'Năm 2000, một vận động viên bơi 100 mét ở Olympic. Trước hôm đó, anh chưa từng thấy một thứ. Đó là gì?', o: ['Một bể bơi dài 50 mét', 'Biển', 'Khán giả'] },
+  predict: { q: 'Năm 2000, một vận động viên bơi 100 mét ở Olympic. Trước hôm đó, anh chưa từng thấy một thứ. Đó là gì?', o: ['Một bể bơi dài 50 mét', 'Biển', 'Một chiếc quần bơi thi đấu'] },
   targets: ['coach~v', 'swim~n', 'proper', 'judge'],
   text: [
     [

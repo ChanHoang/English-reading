@@ -3,7 +3,7 @@ EI.reading({
   title: 'Water in the Deepest Cave',
   image: { q: 'Veryovkina cave', auto: true },
   topic: 'travel', era: '1968–2018', year: 2018, region: 'Abkhazia (Caucasus)',
-  predict: { q: 'Năm 2018, một nhóm thám hiểm đang ở sâu hơn 2.000 mét dưới lòng đất trong hang sâu nhất thế giới thì nước bắt đầu dâng. Theo bạn, điều gì cứu họ?', o: ['Họ leo dây thật nhanh lên một trại cao hơn và thay phiên canh nước', 'Một chiếc trực thăng thả dây xuống hang', 'Họ bơi qua một hồ nước ngầm ra biển'] },
+  predict: { q: 'Năm 2018, một nhóm thám hiểm đang ở sâu hơn 2.000 mét dưới lòng đất trong hang sâu nhất thế giới thì nước bắt đầu dâng. Theo bạn, điều gì cứu họ?', o: ['Họ leo dây thật nhanh lên một trại cao hơn và thay phiên canh nước', 'Một chiếc trực thăng thả dây xuống hang', 'Họ bơi qua một hồ nước ngầm và ra được bờ biển gần đó sau hai ngày'] },
   targets: ['expedition', 'edge', 'path', 'tent', 'climb', 'unable', 'attraction', 'local', 'gather', 'fitness', 'sudden', 'flow', 'highlight', 'shine'],
   text: [
     [

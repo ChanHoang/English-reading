@@ -22,7 +22,7 @@ EI.reading({
   title: 'The King Who Built a Fairy-Tale Castle',
   image: { q: 'Neuschwanstein Castle', auto: true },
   topic: 'travel', era: '1869–1892', year: 1869, region: 'Germany',
-  predict: { q: 'Vua Ludwig II xây lâu đài Neuschwanstein. Ông ở trong đó được bao lâu trước khi qua đời?', o: ['Rất ngắn, chỉ một thời gian ngắn', 'Hơn 30 năm', 'Ông chưa bao giờ đến đó'] },
+  predict: { q: 'Vua Ludwig II xây lâu đài Neuschwanstein. Ông ở trong đó được bao lâu trước khi qua đời?', o: ['Chỉ một thời gian ngắn', 'Hơn 30 năm', 'Ông chưa bao giờ đến đó'] },
   targets: ['castle', 'tower', 'tour', 'tourism', 'architect', 'architecture', 'bridge', 'crazy', 'electric', 'wish', 'comfortable', 'book', 'high', 'peace', 'queen'],
   text: [
     [

@@ -3,7 +3,7 @@ EI.reading({
   title: 'A World Cup Without a Home Address',
   image: { q: 'Homeless World Cup | street football tournament', auto: true },
   topic: 'sport', era: '2001–2024', year: 2003, region: 'Austria',
-  predict: { q: 'Ai được chơi ở giải World Cup này?', o: ['Những người không có nhà ở', 'Những cầu thủ đã giải nghệ', 'Trẻ em dưới mười hai tuổi'] },
+  predict: { q: 'Ai được chơi ở giải World Cup này?', o: ['Những người không có nhà ở', 'Những cầu thủ đã giải nghệ', 'Trẻ em dưới mười hai tuổi ở các trường nghèo'] },
   targets: ['homeless', 'tournament', 'league', 'referee', 'pitch', 'participation', 'sponsorship', 'sponsor', 'stand~n', 'round~n', 'kit', 'defender', 'sporting', 'venue', 'visa', 'booking', 'refugee', 'hopefully', 'registration'],
   text: [
     [

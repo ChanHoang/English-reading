@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Statue That Was Eating Itself',
   image: { q: 'Statue of Liberty restoration 1984', auto: true },
   topic: 'engineering', era: '1886–1996', year: 1986, region: 'USA / France',
-  predict: { q: 'Đến những năm 1980, bộ khung sắt bên trong tượng Nữ thần Tự do bị ăn mòn nặng. Nguyên nhân chính là gì?', o: ['Sắt và đồng tiếp xúc với nhau khi có nước, tạo ra dòng điện như một cục pin', 'Có người leo lên tượng quá nhiều', 'Tượng bị sét đánh hằng năm'] },
+  predict: { q: 'Đến những năm 1980, bộ khung sắt bên trong tượng Nữ thần Tự do bị ăn mòn nặng. Nguyên nhân chính là gì?', o: ['Sắt và đồng tiếp xúc với nhau khi có nước, tạo ra dòng điện như một cục pin', 'Du khách leo lên tượng quá nhiều, nên các mối nối bên trong bị lỏng dần ra', 'Tượng bị sét đánh hằng năm'] },
   targets: ['precisely', 'construction', 'rapid', 'surround', 'proof', 'characteristic', 'strengthen', 'long-term', 'internal', 'sequence', 'acid', 'protection', 'barrier', 'adequately', 'vital', 'framework', 'examination', 'crucial', 'undergo', 'extensive', 'comprise', 'monument', 'constantly', 'alter', 'severely'],
   text: [
     [

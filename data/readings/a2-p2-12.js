@@ -3,7 +3,7 @@ EI.reading({
   title: 'Nine Taps on a Pipe',
   image: { q: 'Quecreek mine | Quecreek', auto: true },
   topic: 'life', era: '2002', year: 2002, region: 'USA (Pennsylvania)',
-  predict: { q: 'Năm 2002, chín thợ mỏ ở Mỹ bị mắc kẹt dưới lòng đất khi nước tràn vào mỏ. Họ đã báo cho người ở trên rằng cả chín người còn sống bằng cách nào?', o: ['Gõ chín tiếng vào một ống thép', 'Gọi điện thoại di động', 'Gửi thư qua một con chó'] },
+  predict: { q: 'Năm 2002, chín thợ mỏ ở Mỹ bị mắc kẹt dưới lòng đất khi nước tràn vào mỏ. Họ đã báo cho người ở trên rằng cả chín người còn sống bằng cách nào?', o: ['Gõ chín tiếng vào một ống thép', 'Gọi bằng chiếc điện thoại của một người thợ mỏ', 'Gửi thư qua một con chó'] },
   targets: ['enter', 'rock', 'stone', 'narrow', 'wait', 'hope', 'worried', 'worry', 'careful', 'fortunately', 'unfortunately', 'extreme', 'impossible', 'completely', 'level', 'pick', 'lift', 'underground', 'inside', 'outside', 'lost', 'sleep', 'asleep'],
   text: [
     [

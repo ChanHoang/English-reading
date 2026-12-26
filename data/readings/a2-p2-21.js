@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Race to the Bottom of the World',
   image: { q: 'Roald Amundsen South Pole 1911', auto: true },
   topic: 'travel', era: '1910–1912', year: 1911, region: 'Norway / Antarctica',
-  predict: { q: 'Năm 1911, hai đoàn thám hiểm Na Uy và Anh cùng chạy đua đến Nam Cực. Đoàn Na Uy của Roald Amundsen đến trước. Theo bạn, điều gì giúp họ thắng?', o: ['Kế hoạch kỹ: kho lương dọc đường, chó kéo xe và ván trượt', 'Máy bay', 'Họ đi vào mùa hè châu Âu'] },
+  predict: { q: 'Năm 1911, hai đoàn thám hiểm Na Uy và Anh cùng chạy đua đến Nam Cực. Đoàn Na Uy của Roald Amundsen đến trước. Theo bạn, điều gì giúp họ thắng?', o: ['Kế hoạch kỹ: kho lương dọc đường, chó kéo xe và ván trượt', 'Máy móc mới: xe trượt chạy bằng động cơ và máy bay nhỏ', 'Họ đi vào mùa hè châu Âu'] },
   targets: ['ski', 'skiing', 'camp', 'camping', 'leader', 'strategy', 'pack', 'choice', 'ideal', 'sail', 'sailing', 'less', 'least', 'desert', 'fall', 'gap', 'start', 'last', 'forward', 'towards', 'further', 'along', 'direct', 'first'],
   text: [
     [

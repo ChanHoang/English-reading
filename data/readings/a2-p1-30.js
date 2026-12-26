@@ -29,7 +29,7 @@ EI.reading({
   title: 'Eleven Days Without Agatha Christie',
   image: { q: 'Agatha Christie 1926', auto: true },
   topic: 'culture', era: '1926', year: 1926, region: 'England',
-  predict: { q: 'Năm 1926, nhà văn trinh thám Agatha Christie mất tích 11 ngày. Bà được tìm thấy ở đâu?', o: ['Trong một khách sạn, dưới một cái tên khác', 'Dưới đáy một cái hồ', 'Ở nhà một người bạn tại Pháp'] },
+  predict: { q: 'Năm 1926, nhà văn trinh thám Agatha Christie mất tích 11 ngày. Bà được tìm thấy ở đâu?', o: ['Trong một khách sạn, dưới một cái tên khác', 'Dưới đáy một cái hồ', 'Ở nhà một người bạn cũ tại miền nam nước Pháp'] },
   targets: ['author', 'novel', 'fiction', 'divorced', 'marry', 'wedding', 'lake', 'stay', 'relationship', 'appearance', 'suppose', 'definitely', 'comment', 'talk', 'drive', 'later', 'stage', 'audience', 'drama', 'anyway', 'anywhere', 'all right'],
   text: [
     [

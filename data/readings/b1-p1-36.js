@@ -22,7 +22,7 @@ EI.reading({
   title: 'The Dance of the Bees',
   image: { q: 'honey bees honeycomb', auto: true },
   topic: 'nature', era: '1910s–1973', year: 1973, region: 'Austria / Germany',
-  predict: { q: 'Khi một con ong tìm thấy hoa có mật, nó báo cho các con ong khác bằng cách nào?', o: ['Nhảy một điệu nhảy trong tổ', 'Bay vòng quanh tổ', 'Phát ra âm thanh lớn'] },
+  predict: { q: 'Khi một con ong tìm thấy hoa có mật, nó báo cho các con ong khác bằng cách nào?', o: ['Nhảy một điệu nhảy trong tổ', 'Bay vòng quanh tổ thật nhiều lần', 'Phát ra âm thanh lớn'] },
   targets: ['analyze', 'bee', 'colored', 'diagram', 'direct~adv', 'empty~v', 'except~conj', 'experiment~v', 'indirect', 'level~adj', 'plus', 'relate', 'shake~n', 'till', 'touch~n', 'whenever'],
   text: [
     [

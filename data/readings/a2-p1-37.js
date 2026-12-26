@@ -21,7 +21,7 @@ EI.reading({
   title: 'The Homework That Was Not Homework',
   image: { q: 'blackboard chalk mathematics classroom', auto: true },
   topic: 'science', era: '1939 · 1986', year: 1939, region: 'USA (Berkeley)',
-  predict: { q: 'Năm 1939, một nghiên cứu sinh đến lớp muộn, chép hai bài toán trên bảng và nghĩ đó là bài tập về nhà. Thật ra đó là gì?', o: ['Hai bài toán nổi tiếng trong thống kê mà chưa ai giải được', 'Bài kiểm tra cuối kỳ', 'Hai câu đố cho trẻ em'] },
+  predict: { q: 'Năm 1939, một nghiên cứu sinh đến lớp muộn, chép hai bài toán trên bảng và nghĩ đó là bài tập về nhà. Thật ra đó là gì?', o: ['Hai bài toán nổi tiếng trong thống kê mà chưa ai giải được', 'Hai bài trong đề thi cuối kỳ mà thầy lỡ để lộ ra', 'Hai câu đố cho trẻ em'] },
   targets: ['column', 'essay', 'future', 'attend', 'lecture', 'lazy', 'thinking', 'understanding', 'creative', 'teaching', 'discussion', 'instruction', 'context', 'worst'],
   text: [
     [

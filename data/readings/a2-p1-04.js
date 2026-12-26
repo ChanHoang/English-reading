@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Student in the Basement',
   image: { q: 'Streptomyces', auto: true },
   topic: 'body', era: '1943', year: 1943, region: 'USA (New Jersey)',
-  predict: { q: 'Năm 1943, một sinh viên 23 tuổi làm việc một mình dưới tầng hầm và tìm ra một loại thuốc quan trọng. Ai nhận giải Nobel?', o: ['Cậu sinh viên đó', 'Thầy của cậu', 'Không ai cả'] },
+  predict: { q: 'Năm 1943, một sinh viên 23 tuổi làm việc một mình dưới tầng hầm và tìm ra một loại thuốc quan trọng. Ai nhận giải Nobel?', o: ['Cậu sinh viên đó', 'Thầy của cậu', 'Không ai cả, vì thuốc chưa được thử'] },
   targets: ['disease', 'medicine', 'drug', 'patient', 'medical', 'lab', 'plate', 'kill', 'research', 'researcher', 'publish', 'prize', 'save', 'death', 'ill', 'illness', 'fail', 'develop', 'amount', 'receive', 'luck', 'cause', 'effect', 'sadly', 'serious'],
   text: [
     [

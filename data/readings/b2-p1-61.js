@@ -20,7 +20,7 @@ EI.reading({
   title: 'From Billiard Balls to Phone Cases',
   image: { q: 'billiard table | pool balls', auto: true },
   topic: 'work', era: '1863 · 1872 · 1946', year: 1872, region: 'United States',
-  predict: { q: 'Máy ép phun nhựa đầu tiên (1872) ra đời gần như vì một trò chơi. Đó là trò gì?', o: ['Bi-a: người ta cần vật liệu thay ngà voi làm bi', 'Bóng đá', 'Cờ vua'] },
+  predict: { q: 'Máy ép phun nhựa đầu tiên (1872) ra đời gần như vì một trò chơi. Đó là trò gì?', o: ['Bi-a: người ta cần vật liệu thay ngà voi làm bi', 'Cờ vua: người ta muốn làm quân cờ rẻ cho trường học', 'Cờ vua'] },
   targets: ['burn~n', 'current~n', 'even~adj', 'feed~n', 'fix~n', 'hold~n', 'litter', 'make~n', 'matching~adj', 'material~adj', 'mechanic', 'negative~n', 'positive~n', 'rating'],
   text: [
     [

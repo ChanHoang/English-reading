@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Café Where You Bring a Dead Toaster',
   image: { q: 'Repair Café volunteers repairing', auto: true },
   topic: 'life', era: '2009–now', year: 2009, region: 'Amsterdam, Netherlands',
-  predict: { q: 'Ở một “quán cà phê” tại Amsterdam, khách mang đồ hỏng tới. Vì sao?', o: ['Để cùng nhau sửa, không mất tiền', 'Để bán lấy tiền lẻ', 'Để đổi lấy đồ mới'] },
+  predict: { q: 'Ở một “quán cà phê” tại Amsterdam, khách mang đồ hỏng tới. Vì sao?', o: ['Để cùng nhau sửa, không mất tiền', 'Để bán lấy tiền lẻ', 'Để đổi lấy đồ mới của cửa hàng'] },
   targets: ['broken', 'tool', 'instead', 'free', 'simple'],
   text: [
     [

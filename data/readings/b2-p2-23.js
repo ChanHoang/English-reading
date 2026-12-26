@@ -3,7 +3,7 @@ EI.reading({
   title: 'A Bank for Seeds in the Arctic',
   image: { q: 'Svalbard Global Seed Vault entrance', auto: true },
   topic: 'nature', era: '2008–2025', year: 2015, region: 'Norway (Svalbard) & Syria',
-  predict: { q: 'Kho hạt giống toàn cầu ở Svalbard (Na Uy) mở năm 2008 để cất giữ bản sao hạt giống của cả thế giới. Theo bạn, ai là người đầu tiên phải rút hạt giống ra dùng?', o: ['Một ngân hàng gen ở Syria bị ảnh hưởng bởi chiến tranh', 'Một công ty giống cây ở Mỹ', 'Chưa ai rút ra bao giờ'] },
+  predict: { q: 'Kho hạt giống toàn cầu ở Svalbard (Na Uy) mở năm 2008 để cất giữ bản sao hạt giống của cả thế giới. Theo bạn, ai là người đầu tiên phải rút hạt giống ra dùng?', o: ['Một ngân hàng gen ở Syria bị ảnh hưởng bởi chiến tranh', 'Một công ty giống cây ở Mỹ bị mất kho lạnh sau một cơn bão', 'Chưa ai rút ra bao giờ'] },
   targets: ['conservation', 'drought', 'hunger', 'wheat', 'warming', 'conflict', 'isolated', 'deposit', 'reserve', 'institute', 'tunnel', 'concrete', 'insurance', 'regional', 'civil', 'minister', 'stunning', 'database', 'sustainable', 'greenhouse'],
   text: [
     [

@@ -3,7 +3,7 @@ EI.reading({
   title: 'Five Tongues and a Pepper',
   image: { q: 'red chili peppers | chili pepper', auto: true },
   topic: 'science', era: '1912–1994', year: 1912, region: 'United States',
-  predict: { q: 'Năm 1912, làm sao người ta đo được độ cay của ớt?', o: ['Pha loãng tới khi năm người nếm không còn thấy cay', 'Đếm số giọt mồ hôi của người ăn', 'Cân lượng hạt trong mỗi quả'] },
+  predict: { q: 'Năm 1912, làm sao người ta đo được độ cay của ớt?', o: ['Pha loãng tới khi năm người nếm không còn thấy cay', 'Đếm số ly nước người nếm phải uống sau mỗi quả ớt', 'Cân lượng hạt trong mỗi quả'] },
   targets: ['spice', 'extract', 'flavor', 'burn~n', 'tear', 'cheek', 'nerve', 'bitter', 'herb', 'chop', 'bunch', 'high~n', 'championship', 'comparative', 'scare', 'try~n', 'immune', 'pill', 'aggressive'],
   text: [
     [

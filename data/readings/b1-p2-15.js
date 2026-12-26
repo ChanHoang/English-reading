@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Arm in the Sand',
   image: { q: 'Riace bronzes Reggio Calabria museum', auto: true },
   topic: 'history', era: 'c. 460–430 BC · 1972–2025', year: 1972, region: 'Italy',
-  predict: { q: 'Năm 1972, một người lặn biển ở miền nam nước Ý thấy một cánh tay nhô lên khỏi cát dưới đáy biển. Theo bạn, đó là gì?', o: ['Một bức tượng đồng Hy Lạp 2.400 năm tuổi', 'Một người chết đuối', 'Một con búp bê nhựa'] },
+  predict: { q: 'Năm 1972, một người lặn biển ở miền nam nước Ý thấy một cánh tay nhô lên khỏi cát dưới đáy biển. Theo bạn, đó là gì?', o: ['Một bức tượng đồng Hy Lạp 2.400 năm tuổi', 'Một người thợ lặn bị chết đuối vài ngày trước', 'Một con búp bê nhựa'] },
   targets: ['fascinating', 'collection', 'determined', 'effort', 'shell', 'truth', 'solid', 'statue', 'shiny', 'possibly', 'claim', 'examine', 'impressive', 'announce', 'exhibition'],
   text: [
     [

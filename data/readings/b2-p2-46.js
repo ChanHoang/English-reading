@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Valve That Passed Every Test',
   image: { q: 'USAir 737 | USAir Boeing 737-300', auto: true },
   topic: 'engineering', era: '1991–1999', year: 1996, region: 'United States',
-  predict: { q: 'Vì sao mất hơn bốn năm mới tìm ra lỗi của một chiếc van nhỏ?', o: ['Van chỉ kẹt trong một điều kiện rất hiếm và không để lại dấu vết', 'Chiếc van bị giấu đi', 'Không ai nghi ngờ bộ phận đuôi máy bay'] },
+  predict: { q: 'Vì sao mất hơn bốn năm mới tìm ra lỗi của một chiếc van nhỏ?', o: ['Van chỉ kẹt trong một điều kiện rất hiếm và không để lại dấu vết', 'Chiếc van bị một nhân viên của hãng lấy đi trước khi điều tra viên tới', 'Không ai nghi ngờ bộ phận đuôi máy bay'] },
   targets: ['hunt~n', 'stall', 'make~n', 'distract', 'whisper', 'interact', 'mode', 'low~n', 'free~v', 'depressing', 'dynamic', 'tone'],
   text: [
     [

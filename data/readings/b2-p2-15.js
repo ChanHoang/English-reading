@@ -3,7 +3,7 @@ EI.reading({
   title: 'A Question from a Three-Year-Old',
   image: { q: 'Polaroid Land Camera Model 95', auto: true },
   topic: 'engineering', era: '1943–1948', year: 1948, region: 'USA',
-  predict: { q: 'Năm 1943, một bé gái ba tuổi hỏi bố: “Sao con không xem được tấm ảnh ngay?” Câu hỏi đó dẫn tới phát minh nào?', o: ['Máy ảnh chụp lấy liền', 'Máy quay phim màu', 'Máy ảnh kỹ thuật số'] },
+  predict: { q: 'Năm 1943, một bé gái ba tuổi hỏi bố: “Sao con không xem được tấm ảnh ngay?” Câu hỏi đó dẫn tới phát minh nào?', o: ['Máy ảnh chụp lấy liền', 'Máy quay phim màu', 'Máy ảnh kỹ thuật số đầu tiên'] },
   targets: ['instant', 'inspire', 'delighted', 'lens', 'convenience', 'purchase', 'demonstration', 'promotion', 'memorable', 'wherever', 'nowadays', 'innovative', 'increasingly', 'charming', 'sometime', 'partly', 'amusing', 'enjoyable', 'impatient', 'sibling'],
   text: [
     [

@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Newest Old Castle in France',
   image: { q: 'Guédelon Castle | Château de Guédelon | Guédelon treadwheel crane', auto: true },
   topic: 'engineering', era: '1995–now', year: 1997, region: 'Treigny, France',
-  predict: { q: 'Trong một khu rừng ở Pháp, người ta đang xây một lâu đài hoàn toàn mới bằng dụng cụ của thế kỷ 13. Để làm gì?', o: ['Để hiểu người xưa đã xây lâu đài thế nào', 'Để một ông vua về ở', 'Để đóng một bộ phim'] },
+  predict: { q: 'Trong một khu rừng ở Pháp, người ta đang xây một lâu đài hoàn toàn mới bằng dụng cụ của thế kỷ 13. Để làm gì?', o: ['Để hiểu người xưa đã xây lâu đài thế nào', 'Để một ông vua về ở', 'Để đóng một bộ phim nhiều tập về hiệp sĩ'] },
   targets: ['equipment', 'factory', 'knock', 'heat', 'comfortable', 'system'],
   text: [
     [

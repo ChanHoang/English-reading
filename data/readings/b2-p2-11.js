@@ -3,7 +3,7 @@ EI.reading({
   title: 'A Bell That Cracked Twice',
   image: { q: 'Liberty Bell crack close-up', auto: true },
   topic: 'history', era: '1751–1846', year: 1753, region: 'USA',
-  predict: { q: 'Chuông Tự do ở Philadelphia nổi tiếng vì vết nứt. Chiếc chuông đầu tiên đặt từ London bị nứt khi nào?', o: ['Ngay lần đánh thử đầu tiên', 'Sau 200 năm', 'Trong một trận động đất'] },
+  predict: { q: 'Chuông Tự do ở Philadelphia nổi tiếng vì vết nứt. Chiếc chuông đầu tiên đặt từ London bị nứt khi nào?', o: ['Ngay lần đánh thử đầu tiên', 'Sau 200 năm', 'Khi tàu chở nó gặp bão giữa biển'] },
   targets: ['melt', 'ton', 'inhabitant', 'freedom', 'slave', 'pride', 'icon', 'display', 'criticize', 'disappoint', 'humor', 'fragment', 'spread~n', 'extend', 'anniversary', 'commission', 'craft', 'hollow', 'mixed', 'rebuild'],
   text: [
     [

@@ -3,7 +3,7 @@ EI.reading({
   title: 'Six Prisoners and a Royal Experiment',
   image: { q: 'Newgate Prison London 18th century', auto: true },
   topic: 'body', era: '1718–1727', year: 1721, region: 'England & Turkey',
-  predict: { q: 'Năm 1721, sáu tù nhân bị kết án tử hình ở London được hứa tha tội nếu họ đồng ý tham gia một thí nghiệm y học. Thí nghiệm đó là gì?', o: ['Cấy một ít bệnh đậu mùa nhẹ để phòng bệnh nặng', 'Thử một loại thuốc ngủ mới', 'Sống một tháng không ăn'] },
+  predict: { q: 'Năm 1721, sáu tù nhân bị kết án tử hình ở London được hứa tha tội nếu họ đồng ý tham gia một thí nghiệm y học. Thí nghiệm đó là gì?', o: ['Cấy một ít bệnh đậu mùa nhẹ để phòng bệnh nặng', 'Thử một loại thuốc ngủ mới của bác sĩ nhà vua', 'Sống một tháng không ăn'] },
   targets: ['symptom', 'suffer', 'victim', 'treatment', 'theory', 'investigate', 'conclusion', 'risk', 'official', 'worldwide', 'prisoner', 'mild', 'percentage', 'decade', 'essential', 'award~v', 'consequence'],
   text: [
     [

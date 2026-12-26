@@ -3,7 +3,7 @@ EI.reading({
   title: 'Two Batteries, Two Different Faults',
   image: { q: 'lithium-ion pouch battery cell', auto: true },
   topic: 'engineering', era: '2016–2017', year: 2016, region: 'South Korea / USA',
-  predict: { q: 'Năm 2016, điện thoại Galaxy Note 7 bị cháy. Samsung thu hồi, đổi sang pin của nhà cung cấp khác, nhưng máy thay thế vẫn cháy. Theo bạn, vì sao?', o: ['Pin thứ hai có một lỗi khác hẳn lỗi của pin thứ nhất', 'Bộ sạc bị lỗi trong cả hai trường hợp', 'Người dùng sạc sai cách'] },
+  predict: { q: 'Năm 2016, điện thoại Galaxy Note 7 bị cháy. Samsung thu hồi, đổi sang pin của nhà cung cấp khác, nhưng máy thay thế vẫn cháy. Theo bạn, vì sao?', o: ['Pin thứ hai có một lỗi khác hẳn lỗi của pin thứ nhất', 'Bộ sạc bị lỗi trong cả hai trường hợp', 'Người dùng sạc bằng bộ sạc rẻ tiền mua ở chợ'] },
   targets: ['initially', 'bent', 'pointed~adj', 'trigger', 'subsequent', 'apology', 'margin', 'circuit', 'thorough', 'trace', 'investigation', 'suspend', 'propose', 'inform', 'distribute', 'limitation', 'dramatic', 'phase', 'disappointment', 'consultant', 'spot~v', 'exclude', 'urgent', 'greatly', 'panic'],
   text: [
     [

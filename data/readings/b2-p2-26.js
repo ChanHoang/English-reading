@@ -3,7 +3,7 @@ EI.reading({
   title: 'A Ruler for the Wind',
   image: { q: 'Beaufort scale table', auto: true },
   topic: 'science', era: '1789–1955', year: 1806, region: 'Britain / the oceans',
-  predict: { q: 'Thang “cấp gió” mà dự báo bão ở Việt Nam vẫn dùng có nguồn gốc từ một sĩ quan hải quân Anh đầu thế kỷ 19. Ban đầu ông đo gió bằng gì?', o: ['Bằng tác động của gió lên buồm của một chiến hạm', 'Bằng máy đo gió điện tử', 'Bằng tốc độ mây bay'] },
+  predict: { q: 'Thang “cấp gió” mà dự báo bão ở Việt Nam vẫn dùng có nguồn gốc từ một sĩ quan hải quân Anh đầu thế kỷ 19. Ban đầu ông đo gió bằng gì?', o: ['Bằng tác động của gió lên buồm của một chiến hạm', 'Bằng một chiếc máy có cánh quạt đặt trên cột buồm', 'Bằng tốc độ mây bay'] },
   targets: ['chart~v', 'map~v', 'lower~v', 'current~n', 'official~n', 'compulsory', 'voluntary', 'convention', 'transition', 'extension', 'tropical', 'satellite', 'shallow', 'aside', 'disturb', 'surrounding', 'format', 'circumstance', 'neat', 'value~v'],
   text: [
     [

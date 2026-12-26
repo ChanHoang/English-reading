@@ -30,7 +30,7 @@ EI.reading({
   title: 'A Flower More Expensive Than a House?',
   image: { q: 'Semper Augustus tulip', auto: true },
   topic: 'work', era: '1630s', year: 1637, region: 'Netherlands',
-  predict: { q: 'Vào thập niên 1630 ở Hà Lan, giá một số củ hoa tulip tăng vọt rồi sụp đổ đầu năm 1637. Các nhà sử học hiện đại nói gì về câu chuyện này?', o: ['Nó thật nhưng bị thổi phồng nhiều', 'Nó hoàn toàn bịa đặt', 'Nó làm cả nước Hà Lan phá sản'] },
+  predict: { q: 'Vào thập niên 1630 ở Hà Lan, giá một số củ hoa tulip tăng vọt rồi sụp đổ đầu năm 1637. Các nhà sử học hiện đại nói gì về câu chuyện này?', o: ['Nó thật nhưng bị thổi phồng nhiều', 'Nó hoàn toàn bịa đặt', 'Nó làm cả nước Hà Lan phá sản trong nhiều năm'] },
   targets: ['bubble', 'trade', 'exchange', 'economy', 'economic', 'financial', 'luxury', 'fashionable', 'rare', 'beauty', 'admire', 'afford', 'seed', 'sailor', 'claim', 'doubt', 'truth', 'reality', 'punish', 'risk', 'payment', 'highly', 'mainly', 'collection'],
   text: [
     [

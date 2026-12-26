@@ -3,7 +3,7 @@ EI.reading({
   title: 'A Hotel With Ascending Rooms',
   image: { q: 'Savoy Hotel London Strand entrance', auto: true },
   topic: 'history', era: '1246–1930', year: 1889, region: 'London, England',
-  predict: { q: 'Năm 1889, khách sạn Savoy ở London có một thứ mới lạ mà người ta gọi là “phòng đi lên”. Đó là gì?', o: ['Thang máy chạy điện', 'Cầu thang cuốn', 'Phòng có mái mở'] },
+  predict: { q: 'Năm 1889, khách sạn Savoy ở London có một thứ mới lạ mà người ta gọi là “phòng đi lên”. Đó là gì?', o: ['Thang máy chạy điện', 'Cầu thang tự chuyển động', 'Phòng có mái mở'] },
   targets: ['palace', 'sir', 'bar', 'upstairs', 'suit', 'reception'],
   text: [
     [

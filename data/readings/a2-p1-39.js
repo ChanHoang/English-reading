@@ -17,7 +17,7 @@ EI.reading({
   title: 'The Ice Lady',
   image: { q: 'refrigerator railroad car', auto: true },
   topic: 'science', era: '1872–1952', year: 1907, region: 'USA',
-  predict: { q: 'Năm 1892, một sinh viên nữ học xong ngành hóa ở Đại học Pennsylvania nhưng không được nhận bằng cử nhân. Vì sao?', o: ['Trường không cấp bằng cho phụ nữ thời đó', 'Cô thi trượt môn hóa', 'Cô bỏ học giữa chừng'] },
+  predict: { q: 'Năm 1892, một sinh viên nữ học xong ngành hóa ở Đại học Pennsylvania nhưng không được nhận bằng cử nhân. Vì sao?', o: ['Trường không cấp bằng cho phụ nữ thời đó', 'Cô không trả đủ tiền học trong năm cuối', 'Cô bỏ học giữa chừng'] },
   targets: ['chemistry', 'female', 'degree', 'award', 'cycle', 'vehicle', 'van', 'first', 'unit', 'home'],
   text: [
     [

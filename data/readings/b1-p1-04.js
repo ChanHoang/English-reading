@@ -31,7 +31,7 @@ EI.reading({
   title: 'The Summer London Could Not Breathe',
   image: { q: 'Joseph Bazalgette Crossness Pumping Station', auto: true },
   topic: 'engineering', era: '1858–1875', year: 1858, region: 'England',
-  predict: { q: 'Mùa hè năm 1858, sông Thames ở London bốc mùi kinh khủng đến mức các nghị sĩ phải bỏ chạy khỏi phòng họp. Kết quả là gì?', o: ['London xây một hệ thống cống ngầm khổng lồ, đến nay vẫn dùng', 'Quốc hội chuyển hẳn đến Oxford', 'Người ta lấp sông Thames'] },
+  predict: { q: 'Mùa hè năm 1858, sông Thames ở London bốc mùi kinh khủng đến mức các nghị sĩ phải bỏ chạy khỏi phòng họp. Kết quả là gì?', o: ['London xây một hệ thống cống ngầm khổng lồ, đến nay vẫn dùng', 'Quốc hội Anh chuyển hẳn đến Oxford và không quay lại London nữa', 'Người ta lấp sông Thames'] },
   targets: ['achievement', 'authority', 'basis', 'central', 'chemical', 'connection', 'determined', 'effectively', 'engineering', 'essential', 'expand', 'flow', 'generous', 'growth', 'horrible', 'impressive', 'pipe', 'politician', 'pressure', 'reliable', 'require', 'surface', 'treatment', 'unpleasant', 'waste'],
   text: [
     [

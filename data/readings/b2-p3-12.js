@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Air Bag That Became the Danger',
   image: { q: 'car airbag deployed', auto: true },
   topic: 'engineering', era: '2000–2019', year: 2017, region: 'USA / Japan',
-  predict: { q: 'Túi khí Takata có thể nổ tung và bắn mảnh kim loại khi bung ra. Theo cơ quan an toàn giao thông Mỹ, yếu tố nào làm hóa chất bên trong xuống cấp?', o: ['Thời gian, độ ẩm và nhiệt độ cao lên xuống liên tục', 'Xe chạy quá nhanh', 'Tài xế không thắt dây an toàn'] },
+  predict: { q: 'Túi khí Takata có thể nổ tung và bắn mảnh kim loại khi bung ra. Theo cơ quan an toàn giao thông Mỹ, yếu tố nào làm hóa chất bên trong xuống cấp?', o: ['Thời gian, độ ẩm và nhiệt độ cao lên xuống liên tục', 'Tài xế thường chạy quá nhanh trên những con đường xấu', 'Tài xế không thắt dây an toàn'] },
   targets: ['prompt', 'largely', 'criticism', 'prior', 'alarm~v', 'regulate', 'institution', 'defend', 'account~v', 'deliberately', 'insist', 'material~adj', 'abandon', 'anxious', 'dishonest', 'variation', 'perceive', 'ship~v', 'compound', 'facility', 'scheme', 'extraordinary', 'expansion', 'possess', 'contribution'],
   text: [
     [

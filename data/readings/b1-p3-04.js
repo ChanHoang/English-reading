@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Robber Who Wore Lemon Juice',
   image: { q: 'lemon juice', auto: true },
   topic: 'science', era: '1995 – today', year: 1999, region: 'United States',
-  predict: { q: 'Năm 1995, một người đàn ông cướp ngân hàng giữa ban ngày, không đeo mặt nạ. Anh ta tin rằng thứ gì sẽ giúp mình “tàng hình” trước camera?', o: ['Nước cốt chanh bôi lên mặt', 'Kính râm', 'Một chiếc mũ đặc biệt'] },
+  predict: { q: 'Năm 1995, một người đàn ông cướp ngân hàng giữa ban ngày, không đeo mặt nạ. Anh ta tin rằng thứ gì sẽ giúp mình “tàng hình” trước camera?', o: ['Nước cốt chanh bôi lên mặt', 'Kính râm', 'Một chiếc mũ có gắn gương nhỏ'] },
   targets: ['qualified', 'sensible', 'improvement', 'sample', 'specifically', 'volunteer', 'reflect', 'total', 'previous', 'odd', 'arrest', 'prediction', 'effective', 'familiar', 'advise', 'intention', 'typically', 'warn', 'occur', 'examine', 'perfectly', 'safety', 'range', 'related', 'remind'],
   text: [
     [

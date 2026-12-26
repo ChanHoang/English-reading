@@ -3,7 +3,7 @@ EI.reading({
   title: 'Two Men, a Wire and a Beep',
   image: { q: 'Sputnik 1 satellite model', auto: true },
   topic: 'science', era: '1957–1996', year: 1957, region: 'United States',
-  predict: { q: 'Ba ngày sau khi Liên Xô phóng Sputnik, hai nhà khoa học trẻ ở Mỹ thu tín hiệu của nó bằng một sợi dây dài 60 cm. Việc đó dẫn tới điều gì?', o: ['Hệ thống định vị bằng vệ tinh đầu tiên', 'Chiếc điện thoại di động đầu tiên', 'Kính thiên văn vô tuyến đầu tiên'] },
+  predict: { q: 'Ba ngày sau khi Liên Xô phóng Sputnik, hai nhà khoa học trẻ ở Mỹ thu tín hiệu của nó bằng một sợi dây dài 60 cm. Việc đó dẫn tới điều gì?', o: ['Hệ thống định vị bằng vệ tinh đầu tiên', 'Đường dây điện thoại quốc tế đầu tiên', 'Kính thiên văn vô tuyến đầu tiên'] },
   targets: ['receiver', 'audio', 'plot~v', 'model~v', 'time~v', 'session', 'enthusiastic', 'vision', 'advance', 'curved', 'process~v', 'defense', 'challenging', 'step~v', 'position~v', 'power~v', 'latest~n', 'headquarters', 'reach~n', 'ambulance'],
   text: [
     [

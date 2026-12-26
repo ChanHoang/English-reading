@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Robot That Stopped to Think',
   image: { q: 'Shakey the robot', auto: true },
   topic: 'engineering', era: '1965–2004', year: 1966, region: 'USA',
-  predict: { q: 'Cuối thập niên 1960, một robot được lệnh đẩy cái hộp khỏi bục cao nhưng không với tới. Nó làm gì?', o: ['Tìm một tấm dốc, đẩy lại gần rồi leo lên', 'Gọi người tới giúp', 'Đẩy cả cái bục cho đổ'] },
+  predict: { q: 'Cuối thập niên 1960, một robot được lệnh đẩy cái hộp khỏi bục cao nhưng không với tới. Nó làm gì?', o: ['Tìm một tấm dốc, đẩy lại gần rồi leo lên', 'Báo rằng việc này không làm được và chờ người tới', 'Đẩy cả cái bục cho đổ'] },
   targets: ['robot', 'software', 'program~v', 'battery', 'click', 'scan', 'assignment', 'documentary', 'indoor', 'roll', 'direct~adv', 'slow', 'plus', 'this~adv'],
   text: [
     [

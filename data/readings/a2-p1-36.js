@@ -20,7 +20,7 @@ EI.reading({
   title: 'The Plane That Flew Upside Down',
   image: { q: 'Inverted Jenny stamp | Inverted Jenny | Curtiss JN-4 stamp 1918', auto: true },
   topic: 'work', era: '1918', year: 1918, region: 'Washington, D.C.',
-  predict: { q: 'Năm 1918, một người mua một tờ tem 24 đô la ở bưu điện. Một tuần sau, ông bán nó với giá 15.000 đô la. Vì sao?', o: ['Chiếc máy bay trên tem bị in lộn ngược', 'Tem có chữ ký của tổng thống', 'Tem làm bằng vàng'] },
+  predict: { q: 'Năm 1918, một người mua một tờ tem 24 đô la ở bưu điện. Một tuần sau, ông bán nó với giá 15.000 đô la. Vì sao?', o: ['Chiếc máy bay trên tem bị in lộn ngược', 'Tờ tem có chữ ký thật của tổng thống Mỹ', 'Tem làm bằng vàng'] },
   targets: ['stamp', 'mail', 'penny', 'print', 'printer', 'sheet', 'electronic', 'chat', 'tablet', 'download', 'profile', 'firstly', 'secondly'],
   text: [
     [

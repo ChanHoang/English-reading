@@ -16,7 +16,7 @@ EI.reading({
   title: 'The Rabbit That Saved the Hills',
   image: { q: 'Hill Top Beatrix Potter', auto: true },
   topic: 'nature', era: '1866–1943', year: 1905, region: 'England',
-  predict: { q: 'Beatrix Potter, tác giả “Peter Rabbit”, để lại một món quà lớn cho nước Anh khi bà mất năm 1943. Đó là gì?', o: ['Hơn 4.000 mẫu Anh đất và nhiều trang trại', 'Một bảo tàng đồ chơi', 'Một trường vẽ'] },
+  predict: { q: 'Beatrix Potter, tác giả “Peter Rabbit”, để lại một món quà lớn cho nước Anh khi bà mất năm 1943. Đó là gì?', o: ['Hơn 4.000 mẫu Anh đất và nhiều trang trại', 'Một bảo tàng đồ chơi và tranh vẽ ở London', 'Một trường vẽ'] },
   targets: ['appreciate', 'countryside', 'decorate', 'environmental', 'folk', 'leisure', 'net', 'pot', 'soil', 'wool'],
   text: [
     [

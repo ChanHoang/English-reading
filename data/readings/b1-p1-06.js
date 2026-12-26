@@ -30,7 +30,7 @@ EI.reading({
   title: 'Forty Seconds and Four Days',
   image: { q: '1906 San Francisco earthquake', auto: true },
   topic: 'nature', era: '1906', year: 1906, region: 'United States',
-  predict: { q: 'Năm 1906, một trận động đất lớn đánh vào San Francisco. Theo bạn, điều gì phá hủy thành phố nhiều nhất?', o: ['Đám cháy sau trận động đất', 'Bản thân sự rung lắc', 'Sóng thần từ biển'] },
+  predict: { q: 'Năm 1906, một trận động đất lớn đánh vào San Francisco. Theo bạn, điều gì phá hủy thành phố nhiều nhất?', o: ['Đám cháy sau trận động đất', 'Bản thân sự rung lắc của mặt đất', 'Sóng thần từ biển'] },
   targets: ['announce', 'block', 'dust', 'earthquake', 'effort', 'emergency', 'explode', 'explosion', 'frightened', 'guard', 'hardly', 'historic', 'impact', 'injured', 'measure', 'occur', 'port', 'previously', 'property', 'safety', 'sudden', 'total', 'totally', 'volunteer'],
   text: [
     [

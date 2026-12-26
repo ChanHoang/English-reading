@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Missing Line Over the R',
   image: { q: 'Atlas Agena rocket launch 1962', auto: true },
   topic: 'space', era: '1962', year: 1962, region: 'USA',
-  predict: { q: 'Năm 1962, tên lửa mang tàu thăm dò Mariner 1 bay lệch hướng và phải bị phá hủy. Báo chí đổ lỗi cho một “dấu gạch nối” bị thiếu. Thực ra thiếu gì?', o: ['Một dấu gạch ngang phía trên chữ R trong một công thức', 'Cả một trang chương trình', 'Một bu lông trong động cơ'] },
+  predict: { q: 'Năm 1962, tên lửa mang tàu thăm dò Mariner 1 bay lệch hướng và phải bị phá hủy. Báo chí đổ lỗi cho một “dấu gạch nối” bị thiếu. Thực ra thiếu gì?', o: ['Một dấu gạch ngang phía trên chữ R trong một công thức', 'Cả một trang chương trình bị bỏ quên khi in ra thẻ đục lỗ', 'Một bu lông trong động cơ'] },
   targets: ['launch', 'failure', 'solar', 'crash', 'inquiry', 'blame', 'attempt', 'temporary', 'deliberate', 'destruction', 'exploration', 'threat', 'operate', 'activate', 'input', 'interrupt', 'edit', 'bug', 'programming', 'rocket'],
   text: [
     [

@@ -35,7 +35,7 @@ EI.reading({
   title: 'The Little Book in Every Soldier’s Pocket',
   image: { q: 'American soldiers in Britain 1944 | American soldiers England 1942 | GMC CCKW truck', auto: true },
   topic: 'language', era: '1942', year: 1942, region: 'Britain',
-  predict: { q: 'Năm 1942, quân đội Mỹ phát cho lính sang Anh một cuốn sách nhỏ. Sách nói về gì?', o: ['Cách cư xử và nói chuyện với người Anh', 'Cách dùng súng', 'Bản đồ các thành phố'] },
+  predict: { q: 'Năm 1942, quân đội Mỹ phát cho lính sang Anh một cuốn sách nhỏ. Sách nói về gì?', o: ['Cách cư xử và nói chuyện với người Anh', 'Cách nhận ra máy bay và xe tăng của Đức', 'Bản đồ các thành phố'] },
   targets: ['lorry', 'truck', 'petrol', 'gas', 'rubbish', 'bin', 'biscuit', 'cooker', 'cupboard', 'pub', 'bar', 'maths', 'mathematics', 'chip', 'mobile', 'sweet', 'railway', 'parking', 'behaviour', 'traveller', 'jewellery', 'differently', 'expression', 'informal', 'formal', 'refer', 'general', 'fall'],
   text: [
     [

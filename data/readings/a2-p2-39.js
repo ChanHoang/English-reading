@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Biggest Washing Place in the World',
   image: { q: 'Mahalaxmi Dhobi Ghat Mumbai', auto: true },
   topic: 'work', era: '1890–today', year: 1890, region: 'Mumbai, India',
-  predict: { q: 'Ở Mumbai (Ấn Độ), hàng nghìn người giặt tay hàng trăm nghìn món đồ mỗi ngày. Làm sao họ không làm lẫn đồ của khách?', o: ['Mỗi món đồ được viết một mã số riêng', 'Mỗi khách hàng tự đến giặt', 'Họ chỉ giặt đồ cùng một màu'] },
+  predict: { q: 'Ở Mumbai (Ấn Độ), hàng nghìn người giặt tay hàng trăm nghìn món đồ mỗi ngày. Làm sao họ không làm lẫn đồ của khách?', o: ['Mỗi món đồ được viết một mã số riêng', 'Mỗi khách hàng tự đến giặt', 'Mỗi người thợ chỉ giặt đồ của một khách hàng'] },
   targets: ['washing', 'number'],
   text: [
     [

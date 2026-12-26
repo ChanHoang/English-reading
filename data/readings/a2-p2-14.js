@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Country That Said No to Plastic Bags',
   image: { q: 'plastic bag', auto: true },
   topic: 'nature', era: '2017', year: 2017, region: 'Kenya',
-  predict: { q: 'Năm 2017, Kenya ra luật cấm túi nhựa. Người vi phạm có thể bị phạt nặng nhất thế nào?', o: ['Phạt tới khoảng 40.000 đô la hoặc 4 năm tù', 'Phạt 1 đô la', 'Chỉ bị nhắc nhở'] },
+  predict: { q: 'Năm 2017, Kenya ra luật cấm túi nhựa. Người vi phạm có thể bị phạt nặng nhất thế nào?', o: ['Phạt tới khoảng 40.000 đô la hoặc 4 năm tù', 'Phạt 1 đô la', 'Phải nhặt rác trên đường phố trong ba tháng'] },
   targets: ['plastic', 'environment', 'pollution', 'recycle', 'wet', 'dry', 'law', 'national', 'region', 'sheet', 'replace', 'solution', 'solve', 'option', 'alternative', 'possibility', 'trouble', 'destroy', 'truck', 'van', 'heavy', 'fish', 'fishing'],
   text: [
     [

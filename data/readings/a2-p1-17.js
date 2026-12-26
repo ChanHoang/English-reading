@@ -3,7 +3,7 @@ EI.reading({
   title: 'The City in the Green Forest',
   image: { q: 'Ciudad Perdida Teyuna terraces', auto: true },
   topic: 'history', era: 'about AD 800 · 1970s', year: 1976, region: 'Colombia',
-  predict: { q: 'Ở Colombia có một thành phố cổ được gọi là “Thành phố đã mất”. Theo những người bản địa sống gần đó, thành phố này có thật sự bị “mất” không?', o: ['Không, họ vẫn luôn biết và đến thăm nó', 'Có, không ai biết nó cho đến năm 2000', 'Nó nằm dưới đáy biển'] },
+  predict: { q: 'Ở Colombia có một thành phố cổ được gọi là “Thành phố đã mất”. Theo những người bản địa sống gần đó, thành phố này có thật sự bị “mất” không?', o: ['Không, họ vẫn luôn biết và đến thăm nó', 'Có, không ai biết nó cho đến khi có ảnh vệ tinh', 'Nó nằm dưới đáy biển'] },
   targets: ['stone', 'valley', 'guide', 'farm', 'site', 'argue', 'forest', 'recently', 'belong', 'based', 'collect', 'document', 'rather', 'along', 'flat', 'following', 'disagree', 'clear', 'contain', 'lost'],
   text: [
     [

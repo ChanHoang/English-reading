@@ -30,7 +30,7 @@ EI.reading({
   title: 'A Picnic at the Border',
   image: { q: 'Pan-European Picnic memorial Sopron', auto: true },
   topic: 'history', era: '1989', year: 1989, region: 'Hungary & Austria',
-  predict: { q: 'Ngày 19/8/1989, một buổi “dã ngoại” được tổ chức ngay trên biên giới Hungary – Áo. Chuyện gì bất ngờ đã xảy ra?', o: ['Hơn 600 người Đông Đức chạy qua cổng biên giới sang Áo', 'Lính biên phòng hai nước cùng ăn trưa', 'Cổng biên giới bị đóng vĩnh viễn'] },
+  predict: { q: 'Ngày 19/8/1989, một buổi “dã ngoại” được tổ chức ngay trên biên giới Hungary – Áo. Chuyện gì bất ngờ đã xảy ra?', o: ['Hơn 600 người Đông Đức chạy qua cổng biên giới sang Áo', 'Lính biên phòng hai nước cùng ăn trưa và trao đổi mũ cho nhau', 'Cổng biên giới bị đóng vĩnh viễn'] },
   targets: ['broadcast', 'brief', 'casual', 'commonly', 'democracy', 'demonstration', 'division', 'elect', 'exit', 'freedom', 'gesture', 'historian', 'journalism', 'protester', 'refugee', 'relieve', 'shocked', 'somehow', 'spokesman', 'unite', 'unity', 'valid', 'visa', 'wherever'],
   text: [
     [

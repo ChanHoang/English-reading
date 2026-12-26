@@ -28,7 +28,7 @@ EI.reading({
   title: 'The Photo That Was Shown Without Her',
   image: { q: 'Photo 51 Rosalind Franklin', auto: true },
   topic: 'science', era: '1920–1962', year: 1953, region: 'United Kingdom',
-  predict: { q: 'Năm 1953, Watson và Crick công bố cấu trúc xoắn kép của DNA. Một tấm ảnh X-quang quan trọng giúp họ do ai chụp?', o: ['Nhóm của nhà khoa học Rosalind Franklin', 'Chính Watson và Crick', 'Một nhiếp ảnh gia báo chí'] },
+  predict: { q: 'Năm 1953, Watson và Crick công bố cấu trúc xoắn kép của DNA. Một tấm ảnh X-quang quan trọng giúp họ do ai chụp?', o: ['Nhóm của nhà khoa học Rosalind Franklin', 'Chính Watson và Crick', 'Một nhiếp ảnh gia làm việc cho tờ báo Nature'] },
   targets: ['academic', 'admit', 'assist', 'attitude', 'aware', 'challenge', 'competitive', 'competitor', 'definite', 'equal', 'equally', 'graduate', 'ignore', 'influence', 'journal', 'photography', 'qualified', 'sample', 'talent', 'talented', 'treat', 'unfair'],
   text: [
     [

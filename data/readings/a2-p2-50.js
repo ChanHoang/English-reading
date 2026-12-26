@@ -3,7 +3,7 @@ EI.reading({
   title: 'Twenty-Nine Thousand Toys at Sea',
   image: { q: 'Friendly Floatees', auto: true },
   topic: 'nature', era: '1992–2013', year: 1992, region: 'Sitka, Alaska',
-  predict: { q: 'Năm 1992, hàng nghìn con vịt nhựa rơi xuống biển. Ai vui nhất khi tìm thấy chúng?', o: ['Hai nhà khoa học nghiên cứu biển', 'Một công ty đồ chơi khác', 'Những người đi câu cá'] },
+  predict: { q: 'Năm 1992, hàng nghìn con vịt nhựa rơi xuống biển. Ai vui nhất khi tìm thấy chúng?', o: ['Hai nhà khoa học nghiên cứu biển', 'Một công ty đồ chơi khác ở Mỹ', 'Những người đi câu cá'] },
   targets: ['toy', 'coast', 'track', 'wind', 'exactly'],
   text: [
     [

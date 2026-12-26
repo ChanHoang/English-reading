@@ -3,7 +3,7 @@ EI.reading({
   title: 'Thirty-Eight Minutes in Hawaii',
   image: { q: '2018 Hawaii false missile alert', auto: true },
   topic: 'work', era: '2018', year: 2018, region: 'United States',
-  predict: { q: 'Sáng 13/1/2018, mọi điện thoại ở Hawaii nhận tin “TÊN LỬA ĐẠN ĐẠO ĐANG BAY ĐẾN… KHÔNG PHẢI DIỄN TẬP”. Theo điều tra của FCC, vì sao tin này được gửi đi?', o: ['Nhân viên tưởng một cuộc diễn tập là thật', 'Tin tặc tấn công hệ thống', 'Có tên lửa thật nhưng bị bắn hạ'] },
+  predict: { q: 'Sáng 13/1/2018, mọi điện thoại ở Hawaii nhận tin “TÊN LỬA ĐẠN ĐẠO ĐANG BAY ĐẾN… KHÔNG PHẢI DIỄN TẬP”. Theo điều tra của FCC, vì sao tin này được gửi đi?', o: ['Nhân viên tưởng một cuộc diễn tập là thật', 'Tin tặc nước ngoài vào được hệ thống báo động', 'Có tên lửa thật nhưng bị bắn hạ'] },
   targets: ['ignore', 'summary', 'contact', 'management', 'staff', 'totally', 'calm', 'whenever', 'warning', 'hurry', 'concentrate', 'operation', 'shift', 'honest', 'responsibility', 'confuse', 'regularly', 'particularly', 'upset', 'fixed', 'release', 'ahead', 'emotion', 'revise', 'punishment'],
   text: [
     [

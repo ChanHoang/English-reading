@@ -3,7 +3,7 @@ EI.reading({
   title: 'Seawater Against Lava',
   image: { q: 'Eldfell Heimaey volcano', auto: true },
   topic: 'nature', era: '1973–2014', year: 1973, region: 'Iceland',
-  predict: { q: 'Năm 1973, dung nham của một núi lửa mới đe dọa lấp mất cảng cá duy nhất của đảo Heimaey (Iceland). Người dân đã làm gì?', o: ['Bơm nước biển lên dung nham suốt nhiều tháng để làm nó nguội và đông lại', 'Bỏ đảo mãi mãi', 'Đào một cảng mới ở phía bên kia đảo'] },
+  predict: { q: 'Năm 1973, dung nham của một núi lửa mới đe dọa lấp mất cảng cá duy nhất của đảo Heimaey (Iceland). Người dân đã làm gì?', o: ['Bơm nước biển lên dung nham suốt nhiều tháng để làm nó nguội và đông lại', 'Bỏ đảo mãi mãi', 'Đào một cảng cá mới ở phía bên kia đảo và chuyển hết nhà cửa sang đó'] },
   targets: ['erupt', 'shore', 'harbor', 'slope', 'relief', 'resident', 'pile', 'dig', 'landscape', 'permanently', 'threaten', 'capacity', 'distribution', 'undertake', 'initiative', 'carbon', 'concentration', 'constant', 'tonne', 'float'],
   text: [
     [

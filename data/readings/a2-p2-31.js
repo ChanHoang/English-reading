@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Man Who Walked in Front of the Car',
   image: { q: 'London to Brighton Veteran Car Run', auto: true },
   topic: 'history', era: '1865–1896', year: 1896, region: 'England',
-  predict: { q: 'Ở Anh thế kỷ 19, luật bắt các xe chạy bằng máy trên đường phải làm một việc rất lạ. Việc gì?', o: ['Có một người đi bộ phía trước xe để cảnh báo mọi người', 'Xe phải chạy vào ban đêm', 'Xe phải sơn màu đỏ'] },
+  predict: { q: 'Ở Anh thế kỷ 19, luật bắt các xe chạy bằng máy trên đường phải làm một việc rất lạ. Việc gì?', o: ['Có một người đi bộ phía trước xe để cảnh báo mọi người', 'Xe phải dừng lại mỗi khi thấy một con ngựa ở phía trước', 'Xe phải sơn màu đỏ'] },
   targets: ['allow', 'lorry', 'motorcycle', 'hill'],
   text: [
     [

@@ -3,7 +3,7 @@ EI.reading({
   title: '“Astronaut Wanted. No Experience Necessary.”',
   image: { q: 'Mir space station', auto: true },
   topic: 'space', era: '1989–1991', year: 1991, region: 'United Kingdom & Soviet Union',
-  predict: { q: 'Năm 1989, một nhà hóa học trẻ đang lái xe về nhà thì nghe một quảng cáo trên radio. Quảng cáo đó nói gì?', o: ['“Cần tuyển phi hành gia. Không cần kinh nghiệm.”', '“Cần tuyển đầu bếp làm sô-cô-la.”', '“Cần tuyển tài xế xe buýt.”'] },
+  predict: { q: 'Năm 1989, một nhà hóa học trẻ đang lái xe về nhà thì nghe một quảng cáo trên radio. Quảng cáo đó nói gì?', o: ['“Cần tuyển phi hành gia. Không cần kinh nghiệm.”', '“Cần tuyển đầu bếp làm sô-cô-la cho một nhà hàng ở London.”', '“Cần tuyển tài xế xe buýt.”'] },
   targets: ['childhood', 'ingredient', 'experienced', 'aim', 'candidate', 'eventually', 'signal', 'nation', 'combine', 'total', 'scientific', 'atmosphere', 'approximately', 'achievement', 'remain', 'previous'],
   text: [
     [

@@ -12,7 +12,7 @@ EI.reading({
   title: 'The Year Everybody Wore Green',
   image: { q: 'green evening dress 1930s | green silk dress 1930s | green dress museum', auto: true },
   topic: 'life', era: '1934', year: 1934, region: 'New York',
-  predict: { q: 'Năm 1934, phụ nữ không mua một loại thuốc lá vì cái hộp màu xanh không hợp với váy của họ. Công ty làm gì?', o: ['Làm cho cả nước mặc màu xanh lá', 'Đổi màu cái hộp', 'Bán hộp rẻ hơn'] },
+  predict: { q: 'Năm 1934, phụ nữ không mua một loại thuốc lá vì cái hộp màu xanh không hợp với váy của họ. Công ty làm gì?', o: ['Làm cho cả nước mặc màu xanh lá', 'Đổi màu cái hộp thành trắng và vàng', 'Bán hộp rẻ hơn'] },
   targets: ['carpet', 'advertise', 'advertising', 'fashion', 'present'],
   text: [
     [

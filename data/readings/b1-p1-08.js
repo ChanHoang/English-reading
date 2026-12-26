@@ -28,7 +28,7 @@ EI.reading({
   title: 'The Little Dog of Greyfriars',
   image: { q: 'Greyfriars Bobby fountain statue Edinburgh', auto: true },
   topic: 'life', era: '1858–today', year: 1858, region: 'Scotland (Edinburgh)',
-  predict: { q: 'Ở Edinburgh (Scotland) có bức tượng một chú chó nhỏ mà du khách hay xoa mũi “để lấy may”. Chú chó này nổi tiếng vì điều gì?', o: ['Người ta kể rằng nó ở bên mộ chủ suốt 14 năm', 'Nó cứu một đứa trẻ khỏi đám cháy', 'Nó là chó của nữ hoàng'] },
+  predict: { q: 'Ở Edinburgh (Scotland) có bức tượng một chú chó nhỏ mà du khách hay xoa mũi “để lấy may”. Chú chó này nổi tiếng vì điều gì?', o: ['Người ta kể rằng nó ở bên mộ chủ suốt 14 năm', 'Nó cứu một đứa trẻ khỏi đám cháy ở khu phố cổ', 'Nó là chó của nữ hoàng'] },
   targets: ['attraction', 'ceremony', 'donate', 'emotion', 'familiar', 'fur', 'generation', 'gentle', 'hunt', 'meanwhile', 'native', 'queue', 'release', 'remind', 'respect', 'sight', 'spot', 'statue', 'stranger', 'tail', 'version', 'worldwide'],
   text: [
     [

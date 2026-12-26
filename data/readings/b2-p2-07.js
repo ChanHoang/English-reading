@@ -3,7 +3,7 @@ EI.reading({
   title: 'Nothing to Hide in a Clear Bottle',
   image: { q: 'Heinz horseradish bottle 1869', auto: true },
   topic: 'food', era: '1869–1919', year: 1906, region: 'USA',
-  predict: { q: 'Năm 1869, phần lớn thực phẩm đóng chai được bán trong chai thủy tinh màu. Henry Heinz chọn chai thủy tinh trong suốt. Vì sao?', o: ['Để khách hàng nhìn thấy sản phẩm bên trong sạch, không có gì che giấu', 'Vì chai trong rẻ hơn', 'Vì luật bắt buộc'] },
+  predict: { q: 'Năm 1869, phần lớn thực phẩm đóng chai được bán trong chai thủy tinh màu. Henry Heinz chọn chai thủy tinh trong suốt. Vì sao?', o: ['Để khách hàng nhìn thấy sản phẩm bên trong sạch, không có gì che giấu', 'Vì chai trong suốt nhẹ hơn và rẻ hơn chai màu khi mua số lượng lớn', 'Vì luật bắt buộc'] },
   targets: ['purely', 'suspect', 'fraud', 'federal', 'regulation', 'restriction', 'oppose', 'opposition', 'debt', 'recover', 'recovery', 'entrepreneur', 'founder', 'slogan', 'publicity', 'trust', 'wrap', 'empire', 'harmful', 'restore'],
   text: [
     [

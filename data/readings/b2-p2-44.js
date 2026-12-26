@@ -3,7 +3,7 @@ EI.reading({
   title: 'Sixty Centimeters Instead of Eighty',
   image: { q: 'Gangnam-daero | Gangnam Seoul', auto: true },
   topic: 'engineering', era: '1987–1996', year: 1995, region: 'South Korea',
-  predict: { q: 'Vì sao trung tâm mua sắm này ở Seoul sập dù không có động đất hay bom?', o: ['Thiết kế bị sửa nhiều lần và các cảnh báo bị bỏ qua', 'Một chiếc máy bay đâm vào', 'Đường tàu điện ngầm bên dưới bị sập'] },
+  predict: { q: 'Vì sao trung tâm mua sắm này ở Seoul sập dù không có động đất hay bom?', o: ['Thiết kế bị sửa nhiều lần và các cảnh báo bị bỏ qua', 'Một cơn động đất nhẹ xảy ra đúng lúc cửa hàng đông khách nhất', 'Đường tàu điện ngầm bên dưới bị sập'] },
   targets: ['opening~n', 'counter', 'basement', 'sentence~v', 'offender', 'license', 'ethic', 'discount~v', 'ashamed', 'worse~n', 'chair~v', 'evil', 'teens', 'saving'],
   text: [
     [

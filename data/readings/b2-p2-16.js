@@ -3,7 +3,7 @@ EI.reading({
   title: 'Six Hundred Kinds of Thread',
   image: { q: 'fire hydrant hose coupling', auto: true },
   topic: 'engineering', era: '1872–2004', year: 1904, region: 'USA',
-  predict: { q: 'Năm 1904, lính cứu hỏa từ Washington đến giúp Baltimore dập đám cháy lớn nhưng gần như không làm được gì. Theo bạn, vì sao?', o: ['Vòi của họ không lắp vừa trụ nước cứu hỏa của Baltimore', 'Họ đến quá muộn, lửa đã tắt', 'Họ không có nước'] },
+  predict: { q: 'Năm 1904, lính cứu hỏa từ Washington đến giúp Baltimore dập đám cháy lớn nhưng gần như không làm được gì. Theo bạn, vì sao?', o: ['Vòi của họ không lắp vừa trụ nước cứu hỏa của Baltimore', 'Họ đến quá muộn, khi lửa đã tự tắt vì gió đổi chiều', 'Họ không có nước'] },
   targets: ['downtown', 'firefighter', 'flame', 'mayor', 'district', 'ruin', 'aid', 'install', 'steam', 'newly', 'dependent', 'otherwise', 'necessity', 'edition', 'duration', 'incorporate', 'precede', 'usage', 'altogether', 'fortunate'],
   text: [
     [

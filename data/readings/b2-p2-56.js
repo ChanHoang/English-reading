@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Film That Vanished While They Watched',
   image: { q: 'Silicon Graphics workstation | SGI Octane workstation | computer tape cartridge', auto: true },
   topic: 'engineering', era: '1998', year: 1998, region: 'Richmond, California',
-  predict: { q: 'Năm 1998, chín mươi phần trăm một bộ phim hoạt hình biến mất khỏi máy chủ. Bản sao lưu cũng hỏng. Bộ phim còn sót lại ở đâu?', o: ['Trong máy tính ở nhà một người mẹ mới sinh con', 'Trong kho của rạp chiếu phim', 'Trên một cuộn phim nhựa'] },
+  predict: { q: 'Năm 1998, chín mươi phần trăm một bộ phim hoạt hình biến mất khỏi máy chủ. Bản sao lưu cũng hỏng. Bộ phim còn sót lại ở đâu?', o: ['Trong máy tính ở nhà một người mẹ mới sinh con', 'Trong kho của rạp chiếu phim', 'Trong một nhà kho của hãng phim ở Nhật Bản'] },
   targets: ['animation', 'graphics', 'making~n', 'fulfill', 'medium~n', 'attachment'],
   text: [
     [

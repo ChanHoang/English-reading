@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Clock That Goes the Other Way',
   image: { q: 'Plaza Murillo La Paz', auto: true },
   topic: 'culture', era: '2014', year: 2014, region: 'La Paz, Bolivia',
-  predict: { q: 'Chiếc đồng hồ trên tòa nhà quốc hội Bolivia có kim quay ngược. Vì sao?', o: ['Người ta cố ý làm vậy', 'Thợ lắp nhầm', 'Nó bị hỏng vì bão'] },
+  predict: { q: 'Chiếc đồng hồ trên tòa nhà quốc hội Bolivia có kim quay ngược. Vì sao?', o: ['Người ta cố ý làm vậy', 'Thợ lắp nhầm bộ máy', 'Nó bị hỏng vì bão'] },
   targets: ['normal', 'strange', 'top', 'joke'],
   text: [
     [

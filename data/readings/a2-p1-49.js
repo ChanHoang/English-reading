@@ -13,7 +13,7 @@ EI.reading({
   title: 'The Maid Who Kept a Diary',
   image: { q: 'Victorian maid | housemaid', auto: true },
   topic: 'history', era: '1854–1873', year: 1854, region: 'England',
-  predict: { q: 'Thế kỷ 19, một người hầu gái ở Anh viết nhật ký suốt gần 20 năm. Cô viết chủ yếu về điều gì?', o: ['Công việc hằng ngày: lau giày, nhóm lửa, cọ sàn', 'Những bữa tiệc của nhà giàu', 'Chuyện chính trị'] },
+  predict: { q: 'Thế kỷ 19, một người hầu gái ở Anh viết nhật ký suốt gần 20 năm. Cô viết chủ yếu về điều gì?', o: ['Công việc hằng ngày: lau giày, nhóm lửa, cọ sàn', 'Những bữa tiệc và những bộ váy đẹp của bà chủ', 'Chuyện chính trị'] },
   targets: ['diary', 'upstairs', 'downstairs', 'roof', 'back', 'third'],
   text: [
     [

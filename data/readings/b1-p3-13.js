@@ -3,7 +3,7 @@ EI.reading({
   title: 'Malfunction 54',
   image: { q: 'linear accelerator radiation therapy machine', auto: true },
   topic: 'engineering', era: '1985–1987', year: 1986, region: 'USA / Canada',
-  predict: { q: 'Từ 1985 đến 1987, máy xạ trị Therac-25 đã chiếu liều quá cao cho ít nhất sáu bệnh nhân. Lỗi phần mềm chỉ xảy ra khi nào?', o: ['Khi người vận hành sửa dữ liệu nhập rất nhanh', 'Khi máy bị mất điện', 'Khi bệnh nhân cử động'] },
+  predict: { q: 'Từ 1985 đến 1987, máy xạ trị Therac-25 đã chiếu liều quá cao cho ít nhất sáu bệnh nhân. Lỗi phần mềm chỉ xảy ra khi nào?', o: ['Khi người vận hành sửa dữ liệu nhập rất nhanh', 'Khi máy chạy liên tục quá tám giờ trong một ngày', 'Khi bệnh nhân cử động'] },
   targets: ['tight', 'sharp', 'length', 'heavily', 'suitable', 'attach', 'pour', 'push~n', 'rise~n', 'frightened', 'horrible', 'horror', 'setting', 'mild', 'layer', 'block', 'stick', 'place', 'throughout', 'apart', 'complaint', 'keen', 'injure', 'note', 'point'],
   text: [
     [

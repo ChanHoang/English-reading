@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Skyscraper That Was Fixed at Night',
   image: { q: 'Citigroup Center New York', auto: true },
   topic: 'engineering', era: '1977 – 1978', year: 1978, region: 'United States',
-  predict: { q: 'Năm 1978, một tòa nhà chọc trời mới ở New York được sửa bí mật vào ban đêm. Vì sao?', o: ['Nó có thể đổ khi gặp gió mạnh', 'Nó bị lún xuống đất', 'Nó bị cháy'] },
+  predict: { q: 'Năm 1978, một tòa nhà chọc trời mới ở New York được sửa bí mật vào ban đêm. Vì sao?', o: ['Nó có thể đổ khi gặp gió mạnh', 'Nó đang lún xuống đất từng chút', 'Nó bị cháy'] },
   targets: ['site', 'law', 'firstly', 'secondly', 'recent', 'asleep', 'blow', 'fit', 'attend', 'support', 'raise', 'society', 'chat', 'knock', 'movement', 'included', 'later', 'officer', 'sleep'],
   text: [
     [

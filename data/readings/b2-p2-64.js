@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Town That Repairs Its Mosque in One Morning',
   image: { q: 'Great Mosque of Djenné | Djenné mosque plastering | Djenné Mali', auto: true },
   topic: 'life', era: '1907–today', year: 1907, region: 'Djenné, Mali',
-  predict: { q: 'Vì sao mỗi năm cả một thị trấn ở Mali phải trát lại bức tường lớn nhất của mình?', o: ['Mưa làm trôi dần lớp bùn bên ngoài', 'Năm nào tường cũng phải đổi màu', 'Để giấu một cánh cửa cổ'] },
+  predict: { q: 'Vì sao mỗi năm cả một thị trấn ở Mali phải trát lại bức tường lớn nhất của mình?', o: ['Mưa làm trôi dần lớp bùn bên ngoài', 'Để che những vết nứt do động đất gây ra', 'Để giấu một cánh cửa cổ'] },
   targets: ['mosque', 'gender', 'terrorism', 'terrorist', 'national~n', 'stay', 'architecture'],
   text: [
     [

@@ -14,7 +14,7 @@ EI.reading({
   title: 'The Worst Piano in the House',
   image: { q: 'Oper Köln Offenbachplatz | Opernhaus Köln Riphahn | grand piano keys', auto: true },
   topic: 'culture', era: '1975', year: 1975, region: 'Cologne, Germany',
-  predict: { q: 'Năm 1975, một nghệ sĩ jazz tới buổi diễn và thấy một cây đàn piano hỏng. Ông vẫn chơi. Đĩa nhạc của đêm đó thế nào?', o: ['Bán được khoảng bốn triệu bản', 'Không ai muốn nghe', 'Bị cấm phát hành'] },
+  predict: { q: 'Năm 1975, một nghệ sĩ jazz tới buổi diễn và thấy một cây đàn piano hỏng. Ông vẫn chơi. Đĩa nhạc của đêm đó thế nào?', o: ['Bán được khoảng bốn triệu bản', 'Bị hủy vì tiếng đàn nghe quá tệ', 'Bị cấm phát hành'] },
   targets: ['guy', 'god', 'secretary', 'jazz', 'lemon', 'mirror', 'stupid'],
   text: [
     [

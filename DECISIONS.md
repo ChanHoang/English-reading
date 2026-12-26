@@ -1382,3 +1382,9 @@ Yêu cầu của chủ dự án và cách làm:
 - Đọc lại lời kể mẫu của 60 chuyện đã kể lại: sửa hai chỗ không có trong nguồn (người ta “nghĩ Ferris điên”; đội của Scott là đội Anh quốc).
 - Trang Info mô tả đúng lịch ôn mới và thứ tự các dạng ôn hiện nay.
 - Check my text: “ask me explain” → “to explain”, “thirteen year later” → “years”.
+
+## 153. v0.72: đáp án không tự lộ (2026-12-26)
+
+- Đo toàn bộ câu trắc nghiệm. Hai chỗ lệch: B2 Pass 1 có 66/71 câu True or false là False (đoán “False” mà không đọc vẫn đúng 93%); câu đoán trước khi đọc có đáp án đúng là dòng dài nhất ở 69% (A2), 74% (B1), 84% (B2) số chuyện (ngẫu nhiên là 33%).
+- 48 câu True or false được viết lại thành câu đúng, diễn đạt khác câu trong bài để vẫn phải hiểu; nay mỗi nhóm khoảng một nửa True. 243 phương án sai của câu đoán được viết lại dài hơn và có lý hơn; nay 34%, 31% và 43%.
+- Công cụ kiểm tra cảnh báo khi một cấp lệch trở lại (True ngoài khoảng 35–65%, hoặc đáp án đoán dài nhất quá 50%).

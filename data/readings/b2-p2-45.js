@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Crack Beside the Door',
   image: { q: 'Aloha Airlines Boeing 737 | Boeing 737-200', auto: true },
   topic: 'engineering', era: '1969–1991', year: 1988, region: 'United States (Hawaii)',
-  predict: { q: 'Chiếc máy bay này mất một mảng thân dài 5,5 mét giữa trời. Vì sao vết nứt xuất hiện?', o: ['Nó đã cất và hạ cánh gần 90.000 lần', 'Nó bị sét đánh', 'Nó bay quá cao so với thiết kế'] },
+  predict: { q: 'Chiếc máy bay này mất một mảng thân dài 5,5 mét giữa trời. Vì sao vết nứt xuất hiện?', o: ['Nó đã cất và hạ cánh gần 90.000 lần', 'Nó bị sét đánh hai lần trong cùng một tuần', 'Nó bay quá cao so với thiết kế'] },
   targets: ['lean', 'forward~adj', 'palm', 'resort', 'level~v', 'tap', 'elbow', 'seat~v', 'jet', 'blanket', 'hell', 'cruise'],
   text: [
     [

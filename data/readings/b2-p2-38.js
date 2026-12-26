@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Bowl That Needed a Party',
   image: { q: 'Tupperware bowls | Tupperware', auto: true },
   topic: 'work', era: '1946–2016', year: 1951, region: 'United States',
-  predict: { q: 'Hộp nhựa Tupperware lúc đầu bán rất chậm trong cửa hàng. Điều gì làm nó bán chạy?', o: ['Các buổi gặp mặt tại nhà để hướng dẫn cách đậy nắp', 'Quảng cáo trên truyền hình', 'Giảm giá một nửa'] },
+  predict: { q: 'Hộp nhựa Tupperware lúc đầu bán rất chậm trong cửa hàng. Điều gì làm nó bán chạy?', o: ['Các buổi gặp mặt tại nhà để hướng dẫn cách đậy nắp', 'Quảng cáo trên truyền hình với một ngôi sao điện ảnh', 'Giảm giá một nửa'] },
   targets: ['dealer', 'recruitment', 'suburb', 'host~v', 'treasure', 'fabulous', 'cheer', 'leadership', 'golden', 'part-time', 'full-time', 'divorce', 'fond', 'gesture', 'shame', 'wealth', 'ownership', 'engage'],
   text: [
     [

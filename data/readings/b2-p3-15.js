@@ -3,7 +3,7 @@ EI.reading({
   title: 'Is 37 Degrees Still Normal?',
   image: { q: 'clinical thermometer', auto: true },
   topic: 'body', era: '1851–2020', year: 2020, region: 'Germany / USA',
-  predict: { q: 'Con số 37 °C “thân nhiệt bình thường” có từ thế kỷ 19. Các nghiên cứu gần đây ở Mỹ cho thấy gì?', o: ['Thân nhiệt trung bình hiện nay thấp hơn 37 °C một chút', 'Thân nhiệt trung bình hiện nay khoảng 38 °C', 'Thân nhiệt không bao giờ thay đổi'] },
+  predict: { q: 'Con số 37 °C “thân nhiệt bình thường” có từ thế kỷ 19. Các nghiên cứu gần đây ở Mỹ cho thấy gì?', o: ['Thân nhiệt trung bình hiện nay thấp hơn 37 °C một chút', 'Thân nhiệt trung bình hiện nay khoảng 38 °C', 'Thân nhiệt trung bình không hề thay đổi suốt hai trăm năm'] },
   targets: ['challenge~v', 'reasonably', 'absolute', 'infer', 'sample~v', 'measurement', 'controversy', 'diverse', 'combination', 'principal', 'absorb', 'aspect', 'speculate', 'complicated', 'dramatically', 'tendency', 'shift~v', 'arise', 'barely', 'downwards', 'illustrate', 'genuinely', 'ongoing', 'universal', 'severe'],
   text: [
     [

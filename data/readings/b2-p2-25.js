@@ -3,7 +3,7 @@ EI.reading({
   title: 'Boiling Water Without Fire',
   image: { q: 'cannon boring machine 18th century', auto: true },
   topic: 'science', era: '1753–1840s', year: 1798, region: 'Bavaria (Germany)',
-  predict: { q: 'Năm 1798, một sĩ quan ở Munich làm nước sôi mà không cần lửa. Ông dùng cách nào?', o: ['Dùng ngựa quay một mũi khoan cùn bên trong nòng pháo ngâm trong nước', 'Đặt nước dưới ánh nắng mặt trời', 'Trộn nước với hóa chất'] },
+  predict: { q: 'Năm 1798, một sĩ quan ở Munich làm nước sôi mà không cần lửa. Ông dùng cách nào?', o: ['Dùng ngựa quay một mũi khoan cùn bên trong nòng pháo ngâm trong nước', 'Đặt nước dưới ánh nắng mặt trời', 'Trộn hai chất hóa học trong một thùng nước lớn ở xưởng làm pháo của ông'] },
   targets: ['loyal', 'revolution', 'colony', 'armed', 'cast', 'labor', 'beg', 'raw', 'welfare', 'nutrition', 'useless', 'inner', 'gain', 'opposed', 'disagreement', 'viewpoint', 'somehow', 'delight', 'pursuit', 'outstanding'],
   text: [
     [

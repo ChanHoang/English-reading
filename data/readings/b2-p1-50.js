@@ -19,7 +19,7 @@ EI.reading({
   title: 'Sixty-Nine Days Underground',
   image: { q: 'Fenix capsule Copiapo | San Jose mine Chile', auto: true },
   topic: 'life', era: '2001–present', year: 2010, region: 'Chile (Atacama Desert)',
-  predict: { q: 'Năm 2010, 33 thợ mỏ bị kẹt sâu khoảng 700 m dưới lòng đất ở Chile. Suốt 17 ngày đầu, trên mặt đất không ai biết họ còn sống hay không. Theo bạn, người ta biết tin bằng cách nào?', o: ['Một mảnh giấy buộc vào mũi khoan khi kéo lên', 'Một cuộc gọi điện thoại từ dưới mỏ', 'Một thợ mỏ tự leo lên'] },
+  predict: { q: 'Năm 2010, 33 thợ mỏ bị kẹt sâu khoảng 700 m dưới lòng đất ở Chile. Suốt 17 ngày đầu, trên mặt đất không ai biết họ còn sống hay không. Theo bạn, người ta biết tin bằng cách nào?', o: ['Một mảnh giấy buộc vào mũi khoan khi kéo lên', 'Tiếng gõ đều đặn mà máy nghe được từ dưới hầm', 'Một thợ mỏ tự leo lên'] },
   targets: ['addiction', 'ambulance', 'cave', 'downwards', 'lens', 'marker', 'miner', 'novelist', 'privacy', 'swear', 'tap', 'therapist', 'workshop'],
   text: [
     [

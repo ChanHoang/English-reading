@@ -3,7 +3,7 @@ EI.reading({
   title: 'When the Total Tells a Lie',
   image: { q: 'Simpson paradox', auto: true },
   topic: 'science', era: '1973 – today', year: 1973, region: 'United States',
-  predict: { q: 'Năm 1973, Đại học Berkeley nhận 44% nam và chỉ 35% nữ nộp đơn. Khi xem từng khoa, các nhà thống kê thấy gì?', o: ['Phần lớn các khoa không thiên vị nam; nhiều khoa còn nhận nữ nhiều hơn', 'Mọi khoa đều thiên vị nam rất rõ', 'Số liệu bị làm giả'] },
+  predict: { q: 'Năm 1973, Đại học Berkeley nhận 44% nam và chỉ 35% nữ nộp đơn. Khi xem từng khoa, các nhà thống kê thấy gì?', o: ['Phần lớn các khoa không thiên vị nam; nhiều khoa còn nhận nữ nhiều hơn', 'Mọi khoa đều thiên vị nam rất rõ, nhất là các khoa có nhiều nữ nộp đơn', 'Số liệu bị làm giả'] },
   targets: ['despite', 'qualification', 'careless', 'importance', 'measure', 'represent', 'remain', 'complex', 'possibly', 'reject', 'whether', 'hardly', 'obviously', 'divide', 'standard', 'aware', 'approximately', 'diagram', 'practical', 'obvious', 'guilty', 'indicate', 'investigate', 'expected', 'performance'],
   text: [
     [

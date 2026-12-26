@@ -3,7 +3,7 @@ EI.reading({
   title: 'Exactly Fifty-Six Curls',
   image: { q: 'Shirley Temple Hollywood Walk of Fame star', auto: true },
   topic: 'culture', era: '1931–1992', year: 1934, region: 'USA',
-  predict: { q: 'Trong những năm 1930, mẹ của một ngôi sao nhí Hollywood làm tóc cho con theo một quy tắc rất chính xác. Quy tắc gì?', o: ['Mỗi kiểu tóc có đúng 56 lọn xoăn', 'Tóc luôn dài đúng 30 cm', 'Mỗi phim đổi một màu tóc'] },
+  predict: { q: 'Trong những năm 1930, mẹ của một ngôi sao nhí Hollywood làm tóc cho con theo một quy tắc rất chính xác. Quy tắc gì?', o: ['Mỗi kiểu tóc có đúng 56 lọn xoăn', 'Tóc luôn dài đúng 30 cm', 'Tóc phải được cắt vào đúng ngày đầu tháng'] },
   targets: ['star', 'curly', 'divorced', 'cry'],
   text: [
     [

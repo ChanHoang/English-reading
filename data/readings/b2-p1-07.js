@@ -30,7 +30,7 @@ EI.reading({
   title: 'The Man Who Painted His Way Out of Prison',
   image: { q: 'Han van Meegeren', auto: true },
   topic: 'culture', era: '1937–1947', year: 1945, region: 'Netherlands',
-  predict: { q: 'Năm 1945, một họa sĩ Hà Lan bị bắt vì bán một bức tranh quý cho quan chức Đức Quốc xã Hermann Göring. Theo bạn, ông đã tự cứu mình bằng cách nào?', o: ['Chứng minh rằng bức tranh là tranh giả do chính ông vẽ', 'Trả lại tiền cho chính phủ', 'Nói rằng ông không biết người mua là ai'] },
+  predict: { q: 'Năm 1945, một họa sĩ Hà Lan bị bắt vì bán một bức tranh quý cho quan chức Đức Quốc xã Hermann Göring. Theo bạn, ông đã tự cứu mình bằng cách nào?', o: ['Chứng minh rằng bức tranh là tranh giả do chính ông vẽ', 'Trả lại tiền cho chính phủ', 'Nói rằng ông bị ép bán và không hề biết người mua là ai'] },
   targets: ['accuse', 'bitter', 'collector', 'confess', 'crack', 'critic', 'criticism', 'dealer', 'demonstrate', 'detect', 'fake', 'fraud', 'genuine', 'legend', 'myth', 'occupation', 'praise', 'pride', 'reputation', 'scandal', 'sentence~v', 'skilled', 'sum', 'witness'],
   text: [
     [

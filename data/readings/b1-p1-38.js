@@ -16,7 +16,7 @@ EI.reading({
   title: 'A Free Book for Drivers',
   image: { q: 'Michelin Guide 1900', auto: true },
   topic: 'food', era: '1889–today', year: 1900, region: 'France',
-  predict: { q: 'Sách hướng dẫn nhà hàng nổi tiếng nhất thế giới, Michelin Guide, ban đầu do loại công ty nào làm ra?', o: ['Một công ty sản xuất lốp xe', 'Một hiệp hội đầu bếp', 'Một tờ báo ẩm thực'] },
+  predict: { q: 'Sách hướng dẫn nhà hàng nổi tiếng nhất thế giới, Michelin Guide, ban đầu do loại công ty nào làm ra?', o: ['Một công ty sản xuất lốp xe', 'Một hiệp hội đầu bếp', 'Một tờ báo chuyên viết về món ăn'] },
   targets: ['award~v', 'center~v', 'cover~n', 'drop~n', 'fear~v', 'garage', 'need~modal', 'receipt', 'reservation', 'tire~n'],
   text: [
     [

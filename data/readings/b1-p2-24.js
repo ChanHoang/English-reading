@@ -3,7 +3,7 @@ EI.reading({
   title: 'Four Words That Sold a Stone',
   image: { q: 'vintage diamond engagement ring', auto: true },
   topic: 'work', era: '1938–1990', year: 1947, region: 'USA',
-  predict: { q: 'Tục tặng nhẫn kim cương khi đính hôn trở nên phổ biến ở Mỹ chủ yếu nhờ đâu?', o: ['Một chiến dịch quảng cáo', 'Một đạo luật cũ', 'Một bộ phim duy nhất'] },
+  predict: { q: 'Tục tặng nhẫn kim cương khi đính hôn trở nên phổ biến ở Mỹ chủ yếu nhờ đâu?', o: ['Một chiến dịch quảng cáo', 'Một đạo luật cũ', 'Một bộ phim về hoàng gia Anh'] },
   targets: ['diamond', 'engaged', 'bride', 'romantic', 'marriage', 'mine', 'educational', 'theme', 'kiss', 'portrait', 'princess', 'relation', 'by~adv'],
   text: [
     [

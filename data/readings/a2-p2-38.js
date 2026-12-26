@@ -3,7 +3,7 @@ EI.reading({
   title: 'A Very Interesting Taxi Number',
   image: { q: 'vintage London taxi | London taxi', auto: true },
   topic: 'science', era: '1913–1920', year: 1917, region: 'India / England',
-  predict: { q: 'Một nhà toán học người Anh đi taxi số 1729 đến thăm bạn ở bệnh viện và nói con số này “thật nhàm chán”. Người bạn đáp thế nào?', o: ['Đó là con số nhỏ nhất có thể viết thành tổng hai lập phương theo hai cách', 'Đó là số năm sinh của ông', 'Đó là số phòng bệnh của ông'] },
+  predict: { q: 'Một nhà toán học người Anh đi taxi số 1729 đến thăm bạn ở bệnh viện và nói con số này “thật nhàm chán”. Người bạn đáp thế nào?', o: ['Đó là con số nhỏ nhất có thể viết thành tổng hai lập phương theo hai cách', 'Đó là năm sinh của một nhà toán học Ấn Độ rất nổi tiếng thời xưa', 'Đó là số phòng bệnh của ông'] },
   targets: ['maths', 'god'],
   text: [
     [

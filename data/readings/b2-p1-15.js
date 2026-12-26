@@ -30,7 +30,7 @@ EI.reading({
   title: 'Nine Minutes Past Nine',
   image: { q: 'Halifax Explosion 1917', auto: true },
   topic: 'history', era: '1917–today', year: 1917, region: 'Canada (Halifax)',
-  predict: { q: 'Mỗi năm, tỉnh Nova Scotia (Canada) tặng thành phố Boston (Mỹ) một cây thông Noel khổng lồ. Theo bạn, vì sao?', o: ['Để cảm ơn Boston đã cứu trợ sau một vụ nổ khủng khiếp năm 1917', 'Vì Boston mua cây thông từ Nova Scotia', 'Vì hai thành phố có cùng một thị trưởng'] },
+  predict: { q: 'Mỗi năm, tỉnh Nova Scotia (Canada) tặng thành phố Boston (Mỹ) một cây thông Noel khổng lồ. Theo bạn, vì sao?', o: ['Để cảm ơn Boston đã cứu trợ sau một vụ nổ khủng khiếp năm 1917', 'Vì Boston mua cây thông từ Nova Scotia', 'Vì hai thành phố từng tranh nhau danh hiệu cây thông cao nhất nước'] },
   targets: ['aid', 'annual', 'bound', 'command', 'destruction', 'distribute', 'district', 'donation', 'entire', 'flame', 'homeless', 'massive', 'overnight', 'relief', 'rescue', 'resident', 'ruin', 'shelter', 'shock', 'shore', 'temporarily', 'tsunami', 'volume', 'wound'],
   text: [
     [

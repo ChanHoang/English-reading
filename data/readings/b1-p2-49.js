@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Night Used to Have a Middle',
   image: { q: 'medieval bed manuscript | box bed museum | candle bedroom painting', auto: true },
   topic: 'science', era: '1697–2023', year: 1697, region: 'London, England',
-  predict: { q: 'Đọc hồ sơ tòa án năm 1697, một nhà sử học gặp hai chữ lạ về giấc ngủ. Chúng gợi ra điều gì?', o: ['Ngày xưa nhiều người ngủ làm hai giấc mỗi đêm', 'Ngày xưa người ta ngủ mười hai tiếng', 'Ngày xưa người ta ngủ đứng'] },
+  predict: { q: 'Đọc hồ sơ tòa án năm 1697, một nhà sử học gặp hai chữ lạ về giấc ngủ. Chúng gợi ra điều gì?', o: ['Ngày xưa nhiều người ngủ làm hai giấc mỗi đêm', 'Ngày xưa người ta ngủ mười hai tiếng vào mùa đông', 'Ngày xưa người ta ngủ đứng'] },
   targets: ['shift', 'pray', 'prayer', 'academic', 'alarm', 'summary', 'quote'],
   text: [
     [

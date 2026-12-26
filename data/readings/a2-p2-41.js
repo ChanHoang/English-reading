@@ -3,7 +3,7 @@ EI.reading({
   title: 'Two Lucky Letters',
   image: { q: 'Funafuti atoll aerial', auto: true },
   topic: 'work', era: '1998–2021', year: 1998, region: 'Tuvalu',
-  predict: { q: 'Vì sao một nước chỉ có khoảng 12.000 dân kiếm được hàng triệu đô mỗi năm từ hai chữ cái?', o: ['Hai chữ đó trùng với một từ cả thế giới dùng', 'Họ phát minh ra bảng chữ cái mới', 'Họ bán tên nước cho một hãng tàu'] },
+  predict: { q: 'Vì sao một nước chỉ có khoảng 12.000 dân kiếm được hàng triệu đô mỗi năm từ hai chữ cái?', o: ['Hai chữ đó trùng với một từ cả thế giới dùng', 'Họ phát minh ra bảng chữ cái mới', 'Hai chữ đó là tên một loại tiền điện tử'] },
   targets: ['government', 'luck', 'site'],
   text: [
     [

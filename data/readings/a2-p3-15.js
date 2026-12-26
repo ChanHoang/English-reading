@@ -3,7 +3,7 @@ EI.reading({
   title: 'The Boy Whose Ice Cream Froze First',
   image: { q: 'Erasto Mpemba', auto: true },
   topic: 'science', era: '1963 – today', year: 1963, region: 'Tanzania',
-  predict: { q: 'Năm 1963, một học sinh Tanzania để sữa nóng vào tủ đá. Điều gì xảy ra?', o: ['Sữa nóng đông thành kem trước sữa đã để nguội', 'Tủ đá bị hỏng', 'Sữa không bao giờ đông'] },
+  predict: { q: 'Năm 1963, một học sinh Tanzania để sữa nóng vào tủ đá. Điều gì xảy ra?', o: ['Sữa nóng đông thành kem trước sữa đã để nguội', 'Tủ đá bị hỏng', 'Sữa nóng làm hỏng cả những thứ bên cạnh nó'] },
   targets: ['recently', 'expression', 'formal', 'informal', 'welcome', 'shut', 'request', 'check', 'feature', 'beat', 'print', 'best', 'unit', 'sheet', 'electronic', 'media', 'any', 'employer', 'loudly'],
   text: [
     [

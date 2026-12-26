@@ -24,7 +24,7 @@ EI.reading({
   title: 'The Biggest Diamond Went by Post',
   image: { q: 'Cullinan Diamond', auto: true },
   topic: 'history', era: '1905–1908', year: 1905, region: 'South Africa',
-  predict: { q: 'Năm 1905, viên kim cương thô lớn nhất từng được tìm thấy phải được đưa từ Nam Phi sang Anh. Người ta gửi viên thật bằng cách nào?', o: ['Gửi bưu điện trong một hộp bình thường', 'Trên tàu chiến có lính canh', 'Do nhà vua tự mang về'] },
+  predict: { q: 'Năm 1905, viên kim cương thô lớn nhất từng được tìm thấy phải được đưa từ Nam Phi sang Anh. Người ta gửi viên thật bằng cách nào?', o: ['Gửi bưu điện trong một hộp bình thường', 'Trên một tàu chiến có lính canh ngày đêm', 'Do nhà vua tự mang về'] },
   targets: ['arrival', 'cut', 'departure', 'destination', 'diamond', 'highlight', 'location', 'operation', 'percentage', 'powerful', 'prince', 'private', 'represent', 'resource', 'security', 'shine', 'still', 'vote'],
   text: [
     [

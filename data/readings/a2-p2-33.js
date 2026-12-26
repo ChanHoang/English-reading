@@ -3,7 +3,7 @@ EI.reading({
   title: 'A Kitchen Designed Like a Factory',
   image: { q: 'Frankfurt kitchen Schütte-Lihotzky', auto: true },
   topic: 'engineering', era: '1926–1930', year: 1926, region: 'Germany',
-  predict: { q: 'Năm 1926, một nữ kiến trúc sư thiết kế căn bếp cho 10.000 căn hộ ở Frankfurt (Đức). Bà học cách làm từ đâu?', o: ['Từ cách nhà máy đo thời gian và số bước đi của công nhân', 'Từ bếp của các lâu đài cổ', 'Từ bếp ngoài trời của nông dân'] },
+  predict: { q: 'Năm 1926, một nữ kiến trúc sư thiết kế căn bếp cho 10.000 căn hộ ở Frankfurt (Đức). Bà học cách làm từ đâu?', o: ['Từ cách nhà máy đo thời gian và số bước đi của công nhân', 'Từ những căn bếp lớn trong các lâu đài cổ của nước Đức', 'Từ bếp ngoài trời của nông dân'] },
   targets: ['cooker', 'cupboard'],
   text: [
     [

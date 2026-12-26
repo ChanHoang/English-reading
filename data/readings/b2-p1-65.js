@@ -64,7 +64,7 @@ EI.reading({
       ["On the first day of 1962, the band had an audition with Decca in London, and the company decided not to sign them.", "Ngày đầu tiên của năm 1962, ban nhạc thử giọng với hãng Decca ở London, và hãng quyết định không ký hợp đồng với họ."],
       ["Later that year, Epstein found them a contract with a label of EMI, and the producer George Martin began to record them.", "Cuối năm đó, Epstein tìm được cho họ hợp đồng với một hãng thuộc EMI, và nhà sản xuất George Martin bắt đầu thu âm cho họ."],
       ["For Epstein, the Beatles were a business {opening=opening~n}; for the Beatles, Epstein was the {opening=opening~n} that they needed.", "Với Epstein, Beatles là một cơ hội kinh doanh; với Beatles, Epstein là cơ hội mà họ cần."],
-      ["He changed their image from black leather to matching grey suits, but he left their music as it was.", "Ông đổi hình ảnh của họ từ áo da đen sang những bộ com-lê xám đồng bộ, nhưng để nguyên âm nhạc của họ."],
+      ["He changed their image from black leather to matching gray suits, but he left their music as it was.", "Ông đổi hình ảnh của họ từ áo da đen sang những bộ com-lê xám đồng bộ, nhưng để nguyên âm nhạc của họ."],
       ["They also stopped eating and smoking on stage.", "Họ cũng thôi ăn uống và hút thuốc trên sân khấu."]
     ],
     [

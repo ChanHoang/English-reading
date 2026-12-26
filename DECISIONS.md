@@ -1399,3 +1399,9 @@ Yêu cầu của chủ dự án và cách làm:
 - 1.190 cặp từ trong bộ từ có chung một nghĩa tiếng Việt (huge/enormous/massive, goal/target/aim…), chưa kể các từ cơ bản như big, large, begin. Trước đây gõ “large” cho chỗ cần “huge” bị chấm sai, từ quay về mốc 1 ngày và có thể bị đánh dấu là từ khó, dù người học hiểu đúng.
 - `EI.close(từ, chữ đã gõ)`: `syn` (từ khác cùng nghĩa) và `fam` (cùng gốc, khác từ loại: success cho succeed) được báo và cho thử lại một lần, không trừ gì; nếu vẫn chưa ra thì tính nửa điểm. `form` (đúng từ, sai dạng) tính nửa điểm. Câu nghe – gõ không áp dụng, vì ở đó phải viết đúng từ nghe được.
 - Áp dụng ở trang ôn, câu điền từ của Practice và Learn words (chỉ sai dạng).
+
+## 156. v0.75: chính tả Anh và số viết bằng chữ được chấm đúng (2026-12-26)
+
+- Người học ở Việt Nam thường học chính tả Anh. Gõ “neighbourhood”, “centre”, “travelled”, “mould” nay được chấm đúng, kèm một dòng cho biết trang viết kiểu Mỹ. `EI.us` đưa cả hai phía về chính tả Mỹ trước khi so.
+- Câu nghe chép: “twenty-seven” và “27”, “21st” và “21” là như nhau (`EI.num`).
+- Rà bài đọc: 24 file còn lẫn chính tả Anh (travelled, cancelled, grey, ploughs) đã chuyển sang chính tả Mỹ. Giữ nguyên trong lời trích, tên riêng và hai chuyện nói về khác biệt Anh – Mỹ (a2-p1-27, b2-p1-55).

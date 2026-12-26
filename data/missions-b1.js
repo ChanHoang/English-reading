@@ -210,7 +210,7 @@ chat: Hào
 fix: In 1949, Herta Heuwer sold sausages at a small stand in Berlin. Many of her customers were [soldiers|builders|students|farmers|Nhiều khách là thợ xây đang dựng lại thành phố.] who were building the city again. One day, she mixed tomato paste, curry powder and other spices into a red sauce and put it on a [boiled egg|fried sausage|fresh roll|piece of fish|Bà rưới nước xốt lên xúc xích rán cắt miếng.]. People loved it. She protected the name of the sauce, but she kept the recipe [public|secret|in a museum|on the wall|Bà giữ kín công thức đến khi mất.] until she died.
 Not everyone agrees that Berlin was first: some people say that the dish came from [Munich|Hamburg|Vienna|London|Uwe Timm kể đã ăn món này ở Hamburg năm 1947.]. Even Volkswagen makes currywurst, and each pack has its own part number.
 # b1-p1-23
-ev: Wells saw something shine in the wall of the mine. / The diamond travelled to England in a simple box. / The Transvaal decided to buy the stone. / The king received it on his birthday. / Asscher split the stone in Amsterdam.
+ev: Wells saw something shine in the wall of the mine. / The diamond traveled to England in a simple box. / The Transvaal decided to buy the stone. / The king received it on his birthday. / Asscher split the stone in Amsterdam.
 chat: Ly
 > I have to send an expensive watch to my sister. Should I hire a guard?
 + Maybe not. The biggest diamond in the world went by ordinary post. | Đúng: viên Cullinan gửi trong hộp đơn giản.
@@ -343,14 +343,14 @@ chat: Dương
 fix: Karl von Frisch wanted to know how bees tell each other about food. He built a hive with a [metal|glass|wooden|paper|Tổ có vách kính để quan sát.] wall and watched them. When a bee found food far away, she came back and [slept|danced|sang|ate|Ong báo tin bằng điệu nhảy.]. She ran in a straight line and shook her body from side to side. The direction of this line showed the direction of the food in relation to the [wind|sun|trees|river|Hướng thức ăn được tính theo mặt trời.].
 The length of the run was important too: a longer run meant that the food was [closer|farther|sweeter|higher|Chạy càng lâu, thức ăn càng xa.] away. In 1973, von Frisch shared the Nobel Prize for his work.
 # b1-p1-37
-ev: Cook had an idea on his way to a meeting. / Nearly 500 people travelled to Loughborough. / Cook helped people to visit the Great Exhibition. / He took a group of tourists to Europe. / He travelled around the world in 222 days.
+ev: Cook had an idea on his way to a meeting. / Nearly 500 people traveled to Loughborough. / Cook helped people to visit the Great Exhibition. / He took a group of tourists to Europe. / He traveled around the world in 222 days.
 chat: Trinh
 > I want to go to Europe, but the hotels, the money, the languages… It is too difficult.
 + Thomas Cook’s customers felt the same in 1855, so he planned everything for them. | Đúng: ông đặt sẵn khách sạn, phiếu và bữa ăn.
-- Then stay at home. Nobody travelled before planes. | Sai.
+- Then stay at home. Nobody traveled before planes. | Sai.
 - Thomas Cook’s customers had the same problem, so they learned five languages before the trip. | Bài không nói vậy.
 > Was he a rich man who loved holidays?
-- Yes, his parents owned a big hotel at the sea, and he travelled with them every summer. | Sai.
+- Yes, his parents owned a big hotel at the sea, and he traveled with them every summer. | Sai.
 + No, he left school at ten, and his first trip was for people who were against alcohol. | Đúng: chuyến tàu đến Loughborough năm 1841.
 - No, he was a train driver. | Sai: ông làm vườn, làm mộc rồi làm cho nhà in.
 > How much did that first trip cost?
@@ -700,7 +700,7 @@ On November 7, the deck suddenly began to [sing|twist|shine|freeze|Mặt cầu c
 # b1-p3-07
 ev: The supervisor played a recorded message. / The officer sent the real alert. / The governor learned that the alert was false. / Somebody reached FEMA. / The official correction went out.
 chat: Toàn
-> Help! I sent the test email to all our real customers. “Your order is cancelled.” What now?
+> Help! I sent the test email to all our real customers. “Your order is canceled.” What now?
 + Send a short, honest correction right now. In Hawaii, it took 38 minutes. | Đúng: tốc độ sửa sai quan trọng như chính lỗi đó.
 - Wait until tomorrow. In Hawaii, they said nothing, and people forgot it. | Sai: im lặng gây thêm hoảng loạn.
 - Say that a customer did it. | Không trung thực.
@@ -872,7 +872,7 @@ At first, people didn’t know how to use the new powder, so the companies print
 # b1-p2-21
 ev: His mother gave him a microscope. / His parents bought a camera. / He took his first good photograph of a snowflake. / He said that he would not change places with Henry Ford. / His book of snow pictures appeared.
 chat: Nam
-> I’ve tried to photograph raindrops for a week. All my pictures are grey. I’ll never be good at this!
+> I’ve tried to photograph raindrops for a week. All my pictures are gray. I’ll never be good at this!
 + Have another go! A farmer called Bentley needed almost three years for his first good snowflake. | Đúng: từ khi có máy ảnh tới 15/1/1885.
 - Then stop. If the first pictures are bad, you don’t have any talent, and nobody can change that. | Trái với câu chuyện.
 - Buy ten cameras. That’s how Bentley did it. | Sai: ông dùng một máy cả đời.

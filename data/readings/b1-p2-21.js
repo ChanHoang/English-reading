@@ -31,7 +31,7 @@ EI.reading({
     [
       ["Then the difficult part began.", "Rồi phần khó bắt đầu."],
       ["Nobody could teach him, because nobody had ever done it.", "Không ai dạy được ông, vì chưa ai từng làm việc này."],
-      ["He joined the camera to the microscope and had a {go=go~n} at it in the first storm, but the picture was grey and empty.", "Ông gắn máy ảnh vào kính hiển vi và thử một lần trong cơn bão đầu tiên, nhưng bức ảnh xám xịt và trống trơn."],
+      ["He joined the camera to the microscope and had a {go=go~n} at it in the first storm, but the picture was gray and empty.", "Ông gắn máy ảnh vào kính hiển vi và thử một lần trong cơn bão đầu tiên, nhưng bức ảnh xám xịt và trống trơn."],
       ["He changed something and had another {go=go~n}, and then another.", "Ông thay đổi một chút rồi thử lần nữa, rồi lần nữa."],
       ["Almost three years passed.", "Gần ba năm trôi qua."],
       ["On January 15, 1885, he looked at a glass plate and saw a perfect snowflake.", "Ngày 15 tháng 1 năm 1885, ông nhìn vào một tấm kính ảnh và thấy một bông tuyết hoàn hảo."],

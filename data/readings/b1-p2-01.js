@@ -34,7 +34,7 @@ EI.reading({
       ["Helen spent 18 months training at Star City, near Moscow, and she had to learn Russian.", "Helen dành 18 tháng huấn luyện ở Thành phố Ngôi sao, gần Moscow, và bà phải học tiếng Nga."],
       ["Tim Mace trained alongside her, in case she could not fly.", "Tim Mace luyện tập cùng bà, phòng khi bà không thể bay."],
       ["The {atmosphere} in the country was tense, because the Soviet Union was close to collapse.", "Bầu không khí trong nước rất căng thẳng, vì Liên Xô đang gần sụp đổ."],
-      ["There was also a money problem: the British companies did not raise as much money as they had expected, and the project was almost cancelled.", "Còn có vấn đề tiền bạc: các công ty Anh không quyên được nhiều tiền như họ đã kỳ vọng, và dự án suýt bị hủy."],
+      ["There was also a money problem: the British companies did not raise as much money as they had expected, and the project was almost canceled.", "Còn có vấn đề tiền bạc: các công ty Anh không quyên được nhiều tiền như họ đã kỳ vọng, và dự án suýt bị hủy."],
       ["In the end, the Soviet side paid for the flight, and some expensive experiments were replaced by cheaper ones.", "Cuối cùng, phía Liên Xô trả tiền cho chuyến bay, và một số thí nghiệm đắt tiền được thay bằng những thí nghiệm rẻ hơn."]
     ],
     [
@@ -77,7 +77,7 @@ EI.reading({
       ["That is a {total} that is easy to remember.", "Đó là một con số tổng dễ nhớ."]
     ]
   ],
-  gloss: { chemist: 'nhà hóa học', chosen: 'được chọn', tense: 'căng thẳng', cosmonauts: 'nhà du hành vũ trụ (Liên Xô)', cosmonaut: 'nhà du hành vũ trụ (Liên Xô)', schoolchildren: 'học sinh', astronaut: 'phi hành gia', flavor: 'hương vị', joint: 'chung', rocket: 'tên lửa', selection: 'sự tuyển chọn', lottery: 'xổ số', collapse: 'sự sụp đổ', cancelled: 'bị hủy', launched: 'phóng lên', protein: 'protein', crystals: 'tinh thể', display: '(on display = được trưng bày)', rat: '(rat race = cuộc chạy đua cơm áo)', courage: 'lòng can đảm', opportunity: 'cơ hội', advertisement: 'quảng cáo' },
+  gloss: { chemist: 'nhà hóa học', chosen: 'được chọn', tense: 'căng thẳng', cosmonauts: 'nhà du hành vũ trụ (Liên Xô)', cosmonaut: 'nhà du hành vũ trụ (Liên Xô)', schoolchildren: 'học sinh', astronaut: 'phi hành gia', flavor: 'hương vị', joint: 'chung', rocket: 'tên lửa', selection: 'sự tuyển chọn', lottery: 'xổ số', collapse: 'sự sụp đổ', canceled: 'bị hủy', launched: 'phóng lên', protein: 'protein', crystals: 'tinh thể', display: '(on display = được trưng bày)', rat: '(rat race = cuộc chạy đua cơm áo)', courage: 'lòng can đảm', opportunity: 'cơ hội', advertisement: 'quảng cáo' },
   grammar: [
     ['past-perfect', 'she had studied chemistry there'],
     ['passive-tenses', 'Helen was chosen, live on British television'],

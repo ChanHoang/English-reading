@@ -300,6 +300,7 @@ with sync_playwright() as pw:
     n1 = p.locator('.wq .near').count(); again = p.locator('[data-a=rvCheck]').count(); p.fill('[data-rv="w|huge"]', 'huge'); p.click('[data-a=rvCheck]')
     lg = p.evaluate("() => EI.S.cur.log")
     ok('Review: a word with the same meaning gets another try, another form counts half', n1 == 1 and again == 1 and lg == {'w|huge': 'ok', 'w|invent': 'hint'}, [n1, again, lg])
+    ok('Typed answers: British spelling and number words are right', p.evaluate("() => [EI.us('the colour of the neighbourhood') === 'the color of the neighborhood', EI.num('she was twenty seven on june 21st') === 'she was 27 on june 21', EI.uk('grey') && !EI.uk('gray'), EI.close('mention', 'mental') === null && EI.close('succeed', 'success').k === 'fam'].every(Boolean)"))
     p.evaluate("s => { const [w, c] = JSON.parse(s); EI.S.words = w; EI.S.cur = c; EI.save(); }", keepw)
     p.evaluate("() => EIui.go({v:'today'})"); p.click('[data-a=start]'); p.wait_for_selector('[data-a=guess]')
     ok('Today’s Start opens the next story, not the finished one', p.evaluate("() => EI.S.cur.rid") != rid)

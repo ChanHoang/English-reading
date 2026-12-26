@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.74';
+EI.VERSION = 'v0.75';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -755,6 +755,22 @@ EI.phraseAt = (o, j) => {
   }
   return best;
 };
+/* What a learner types may use British spelling or number words (v0.75): both sides are brought to one form before they are compared. */
+const US = (() => {
+  const m = new Map(), add = (a, b) => m.set(a, b);
+  'colour favour flavour harbour honour humour labour neighbour behaviour rumour vapour armour endeavour savour odour tumour vigour favourite neighbourhood'.split(' ').forEach(w => ['', 's', 'ed', 'ing', 'ful', 'able', 'less', 'er', 'ers', 'al'].forEach(x => add(w + x, w.replace('our', 'or') + x)));
+  'organ real recogn apolog critic emphas final maxim minim optim special standard summar symbol util visual author character civil colon modern memor hospital general normal prior random stabil steril sympath industrial custom digit patron capital commercial neutral popular public social terror equal familiar harmon legal local mobil categor'.split(' ').forEach(w => ['e', 'ed', 'es', 'ing', 'er', 'ers', 'ation', 'ations'].forEach(x => add(w + 'is' + x, w + 'iz' + x)));
+  'analys paralys'.split(' ').forEach(w => ['e', 'ed', 'es', 'ing', 'er'].forEach(x => { if (w + x !== 'analyses') add(w + x, w.slice(0, -1) + 'z' + x); }));
+  'centre metre kilometre centimetre millimetre litre theatre fibre calibre'.split(' ').forEach(w => ['', 's', 'd'].forEach(x => add(w + x, w.slice(0, -2) + 'er' + (x === 'd' ? 'ed' : x))));
+  'travel cancel label model signal fuel level quarrel tunnel counsel'.split(' ').forEach(w => ['ed', 'ing', 'er', 'ers', 'or', 'ors'].forEach(x => add(w + 'l' + x, w + x)));
+  'mould moulds moulded moulding moulder|mold molds molded molding molder;grey greys|gray grays;tyre tyres|tire tires;programme programmes|program programs;cheque cheques|check checks;defence offence licence licences|defense offense license licenses;practise practised practises practising|practice practiced practices practicing;catalogue catalogues|catalog catalogs;aluminium|aluminum;plough ploughs ploughed|plow plows plowed;sceptical|skeptical;ageing|aging;judgement judgements|judgment judgments;enquiry enquiries|inquiry inquiries;storey storeys|story stories;kerb|curb;pyjamas|pajamas;mum mums|mom moms;learnt burnt dreamt spelt spilt leapt smelt|learned burned dreamed spelled spilled leaped smelled;aeroplane aeroplanes|airplane airplanes;moustache|mustache;cosy|cozy;artefact artefacts|artifact artifacts;sulphur|sulfur;jewellery|jewelry;marvellous|marvelous;skilful|skillful;fulfil fulfils|fulfill fulfills;enrol|enroll;draught draughts|draft drafts'.split(';').forEach(l => { const [a, b] = l.split('|').map(x => x.split(' ')); a.forEach((w, i) => add(w, b[i])); });
+  return m;
+})();
+EI.us = s => s.replace(/\bper cent\b/g, 'percent').replace(/[a-z]+/g, w => US.get(w) || w);
+EI.uk = s => (String(s).toLowerCase().match(/[a-z]+/g) || []).some(w => US.has(w));
+const NW = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(' '), TENS = ' twenty thirty forty fifty sixty seventy eighty ninety'.split(' ');
+// number words up to 99 as digits: “twenty seven” and “27” are the same answer; 21st = 21
+EI.num = s => s.replace(new RegExp('\\b(' + TENS.slice(1).join('|') + ')(?: (' + NW.slice(1, 10).join('|') + '))?\\b', 'g'), (_, t, u) => (TENS.indexOf(t) + 1) * 10 + (u ? NW.indexOf(u) : 0)).replace(new RegExp('\\b(' + NW.join('|') + ')\\b', 'g'), w => NW.indexOf(w)).replace(/\b(\d+)(st|nd|rd|th)\b/g, '$1');
 /* A word typed into a gap that is not the one the sentence was made for (v0.74).
    'form': the right word in another form (invents for invented). 'syn': another English word with a meaning they share (large for huge): right in sense, so it is not counted as forgotten.
    'fam': another word of the same family (success for succeed): one more try, for the part of speech. */
@@ -762,8 +778,8 @@ const senses = v => String(v || '').replace(/\([^)]*\)/g, '').split(/[,;/…·]/
 const NOF = new Set('asset assess|bill billion|celebration celebrity|chart charity|counter county|count county|count counter|courage court|factor factory|general generous|generation generous|hearing heart|import importance|liter literary|liter literature|magnification magnificent|median medical|mental mention|mental mentor|mention mentor|mineral miner|mine mineral|pass passion|passage passion|past paste|port portion|prevent previous|probable probe|secret secretary|several severe|star stare|star start|stare start|tail tailor|though thought|unit unite|will willing|parting partly|text texture|proceed process|intend intent|creation creature|creative creature'.split('|').map(x => x.split(' ').sort().join(' ')));
 const SUF = /^(|e|y|d?e|s?ion|a?tion|al|ial|[iu]?ous|ly|i?ly|ment|i?ness|ful|less|er|or|ing|i?ty|ive|i?cal|ic|i?an|[ae]nce|[ae]nt|ist|t|th|age|ure|ss|ed|able|ible|ize|ism|ary|ery)$/;
 EI.close = (w, typed) => {
-  const e = EI.W[w], v = String(typed || '').trim().toLowerCase().replace(/’/g, "'"); if (!e || !/^[a-z][a-z' -]+$/.test(v)) return null;
-  const hw = e.hw.toLowerCase(), x = EI.look(v), k = EI.lemma(v), m = senses(e.vi), pos = p => String(p || '').split(/[ ,]+/);
+  let v = String(typed || '').trim().toLowerCase().replace(/’/g, "'"); const e = EI.W[w]; if (!e || !/^[a-z][a-z' -]+$/.test(v)) return null;
+  v = EI.us(v); const hw = e.hw.toLowerCase(), x = EI.look(v), k = EI.lemma(v), m = senses(e.vi), pos = p => String(p || '').split(/[ ,]+/);
   if ((k && EI.hw(k).toLowerCase() === hw) || (x && x.base.toLowerCase() === hw)) return { k: 'form', base: hw };
   if (!x || v.includes(' ')) return null;
   const b = x.base.toLowerCase(), n = [...b].findIndex((c, i) => c !== hw[i]), p = n < 0 ? b.length : n;   // success for succeed: the same family, another part of speech

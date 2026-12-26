@@ -62,7 +62,7 @@ EI.reading({
     [
       ["The questions were {thorough}.", "Các câu hỏi rất kỹ lưỡng."],
       ["For each estate, the officers wanted to know who held it now and who had held it in 1066, before the {invasion}.", "Với mỗi điền trang, các quan chức muốn biết ai đang nắm giữ nó bây giờ và ai đã nắm giữ nó năm 1066, trước cuộc xâm lược."],
-      ["They recorded how much land could be farmed, how many teams of animals pulled the ploughs, and how many peasants lived and worked there.", "Họ ghi lại bao nhiêu đất có thể canh tác, bao nhiêu cặp gia súc kéo cày, và bao nhiêu nông dân sống và làm việc ở đó."],
+      ["They recorded how much land could be farmed, how many teams of animals pulled the plows, and how many peasants lived and worked there.", "Họ ghi lại bao nhiêu đất có thể canh tác, bao nhiêu cặp gia súc kéo cày, và bao nhiêu nông dân sống và làm việc ở đó."],
       ["They counted mills and places where fish were caught.", "Họ đếm các cối xay và những nơi đánh bắt cá."],
       ["Everything that could produce money was counted and {assessed=assess}.", "Mọi thứ có thể làm ra tiền đều được đếm và định giá."],
       ["Then they {assessed=assess} the value of the land three times: when King Edward died in 1066, when the new owner received it, and in 1086.", "Rồi họ định giá đất ba lần: khi Vua Edward mất năm 1066, khi chủ mới nhận đất, và năm 1086."],
@@ -97,7 +97,7 @@ EI.reading({
     [
       ["Why “Domesday”?", "Tại sao là “Domesday”?"],
       ["Around 1179, about a century later, a royal official named Richard FitzNeal explained: “The natives call this book ‘Domesday’, that is, the day of judgement.”", "Khoảng năm 1179, gần một thế kỷ sau, một quan chức hoàng gia tên Richard FitzNeal giải thích: “Người bản xứ gọi cuốn sách này là ‘Domesday’, nghĩa là ngày phán xét.”"],
-      ["Like the Last Judgement in the Bible, what the book said about your land was final.", "Giống như Ngày Phán xét Cuối cùng trong Kinh Thánh, những gì cuốn sách nói về đất của bạn là cuối cùng."],
+      ["Like the Last Judgment in the Bible, what the book said about your land was final.", "Giống như Ngày Phán xét Cuối cùng trong Kinh Thánh, những gì cuốn sách nói về đất của bạn là cuối cùng."],
       ["If there was an argument about the {ownership} of a field, the book decided it, and there was no {appeal} against its decision.", "Nếu có tranh chấp về quyền sở hữu một cánh đồng, cuốn sách sẽ quyết định, và không thể kháng cáo quyết định đó."],
       ["For centuries, royal {administration} used it to prove rights and {ownership}, and lawyers still looked things up in it in the 1200s.", "Trong nhiều thế kỷ, bộ máy hành chính của nhà vua dùng nó để chứng minh quyền lợi và quyền sở hữu, và các luật sư vẫn tra cứu nó vào những năm 1200."],
       ["An {appeal} to the king himself could not change what Domesday said.", "Ngay cả việc khiếu nại lên chính nhà vua cũng không thể thay đổi những gì Domesday ghi."]
@@ -110,12 +110,12 @@ EI.reading({
       ["Today they are {preserved=preserve} at The National Archives at Kew, in London, which calls Domesday “one of the country’s greatest {treasures=treasure}.”", "Ngày nay chúng được bảo quản tại Cơ quan Lưu trữ Quốc gia ở Kew, London, nơi gọi Domesday là “một trong những báu vật lớn nhất của đất nước”."],
       ["Because they are so old, the books are rarely put on {display}.", "Vì quá cũ, những cuốn sách hiếm khi được trưng bày."],
       ["But since 2011, a website called Open Domesday has {displayed=display} the pages online, so anyone can look at them.", "Nhưng từ năm 2011, một trang web tên Open Domesday đã đưa các trang sách lên mạng, nên ai cũng có thể xem."],
-      ["On that website, you can type the name of an English village and see what it was worth in 1086, how many ploughs it had, and sometimes even how many pigs could feed in its woods — the same pigs that the unhappy monk complained about more than nine hundred years ago.", "Trên trang web đó, bạn có thể gõ tên một ngôi làng ở Anh và xem nó đáng giá bao nhiêu năm 1086, có bao nhiêu chiếc cày, và đôi khi cả việc bao nhiêu con lợn có thể kiếm ăn trong rừng của nó — chính những con lợn mà vị tu sĩ không vui kia đã phàn nàn hơn chín trăm năm trước."],
+      ["On that website, you can type the name of an English village and see what it was worth in 1086, how many plows it had, and sometimes even how many pigs could feed in its woods — the same pigs that the unhappy monk complained about more than nine hundred years ago.", "Trên trang web đó, bạn có thể gõ tên một ngôi làng ở Anh và xem nó đáng giá bao nhiêu năm 1086, có bao nhiêu chiếc cày, và đôi khi cả việc bao nhiêu con lợn có thể kiếm ăn trong rừng của nó — chính những con lợn mà vị tu sĩ không vui kia đã phàn nàn hơn chín trăm năm trước."],
       ["Historians {regard=regard} it as one of the most important records of the Middle Ages.", "Các nhà sử học coi nó là một trong những tài liệu quan trọng nhất của thời Trung cổ."],
       ["A book that was made to {impose} taxes has become a {treasure} for historians, and for anyone who wants to know where their town comes from.", "Một cuốn sách được làm ra để đánh thuế đã trở thành báu vật của các nhà sử học, và của bất kỳ ai muốn biết thị trấn của mình đến từ đâu."]
     ]
   ],
-  gloss: { shortened: 'rút gọn, viết tắt', duke: 'công tước', norman: 'người Norman', normans: 'người Norman', 'anglo-saxon': 'Anglo-Saxon (người Anh trước 1066)', chronicle: 'biên niên sử', monks: 'tu sĩ', monk: 'tu sĩ', advisers: 'cố vấn', allies: 'đồng minh', archives: 'lưu trữ', organised: 'tổ chức (chính tả Anh)', ploughs: 'cái cày (chính tả Anh; Mỹ: plows)', peasants: 'nông dân (thời phong kiến)', mills: 'cối xay', ox: 'bò đực', swine: 'lợn (từ cổ)', writ: 'văn bản của nhà vua', latin: 'tiếng La-tinh', treasury: 'kho bạc', abbey: 'tu viện' },
+  gloss: { shortened: 'rút gọn, viết tắt', duke: 'công tước', norman: 'người Norman', normans: 'người Norman', 'anglo-saxon': 'Anglo-Saxon (người Anh trước 1066)', chronicle: 'biên niên sử', monks: 'tu sĩ', monk: 'tu sĩ', advisers: 'cố vấn', allies: 'đồng minh', archives: 'lưu trữ', organised: 'tổ chức (chính tả Anh)', plows: 'cái cày (Anh: ploughs)', peasants: 'nông dân (thời phong kiến)', mills: 'cối xay', ox: 'bò đực', swine: 'lợn (từ cổ)', writ: 'văn bản của nhà vua', latin: 'tiếng La-tinh', treasury: 'kho bạc', abbey: 'tu viện' },
   grammar: [
     ['participle-clauses', 'Written in shortened Latin on animal skin, the two books name 13,418 places'],
     ['cleft-sentences', 'It was not until 1801 that England counted its people again'],

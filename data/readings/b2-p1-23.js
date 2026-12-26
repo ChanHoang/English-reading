@@ -1,6 +1,6 @@
 EI.words('B2', `
 # ---- b2-p1-23 Four Men, One Medicine and a Lot of Anger
-anger|n|/ˈæŋɡər/|the strong feeling that you have when you think something is wrong or unfair|He could not hide his {anger} when the order was cancelled.|in anger; express/show anger; anger at/about something|sự tức giận|2||angry (adj)
+anger|n|/ˈæŋɡər/|the strong feeling that you have when you think something is wrong or unfair|He could not hide his {anger} when the order was canceled.|in anger; express/show anger; anger at/about something|sự tức giận|2||angry (adj)
 anxious|adj|/ˈæŋkʃəs/|worried; also wanting something very much|The customer is {anxious} to receive the samples this week.|anxious about something; anxious to do something|lo lắng; nóng lòng|2||anxiety (n)
 assign|v|/əˈsaɪn/|to give somebody a job or a task; also to send somebody to work somewhere|The manager {assigned} the new project to Kai.|assign something to somebody; be assigned to…|giao (việc), phân công|2||assignment (n)
 clinic|n|/ˈklɪnɪk/|a building or a part of a hospital where people go for medical treatment or advice|She works at a children’s {clinic}.|a medical/health clinic; in the clinic|phòng khám, khu điều trị|2||clinical (adj)

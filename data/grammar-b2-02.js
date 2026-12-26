@@ -41,7 +41,7 @@ EI.grammar({ id: 'reporting-verbs', n: 10, level: 'B2', title: 'Reporting verbs 
   ] });
 
 EI.grammar({ id: 'future-in-the-past', n: 11, level: 'B2', title: 'Future in the past', vi: 'Tương lai trong quá khứ', mins: 8,
-  use: ['Nói về điều mà ở một thời điểm trong quá khứ người ta dự định, dự đoán hoặc sắp xảy ra: In 1905, nobody knew that the bridge would fall.', 'was/were going to + V: kế hoạch hoặc dự đoán trong quá khứ, thường KHÔNG thành: We were going to visit the factory, but the trip was cancelled.', 'would + V: dự đoán trong quá khứ (thường sau know, think, believe, hope); was about to + V: sắp xảy ra ngay lúc đó.'],
+  use: ['Nói về điều mà ở một thời điểm trong quá khứ người ta dự định, dự đoán hoặc sắp xảy ra: In 1905, nobody knew that the bridge would fall.', 'was/were going to + V: kế hoạch hoặc dự đoán trong quá khứ, thường KHÔNG thành: We were going to visit the factory, but the trip was canceled.', 'would + V: dự đoán trong quá khứ (thường sau know, think, believe, hope); was about to + V: sắp xảy ra ngay lúc đó.'],
   forms: [
     ['would', 'S + thought/knew/hoped + (that) + S + would + V', 'Engineers believed that the new design would work.', 'Lùi thì của will.'],
     ['was going to', 'S + was/were going to + V', 'They were going to open the bridge in 1908.', 'Thường kèm “but…” khi kế hoạch không thành.'],

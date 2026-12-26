@@ -733,7 +733,7 @@ chat: Hạ
 - Yes, on the first day. | Sai.
 = OK. I’ll put a sign on the machine: “Under repair. Ask me why.”
 # b2-p2-08
-fix: In 1906, visitors to a farm show in England could guess the weight of an [elephant|ox|apple|horse|Đoán trọng lượng thịt một con bò.] for a small fee. The scientist Francis Galton studied 787 of the cards. Few of the individual guesses were close, but the middle value was almost exactly [wrong|right|double|zero|Chỉ lệch khoảng 0,8 phần trăm.]. Some people had guessed too high and others too low, so the errors [added up|cancelled each other out|became bigger|disappeared overnight|Sai số ngẫu nhiên triệt tiêu nhau.].
+fix: In 1906, visitors to a farm show in England could guess the weight of an [elephant|ox|apple|horse|Đoán trọng lượng thịt một con bò.] for a small fee. The scientist Francis Galton studied 787 of the cards. Few of the individual guesses were close, but the middle value was almost exactly [wrong|right|double|zero|Chỉ lệch khoảng 0,8 phần trăm.]. Some people had guessed too high and others too low, so the errors [added up|canceled each other out|became bigger|disappeared overnight|Sai số ngẫu nhiên triệt tiêu nhau.].
 This works only if everybody makes up his or her own mind. It is the same with measurements: repeating them reduces random error, but if the gauge is wrong, all the results will be wrong in the [opposite|same|best|new|Sai lệch hệ thống thì đo lại bao nhiêu lần cũng lệch cùng phía.] direction.
 # b2-p2-09
 ev: A resident asked Apgar a question, and she wrote down five points. / She presented the method in Virginia Beach. / A study of more than 15,000 babies was published. / Butterfield turned her name into a memory aid.

@@ -70,7 +70,7 @@ EI.reading({
       ["The hut was taken down, but the pictures were saved.", "Căn nhà gỗ bị dỡ bỏ, nhưng những bức tranh được giữ lại."],
       ["They had kept the best ones together from the beginning, and nobody was allowed to sell them.", "Họ giữ những bức đẹp nhất bên nhau từ đầu, và không ai được phép bán chúng."],
       ["Today there are about a hundred of them, and together they tell the story of one town better than any book.", "Ngày nay có khoảng một trăm bức, và cùng nhau chúng kể chuyện một thị trấn hay hơn mọi cuốn sách."],
-      ["They had already travelled as {far} as Beijing, and now they hang in a museum near the town, where {coal} once came out of the ground.", "Chúng từng đi xa tới tận Bắc Kinh, và giờ chúng treo trong một bảo tàng gần thị trấn, nơi than từng được đưa lên khỏi lòng đất."]
+      ["They had already traveled as {far} as Beijing, and now they hang in a museum near the town, where {coal} once came out of the ground.", "Chúng từng đi xa tới tận Bắc Kinh, và giờ chúng treo trong một bảo tàng gần thị trấn, nơi than từng được đưa lên khỏi lòng đất."]
     ],
     [
       ["Lyon had come to teach these {folk} to look at art.", "Lyon đến để dạy những người này xem nghệ thuật."],
@@ -94,7 +94,7 @@ EI.reading({
     { t: 'mc', k: 'c:tf2', q: 'True or false? “Kilbourn painted many pictures after he had stopped working.”', o: [['True', 'Đúng: 39 bức về những điều ông nhớ.'], ['False', 'Sai: bài viết “When he was retired, he painted 39 pictures”.']], a: 0, why: 'Đoạn 7.' },
     { t: 'dict', k: 'c:listen', a: 'Nobody asked any questions.', why: 'any trong câu phủ định.' },
     { t: 'mc', k: 'w:unemployment', q: 'In those years of high ______, nobody asked questions.', o: [['unemployment', 'Đúng: danh từ: nạn thất nghiệp; high unemployment.'], ['unemployed', 'Sai từ loại: unemployed là tính từ (người thất nghiệp).'], ['employer', 'Sai nghĩa: employer = người chủ.']], a: 0, why: 'unemployment (n) – unemployed (adj).', ref: 'In those years of high unemployment' },
-    { t: 'mc', k: 'w:far', q: 'The pictures had travelled as ______ as Beijing.', o: [['far', 'Đúng: as far as + nơi chốn = tới tận.'], ['long', 'Sai nghĩa: as long as = miễn là.'], ['distance', 'Sai từ loại: distance là danh từ.']], a: 0, why: 'as far as Beijing.', ref: 'travelled as far as Beijing' },
+    { t: 'mc', k: 'w:far', q: 'The pictures had traveled as ______ as Beijing.', o: [['far', 'Đúng: as far as + nơi chốn = tới tận.'], ['long', 'Sai nghĩa: as long as = miễn là.'], ['distance', 'Sai từ loại: distance là danh từ.']], a: 0, why: 'as far as Beijing.', ref: 'traveled as far as Beijing' },
     { t: 'gap', k: 'w:rent', q: 'You can ______ a room and buy cheap paint. (= thuê)', a: 'rent', why: 'rent = thuê và trả tiền theo tháng/năm.', ref: 'You can rent a room' },
     { t: 'gap', k: 'w:retired', q: 'When he was ______, he painted 39 pictures. (= đã nghỉ hưu)', a: 'retired', why: 'be retired; động từ: retire.', ref: 'When he was retired, he painted 39 pictures' }
   ],

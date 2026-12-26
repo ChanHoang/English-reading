@@ -55,7 +55,7 @@ EI.reading({
       ["With the money from her books, she bought Hill Top, an old farm in the village of Near Sawrey in the Lake District.", "Với tiền từ sách, bà mua Hill Top, một trang trại cũ ở làng Near Sawrey thuộc Lake District."],
       ["She became a farmer, and she learned from the best shepherds that she could find.", "Bà trở thành nông dân, và học hỏi từ những người chăn cừu giỏi nhất bà có thể tìm được."],
       ["She was especially interested in Herdwick sheep, an old type of sheep from the Lake District hills.", "Bà đặc biệt quan tâm đến cừu Herdwick, một giống cừu lâu đời của vùng đồi Lake District."],
-      ["Herdwicks are strong enough to live on the high hills all year, and their grey {wool} is rough and hard-wearing.", "Cừu Herdwick đủ khỏe để sống trên đồi cao quanh năm, và lông len màu xám của chúng thô ráp và rất bền."],
+      ["Herdwicks are strong enough to live on the high hills all year, and their gray {wool} is rough and hard-wearing.", "Cừu Herdwick đủ khỏe để sống trên đồi cao quanh năm, và lông len màu xám của chúng thô ráp và rất bền."],
       ["Their {wool} is not soft, so people often use it for carpets.", "Len của chúng không mềm, nên người ta thường dùng để làm thảm."],
       ["The {soil} on those high hills is thin and poor, so the grass there is not rich.", "Đất trên những ngọn đồi cao ấy mỏng và nghèo dinh dưỡng, nên cỏ ở đó không tốt."],
       ["Her sheep won many prizes at local farm shows, and her shepherd, Tom Storey, said that the prizes made her “as proud as a dog with two tails.”", "Đàn cừu của bà giành nhiều giải tại các hội chợ nông nghiệp địa phương, và người chăn cừu của bà, Tom Storey, nói các giải thưởng làm bà “hãnh diện như con chó có hai cái đuôi”."],

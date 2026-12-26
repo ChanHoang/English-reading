@@ -47,7 +47,7 @@ const ICON = {
 const ic = n => '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">' + ICON[n] + '</svg>';
 const NAV = [['today', 'Today'], ['vocab', 'Vocabulary'], ['grammar', 'Grammar'], ['reading', 'Reading'], ['career', 'Career'], ['progress', 'Progress']];
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-const norm = s => String(s).toLowerCase().replace(/’/g, "'").replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim();
+const norm = s => EI.us(String(s).toLowerCase().replace(/’/g, "'").replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim());
 const lev = (a, b) => { const d = Array.from({ length: a.length + 1 }, (_, i) => [i]); for (let j = 1; j <= b.length; j++) d[0][j] = j;
   for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); return d[a.length][b.length]; };
 const toast = (m, ms) => { clearTimeout(toastT); let t = $('.toast'); if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); } t.textContent = m; toastT = setTimeout(() => t.remove(), ms || 2600); };
@@ -520,7 +520,7 @@ A.check = () => {
   if (it.t === 'gap') {
     const v = norm(ansEl().value); run.val = ansEl().value; if (!v) return;
     const as = [].concat(it.a).map(norm), main = [].concat(it.a)[0];
-    if (as.includes(v)) { if (v !== as[0]) run.noteText = 'In this sentence the form is “' + main + '”.'; finish(run.hint ? 'hint' : 'ok'); }
+    if (as.includes(v)) { if (v !== as[0]) run.noteText = 'In this sentence the form is “' + main + '”.'; if (EI.uk(run.val)) run.noteText = 'Chính tả Anh cũng đúng. Trang này viết kiểu Mỹ: ' + main + '.'; finish(run.hint ? 'hint' : 'ok'); }
     else {
       const w = it.rv ? it.rv.w : /^w:/.test(it.k || '') ? it.k.slice(2) : null, c = w && EI.close(w, v);
       if (c && c.k !== 'form' && !it.audio && !run.near) { run.near = nearT(run.val, c); EI.save(); keep(); const x = $('.qcard .czin, .qcard input[type=text]'); if (x) x.select(); return; }
@@ -530,7 +530,7 @@ A.check = () => {
       else { run.ansText = 'Answer: ' + main; finish('bad'); }
     }
   } else if (it.t === 'dict') {
-    run.val = ansEl().value; const a = norm(it.a).split(' '), b = norm(run.val).split(' '); if (!norm(run.val)) return;
+    run.val = ansEl().value; const a = EI.num(norm(it.a)).split(' '), b = EI.num(norm(run.val)).split(' '); if (!norm(run.val)) return;
     const diff = Math.abs(a.length - b.length) + a.filter((w, i) => b[i] !== w).length;
     run.ansText = it.a; finish(diff === 0 ? 'ok' : diff <= 2 ? 'hint' : 'bad');
   } else if (it.t === 'order') {

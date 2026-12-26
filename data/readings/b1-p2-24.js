@@ -70,7 +70,7 @@ EI.reading({
     [
       ["As the years went {by=by~adv}, the plan worked better than anyone had expected.", "Năm tháng trôi qua, kế hoạch thành công hơn mức bất cứ ai mong đợi."],
       ["In 1951, about eight out of ten American {brides=bride} received a {diamond} ring.", "Năm 1951, khoảng tám trong mười cô dâu Mỹ nhận được nhẫn kim cương."],
-      ["Later, the idea travelled to other parts of the world.", "Về sau, ý tưởng này lan tới những nơi khác trên thế giới."],
+      ["Later, the idea traveled to other parts of the world.", "Về sau, ý tưởng này lan tới những nơi khác trên thế giới."],
       ["In Japan, fewer than 5 percent of {engaged} women had such a ring in 1967; fourteen years later, it was 60 percent.", "Ở Nhật, năm 1967 chưa tới 5 phần trăm phụ nữ đính hôn có chiếc nhẫn như vậy; mười bốn năm sau, con số là 60 phần trăm."],
       ["In many countries, couples who have never heard of Frances Gerety still follow her four words.", "Ở nhiều nước, những cặp đôi chưa từng nghe tên Frances Gerety vẫn làm theo bốn chữ của bà."]
     ],

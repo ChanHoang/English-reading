@@ -92,7 +92,7 @@ EI.grammar({ id: 'reported-speech', n: 5, level: 'B1', title: 'Reported speech',
   note: '7 câu: lùi thì, say/tell, câu hỏi và mệnh lệnh tường thuật — chủ điểm rộng, dùng nhiều trong email công việc.',
   q: [
     { t: 'mc', q: '“The parts are ready.” → She said that the parts ______ ready.', o: [['were', 'Đúng: said ở quá khứ → are lùi thành were (the parts số nhiều).'], ['was', 'Sai: chủ ngữ the parts là số nhiều → were.'], ['are being', 'Sai: lùi thì là đổi are → were, không chuyển sang tiếp diễn; “are being ready” cũng không tự nhiên.']], a: 0 },
-    { t: 'mc', q: 'He ______ me that the meeting was cancelled.', o: [['told', 'Đúng: tell + người + that … (told me that).'], ['said', 'Sai: say không đi thẳng với người; phải là said that … hoặc said to me that …'], ['asked', 'Sai: ask dùng để tường thuật câu hỏi hoặc lời nhờ (asked me if…, asked me to…), không đi với that + thông báo.']], a: 0 },
+    { t: 'mc', q: 'He ______ me that the meeting was canceled.', o: [['told', 'Đúng: tell + người + that … (told me that).'], ['said', 'Sai: say không đi thẳng với người; phải là said that … hoặc said to me that …'], ['asked', 'Sai: ask dùng để tường thuật câu hỏi hoặc lời nhờ (asked me if…, asked me to…), không đi với that + thông báo.']], a: 0 },
     { t: 'mc', q: '“Can you come tomorrow?” → She asked if I ______ come the next day.', o: [['could', 'Đúng: tường thuật câu hỏi: can lùi thành could (asked if I could come).'], ['will', 'Sai: câu gốc dùng can (khả năng, lời mời), không phải will; và sau asked ở quá khứ phải lùi thì.'], ['could to', 'Sai: sau could (động từ khuyết thiếu) dùng V nguyên mẫu, không có to.']], a: 0 },
     { t: 'error', q: 'The manager asked me where was the report.', wrong: 'was', fix: 'the report was', why: 'Câu hỏi tường thuật giữ trật tự câu kể: where the report was.' },
     { t: 'gap', q: '“Please send the FAI report today.” → The customer asked us ______ the FAI report that day.', a: 'to send', why: 'Lời đề nghị tường thuật: asked somebody to + V.' },
@@ -259,7 +259,7 @@ EI.grammar({ id: 'so-such', n: 13, level: 'B1', title: 'So and such', vi: 'so v�
     { t: 'mc', q: 'The CMM program was ______ complicated that it took two days to write.', o: [['so', 'Đúng: so + tính từ + that = … đến nỗi (complicated là tính từ đứng một mình).'], ['such', 'Sai: such cần danh từ đi sau (such a complicated program).'], ['such a', 'Sai: such a + tính từ + danh từ số ít; ở đây sau complicated không có danh từ.']], a: 0 },
     { t: 'mc', q: 'It was ______ good idea that the boss used it at once.', o: [['such a', 'Đúng: such a + tính từ + danh từ đếm được số ít (a good idea) + that.'], ['so', 'Sai: có danh từ idea sau tính từ, nên dùng such a; so chỉ đi với tính từ đứng một mình.'], ['so a', 'Sai: không có cấu trúc “so a + tính từ + danh từ” trong câu thường; dùng such a.']], a: 0 },
     { t: 'gap', q: 'There were ______ many mistakes that we sent the report back.', a: 'so', why: 'so many + danh từ số nhiều.' },
-    { t: 'error', q: 'The weather was such bad that the flight was cancelled.', wrong: 'such', fix: 'so', why: 'Chỉ có tính từ (bad): dùng so.' },
+    { t: 'error', q: 'The weather was such bad that the flight was canceled.', wrong: 'such', fix: 'so', why: 'Chỉ có tính từ (bad): dùng so.' },
     { t: 'write', q: 'Join with “so … that”: “The box was very heavy. I couldn’t lift it.”', model: 'The box was so heavy that I couldn’t lift it.', why: 'so + tính từ + that + kết quả.', okLabel: 'Mine matches', badLabel: 'Mine was different' }
   ] });
 
@@ -290,7 +290,7 @@ EI.grammar({ id: 'too-enough', n: 15, level: 'B1', title: 'Too and enough', vi: 
     ['enough + noun', 'enough + N', 'We don’t have enough samples for the test.', 'enough đứng trước danh từ.'],
     ['too much/many', 'too much + N không đếm được; too many + N số nhiều', 'There are too many mistakes in this report.', '']
   ],
-  ex: [['The wall was too thin to hold the weight.', 'Vách quá mỏng để chịu được sức nặng.'], ['Is the room warm enough for the measurement?', 'Phòng có đủ ấm để đo không?'], ['Herdwicks are strong enough to live on the high hills all year, and their grey wool is rough and hard-wearing.', 'Cừu Herdwick đủ khỏe để sống trên đồi cao quanh năm, và lông len màu xám của chúng thô ráp và rất bền.', 'b1-p1-31']],
+  ex: [['The wall was too thin to hold the weight.', 'Vách quá mỏng để chịu được sức nặng.'], ['Is the room warm enough for the measurement?', 'Phòng có đủ ấm để đo không?'], ['Herdwicks are strong enough to live on the high hills all year, and their gray wool is rough and hard-wearing.', 'Cừu Herdwick đủ khỏe để sống trên đồi cao quanh năm, và lông len màu xám của chúng thô ráp và rất bền.', 'b1-p1-31']],
   errors: [['The box is enough big.', 'The box is big enough.', 'enough đứng sau tính từ.'], ['It is too much hot today.', 'It is too hot today.', 'too + tính từ, không thêm much.'], ['We don’t have time enough.', 'We don’t have enough time.', 'enough đứng trước danh từ.']],
   note: '5 câu: vị trí của enough và nghĩa “quá … đến mức không” của too.',
   q: [

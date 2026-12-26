@@ -43,7 +43,7 @@ EI.reading({
       ["Who were the first customers?", "Những khách hàng đầu tiên là ai?"],
       ["Not office workers, and not writers, but telegraph operators.", "Không phải nhân viên văn phòng, cũng không phải nhà văn, mà là nhân viên điện báo."],
       ["One of the first was the head of a telegraph school in Chicago.", "Một trong những người đầu tiên là hiệu trưởng một trường điện báo ở Chicago."],
-      ["At that time, messages travelled across America as Morse code, short and long sounds on a wire.", "Thời đó, tin nhắn đi khắp nước Mỹ dưới dạng mã Morse, những âm ngắn và dài trên dây điện."],
+      ["At that time, messages traveled across America as Morse code, short and long sounds on a wire.", "Thời đó, tin nhắn đi khắp nước Mỹ dưới dạng mã Morse, những âm ngắn và dài trên dây điện."],
       ["An operator listened to the sounds and wrote down the letters as fast as the sender sent them.", "Nhân viên điện báo nghe các âm thanh và ghi lại chữ cái nhanh bằng tốc độ người gửi."],
       ["Then he had to {reply}, or pass the message on.", "Rồi anh ta phải trả lời, hoặc chuyển tiếp tin nhắn."],
       ["A typewriter could help him do this job {better} and faster.", "Một chiếc máy đánh chữ có thể giúp anh ta làm việc này tốt hơn và nhanh hơn."],

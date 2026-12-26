@@ -62,7 +62,7 @@ EI.reading({
     ],
     [
       ["There was also a legal problem, or so many books say.", "Còn có một vấn đề pháp lý nữa, ít nhất là theo nhiều cuốn sách."],
-      ["According to a popular story, a law of 1748 {prohibited=prohibit} farmers from growing potatoes in France, and the law was cancelled only in 1772.", "Theo một câu chuyện phổ biến, một đạo luật năm 1748 cấm nông dân trồng khoai tây ở Pháp, và đạo luật chỉ bị bãi bỏ năm 1772."],
+      ["According to a popular story, a law of 1748 {prohibited=prohibit} farmers from growing potatoes in France, and the law was canceled only in 1772.", "Theo một câu chuyện phổ biến, một đạo luật năm 1748 cấm nông dân trồng khoai tây ở Pháp, và đạo luật chỉ bị bãi bỏ năm 1772."],
       ["Other historians, however, say that there is no clear evidence that the government ever {prohibited=prohibit} the potato at all.", "Tuy nhiên, các nhà sử học khác nói rằng không có bằng chứng rõ ràng nào cho thấy chính quyền từng cấm khoai tây."],
       ["What is certain is that in 1772, the Faculty of Medicine in Paris {declared=declare} that potatoes were safe to eat.", "Điều chắc chắn là năm 1772, Khoa Y ở Paris tuyên bố khoai tây an toàn để ăn."],
       ["For Parmentier, this was an important step: doctors had {declared=declare} officially what he had known since his years in prison.", "Với Parmentier, đây là một bước quan trọng: các bác sĩ đã chính thức tuyên bố điều ông biết từ những năm ở tù."]

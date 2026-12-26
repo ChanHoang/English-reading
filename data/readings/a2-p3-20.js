@@ -93,7 +93,7 @@ EI.reading({
       ["The two letters look different from normal words, so they are easy to notice.", "Hai chữ cái trông khác với từ thông thường, nên dễ được để ý."],
       ["Another reason is that people needed it: a short, simple way to say “yes,” “fine” or “I understand.”", "Một lý do khác là người ta cần nó: một cách ngắn, đơn giản để nói “có”, “được” hay “tôi hiểu”."],
       ["English likes to {borrow} words from other languages, but with OK, English decided to {lend} one to the world.", "Tiếng Anh thích vay mượn từ của các ngôn ngữ khác, nhưng với OK, tiếng Anh quyết định cho cả thế giới mượn một từ."],
-      ["Languages often {lend} each other words for new things, and OK has travelled further than almost any of them.", "Các ngôn ngữ thường cho nhau mượn từ cho những thứ mới, và OK đã đi xa hơn gần như mọi từ khác."]
+      ["Languages often {lend} each other words for new things, and OK has traveled further than almost any of them.", "Các ngôn ngữ thường cho nhau mượn từ cho những thứ mới, và OK đã đi xa hơn gần như mọi từ khác."]
     ],
     [
       ["For a quality engineer, OK has a special meaning.", "Với một kỹ sư chất lượng, OK có một ý nghĩa đặc biệt."],

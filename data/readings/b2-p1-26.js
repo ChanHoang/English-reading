@@ -116,7 +116,7 @@ EI.reading({
     ],
     [
       ["The Panama Canal officially opened on August 15, 1914, when the ship SS Ancon passed through it.", "Kênh đào Panama chính thức khai trương ngày 15 tháng 8 năm 1914, khi con tàu SS Ancon đi qua."],
-      ["The First World War had just begun, so the great celebration was cancelled.", "Chiến tranh thế giới thứ nhất vừa bùng nổ, nên lễ kỷ niệm lớn bị hủy."],
+      ["The First World War had just begun, so the great celebration was canceled.", "Chiến tranh thế giới thứ nhất vừa bùng nổ, nên lễ kỷ niệm lớn bị hủy."],
       ["The American project also cost many lives: about 5,600 workers died from disease and accidents, and the real number may {exceed} the official one.", "Dự án của Mỹ cũng tốn nhiều sinh mạng: khoảng 5.600 công nhân chết vì bệnh tật và tai nạn, và con số thật có thể vượt con số chính thức."],
       ["Black workers from the Caribbean died at about four times the rate of white workers.", "Công nhân da đen từ vùng Caribe chết với tỷ lệ gấp khoảng bốn lần công nhân da trắng."],
       ["Since then, more than a million ships have used the {canal}, and in 1999 the United States gave control of it to Panama.", "Từ đó, hơn một triệu con tàu đã sử dụng kênh đào, và năm 1999 Hoa Kỳ trao quyền kiểm soát nó cho Panama."],

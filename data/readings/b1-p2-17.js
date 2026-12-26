@@ -64,7 +64,7 @@ EI.reading({
       ["Soon the neighboring colony of South Australia made the paper simpler: the voter put an X next to the name that he wanted.", "Chẳng bao lâu, thuộc địa láng giềng Nam Úc làm cho lá phiếu đơn giản hơn: cử tri đánh dấu X cạnh tên mình muốn."]
     ],
     [
-      ["The idea travelled fast.", "Ý tưởng này lan nhanh."],
+      ["The idea traveled fast.", "Ý tưởng này lan nhanh."],
       ["Britain started to use it in 1872.", "Anh bắt đầu dùng nó năm 1872."],
       ["In the United States, the parties used to print their own papers, often in bright colors, so everybody could see from far away which party you were in {favor} of.", "Ở Mỹ, các đảng từng tự in phiếu của mình, thường bằng màu sặc sỡ, nên từ xa ai cũng thấy bạn ủng hộ đảng nào."],
       ["After a very bitter {campaign} for president in 1884, many Americans wanted a change, and by 1910 almost every state had the new system.", "Sau một chiến dịch tranh cử tổng thống rất gay gắt năm 1884, nhiều người Mỹ muốn thay đổi, và đến năm 1910 gần như bang nào cũng có hệ thống mới."],

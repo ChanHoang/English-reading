@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.66';
+EI.VERSION = 'v0.67';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -303,6 +303,30 @@ EI.schedule = (r, res, easy) => {
 // one more meeting with a word or a question: the last 24 are kept with their day, n counts them all
 EI.met = (r, x) => { r.n = EI.times(r) + 1; r.h.push(x); if (r.h.length > 24) r.h.splice(0, r.h.length - 24); };
 EI.times = r => Math.max(r.n || 0, (r.h || []).length);
+/* Work inside a lesson counts for the memory plan, so the plan does not ask again tomorrow what the learner has just done.
+   res: the first try in Learn words ('ok', 'hint', 'bad'), or 'seen' when the word was only read in the story.
+   A word met long before its day keeps its step: only a meeting near the day says something about memory. */
+EI.meet = (w, res) => {
+  const r = EI.S.words[w], t = EI.today(); if (!r || r.s !== 'srs') return;
+  const iv = Math.max(1, EI.IV[r.step] * r.m), near = r.due - t < iv * 0.5, gap = r.h.length ? t - r.h[r.h.length - 1][0] : t - (r.first || t);
+  if (res === 'seen') { r.enc = (r.enc || 0) + 1; r.m = Math.min(1.6, r.m * 1.03); if (near && gap > 0) r.due = t + Math.max(1, Math.round(iv * 0.7)); }
+  else if (res === 'ok' && !near) r.due = Math.max(r.due, t + Math.round(iv * 0.7));
+  else EI.schedule(r, res, false);
+  EI.met(r, [t, res === 'seen' ? 'seen' : 'L', res === 'seen' ? 'ok' : res]);
+};
+EI.lessonWords = (r, L) => {
+  const S = EI.S, t = EI.today(), fo = EI.focus(r), f = (L.dr && L.dr.first) || {}, miss = L.miss || {}, tap = new Set(); let k = 0;
+  (L.tp || []).forEach(([i, j]) => { const x = r.S[i] && r.S[i].tk[j]; if (x) tap.add(x.lem || EI.lem1(x.t)); });
+  fo.forEach(w => {
+    const st = EI.status(w), res = f['V|' + w];
+    if (st === 'New') {   // only focus words go into the review schedule; a word right at the first try comes back in one to three days, the others today
+      const c = EI.enroll(w, t); if (res === 'ok' && !miss[w]) { c.step = 1; c.due = t + 1 + k++ % 3; EI.met(c, [t, 'L', 'ok']); }
+    } else if (st !== 'Known') EI.meet(w, miss[w] && res === 'ok' ? 'hint' : res || 'seen');
+  });
+  const seen = new Set();   // words from earlier stories met again here, in the right sense; one that had to be looked up comes back tomorrow
+  r.S.forEach(o => o.tk.forEach(x => { if (x.tg && x.lem && !r.targets.includes(x.lem)) seen.add(x.lem); }));
+  seen.forEach(w => EI.meet(w, tap.has(w) ? 'hint' : 'seen'));
+};
 EI.answer = (key, res, ty, si) => {
   const S = EI.S, t = EI.today();
   if (key[0] === 'm') {
@@ -327,7 +351,14 @@ EI.due = () => {
   for (const w in S.words) { const r = S.words[w]; if (r.s === 'srs' && r.due <= t && EI.W[w]) out.push({ k: 'w|' + w, p: pri(r) }); }
   for (const k in S.gq) { const r = S.gq[k]; if (r.due <= t && EI.gItem(k)) out.push({ k, p: pri(r) }); }
   for (const k in S.mine) { const r = S.mine[k]; if (r.due <= t && (EI.has(r.rid) ? EI.mineSent(r) : EI.rById(r.rid))) out.push({ k: 'm|' + k, p: pri(r) }); }
+  const soon = EI.soon(); out.forEach(x => { if (soon.has(x.k)) x.p *= 0.4; });
   return out.sort((a, b) => b.p - a.p).map(x => x.k);
+};
+/* the words of the next unread stories can wait a little: those stories bring them back */
+let soonC = null;
+EI.soon = () => {
+  const L = EI.S.lessons, n = Object.keys(L).length + '|' + Object.keys(L).filter(EI.lessonDone).length + '|' + EI.R.length; if (soonC && soonC.n === n && soonC.L === L) return soonC.s;
+  const s = new Set(); EI.nextReadings().slice(0, 4).forEach(r => EI.focus(r).forEach(w => s.add('w|' + w))); soonC = { n, L, s }; return s;
 };
 EI.forecast = () => {
   const S = EI.S, t = EI.today(), out = [0, 0, 0, 0, 0, 0, 0];

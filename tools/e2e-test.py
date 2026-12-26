@@ -376,6 +376,15 @@ with sync_playwright() as pw:
     p.evaluate("() => { const w = Object.keys(EI.S.words)[0]; EI.S.words[w].h = []; EI.S.words[w].step = 0; EI.save(); }")
     p.evaluate("txt => { EI.importState(EI.parseBackup(txt), 'merge'); EI.save(); }", txt)
     ok('Merge keeps the copy with more history', state(p)['words'] == before['words'])
+    lw = p.evaluate("""() => {
+      const keep = JSON.stringify(EI.S), T = EI.today(), out = [], r = EI.R.find(x => x.pass === 1 && !EI.S.lessons[x.id] && EI.focus(x).every(w => !EI.S.words[w]) && x.S.some(o => o.tk.some(t => t.tg && t.lem && !x.targets.includes(t.lem) && EI.W[t.lem]))), fo = EI.focus(r), S = EI.S;
+      const ext = [...new Set(r.S.flatMap(o => o.tk.filter(t => t.tg && t.lem && !r.targets.includes(t.lem) && EI.W[t.lem]).map(t => t.lem)))][0], old = EI.enroll(ext, T - 1); old.first = T - 8; old.step = 3; old.due = T - 1; old.h = [[T - 8, 'A', 'ok']];
+      EI.lessonWords(r, { dr: { first: { ['V|' + fo[0]]: 'ok', ['V|' + fo[1]]: 'bad' } }, miss: { [fo[1]]: 1 } });
+      out.push(S.words[fo[0]].step === 1 && S.words[fo[0]].due > T, S.words[fo[1]].step === 0 && S.words[fo[1]].due === T, S.words[ext].step === 3 && S.words[ext].due > T);
+      const w = S.words[fo[0]]; w.step = 4; w.due = T - 1; w.h = [[T - 15, 'A', 'ok']]; EI.lessonWords(r, { dr: { first: { ['V|' + fo[0]]: 'ok' } }, miss: {} }); out.push(w.step === 5 && w.due > T + 20);   // Pass 2: writing the word in the lesson is a review
+      w.due = T + 28; w.step = 5; EI.lessonWords(r, { dr: { first: { ['V|' + fo[0]]: 'ok' } }, miss: {} }); out.push(w.step === 5);   // too early to say anything about memory
+      const back = JSON.parse(keep); Object.keys(back).forEach(k => { EI.S[k] = back[k]; }); return out; }""")
+    ok('Work inside a lesson counts for the memory plan', lw == [True] * 5)
     lg = p.evaluate("""async () => {
       const keep = JSON.stringify(EI.S), w = Object.keys(EI.S.words)[0], r = EI.S.words[w], T = EI.today(), out = []; EI.saveNow();
       r.s = 'srs'; r.h = []; delete r.n; for (let i = 0; i < 60; i++) EI.met(r, [T - 60 + i, 'A', 'ok']); r.step = 6; out.push(r.h.length === 24 && EI.times(r) === 60);

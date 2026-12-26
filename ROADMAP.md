@@ -247,3 +247,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.64** (2026-12-26): kể lại tám bài A2 và một bài B1; toàn bộ A2 giờ là chuyện có người và diễn biến.
 - **v0.65** (2026-12-26): kể lại ba bài B1 về Rosalind Franklin, cuộc bầu cử ở New Zealand và sáu người lập trình ENIAC.
 - **v0.66** (2026-12-26): nhanh hơn khi tiến độ đã lớn; sửa hai lỗi chỉ gặp sau nhiều lần ôn (kiểu câu hỏi đứng yên, đồng bộ bỏ sót); báo khi trình duyệt không lưu được.
+- **v0.67** (2026-12-26): từ làm đúng trong bài học được tính là một lần ôn, từ gặp lại trong chuyện mới được lùi ngày; Today chỉ nêu những từ nên gặp lại hôm nay.

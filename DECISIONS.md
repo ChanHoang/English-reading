@@ -1351,3 +1351,9 @@ Yêu cầu của chủ dự án và cách làm:
 - **Hai lỗi chỉ lộ ra sau nhiều lần ôn:** (1) lịch sử của một từ đầy 40 mục thì kiểu câu hỏi của từ đó đứng yên, không đổi nữa; (2) khi đồng bộ, hai máy cùng đầy thì máy này không nhận kết quả mới của máy kia. Nay mỗi từ có bộ đếm riêng, và khi bằng nhau thì bản mới hơn thắng.
 - Câu trả lời của bài Practice đã xong từ hôm trước được bỏ khỏi bộ nhớ (điểm giữ riêng); mỗi từ giữ 24 lần ôn gần nhất. Tiến độ sau khi dọn nhỏ hơn khoảng một phần tư (iPhone chỉ cho khoảng 2,5 triệu ký tự).
 - Nếu trình duyệt không cho ghi (đầy hoặc bị chặn), web báo ra thay vì im lặng.
+
+## 148. v0.67: việc làm trong bài học được tính vào lịch ôn (2026-12-26)
+
+- Mô phỏng một người học mỗi ngày một chuyện và ôn 30 từ: cách cũ dồn 267 từ “đến hạn” sau hai tuần và 561 từ sau bốn tháng, vì mọi từ mới đều đến hạn ngay hôm đó và lần gặp lại trong chuyện khác không được tính. Con số lớn chỉ làm nản, mà phần lớn từ đó người học vừa mới viết đúng trong bài.
+- Nay: từ viết đúng ngay lần đầu ở Learn words quay lại sau một đến ba ngày; từ sai mới được hỏi lại ngay hôm đó. Ở Pass 2, viết đúng một từ cũ trong bài được tính là một lần ôn. Chỉ đọc gặp thì lùi ngày ôn (giữ nguyên bậc); từ phải bấm tra nghĩa thì quay lại sớm. Gặp quá sớm so với ngày hẹn thì không tăng bậc. Từ của bốn chuyện sắp tới được nhường chỗ vì chuyện sẽ nhắc lại.
+- Cũng mô phỏng đó: sau bốn tháng còn 182 từ đến hạn (trước 561); với nhịp hai ngày một chuyện, lịch ôn sạch sau tám tháng. Thẻ ở Today nói “15 từ nên gặp lại hôm nay” thay cho tổng số từ đến hạn. Số ngày ôn chuẩn (1, 3, 7, 14, 30, 60, 120) không đổi.

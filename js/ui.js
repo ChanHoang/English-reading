@@ -200,7 +200,7 @@ function vToday() {
       (ls.again ? '<p class="vi">Bài có điểm thấp nhất của bạn; đọc lại và làm lại phần Practice.</p>' : ls.resume ? '<ol class="steps4">' + STAGES.map((x, i) => '<li class="' + (i < step ? 'ok' : i === step ? 'on' : '') + '">' + x[1] + '</li>').join('') + '</ol>' : '') +
       '<div class="rowg"><button class="btn primary" data-a="start">' + ic('play') + (ls.resume ? 'Continue' : 'Start') + '</button>' + (ls.resume || ls.again ? '' : '<button class="btn ghost" data-a="known" data-id="' + r.id + '">Tôi biết chuyện này rồi</button>') + '</div></div></section>';
   } else h += '<section class="card"><h2>' + (ls ? 'Today’s grammar' : 'Nothing new to study') + '</h2>' + (ls ? '<p class="def">' + esc(ls.title) + '</p><div class="rowg"><button class="btn primary" data-a="start">' + ic('play') + 'Start</button></div>' : '<p class="vi">Bạn đã học hết nội dung hiện có.</p>') + '</section>';
-  if (p.dueAll) h += '<section class="card due"><p><b>' + p.dueAll + ' từ đến hạn ôn.</b> <span class="vi">Chúng được hỏi ở cuối bài đọc, hoặc ôn ngay bây giờ.</span></p>' + (p.rev.length ? '<button class="btn" data-a="review">Review now (' + p.rev.length + ')</button>' : '') + '</section>';
+  if (p.dueAll) h += '<section class="card due"><p><b>' + p.rev.length + ' từ nên gặp lại hôm nay.</b> <span class="vi">Đây là những từ dễ quên nhất lúc này' + (p.dueAll > p.rev.length ? '; các từ khác sẽ trở lại trong những chuyện sau' : '') + '. Chúng cũng được hỏi ở cuối bài đọc.</span></p>' + (p.rev.length ? '<button class="btn" data-a="review">Review now (' + p.rev.length + ')</button>' : '') + '</section>';
   const ct = EI.curTrail(), cn = ct && EI.trailNext(ct);
   if (ct && !(ls && ls.resume)) h += '<section class="shelf"><h2>Your trail: ' + esc(ct.q) + '</h2>' + cover(cn, { tr: ct.id, over: ct.title + ' · ' + EI.trailDone(ct) + ' of ' + ct.S.length + ' read', text: (ct.S.find(x => x[0] === cn.id) || [])[1] }) + '<div><button class="btn ghost small" data-a="trail" data-id="' + ct.id + '">See the trail</button></div></section>';
   if (ls && ls.kind === 'reading' && !ls.again) {   // two more stories to choose from, on other topics when there are any
@@ -672,7 +672,7 @@ function vWord(e) {
     (rest.length ? '<details' + (met.length ? '' : ' open') + '><summary class="small">' + (met.length ? 'You can meet it again in ' : 'You can meet it in ') + rest.length + (rest.length > 1 ? ' stories' : ' story') + '</summary>' + rest.slice(0, 12).map(id => '<button class="li" data-a="openR" data-id="' + id + '"><span class="t">' + esc(EI.rById(id).title) + '</span><span class="m">' + lvName(EI.rById(id).level) + '</span></button>').join('') + '</details>' : '') + '</section>';
   h += '<section class="card"><h3>Memory</h3>';
   if (r && r.s === 'srs') h += '<dl class="kv"><dt>State</dt><dd>' + st + (r.lap >= 3 ? ' · <b>hard word</b>' : '') + '</dd><dt>Next review</dt><dd>' + (r.due <= EI.today() ? 'due now' : EI.fmtDay(r.due) + ' (in ' + (r.due - EI.today()) + ' days)') + '</dd><dt>Misses</dt><dd>' + r.lap + '</dd><dt>Met again in other stories</dt><dd>' + (r.enc || 0) + '</dd></dl>' +
-    (r.h.length ? '<p class="small muted">History</p>' + r.h.slice().reverse().map(x => '<p class="small num">' + EI.fmtDay(x[0]) + ' · ' + ({ A: 'story sentence', B: 'new sentence', C: 'listening', D: 'meaning in context', E: 'own sentence', seen: 'met in a story' }[x[1]] || x[1]) + ' · ' + ({ ok: 'remembered', hint: 'with help', bad: 'missed' }[x[2]]) + '</p>').join('') : '<p class="vi">Chưa ôn lần nào.</p>');
+    (r.h.length ? '<p class="small muted">History</p>' + r.h.slice().reverse().map(x => '<p class="small num">' + EI.fmtDay(x[0]) + ' · ' + ({ A: 'story sentence', B: 'new sentence', C: 'listening', D: 'meaning in context', E: 'own sentence', seen: 'met in a story', L: 'learned in a story', G: 'grammar' }[x[1]] || x[1]) + ' · ' + ({ ok: 'remembered', hint: 'with help', bad: 'missed' }[x[2]]) + '</p>').join('') : '<p class="vi">Chưa ôn lần nào.</p>');
   else h += '<p class="vi">' + (st === 'Known' ? 'Bạn đã đánh dấu Known, từ này không nằm trong hàng ôn.' : 'Từ này chưa vào hàng ôn. Nó sẽ vào khi bạn học xong một bài đọc có nó, hoặc khi bạn bấm Review.') + '</p>';
   return page(h + '</section>');
 }
@@ -1336,10 +1336,7 @@ A.finishLesson = () => {
   const r = EI.rById(S.cur.rid), L = S.lessons[r.id], t = EI.today();
   [L.said, L.text].forEach(x => { if ((x || '').trim()) S.sentences.push({ en: x.trim(), kind: 'written', d: t, src: r.title }); }); delete L.said;
   L.stage = L.pst = 'done'; delete L.ws; delete L.cue; L.doneDay = t; S.lastKind = 'reading';
-  EI.focus(r).forEach(w => { if (EI.status(w) === 'New') EI.enroll(w, t); });   // only focus words go into the review schedule
-  const seen = new Set(); // words from earlier stories met again here, in the right sense: a light re-meeting
-  r.S.forEach(o => o.tk.forEach(x => { if (x.tg && x.lem && !r.targets.includes(x.lem)) seen.add(x.lem); }));
-  seen.forEach(w => { const rc = S.words[w]; if (rc && rc.s === 'srs') { rc.enc = (rc.enc || 0) + 1; rc.m = Math.min(1.6, rc.m * 1.03); EI.met(rc, [t, 'seen', 'ok']); } });
+  EI.lessonWords(r, L);
   if (!S.facts.includes(r.id)) S.facts.push(r.id);
   EI.log('l', 1); EI.log('w', r.wc); EI.save(); render(); $('#main').scrollTop = 0;
 };

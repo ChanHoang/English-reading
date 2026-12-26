@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p2-05', level: 'A2', pass: 2, n: 5,
+  id: 'a2-p2-05', level: 'A2', pass: 2, n: 5, rev: 2,
   title: 'The Nurse Who Counted',
   image: { q: 'Scutari hospital Crimean War | Selimiye Barracks', auto: true },
   topic: 'body', era: '1854–1860', year: 1854, region: 'Turkey & Britain',
@@ -7,66 +7,76 @@ EI.reading({
   targets: ['soap', 'wash', 'patient', 'illness', 'prevent', 'reduce', 'rate', 'per cent', 'evidence', 'data', 'figure', 'drawing', 'pattern', 'clearly', 'immediately', 'lamp', 'knowledge', 'report', 'sadly', 'response', 'column', 'collect', 'per'],
   text: [
     [
-      ["Many people know Florence Nightingale as “the Lady with the {Lamp}.”", "Nhiều người biết Florence Nightingale là “Người phụ nữ cầm đèn”."],
-      ["She was a nurse who walked through a dark {army} hospital at night with a {lamp} in her hand.", "Bà là một y tá đi qua bệnh viện quân đội tối om vào ban đêm, tay cầm đèn."],
-      ["That picture came from newspapers: during the war, {journalists=journalist} {reported=report} her work, and readers in Britain loved the story.", "Hình ảnh đó đến từ báo chí: trong chiến tranh, các nhà báo đưa tin về công việc của bà, và độc giả ở Anh rất thích câu chuyện."],
-      ["But she was also very good at numbers, and her numbers {saved=save} more lives than her {lamp}.", "Nhưng bà cũng rất giỏi về những con số, và chính các con số của bà đã cứu nhiều mạng người hơn chiếc đèn."]
+      ["You may know this picture: a nurse walks through a dark army hospital at night, with a {lamp} in her hand.", "Có thể bạn biết hình ảnh này: một y tá đi qua bệnh viện quân đội tối om ban đêm, tay cầm một ngọn đèn."],
+      ["Her name was Florence Nightingale, and newspapers loved that {lamp}.", "Tên bà là Florence Nightingale, và báo chí mê ngọn đèn ấy."],
+      ["But she had something much better: a pen and a long list of numbers.", "Nhưng bà có thứ còn hay hơn nhiều: một cây bút và một danh sách số dài."],
+      ["In the end, her numbers saved more lives than her {lamp}.", "Cuối cùng, những con số của bà cứu nhiều mạng người hơn ngọn đèn."]
     ],
     [
-      ["Florence was born in 1820 in Florence, Italy, to a rich English family.", "Florence sinh năm 1820 tại Florence, Ý, trong một gia đình người Anh giàu có."],
-      ["In 1840, she asked her parents if she could study {mathematics}.", "Năm 1840, bà xin cha mẹ cho học toán."],
-      ["At first they said no, because study like that was not {usual} for a young woman at the time.", "Lúc đầu họ không đồng ý, vì thời đó con gái học như vậy là điều không bình thường."],
-      ["But later she had teachers, and her {knowledge} of numbers grew.", "Nhưng sau này bà có thầy dạy, và kiến thức về con số của bà ngày càng nhiều."]
+      ["She was born in 1820 to a rich English family.", "Bà sinh năm 1820 trong một gia đình Anh giàu có."],
+      ["When she was twenty, she asked her parents a strange question: could she study mathematics?", "Năm hai mươi tuổi, bà hỏi cha mẹ một câu lạ: bà học toán được không?"],
+      ["They said no.", "Họ nói không."],
+      ["A rich young woman learned to dance and to sing, not to count.", "Một tiểu thư nhà giàu thì học nhảy và học hát, chứ không học đếm."],
+      ["But she asked again, and later she had teachers, and her {knowledge} of numbers grew.", "Nhưng bà lại xin nữa, rồi về sau bà có thầy dạy, và kiến thức về con số của bà lớn dần."]
     ],
     [
-      ["In 1854, Britain was at {war} with Russia in the Crimea, and wounded British {soldiers=soldier} went to a big hospital at Scutari, in Turkey.", "Năm 1854, Anh đang có chiến tranh với Nga ở bán đảo Krym, và binh lính Anh bị thương được đưa tới một bệnh viện lớn ở Scutari, Thổ Nhĩ Kỳ."],
-      ["{Journalists=journalist} {reported=report} that the hospital was in terrible {condition}.", "Các nhà báo đưa tin rằng bệnh viện trong tình trạng tồi tệ."],
-      ["On November 4, 1854, Nightingale arrived there with 38 nurses, and they started work {immediately}.", "Ngày 4 tháng 11 năm 1854, Nightingale đến đó cùng 38 y tá, và họ bắt tay vào việc ngay lập tức."],
-      ["The rooms were too full, there were rats {everywhere}, and there was not enough food or {medicine}.", "Các phòng bệnh quá chật, chuột ở khắp nơi, và không đủ thức ăn hay thuốc men."],
-      ["{Sadly}, more {soldiers=soldier} died of {illness} than of their wounds.", "Đáng buồn là số binh lính chết vì bệnh nhiều hơn số chết vì vết thương."],
-      ["For example, in January 1855, 2,761 {soldiers=soldier} died of {diseases=disease} that people can {catch} from other people, but only 83 died of their wounds.", "Ví dụ, tháng 1 năm 1855, có 2.761 binh lính chết vì các bệnh lây từ người sang người, nhưng chỉ 83 người chết vì vết thương."]
+      ["In 1854, Britain was at war with Russia, and many wounded soldiers went to a hospital at Scutari, in Turkey.", "Năm 1854, nước Anh có chiến tranh với Nga, và nhiều lính bị thương được đưa tới một bệnh viện ở Scutari, Thổ Nhĩ Kỳ."],
+      ["Journalists {reported=report} that it was a terrible place.", "Các nhà báo đưa tin rằng đó là một nơi kinh khủng."],
+      ["On November 4, Nightingale arrived with 38 nurses.", "Ngày 4 tháng 11, Nightingale tới nơi cùng 38 y tá."],
+      ["The rooms were too full, there were rats, and there was not enough food or medicine.", "Các phòng quá đông, có chuột, và không đủ thức ăn hay thuốc."],
+      ["Her {response} was very practical.", "Phản ứng của bà rất thực tế."],
+      ["They started {immediately}, with water, {soap} and clean beds.", "Họ bắt tay vào ngay, với nước, xà phòng và giường sạch."],
+      ["Before the medicine, every {patient} needed a {wash}.", "Trước cả thuốc, bệnh nhân nào cũng cần được tắm rửa."]
     ],
     [
-      ["Her {response} was very practical.", "Cách bà ứng phó rất thực tế."],
-      ["She and her nurses cleaned the rooms and found food, {soap}, {medicine}, clean beds and clothes for the {patients=patient}.", "Bà và các y tá dọn sạch phòng bệnh và tìm thức ăn, xà phòng, thuốc, giường sạch và quần áo cho bệnh nhân."],
-      ["In 1855, the government sent a group of {experts=expert}, and they cleaned the pipes under the hospital and painted the walls white.", "Năm 1855, chính phủ cử một nhóm chuyên gia đến, và họ làm sạch đường ống dưới bệnh viện và quét vôi trắng các bức tường."],
-      ["After that, the {death} {rate} fell quickly.", "Sau đó, tỷ lệ tử vong giảm nhanh chóng."],
-      ["In February 1855, about 42.7 {per cent=per cent} of the {patients=patient} in the hospital died.", "Tháng 2 năm 1855, khoảng 42,7 phần trăm bệnh nhân trong bệnh viện tử vong."],
-      ["But by the spring, the {rate} was only about 2.2 {per cent=per cent}.", "Nhưng đến mùa xuân, tỷ lệ chỉ còn khoảng 2,2 phần trăm."],
-      ["Think about it: in February, about 43 of every 100 {patients=patient} died, and a few months later, only about 2.", "Hãy thử nghĩ: tháng 2, cứ 100 bệnh nhân thì khoảng 43 người chết, và vài tháng sau, chỉ còn khoảng 2."],
-      ["A fall from 42.7 {per cent=per cent} to 2.2 {per cent=per cent} is a very big change.", "Giảm từ 42,7 phần trăm xuống 2,2 phần trăm là một thay đổi rất lớn."]
+      ["But {sadly}, the men still died.", "Nhưng buồn thay, những người lính vẫn chết."],
+      ["In January 1855, 83 soldiers died of their wounds.", "Tháng 1 năm 1855, 83 người lính chết vì vết thương."],
+      ["In the same month, 2,761 soldiers died of diseases that they caught in the hospital.", "Cũng trong tháng đó, 2.761 người lính chết vì những bệnh họ mắc phải trong bệnh viện."],
+      ["{Sadly}, more soldiers died of {illness} than of their wounds.", "Buồn thay, số lính chết vì bệnh nhiều hơn chết vì vết thương."],
+      ["The enemy was not only outside, with guns; it was in the water and in the walls.", "Kẻ thù không chỉ ở bên ngoài với súng; nó ở trong nước và trong tường."],
+      ["In February, about 42.7 {per cent} of the {patients=patient} in the hospital died.", "Tháng 2, khoảng 42,7 phần trăm bệnh nhân trong bệnh viện qua đời."]
     ],
     [
-      ["Nightingale wanted the {army} to understand why.", "Nightingale muốn quân đội hiểu vì sao."],
-      ["She {collected=collect} {data} about every {death}: when it happened and what {caused=cause} it.", "Bà thu thập số liệu về mọi ca tử vong: xảy ra khi nào và do nguyên nhân gì."],
-      ["She used her {knowledge} of {mathematics}, and with a statistics {expert}, William Farr, she studied the {figures=figure} and found a {pattern}.", "Bà dùng kiến thức toán học của mình, và cùng một chuyên gia thống kê, William Farr, bà nghiên cứu các con số và tìm ra một quy luật."],
-      ["Most {soldiers=soldier} did not die in battle; they died of {diseases=disease} that clean hospitals could {prevent}.", "Phần lớn binh lính không chết trên chiến trường; họ chết vì những bệnh mà bệnh viện sạch sẽ có thể ngăn chặn."],
-      ["This was strong {evidence}, but long tables of {figures=figure} are hard to read.", "Đây là bằng chứng mạnh, nhưng những bảng số dài thì khó đọc."],
-      ["For January 1855, she found 1,174 deaths {per} 10,000 soldiers in one month.", "Với tháng 1 năm 1855, bà tính ra 1.174 ca tử vong trên 10.000 binh lính chỉ trong một tháng."],
-      ["Many people do not look at more than one {column} of numbers.", "Nhiều người không đọc quá một cột số."],
-      ["So she made a {drawing} that looked a bit like a flower, with a part for every month.", "Vì vậy bà vẽ một biểu đồ trông hơi giống một bông hoa, với một phần cho mỗi tháng."],
-      ["The {size} of each part showed how many {soldiers=soldier} died and why, so everyone could {clearly} see the {pattern}.", "Kích thước mỗi phần cho thấy bao nhiêu binh lính đã chết và vì sao, để ai cũng thấy rõ quy luật."],
-      ["She believed that a {drawing} could change people’s minds better than a {column} of {data}.", "Bà tin rằng một biểu đồ có thể thay đổi suy nghĩ của mọi người tốt hơn một cột số liệu."]
+      ["Then the government sent a group of experts.", "Rồi chính phủ cử tới một nhóm chuyên gia."],
+      ["They cleaned the pipes under the hospital, and they painted the walls white.", "Họ làm sạch đường ống dưới bệnh viện, và sơn tường trắng."],
+      ["It does not sound like a great battle.", "Nghe chẳng giống một trận đánh lớn."],
+      ["After that, the death {rate} fell quickly.", "Sau đó, tỷ lệ tử vong giảm nhanh."],
+      ["By the spring, it was 2.2 {per cent}.", "Tới mùa xuân, nó là 2,2 phần trăm."]
     ],
     [
-      ["Her work gave the government {evidence} that clean hospitals {reduce} {deaths=death}.", "Công trình của bà cho chính phủ bằng chứng rằng bệnh viện sạch sẽ làm giảm số ca tử vong."],
-      ["She also looked at the {death} {rate} of young {soldiers=soldier} in Britain in 1856, in peacetime.", "Bà cũng xem tỷ lệ tử vong của lính trẻ ở Anh năm 1856, trong thời bình."],
-      ["It was two times the {rate} of other young men.", "Nó cao gấp hai lần tỷ lệ của những thanh niên khác."],
-      ["She said this {clearly}: the {army} could {reduce} it with better buildings and cleaner water.", "Bà nói rõ điều này: quân đội có thể giảm nó bằng nhà ở tốt hơn và nước sạch hơn."],
-      ["In 1858, she became the first woman in the Royal Statistical Society.", "Năm 1858, bà trở thành người phụ nữ đầu tiên vào Hội Thống kê Hoàng gia."],
-      ["In 1860, she opened a school for nurses at St Thomas’ Hospital in London.", "Năm 1860, bà mở một trường đào tạo y tá tại Bệnh viện St Thomas ở London."],
-      ["She wrote about 200 books and other papers, and she died in 1910, when she was 90.", "Bà viết khoảng 200 cuốn sách và báo cáo, và mất năm 1910, khi 90 tuổi."]
+      ["Nightingale had seen all this, and now she wanted {evidence}.", "Nightingale đã chứng kiến tất cả, và giờ bà muốn có bằng chứng."],
+      ["She {collected=collect} {data} about every death: when, where and why.", "Bà thu thập dữ liệu về từng cái chết: khi nào, ở đâu và vì sao."],
+      ["At home in England, she put every {figure} in the right {column}, and slowly, a {pattern} appeared.", "Về lại nước Anh, bà xếp từng con số vào đúng cột, và dần dần, một quy luật hiện ra."],
+      ["Most soldiers did not die in battle; they died of diseases that clean hospitals could {prevent}.", "Hầu hết lính không chết trong trận đánh; họ chết vì những bệnh mà bệnh viện sạch có thể ngăn được."],
+      ["This was strong {evidence}.", "Đây là bằng chứng mạnh."]
     ],
     [
-      ["Today, doctors and nurses know that a {wash} with {soap} and water is one of the easiest ways to {prevent} {illness}.", "Ngày nay, các bác sĩ và y tá biết rằng rửa tay bằng xà phòng và nước là một trong những cách dễ nhất để phòng bệnh."],
-      ["A nurse gives her hands a {wash} before and after she {touches=touch} a {patient}, many times {per} day.", "Một y tá rửa tay trước và sau khi chạm vào bệnh nhân, nhiều lần mỗi ngày."],
-      ["And when a hospital wants to {reduce} its infection {rate}, it {collects=collect} the {data} first, just like Nightingale did.", "Và khi một bệnh viện muốn giảm tỷ lệ nhiễm khuẩn, họ thu thập số liệu trước tiên, giống hệt Nightingale đã làm."],
-      ["When the {data} shows a problem, the hospital can act {immediately}.", "Khi số liệu cho thấy có vấn đề, bệnh viện có thể hành động ngay lập tức."],
-      ["{Sadly}, the {war} was terrible, but Nightingale’s {response} to it changed hospitals forever.", "Đáng buồn là cuộc chiến rất khủng khiếp, nhưng cách Nightingale ứng phó với nó đã thay đổi bệnh viện mãi mãi."],
-      ["She did not only carry a {lamp}; she carried the {data}.", "Bà không chỉ cầm đèn; bà mang theo cả số liệu."]
+      ["But she knew how people read.", "Nhưng bà biết người ta đọc như thế nào."],
+      ["Important people are busy, and long tables of {figures=figure} are hard to read.", "Những người quan trọng thì bận, và những bảng số dài thì khó đọc."],
+      ["Many of them do not look at more than one {column} of numbers.", "Nhiều người trong số họ không nhìn quá một cột số."],
+      ["So she made a {drawing} that looked a bit like a flower.", "Vì vậy bà vẽ một hình trông hơi giống bông hoa."],
+      ["There was one part for every month, and its size showed how many soldiers died.", "Mỗi tháng có một phần, và độ lớn của nó cho thấy bao nhiêu lính đã chết."],
+      ["In one minute, everybody could {clearly} see the {pattern}.", "Trong một phút, ai cũng thấy rõ quy luật."],
+      ["A {drawing}, she believed, can change people’s minds better than a page of {data}.", "Bà tin rằng một hình vẽ có thể thay đổi suy nghĩ của người ta tốt hơn một trang dữ liệu."]
+    ],
+    [
+      ["Then she {reported=report} it all to the government, {clearly} and without nice words.", "Rồi bà báo cáo tất cả với chính phủ, rõ ràng và không vòng vo."],
+      ["The big idea was easy to remember.", "Ý chính rất dễ nhớ."],
+      ["It was only four words long: clean hospitals {reduce} deaths.", "Nó chỉ dài bốn từ: bệnh viện sạch làm giảm số người chết."],
+      ["Even in peacetime, young soldiers in Britain died at two times the {rate} of other young men.", "Ngay cả thời bình, lính trẻ ở Anh có tỷ lệ tử vong gấp đôi thanh niên khác."],
+      ["Her advice was simple: the army could {reduce} it with better buildings and cleaner water.", "Lời khuyên của bà rất đơn giản: quân đội có thể giảm nó bằng nhà ở tốt hơn và nước sạch hơn."],
+      ["In 1858, she became the first woman in the Royal Statistical Society.", "Năm 1858, bà là phụ nữ đầu tiên vào Hội Thống kê Hoàng gia."],
+      ["In 1860, she opened a school for nurses at St Thomas’ Hospital in London, and her {knowledge} went around the world with them.", "Năm 1860, bà mở trường y tá ở bệnh viện St Thomas tại London, và kiến thức của bà theo họ đi khắp thế giới."]
+    ],
+    [
+      ["Today, a nurse gives her hands a {wash} before and after every {patient}, many times {per} day.", "Ngày nay, y tá rửa tay trước và sau mỗi bệnh nhân, nhiều lần mỗi ngày."],
+      ["A little {soap} can {prevent} more {illness} than many medicines.", "Một chút xà phòng có thể ngăn nhiều bệnh hơn nhiều loại thuốc."],
+      ["And in a good hospital or a good factory, people still {collect} numbers, so much {per} hour and so much {per} day.", "Và trong một bệnh viện tốt hay một nhà máy tốt, người ta vẫn thu thập số liệu, bao nhiêu mỗi giờ và bao nhiêu mỗi ngày."],
+      ["When the numbers are bad, the right {response} is to act {immediately}.", "Khi số liệu xấu, phản ứng đúng là hành động ngay."],
+      ["And if nobody reads your table, make a flower.", "Và nếu không ai đọc bảng số của bạn, hãy vẽ một bông hoa."]
     ]
   ],
-  gloss: { nurse: 'y tá', nurses: 'y tá', wounded: 'bị thương', wounds: 'vết thương', terrible: 'tồi tệ, khủng khiếp', rats: 'con chuột', practical: 'thực tế, thiết thực', pipes: 'đường ống', statistics: 'thống kê', statistical: 'thống kê', battle: 'trận đánh', peacetime: 'thời bình', infection: 'sự nhiễm khuẩn', society: 'hội', 'nightingale’s': 'của Nightingale', 'people’s': 'của mọi người', forever: 'mãi mãi', size: 'kích thước' },
+  gloss: { 'nurse': 'y tá', 'nurses': 'y tá', 'wounded': 'bị thương', 'wounds': 'vết thương', 'terrible': 'tồi tệ, khủng khiếp', 'rats': 'con chuột', 'practical': 'thực tế, thiết thực', 'pipes': 'đường ống', 'statistical': 'thống kê', 'battle': 'trận đánh', 'peacetime': 'thời bình', 'society': 'hội', 'people’s': 'của mọi người', 'size': 'kích thước' },
   grammar: [
     ['past-simple', 'She collected data about every death'],
     ['past-continuous', 'Britain was at war with Russia'],
@@ -104,6 +114,6 @@ EI.reading({
     { t: 'MacTutor History of Mathematics (University of St Andrews) — Florence Nightingale', u: 'https://mathshistory.st-andrews.ac.uk/Biographies/Nightingale/' },
     { t: 'Discover Magazine — Florence Nightingale Overcame the Limits Set on Victorian Women', u: 'https://web.archive.org/web/20250723193522/https://www.discovermagazine.com/the-sciences/florence-nightingale-overcame-the-limits-set-on-victorian-women' }
   ],
-  note: 'MacTutor: sinh 12/5/1820 tại Florence; năm 1840 xin học toán, cha mẹ lúc đầu phản đối, sau có thầy dạy; đến Scutari 4/11/1854 cùng 38 y tá; tỷ lệ tử vong trong bệnh viện 42,7% tháng 2/1855, xuống 2,2% vào mùa xuân; tháng 1/1855: 2.761 chết vì bệnh lây, 83 vì vết thương; năm 1856 lính 20–35 tuổi có tỷ lệ tử vong gấp đôi dân thường; biểu đồ “coxcomb”; năm 1858 là nữ hội viên đầu tiên của Royal Statistical Society; trường y tá ở St Thomas’s năm 1860; khoảng 200 sách, báo cáo; mất 13/8/1910, 90 tuổi. Discover: bệnh viện thiếu tiếp tế, quá tải, đầy chuột, chấy rận, nước thải; nhiều lính chết vì bệnh hơn vết thương; bà và 38 y tá dọn phòng, kiếm thức ăn, xà phòng, băng, thuốc, giường sạch, quần áo; năm 1855 Thủ tướng Palmerston cử Ủy ban Vệ sinh, làm sạch cống, quét vôi tường; biệt danh “Lady with the Lamp” đến từ các bài báo của phóng viên chiến trường; làm việc với William Farr; tin rằng hình vẽ thuyết phục hơn bảng số. Bài viết “một nhóm chuyên gia” cho Ủy ban Vệ sinh. Câu “trong 1856… nhà ở tốt hơn và nước sạch hơn” là cách nói đơn giản hóa từ việc bà làm ở Ủy ban Hoàng gia về sức khỏe quân đội (MacTutor), không phải lời trích. Kiến thức phổ thông: rửa tay bằng xà phòng phòng bệnh; y tá rửa tay trước và sau khi chạm vào bệnh nhân; bệnh viện theo dõi tỷ lệ nhiễm khuẩn.',
+  note: 'RETOLD 2026-12-26: kể lại thành chuyện từ các nguồn đã ghi, không thêm chi tiết ngoài nguồn. MacTutor: sinh 12/5/1820 tại Florence; năm 1840 xin học toán, cha mẹ lúc đầu phản đối, sau có thầy dạy; đến Scutari 4/11/1854 cùng 38 y tá; tỷ lệ tử vong trong bệnh viện 42,7% tháng 2/1855, xuống 2,2% vào mùa xuân; tháng 1/1855: 2.761 chết vì bệnh lây, 83 vì vết thương; năm 1856 lính 20–35 tuổi có tỷ lệ tử vong gấp đôi dân thường; biểu đồ “coxcomb”; năm 1858 là nữ hội viên đầu tiên của Royal Statistical Society; trường y tá ở St Thomas’s năm 1860; khoảng 200 sách, báo cáo; mất 13/8/1910, 90 tuổi. Discover: bệnh viện thiếu tiếp tế, quá tải, đầy chuột, chấy rận, nước thải; nhiều lính chết vì bệnh hơn vết thương; bà và 38 y tá dọn phòng, kiếm thức ăn, xà phòng, băng, thuốc, giường sạch, quần áo; năm 1855 Thủ tướng Palmerston cử Ủy ban Vệ sinh, làm sạch cống, quét vôi tường; biệt danh “Lady with the Lamp” đến từ các bài báo của phóng viên chiến trường; làm việc với William Farr; tin rằng hình vẽ thuyết phục hơn bảng số. Bài viết “một nhóm chuyên gia” cho Ủy ban Vệ sinh. Câu “trong 1856… nhà ở tốt hơn và nước sạch hơn” là cách nói đơn giản hóa từ việc bà làm ở Ủy ban Hoàng gia về sức khỏe quân đội (MacTutor), không phải lời trích. Kiến thức phổ thông: rửa tay bằng xà phòng phòng bệnh; y tá rửa tay trước và sau khi chạm vào bệnh nhân; bệnh viện theo dõi tỷ lệ nhiễm khuẩn.',
   verified: '2026-11-14'
 });

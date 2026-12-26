@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p2-24', level: 'A2', pass: 2, n: 24,
+  id: 'a2-p2-24', level: 'A2', pass: 2, n: 24, rev: 2,
   title: 'Puffing Billy',
   image: { q: 'Hubert Cecil Booth', auto: true },
   topic: 'engineering', era: '1901–1902', year: 1901, region: 'England',
@@ -7,68 +7,75 @@ EI.reading({
   targets: ['carpet', 'noise', 'noisy', 'celebrate', 'parking', 'blow', 'brush', 'petrol', 'gas', 'complain', 'awful', 'crazy', 'lovely', 'home', 'arrangement', 'arrange', 'attend', 'need', 'after', 'nowhere', 'good', 'close', 'as'],
   text: [
     [
-      ["Before 1901, people cleaned a {carpet} with a {brush}, or they took it outside and hit it.", "Trước năm 1901, người ta làm sạch thảm bằng bàn chải, hoặc mang thảm ra ngoài và đập."],
-      ["It was hard work, and the dust went into the air and came back down again.", "Đó là việc vất vả, và bụi bay vào không khí rồi lại rơi xuống."],
-      ["There was a real {need} for a better way.", "Thực sự cần có một cách tốt hơn."]
+      ["How did people clean a {carpet} before 1901?", "Trước năm 1901, người ta làm sạch thảm bằng cách nào?"],
+      ["They used a {brush}, or they carried it outside and hit it.", "Họ dùng bàn chải, hoặc mang nó ra ngoài mà đập."],
+      ["The dust went up into the air, danced a little in the sun, and came down again on everything.", "Bụi bay lên không trung, nhảy múa một chút trong nắng, rồi rơi xuống mọi thứ."],
+      ["There was a real {need} for a better way.", "Rất cần một cách tốt hơn."]
     ],
     [
-      ["In 1901, a young English engineer, Hubert Cecil Booth, {attended=attend} a show in London.", "Năm 1901, một kỹ sư trẻ người Anh, Hubert Cecil Booth, đến xem một buổi trình diễn ở London."],
-      ["An American inventor was showing a machine for {carpets=carpet}.", "Một nhà phát minh người Mỹ đang giới thiệu một cỗ máy dành cho thảm."],
+      ["In that year, a young engineer, Hubert Cecil Booth, went to {attend} a show in London.", "Năm đó, một kỹ sư trẻ, Hubert Cecil Booth, tới dự một buổi trình diễn ở London."],
+      ["An American inventor was showing a machine for {carpets=carpet}.", "Một nhà phát minh người Mỹ đang giới thiệu một cái máy cho thảm."],
       ["It used air to {blow} the dust out of them.", "Nó dùng không khí để thổi bụi ra khỏi thảm."],
-      ["But the machine just {blew=blow} the dust around, and a lot of it landed on the {carpets=carpet} again.", "Nhưng cỗ máy chỉ thổi bụi bay khắp nơi, và nhiều bụi lại rơi xuống thảm."],
-      ["Booth said to the inventor: “Why not suck the dust out?”", "Booth nói với nhà phát minh: “Sao không hút bụi ra?”"],
-      ["The inventor thought that the idea was {crazy}: he said that it was not possible, and he walked away.", "Nhà phát minh cho rằng ý tưởng đó thật điên rồ: ông nói điều đó không thể, rồi bỏ đi."]
+      ["It was very strong, and a big cloud of dust went up, and then it landed on the {carpets=carpet} again.", "Nó rất mạnh, và một đám bụi lớn bay lên, rồi lại rơi xuống thảm."],
+      ["Booth asked the inventor a question: “Why not suck the dust out?”", "Booth hỏi nhà phát minh một câu: “Sao không hút bụi ra?”"],
+      ["The inventor thought that the idea was {crazy}.", "Nhà phát minh cho đó là ý điên rồ."],
+      ["It was not possible, he said, and he walked away.", "Ông nói điều đó không thể, và bỏ đi."]
     ],
     [
-      ["{After} he saw the American machine, Booth started to test his idea.", "Sau khi xem cỗ máy của người Mỹ, Booth bắt đầu thử ý tưởng của mình."],
-      ["The story says that at a meal with friends, he put a handkerchief over his mouth and sucked air through it from a chair.", "Chuyện kể rằng trong một bữa ăn với bạn bè, ông đặt chiếc khăn tay lên miệng và hút không khí qua nó từ một chiếc ghế."],
-      ["He almost could not breathe, but the dust stayed on the handkerchief.", "Ông suýt không thở được, nhưng bụi đọng lại trên chiếc khăn."],
-      ["His friends probably thought that he was {crazy}, but the idea worked.", "Có lẽ bạn bè nghĩ ông bị điên, nhưng ý tưởng đã thành công."],
-      ["On August 30, 1901, he got a patent for his vacuum cleaner.", "Ngày 30 tháng 8 năm 1901, ông được cấp bằng sáng chế cho chiếc máy hút bụi của mình."]
+      ["But Booth could not forget it.", "Nhưng Booth không quên được."],
+      ["The story says that he had dinner with friends soon {after} the show.", "Chuyện kể rằng ít lâu sau buổi trình diễn, ông ăn tối với bạn bè."],
+      ["He put his handkerchief on a chair, put his mouth on it, and sucked.", "Ông đặt khăn tay lên một chiếc ghế, áp miệng vào, và hút."],
+      ["He almost could not breathe.", "Ông suýt không thở được."],
+      ["His friends probably thought that he was {crazy}, too.", "Có lẽ bạn bè cũng nghĩ ông điên."],
+      ["Then he looked at the handkerchief: it was full of dust.", "Rồi ông nhìn chiếc khăn: nó đầy bụi."],
+      ["On August 30, 1901, he got a patent for his vacuum cleaner.", "Ngày 30 tháng 8 năm 1901, ông nhận bằng sáng chế cho chiếc máy hút bụi của mình."]
     ],
     [
-      ["His first machine was very big, and people called it “Puffing Billy.”", "Chiếc máy đầu tiên của ông rất to, và người ta gọi nó là “Puffing Billy”."],
-      ["It had a {petrol} engine, and horses pulled it through the streets.", "Nó có động cơ chạy xăng, và ngựa kéo nó đi qua các con phố."],
-      ["{Petrol} is a British word; in American English, it is {gas}.", "Petrol là từ của tiếng Anh-Anh; trong tiếng Anh-Mỹ, đó là gas."],
-      ["There was {nowhere} inside a house for a machine like that.", "Trong nhà không có chỗ nào cho một cỗ máy như thế."],
-      ["{As} it was too big to go into a building, Booth left it outside, {close} to the door.", "Vì nó quá to để vào trong tòa nhà, Booth để nó bên ngoài, gần cửa ra vào."],
-      ["{Parking} the machine and the horses was not easy in the busy streets of London.", "Đỗ cỗ máy và đàn ngựa không hề dễ trên những con phố đông đúc của London."],
-      ["Then his men put long pipes through the windows into the rooms, {as} the machine could only get {close} to the building.", "Rồi người của ông luồn những ống dài qua cửa sổ vào các phòng, vì bản thân cỗ máy chỉ có thể đến gần tòa nhà."]
+      ["It was not a small thing for the cupboard.", "Nó không phải món đồ nhỏ để cất trong tủ."],
+      ["It had a {petrol} engine, and horses pulled it through the streets.", "Nó có động cơ xăng, và ngựa kéo nó qua các con phố."],
+      ["({Petrol} is a British word; in American English, it is {gas}.)", "(Petrol là từ của người Anh; trong tiếng Anh-Mỹ, đó là gas.)"],
+      ["People called it “Puffing Billy.”", "Người ta gọi nó là “Puffing Billy”, Billy phì phò."],
+      ["{As} it was too big to go into a building, Booth left it outside, {close} to the door.", "Vì nó quá to để vào trong nhà, Booth để nó bên ngoài, gần cửa."],
+      ["His men came {as} {close} to the house {as} they could.", "Người của ông tới gần ngôi nhà hết mức có thể."],
+      ["{Parking} a machine and horses in the busy streets of London was not easy.", "Đỗ một cái máy cùng với ngựa trên những con phố đông đúc ở London không dễ."],
+      ["There was {nowhere} else in the world where you could see a thing like that.", "Không nơi nào khác trên thế giới bạn có thể thấy một thứ như vậy."],
+      ["Then his men put long pipes through the windows, and the dust of many years went out of the house.", "Rồi người của ông luồn những ống dài qua cửa sổ, và bụi của bao nhiêu năm đi ra khỏi nhà."],
+      ["The {arrangement} was simple: Booth’s company did not sell the machine; it sold a cleaning service.", "Cách làm rất đơn giản: công ty của Booth không bán máy; nó bán dịch vụ làm sạch."],
+      ["The {gas} engine worked hard, and the horses waited.", "Động cơ xăng chạy hết sức, còn lũ ngựa thì đứng chờ."],
+      ["In one night, two machines took about half a ton of dust out of one big shop.", "Trong một đêm, hai cái máy hút khoảng nửa tấn bụi ra khỏi một cửa hàng lớn."],
+      ["The machines were very {noisy}.", "Những cái máy rất ồn."],
+      ["It was an {awful} {noise}, and some people {complained=complain}.", "Đó là tiếng ồn kinh khủng, và vài người phàn nàn."]
     ],
     [
-      ["The {arrangement} with the people who paid was {simple}: Booth’s company did not sell the machine; it sold a cleaning service.", "Thỏa thuận với những người trả tiền rất đơn giản: công ty của Booth không bán máy; họ bán dịch vụ làm sạch."],
-      ["In one night, two machines took about half a ton of dust out of the {carpets=carpet} of a big shop.", "Trong một đêm, hai cỗ máy hút khoảng nửa tấn bụi ra khỏi thảm của một cửa hàng lớn."],
-      ["But the {gas} engine made an {awful} {noise}.", "Nhưng động cơ chạy xăng gây ra tiếng ồn kinh khủng."],
-      ["The machines were very {noisy}, and some people {complained=complain}.", "Các cỗ máy rất ồn, và một số người đã phàn nàn."]
+      ["In 1902, Britain {celebrated=celebrate} a new king, Edward VII.", "Năm 1902, nước Anh ăn mừng vị vua mới, Edward VII."],
+      ["Many important guests were going to {attend}, and there was a {lovely} blue {carpet} in Westminster Abbey, right under the throne.", "Nhiều vị khách quan trọng sẽ tới dự, và trong Tu viện Westminster có một tấm thảm xanh tuyệt đẹp, ngay dưới ngai vàng."],
+      ["It had to be perfect, so somebody made an {arrangement} with Booth.", "Nó phải thật hoàn hảo, nên có người thỏa thuận với Booth."],
+      ["Booth had to {arrange} it quickly, so Billy came, made a lot of {noise}, and left.", "Booth phải thu xếp thật nhanh, nên Billy tới, làm ầm ĩ một trận, rồi đi."],
+      ["The {carpet} looked {lovely} again.", "Tấm thảm lại đẹp như mới."],
+      ["{After} that, every rich family in Britain wanted his service, and so did leaders in France, Russia and Turkey.", "Sau đó, gia đình giàu có nào ở Anh cũng muốn dùng dịch vụ của ông, và cả các nhà lãnh đạo ở Pháp, Nga và Thổ Nhĩ Kỳ."]
     ],
     [
-      ["In 1902, Britain {celebrated=celebrate} the coronation of a new {king}, Edward VII, at Westminster Abbey.", "Năm 1902, nước Anh tổ chức lễ đăng quang của một vị vua mới, Edward VII, tại Tu viện Westminster."],
-      ["Many important guests were going to {attend}, so the {church} had to be very clean.", "Nhiều vị khách quan trọng sẽ đến dự, nên nhà thờ phải thật sạch."],
-      ["There was a {lovely} blue {carpet} under the throne, and Booth made an {arrangement} to clean it with Puffing Billy.", "Có một tấm thảm xanh lam rất đẹp dưới ngai vàng, và Booth thỏa thuận làm sạch nó bằng Puffing Billy."],
-      ["The {carpet} looked {lovely} again.", "Tấm thảm lại trông thật đẹp."],
-      ["{After} the coronation, rich families in Britain wanted his service, and so did {leaders=leader} in France, Russia and Turkey.", "Sau lễ đăng quang, các gia đình giàu có ở Anh muốn dùng dịch vụ của ông, và cả các nhà lãnh đạo ở Pháp, Nga và Thổ Nhĩ Kỳ cũng vậy."]
+      ["The machine also did a lot of {good} for health.", "Cái máy còn rất có ích cho sức khỏe."],
+      ["In a big building in London, the Crystal Palace, many soldiers were ill.", "Trong một tòa nhà lớn ở London, Cung điện Pha lê, nhiều người lính bị bệnh."],
+      ["The dust had {nowhere} to go, and the men breathed it day and night.", "Bụi không có chỗ nào thoát, và họ hít nó cả ngày lẫn đêm."],
+      ["The machines took out 23 tons of it.", "Những cái máy hút ra 23 tấn bụi."],
+      ["Then the soldiers’ health got better.", "Rồi sức khỏe của những người lính khá lên."],
+      ["Dust is not only {awful} to look at; there are bacteria in it.", "Bụi không chỉ xấu xí; trong đó còn có vi khuẩn."],
+      ["So a clean floor was for the {good} of everybody.", "Vì vậy sàn nhà sạch là vì lợi ích của mọi người."]
     ],
     [
-      ["Booth’s machine also did a lot of {good} for health.", "Cỗ máy của Booth cũng mang lại nhiều lợi ích cho sức khỏe."],
-      ["The dust in old {carpets=carpet} was {awful}: scientists found dangerous bacteria in it.", "Bụi trong thảm cũ thật kinh khủng: các nhà khoa học tìm thấy vi khuẩn nguy hiểm trong đó."],
-      ["At the Crystal Palace in London, many soldiers were ill, and the machines took out 23 tons of dust there.", "Ở Cung điện Pha lê tại London, nhiều binh lính bị bệnh, và các cỗ máy đã hút ra 23 tấn bụi ở đó."],
-      ["Then the soldiers’ health got better, so the cleaning was for the {good} of everybody.", "Rồi sức khỏe của binh lính tốt lên, nên việc làm sạch là vì lợi ích của mọi người."],
-      ["In 1901, a cleaner like that was {nowhere} else in the world.", "Năm 1901, không nơi nào khác trên thế giới có một máy làm sạch như vậy."]
-    ],
-    [
-      ["Later, his machines became smaller and cheaper, and his company made cleaners for {home} use, with the name Goblin.", "Về sau, máy của ông nhỏ hơn và rẻ hơn, và công ty của ông làm máy hút bụi dùng trong nhà, mang tên Goblin."],
-      ["But in {home} cleaning, the American company Hoover became more famous.", "Nhưng ở mảng máy hút bụi gia đình, công ty Mỹ Hoover trở nên nổi tiếng hơn."],
-      ["Booth was a busy engineer in other ways too: he also built plans for big Ferris wheels and bridges.", "Booth còn là một kỹ sư bận rộn ở những lĩnh vực khác: ông cũng lập bản thiết kế những vòng đu quay Ferris lớn và những cây cầu."],
-      ["Today, we do not {need} horses to clean a {carpet}, and we can {arrange} our cleaning in five minutes.", "Ngày nay, chúng ta không cần ngựa để làm sạch thảm, và có thể thu xếp việc dọn dẹp trong năm phút."],
-      ["In 2018, Google {celebrated=celebrate} his birthday with a special picture on its main page.", "Năm 2018, Google kỷ niệm ngày sinh của ông bằng một hình vẽ đặc biệt trên trang chủ."],
-      ["And there is no {need} to find {parking} for your cleaner in the street.", "Và cũng chẳng cần tìm chỗ đỗ ngoài phố cho máy hút bụi của bạn."],
-      ["People still {complain} that vacuum cleaners are {noisy}, but the {noise} is much smaller than Puffing Billy’s.", "Người ta vẫn phàn nàn rằng máy hút bụi ồn, nhưng tiếng ồn nhỏ hơn nhiều so với Puffing Billy."],
-      ["Some people still like to {brush} a small {carpet} by hand, but most of us choose the machine.", "Một số người vẫn thích chải tay một tấm thảm nhỏ, nhưng phần lớn chúng ta chọn máy."],
-      ["So next time you clean the floor, remember the man who did not {blow} the dust away.", "Vậy lần tới khi bạn lau sàn, hãy nhớ đến người đàn ông đã không thổi bụi đi."],
-      ["Think of him when you {arrange} your chairs, too: he sucked the dust in.", "Hãy nghĩ đến ông cả khi bạn sắp xếp lại ghế: ông đã hút bụi vào."]
+      ["Later, the machines became smaller, and there was a cleaner for {home} use.", "Về sau, máy nhỏ dần, và có máy hút bụi dùng trong nhà."],
+      ["Another company, Hoover, became more famous with it, but the idea was Booth’s.", "Một công ty khác, Hoover, nổi tiếng hơn nhờ nó, nhưng ý tưởng là của Booth."],
+      ["Today, there is no {need} for horses.", "Ngày nay, không cần ngựa nữa."],
+      ["Some people still love their old {brush}, but most of us have a machine.", "Vài người vẫn thích cây bàn chải cũ, nhưng hầu hết chúng ta có máy."],
+      ["We {complain} that our cleaner is {noisy}, but the {noise} is much smaller than Puffing Billy’s.", "Ta phàn nàn rằng máy hút bụi của mình ồn, nhưng tiếng ồn đó nhỏ hơn nhiều so với Puffing Billy."],
+      ["You can clean your {home} in ten minutes, and nobody has to find {parking} in the street.", "Bạn có thể dọn nhà trong mười phút, và không ai phải tìm chỗ đỗ ngoài đường."],
+      ["Then you {arrange} the chairs again, and that is it.", "Rồi bạn xếp lại ghế, và thế là xong."],
+      ["So when the floor is clean, {celebrate} a little, and remember the man who did not {blow} the dust away.", "Vậy khi sàn nhà đã sạch, hãy ăn mừng một chút, và nhớ tới người đàn ông không thổi bụi đi."],
+      ["And if somebody says that your idea is {crazy}, ask for a handkerchief.", "Và nếu có người nói ý tưởng của bạn điên rồ, hãy xin một chiếc khăn tay."]
     ]
   ],
-  gloss: { dust: 'bụi', engineer: 'kỹ sư', inventor: 'nhà phát minh', suck: 'hút', sucked: 'hút', handkerchief: 'khăn tay', patent: 'bằng sáng chế', vacuum: 'chân không (vacuum cleaner: máy hút bụi)', cleaner: 'máy làm sạch', cleaners: 'máy hút bụi', engine: 'động cơ', horses: 'ngựa', pipes: 'ống', service: 'dịch vụ', ton: 'tấn', tons: 'tấn', coronation: 'lễ đăng quang', abbey: 'tu viện', throne: 'ngai vàng', bacteria: 'vi khuẩn', dangerous: 'nguy hiểm', soldiers: 'binh lính', 'soldiers’': 'của binh lính', palace: 'cung điện', crystal: 'pha lê', bridges: 'cây cầu', puffing: 'phì phò (khói)' },
+  gloss: { 'dust': 'bụi', 'engineer': 'kỹ sư', 'inventor': 'nhà phát minh', 'suck': 'hút', 'sucked': 'hút', 'handkerchief': 'khăn tay', 'patent': 'bằng sáng chế', 'vacuum': 'chân không (vacuum cleaner: máy hút bụi)', 'cleaner': 'máy làm sạch', 'engine': 'động cơ', 'horses': 'ngựa', 'pipes': 'ống', 'service': 'dịch vụ', 'ton': 'tấn', 'tons': 'tấn', 'abbey': 'tu viện', 'throne': 'ngai vàng', 'bacteria': 'vi khuẩn', 'soldiers': 'binh lính', 'soldiers’': 'của binh lính', 'palace': 'cung điện', 'crystal': 'pha lê', 'puffing': 'phì phò (khói)' },
   grammar: [
     ['past-continuous', 'An American inventor was showing a machine for carpets'],
     ['linking', 'As it was too big to go into a building, Booth left it outside'],
@@ -108,6 +115,6 @@ EI.reading({
     { t: 'Adam Smith Institute — Cutting housework time', u: 'https://www.adamsmith.org/blog/cutting-housework-time' },
     { t: 'The Independent (via inkl) — Hubert Cecil Booth: British engineer…', u: 'https://inkl.com/news/hubert-cecil-booth-british-engineer-revolutionised-cleaning-by-sucking-up-dust-with-his-mouth' }
   ],
-  note: 'History.com: Booth dự một buổi trình diễn ở London của máy làm sạch thảm do Mỹ chế tạo, chạy xăng, dùng khí nén thổi bụi; Booth hỏi sao không hút bụi, nhà phát minh nói không thể và bỏ đi; Booth thử bằng cách đặt vải lọc lên miệng hút bụi từ ghế, suýt sặc; bằng sáng chế ngày 30/8/1901; “Puffing Billy” đặt trên xe ngựa, động cơ xăng ồn; đỗ ngoài phố đông, luồn ống dài vào một cửa hàng lớn; “hai máy… hút nửa tấn bụi khỏi thảm” của một cửa hàng trong một đêm; làm sạch tấm “thảm đăng quang” màu xanh dưới ngai ở Tu viện Westminster trước lễ đăng quang của Edward VII (1902); sau đó các gia đình giàu ở Anh và nguyên thủ Pháp, Nga, Thổ Nhĩ Kỳ có nhu cầu. Science Museum Group: công ty B.V.C. thành lập năm 1901; máy đầu tiên chạy xăng, phục vụ dịch vụ làm sạch thương mại, không bán cho gia đình; đỗ ngoài tòa nhà và luồn ống hút vào; bụi chứa vi khuẩn như bạch hầu; hút 23 tấn bụi ở Cung điện Pha lê khi binh lính bị dịch sốt phát ban, sức khỏe họ cải thiện; trước 1915 máy nhỏ hơn, rẻ hơn; sau Thế chiến I làm máy gia dụng nhãn Goblin. Adam Smith Institute: máy Mỹ thổi bụi; Booth hút qua khăn tay bằng miệng; máy quá to để vào tòa nhà, động cơ xăng, ngựa kéo; dùng ở Tu viện Westminster; mất thị trường gia dụng vào tay Hoover; ông cũng thiết kế vòng đu quay Ferris, cầu treo, động cơ tàu chiến. The Independent (inkl): nhà phát minh Mỹ trình diễn ở một nhà hát London năm 1901; khăn tay trên miệng, “bạn cùng bàn ăn” nghĩ gì không rõ; máy bị phàn nàn vì ồn; ống luồn qua cửa sổ. Giai thoại chiếc khăn tay trong bữa ăn được ghi là “chuyện kể”. Independent: Google Doodle đánh dấu kỷ niệm 147 năm ngày sinh của ông (sinh 1871 theo Science Museum Group, tức năm 2018). Kiến thức phổ thông: trước đó người ta làm sạch thảm bằng bàn chải hoặc mang ra đập; nhiều khách quan trọng dự lễ đăng quang; “petrol” (Anh) = “gas” (Mỹ). Câu “bạn bè có lẽ nghĩ ông điên” là suy đoán của bài, dựa trên ý của nguồn rằng không rõ bạn cùng bàn nghĩ gì.',
+  note: 'RETOLD 2026-12-26: kể lại thành chuyện từ các nguồn đã ghi, không thêm chi tiết ngoài nguồn. History.com: Booth dự một buổi trình diễn ở London của máy làm sạch thảm do Mỹ chế tạo, chạy xăng, dùng khí nén thổi bụi; Booth hỏi sao không hút bụi, nhà phát minh nói không thể và bỏ đi; Booth thử bằng cách đặt vải lọc lên miệng hút bụi từ ghế, suýt sặc; bằng sáng chế ngày 30/8/1901; “Puffing Billy” đặt trên xe ngựa, động cơ xăng ồn; đỗ ngoài phố đông, luồn ống dài vào một cửa hàng lớn; “hai máy… hút nửa tấn bụi khỏi thảm” của một cửa hàng trong một đêm; làm sạch tấm “thảm đăng quang” màu xanh dưới ngai ở Tu viện Westminster trước lễ đăng quang của Edward VII (1902); sau đó các gia đình giàu ở Anh và nguyên thủ Pháp, Nga, Thổ Nhĩ Kỳ có nhu cầu. Science Museum Group: công ty B.V.C. thành lập năm 1901; máy đầu tiên chạy xăng, phục vụ dịch vụ làm sạch thương mại, không bán cho gia đình; đỗ ngoài tòa nhà và luồn ống hút vào; bụi chứa vi khuẩn như bạch hầu; hút 23 tấn bụi ở Cung điện Pha lê khi binh lính bị dịch sốt phát ban, sức khỏe họ cải thiện; trước 1915 máy nhỏ hơn, rẻ hơn; sau Thế chiến I làm máy gia dụng nhãn Goblin. Adam Smith Institute: máy Mỹ thổi bụi; Booth hút qua khăn tay bằng miệng; máy quá to để vào tòa nhà, động cơ xăng, ngựa kéo; dùng ở Tu viện Westminster; mất thị trường gia dụng vào tay Hoover; ông cũng thiết kế vòng đu quay Ferris, cầu treo, động cơ tàu chiến. The Independent (inkl): nhà phát minh Mỹ trình diễn ở một nhà hát London năm 1901; khăn tay trên miệng, “bạn cùng bàn ăn” nghĩ gì không rõ; máy bị phàn nàn vì ồn; ống luồn qua cửa sổ. Giai thoại chiếc khăn tay trong bữa ăn được ghi là “chuyện kể”. Independent: Google Doodle đánh dấu kỷ niệm 147 năm ngày sinh của ông (sinh 1871 theo Science Museum Group, tức năm 2018). Kiến thức phổ thông: trước đó người ta làm sạch thảm bằng bàn chải hoặc mang ra đập; nhiều khách quan trọng dự lễ đăng quang; “petrol” (Anh) = “gas” (Mỹ). Câu “bạn bè có lẽ nghĩ ông điên” là suy đoán của bài, dựa trên ý của nguồn rằng không rõ bạn cùng bàn nghĩ gì.',
   verified: '2026-11-14'
 });

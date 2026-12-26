@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p2-02', level: 'A2', pass: 2, n: 2,
+  id: 'a2-p2-02', level: 'A2', pass: 2, n: 2, rev: 2,
   title: 'The Princess and the Golden Fork',
   image: { q: 'antique silver fork', auto: true },
   topic: 'history', era: 'Middle Ages · 1004–1700s', year: 1004, region: 'Italy',
@@ -7,66 +7,66 @@ EI.reading({
   targets: ['fork', 'knife', 'spoon', 'plate', 'bowl', 'manner', 'polite', 'lady', 'church', 'guest', 'invitation', 'invite', 'behave', 'behavior', 'traditional', 'tradition', 'fashion', 'typical', 'formal', 'rather', 'ancient', 'surprised', 'gold', 'silver'],
   text: [
     [
-      ["Today, if you go to a {formal} dinner in Europe, you may see three {forks=fork} next to your {plate}.", "Ngày nay, nếu bạn đến một bữa tối trang trọng ở châu Âu, bạn có thể thấy ba chiếc nĩa bên cạnh đĩa của mình."],
-      ["But for hundreds of years, many Europeans thought that the {fork} was a {strange} and even a bad thing.", "Nhưng trong hàng trăm năm, nhiều người châu Âu nghĩ chiếc nĩa là một thứ kỳ lạ, thậm chí xấu."],
-      ["This is the story of how the {fork} came to their tables, and it starts with a young {lady} and a {gold} {fork}.", "Đây là câu chuyện chiếc nĩa đến với bàn ăn của họ, và nó bắt đầu với một cô gái trẻ và một chiếc nĩa bằng vàng."]
+      ["In 1004, a young {lady} from Byzantium came to Venice to marry the son of the ruler.", "Năm 1004, một tiểu thư trẻ từ Byzantium tới Venice để cưới con trai của người cai trị."],
+      ["Everybody ate in the usual way, with a {knife}, a {spoon} and ten fingers.", "Mọi người ăn theo cách thường ngày, với dao, thìa và mười ngón tay."],
+      ["The new {lady} had something small, made of {gold}.", "Cô tiểu thư mới tới có một thứ nhỏ, làm bằng vàng."],
+      ["It was a {fork}.", "Đó là một chiếc nĩa."],
+      ["This is the story of how the {fork} came to their tables, and it was not a quick story.", "Đây là câu chuyện chiếc nĩa đến với bàn ăn của họ, và chuyện đó không hề nhanh."]
     ],
     [
-      ["The table {fork} probably comes from the Byzantine Empire, in the east of Europe, and it may even go back to {ancient} Greece.", "Chiếc nĩa ăn có lẽ đến từ Đế quốc Byzantine ở phía đông châu Âu, và có thể còn có từ thời Hy Lạp cổ đại."],
-      ["By the year 400, rich people in Byzantium ate with {forks=fork}.", "Đến khoảng năm 400, người giàu ở Byzantium đã ăn bằng nĩa."],
-      ["Byzantium was the name of an {ancient} Greek city, and later people used it for the {whole} empire.", "Byzantium là tên một thành phố Hy Lạp cổ, và về sau người ta dùng tên này cho cả đế quốc."],
-      ["In the west of Europe, people ate with their {fingers=finger}, a {knife} and a {spoon}.", "Ở phía tây châu Âu, người ta ăn bằng ngón tay, một con dao và một cái thìa."],
-      ["That was the {traditional} way to eat there.", "Đó là cách ăn truyền thống ở đó."]
+      ["Her name was Maria Argyropoulina, and in her city, nobody was {surprised} by a {fork}.", "Tên cô là Maria Argyropoulina, và ở thành phố của cô, chẳng ai ngạc nhiên vì một chiếc nĩa."],
+      ["Rich people in Byzantium had used it for about 600 years, and it perhaps came from {ancient} Greece.", "Người giàu ở Byzantium đã dùng nó khoảng 600 năm, và có lẽ nó đến từ Hy Lạp cổ đại."],
+      ["But this was the west of Europe, and here you ate with your hands.", "Nhưng đây là tây Âu, và ở đây người ta ăn bằng tay."],
+      ["That was the {traditional} way to eat there.", "Đó là cách ăn truyền thống ở đó."],
+      ["She brought {gold} {forks=fork} with her to Venice, and she did not want to eat like the others.", "Cô mang nĩa vàng tới Venice, và không muốn ăn như những người khác."],
+      ["People at the court were {surprised}, because they ate with their hands.", "Người trong triều ngạc nhiên, vì họ ăn bằng tay."],
+      ["A man of the {church}, Peter Damian, wrote about her, and he did not like her {behavior}.", "Một người của nhà thờ, Peter Damian, viết về cô, và ông không thích cách cư xử của cô."],
+      ["He said that her {fork} showed vanity: she thought too much about herself.", "Ông nói chiếc nĩa cho thấy cô phù phiếm: cô nghĩ quá nhiều về bản thân."],
+      ["Later, other men of the {church} said that it looked like the tool of the devil.", "Về sau, những người khác của nhà thờ nói nó giống dụng cụ của quỷ."],
+      ["We know this story only from Peter Damian’s writing, so perhaps the {lady} was only hungry.", "Ta chỉ biết chuyện này qua bài viết của Peter Damian, nên có lẽ cô tiểu thư chỉ đói thôi."]
     ],
     [
-      ["In 1004, a Byzantine {lady} named Maria Argyropoulina {married=marry} Giovanni Orseolo, the son of the ruler of Venice.", "Năm 1004, một quý cô Byzantine tên Maria Argyropoulina kết hôn với Giovanni Orseolo, con trai người cai trị Venice."],
-      ["She brought {gold} {forks=fork} with her to Venice, and she ate with them.", "Cô mang theo những chiếc nĩa vàng đến Venice, và cô ăn bằng chúng."],
-      ["People at the court were {surprised}, because they ate with their hands.", "Mọi người trong triều đình rất ngạc nhiên, vì họ ăn bằng tay."],
-      ["A man of the {church}, Peter Damian, wrote about her, and he did not like her {behavior}.", "Một người của nhà thờ, Peter Damian, đã viết về cô, và ông không thích cách cư xử của cô."],
-      ["He said that her {fork} showed vanity: she thought too much about herself.", "Ông nói chiếc nĩa của cô cho thấy thói kiêu kỳ: cô nghĩ quá nhiều về bản thân."],
-      ["Later, other {church} leaders said that the {fork} looked like the devil’s {tool}.", "Về sau, những người đứng đầu nhà thờ khác nói chiếc nĩa trông giống công cụ của quỷ dữ."],
-      ["We know this story only from Peter Damian’s writing, so it is not a hundred percent sure.", "Chúng ta chỉ biết chuyện này qua những gì Peter Damian viết, nên nó không chắc chắn trăm phần trăm."],
-      ["Some later writers mixed Maria up with another princess.", "Một số người viết sau này còn nhầm Maria với một công chúa khác."]
+      ["Then something changed in Italy, and it was not an {ancient} book or a new king.", "Rồi có điều gì đó thay đổi ở nước Ý, và đó không phải một cuốn sách cổ hay một vị vua mới."],
+      ["It was a {plate} of pasta.", "Đó là một đĩa mì."],
+      ["By the 1300s, the {fork} was common there, partly because pasta is not easy to eat with your fingers.", "Đến những năm 1300, nĩa đã phổ biến ở đó, một phần vì mì Ý không dễ ăn bằng ngón tay."],
+      ["Soon there was a new {tradition}.", "Chẳng bao lâu có một tập tục mới."],
+      ["When you got an {invitation} to dinner, you took your own {fork} and {spoon} with you in a small box.", "Khi được mời ăn tối, bạn mang theo nĩa và thìa của mình trong một chiếc hộp nhỏ."],
+      ["So every {guest} at the table had a {fork}, and nobody had to wash so many.", "Nhờ vậy khách nào ở bàn cũng có nĩa, và không ai phải rửa nhiều đến thế."],
+      ["In the 1500s, it was a part of good {manners=manner}.", "Vào những năm 1500, đó là một phần của phép lịch sự."]
     ],
     [
-      ["Italy was the first part of western Europe that took the {fork}.", "Ý là vùng đầu tiên ở tây Âu chấp nhận chiếc nĩa."],
-      ["By the 1300s, it was common there, partly because pasta is not easy to eat with your {fingers=finger}.", "Đến những năm 1300, nĩa đã phổ biến ở đó, một phần vì mì ống không dễ ăn bằng ngón tay."],
-      ["By 1600, a {typical} rich family in Italy ate with {forks=fork}.", "Đến năm 1600, một gia đình giàu điển hình ở Ý đã ăn bằng nĩa."],
-      ["There was even a {tradition} for dinners at other people’s homes.", "Thậm chí còn có một tục lệ cho những bữa ăn ở nhà người khác."],
-      ["When you got an {invitation} to dinner, you took your own {fork} and {spoon} in a small box.", "Khi nhận lời mời ăn tối, bạn mang theo nĩa và thìa của riêng mình trong một chiếc hộp nhỏ."],
-      ["So every {guest} at the table had a {fork}, even if the family who {invited=invite} them had only a few.", "Nhờ vậy, mỗi vị khách ở bàn đều có nĩa, kể cả khi gia đình mời họ chỉ có vài chiếc."],
-      ["In the 1500s, using a {fork} became part of good table {manners=manner} in Italy.", "Vào những năm 1500, dùng nĩa trở thành một phần của phép lịch sự trên bàn ăn ở Ý."]
-    ],
-    [
-      ["Other countries were slower.", "Các nước khác chậm hơn."],
+      ["Other countries were slower.", "Các nước khác thì chậm hơn."],
       ["Portugal started around 1450, and France about a hundred years later.", "Bồ Đào Nha bắt đầu khoảng năm 1450, và Pháp khoảng một trăm năm sau."],
-      ["In 1608, an Englishman named Thomas Coryat traveled through France and Italy, often on foot.", "Năm 1608, một người Anh tên Thomas Coryat đi qua Pháp và Ý, nhiều đoạn đi bộ."],
-      ["In 1611, he wrote a book about the trip, and he described the Italian {fork}.", "Năm 1611, ông viết một cuốn sách về chuyến đi, và ông mô tả chiếc nĩa của người Ý."],
-      ["He got a {rather} {strange} nickname: Furcifer, a Latin word for “{fork} carrier” and also for a bad man.", "Ông có một biệt danh khá kỳ lạ: Furcifer, một từ Latin nghĩa là “người mang nĩa” và cũng có nghĩa là kẻ xấu."],
-      ["For many English men, the {fork} was not a useful {tool}; it was {rather} a silly {fashion} from Italy.", "Với nhiều đàn ông Anh, chiếc nĩa không phải một công cụ hữu ích; đúng hơn, nó là một thứ mốt ngớ ngẩn từ Ý."],
-      ["They thought that a man who ate with a {fork} did not {behave} like a real man.", "Họ nghĩ đàn ông mà ăn bằng nĩa thì không cư xử như một người đàn ông thật sự."],
-      ["But the {fashion} did not go away, and by the 1700s, the British used {forks=fork}, too.", "Nhưng thứ mốt ấy không biến mất, và đến những năm 1700, người Anh cũng dùng nĩa."]
+      ["In 1608, an Englishman, Thomas Coryat, went to Italy, a lot of the way on foot, and he saw the strange tool.", "Năm 1608, một người Anh, Thomas Coryat, tới nước Ý, phần lớn là đi bộ, và ông thấy thứ dụng cụ lạ lùng ấy."],
+      ["In 1611, he wrote a book about the trip, and he came home with a new way to eat.", "Năm 1611, ông viết một cuốn sách về chuyến đi, và mang về một cách ăn mới."],
+      ["Were the English happy?", "Người Anh có vui không?"],
+      ["He got a {rather} strange nickname: Furcifer, a Latin word for “{fork} carrier” and also for a bad man.", "Ông nhận một biệt danh khá lạ: Furcifer, từ Latin nghĩa là “người mang nĩa” và cũng nghĩa là kẻ xấu."],
+      ["For many men in England, it was {rather} a silly {fashion} from Italy.", "Với nhiều đàn ông Anh, đó đúng hơn là một mốt ngớ ngẩn từ nước Ý."],
+      ["They thought that a man who ate with a {fork} did not {behave} like a real man.", "Họ nghĩ đàn ông mà ăn bằng nĩa thì không cư xử như đàn ông thật."],
+      ["But a silly {fashion} can live for a long time.", "Nhưng một mốt ngớ ngẩn có thể sống rất lâu."],
+      ["By the 1700s, the British had {forks=fork}, too.", "Đến những năm 1700, người Anh cũng có nĩa."]
     ],
     [
-      ["At a {formal} dinner today, the rules for {forks=fork} can still be hard for a {guest}.", "Ở một bữa tối trang trọng ngày nay, các quy tắc dùng nĩa vẫn có thể làm khó khách."],
-      ["Many people use the outside {fork} first, and then the next one, for each new dish.", "Nhiều người dùng chiếc nĩa ngoài cùng trước, rồi đến chiếc tiếp theo, cho mỗi món mới."],
-      ["If you get an {invitation} like this and you are not sure how to {behave}, watch the other people at the table.", "Nếu bạn nhận được lời mời như vậy mà không chắc nên cư xử thế nào, hãy quan sát những người khác ở bàn."],
-      ["You may be {surprised} that the {fork} with four points is quite new.", "Có thể bạn sẽ ngạc nhiên khi biết chiếc nĩa bốn răng còn khá mới."],
-      ["Americans made it popular in the 1800s.", "Người Mỹ làm nó phổ biến vào những năm 1800."],
-      ["Today, most {forks=fork} are made of steel, but some families keep old {silver} {forks=fork} for special days.", "Ngày nay, phần lớn nĩa làm bằng thép, nhưng một số gia đình vẫn giữ những chiếc nĩa bạc cũ cho những ngày đặc biệt."],
-      ["{Silver} was never cheap, so a set of {silver} {forks=fork} was a sign of a rich home.", "Bạc chưa bao giờ rẻ, nên một bộ nĩa bạc là dấu hiệu của một gia đình giàu có."],
-      ["In Europe, it is {polite} to {hold} the {fork} in your left hand and the {knife} in your right.", "Ở châu Âu, cầm nĩa tay trái và dao tay phải là lịch sự."],
-      ["In some places, for example in parts of India, eating with your hand is still {traditional}.", "Ở một số nơi, ví dụ một số vùng ở Ấn Độ, ăn bằng tay vẫn là truyền thống."],
-      ["Every country has its own {manners=manner}.", "Mỗi nước có phép lịch sự riêng."],
-      ["In a {typical} Vietnamese meal, people eat rice from a {bowl} with chopsticks and use a {spoon} for soup.", "Trong một bữa ăn Việt Nam điển hình, người ta ăn cơm trong bát bằng đũa và dùng thìa để ăn canh."],
-      ["When a Vietnamese family {invites=invite} you to a meal, they may put food into your {bowl} for you.", "Khi một gia đình Việt mời bạn dùng bữa, họ có thể gắp thức ăn vào bát cho bạn."],
-      ["Good {behavior} at the table is different in every country.", "Cách cư xử đúng mực trên bàn ăn ở mỗi nước một khác."],
-      ["So the next time you {hold} a {bowl} and chopsticks, remember this.", "Vậy lần tới khi cầm bát và đũa, hãy nhớ điều này."],
-      ["For hundreds of years, a {fork} was not {polite} at all in most of Europe.", "Trong hàng trăm năm, chiếc nĩa hoàn toàn không được coi là lịch sự ở phần lớn châu Âu."],
-      ["And somebody once said that a {plate} of pasta changed that {tradition}.", "Và có người từng nói rằng một đĩa mì ống đã thay đổi tục lệ ấy."]
+      ["At a {typical} home in Europe today, there is a {fork} on the left and a {knife} on the right.", "Ở một gia đình điển hình tại châu Âu ngày nay, nĩa nằm bên trái và dao nằm bên phải."],
+      ["In many countries, it is {polite} to hold the {fork} in your left hand.", "Ở nhiều nước, cầm nĩa bằng tay trái mới là lịch sự."],
+      ["Today, most {forks=fork} are made of steel.", "Ngày nay, hầu hết nĩa làm bằng thép."],
+      ["But some families have a box of old {silver} for special days.", "Nhưng vài gia đình có một hộp đồ bạc cũ cho những ngày đặc biệt."],
+      ["{Silver} was never cheap, so it said: we are rich.", "Bạc chưa bao giờ rẻ, nên nó nói rằng: nhà chúng tôi giàu."],
+      ["A {formal} {invitation} can be a little dangerous.", "Một lời mời trang trọng có thể hơi nguy hiểm."],
+      ["At a {formal} dinner, there may be three {forks=fork} next to your {plate}.", "Ở một bữa tối trang trọng, có thể có ba chiếc nĩa cạnh đĩa của bạn."],
+      ["Even an old {guest} is sometimes not sure which one to take.", "Ngay cả khách quen đôi khi cũng không chắc nên cầm chiếc nào."],
+      ["Start from the outside, and look at the person next to you.", "Hãy bắt đầu từ phía ngoài, và nhìn người bên cạnh."]
+    ],
+    [
+      ["Good {behavior} at the table is different in every country.", "Cách cư xử đúng mực trên bàn ăn ở mỗi nước mỗi khác."],
+      ["In a {typical} Vietnamese meal, the {traditional} way is to hold a {bowl} and chopsticks.", "Trong một bữa cơm Việt điển hình, cách truyền thống là cầm bát và đũa."],
+      ["If a family {invites=invite} you, they may put food into your {bowl}, and that is a {polite} way to say “we like you.”", "Nếu một gia đình mời bạn, họ có thể gắp thức ăn vào bát bạn, và đó là cách lịch sự để nói “chúng tôi quý bạn”."],
+      ["In parts of India, eating with your hand is a very old {tradition}, and people {behave} perfectly.", "Ở nhiều nơi tại Ấn Độ, ăn bằng tay là truyền thống lâu đời, và người ta cư xử hoàn toàn đúng mực."],
+      ["So when somebody {invites=invite} you to dinner and does something strange, remember Venice.", "Vì vậy khi có người mời bạn ăn tối và làm điều gì đó lạ, hãy nhớ tới Venice."],
+      ["A thousand years ago, one small piece of {gold} was very bad {manners=manner}.", "Một nghìn năm trước, một mẩu vàng nhỏ là cực kỳ bất lịch sự."]
     ]
   ],
-  gloss: { byzantine: 'thuộc Đế quốc Byzantine (Đông La Mã)', byzantium: 'Byzantium (Đông La Mã)', empire: 'đế quốc', ruler: 'người cai trị', court: 'triều đình', vanity: 'thói kiêu kỳ, phù phiếm', devil: 'quỷ dữ', 'devil’s': 'của quỷ dữ', pasta: 'mì ống (món Ý)', nickname: 'biệt danh', latin: 'tiếng Latin', carrier: 'người mang', silly: 'ngớ ngẩn', steel: 'thép', chopsticks: 'đũa', western: 'phía tây', set: 'bộ (a set of = một bộ)', dish: 'món ăn', india: 'Ấn Độ', partly: 'một phần', described: 'mô tả', percent: 'phần trăm', princess: 'công chúa', mixed: 'nhầm (mix up = nhầm lẫn)', },
+  gloss: { 'byzantium': 'Byzantium (Đông La Mã)', 'ruler': 'người cai trị', 'court': 'triều đình', 'vanity': 'thói kiêu kỳ, phù phiếm', 'devil': 'quỷ dữ', 'pasta': 'mì ống (món Ý)', 'nickname': 'biệt danh', 'latin': 'tiếng Latin', 'carrier': 'người mang', 'silly': 'ngớ ngẩn', 'steel': 'thép', 'chopsticks': 'đũa', 'india': 'Ấn Độ', 'partly': 'một phần' },
   grammar: [
     ['past-simple', 'She brought gold forks with her to Venice'],
     ['past-simple', 'In 1611, he wrote a book about the trip'],
@@ -79,7 +79,7 @@ EI.reading({
   practice: [
     { t: 'mc', k: 'c:main', q: 'What is the story mainly about?', o: [['How the fork slowly came to the tables of western Europe', 'Đúng: “This is the story of how the fork came to their tables” — từ Byzantine sang Ý rồi các nước khác, mất hàng trăm năm.'], ['How to set a table with forks and spoons for a formal dinner', 'Sai: quy tắc bàn tiệc chỉ là một phần nhỏ ở đoạn cuối.'], ['The life of Peter Damian', 'Sai: Damian chỉ là người viết về Maria và chiếc nĩa của bà.']], a: 0, why: 'Bài kể chiếc nĩa đi từ Byzantine sang Ý rồi sang các nước khác, mất hàng trăm năm.', ref: 'This is the story of how the fork came to their tables' },
     { t: 'mc', k: 'c:why-surprised', q: 'Why were people at the court in Venice surprised?', o: [['Maria ate with a fork, but they ate with their hands.', 'Đúng: “People at the court were surprised, because they ate with their hands.”'], ['Maria did not eat at all.', 'Sai: bài nói rõ “she ate with them” — bà ăn bằng nĩa vàng.'], ['Maria ate with chopsticks and drank soup from a bowl.', 'Sai: đũa xuất hiện ở đoạn cuối, khi nói về bữa ăn Việt Nam.']], a: 0, why: '“because they ate with their hands”: họ ăn bằng tay nên thấy lạ.', ref: 'People at the court were surprised, because they ate with their hands' },
-    { t: 'mc', k: 'c:damian', q: 'What did Peter Damian think about Maria’s fork?', o: [['It showed vanity.', 'Đúng: “He said that her fork showed vanity: she thought too much about herself.”'], ['It was very polite.', 'Sai: ngược lại — ông “did not like her behavior”. Nĩa chỉ thành phép lịch sự ở Ý vào những năm 1500.'], ['It was a good idea for the church.', 'Sai: các nhà lãnh đạo giáo hội sau đó còn nói nĩa giống “the devil’s tool”.']], a: 0, why: 'Ông nói chiếc nĩa cho thấy “vanity”: kiêu kỳ, nghĩ quá nhiều về bản thân.', ref: 'He said that her fork showed vanity' },
+    { t: 'mc', k: 'c:damian', q: 'What did Peter Damian think about Maria’s fork?', o: [['It showed vanity.', 'Đúng: “He said that her fork showed vanity: she thought too much about herself.”'], ['It was very polite.', 'Sai: ngược lại — ông “did not like her behavior”. Nĩa chỉ thành phép lịch sự ở Ý vào những năm 1500.'], ['It was a good idea for the church.', 'Sai: các nhà lãnh đạo giáo hội sau đó còn nói nĩa giống “the tool of the devil”.']], a: 0, why: 'Ông nói chiếc nĩa cho thấy “vanity”: kiêu kỳ, nghĩ quá nhiều về bản thân.', ref: 'He said that her fork showed vanity' },
     { t: 'mc', k: 'c:sure', q: 'Why is the story about Maria “not a hundred percent sure”?', o: [['We know it only from Peter Damian’s writing.', 'Đúng: chỉ có một nguồn, và người viết sau còn nhầm Maria với một công chúa khác.'], ['Nobody wrote about it.', 'Sai: có người viết — Peter Damian; vấn đề là chỉ có MỘT nguồn.'], ['Maria wrote it herself when she was very old.', 'Sai: bài không nói Maria viết gì cả.']], a: 0, why: 'Chỉ có một nguồn là Peter Damian, và người viết sau còn nhầm Maria với công chúa khác.', ref: 'We know this story only from Peter Damian’s writing' },
     { t: 'mc', k: 'c:italy', q: 'What is one reason that Italy took the fork early?', o: [['Pasta is not easy to eat with your fingers.', 'Đúng: “partly because pasta is not easy to eat with your fingers.”'], ['The church in Italy liked forks from the start.', 'Sai: ngược lại — các nhà lãnh đạo giáo hội không thích nĩa.'], ['Italy had no knives.', 'Sai: bài nói người Tây Âu ăn bằng ngón tay, dao và thìa — họ có dao.']], a: 0, why: '“partly because pasta is not easy to eat with your fingers”.', ref: 'partly because pasta is not easy to eat with your fingers' },
     { t: 'order', k: 'c:sequence', a: 'Portugal started around 1450, and France about a hundred years later.', why: 'Hai mệnh đề nối bằng and; “a hundred years later” = một trăm năm sau.', ref: 'Portugal started around 1450, and France about a hundred years later.' },
@@ -105,6 +105,6 @@ EI.reading({
     { t: 'The Takeout — Why Europeans Refused To Use Forks For Hundreds Of Years', u: 'https://www.thetakeout.com/1762961/europe-fork-history/' },
     { t: 'Wikipedia — Thomas Coryat', u: 'https://en.wikipedia.org/wiki/Thomas_Coryat' }
   ],
-  note: 'Chuyện Maria Argyropoulina chỉ có một nguồn gốc là Peter Damian (Wikipedia: “According to Peter Damian”), nên bài nói rõ là không chắc chắn; Wikipedia ghi các tác giả sau nhầm bà với Theodora Doukaina. Wikipedia: nĩa có lẽ ra đời ở Đế quốc Byzantine, phổ biến ở đó từ thế kỷ 4, có thể từ Hy Lạp cổ đại; năm 1004 Maria cưới Giovanni Orseolo, mang nĩa vàng đến Venice; Damian chê là “vanity”; Ý: phổ biến thế kỷ 14, gần như phổ quát trong giới thương nhân và thượng lưu năm 1600; khách mang nĩa và thìa trong hộp cadena; thế kỷ 16 nĩa thành một phần nghi thức ăn uống ở Ý; Bồ Đào Nha khoảng 1450; nĩa từng bị xem là “unmanly Italian affectation” ở Bắc Âu. The Takeout: triều đình Venice bị sốc vì cô ăn bằng nĩa thay vì tay; giới tu sĩ nói nĩa giống chĩa của quỷ Satan; Ý là ngoại lệ vì món mì; Pháp chậm hơn Bồ Đào Nha gần một thế kỷ; người Anh coi nĩa là quá nữ tính, đến những năm 1700 thì dùng; người Mỹ đưa ra nĩa bốn răng vào thế kỷ 19. Wikipedia (Thomas Coryat): đi Pháp và Ý năm 1608, gần nửa chặng đi bộ; sách xuất bản năm 1611; thường được cho là người đưa nĩa vào Anh; biệt danh “Furcifer” (Latin: người mang nĩa, kẻ xấu). Kiến thức phổ thông: nĩa tay trái, dao tay phải ở châu Âu; bữa cơm Việt dùng bát, đũa, thìa; nĩa ngày nay thường bằng thép; bạc là kim loại đắt. Không dùng chi tiết “Maria chết vì dịch bệnh như một hình phạt” (chỉ có trong một nguồn phổ thông, Wikipedia không nói).',
+  note: 'RETOLD 2026-12-26: kể lại thành chuyện từ các nguồn đã ghi, không thêm chi tiết ngoài nguồn. Chuyện Maria Argyropoulina chỉ có một nguồn gốc là Peter Damian (Wikipedia: “According to Peter Damian”), nên bài nói rõ là không chắc chắn; Wikipedia ghi các tác giả sau nhầm bà với Theodora Doukaina. Wikipedia: nĩa có lẽ ra đời ở Đế quốc Byzantine, phổ biến ở đó từ thế kỷ 4, có thể từ Hy Lạp cổ đại; năm 1004 Maria cưới Giovanni Orseolo, mang nĩa vàng đến Venice; Damian chê là “vanity”; Ý: phổ biến thế kỷ 14, gần như phổ quát trong giới thương nhân và thượng lưu năm 1600; khách mang nĩa và thìa trong hộp cadena; thế kỷ 16 nĩa thành một phần nghi thức ăn uống ở Ý; Bồ Đào Nha khoảng 1450; nĩa từng bị xem là “unmanly Italian affectation” ở Bắc Âu. The Takeout: triều đình Venice bị sốc vì cô ăn bằng nĩa thay vì tay; giới tu sĩ nói nĩa giống chĩa của quỷ Satan; Ý là ngoại lệ vì món mì; Pháp chậm hơn Bồ Đào Nha gần một thế kỷ; người Anh coi nĩa là quá nữ tính, đến những năm 1700 thì dùng; người Mỹ đưa ra nĩa bốn răng vào thế kỷ 19. Wikipedia (Thomas Coryat): đi Pháp và Ý năm 1608, gần nửa chặng đi bộ; sách xuất bản năm 1611; thường được cho là người đưa nĩa vào Anh; biệt danh “Furcifer” (Latin: người mang nĩa, kẻ xấu). Kiến thức phổ thông: nĩa tay trái, dao tay phải ở châu Âu; bữa cơm Việt dùng bát, đũa, thìa; nĩa ngày nay thường bằng thép; bạc là kim loại đắt. Không dùng chi tiết “Maria chết vì dịch bệnh như một hình phạt” (chỉ có trong một nguồn phổ thông, Wikipedia không nói).',
   verified: '2026-11-14'
 });

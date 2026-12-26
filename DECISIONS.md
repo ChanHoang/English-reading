@@ -1318,3 +1318,8 @@ Yêu cầu của chủ dự án và cách làm:
 ## 141. v0.60: thêm bảy bài A2 Pass 1 được kể lại (2026-12-26)
 
 - a2-p1-20, 22, 30, 31, 32, 34, 35. Với các bài đã viết dạng chuyện từ trước (01–10, 27, 28, 36, 41, 42, 44–46, 48, 50, 52, 54), gần như toàn bộ A2 Pass 1 giờ cùng một giọng kể. Còn 12, 13, 29, 40, 49 giữ nguyên vì đã là chuyện có mở đầu, diễn biến, kết.
+
+## 142. v0.61: mười bài A2 Pass 2 được kể lại (2026-12-26)
+
+- Chọn bằng một phép đo đơn giản (tỷ lệ câu có năm, “for example”, “today”, so với câu hỏi và câu ngắn): a2-p2-02, 03, 05, 09, 13, 15, 17, 24, 25, 27. Các bài này có đoạn cuối chỉ gồm câu nhét từ ôn (ví dụ “A male or a female player can also get hurt in the ankle…”); nay từ ôn nằm trong chính câu chuyện.
+- Cách làm như mục 139: chỉ dùng chi tiết đã có nguồn trong `note`, giữ câu hỏi và nhiệm vụ.

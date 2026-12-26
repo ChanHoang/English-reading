@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p2-15', level: 'A2', pass: 2, n: 15,
+  id: 'a2-p2-15', level: 'A2', pass: 2, n: 15, rev: 2,
   title: 'A Phone the Size of a Brick',
   image: { q: 'Motorola DynaTAC 8000X', auto: true },
   topic: 'engineering', era: '1973–1983', year: 1973, region: 'USA',
@@ -7,65 +7,70 @@ EI.reading({
   targets: ['mobile', 'smartphone', 'app', 'download', 'digital', 'device', 'electronic', 'screen', 'tablet', 'user', 'network', 'text', 'chat', 'link', 'profile', 'error', 'talk', 'reply', 'connected', 'button', 'feature', 'general', 'everywhere', 'anywhere'],
   text: [
     [
-      ["Today, most people carry a {smartphone} {everywhere}.", "Ngày nay, hầu hết mọi người mang điện thoại thông minh theo khắp nơi."],
-      ["We {text} our friends, {chat} with our family, {download} an {app}, and look at our {screen} many times a day.", "Chúng ta nhắn tin cho bạn bè, trò chuyện với gia đình, tải ứng dụng, và nhìn màn hình nhiều lần mỗi ngày."],
-      ["But the first {mobile} phone call was only about fifty years ago, and the phone was as big as a brick.", "Nhưng cuộc gọi điện thoại di động đầu tiên mới chỉ khoảng năm mươi năm trước, và chiếc điện thoại to bằng một viên gạch."]
+      ["On April 3, 1973, a man was walking along Sixth Avenue in New York with a new {device} in his hand.", "Ngày 3 tháng 4 năm 1973, một người đàn ông đi dọc Đại lộ số Sáu ở New York với một thiết bị mới trên tay."],
+      ["It was as big as a brick, and it was almost as heavy.", "Nó to như cục gạch, và nặng gần như cục gạch."],
+      ["Today, nobody would look at him.", "Ngày nay, chẳng ai thèm nhìn ông."],
+      ["We {text} our friends, {chat} with our family, {download} an {app}, and look at our {screen} many times a day.", "Ta nhắn tin cho bạn bè, trò chuyện với gia đình, tải ứng dụng, và nhìn màn hình nhiều lần mỗi ngày."],
+      ["But the first {mobile} phone call was only about fifty years ago, and this was it.", "Nhưng cuộc gọi di động đầu tiên mới cách đây khoảng năm mươi năm, và đây chính là nó."]
     ],
     [
-      ["Martin Cooper worked for Motorola, an {electronic} company in the United States.", "Martin Cooper làm việc cho Motorola, một công ty điện tử ở Mỹ."],
-      ["In the early 1970s, Motorola had a rival, the big phone company AT&T and its {research} center, Bell Labs.", "Đầu những năm 1970, Motorola có một đối thủ: công ty điện thoại lớn AT&T và trung tâm nghiên cứu Bell Labs của họ."],
-      ["Both companies wanted to make phones that people could use {anywhere}, not only in a house or a car.", "Cả hai công ty đều muốn làm ra điện thoại mà người ta dùng được ở bất cứ đâu, không chỉ trong nhà hay trên ô tô."],
-      ["Cooper later wrote that in 1973, there were no phones without a cord in homes yet.", "Sau này Cooper viết rằng năm 1973, trong nhà chưa hề có điện thoại không dây."]
+      ["The man was Martin Cooper, and he worked for Motorola, an {electronic} company.", "Người đó là Martin Cooper, và ông làm cho Motorola, một công ty điện tử."],
+      ["Motorola had a very big rival, AT&T, with its famous research center, Bell Labs.", "Motorola có một đối thủ rất lớn, AT&T, với trung tâm nghiên cứu nổi tiếng Bell Labs."],
+      ["Both wanted to make phones that people could use {anywhere}, not only at home or in a car.", "Cả hai đều muốn làm ra những chiếc điện thoại dùng được ở bất cứ đâu, không chỉ ở nhà hay trong ô tô."],
+      ["And now Cooper had one in his hand.", "Và giờ Cooper có một chiếc trong tay."],
+      ["Who do you call first?", "Bạn sẽ gọi ai trước?"],
+      ["Your mother?", "Mẹ bạn?"],
+      ["Your boss?", "Sếp của bạn?"],
+      ["He pressed the {buttons=button} and called Joel Engel at Bell Labs, his rival.", "Ông bấm các nút và gọi Joel Engel ở Bell Labs, đối thủ của mình."],
+      ["He told Engel that he was calling from a real, portable phone.", "Ông nói với Engel rằng mình đang gọi từ một chiếc điện thoại cầm tay thật sự."],
+      ["Cooper remembered that for a moment, there was no {reply}.", "Cooper nhớ rằng trong một lúc, không có lời đáp nào."],
+      ["The line was silent.", "Đường dây im lặng."],
+      ["Many years later, he said that Engel did not remember the call at all.", "Nhiều năm sau, ông nói Engel hoàn toàn không nhớ cuộc gọi đó."],
+      ["Some people have a very good memory, and some have a very useful one.", "Có người có trí nhớ rất tốt, và có người có trí nhớ rất tiện lợi."]
     ],
     [
-      ["On April 3, 1973, Cooper walked along Sixth Avenue in New York with a new {device} in his hand.", "Ngày 3 tháng 4 năm 1973, Cooper đi dọc Đại lộ Số Sáu ở New York, tay cầm một thiết bị mới."],
-      ["He pressed the {buttons=button} and called Joel Engel at Bell Labs, his rival.", "Ông bấm các nút và gọi cho Joel Engel ở Bell Labs, đối thủ của mình."],
-      ["He told Engel that he was calling from a real, portable phone.", "Ông nói với Engel rằng ông đang gọi từ một chiếc điện thoại cầm tay thật sự."],
-      ["Cooper remembered that, for a moment, there was no {reply}: the other end of the line was silent.", "Cooper nhớ lại rằng, trong một lúc, không có tiếng đáp lại: đầu dây bên kia im lặng."],
-      ["Many years later, he said that Engel did not remember the call at all.", "Nhiều năm sau, ông nói Engel hoàn toàn không nhớ cuộc gọi đó."]
-    ],
-    [
-      ["The phone weighed about one kilogram, and people called it “the brick.”", "Chiếc điện thoại nặng khoảng một ki-lô-gam, và người ta gọi nó là “cục gạch”."],
+      ["People called the phone “the brick,” and today, an old {electronic} brick like that is in a museum.", "Người ta gọi chiếc điện thoại là “cục gạch”, và ngày nay một cục gạch điện tử như thế nằm trong bảo tàng."],
       ["Its battery gave about 35 minutes of {talk}, and then it needed about 10 hours to charge.", "Pin của nó cho khoảng 35 phút nói chuyện, rồi cần khoảng 10 giờ để sạc."],
-      ["It had no {screen} for photos and no {apps=app}, and you could not {text} with it.", "Nó không có màn hình để xem ảnh, không có ứng dụng, và không nhắn tin được."],
-      ["It had one main {feature}: you could make a call while you walked.", "Nó có một tính năng chính: bạn có thể gọi điện trong khi đi bộ."],
-      ["For a {general} {user}, it was not ready yet.", "Với người dùng thông thường, nó chưa sẵn sàng."]
+      ["There was no {screen} for photos and no {app}, and you could not {text} with it.", "Không có màn hình xem ảnh, không có ứng dụng, và bạn không nhắn tin được."],
+      ["It had one main {feature}: you could make a call while you walked.", "Nó có một tính năng chính: bạn có thể gọi điện trong lúc đi bộ."],
+      ["In that first call, Cooper even walked across a street.", "Trong cuộc gọi đầu tiên ấy, Cooper còn đi băng qua đường."]
     ],
     [
-      ["Motorola worked for about ten more years.", "Motorola làm việc thêm khoảng mười năm nữa."],
-      ["In 1983, it started to sell the first {mobile} phone for shops, the DynaTAC 8000X.", "Năm 1983, hãng bắt đầu bán chiếc điện thoại di động đầu tiên ra thị trường, DynaTAC 8000X."],
+      ["It was not ready for {general} use, and the team worked on it for ten more years.", "Nó chưa sẵn sàng cho việc dùng đại trà, và cả nhóm làm tiếp mười năm nữa."],
+      ["In 1983, the first one came to the shops.", "Năm 1983, chiếc đầu tiên có mặt ở cửa hàng."],
       ["It weighed less than half a kilogram, but it cost 3,995 dollars.", "Nó nặng chưa đến nửa ki-lô-gam, nhưng giá 3.995 đô la."],
-      ["A phone needs a {network} to work, and in the beginning the {network} was small.", "Điện thoại cần mạng để hoạt động, và lúc đầu mạng còn nhỏ."],
-      ["In 1985, the United States had only about 340,000 {mobile} {users=user}.", "Năm 1985, nước Mỹ chỉ có khoảng 340.000 người dùng điện thoại di động."],
-      ["By 2013, there were more than six {billion} {mobile} subscriptions in the world.", "Đến năm 2013, thế giới có hơn sáu tỷ thuê bao di động."]
+      ["And a phone is not enough.", "Và chỉ có điện thoại thôi thì chưa đủ."],
+      ["A phone needs a {network} to work.", "Điện thoại cần có mạng mới hoạt động."],
+      ["In the beginning, the {network} was small, and in 1985, there were only about 340,000 {users=user} in the United States.", "Lúc đầu, mạng còn nhỏ, và năm 1985, ở Mỹ chỉ có khoảng 340.000 người dùng."],
+      ["By 2013, there were more than six billion subscriptions in the world.", "Đến năm 2013, trên thế giới có hơn sáu tỷ thuê bao."]
     ],
     [
-      ["In many developing countries, there were not many phone lines in houses.", "Ở nhiều nước đang phát triển, nhà ở không có nhiều đường dây điện thoại."],
-      ["{Instead} of building lines to every house, companies built {mobile} {networks=network}.", "Thay vì kéo dây đến từng nhà, các công ty xây mạng di động."],
-      ["For many people, the {mobile} phone became their first and only phone, and they could call from {anywhere} in their village.", "Với nhiều người, điện thoại di động trở thành chiếc điện thoại đầu tiên và duy nhất, và họ có thể gọi từ bất cứ đâu trong làng."],
-      ["Now, a cheap {smartphone} or {tablet} is a small {digital} computer, {connected} to the internet {everywhere} you go.", "Giờ đây, một chiếc điện thoại thông minh hay máy tính bảng rẻ tiền là một máy tính kỹ thuật số nhỏ, kết nối internet ở mọi nơi bạn đến."],
-      ["It is a {link} to work, school, banks and family.", "Nó là sợi dây kết nối với công việc, trường học, ngân hàng và gia đình."]
+      ["In many countries, the brick changed something bigger.", "Ở nhiều nước, cục gạch thay đổi một điều lớn hơn."],
+      ["Millions of families had never had a phone at home.", "Hàng triệu gia đình chưa từng có điện thoại ở nhà."],
+      ["Instead of building lines to every house, companies built {mobile} {networks=network}.", "Thay vì kéo dây tới từng nhà, các công ty xây mạng di động."],
+      ["Their first phone was one that they could carry {anywhere}.", "Chiếc điện thoại đầu tiên của họ là chiếc mang đi đâu cũng được."],
+      ["Later came the {smartphone} and the {tablet}.", "Rồi điện thoại thông minh và máy tính bảng ra đời."],
+      ["A cheap {smartphone} is a small {digital} computer, {connected} to the whole world {everywhere} you go.", "Một chiếc điện thoại thông minh rẻ tiền là một máy tính kỹ thuật số nhỏ, kết nối với cả thế giới ở mọi nơi bạn tới."],
+      ["This {digital} world is your {link} to your work, your bank and your grandmother.", "Thế giới số này là sợi dây nối bạn với công việc, ngân hàng và bà của bạn."]
     ],
     [
-      ["Of course, the new {devices=device} have problems, too.", "Tất nhiên, các thiết bị mới cũng có vấn đề."],
-      ["Many people {chat} online for hours, and some write a {profile} that is not true.", "Nhiều người trò chuyện trên mạng hàng giờ, và có người viết hồ sơ cá nhân không đúng sự thật."],
-      ["A small {error} in an {app} can stop a bank or a shop for a day.", "Một lỗi nhỏ trong ứng dụng có thể làm ngừng hoạt động một ngân hàng hay cửa hàng cả ngày."],
-      ["And people sometimes {text} while they walk across the street, without looking.", "Và đôi khi người ta vừa nhắn tin vừa băng qua đường mà không nhìn."],
-      ["Cooper himself walked across a street during his famous call, and later he joked about it in a radio interview.", "Chính Cooper cũng băng qua đường trong cuộc gọi nổi tiếng của mình, và sau này ông nói đùa về chuyện đó trong một cuộc phỏng vấn trên đài."]
+      ["In {general}, this is wonderful, but there is a price.", "Nhìn chung điều này thật tuyệt, nhưng cái gì cũng có giá của nó."],
+      ["One small {error} in an {app}, and a bank stops for a day.", "Một lỗi nhỏ trong ứng dụng, và cả ngân hàng ngừng lại một ngày."],
+      ["The brick could not make an {error} like that.", "Cục gạch thì không thể gây ra lỗi như vậy."],
+      ["Some people write a {profile} that is not true, and other people believe it.", "Có người viết hồ sơ không đúng sự thật, và người khác tin."],
+      ["The photo in your own {profile} is perhaps ten years old, too.", "Tấm ảnh trong hồ sơ của chính bạn có lẽ cũng đã mười năm tuổi."],
+      ["We are {connected} {everywhere}, and sometimes we {reply} to a message under the table while a friend is telling us something.", "Ta kết nối ở khắp nơi, và đôi khi ta trả lời tin nhắn dưới gầm bàn trong lúc bạn mình đang kể chuyện."]
     ],
     [
-      ["When your phone rings and you {reply} to a message in a second, remember the brick.", "Khi điện thoại của bạn đổ chuông và bạn trả lời tin nhắn trong một giây, hãy nhớ đến “cục gạch”."],
-      ["It gave 35 minutes of {talk} after ten hours of charging, and it made one man at Bell Labs very {surprised}.", "Nó cho 35 phút nói chuyện sau mười giờ sạc, và nó khiến một người đàn ông ở Bell Labs rất bất ngờ."],
-      ["Today, an old {electronic} phone like that is in a museum, and the new {feature} that people want is a longer battery.", "Ngày nay, chiếc điện thoại điện tử cũ như vậy nằm trong bảo tàng, và tính năng mới người ta muốn là pin lâu hơn."],
-      ["If you want to see a photo of the brick, you can {download} one from many websites.", "Nếu muốn xem ảnh “cục gạch”, bạn có thể tải một tấm từ nhiều trang web."],
-      ["You can also find a {link} to a video of Cooper telling his story.", "Bạn cũng có thể tìm đường dẫn tới video Cooper kể lại câu chuyện."],
-      ["Even a {general} {user} with no {digital} skills can find it in a few seconds.", "Ngay cả một người dùng phổ thông không có kỹ năng số cũng tìm được trong vài giây."],
-      ["Before you look, check your {profile} and your {error} messages, and keep your phone {connected}.", "Trước khi tìm, hãy kiểm tra hồ sơ và các thông báo lỗi, và giữ điện thoại luôn kết nối."],
-      ["And be {careful}: put the {tablet} or phone down and press the right {button}.", "Và hãy cẩn thận: đặt máy tính bảng hay điện thoại xuống và bấm đúng nút."],
-      ["Look at the road, not at the {screen}, when you {cross} the street.", "Hãy nhìn đường chứ không nhìn màn hình khi bạn sang đường."]
+      ["If you want to see a photo of the brick, you can {download} one from many websites.", "Nếu muốn xem ảnh cục gạch, bạn có thể tải từ nhiều trang web."],
+      ["Or follow a {link} to a video, where Cooper tells the story himself.", "Hoặc bấm vào một đường dẫn tới video, nơi chính Cooper kể lại câu chuyện."],
+      ["Then press one more {button}: the one that turns it off.", "Rồi bấm thêm một nút nữa: nút tắt máy."],
+      ["Put your {device} down, {tablet} or phone, and have a {chat} with the person next to you.", "Hãy đặt thiết bị xuống, dù là máy tính bảng hay điện thoại, và trò chuyện với người bên cạnh."],
+      ["The best {feature} of the first {mobile} was perhaps its battery.", "Có lẽ tính năng hay nhất của chiếc di động đầu tiên là pin của nó."],
+      ["After 35 minutes, every {user} had to stop, and the {talk} at the table could start.", "Sau 35 phút, người dùng nào cũng phải dừng lại, và câu chuyện quanh bàn ăn có thể bắt đầu."]
     ]
   ],
-  gloss: { brick: 'viên gạch', rival: 'đối thủ', cord: 'dây (điện thoại)', avenue: 'đại lộ', pressed: 'bấm', portable: 'cầm tay, xách tay', silent: 'im lặng', weighed: 'nặng', battery: 'pin', charge: 'sạc (pin)', charging: 'việc sạc pin', subscriptions: 'thuê bao', banks: 'ngân hàng', online: 'trên mạng', interview: 'cuộc phỏng vấn', radio: 'đài phát thanh', websites: 'trang web', rings: 'đổ chuông', press: 'bấm', village: 'làng' },
+  gloss: { 'brick': 'viên gạch', 'rival': 'đối thủ', 'avenue': 'đại lộ', 'pressed': 'bấm', 'portable': 'cầm tay, xách tay', 'silent': 'im lặng', 'weighed': 'nặng', 'battery': 'pin', 'charge': 'sạc (pin)', 'subscriptions': 'thuê bao', 'websites': 'trang web', 'press': 'bấm' },
   grammar: [
     ['past-continuous', 'he was calling from a real, portable phone'],
     ['past-simple', 'He pressed the buttons and called Joel Engel'],
@@ -78,7 +83,7 @@ EI.reading({
   practice: [
     { t: 'mc', k: 'c:main', q: 'What is the story mainly about?', o: [['The first mobile phone call in 1973 and how phones changed after it', 'Đúng: cuộc gọi của Martin Cooper năm 1973, “cục gạch”, và điện thoại ngày nay.'], ['Why people should not text while they walk or drive in a big city', 'Sai: đây chỉ là một lời nhắc ở đoạn cuối.'], ['The history of AT&T', 'Sai: AT&T chỉ là đối thủ của Motorola trong câu chuyện.']], a: 0, why: 'Bài kể cuộc gọi của Martin Cooper năm 1973, “cục gạch”, và điện thoại ngày nay.', ref: 'the first mobile phone call was only about fifty years ago' },
     { t: 'mc', k: 'c:who', q: 'Who did Cooper call?', o: [['Joel Engel, his rival at Bell Labs', 'Đúng: “called Joel Engel at Bell Labs, his rival.”'], ['His old boss at Motorola in Chicago', 'Sai: ông gọi cho ĐỐI THỦ ở Bell Labs, không phải người của Motorola.'], ['A friend in his car', 'Sai: bài không nói vậy; người nhận là Engel ở Bell Labs.']], a: 0, why: 'Ông gọi cho Joel Engel ở Bell Labs, đối thủ của Motorola.', ref: 'called Joel Engel at Bell Labs, his rival' },
-    { t: 'mc', k: 'c:brick', q: 'What was true about the first phone?', o: [['It gave about 35 minutes of talk and needed 10 hours to charge.', 'Đúng: “about 35 minutes of talk… about 10 hours to charge.”'], ['It had a big screen for photos, but it could not make calls.', 'Sai: “It had no screen for photos and no apps”.'], ['It weighed 10 grams.', 'Sai: nó nặng khoảng một kilôgam — vì thế người ta gọi là “the brick”.']], a: 0, why: 'Pin cho khoảng 35 phút nói chuyện, sạc khoảng 10 giờ; nặng khoảng 1 kg.', ref: 'Its battery gave about 35 minutes of talk' },
+    { t: 'mc', k: 'c:brick', q: 'What was true about the first phone?', o: [['It gave about 35 minutes of talk and needed 10 hours to charge.', 'Đúng: “about 35 minutes of talk… about 10 hours to charge.”'], ['It had a big screen for photos, but it could not make calls.', 'Sai: “There was no screen for photos and no app”.'], ['It weighed 10 grams.', 'Sai: nó nặng khoảng một kilôgam — vì thế người ta gọi là “the brick”.']], a: 0, why: 'Pin cho khoảng 35 phút nói chuyện, sạc khoảng 10 giờ; nặng khoảng 1 kg.', ref: 'Its battery gave about 35 minutes of talk' },
     { t: 'mc', k: 'c:1983', q: 'What happened in 1983?', o: [['Motorola started to sell the DynaTAC 8000X for 3,995 dollars.', 'Đúng: năm 1983 Motorola bán chiếc điện thoại di động đầu tiên cho cửa hàng, giá 3.995 đô.'], ['Cooper made the first call from a street in New York to his rival.', 'Sai: cuộc gọi đầu tiên là năm 1973, mười năm trước.'], ['The first smartphone came out.', 'Sai: bài không nói vậy; DynaTAC chỉ để gọi điện.']], a: 0, why: 'Năm 1983, Motorola bán DynaTAC 8000X giá 3.995 đô la.', ref: 'it cost 3,995 dollars' },
     { t: 'mc', k: 'c:infer', q: 'Why did many developing countries build mobile networks instead of phone lines to houses?', o: [['There were not many phone lines, and building mobile networks was a faster way.', 'Đúng: “Instead of building lines to every house, companies built mobile networks.”'], ['Mobile networks were older than phone lines, so everybody already had a mobile phone at home.', 'Sai: ngược lại — mạng di động là công nghệ mới hơn nhiều.'], ['People there did not like phones.', 'Sai: ngược lại — với nhiều người, di động là chiếc điện thoại đầu tiên của họ.']], a: 0, why: 'Nhiều nước ít đường dây cố định, nên các công ty xây thẳng mạng di động.', ref: 'Instead of building lines to every house, companies built mobile networks.' },
     { t: 'order', k: 'c:sequence', a: 'He pressed the buttons and called Joel Engel.', why: 'Hai động từ quá khứ nối bằng and: pressed … and called.', ref: 'He pressed the buttons and called Joel Engel at Bell Labs' },
@@ -103,6 +108,6 @@ EI.reading({
     { t: 'AARP — The First Cell Phone Call (1973)', u: 'https://www.aarp.org/politics-society/history/info-2018/first-cell-phone-call.html' },
     { t: 'VOA — The Cell Phone Turns 40', u: 'https://www.voanews.com/a/cell-phone-turns-40/1634074.html' }
   ],
-  note: 'AARP: ngày 3/4/1973; Cooper, kỹ sư Motorola, đi trên Đại lộ Số Sáu giữa phố 53 và 54; gọi Joel Engel ở Bell Labs của AT&T, công ty đối thủ, để báo nhóm ông đã làm ra điện thoại cầm tay; Cooper nhớ đầu dây bên kia im lặng; Engel không nhớ cuộc gọi (Cooper nói với Bloomberg năm 2015); nặng 2,5 pound, to gần bằng hộp giày; khoảng 35 phút nói chuyện, sạc 10 giờ (theo Wired); 1983 Motorola bán mẫu gọn hơn giá 3.500–4.000 đô la. VOA: Cooper là giám đốc hệ thống của bộ phận truyền thông Motorola; Cooper viết năm 1973 chưa có điện thoại không dây hay di động; biệt danh “the brick”, nặng khoảng 1 kg; 1983 DynaTAC 8000X, sau khoảng 10 năm phát triển, dưới nửa kg, giá 3.995 đô la; 340.213 thuê bao năm 1985 (CTIA); hơn 6 tỷ thuê bao năm 2013 (báo cáo của Liên Hợp Quốc); nhiều nước đang phát triển bỏ qua điện thoại cố định để đầu tư mạng di động; Cooper kể ông băng qua đường khi đang gọi, trong một cuộc phỏng vấn trên đài. Các câu về đời sống hôm nay (nhắn tin, ứng dụng, lỗi phần mềm, nhắn tin khi qua đường, hồ sơ không đúng sự thật) là kiến thức phổ thông. Không ghi “Cooper nói đùa” như một lời trích: VOA chỉ nói ông nhắc chuyện băng qua đường trong phỏng vấn; bài dùng “joked about it”, có thể hơi mạnh hơn nguồn.',
+  note: 'RETOLD 2026-12-26: kể lại thành chuyện từ các nguồn đã ghi, không thêm chi tiết ngoài nguồn. AARP: ngày 3/4/1973; Cooper, kỹ sư Motorola, đi trên Đại lộ Số Sáu giữa phố 53 và 54; gọi Joel Engel ở Bell Labs của AT&T, công ty đối thủ, để báo nhóm ông đã làm ra điện thoại cầm tay; Cooper nhớ đầu dây bên kia im lặng; Engel không nhớ cuộc gọi (Cooper nói với Bloomberg năm 2015); nặng 2,5 pound, to gần bằng hộp giày; khoảng 35 phút nói chuyện, sạc 10 giờ (theo Wired); 1983 Motorola bán mẫu gọn hơn giá 3.500–4.000 đô la. VOA: Cooper là giám đốc hệ thống của bộ phận truyền thông Motorola; Cooper viết năm 1973 chưa có điện thoại không dây hay di động; biệt danh “the brick”, nặng khoảng 1 kg; 1983 DynaTAC 8000X, sau khoảng 10 năm phát triển, dưới nửa kg, giá 3.995 đô la; 340.213 thuê bao năm 1985 (CTIA); hơn 6 tỷ thuê bao năm 2013 (báo cáo của Liên Hợp Quốc); nhiều nước đang phát triển bỏ qua điện thoại cố định để đầu tư mạng di động; Cooper kể ông băng qua đường khi đang gọi, trong một cuộc phỏng vấn trên đài. Các câu về đời sống hôm nay (nhắn tin, ứng dụng, lỗi phần mềm, nhắn tin khi qua đường, hồ sơ không đúng sự thật) là kiến thức phổ thông. Không ghi “Cooper nói đùa” như một lời trích: VOA chỉ nói ông nhắc chuyện băng qua đường trong phỏng vấn; bài dùng “joked about it”, có thể hơi mạnh hơn nguồn.',
   verified: '2026-11-14'
 });

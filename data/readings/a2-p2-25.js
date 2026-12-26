@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p2-25', level: 'A2', pass: 2, n: 25,
+  id: 'a2-p2-25', level: 'A2', pass: 2, n: 25, rev: 2,
   title: 'The Number Everyone Wears',
   image: { q: 'Jackie Robinson Brooklyn Dodgers', auto: true },
   topic: 'sport', era: '1947', year: 1947, region: 'USA',
@@ -7,63 +7,68 @@ EI.reading({
   targets: ['baseball', 'basketball', 'run', 'officer', 'back', 'president', 'greet', 'second', 'state', 'fit', 'welcome', 'record', 'goal', 'past', 'question', 'any more'],
   text: [
     [
-      ["Every year on April 15, every player in Major League {Baseball} wears the same number on his shirt: 42.", "Mỗi năm vào ngày 15 tháng 4, mọi cầu thủ của giải Bóng chày Nhà nghề Mỹ đều mặc cùng một số áo: 42."],
-      ["It was the number of Jackie Robinson, and in 1947, he did something that nobody had done for more than fifty years.", "Đó là số áo của Jackie Robinson, và năm 1947, ông đã làm một việc mà hơn năm mươi năm không ai làm."]
+      ["Go to a {baseball} game in America on April 15, and you will think that something is wrong.", "Hãy đi xem một trận bóng chày ở Mỹ vào ngày 15 tháng 4, và bạn sẽ nghĩ có gì đó sai."],
+      ["Every player on the field has the same number on his shirt: 42.", "Mọi cầu thủ trên sân đều có cùng một số trên áo: 42."],
+      ["It was the number of Jackie Robinson.", "Đó là số áo của Jackie Robinson."]
     ],
     [
       ["Robinson was born in 1919 in the {state} of Georgia.", "Robinson sinh năm 1919 ở bang Georgia."],
-      ["Later, his family moved to Pasadena, a city in another {state}, California.", "Sau đó, gia đình ông chuyển đến Pasadena, một thành phố ở một bang khác, California."],
-      ["His older brother Mack was a fast {runner}.", "Anh trai Mack của ông là một vận động viên chạy nhanh."],
-      ["At the 1936 Olympics in Berlin, Mack finished {second} in the 200 meters, just behind Jesse Owens.", "Tại Thế vận hội 1936 ở Berlin, Mack về nhì ở nội dung 200 mét, chỉ sau Jesse Owens một chút."],
-      ["A {runner} who finishes {second} gets a silver medal.", "Người về nhì được huy chương bạc."],
-      ["When he came home with his silver medal, only three people came to the train station to {greet} him.", "Khi anh về nhà với tấm huy chương bạc, chỉ có ba người đến ga tàu đón anh."],
-      ["It was a very small {welcome} for an Olympic {runner}.", "Đó là một sự đón tiếp rất nhỏ cho một vận động viên Olympic."],
-      ["Pasadena had many thousands of people, and three is not many to {greet} a {hero}.", "Pasadena có hàng nghìn người, và ba người thì không nhiều để đón một người hùng."]
+      ["He grew up on the other side of America, in the {state} of California.", "Ông lớn lên ở phía bên kia nước Mỹ, tại bang California."],
+      ["He had a big brother, Mack, who was a very fast runner.", "Ông có một người anh, Mack, chạy rất nhanh."],
+      ["At the 1936 Olympics in Berlin, Mack finished {second} in the 200 meters, just behind the great Jesse Owens.", "Tại Thế vận hội 1936 ở Berlin, Mack về nhì ở cự ly 200 mét, ngay sau Jesse Owens vĩ đại."],
+      ["A runner who finishes {second} gets a silver medal.", "Người về nhì được huy chương bạc."],
+      ["You would think that a whole city would come to {greet} him.", "Bạn sẽ nghĩ cả thành phố ra đón ông."],
+      ["But when Mack came home, only three people came to the train station to {greet} him.", "Nhưng khi Mack về nhà, chỉ có ba người ra ga đón."],
+      ["It was a very small {welcome}.", "Đó là một sự chào đón rất nhỏ."],
+      ["Mack was Black, and this was America in the 1930s.", "Mack là người da đen, và đây là nước Mỹ những năm 1930."],
+      ["His little brother was watching.", "Em trai ông nhìn thấy tất cả."]
     ],
     [
-      ["Jackie was {fit} and strong too.", "Jackie cũng khỏe mạnh và cường tráng."],
-      ["To play four sports, you have to be very {fit}, and he was.", "Để chơi bốn môn thể thao, bạn phải rất khỏe, và ông đã như vậy."],
-      ["At the University of California, Los Angeles, he played four sports: football, {basketball}, {baseball}, and track.", "Ở Đại học California, Los Angeles, ông chơi bốn môn: bóng bầu dục, bóng rổ, bóng chày và điền kinh."],
-      ["In {basketball}, he was one of the best players in his part of the country.", "Ở môn bóng rổ, ông là một trong những cầu thủ giỏi nhất vùng."],
-      ["But in 1941, in his third year, he could not stay at the university {any more}: he left to help his mother.", "Nhưng năm 1941, vào năm thứ ba, ông không thể ở lại trường nữa: ông nghỉ học để giúp mẹ."]
+      ["Jackie was strong and very {fit}, and he could play everything.", "Jackie khỏe và rất sung sức, và môn gì cũng chơi được."],
+      ["At university, he played football, {basketball}, {baseball} and track.", "Ở đại học, ông chơi bóng bầu dục, bóng rổ, bóng chày và điền kinh."],
+      ["In {basketball}, he was one of the best in his part of the country.", "Ở môn bóng rổ, ông thuộc hàng giỏi nhất vùng."],
+      ["You have to be {fit} for four sports, but his next test needed another kind of strength.", "Bạn phải khỏe mới chơi được bốn môn, nhưng thử thách tiếp theo của ông cần một sức mạnh khác."],
+      ["In the war, he became an army {officer}.", "Trong chiến tranh, ông trở thành sĩ quan quân đội."],
+      ["One day in 1944, he got on an army bus, and the driver told him to go to the {back} seats.", "Một ngày năm 1944, ông lên một chiếc xe buýt của quân đội, và tài xế bảo ông xuống ghế sau."],
+      ["In many places, the {back} seats were for Black people, and they had to sit there.", "Ở nhiều nơi, ghế sau dành cho người da đen, và họ phải ngồi ở đó."],
+      ["Robinson said no.", "Robinson nói không."],
+      ["The army took him to court, and {officers=officer} {questioned=question} him about that night.", "Quân đội đưa ông ra tòa, và các sĩ quan tra hỏi ông về đêm đó."],
+      ["In the end, the court said that he had done nothing wrong.", "Cuối cùng, tòa nói ông không làm gì sai."]
     ],
     [
-      ["In 1942, he went into the army, and in 1943, he became an {officer}.", "Năm 1942, ông nhập ngũ, và năm 1943, ông trở thành sĩ quan."],
-      ["In 1944, on an army bus, the driver told him to move to the {back} {seats=seat}.", "Năm 1944, trên một chiếc xe buýt của quân đội, người tài xế bảo ông chuyển xuống những ghế phía sau."],
-      ["At that time, in many places, the {back} {seats=seat} were for Black people, and they had to sit there.", "Thời đó, ở nhiều nơi, những ghế phía sau dành cho người da đen, và họ phải ngồi ở đó."],
-      ["Robinson said no.", "Robinson từ chối."],
-      ["The army took him to court, and {officers=officer} {questioned=question} him about that night.", "Quân đội đưa ông ra tòa, và các sĩ quan thẩm vấn ông về đêm hôm đó."],
-      ["In the end, the court said that he did nothing wrong, and he left the army with honor.", "Cuối cùng, tòa nói rằng ông không làm gì sai, và ông rời quân đội trong danh dự."],
-      ["Nobody {questioned=question} how brave he was after that.", "Sau đó không ai nghi ngờ lòng dũng cảm của ông."]
-    ],
-    [
-      ["At that time, the big {baseball} teams had only white players.", "Thời đó, các đội bóng chày lớn chỉ có cầu thủ da trắng."],
-      ["Black players had their own teams, and Robinson played for one of them, the Kansas City Monarchs.", "Cầu thủ da đen có đội riêng, và Robinson chơi cho một đội trong số đó, Kansas City Monarchs."],
-      ["Branch Rickey, the {president} of the Brooklyn Dodgers, had a {goal}: he wanted to bring a Black player into the major leagues.", "Branch Rickey, chủ tịch đội Brooklyn Dodgers, có một mục tiêu: ông muốn đưa một cầu thủ da đen vào các giải đấu lớn."],
-      ["He knew that people would {shout} at the player and treat him {badly}.", "Ông biết người ta sẽ la hét và đối xử tệ với cầu thủ đó."],
-      ["So he wanted a man who would not answer with his fists.", "Vì vậy ông muốn một người sẽ không đáp trả bằng nắm đấm."],
-      ["In October 1945, the {president} of the Dodgers signed Robinson, first for the team’s club in Montreal.", "Tháng 10 năm 1945, chủ tịch đội Dodgers ký hợp đồng với Robinson, đầu tiên cho câu lạc bộ của đội ở Montreal."]
+      ["At that time, the big {baseball} teams had only white players.", "Lúc đó, các đội bóng chày lớn chỉ có cầu thủ da trắng."],
+      ["Black players had their own teams, and few people {questioned=question} it.", "Cầu thủ da đen có đội riêng của họ, và ít người thắc mắc về điều đó."],
+      ["Then Branch Rickey, the {president} of the Brooklyn Dodgers, had a {goal}: he wanted to bring a Black player into the major leagues.", "Rồi Branch Rickey, chủ tịch đội Brooklyn Dodgers, đặt ra một mục tiêu: ông muốn đưa một cầu thủ da đen vào giải lớn."],
+      ["He knew what would happen.", "Ông biết chuyện gì sẽ xảy ra."],
+      ["People would shout, and other players would try to hurt him.", "Người ta sẽ la ó, và các cầu thủ khác sẽ tìm cách làm ông bị đau."],
+      ["One fight, and everybody would say: look, it does not work.", "Chỉ cần một trận đánh nhau, ai cũng sẽ nói: thấy chưa, có được đâu."],
+      ["So he wanted a man who would not answer with his fists.", "Vì vậy ông muốn một người không đáp trả bằng nắm đấm."],
+      ["In 1945, the {president} of the Dodgers chose Jackie Robinson.", "Năm 1945, chủ tịch của Dodgers chọn Jackie Robinson."]
     ],
     [
       ["On April 15, 1947, Robinson played his first game for the Brooklyn Dodgers.", "Ngày 15 tháng 4 năm 1947, Robinson chơi trận đầu tiên cho Brooklyn Dodgers."],
-      ["Not every {fan} gave him a warm {welcome}: some players threw the ball at his head, and some people sent him angry letters.", "Không phải người hâm mộ nào cũng chào đón ông nồng nhiệt: một số cầu thủ ném bóng vào đầu ông, và một số người gửi cho ông những lá thư giận dữ."],
-      ["Robinson did not answer with his fists; he answered with his game.", "Robinson không đáp trả bằng nắm đấm; ông trả lời bằng lối chơi của mình."],
-      ["He was very fast, and he often ran {past} the other players to the next base.", "Ông rất nhanh, và thường chạy vượt qua các cầu thủ khác để đến chốt tiếp theo."],
-      ["{Baseball} {records=record} every {run} and every hit, and his numbers were very good.", "Bóng chày ghi lại mọi điểm và mọi cú đánh, và các con số của ông rất tốt."],
-      ["In 1947, he became the first Rookie of the Year: the best new player.", "Năm 1947, ông trở thành “Tân binh của năm” đầu tiên: cầu thủ mới xuất sắc nhất."],
-      ["In 1949, he was the best player in his league.", "Năm 1949, ông là cầu thủ xuất sắc nhất giải."]
+      ["No Black player had done this for more than fifty years.", "Hơn năm mươi năm rồi chưa có cầu thủ da đen nào làm được điều này."],
+      ["It was not a warm {welcome}.", "Đó không phải một sự chào đón nồng ấm."],
+      ["Some players threw the ball at his head, and angry people sent him terrible letters.", "Vài cầu thủ ném bóng vào đầu ông, và những người giận dữ gửi cho ông những lá thư kinh khủng."],
+      ["Robinson did not answer with his fists; he answered with his game.", "Robinson không đáp trả bằng nắm đấm; ông đáp trả bằng lối chơi."],
+      ["He was so fast that he often ran {past} the other players before they understood what was happening.", "Ông nhanh tới mức thường chạy vượt qua các cầu thủ khác trước khi họ hiểu chuyện gì đang xảy ra."],
+      ["In {baseball}, every {run} is a point, and somebody {records=record} every one of them.", "Trong bóng chày, mỗi lượt chạy là một điểm, và có người ghi lại từng điểm một."],
+      ["At the end of the year, the numbers could not lie: he was the best new player of 1947.", "Cuối năm, những con số không thể nói dối: ông là cầu thủ mới hay nhất năm 1947."],
+      ["Two years later, he was the best player in his league.", "Hai năm sau, ông là cầu thủ hay nhất giải."]
     ],
     [
-      ["In ten years with the Dodgers, he scored 972 {runs=run}, and the team won the World Series in 1955.", "Trong mười năm với Dodgers, ông ghi 972 điểm, và đội vô địch World Series năm 1955."],
-      ["After {baseball}, he worked to help Black Americans, and he wrote letters to the {president} of the United States.", "Sau bóng chày, ông làm việc để giúp người Mỹ da đen, và viết thư cho tổng thống Hoa Kỳ."],
-      ["In 1962, he went into the Baseball Hall of Fame, and he died in 1972, when he was only 53.", "Năm 1962, ông được vào Đại sảnh Danh vọng Bóng chày, và ông mất năm 1972, khi mới 53 tuổi."],
-      ["In 1997, all of Major League {Baseball} retired his number: no new player can have 42 {any more}.", "Năm 1997, toàn bộ giải Bóng chày Nhà nghề cho số áo của ông “giải nghệ”: không cầu thủ mới nào được mang số 42 nữa."],
-      ["Since 2004, April 15 has been Jackie Robinson Day, and since 2009, all players have worn 42 on that day.", "Từ năm 2004, ngày 15 tháng 4 là Ngày Jackie Robinson, và từ năm 2009, mọi cầu thủ đều mặc số 42 vào ngày đó."],
-      ["Today, his {goal} and his number are both {recorded=record} in history, and on one day every year, everybody wears it.", "Ngày nay, mục tiêu và số áo của ông đều được ghi vào lịch sử, và mỗi năm có một ngày tất cả mọi người cùng mặc số áo ấy."],
-      ["Walk {past} a {baseball} field on April 15, and you will see it: 42, 42, 42.", "Hãy đi ngang qua một sân bóng chày vào ngày 15 tháng 4, bạn sẽ thấy: 42, 42, 42."]
+      ["He played for ten years, and they {recorded=record} 972 {runs=run} next to his name.", "Ông chơi mười năm, và người ta ghi 972 điểm bên cạnh tên ông."],
+      ["After {baseball}, he had a new {goal}: he worked for the rights of Black Americans, and he wrote letters to one {president} after another.", "Sau bóng chày, ông có mục tiêu mới: đấu tranh cho quyền của người Mỹ da đen, và viết thư cho hết tổng thống này tới tổng thống khác."],
+      ["He died in 1972, when he was only 53.", "Ông mất năm 1972, khi mới 53 tuổi."],
+      ["In 1997, all the big teams did something that {baseball} had never done before: they gave his number a rest.", "Năm 1997, tất cả các đội lớn làm một điều bóng chày chưa từng làm: họ cho số áo của ông nghỉ."],
+      ["The rule is simple: no new player can have 42 {any more}.", "Quy định rất đơn giản: không cầu thủ mới nào được mang số 42 nữa."],
+      ["But on one day every year, it returns.", "Nhưng mỗi năm một ngày, nó trở lại."],
+      ["Walk {past} a stadium on April 15, and you will see it: 42, 42, 42.", "Hãy đi ngang một sân vận động vào ngày 15 tháng 4, và bạn sẽ thấy: 42, 42, 42."],
+      ["In 1936, three people came to {greet} his brother.", "Năm 1936, ba người ra đón anh trai ông."],
+      ["Now, on his day, the whole league stands up and wears his shirt, and nobody is alone {any more}.", "Giờ đây, vào ngày của ông, cả giải đấu đứng dậy và mặc chiếc áo của ông, và không ai còn đơn độc nữa."]
     ]
   ],
-  gloss: { major: 'lớn (major league: giải đấu lớn nhất)', league: 'giải đấu', leagues: 'giải đấu', shirt: 'áo', olympics: 'Thế vận hội', silver: 'bạc', medal: 'huy chương', station: 'nhà ga', olympic: '(thuộc) Thế vận hội', track: 'điền kinh', army: 'quân đội', honor: 'danh dự', brave: 'dũng cảm', fists: 'nắm đấm', angry: 'giận dữ', hall: 'đại sảnh (Hall of Fame: Đại sảnh Danh vọng)', fame: 'danh tiếng', treat: 'đối xử', signed: 'ký hợp đồng', club: 'câu lạc bộ', threw: 'ném', base: 'chốt (trong bóng chày)', hit: 'cú đánh', rookie: 'tân binh', scored: 'ghi (điểm)', series: 'loạt trận', retired: 'cho giải nghệ (không dùng lại)', worn: 'mặc (wear – wore – worn)', field: 'sân' },
+  gloss: { 'major': 'lớn (major league: giải đấu lớn nhất)', 'league': 'giải đấu', 'leagues': 'giải đấu', 'shirt': 'áo', 'olympics': 'Thế vận hội', 'silver': 'bạc', 'medal': 'huy chương', 'station': 'nhà ga', 'track': 'điền kinh', 'army': 'quân đội', 'fists': 'nắm đấm', 'angry': 'giận dữ', 'threw': 'ném', 'field': 'sân' },
   grammar: [
     ['linking', 'so he wanted a man who would not answer with his fists'],
     ['passive', 'Robinson was born in 1919'],
@@ -74,9 +79,9 @@ EI.reading({
   ],
   practiceNote: 'Bài về Jackie Robinson, cầu thủ da đen đầu tiên của giải bóng chày lớn ở Mỹ thời hiện đại (1947), và anh trai Mack về nhì sau Jesse Owens ở Olympic 1936. Phần hiểu bài hỏi chuyện chiếc xe buýt, mục tiêu của Branch Rickey, cách Robinson đáp lại sự thù ghét, và vì sao mọi cầu thủ mặc số 42. Các từ đã gặp một lần ở Pass 1; câu từ vựng dành cho greet/welcome, second (về nhì), back (phía sau), question (thẩm vấn), past (vượt qua), any more. Ngữ pháp: bị động was born, had to, who, quá khứ đơn, only + số lượng.',
   practice: [
-    { t: 'mc', k: 'c:main', q: 'What is the story mainly about?', o: [['Jackie Robinson, who changed baseball in 1947', 'Đúng: năm 1947 ông làm điều “nobody had done for more than fifty years”; số 42 của ông nay mọi cầu thủ cùng mặc ngày 15/4.'], ['The 1936 Olympics in Berlin and its winners', 'Sai: đó là chuyện của anh trai Mack, chỉ ở đoạn 2.'], ['How to play basketball', 'Sai: bóng rổ chỉ là một trong bốn môn ông chơi ở đại học.']], a: 0, why: 'Robinson là cầu thủ da đen đầu tiên của giải lớn thời hiện đại; số 42 của ông được mọi cầu thủ mặc ngày 15/4.', ref: 'It was the number of Jackie Robinson' },
-    { t: 'mc', k: 'c:mack', q: 'What did Mack Robinson do at the 1936 Olympics?', o: [['He finished second in the 200 meters.', 'Đúng: “Mack finished second in the 200 meters, just behind Jesse Owens.”'], ['He won the 200 meters, just ahead of Jesse Owens.', 'Sai: đảo ngược — Mack về NHÌ, sau Jesse Owens, và nhận huy chương bạc.'], ['He won a gold medal in baseball.', 'Sai: Mack là vận động viên chạy, và anh nhận huy chương bạc.']], a: 0, why: 'Mack về nhì, ngay sau Jesse Owens.', ref: 'Mack finished second in the 200 meters' },
-    { t: 'mc', k: 'c:bus', q: 'What happened on the army bus in 1944?', o: [['Robinson would not move to the back seats.', 'Đúng: tài xế bảo ông xuống ghế sau — “Robinson said no.”'], ['Robinson drove the bus.', 'Sai: ông là hành khách; người bảo ông đổi chỗ là tài xế.'], ['He left the army because he lost in court.', 'Sai: tòa nói “he did nothing wrong”, và ông rời quân đội trong danh dự.']], a: 0, why: 'Tài xế bảo ông xuống ghế sau; ông từ chối và bị đưa ra tòa, rồi được tuyên vô tội.', ref: 'Robinson said no' },
+    { t: 'mc', k: 'c:main', q: 'What is the story mainly about?', o: [['Jackie Robinson, who changed baseball in 1947', 'Đúng: năm 1947 ông làm điều “No Black player had done this for more than fifty years”; số 42 của ông nay mọi cầu thủ cùng mặc ngày 15/4.'], ['The 1936 Olympics in Berlin and its winners', 'Sai: đó là chuyện của anh trai Mack, chỉ ở đoạn 2.'], ['How to play basketball', 'Sai: bóng rổ chỉ là một trong bốn môn ông chơi ở đại học.']], a: 0, why: 'Robinson là cầu thủ da đen đầu tiên của giải lớn thời hiện đại; số 42 của ông được mọi cầu thủ mặc ngày 15/4.', ref: 'It was the number of Jackie Robinson' },
+    { t: 'mc', k: 'c:mack', q: 'What did Mack Robinson do at the 1936 Olympics?', o: [['He finished second in the 200 meters.', 'Đúng: “Mack finished second in the 200 meters, just behind the great Jesse Owens.”'], ['He won the 200 meters, just ahead of Jesse Owens.', 'Sai: đảo ngược — Mack về NHÌ, sau Jesse Owens, và nhận huy chương bạc.'], ['He won a gold medal in baseball.', 'Sai: Mack là vận động viên chạy, và anh nhận huy chương bạc.']], a: 0, why: 'Mack về nhì, ngay sau Jesse Owens.', ref: 'Mack finished second in the 200 meters' },
+    { t: 'mc', k: 'c:bus', q: 'What happened on the army bus in 1944?', o: [['Robinson would not move to the back seats.', 'Đúng: tài xế bảo ông xuống ghế sau — “Robinson said no.”'], ['Robinson drove the bus.', 'Sai: ông là hành khách; người bảo ông đổi chỗ là tài xế.'], ['He left the army because he lost in court.', 'Sai: tòa nói “he had done nothing wrong”, và ông rời quân đội trong danh dự.']], a: 0, why: 'Tài xế bảo ông xuống ghế sau; ông từ chối và bị đưa ra tòa, rồi được tuyên vô tội.', ref: 'Robinson said no' },
     { t: 'mc', k: 'c:goal', q: 'What was Branch Rickey’s goal?', o: [['To bring a Black player into the major leagues', 'Đúng: “he wanted to bring a Black player into the major leagues.”'], ['To find a player who could fight back hard', 'Sai: ngược lại — Rickey muốn một người “would not answer with his fists”.'], ['To sign a player for the Kansas City Monarchs', 'Sai: Monarchs là đội của cầu thủ da đen nơi Robinson từng chơi; Rickey là chủ tịch Brooklyn Dodgers và muốn đưa cầu thủ da đen vào giải lớn.']], a: 0, why: 'Rickey muốn đưa một cầu thủ da đen vào giải lớn, và cần người không đánh trả.', ref: 'he wanted to bring a Black player into the major leagues' },
     { t: 'mc', k: 'c:infer', q: 'How did Robinson answer the people who treated him badly?', o: [['With his game, not with his fists', 'Đúng: “Robinson did not answer with his fists; he answered with his game.”'], ['He left the team.', 'Sai: ông chơi mười năm cho Dodgers.'], ['He wrote to the newspapers every day.', 'Sai: sau khi giải nghệ ông viết thư cho tổng thống; bài không nói ông đáp trả bằng thư gửi báo.']], a: 0, why: 'Câu trả lời nằm ngay trong cụm đối lập “did not answer with his fists; he answered with his game”.', ref: 'he answered with his game' },
     { t: 'mc', k: 'c:tf', q: 'True or false? “New players can still choose the number 42.”', o: [['True', 'Sai: từ năm 1997, “no new player can have 42 any more.”'], ['False', 'Đúng: số 42 đã được cho “giải nghệ” trong toàn giải.']], a: 1, why: 'Sai: từ 1997 số 42 bị cho “giải nghệ” trong toàn giải.', ref: 'no new player can have 42 any more' },
@@ -103,6 +108,6 @@ EI.reading({
     { t: 'Jackie Robinson Museum — Mack Robinson and the 1936 Olympics', u: 'https://www.jackierobinsonmuseum.org/learn/stories/mack-robinson-and-the-1936-olympics/' },
     { t: 'National Archives — Jackie Robinson (lesson)', u: 'https://www.archives.gov/education/lessons/jackie-robinson' }
   ],
-  note: 'Britannica: sinh 31/1/1919 ở Cairo, Georgia; ở UCLA chơi bóng bầu dục, bóng rổ, điền kinh, bóng chày; rời UCLA năm 1941 ở năm thứ ba để giúp mẹ; nhập ngũ 1942, thành thiếu úy 1943; năm 1944 từ chối ngồi phía sau một xe buýt quân đội, bị đưa ra tòa án binh, cáo buộc bị bác và được giải ngũ danh dự; chơi cho Kansas City Monarchs; Branch Rickey là chủ tịch kiêm tổng giám đốc Dodgers; ký với Montreal Royals ngày 23/10/1945; trận đầu cho Dodgers 15/4/1947; Tân binh của năm đầu tiên; MVP 1949; số 42 bị cho giải nghệ toàn giải tháng 4/1997; mất 24/10/1972 ở tuổi 53. Hall of Fame: bị bắt và đưa ra tòa án binh vì không chịu xuống cuối xe buýt, được tuyên vô tội; Rickey chọn ông vì tin ông chịu được lăng mạ mà không đánh trả; 972 điểm (runs) trong sự nghiệp; Dodgers vô địch World Series 1955. LOC (đã đọc trong phiên): sự thù ghét gồm bóng ném vào đầu và thư dọa giết. National Archives: thư và điện gửi các tổng thống Eisenhower, Kennedy, Johnson; hoạt động dân quyền sau khi giải nghệ. Jackie Robinson Museum: Mack, anh trai, về nhì 200 m ở Berlin 1936, sau Jesse Owens bốn phần mười giây; chỉ ba người ra ga Pasadena đón; Robinson lớn lên ở Pasadena. Kiến thức phổ thông: Pasadena thuộc bang California; các đội lớn thời đó chỉ có cầu thủ da trắng. “Hơn năm mươi năm” theo cách Britannica gọi là phá ranh giới màu da của thế kỷ 20 (cầu thủ da đen cuối cùng trước đó là năm 1884) — con số 1884 là kiến thức phổ thông về lịch sử bóng chày. Câu “sĩ quan thẩm vấn ông” là cách bài diễn tả phiên tòa án binh. Câu “Robinson đáp lại bằng lối chơi” là nhận xét của bài.',
+  note: 'RETOLD 2026-12-26: kể lại thành chuyện từ các nguồn đã ghi, không thêm chi tiết ngoài nguồn. Britannica: sinh 31/1/1919 ở Cairo, Georgia; ở UCLA chơi bóng bầu dục, bóng rổ, điền kinh, bóng chày; rời UCLA năm 1941 ở năm thứ ba để giúp mẹ; nhập ngũ 1942, thành thiếu úy 1943; năm 1944 từ chối ngồi phía sau một xe buýt quân đội, bị đưa ra tòa án binh, cáo buộc bị bác và được giải ngũ danh dự; chơi cho Kansas City Monarchs; Branch Rickey là chủ tịch kiêm tổng giám đốc Dodgers; ký với Montreal Royals ngày 23/10/1945; trận đầu cho Dodgers 15/4/1947; Tân binh của năm đầu tiên; MVP 1949; số 42 bị cho giải nghệ toàn giải tháng 4/1997; mất 24/10/1972 ở tuổi 53. Hall of Fame: bị bắt và đưa ra tòa án binh vì không chịu xuống cuối xe buýt, được tuyên vô tội; Rickey chọn ông vì tin ông chịu được lăng mạ mà không đánh trả; 972 điểm (runs) trong sự nghiệp; Dodgers vô địch World Series 1955. LOC (đã đọc trong phiên): sự thù ghét gồm bóng ném vào đầu và thư dọa giết. National Archives: thư và điện gửi các tổng thống Eisenhower, Kennedy, Johnson; hoạt động dân quyền sau khi giải nghệ. Jackie Robinson Museum: Mack, anh trai, về nhì 200 m ở Berlin 1936, sau Jesse Owens bốn phần mười giây; chỉ ba người ra ga Pasadena đón; Robinson lớn lên ở Pasadena. Kiến thức phổ thông: Pasadena thuộc bang California; các đội lớn thời đó chỉ có cầu thủ da trắng. “Hơn năm mươi năm” theo cách Britannica gọi là phá ranh giới màu da của thế kỷ 20 (cầu thủ da đen cuối cùng trước đó là năm 1884) — con số 1884 là kiến thức phổ thông về lịch sử bóng chày. Câu “sĩ quan thẩm vấn ông” là cách bài diễn tả phiên tòa án binh. Câu “Robinson đáp lại bằng lối chơi” là nhận xét của bài.',
   verified: '2026-11-15'
 });

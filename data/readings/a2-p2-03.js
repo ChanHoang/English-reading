@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p2-03', level: 'A2', pass: 2, n: 3,
+  id: 'a2-p2-03', level: 'A2', pass: 2, n: 3, rev: 2,
   title: 'The Train That Was Like Flying',
   image: { q: 'Shinkansen 0 series', auto: true },
   topic: 'travel', era: '1964', year: 1964, region: 'Japan',
@@ -7,76 +7,76 @@ EI.reading({
   targets: ['railway', 'platform', 'route', 'transport', 'service', 'opportunity', 'tour', 'tourism', 'traveler', 'direction', 'middle', 'couple', 'wide', 'straight', 'bridge', 'technology', 'develop', 'industry', 'zero', 'book', 'available', 'driving', 'drive'],
   text: [
     [
-      ["On October 1, 1964, a white and blue train left Tokyo for Osaka.", "Ngày 1 tháng 10 năm 1964, một đoàn tàu trắng xanh rời Tokyo đi Osaka."],
-      ["It was the first train of the Shinkansen, the world’s first high-speed {railway}.", "Đó là chuyến tàu đầu tiên của Shinkansen, tuyến đường sắt cao tốc đầu tiên trên thế giới."],
-      ["Before that day, the world had {zero} trains like it.", "Trước ngày đó, thế giới chưa có đoàn tàu nào như vậy."],
-      ["Its top {speed} was 210 kilometers an hour.", "Tốc độ tối đa của nó là 210 km/giờ."],
-      ["The fastest trains in Europe at that time went at about 160.", "Những đoàn tàu nhanh nhất ở châu Âu khi đó chạy khoảng 160 km/giờ."]
+      ["On October 1, 1964, a white and blue train stood at a {platform} in Tokyo.", "Ngày 1 tháng 10 năm 1964, một đoàn tàu trắng xanh đỗ ở sân ga Tokyo."],
+      ["It looked more like a plane without wings.", "Trông nó giống một chiếc máy bay không cánh hơn."],
+      ["Then it left for Osaka, and it went faster and faster, up to 210 kilometers an hour.", "Rồi nó khởi hành đi Osaka, và chạy nhanh dần, tới 210 ki-lô-mét một giờ."],
+      ["The fastest trains in Europe at that time went at about 160.", "Những đoàn tàu nhanh nhất châu Âu lúc đó chạy khoảng 160."],
+      ["It was the first train of the Shinkansen, the world’s first high-speed {railway}.", "Đó là đoàn tàu đầu tiên của Shinkansen, tuyến đường sắt cao tốc đầu tiên trên thế giới."]
     ],
     [
-      ["The {route} between Tokyo and Osaka is about 500 kilometers long.", "Tuyến đường giữa Tokyo và Osaka dài khoảng 500 km."],
-      ["Before the Shinkansen, the fastest train took about six and a half hours.", "Trước khi có Shinkansen, chuyến tàu nhanh nhất mất khoảng sáu tiếng rưỡi."],
-      ["The new train took about four hours, and a year later, the fastest {service} took only three.", "Tàu mới mất khoảng bốn tiếng, và một năm sau, chuyến nhanh nhất chỉ mất ba tiếng."],
-      ["For a {traveler} from Tokyo, Osaka was {suddenly} only a {couple} of hours away.", "Với một lữ khách từ Tokyo, Osaka bỗng chỉ còn cách vài tiếng."],
-      ["Today, the fastest trains take about two and a half hours, and that is much shorter than a {drive} by car.", "Ngày nay, những chuyến nhanh nhất mất khoảng hai tiếng rưỡi, ngắn hơn nhiều so với đi ô tô."]
+      ["The {route} between Tokyo and Osaka is about 500 kilometers long.", "Tuyến Tokyo – Osaka dài khoảng 500 ki-lô-mét."],
+      ["Before the Shinkansen, the fastest train took about six and a half hours.", "Trước Shinkansen, đoàn tàu nhanh nhất mất khoảng sáu tiếng rưỡi."],
+      ["The new one took four, and a year later, only three.", "Tàu mới mất bốn tiếng, và một năm sau chỉ còn ba."],
+      ["Now it is two and a half, and that is much shorter than a {drive} by car.", "Giờ là hai tiếng rưỡi, và như vậy ngắn hơn nhiều so với lái ô tô."],
+      ["A long {drive} is nice when you have time; the train is for people who do not.", "Lái xe đường dài thì thú vị khi bạn có thời gian; tàu dành cho người không có."],
+      ["For a {traveler} from Tokyo, Osaka was suddenly only a {couple} of hours away.", "Với một người đi từ Tokyo, Osaka bỗng chỉ còn cách vài tiếng."]
     ],
     [
-      ["The new line opened just nine days before the Tokyo Olympic Games.", "Tuyến mới khai trương chỉ chín ngày trước Thế vận hội Tokyo."],
-      ["It was less than twenty years after the Second World War.", "Khi đó chưa đầy hai mươi năm sau Chiến tranh thế giới thứ hai."],
+      ["The first day was not only luck.", "Ngày khai trương không phải ngẫu nhiên."],
+      ["The Tokyo Olympic Games started only nine days later.", "Thế vận hội Tokyo bắt đầu chỉ chín ngày sau."],
+      ["The war had ended less than twenty years before.", "Chiến tranh mới kết thúc chưa đầy hai mươi năm."],
       ["For Japan, the Olympics were an {opportunity} to show the world a new country.", "Với Nhật Bản, Thế vận hội là cơ hội để cho thế giới thấy một đất nước mới."],
-      ["The fast train became a {source} of pride.", "Đoàn tàu nhanh trở thành niềm tự hào."],
-      ["It was an early sign of the strong {industry} that Japan {developed=develop} in the next years.", "Nó là dấu hiệu sớm của nền công nghiệp mạnh mà Nhật Bản phát triển trong những năm sau đó."]
+      ["Its {industry} was growing fast, and here was the proof.", "Công nghiệp của nước này đang lớn nhanh, và đây là bằng chứng."]
     ],
     [
-      ["Work on the line started in 1959, and at that time, there were {zero} kilometers of high-speed {railway} in the world.", "Công trình bắt đầu năm 1959, và khi đó, thế giới chưa có ki-lô-mét đường sắt cao tốc nào."],
-      ["The project was very expensive.", "Dự án này rất tốn kém."],
-      ["The {government} paid for a big part of it.", "Chính phủ trả một phần lớn."],
-      ["The World Bank gave a loan of 80 million dollars, about 15 percent of the cost.", "Ngân hàng Thế giới cho vay 80 triệu đô la, khoảng 15 phần trăm chi phí."],
-      ["But the bank did not want to pay for new {technology} that nobody had tested.", "Nhưng ngân hàng không muốn trả tiền cho công nghệ mới chưa ai thử nghiệm."],
-      ["So Japan had to {develop} that part with its own money.", "Vì vậy Nhật phải tự bỏ tiền phát triển phần đó."],
-      ["The two men who led the project were Shinji Sogo and the {engineer} Hideo Shima.", "Hai người dẫn dắt dự án là Shinji Sogo và kỹ sư Hideo Shima."],
-      ["They left their jobs because the cost went much higher than the plan.", "Họ đã rời chức vụ vì chi phí vượt xa kế hoạch."],
-      ["Japan paid the loan back in 1981.", "Nhật Bản trả xong khoản vay năm 1981."]
+      ["But fast trains are not cheap.", "Nhưng tàu nhanh thì không rẻ."],
+      ["The work began in 1959.", "Công việc bắt đầu năm 1959."],
+      ["At that time, there were {zero} kilometers of high-speed {railway} in the world.", "Lúc đó, trên thế giới có đúng không ki-lô-mét đường sắt cao tốc."],
+      ["The number of people who had built one was also {zero}.", "Số người từng xây nó cũng bằng không."],
+      ["The World Bank gave Japan 80 million dollars, but the bank did not want to pay for new {technology} that nobody had tested.", "Ngân hàng Thế giới cho Nhật vay 80 triệu đô la, nhưng ngân hàng không muốn trả tiền cho công nghệ mới mà chưa ai thử nghiệm."],
+      ["So Japan had to {develop} that part with its own money.", "Vì vậy Nhật phải phát triển phần đó bằng tiền của mình."],
+      ["The two men who led the project were Shinji Sogo and the engineer Hideo Shima.", "Hai người dẫn dắt dự án là Shinji Sogo và kỹ sư Hideo Shima."],
+      ["They worked for years to {develop} it, and the cost went up, and up, and up.", "Họ làm việc nhiều năm để phát triển nó, và chi phí cứ tăng, tăng, tăng mãi."],
+      ["In the end, both of them left their jobs because of it.", "Cuối cùng, cả hai phải rời chức vụ vì chuyện đó."],
+      ["Japan paid the loan back in 1981.", "Nhật trả xong khoản vay năm 1981."]
     ],
     [
-      ["A fast train needs a special line.", "Một đoàn tàu nhanh cần một đường ray đặc biệt."],
-      ["The Shinkansen line is {wide}: the space between the rails is 1,435 millimeters, and the older lines in Japan are narrower.", "Đường Shinkansen rộng: khoảng cách giữa hai ray là 1.435 mm, còn các tuyến cũ ở Nhật hẹp hơn."],
-      ["The cars are {wide}, too: most of them have five {seats=seat} in a row.", "Toa tàu cũng rộng: hầu hết các toa có năm ghế mỗi hàng."],
-      ["There are three on one {side} and two on the other, so some people get a {middle} {seat}.", "Có ba ghế một bên và hai ghế bên kia, nên có người phải ngồi ghế giữa."],
-      ["The line is also as {straight} as possible, because a train cannot go around a tight turn at 200 kilometers an hour.", "Đường ray cũng thẳng nhất có thể, vì tàu không thể qua một khúc cua gắt ở tốc độ 200 km/giờ."],
-      ["Where the land is not {flat}, there are tunnels and {bridges=bridge}, and the line is {straight} for long parts.", "Ở nơi địa hình không bằng phẳng, có đường hầm và cầu, và đường ray thẳng trên những đoạn dài."]
+      ["A fast train needs a special line.", "Tàu nhanh cần một tuyến đường đặc biệt."],
+      ["The Shinkansen line is {wide}: there are 1,435 millimeters between the rails, and the older lines in Japan are narrower.", "Đường ray Shinkansen rộng: giữa hai thanh ray là 1.435 mi-li-mét, còn các tuyến cũ ở Nhật thì hẹp hơn."],
+      ["The cars are {wide}, too, with five seats next to each other, so somebody always has to sit in the {middle}.", "Toa tàu cũng rộng, với năm ghế cạnh nhau, nên lúc nào cũng có người phải ngồi giữa."],
+      ["And the line is as {straight} as possible, because a train cannot go around a tight turn at 200 kilometers an hour.", "Và tuyến đường thẳng hết mức có thể, vì tàu không thể ôm một khúc cua gắt ở 200 ki-lô-mét một giờ."],
+      ["A mountain or a river is no problem.", "Núi hay sông không thành vấn đề."],
+      ["The train goes {straight} on, through a tunnel or over a {bridge}.", "Tàu cứ đi thẳng, qua đường hầm hoặc qua cầu."]
     ],
     [
-      ["Fumihiro Araki worked in the {railway} {industry} for many years, and he later became the {director} of a {railway} museum.", "Fumihiro Araki làm trong ngành đường sắt nhiều năm, và sau này trở thành giám đốc một bảo tàng đường sắt."],
-      ["As a young {engineer}, he drove a Shinkansen for a short time in the summer of 1967, as part of his {training}.", "Khi còn là kỹ sư trẻ, ông đã lái tàu Shinkansen một thời gian ngắn vào mùa hè năm 1967, trong khóa đào tạo của ông."],
-      ["Many years later, he said that {driving} it was “like flying in the {sky}.”", "Nhiều năm sau, ông nói lái nó “giống như bay trên trời”."],
-      ["On clear days, he could see Mount Fuji from the driver’s {seat}.", "Vào những ngày trời quang, ông nhìn thấy núi Phú Sĩ từ ghế lái."],
-      ["In the {middle} of the {route}, the train goes over a long {bridge} at Lake Hamana.", "Ở khoảng giữa tuyến đường, tàu đi qua một cây cầu dài ở hồ Hamana."],
-      ["Araki said that {driving} over that {bridge} felt like {sailing} above the sea.", "Araki nói lái tàu qua cây cầu đó có cảm giác như đi thuyền trên biển."]
+      ["What is it like in the front seat?", "Ngồi ở ghế đầu thì cảm giác ra sao?"],
+      ["In the summer of 1967, a young engineer, Fumihiro Araki, did the {driving} for a short time as part of his training.", "Mùa hè năm 1967, một kỹ sư trẻ, Fumihiro Araki, được lái tàu một thời gian ngắn trong quá trình đào tạo."],
+      ["Many years later, he still remembered it.", "Nhiều năm sau, ông vẫn còn nhớ."],
+      ["He said that {driving} it was “like flying in the sky.”", "Ông nói lái nó “giống như bay trên bầu trời”."],
+      ["He could see Mount Fuji from his seat, and in the {middle} of the {route}, there was a long {bridge} over a lake.", "Từ ghế của mình, ông thấy được núi Phú Sĩ, và ở giữa tuyến có một cây cầu dài bắc qua hồ."],
+      ["There, he said, it felt like sailing on the sea.", "Ông nói ở đó có cảm giác như đi thuyền trên biển."]
     ],
     [
-      ["In 1964, about 61,000 people used the line every day, and in 2016, it was about 452,000.", "Năm 1964, khoảng 61.000 người đi tuyến này mỗi ngày, và năm 2016 là khoảng 452.000 người."],
-      ["In 2016, there were 365 {services=service} a day in the two {directions=direction}.", "Năm 2016, có 365 chuyến mỗi ngày theo hai chiều."],
-      ["Between 1964 and 2012, the trains carried about 5.3 {billion} {passengers=passenger}.", "Từ năm 1964 đến 2012, các đoàn tàu đã chở khoảng 5,3 tỷ lượt hành khách."],
-      ["For many people, it is now the main {transport} between the two cities.", "Với nhiều người, giờ đây nó là phương tiện đi lại chính giữa hai thành phố."],
-      ["Most trains stop at Kyoto, the old capital, so the line is also important for {tourism}.", "Hầu hết các chuyến dừng ở Kyoto, cố đô, nên tuyến này cũng quan trọng với ngành du lịch."],
-      ["A {tour} of Japan often uses it: in one day, a {traveler} can see Tokyo in the morning and Kyoto in the afternoon.", "Một chuyến tham quan Nhật Bản thường dùng tàu này: trong một ngày, du khách có thể xem Tokyo buổi sáng và Kyoto buổi chiều."],
-      ["You can {book} a {seat} before the trip, but on many trains, some {seats=seat} without a booking are also {available}.", "Bạn có thể đặt chỗ trước chuyến đi, nhưng trên nhiều chuyến tàu cũng có sẵn một số ghế không cần đặt."],
-      ["On a clear day, {passengers=passenger} have an {opportunity} to see Mount Fuji from the window.", "Vào ngày trời quang, hành khách có dịp ngắm núi Phú Sĩ từ cửa sổ."],
-      ["If you go in the {direction} of Osaka, the mountain is on the right {side} of the train.", "Nếu bạn đi theo hướng Osaka, ngọn núi nằm ở bên phải đoàn tàu."],
-      ["Lunch boxes are {available} at most big stations, and many people eat on the train.", "Ở hầu hết các ga lớn đều có bán cơm hộp, và nhiều người ăn trên tàu."],
-      ["On the {platform}, people wait in lines at the place where their car will stop.", "Trên sân ga, mọi người xếp hàng ở chỗ toa của họ sẽ dừng."],
-      ["When the train comes into the {platform}, it stops for only a {couple} of minutes, so people get on quickly.", "Khi tàu vào sân ga, nó chỉ dừng vài phút, nên mọi người lên tàu nhanh chóng."]
+      ["In 1964, about 61,000 people used the line every day, and in 2016, it was about 452,000.", "Năm 1964, mỗi ngày khoảng 61.000 người đi tuyến này, và năm 2016 là khoảng 452.000."],
+      ["There were 365 {services=service} a day in the two {directions=direction}.", "Mỗi ngày có 365 chuyến theo hai hướng."],
+      ["For many people, it is the main {transport} between the two cities.", "Với nhiều người, đây là phương tiện đi lại chính giữa hai thành phố."],
+      ["The {service} is quick at the stations, too.", "Ở nhà ga, mọi việc cũng nhanh."],
+      ["On the {platform}, people wait in lines, and the train stops for only a {couple} of minutes.", "Trên sân ga, mọi người xếp hàng chờ, và tàu chỉ dừng vài phút."],
+      ["Kyoto, the old capital, is on the way, so the line is also important for {tourism}.", "Kyoto, cố đô, nằm trên đường đi, nên tuyến này cũng quan trọng với du lịch."],
+      ["A {traveler} on a {tour} of Japan can see Tokyo in the morning and Kyoto in the afternoon.", "Một du khách đi tour Nhật Bản có thể thăm Tokyo buổi sáng và Kyoto buổi chiều."],
+      ["You can {book} a seat before the trip, but on many trains, some seats are {available} without a booking.", "Bạn có thể đặt ghế trước chuyến đi, nhưng nhiều tàu cũng có ghế không cần đặt."],
+      ["If you are on a {tour} and a window seat on the right is {available}, take it.", "Nếu bạn đi tour và còn ghế cạnh cửa sổ bên phải, hãy chọn nó."],
+      ["In the {direction} of Osaka, that is your best {opportunity} to see Mount Fuji.", "Theo hướng đi Osaka, đó là cơ hội tốt nhất để bạn thấy núi Phú Sĩ."],
+      ["{Tourism} in Japan has a favorite picture: the white train in front, and the white mountain behind it.", "Du lịch Nhật Bản có một bức hình được yêu thích: đoàn tàu trắng phía trước, và ngọn núi trắng phía sau."]
     ],
     [
-      ["Other countries learned from Japan’s {technology}, and France, Spain, China and South Korea now have their own high-speed {transport}.", "Các nước khác đã học công nghệ của Nhật, và Pháp, Tây Ban Nha, Trung Quốc, Hàn Quốc giờ đều có phương tiện tốc độ cao của riêng mình."],
-      ["Japan is now testing a maglev train that went faster than 500 kilometers an hour in tests.", "Nhật Bản hiện đang thử nghiệm tàu đệm từ, đã chạy nhanh hơn 500 km/giờ trong các lần thử."],
-      ["If people {book} a {seat} on it one day, the trip from Tokyo to Osaka will take only a little more than an hour.", "Nếu một ngày nào đó người ta đặt chỗ trên tàu này, chuyến đi từ Tokyo đến Osaka sẽ chỉ mất hơn một tiếng một chút."],
-      ["For a long {drive}, take a car; for Tokyo to Osaka, many people take the train.", "Đi xa bằng ô tô thì lái xe; còn từ Tokyo đến Osaka, nhiều người chọn tàu."],
-      ["And in {tourism}, the bullet train is still a favorite of visitors, more than sixty years after the first {tour} of the line.", "Và trong du lịch, tàu viên đạn vẫn được du khách ưa thích, hơn sáu mươi năm sau chuyến tham quan đầu tiên trên tuyến."]
+      ["France, Spain, China and South Korea learned from Japan, and now the {railway} {industry} builds fast trains in many countries.", "Pháp, Tây Ban Nha, Trung Quốc và Hàn Quốc học từ Nhật Bản, và giờ ngành đường sắt làm tàu nhanh ở nhiều nước."],
+      ["And the next {transport} is almost ready: Japan is testing a train that does not touch the ground at all.", "Và phương tiện tiếp theo gần như đã sẵn sàng: Nhật đang thử nghiệm một đoàn tàu hoàn toàn không chạm đất."],
+      ["In tests, this new {technology} was faster than 500 kilometers an hour.", "Khi thử, công nghệ mới này đạt hơn 500 ki-lô-mét một giờ."],
+      ["If people {book} a seat on it one day, the trip from Tokyo to Osaka will take only a little more than an hour.", "Nếu một ngày nào đó người ta đặt được ghế trên tàu ấy, chuyến đi từ Tokyo tới Osaka sẽ chỉ mất hơn một tiếng một chút."]
     ]
   ],
-  gloss: { 'high-speed': 'tốc độ cao', shinkansen: 'Shinkansen (tàu cao tốc Nhật)', pride: 'niềm tự hào', loan: 'khoản vay', rails: 'thanh ray', millimeters: 'mi-li-mét', narrower: 'hẹp hơn', tight: 'gắt (khúc cua)', tunnels: 'đường hầm', maglev: 'tàu đệm từ', bullet: 'viên đạn', booking: 'việc đặt chỗ', row: 'hàng (ghế)', museum: 'bảo tàng', 'japan’s': 'của Nhật Bản', percent: 'phần trăm', expensive: 'đắt, tốn kém', project: 'dự án' },
+  gloss: { 'high-speed': 'tốc độ cao', 'shinkansen': 'Shinkansen (tàu cao tốc Nhật)', 'loan': 'khoản vay', 'rails': 'thanh ray', 'millimeters': 'mi-li-mét', 'narrower': 'hẹp hơn', 'tight': 'gắt (khúc cua)', 'booking': 'việc đặt chỗ', 'project': 'dự án' },
   grammar: [
     ['past-simple', 'Japan paid the loan back in 1981'],
     ['comparatives', 'that is much shorter than a drive by car'],
@@ -114,6 +114,6 @@ EI.reading({
     { t: 'Fox News (AP) — Shinkansen at 50: How Japan’s bullet train revolutionized rail travel', u: 'https://www.foxnews.com/world/shinkansen-at-50-how-japans-bullet-train-revolutionized-rail-travel-and-whats-next' },
     { t: 'Wikipedia (Wikiwand) — Tokaido Shinkansen', u: 'https://www.wikiwand.com/en/articles/Tokaido_Shinkansen' }
   ],
-  note: 'AP (Fox News): khai trương 1/10/1964 kịp Thế vận hội Tokyo; vay Ngân hàng Thế giới 80 triệu đô la; chuyến đầu khoảng 4 giờ, ít hơn trước 2,5 giờ (nên trước đó khoảng 6,5 giờ); tối đa 210 km/giờ, tàu nhanh nhất châu Âu khi đó khoảng 160; ngày nay 2 giờ 25 phút; nguồn tự hào dân tộc chưa đầy 20 năm sau Thế chiến II, báo trước thời kỳ bùng nổ kinh tế; Fumihiro Araki lái tàu một thời gian ngắn mùa hè 1967 khi được đào tạo, “like flying in the sky”, nhìn thấy núi Phú Sĩ, qua cầu hồ Hamana như đi thuyền trên biển; Pháp, Tây Ban Nha, Hàn Quốc, Đài Loan có tàu cao tốc; maglev Nhật vượt 500 km/giờ khi thử, có thể rút Tokyo–Osaka xuống hơn một giờ. Wikipedia: khổ ray tiêu chuẩn 1.435 mm; Hikari khoảng 4 giờ năm 1964, tháng 11/1965 còn 3 giờ; khoản vay khoảng 15% dự án, không được dùng cho “công nghệ thử nghiệm”, trả xong năm 1981; Sogo và Shima từ chức vì đội chi phí; 61.000 khách/ngày năm 1964, 452.000 năm 2016; 5,3 tỷ lượt 1964–2012; 365 chuyến/ngày năm 2016. AP ghi tuyến dài 513 km, bài làm tròn “khoảng 500 km”. Kiến thức phổ thông: Thế vận hội Tokyo khai mạc 10/10/1964 (chín ngày sau); các tuyến cũ ở Nhật dùng khổ hẹp hơn (1.067 mm); tàu dừng ở Kyoto, cố đô; có ghế không cần đặt trước; khách xếp hàng theo vị trí toa trên sân ga; Trung Quốc có đường sắt cao tốc. Không viết về kỷ lục an toàn vì hai nguồn đã đọc không nói.',
+  note: 'RETOLD 2026-12-26: kể lại thành chuyện từ các nguồn đã ghi, không thêm chi tiết ngoài nguồn. AP (Fox News): khai trương 1/10/1964 kịp Thế vận hội Tokyo; vay Ngân hàng Thế giới 80 triệu đô la; chuyến đầu khoảng 4 giờ, ít hơn trước 2,5 giờ (nên trước đó khoảng 6,5 giờ); tối đa 210 km/giờ, tàu nhanh nhất châu Âu khi đó khoảng 160; ngày nay 2 giờ 25 phút; nguồn tự hào dân tộc chưa đầy 20 năm sau Thế chiến II, báo trước thời kỳ bùng nổ kinh tế; Fumihiro Araki lái tàu một thời gian ngắn mùa hè 1967 khi được đào tạo, “like flying in the sky”, nhìn thấy núi Phú Sĩ, qua cầu hồ Hamana như đi thuyền trên biển; Pháp, Tây Ban Nha, Hàn Quốc, Đài Loan có tàu cao tốc; maglev Nhật vượt 500 km/giờ khi thử, có thể rút Tokyo–Osaka xuống hơn một giờ. Wikipedia: khổ ray tiêu chuẩn 1.435 mm; Hikari khoảng 4 giờ năm 1964, tháng 11/1965 còn 3 giờ; khoản vay khoảng 15% dự án, không được dùng cho “công nghệ thử nghiệm”, trả xong năm 1981; Sogo và Shima từ chức vì đội chi phí; 61.000 khách/ngày năm 1964, 452.000 năm 2016; 5,3 tỷ lượt 1964–2012; 365 chuyến/ngày năm 2016. AP ghi tuyến dài 513 km, bài làm tròn “khoảng 500 km”. Kiến thức phổ thông: Thế vận hội Tokyo khai mạc 10/10/1964 (chín ngày sau); các tuyến cũ ở Nhật dùng khổ hẹp hơn (1.067 mm); tàu dừng ở Kyoto, cố đô; có ghế không cần đặt trước; khách xếp hàng theo vị trí toa trên sân ga; Trung Quốc có đường sắt cao tốc. Không viết về kỷ lục an toàn vì hai nguồn đã đọc không nói.',
   verified: '2026-11-14'
 });

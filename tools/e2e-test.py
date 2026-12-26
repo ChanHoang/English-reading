@@ -409,6 +409,8 @@ with sync_playwright() as pw:
     p.click('#retell [data-a=spk]'); p.wait_for_selector('[data-a=hear1]'); p.click('[data-a=hear1]')
     p.evaluate("() => { const t = document.querySelector('.exq').innerText.split(/\\s+/); __sr.onresult({ results: [[{ transcript: t.slice(0, -1).join(' ') + ' banana' }]] }); __sr.onend(); }")
     ok('Speak along: a word that was not heard can be tapped and heard again', p.locator('.hrd').count() == 1 and p.locator('.hrd [data-a=say]').count() >= 1, p.locator('.hrd').inner_text() if p.locator('.hrd').count() else 'none')
+    p.evaluate("() => { EIui.go({v:'sounds', s: EI.SO.find(x => x.pairs).id}); }"); w = p.evaluate("() => document.querySelector('.pr [data-a=say]').dataset.t"); p.click('[data-a=sndHear]')
+    p.evaluate("w => { __sr.onresult({ results: [[{ transcript: w }]] }); __sr.onend(); }", w); ok('Sounds: the word that the browser heard lights up in its pair', p.locator('.pr [data-a=say].on').count() == 1 and w in p.inner_text('#sndh'), p.inner_text('#sndh'))
     shot(p, '16-heard'); p.evaluate("() => EIui.go({v:'reading', level:'A2', rid:'a2-p1-03'})")
     shot(p, '16-retell')
     ok('No JavaScript errors on desktop', not errs, errs[:3])

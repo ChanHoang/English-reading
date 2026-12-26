@@ -1222,3 +1222,4 @@ Yêu cầu của chủ dự án và cách làm:
 - Nhận từng cụm một (không bật chế độ liên tục) vì điện thoại hay lặp từ ở chế độ đó. Rời trang thì micro tắt.
 - **What does it hear?** (v0.49.1, trong Speak along và Say six lines): đọc một câu, ứng dụng gạch dưới những từ máy không nghe ra để nghe lại rồi nói lại. Tên riêng và số không bị tính, vì máy viết chúng theo cách riêng; từ đồng âm được coi là đúng. Lấy phỏng đoán gần câu gốc nhất trong ba phỏng đoán: mục tiêu là người khác hiểu được, không phải thắng cái máy.
 - **Say it first** (v0.49.2) cũng có nút **Say it**: nhìn câu tiếng Việt, nói câu tiếng Anh, ứng dụng chỉ ra từ nào khác lời kể mẫu (thiếu mạo từ, sai thì…). Nói khác mẫu mà vẫn đúng là bình thường; phần này không chấm điểm.
+- **Sounds** (v0.49.3): nói một từ của cặp (light / lie), máy viết ra từ nó nghe thấy và từ đó sáng lên trong bảng. Kiểm tra được âm cuối, chỗ người Việt hay bỏ. Trang nói rõ máy cũng có lúc nghe nhầm.

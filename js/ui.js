@@ -211,7 +211,7 @@ function vToday() {
 const OFF = { on: 0, n: 0, all: 0, bad: 0 }, VOICES = 'ei-audio-v1';   // the same cache as in sw.js
 const offIds = () => { const ls = EI.plan().lesson, a = ls && ls.kind === 'reading' ? [ls.id] : []; EI.nextReadings().forEach(r => { if (a.length < 3 && !a.includes(r.id)) a.push(r.id); }); return a; };
 const offFiles = id => { const r = EI.rById(id), v = t => (EI.audio.fileFor(t) || {}).url, im = EI.imgIndex && EI.imgIndex[id];
-  return { voice: [...new Set([...r.S.map(o => v(o.plain)), ...r.targets.flatMap(w => [v(EI.W[w].hw), v(EI.W[w].exPlain)])].filter(Boolean))], pics: im && im.f ? ['img/' + im.f + '?v=' + im.v, 'img/t/' + id + '.webp?v=' + im.v + '-2'] : [], words: r.targets.flatMap(w => (EI.PIC[w] || '').split('|').filter(x => x && x[0] !== '"').map(x => 'img/w/' + x.replace(/^[+~-]/, '') + '.svg?v=' + EI.picV)) }; };
+  return { voice: [...new Set([...r.S.map(o => v(o.plain)), ...(EI.ms(r).tell || []).map(o => v(o.plain)), ...r.targets.flatMap(w => [v(EI.W[w].hw), v(EI.W[w].exPlain)])].filter(Boolean))], pics: im && im.f ? ['img/' + im.f + '?v=' + im.v, 'img/t/' + id + '.webp?v=' + im.v + '-2'] : [], words: r.targets.flatMap(w => (EI.PIC[w] || '').split('|').filter(x => x && x[0] !== '"').map(x => 'img/w/' + x.replace(/^[+~-]/, '') + '.svg?v=' + EI.picV)) }; };
 const offOK = () => !EI.inlined && 'caches' in window && EI.audioIndex && EI.audio.rec();
 function offHTML() {
   if (!offOK()) return ''; const ids = offIds(); if (!ids.length) return '';
@@ -1421,10 +1421,10 @@ A.hear = () => {
   const id = S.cur.rid, L = S.lessons[id]; keepText(L);
   if (HEAR.on) { HEAR.on = 0; try { HEAR.x.stop(); } catch (e) { /* already stopped */ } EI.save(); keep(); return; }
   EI.audio.stop(); HEAR.err = ''; CK = null;
-  const x = HEAR.x = new (SR())(); x.lang = 'en-US'; x.interimResults = true; x.continuous = false; let done = 0;
+  const x = HEAR.x = new (SR())(); x.lang = 'en-US'; x.interimResults = true; x.continuous = false; let done = 0, got = 0;
   const here = () => S.cur.rid === id && $('#said');
-  x.onresult = e => { const q = e.results[e.results.length - 1], t = q[0].transcript; if (!here()) { HEAR.on = 0; x.abort(); return; } if (q.isFinal && done !== e.results.length) { done = e.results.length; keepText(L); L.said = ((L.said || '').trim() + ' ' + hearText(t)).trim(); $('#said').value = L.said; $('#hnow').textContent = ''; EI.save(); } else if (!q.isFinal) $('#hnow').textContent = t; };
-  x.onerror = e => { if (e.error === 'no-speech' || e.error === 'aborted') return; HEAR.on = 0; HEAR.err = hearErr(e.error); if (here() || S.cur.rid === id) keep(); };
+  x.onresult = e => { const q = e.results[e.results.length - 1], t = q[0].transcript; if (!here()) { HEAR.on = 0; x.abort(); return; } if (q.isFinal && done !== e.results.length) { done = e.results.length; got = 1; keepText(L); L.said = ((L.said || '').trim() + ' ' + hearText(t)).trim(); $('#said').value = L.said; $('#hnow').textContent = ''; EI.save(); } else if (!q.isFinal) $('#hnow').textContent = t; };
+  x.onerror = e => { if (e.error === 'no-speech' || e.error === 'aborted') return; HEAR.on = 0; if (!got) HEAR.err = hearErr(e.error); /* some phones allow only one phrase for each tap */ if (here() || S.cur.rid === id) keep(); };
   x.onend = () => { done = 0; if (!HEAR.on) return; if (!here()) { HEAR.on = 0; return; } try { x.start(); } catch (e) { HEAR.on = 0; keep(); } };   // one phrase at a time: phones repeat words in continuous mode
   HEAR.on = 1; keep(); try { x.start(); } catch (e) { HEAR.on = 0; keep(); }
 };

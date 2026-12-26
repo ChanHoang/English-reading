@@ -1,4 +1,4 @@
-/* Useful lines for work emails, and for MSOP and FAI documents (Writing desk; titles that start with MSOP or FAI). One block per purpose: '# title | Vietnamese', then 'English | Vietnamese'.
+/* Useful lines for work emails, and for MSOP and FAI documents (Writing desk; titles that start with MSOP or FAI), and for talking at work (Practice a call; titles that start with Talk). One block per purpose: '# title | Vietnamese', then 'English | Vietnamese'.
    Written by Claude for a quality engineer who measures molded parts; the words in [ ] are to be replaced. The page puts a line into the text when it is tapped. */
 EI.phrases(`
 # Open and close | mở đầu, kết thúc
@@ -88,4 +88,126 @@ The difference between the cavities is [0.04] mm. | Chênh lệch giữa các l�
 This dimension was measured with [a pin gauge] because [the probe cannot reach it]. | Kích thước này được đo bằng [chốt đo] vì [đầu dò không vào tới được].
 Dimension [9] is for reference only and was not measured. | Kích thước [9] chỉ để tham khảo và không được đo.
 The drawing shows no tolerance for dimension [15]. Please advise. | Bản vẽ không ghi dung sai cho kích thước [15]. Xin cho biết ý kiến.
+# Talk: start and end a meeting | bắt đầu và kết thúc cuộc họp
+Can everybody hear me? | Mọi người nghe tôi rõ không?
+Let's wait two more minutes for [Tom]. | Mình chờ [Tom] thêm hai phút nhé.
+Let's get started. | Chúng ta bắt đầu nhé.
+Today I'd like to talk about [the T1 results]. | Hôm nay tôi muốn nói về [kết quả T1].
+Let's move on to the next point. | Chúng ta chuyển sang mục tiếp theo.
+Does anyone have any questions? | Có ai có câu hỏi không?
+Let me sum up what we agreed. | Để tôi tóm tắt những gì chúng ta đã thống nhất.
+I'll send the meeting notes this afternoon. | Chiều nay tôi sẽ gửi biên bản họp.
+Thank you all for your time. | Cảm ơn mọi người đã dành thời gian.
+# Talk: change the time | dời lịch, hẹn giờ
+Are you free at [nine o'clock] tomorrow? | Ngày mai lúc [chín giờ] anh/chị có rảnh không?
+Could we move the meeting to [Thursday]? | Mình dời lịch họp sang [thứ Năm] được không?
+The meeting is at nine, not at ten. | Cuộc họp lúc chín giờ, không phải mười giờ.
+I have another meeting at that time. | Giờ đó tôi có cuộc họp khác.
+I'm running about ten minutes late. | Tôi sẽ trễ khoảng mười phút.
+The meeting is canceled. | Cuộc họp bị hủy rồi.
+We are on schedule. | Chúng tôi đang đúng tiến độ.
+We are behind schedule by [two days]. | Chúng tôi chậm tiến độ [hai ngày].
+Please confirm the date. | Vui lòng xác nhận ngày giúp tôi.
+What time works best for you? | Giờ nào tiện nhất cho anh/chị?
+# Talk: overtime and days off | tăng ca, nghỉ phép
+We have to work overtime this Saturday. | Thứ Bảy này chúng tôi phải tăng ca.
+I'd like to take a day off next Friday. | Tôi muốn xin nghỉ phép một ngày vào thứ Sáu tuần sau.
+I'm not feeling well. Can I go home early? | Tôi thấy không khỏe. Tôi về sớm được không?
+I'll be on leave from Monday to Wednesday. | Tôi nghỉ phép từ thứ Hai đến thứ Tư.
+[Lan] will take over my work while I am away. | [Lan] sẽ làm thay việc của tôi trong lúc tôi vắng mặt.
+Our company is closed for the Tet holiday from [February 5] to [February 12]. | Công ty chúng tôi nghỉ Tết từ [ngày 5/2] đến [ngày 12/2].
+I'm working the night shift this week. | Tuần này tôi làm ca đêm.
+# Talk: I did not understand | tôi chưa hiểu
+Sorry, could you say that again? | Xin lỗi, anh/chị nói lại được không?
+Could you speak a little more slowly, please? | Anh/chị nói chậm hơn một chút được không?
+What does this word mean? | Từ này nghĩa là gì?
+How do you spell that? | Từ đó đánh vần thế nào?
+Do you mean [the hole on the left]? | Ý anh/chị là [cái lỗ bên trái] phải không?
+Let me check that I understood you. | Để tôi kiểm tra xem tôi hiểu đúng ý anh/chị chưa.
+Could you send that to me in an email? | Anh/chị gửi email cho tôi nội dung đó được không?
+My English is not very good yet, so please be patient. | Tiếng Anh của tôi chưa tốt lắm, xin anh/chị kiên nhẫn.
+# Talk: ask a colleague | nhờ đồng nghiệp
+Do you have a minute? | Anh/chị rảnh một phút không?
+Could you give me a hand with this? | Giúp tôi một tay việc này được không?
+Could you measure this part again for me? | Đo lại chi tiết này giúp tôi được không?
+Who is in charge of this part? | Ai phụ trách chi tiết này?
+Where do you keep the pin gauges? | Mọi người để pin gauge ở đâu?
+Please put it back when you finish. | Dùng xong nhớ để lại chỗ cũ nhé.
+I need it by the end of the day. | Tôi cần nó trước khi hết ngày hôm nay.
+There's no rush. Tomorrow is fine. | Không gấp đâu. Ngày mai cũng được.
+# Talk: at the measuring machine | bên máy đo
+The CMM is busy until [two o'clock]. | Máy CMM bận đến [hai giờ].
+The machine stopped in the middle of the program. | Máy dừng giữa chương trình.
+The probe hit the part. | Đầu dò va vào chi tiết.
+We need to calibrate the probe first. | Chúng ta cần hiệu chuẩn đầu dò trước.
+Leave the parts in the room for two hours before you measure them. | Để chi tiết trong phòng hai tiếng trước khi đo.
+The reading changes every time I measure it. | Mỗi lần tôi đo lại ra số khác.
+Did you clean the part first? | Anh/chị đã lau sạch chi tiết trước chưa?
+The gauge does not go in. | Dưỡng không lọt vào.
+# Talk: molds and trials | khuôn và thử khuôn
+When is the next trial? | Khi nào thử khuôn lần tới?
+The mold will be back from repair on [Tuesday]. | Khuôn sửa xong sẽ về vào [thứ Ba].
+These samples are from T1, not from T2. | Mấy mẫu này là của T1, không phải T2.
+Please keep the samples from each cavity separate. | Vui lòng để riêng mẫu của từng lòng khuôn.
+There is flash along the parting line. | Có bavia dọc đường phân khuôn.
+There is a sink mark near the rib. | Có vết lõm gần gân.
+The part is warped. | Chi tiết bị cong vênh.
+Don't change the settings until we finish measuring. | Đừng đổi thông số cho tới khi chúng tôi đo xong.
+# Talk: shipping and samples | giao hàng, gửi mẫu
+The samples will arrive on Thursday. | Mẫu sẽ tới vào thứ Năm.
+We will send the samples by air today. | Hôm nay chúng tôi sẽ gửi mẫu bằng đường hàng không.
+The shipment will be two days late. | Lô hàng về trễ hai ngày.
+What is the tracking number? | Mã theo dõi lô hàng là gì?
+The box was damaged when it arrived. | Thùng hàng bị hư khi tới nơi.
+We received only 48 pieces, not 50. | Chúng tôi chỉ nhận được 48 cái, không phải 50.
+Please pack the parts so that they do not touch each other. | Vui lòng đóng gói sao cho các chi tiết không chạm nhau.
+We checked all the parts, one by one. | Chúng tôi đã kiểm tra 100% số chi tiết, từng cái một.
+# Talk: price and quotation | giá cả, báo giá
+Could you send us a quotation for [this gauge]? | Anh/chị gửi báo giá [dưỡng này] cho chúng tôi được không?
+How long is the quotation valid? | Báo giá có hiệu lực trong bao lâu?
+What is the lead time? | Thời gian giao hàng là bao lâu?
+The price is higher than we expected. | Giá cao hơn chúng tôi dự tính.
+Is there a discount if we order more? | Đặt nhiều hơn có được giảm giá không?
+Who will pay for the shipping? | Bên nào trả phí vận chuyển?
+# Talk: visitors and audits | khách tới, đánh giá
+Welcome to our factory. | Chào mừng anh/chị tới nhà máy của chúng tôi.
+Please put on the safety shoes and glasses. | Vui lòng mang giày và kính bảo hộ.
+Let me show you around. | Để tôi dẫn anh/chị đi xem một vòng.
+This is our measuring room. | Đây là phòng đo của chúng tôi.
+Please do not take photos here. | Ở đây vui lòng không chụp ảnh.
+Here is the calibration record of this gauge. | Đây là hồ sơ hiệu chuẩn của dụng cụ này.
+I'll check and get back to you in ten minutes. | Tôi kiểm tra rồi trả lời anh/chị trong mười phút nữa.
+# Talk: agree and disagree | đồng ý, không đồng ý
+I agree with you. | Tôi đồng ý với anh/chị.
+That sounds good to me. | Tôi thấy như vậy được.
+I see your point, but I'm worried about [the wall thickness]. | Tôi hiểu ý anh/chị, nhưng tôi lo về [độ dày thành].
+I'm not sure that will work. | Tôi không chắc cách đó sẽ được.
+Can we look at the data first? | Mình xem số liệu trước được không?
+As far as I know, the drawing has not changed. | Theo như tôi biết thì bản vẽ chưa đổi.
+I need to ask my manager first. | Tôi cần hỏi quản lý trước.
+It depends on [the customer]. | Còn tùy vào [khách hàng].
+# Talk: sorry, and what now | xin lỗi và sửa sai
+Sorry for the late reply. | Xin lỗi vì trả lời trễ.
+Sorry to keep you waiting. | Xin lỗi vì để anh/chị chờ.
+I made a mistake in the report. | Tôi làm sai một chỗ trong báo cáo.
+I sent you the wrong file. Please use this one. | Tôi gửi nhầm file. Vui lòng dùng file này.
+It was my fault. I'll fix it right away. | Đó là lỗi của tôi. Tôi sẽ sửa ngay.
+It won't happen again. | Chuyện đó sẽ không lặp lại nữa.
+No problem. Take your time. | Không sao đâu. Cứ từ từ.
+# Talk: small talk | nói chuyện xã giao
+How was your weekend? | Cuối tuần của anh/chị thế nào?
+How was your trip? | Chuyến đi của anh/chị thế nào?
+Is this your first time in Vietnam? | Đây là lần đầu anh/chị tới Việt Nam phải không?
+Have you tried [bún chả] yet? | Anh/chị đã ăn thử [bún chả] chưa?
+It's very hot today, isn't it? | Hôm nay nóng quá nhỉ?
+How long have you worked here? | Anh/chị làm ở đây bao lâu rồi?
+Have a nice weekend. | Chúc cuối tuần vui vẻ.
+See you tomorrow. | Hẹn gặp ngày mai.
+# Talk: thank and praise | cảm ơn, khen
+Thanks for your help today. | Cảm ơn anh/chị đã giúp hôm nay.
+I really appreciate it. | Tôi rất biết ơn.
+You did a great job on this report. | Báo cáo này anh/chị làm rất tốt.
+That was a clever idea. | Đó là một ý hay.
+I couldn't have done it without you. | Không có anh/chị thì tôi đã không làm được.
+Congratulations on your new job. | Chúc mừng công việc mới của anh/chị.
 `);

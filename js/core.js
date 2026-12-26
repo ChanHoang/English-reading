@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.84';
+EI.VERSION = 'v0.85';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -953,11 +953,11 @@ let SENTS = null;
 EI.sentAll = () => {
   if (SENTS) return SENTS; const out = [], seen = new Set(), add = (en, vi, r, src) => { if (!en || !vi || seen.has(en)) return; seen.add(en); out.push({ en, vi, r, src, lo: low(en) }); };
   EI.R.forEach(r => { if (EI.has(r.id)) [...r.S, ...(EI.ms(r).tell || [])].forEach(o => add(o.plain, o.vi, r, null)); });   // on the site the stories arrive in parts
-  Object.values(EI.W).forEach(e => add(e.exPlain, e.exVi, null, 'Example · ' + e.hw)); EI.PH.forEach(g => g.ls.forEach(l => add(l[0].replace(/[[\]]/g, ''), l[1].replace(/[[\]]/g, ''), null, 'Work email'))); EI.MS2.forEach(m => m.ps.forEach(p => p.forEach(l => { if (/[.?]$/.test(l[0])) add(l[0], l[1], null, 'Work email'); }))); EI.MX.forEach(g => g.items.forEach(x => add(x.ex, x.vi, null, 'Mix-ups'))); EI.CL.forEach(c => [...c.ts, c.end].forEach(t => [[t.en, t.vi], ...t.as].forEach(l => add(l[0], l[1], null, 'Practice a call'))));
+  Object.values(EI.W).forEach(e => add(e.exPlain, e.exVi, null, 'Example · ' + e.hw)); EI.PH.forEach(g => g.ls.forEach(l => add(l[0].replace(/[[\]]/g, ''), l[1].replace(/[[\]]/g, ''), null, /^Talk/.test(g.title) ? 'At work' : 'Work email'))); EI.MS2.forEach(m => m.ps.forEach(p => p.forEach(l => { if (/[.?]$/.test(l[0])) add(l[0], l[1], null, 'Work email'); }))); EI.MX.forEach(g => g.items.forEach(x => add(x.ex, x.vi, null, 'Mix-ups'))); EI.CL.forEach(c => [...c.ts, c.end].forEach(t => [[t.en, t.vi], ...t.as].forEach(l => add(l[0], l[1], null, 'Practice a call'))));
   EI.RP.forEach(b => b.ls.forEach(l => add(l[0].replace(/[[\]]/g, ''), l[1].replace(/[[\]]/g, ''), null, 'Work email'))); return (SENTS = EI.allIn ? out : null) || out;
 };
 const SWORD = /[\p{L}\p{N}]+(?:['’-][\p{L}\p{N}]+)*/gu;
-EI.sentFind = q => {
+EI.sentFind = (q, exact) => {
   const t = low(q).replace(/[.?!…]+$/, ''); if (t.length < 2) return null;
   const all = EI.sentAll(), qs = (t.match(SWORD) || []), ql = qs.map(lem), hits = [], bef = {}, aft = {};
   if (!qs.length) return null;
@@ -978,7 +978,16 @@ EI.sentFind = q => {
     if (n && /^\s+$/.test(s.lo.slice(end, n.index))) aft[n[0]] = (aft[n[0]] || 0) + 1;
   }
   let vi = false;
-  if (!hits.length) { vi = true; const f = ascii ? flat : low, w = f(q), re = new RegExp('(^|[^\\p{L}])' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?=$|[^\\p{L}])', 'u'); for (const s of all) { const v = f(s.vi); if (!v.includes(w)) continue; const m = v.match(re); if (m) { const i = m.index + m[1].length; hits.push({ s, i, n: w.length, x: low(s.vi).slice(i, i + w.length) === t }); } } }
+  if (!hits.length) { vi = true; const f = ascii ? flat : low, w = f(q), re = new RegExp('(^|[^\\p{L}])' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?=$|[^\\p{L}])', 'u'); const fk = ascii ? 'fl' : 'lv'; for (const s of all) { const v = s[fk] || (s[fk] = f(s.vi)); if (!v.includes(w)) continue; const m = v.match(re); if (m) { const i = m.index + m[1].length; hits.push({ s, i, n: w.length, x: low(s.vi).slice(i, i + w.length) === t }); } } }
+  if (!hits.length && !exact) {   // no sentence with exactly these words: the nearest ones, by how many of the words (and pairs of words) they share; a rare word counts more
+    const f = ascii ? flat : low, few = /^(the|a|an|to|of|is|are|and|i|in|on|for|my|we|you|it|là|và|của|thì|mà|có|được|cho|một|những|các|này|đó|la|va|cua|thi|ma|co|duoc|mot|nhung|cac|nay|do|toi|tôi|chúng|chung)$/;
+    const near = eng => { const ws = f(q).match(SWORD) || [], ts = [...ws.filter(w => !few.test(w)), ...ws.slice(1).map((w, i) => ws[i] + ' ' + w).filter(b => !b.split(' ').every(w => few.test(w)))]; if (ts.length < 2) return [];
+      const ck = eng ? 'te' : ascii ? 'tf' : 'tv', tx = all.map(s => s[ck] || (s[ck] = ' ' + ((eng ? s.lo : f(s.vi)).match(SWORD) || []).join(' ') + ' ')), df = ts.map(() => 0), pt = ts.map(t => ' ' + t + ' '), mk = new Int32Array(tx.length);
+      for (let k = 0; k < tx.length; k++) { let m = 0; for (let i = 0; i < pt.length && i < 30; i++) if (tx[k].includes(pt[i])) { m |= 1 << i; df[i]++; } mk[k] = m; }
+      const wt = df.map((n, i) => (n ? Math.log(all.length / n) : 6) * (ts[i].includes(' ') ? 1.3 : 1)), sum = wt.reduce((a, b) => a + b, 0), out = [];
+      mk.forEach((m, k) => { if (!m) return; let v = 0; for (let i = 0; i < pt.length; i++) if (m >> i & 1) v += wt[i]; if (v / sum >= .36) out.push({ s: all[k], i: 0, n: 0, x: false, v: v / sum - all[k].en.length / 3000 }); }); return out; };
+    const a = ascii ? near(true) : [], b = a.length > 2 ? [] : near(false), best = (a.concat(b)).sort((m, n) => n.v - m.v).slice(0, 12); if (best.length) return { vi: !a.includes(best[0]), near: true, hits: best, bef: [], aft: [] };
+  }
   const LV3 = { A2: 0, B1: 1, B2: 2, CAREER: 1 }, S = EI.S, rank = h => (h.x ? 0 : 30) + (h.s.r ? (S.lessons[h.s.r.id] && EI.lessonDone(h.s.r.id) ? 0 : 1 + LV3[h.s.r.level]) : 1) * 40 + Math.abs(h.s.en.length - 60) / 2;
   hits.forEach(h => { h.k = rank(h); }); hits.sort((a, b) => a.k - b.k);
   const top = o => Object.entries(o).filter(x => x[1] > 1).sort((a, b) => b[1] - a[1]).slice(0, 8);

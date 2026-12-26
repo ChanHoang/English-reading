@@ -1466,3 +1466,8 @@ Yêu cầu của chủ dự án và cách làm:
 - Mỗi gợi ý của “Check my text” có nút **Practice it later**. Câu được giữ là câu đã sửa hết lỗi máy thấy; hôm sau nó quay lại trong Review, chỗ từng sai để trống, kèm “You wrote: …” và lý do. Đúng năm lần cách quãng (lần cuối cách hơn một tháng) thì câu tự rời danh sách. Tối đa 60 câu.
 - Không phải flashcard hay bài kiểm tra rời: câu là của chính người học và gắn với chủ điểm ngữ pháp của lỗi đó.
 - Riêng tư: chữ trong Writing desk vẫn không lưu. Chỉ câu người học bấm mới được giữ, trong máy; nếu bật đồng bộ thì đi cùng tiến độ tới máy chủ đồng bộ của chính chủ. Danh sách và nút remove ở Progress → My writing.
+
+## 166. v0.85: câu để nói ở chỗ làm; tìm câu gần nhất (2026-12-26)
+
+- **Lines for talking at work** (Practice a call, cuối trang): 14 nhóm, 108 câu ngắn song ngữ do Claude soạn cho đúng việc của Kai: họp, dời lịch, tăng ca và nghỉ phép, chưa hiểu, nhờ đồng nghiệp, bên máy đo, thử khuôn, giao mẫu, báo giá, khách và đánh giá, đồng ý và không đồng ý, xin lỗi, xã giao, cảm ơn. Không phải bài Career mới; chỉ là câu để nghe và nói theo.
+- **How do people say it?** Trước đây gõ “xin lỗi vì trả lời trễ” hay “dời lịch họp” thì không ra câu nào. Nay khi không có câu khớp hẳn, trang đưa ra tối đa 12 câu gần nhất (chung nhiều từ và cặp từ nhất, từ hiếm tính nặng hơn), gõ không dấu cũng được. Khi đang gõ chỉ tìm câu khớp hẳn, nửa giây sau mới tìm câu gần nhất, để máy yếu không khựng.

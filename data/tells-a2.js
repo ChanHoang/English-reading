@@ -416,7 +416,7 @@ EI.missions(`
 # a2-p2-07
 ~ Chicago wanted something bigger than the Eiffel Tower. | Chicago muốn có thứ gì hơn cả tháp Eiffel.
 ~ So an engineer called Ferris made a huge wheel, and more than two thousand people could ride at the same time. | Thế là một kỹ sư tên Ferris làm một bánh xe khổng lồ, và hơn hai nghìn người có thể đi cùng lúc.
-~ Everybody thought that he was crazy, and then more than a million people came. | Ai cũng nghĩ ông điên, rồi hơn một triệu người tới.
+~ At first they said no, and then more than a million people came. | Lúc đầu người ta từ chối, rồi hơn một triệu người tới.
 ~ But he fought about the money, and he died three years later with nothing. | Nhưng ông phải kiện tụng vì tiền, và ba năm sau qua đời, tay trắng.
 ~ In the end, they blew up the wheel. | Cuối cùng, người ta cho nổ cái bánh xe.
 ~ But we still say his name: a Ferris wheel. | Nhưng ta vẫn gọi tên ông: a Ferris wheel (vòng đu quay).
@@ -516,7 +516,7 @@ EI.missions(`
 ~ He planned it very well. | Ông tính toán rất kỹ.
 ~ He put food along the way before the winter, and he took fifty-two dogs. | Ông đặt sẵn thức ăn dọc đường trước mùa đông, và mang theo năm mươi hai con chó.
 ~ In December 1911, five men stood at the South Pole. | Tháng 12 năm 1911, năm người đứng ở Nam Cực.
-~ The English team came about a month later, and they did not get home. | Đoàn người Anh tới sau khoảng một tháng, và họ không về được nhà.
+~ The British team came about a month later, and they did not get home. | Đoàn người Anh tới sau khoảng một tháng, và họ không về được nhà.
 # a2-p2-22
 ~ In 1951, two scientists sent a letter to every doctor in Britain. | Năm 1951, hai nhà khoa học gửi thư cho mọi bác sĩ ở Anh.
 ~ They asked: do you smoke, and how much? | Họ hỏi: bạn có hút thuốc không, và bao nhiêu?

@@ -1373,5 +1373,12 @@ Yêu cầu của chủ dự án và cách làm:
 
 - Trước đây phần lớn luật dựa vào danh sách từ cố định, nên “A doctor send letters”, “Two thief”, “all doctor” không được gạch dưới dù cùng loại lỗi với “My brother work”. Nay có một lớp luật chung chạy trên cả bộ từ của web: chủ ngữ số ít + động từ (kể cả “A volcano in Indonesia explode”, “The man who make it”, “Everyone angry”), số nhiều sau số từ, many, all, a lot of, some of; danh từ chỉ người và con vật đứng trơ ở số ít (“about spider”, “hire woman”); like drink, than learn, stop smoke, for buy; should not afraid; was look at; a story call.
 - Câu có mốc thời gian đã qua (last week, in 1951, years ago) được gợi ý quá khứ thay vì thêm s.
-- Đo: 60 câu tự viết theo lối người Việt ở trình độ A2, sáu đoạn đầu bắt được khoảng một phần ba số lỗi, sau khi thêm luật khoảng ba phần tư. Báo sai trên 30.018 câu đúng của web: 26 câu (0,09%), như trước. Bộ câu mẫu tăng từ 1.376 lên 1.416 câu.
+- Đo trên tám đoạn mới viết sau khi đã xong luật (không dùng để chỉnh luật): 22 trên 30 lỗi, khoảng 73%. Đoạn văn do quản lý tự viết theo lỗi người Việt hay mắc, chưa phải bài viết thật của người học. Báo sai trên 30.018 câu đúng của web: 26 câu (0,09%), như trước. Bộ câu mẫu tăng từ 1.376 lên 1.416 câu.
 - Chưa bắt được: lỗi cần hiểu nghĩa cả đoạn (thì của câu không có mốc thời gian), thiếu mạo từ trước danh từ chỉ vật, và câu thiếu động từ dài.
+
+## 152. v0.71: dọn dẹp sau loạt bản lớn (2026-12-26)
+
+- Mở thử bảy bước của cả 433 chuyện (3.031 trang) trên màn hình điện thoại: không lỗi, không chữ “undefined”; một chuyện (Comet) có dòng ghi tên ảnh dài làm tràn ngang, đã sửa.
+- Đọc lại lời kể mẫu của 60 chuyện đã kể lại: sửa hai chỗ không có trong nguồn (người ta “nghĩ Ferris điên”; đội của Scott là đội Anh quốc).
+- Trang Info mô tả đúng lịch ôn mới và thứ tự các dạng ôn hiện nay.
+- Check my text: “ask me explain” → “to explain”, “thirteen year later” → “years”.

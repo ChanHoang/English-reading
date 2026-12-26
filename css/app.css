@@ -259,7 +259,7 @@ span.blank{cursor:default;font-weight:600;color:var(--ink)}
 .sidebox{display:flex;flex-direction:column;gap:.8rem}
 .side .hero{flex-direction:column;margin:0}
 .side .hero img{width:100%;max-width:none;max-height:15rem;object-position:center top}
-.hero figcaption small{color:var(--muted);font-size:.85em}
+.hero figcaption small{color:var(--muted);font-size:.85em;overflow-wrap:anywhere}
 .hero figcaption a{color:inherit}
 .fact{border:1px solid var(--line);border-radius:.6rem;padding:.75rem .9rem;background:var(--surface);display:flex;flex-direction:column;gap:.3rem}
 .fact .y{font-weight:700;font-variant-numeric:tabular-nums;color:var(--accent)}

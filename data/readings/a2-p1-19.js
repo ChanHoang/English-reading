@@ -16,7 +16,7 @@ incredible|adj|/ɪnˈkredəbl/|very difficult to believe; also, very great or ve
 `);
 
 EI.reading({
-  id: 'a2-p1-19', level: 'A2', pass: 1, n: 19,
+  id: 'a2-p1-19', level: 'A2', pass: 1, n: 19, rev: 2,
   title: 'The Slowest Drop in the World',
   image: { q: 'pitch drop experiment Queensland', auto: true },
   topic: 'science', era: '1927 · nay', year: 1927, region: 'Australia',
@@ -24,72 +24,81 @@ EI.reading({
   targets: ['film', 'recording', 'speed', 'physics', 'anybody', 'itself', 'regular', 'rock', 'bit', 'predict', 'extremely', 'incredible', 'case'],
   text: [
     [
-      ["At the University of Queensland, in Australia, there is a very old {experiment}.", "Ở Đại học Queensland, nước Úc, có một thí nghiệm rất cũ."],
-      ["It started in 1927, and it is still running today.", "Nó bắt đầu từ năm 1927 và đến nay vẫn đang chạy."],
-      ["It holds the Guinness World Record for the longest-running laboratory {experiment}.", "Nó giữ Kỷ lục Guinness Thế giới về thí nghiệm trong phòng thí nghiệm chạy lâu nhất."],
-      ["In all those years, it has made only nine drops.", "Trong ngần ấy năm, nó mới chỉ tạo ra chín giọt."],
-      ["And {incredible} as it sounds, nobody has ever seen one of them fall.", "Và nghe thì khó tin, nhưng chưa ai từng thấy một giọt nào rơi xuống."]
+      ["In a building at the University of Queensland, in Australia, a drop is falling.", "Trong một tòa nhà ở Đại học Queensland, nước Úc, một giọt đang rơi."],
+      ["You can stand in front of it for a whole day, and you will not see it move.", "Bạn có thể đứng trước nó cả ngày mà không thấy nó nhúc nhích."],
+      ["It is a part of the longest-running laboratory experiment in the world.", "Nó là một phần của thí nghiệm chạy lâu nhất thế giới."],
+      ["The experiment started in 1927, and in all those years, it has made only nine drops.", "Thí nghiệm bắt đầu năm 1927, và trong ngần ấy năm, nó chỉ tạo ra chín giọt."],
+      ["{Incredible} as it sounds, nobody has ever seen one of them fall.", "Nghe thật khó tin, chưa ai từng nhìn thấy giọt nào rơi."]
     ],
     [
-      ["The {experiment} {itself} is very simple.", "Bản thân thí nghiệm rất đơn giản."],
-      ["Thomas Parnell, the university’s first professor of {physics}, wanted to show his students that everyday materials can be very {surprising}.", "Thomas Parnell, giáo sư vật lý đầu tiên của trường, muốn cho sinh viên thấy những vật liệu thường ngày có thể rất đáng ngạc nhiên."],
-      ["He used pitch, a black material that people make from oil or wood.", "Ông dùng hắc ín, một vật liệu màu đen được làm từ dầu hoặc gỗ."],
-      ["At room {temperature}, the pitch {itself} looks like a piece of black {rock}, and you can break it with a hammer.", "Ở nhiệt độ phòng, hắc ín trông như một mẩu đá đen, và bạn có thể đập vỡ nó bằng búa."],
-      ["But it is not really a {rock}: it is a liquid, an {extremely} thick one.", "Nhưng nó không thật sự là đá: nó là một chất lỏng, một chất lỏng cực kỳ đặc."],
-      ["According to the university, it is about 100 {billion} times {thicker=thick} than water.", "Theo trường đại học, nó đặc hơn nước khoảng 100 tỷ lần."],
-      ["In Dublin, in Ireland, scientists say that their pitch is about two million times {thicker=thick} than honey.", "Ở Dublin, Ireland, các nhà khoa học nói hắc ín của họ đặc hơn mật ong khoảng hai triệu lần."]
+      ["The experiment {itself} is very simple.", "Bản thân thí nghiệm rất đơn giản."],
+      ["Thomas Parnell, a professor of {physics}, wanted to show his students that everyday things can be surprising.", "Thomas Parnell, một giáo sư vật lý, muốn cho sinh viên thấy những thứ hằng ngày có thể gây ngạc nhiên."],
+      ["He used pitch, a black material that people make from oil or wood.", "Ông dùng hắc ín, một chất màu đen làm từ dầu mỏ hoặc gỗ."],
+      ["It looks like a {rock}, and you can break it with a hammer.", "Trông nó như một cục đá, và bạn có thể đập vỡ nó bằng búa."],
+      ["But it is not a {rock}: it is a liquid, an {extremely} thick one.", "Nhưng nó không phải đá: nó là chất lỏng, một chất lỏng cực kỳ đặc."],
+      ["It is about 100 billion times thicker than water.", "Nó đặc hơn nước khoảng 100 tỷ lần."]
     ],
     [
-      ["In 1927, Parnell {heated=heat} some pitch and put it into a glass funnel.", "Năm 1927, Parnell đun nóng một ít hắc ín và cho vào một cái phễu thủy tinh."],
-      ["The bottom of the funnel was closed, so the pitch could not leave.", "Đáy phễu được bịt kín, nên hắc ín không thể chảy ra."],
-      ["He waited for three years, and in 1930 he cut the bottom of the funnel open.", "Ông đợi ba năm, và năm 1930 ông cắt mở đáy phễu."],
-      ["Then the pitch started to move, {extremely} slowly.", "Rồi hắc ín bắt đầu chuyển động, cực kỳ chậm."],
-      ["Every year, it moved down a tiny {bit}.", "Mỗi năm, nó trôi xuống một chút xíu."],
-      ["The first drop took eight years to fall.", "Giọt đầu tiên mất tám năm mới rơi."],
-      ["The next five took more than 40 years, and the ninth fell in April 2014.", "Năm giọt tiếp theo mất hơn 40 năm, và giọt thứ chín rơi vào tháng 4 năm 2014."]
+      ["In 1927, Parnell heated some pitch and put it into a glass funnel.", "Năm 1927, Parnell đun nóng một ít hắc ín và đổ vào một cái phễu thủy tinh."],
+      ["The bottom of the funnel was closed, so the pitch could not leave.", "Đáy phễu bịt kín, nên hắc ín không thoát ra được."],
+      ["Then he waited for three years.", "Rồi ông chờ ba năm."],
+      ["In 1930, he cut the bottom of the funnel open, and the pitch was free.", "Năm 1930, ông cắt đáy phễu, và hắc ín được tự do."],
+      ["It was not in a hurry.", "Nó chẳng vội gì."],
+      ["Nobody pushed it; it moved by {itself}, {extremely} slowly.", "Không ai đẩy nó; nó tự chuyển động, cực kỳ chậm."],
+      ["The first drop took eight years to fall, and the next five took more than 40 years.", "Giọt đầu tiên mất tám năm mới rơi, và năm giọt tiếp theo mất hơn 40 năm."]
     ],
     [
-      ["The drops do not fall at {regular} times.", "Các giọt không rơi theo những khoảng thời gian đều đặn."],
-      ["There is no {regular} number of years between two drops.", "Không có một số năm cố định giữa hai giọt."],
-      ["The room is not kept at one {temperature}, so the {speed} of the pitch changes with the {seasons}.", "Căn phòng không được giữ ở một nhiệt độ cố định, nên tốc độ của hắc ín thay đổi theo mùa."],
+      ["In 1961, Professor John Mainstone began to look after the experiment, and he did it for 52 years.", "Năm 1961, giáo sư John Mainstone bắt đầu trông coi thí nghiệm, và ông làm việc đó suốt 52 năm."],
+      ["In all that time, he never saw a drop fall.", "Trong suốt thời gian đó, ông chưa từng thấy một giọt nào rơi."],
+      ["You cannot just come at the right time, because the drops do not fall at {regular} times.", "Bạn không thể cứ thế đến đúng lúc, vì các giọt không rơi theo giờ giấc đều đặn."],
+      ["The room is not kept at one temperature, so the {speed} of the pitch changes with the seasons.", "Căn phòng không được giữ ở một nhiệt độ, nên tốc độ của hắc ín thay đổi theo mùa."],
       ["In warm months, the {speed} is a little higher.", "Vào những tháng ấm, tốc độ cao hơn một chút."],
-      ["Because of this, nobody can {predict} the exact day when a drop will fall.", "Vì thế, không ai có thể dự đoán chính xác ngày một giọt sẽ rơi."],
-      ["It is also hard to {predict} the year.", "Ngay cả năm cũng khó dự đoán."],
-      ["Each drop is the end of a very long wait.", "Mỗi giọt là kết thúc của một lần chờ đợi rất dài."]
+      ["There is no {regular} number of years between two drops.", "Giữa hai giọt không có một số năm đều đặn nào."],
+      ["Nobody can {predict} the exact day when a drop will fall.", "Không ai đoán trước được chính xác ngày một giọt sẽ rơi."],
+      ["You can only {predict} a long wait.", "Bạn chỉ có thể đoán trước là sẽ phải chờ lâu."]
     ],
     [
-      ["Has {anybody} ever seen the moment when a drop falls?", "Đã có ai từng thấy khoảnh khắc một giọt rơi chưa?"],
-      ["Not in Queensland.", "Ở Queensland thì chưa."],
-      ["From 1961, Professor John Mainstone looked after the {experiment} for 52 years, but he never saw a drop fall.", "Từ năm 1961, giáo sư John Mainstone trông coi thí nghiệm suốt 52 năm, nhưng ông chưa bao giờ thấy một giọt rơi."],
-      ["In November 2000, the team had a camera on the pitch.", "Tháng 11 năm 2000, nhóm có đặt một chiếc máy quay hướng vào khối hắc ín."],
-      ["But in the {case} of this drop, they found something worse than bad {luck}.", "Nhưng với giọt này, họ gặp điều còn tệ hơn cả xui xẻo."],
-      ["When the drop {finally} fell, the camera was not working, and there was no {recording}.", "Khi giọt cuối cùng cũng rơi, máy quay không hoạt động, và không có bản ghi nào."],
-      ["In 2005, Mainstone and Parnell won an Ig Nobel Prize in {physics} for their work on the {experiment}, many years after Parnell’s {death}.", "Năm 2005, Mainstone và Parnell nhận giải Ig Nobel Vật lý cho công trình về thí nghiệm này, nhiều năm sau khi Parnell qua đời."],
-      ["Mainstone died on August 23, 2013, at the age of 78, before the next drop fell.", "Mainstone qua đời ngày 23 tháng 8 năm 2013, ở tuổi 78, trước khi giọt tiếp theo rơi."]
+      ["In 2000, the team had a camera on the pitch.", "Năm 2000, nhóm đặt một chiếc máy quay hướng vào hắc ín."],
+      ["It was a good plan, because a camera does not sleep or go home for dinner.", "Đó là một kế hoạch hay, vì máy quay không ngủ và không về nhà ăn tối."],
+      ["In November, the drop finally fell.", "Tháng 11, giọt hắc ín cuối cùng cũng rơi."],
+      ["But in the {case} of this drop, the camera was not working.", "Nhưng với giọt này, máy quay lại không hoạt động."],
+      ["There was no {recording}.", "Không có đoạn ghi hình nào."],
+      ["In 2005, Mainstone and Parnell won an Ig Nobel Prize in {physics}, a funny prize for real science.", "Năm 2005, Mainstone và Parnell giành giải Ig Nobel Vật lý, một giải thưởng vui dành cho khoa học thật."],
+      ["For Parnell, it came many years after his death.", "Với Parnell, giải tới nhiều năm sau khi ông mất."],
+      ["Mainstone died in August 2013.", "Mainstone mất tháng 8 năm 2013."],
+      ["The next drop, number nine, fell in April 2014, only eight months later.", "Giọt tiếp theo, giọt số chín, rơi vào tháng 4 năm 2014, chỉ tám tháng sau."]
     ],
     [
-      ["There is another pitch {experiment} at Trinity College Dublin, from 1944.", "Có một thí nghiệm hắc ín khác ở Trinity College Dublin, từ năm 1944."],
-      ["For many years, it sat on a shelf, and people forgot how it started.", "Suốt nhiều năm, nó nằm trên một cái kệ, và người ta quên mất nó bắt đầu thế nào."],
-      ["In 2013, scientists there put a camera in front of it.", "Năm 2013, các nhà khoa học ở đó đặt một chiếc máy quay trước nó."],
-      ["In the {case} of the Dublin {experiment}, there was better {luck}.", "Với thí nghiệm ở Dublin thì may mắn hơn."],
-      ["On July 11, 2013, the camera {filmed=film} a drop as it fell, and people around the world watched the {recording}.", "Ngày 11 tháng 7 năm 2013, máy quay đã ghi lại một giọt khi nó rơi, và người khắp thế giới xem đoạn ghi hình đó."],
-      ["It was the first time that {anybody} had {filmed=film} a pitch drop as it fell.", "Đó là lần đầu tiên có người quay được cảnh một giọt hắc ín đang rơi."],
-      ["In Queensland, the {experiment} now has its third keeper, Professor Andrew White, and he is waiting for drop number ten.", "Ở Queensland, thí nghiệm nay có người trông coi thứ ba, giáo sư Andrew White, và ông đang chờ giọt thứ mười."],
-      ["The idea is useful for engineers too.", "Ý này cũng có ích cho các kỹ sư."],
-      ["Some materials, for example some plastics, also change their {shape} very slowly when they carry a weight for many years.", "Một số vật liệu, chẳng hạn vài loại nhựa, cũng thay đổi hình dạng rất chậm khi chịu một sức nặng trong nhiều năm."],
-      ["So engineers cannot only ask how strong a {material} is today; they must also ask what it will do in twenty years.", "Vì thế kỹ sư không chỉ hỏi vật liệu chắc đến đâu hôm nay; họ còn phải hỏi nó sẽ ra sao sau hai mươi năm."],
-      ["It is an {incredible} lesson in {physics}: something can look like a {rock} and still move, a little {bit} at a time.", "Đó là một bài học vật lý phi thường: một thứ có thể trông như đá mà vẫn chuyển động, từng chút một."]
+      ["Has {anybody} ever seen a drop of pitch fall?", "Đã có ai từng thấy một giọt hắc ín rơi chưa?"],
+      ["There is another experiment at Trinity College Dublin, in Ireland, from 1944.", "Có một thí nghiệm khác ở Trinity College Dublin, Ireland, từ năm 1944."],
+      ["It stood on a shelf for so many years that people forgot how it had started.", "Nó nằm trên kệ nhiều năm tới mức người ta quên mất nó bắt đầu thế nào."],
+      ["The scientists there say that their pitch is about two million times thicker than honey.", "Các nhà khoa học ở đó nói hắc ín của họ đặc hơn mật ong khoảng hai triệu lần."],
+      ["In 2013, they put a camera in front of it, and in this {case}, the camera was working.", "Năm 2013, họ đặt một máy quay trước nó, và lần này máy quay có hoạt động."],
+      ["On July 11, it {filmed=film} a drop as it fell.", "Ngày 11 tháng 7, nó quay được một giọt khi giọt đó rơi."],
+      ["It was the first time that {anybody} had {filmed=film} this, and people around the world watched the {recording}.", "Đó là lần đầu tiên có người quay được cảnh này, và người ta khắp thế giới xem đoạn ghi hình."]
+    ],
+    [
+      ["Is this only a game for patient people?", "Đây chỉ là trò chơi cho người kiên nhẫn thôi sao?"],
+      ["No, because some plastics do the same thing.", "Không, vì một số loại nhựa cũng làm y như vậy."],
+      ["When they carry a heavy weight for many years, they change their shape a tiny {bit} every year.", "Khi chịu tải nặng trong nhiều năm, chúng đổi hình dạng một chút xíu mỗi năm."],
+      ["So a good engineer does not only ask how strong a part is today.", "Vì vậy một kỹ sư giỏi không chỉ hỏi hôm nay chi tiết này bền tới đâu."],
+      ["The next question is: what will it do in twenty years?", "Câu hỏi tiếp theo là: hai mươi năm nữa nó sẽ ra sao?"]
+    ],
+    [
+      ["In Queensland, the experiment now has its third keeper, Professor Andrew White, and he is waiting for drop number ten.", "Ở Queensland, thí nghiệm giờ có người trông coi thứ ba, giáo sư Andrew White, và ông đang chờ giọt số mười."],
+      ["The black pitch moves down, a little {bit} at a time.", "Khối hắc ín đen trôi xuống, mỗi lần một chút."],
+      ["It is an {incredible} lesson: something can look completely still and be on its way.", "Đó là một bài học khó tin: một thứ có thể trông hoàn toàn đứng yên mà vẫn đang trên đường đi."]
     ]
   ],
-  gloss: { pitch: 'hắc ín (nhựa đường đặc)', queensland: 'Queensland (một bang của Úc)', longest: 'lâu nhất, dài nhất', laboratory: 'phòng thí nghiệm', hammer: 'cái búa', liquid: 'chất lỏng', funnel: 'cái phễu', tiny: 'rất nhỏ, li ti', keeper: 'người trông coi', honey: 'mật ong', shelf: 'cái kệ, giá', ninth: 'thứ chín', plastics: 'các loại nhựa' },
+  gloss: { 'pitch': 'hắc ín (nhựa đường đặc)', 'queensland': 'Queensland (một bang của Úc)', 'longest': 'lâu nhất, dài nhất', 'laboratory': 'phòng thí nghiệm', 'hammer': 'cái búa', 'liquid': 'chất lỏng', 'funnel': 'cái phễu', 'tiny': 'rất nhỏ, li ti', 'keeper': 'người trông coi', 'honey': 'mật ong', 'shelf': 'cái kệ, giá', 'plastics': 'các loại nhựa' },
   grammar: [['present-perfect', 'it has made only nine drops'], ['present-perfect', 'nobody has ever seen one of them fall'], ['comparatives', 'about 100 billion times thicker than water'], ['comparatives', 'about two million times thicker than honey'], ['past-simple', 'he cut the bottom of the funnel open'], ['passive', 'The room is not kept at one temperature'], ['present-simple-vs-continuous', 'he is waiting for drop number ten'], ['linking', 'so the pitch could not leave'], ['will-vs-going-to', 'when a drop will fall']],
   practiceNote: 'Bài ngắn, ít nhân vật, ngữ pháp chủ yếu là hiện tại hoàn thành (has made, has ever seen) và so sánh, nên phần hiểu bài nhiều câu chi tiết số liệu (1927, 1930, 8 năm, 2000, 2013, 2014) và một câu nhận ra lý do không đoán được ngày rơi. Từ vựng: các từ dễ dùng sai (anybody trong câu hỏi, itself, regular – regularly, in the case of) mỗi từ một câu. Ít từ mục tiêu hơn chuẩn (13) vì chuyện này ít chỗ cho từ A2 mới; xem DECISIONS.',
   practice: [
-    { t: 'mc', k: 'c:main', q: 'What does the experiment show?', o: [['Pitch looks solid, but it is an extremely thick liquid that moves very slowly.', 'Đúng: “it is not really a rock: it is a liquid, an extremely thick one” — chín giọt từ 1930 đến nay.'], ['Pitch is a kind of rock that never moves.', 'Sai: hắc ín chỉ TRÔNG như đá; nó vẫn chảy, mỗi năm một chút xíu.'], ['Pitch breaks with a hammer, so it is a solid and it will never fall in drops.', 'Sai: đập vỡ được bằng búa nhưng bài nói rõ nó vẫn là chất lỏng — đó chính là điều bất ngờ của thí nghiệm.']], a: 0, why: 'Hắc ín trông như đá nhưng là chất lỏng cực đặc, chảy rất chậm.', ref: 'it is a liquid, an extremely thick one' },
+    { t: 'mc', k: 'c:main', q: 'What does the experiment show?', o: [['Pitch looks solid, but it is an extremely thick liquid that moves very slowly.', 'Đúng: “it is not a rock: it is a liquid, an extremely thick one” — chín giọt từ 1930 đến nay.'], ['Pitch is a kind of rock that never moves.', 'Sai: hắc ín chỉ TRÔNG như đá; nó vẫn chảy, mỗi năm một chút xíu.'], ['Pitch breaks with a hammer, so it is a solid and it will never fall in drops.', 'Sai: đập vỡ được bằng búa nhưng bài nói rõ nó vẫn là chất lỏng — đó chính là điều bất ngờ của thí nghiệm.']], a: 0, why: 'Hắc ín trông như đá nhưng là chất lỏng cực đặc, chảy rất chậm.', ref: 'it is a liquid, an extremely thick one' },
     { t: 'match', k: 'c:when', q: 'Match each year with what happened.', pairs: [['1927', 'Parnell put pitch into a funnel.'], ['1930', 'He cut the bottom of the funnel open.'], ['2000', 'A drop fell, but there was no recording.'], ['2014', 'The ninth drop fell.']], why: 'Các mốc chính của thí nghiệm Queensland.' },
     { t: 'mc', k: 'c:why', q: 'Why can nobody predict the exact day of a drop?', o: [['Because the temperature changes, so the speed of the pitch changes.', 'Đúng: “The room is not kept at one temperature, so the speed of the pitch changes with the seasons.”'], ['Because the room is kept at one temperature, so nothing ever changes.', 'Sai: ngược lại — phòng KHÔNG giữ ở một nhiệt độ; nếu giữ được thì tốc độ sẽ đều hơn.'], ['Because the camera is broken.', 'Sai: camera hỏng chỉ làm mất bản ghi năm 2000; nó không liên quan đến việc đoán trước ngày rơi.']], a: 0, why: 'Phòng không giữ một nhiệt độ cố định, nên tốc độ thay đổi theo mùa.', ref: 'the speed of the pitch changes with the seasons' },
-    { t: 'mc', k: 'c:detail', q: 'How long did John Mainstone look after the experiment?', o: [['52 years', 'Đúng: “From 1961, Professor John Mainstone looked after the experiment for 52 years”.'], ['8 years', 'Sai: 8 năm là thời gian giọt đầu tiên rơi.'], ['78 years', 'Sai: 78 là tuổi của ông khi mất năm 2013.']], a: 0, why: 'Từ năm 1961, trong 52 năm, nhưng chưa bao giờ thấy một giọt rơi.', ref: 'for 52 years' },
-    { t: 'mc', k: 'c:compare', q: 'What happened first in Dublin, not in Queensland?', o: [['A camera filmed a pitch drop as it fell.', 'Đúng: ngày 11/7/2013 ở Dublin — “the first time that anybody had filmed a pitch drop as it fell”.'], ['A professor put pitch into a funnel.', 'Sai: Queensland làm việc này trước, năm 1927; thí nghiệm Dublin bắt đầu năm 1944.'], ['A drop fell in 2000.', 'Sai: giọt năm 2000 rơi ở Queensland — và camera lúc đó không hoạt động.']], a: 0, why: 'Ngày 11/7/2013, ở Trinity College Dublin, lần đầu tiên có người quay được cảnh giọt hắc ín đang rơi.', ref: 'It was the first time that anybody had filmed' },
+    { t: 'mc', k: 'c:detail', q: 'How long did John Mainstone look after the experiment?', o: [['52 years', 'Đúng: “Professor John Mainstone began to look after the experiment, and he did it for 52 years”.'], ['8 years', 'Sai: 8 năm là thời gian giọt đầu tiên rơi.'], ['78 years', 'Sai: 78 là tuổi của ông khi mất năm 2013.']], a: 0, why: 'Từ năm 1961, trong 52 năm, nhưng chưa bao giờ thấy một giọt rơi.', ref: 'for 52 years' },
+    { t: 'mc', k: 'c:compare', q: 'What happened first in Dublin, not in Queensland?', o: [['A camera filmed a pitch drop as it fell.', 'Đúng: ngày 11/7/2013 ở Dublin — “the first time that anybody had filmed this”.'], ['A professor put pitch into a funnel.', 'Sai: Queensland làm việc này trước, năm 1927; thí nghiệm Dublin bắt đầu năm 1944.'], ['A drop fell in 2000.', 'Sai: giọt năm 2000 rơi ở Queensland — và camera lúc đó không hoạt động.']], a: 0, why: 'Ngày 11/7/2013, ở Trinity College Dublin, lần đầu tiên có người quay được cảnh giọt hắc ín đang rơi.', ref: 'It was the first time that anybody had filmed' },
     { t: 'mc', k: 'c:tf', q: 'True or false? “In warm months, the pitch moves a little more slowly.”', o: [['True', 'Sai: ngược lại — “In warm months, the speed is a little higher.” Ấm thì hắc ín mềm hơn, chảy nhanh hơn.'], ['False', 'Đúng: tháng ấm tốc độ cao hơn một chút; vì thế các giọt không rơi đều đặn.']], a: 1, why: 'Các giọt không rơi đều đặn; giọt đầu tiên 8 năm, năm giọt tiếp theo hơn 40 năm.', ref: 'In warm months, the speed is a little higher.' },
     { t: 'dict', k: 'c:listen', a: 'Nobody can predict the exact day when a drop will fall.', why: 'predict /prɪˈdɪkt/: nhấn âm thứ hai. exact /ɪɡˈzækt/: x đọc /ɡz/.' },
     { t: 'mc', k: 'w:case', q: '“In the case of this drop, the camera was not working.” What does “in the case of” mean here?', o: [['about this particular situation', 'Đúng: in the case of + danh từ = trong trường hợp của (giọt này).'], ['inside a box', 'Sai nghĩa ở câu này: case = cái hộp, cái vỏ (a phone case) là một nghĩa khác.'], ['because of', 'Sai: in the case of không chỉ nguyên nhân; nó chỉ ra trường hợp đang nói đến. (Đừng lẫn với in case of fire = nếu có cháy.)']], a: 0, why: 'in the case of … = khi nói về trường hợp …; case cũng có nghĩa là cái hộp (a phone case), nhưng không phải ở đây.', ref: 'in the case of this drop' },
@@ -112,7 +121,7 @@ EI.reading({
     { t: 'NPR — transcript on John Mainstone and the pitch drop', u: 'https://www.npr.org/transcripts/216191864' },
     { t: 'IOP Publishing — The pitch drops that got the world talking', u: 'https://web.archive.org/web/20170915204520/http://ioppublishing.org/news/the-pitch-drops-that-got-the-world-talking/' }
   ],
-  note: 'Hai nguồn trở lên: thí nghiệm Queensland do Thomas Parnell bắt đầu năm 1927 để cho thấy vật liệu thường ngày có tính chất đáng ngạc nhiên (Đại học Queensland, Nature); John Mainstone trông coi từ năm 1961 và chưa thấy giọt nào rơi (Đại học Queensland, Nature); giọt rơi năm 2000 không được ghi vì máy quay không chạy (Nature, IOP); Mainstone mất ngày 23/8/2013, 78 tuổi (Nature Blog; IOP ghi năm 2013; Đại học Queensland ghi “the late”); giải Ig Nobel Vật lý năm 2005 cho Mainstone và Parnell (Nature Blog; Nature News có liên kết “Ig Nobels hail world’s longest-running experiment”); thí nghiệm Dublin nằm trên kệ nhiều năm, không rõ nguồn gốc (Nature News; IOP ghi bộ thiết bị được tìm lại vào thập niên 1980); hắc ín Dublin đặc hơn mật ong khoảng 2 triệu lần (Nature News); thí nghiệm Dublin từ năm 1944, quay được giọt rơi ngày 11/7/2013 (Nature, IOP); chín giọt tính đến năm 2014 (Đại học Queensland; Nature năm 2013 ghi tám giọt, giọt thứ chín sắp rơi). '
+  note: 'RETOLD 2026-12-26: kể lại thành chuyện từ các nguồn đã ghi, không thêm chi tiết ngoài nguồn. Hai nguồn trở lên: thí nghiệm Queensland do Thomas Parnell bắt đầu năm 1927 để cho thấy vật liệu thường ngày có tính chất đáng ngạc nhiên (Đại học Queensland, Nature); John Mainstone trông coi từ năm 1961 và chưa thấy giọt nào rơi (Đại học Queensland, Nature); giọt rơi năm 2000 không được ghi vì máy quay không chạy (Nature, IOP); Mainstone mất ngày 23/8/2013, 78 tuổi (Nature Blog; IOP ghi năm 2013; Đại học Queensland ghi “the late”); giải Ig Nobel Vật lý năm 2005 cho Mainstone và Parnell (Nature Blog; Nature News có liên kết “Ig Nobels hail world’s longest-running experiment”); thí nghiệm Dublin nằm trên kệ nhiều năm, không rõ nguồn gốc (Nature News; IOP ghi bộ thiết bị được tìm lại vào thập niên 1980); hắc ín Dublin đặc hơn mật ong khoảng 2 triệu lần (Nature News); thí nghiệm Dublin từ năm 1944, quay được giọt rơi ngày 11/7/2013 (Nature, IOP); chín giọt tính đến năm 2014 (Đại học Queensland; Nature năm 2013 ghi tám giọt, giọt thứ chín sắp rơi). '
     + 'Một nguồn (Đại học Queensland): đun hắc ín và đổ vào phễu đáy bịt kín năm 1927, cắt đáy năm 1930, giọt đầu mất tám năm, năm giọt tiếp theo hơn 40 năm, giọt thứ chín tháng 4/2014, tốc độ thay đổi theo nhiệt độ các mùa, kỷ lục Guinness, 52 năm trông coi, giáo sư Andrew White là người trông coi thứ ba, độ nhớt gấp 100 tỷ lần nước. Độ nhớt khác nhau giữa hai nguồn (Dublin ước tính 20 tỷ lần) — bài ghi rõ “theo trường đại học”. Kiến thức phổ thông: một số vật liệu, trong đó có nhiều loại nhựa, biến dạng chậm khi chịu tải lâu dài (hiện tượng rão — creep); hắc ín được làm từ dầu mỏ hoặc gỗ, ở nhiệt độ phòng có thể đập vỡ bằng búa; tháng ấm thì chảy nhanh hơn. Các giai thoại phổ biến về những lần Mainstone lỡ giọt năm 1979 và 1988 không có trong các nguồn đã đọc, nên bài không nêu.',
   verified: '2026-11-12'
 });

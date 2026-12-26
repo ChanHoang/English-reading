@@ -12,7 +12,7 @@ smartphone|n|/ˈsmɑːrtfoʊn/|a mobile phone that can also be used like a small
 `);
 
 EI.reading({
-  id: 'a2-p1-25', level: 'A2', pass: 1, n: 25,
+  id: 'a2-p1-25', level: 'A2', pass: 1, n: 25, rev: 2,
   title: 'The Alphabet Called “I Say”',
   image: { q: 'Nko alphabet script', auto: true },
   topic: 'history', era: '1949 · today', year: 1949, region: 'Guinea / Côte d’Ivoire',
@@ -20,71 +20,72 @@ EI.reading({
   targets: ['celebrate', 'national', 'straight', 'pronounce', 'express', 'society', 'learning', 'text', 'smartphone'],
   text: [
     [
-      ["In West Africa, more than twenty million people speak Manding languages, such as Maninka, Bambara and Dyula.", "Ở Tây Phi, hơn hai mươi triệu người nói các ngôn ngữ Manding, như tiếng Maninka, Bambara và Dyula."],
-      ["These languages are spoken across {national} borders, in Guinea, Mali, Côte d’Ivoire and other countries.", "Những ngôn ngữ này được nói vượt qua biên giới quốc gia, ở Guinea, Mali, Bờ Biển Ngà và các nước khác."],
-      ["For a long time, people wrote them with French letters or with Arabic letters.", "Trong một thời gian dài, người ta viết chúng bằng chữ cái tiếng Pháp hoặc chữ cái Ả Rập."],
-      ["But neither system worked very well.", "Nhưng cả hai hệ thống đều không phù hợp lắm."]
+      ["In the 1940s, a trader from Guinea read a book, and he did not like it at all.", "Vào những năm 1940, một người buôn bán quê ở Guinea đọc một cuốn sách, và ông không thích nó chút nào."],
+      ["His name was Solomana Kanté, and he was living in Côte d’Ivoire, in West Africa.", "Tên ông là Solomana Kanté, và ông đang sống ở Côte d’Ivoire, Tây Phi."],
+      ["The book was by a writer who said that African languages were like the songs of birds and could not be written.", "Cuốn sách của một tác giả nói rằng các ngôn ngữ châu Phi giống như tiếng chim hót và không thể viết ra được."],
+      ["Birds!", "Tiếng chim!"],
+      ["Kanté spoke one of these languages.", "Kanté nói một trong những thứ tiếng đó."]
     ],
     [
-      ["The problem was the tones.", "Vấn đề nằm ở thanh điệu."],
-      ["Like Vietnamese, Manding languages use tones, so if you {pronounce} a word with a different tone, it can have a different meaning.", "Giống tiếng Việt, các ngôn ngữ Manding dùng thanh điệu, nên nếu bạn phát âm một từ với thanh điệu khác, nó có thể mang nghĩa khác."],
-      ["French and Arabic letters did not show the tones clearly, so readers often did not know how to {pronounce} a word.", "Chữ cái tiếng Pháp và Ả Rập không thể hiện rõ thanh điệu, nên người đọc thường không biết phát âm một từ thế nào."],
-      ["Many people could speak well, but they could not {express} their ideas in writing in their own language.", "Nhiều người nói giỏi, nhưng họ không thể diễn đạt ý tưởng của mình bằng chữ viết trong chính ngôn ngữ của họ."]
+      ["It is a big family of languages, called the Manding languages.", "Đó là một họ ngôn ngữ lớn, gọi là các tiếng Manding."],
+      ["They are spoken across {national} borders, in Guinea, Mali, Côte d’Ivoire and other countries, by about twenty million people.", "Chúng được nói qua nhiều biên giới quốc gia, ở Guinea, Mali, Côte d’Ivoire và các nước khác, bởi khoảng hai mươi triệu người."],
+      ["But there was a real problem.", "Nhưng có một vấn đề thật."],
+      ["People wrote them with French letters or with Arabic letters, and neither worked very well.", "Người ta viết chúng bằng chữ Pháp hoặc chữ Ả Rập, và cả hai đều không ổn lắm."],
+      ["The problem was the tones.", "Vấn đề là thanh điệu."],
+      ["Like Vietnamese, these languages have tones, so if you {pronounce} a word with a different tone, it is a different word.", "Giống tiếng Việt, các ngôn ngữ này có thanh điệu, nên nếu bạn đọc một từ với thanh khác, nó thành một từ khác."],
+      ["You know this problem from your own language.", "Bạn biết rắc rối này từ chính tiếng của mình."],
+      ["French and Arabic letters did not show the tones clearly, so readers often did not know how to {pronounce} a word.", "Chữ Pháp và chữ Ả Rập không cho thấy thanh điệu rõ ràng, nên người đọc thường không biết phát âm một từ thế nào."],
+      ["Many people could speak well, but they could not {express} their ideas on paper.", "Nhiều người nói rất hay, nhưng không thể diễn đạt ý mình trên giấy."]
     ],
     [
-      ["Solomana Kanté was a trader and teacher from Kankan, in Guinea, and he was born in 1922.", "Solomana Kanté là một người buôn bán và giáo viên đến từ Kankan, ở Guinea, ông sinh năm 1922."],
-      ["In the 1940s, he was living in Côte d’Ivoire.", "Vào những năm 1940, ông sống ở Bờ Biển Ngà."],
-      ["There he read a book by a writer who said that African languages were like the songs of birds and could not be written.", "Ở đó ông đọc một cuốn sách của một tác giả nói rằng các ngôn ngữ châu Phi giống như tiếng chim hót và không thể viết ra được."],
-      ["Kanté did not agree.", "Kanté không đồng ý."],
-      ["He decided to make a new alphabet so that his people could write their own language correctly.", "Ông quyết định tạo ra một bảng chữ cái mới để người dân của ông có thể viết đúng ngôn ngữ của chính họ."]
+      ["So Kanté decided to make a new alphabet, so that his people could write their own language correctly.", "Vì vậy Kanté quyết định tạo ra một bảng chữ cái mới, để dân tộc ông có thể viết đúng tiếng của mình."],
+      ["It took him about five years.", "Ông mất khoảng năm năm."],
+      ["He tried one system, then another, and then another.", "Ông thử hệ thống này, rồi hệ thống khác, rồi hệ thống khác nữa."],
+      ["Finally, in 1949, in the town of Bingerville, he finished his alphabet.", "Cuối cùng, năm 1949, ở thị trấn Bingerville, ông hoàn thành bảng chữ cái."],
+      ["He called it N’Ko, which means “I say”.", "Ông gọi nó là N’Ko, nghĩa là “Tôi nói”."],
+      ["It was a clever name, because these words are the same in all the Manding languages.", "Đó là một cái tên thông minh, vì những từ này giống nhau trong mọi tiếng Manding."],
+      ["Everybody could use it, and nobody could say that it belonged to only one group.", "Ai cũng dùng được, và không ai có thể nói nó chỉ thuộc về một nhóm."]
     ],
     [
-      ["He worked on it for about five years.", "Ông làm việc với nó khoảng năm năm."],
-      ["He tried several systems, and in 1949, in the town of Bingerville, he finished his alphabet.", "Ông thử nhiều hệ thống, và năm 1949, ở thị trấn Bingerville, ông hoàn thành bảng chữ cái của mình."],
-      ["He called it N’Ko, which means “I say” in all the Manding languages.", "Ông gọi nó là N’Ko, nghĩa là “Tôi nói” trong tất cả các ngôn ngữ Manding."],
-      ["The name was clever: all Manding speakers could use it, and nobody could say that it belonged to only one group.", "Cái tên rất khéo: mọi người nói tiếng Manding đều có thể dùng nó, và không ai có thể nói nó chỉ thuộc về một nhóm."]
+      ["N’Ko goes from right to left, like Arabic.", "N’Ko viết từ phải sang trái, như tiếng Ả Rập."],
+      ["The letters join at the bottom, so each word sits on one {straight} line.", "Các chữ nối với nhau ở chân, nên mỗi từ nằm trên một đường thẳng."],
+      ["When you write it by hand, you start on the right and keep your line {straight}.", "Khi viết tay, bạn bắt đầu từ bên phải và giữ cho dòng chữ thẳng."],
+      ["There are seven vowels and about twenty consonants.", "Có bảy nguyên âm và khoảng hai mươi phụ âm."],
+      ["And there are small marks for the tones, so it shows the words better than French or Arabic letters.", "Và có những dấu nhỏ cho thanh điệu, nên nó thể hiện các từ tốt hơn chữ Pháp hay chữ Ả Rập."],
+      ["A Vietnamese reader will understand this idea very quickly.", "Một người đọc Việt Nam sẽ hiểu ý tưởng này rất nhanh."]
     ],
     [
-      ["N’Ko has seven vowels and about twenty consonants.", "N’Ko có bảy nguyên âm và khoảng hai mươi phụ âm."],
-      ["It has small marks for the tones, and this is why it shows Manding words better than French or Arabic letters.", "Nó có những dấu nhỏ cho thanh điệu, và đây là lý do nó thể hiện các từ Manding tốt hơn chữ cái tiếng Pháp hay Ả Rập."],
-      ["People write it from right to left, like Arabic.", "Người ta viết nó từ phải sang trái, giống tiếng Ả Rập."],
-      ["The letters join together at the bottom, so each word sits on one {straight} line.", "Các chữ cái nối với nhau ở phía dưới, nên mỗi từ nằm trên một đường thẳng."],
-      ["When you write N’Ko by hand, you start on the right and keep your line {straight}.", "Khi viết N’Ko bằng tay, bạn bắt đầu từ bên phải và giữ cho dòng chữ thẳng."]
+      ["Kanté went home to the town of Kankan, in Guinea, and started to teach.", "Kanté về quê ở thị trấn Kankan, Guinea, và bắt đầu dạy."],
+      ["Then he wrote, and wrote, and wrote.", "Rồi ông viết, viết và viết."],
+      ["He made books about religion, science, history and medicine, and a dictionary, too.", "Ông làm sách về tôn giáo, khoa học, lịch sử và y học, và cả một cuốn từ điển."],
+      ["He wanted people to {express} big ideas in their own language, not only small ones.", "Ông muốn mọi người diễn đạt những ý tưởng lớn bằng tiếng của mình, không chỉ những ý nhỏ."],
+      ["In a {society} where many people never went to a French school, this was a new door to {learning}.", "Trong một xã hội mà nhiều người chưa từng tới trường Pháp, đây là một cánh cửa mới để học."],
+      ["Kanté died in 1987, but his students continued the work.", "Kanté mất năm 1987, nhưng học trò của ông tiếp tục công việc."]
     ],
     [
-      ["Kanté went back to Kankan and started teaching.", "Kanté trở về Kankan và bắt đầu dạy học."],
-      ["For him, {learning} to read in your own language was the first step.", "Với ông, việc học đọc bằng chính ngôn ngữ của mình là bước đầu tiên."],
-      ["He wrote and translated many books in N’Ko about religion, science, history and medicine, and he made a dictionary.", "Ông viết và dịch nhiều sách bằng N’Ko về tôn giáo, khoa học, lịch sử và y học, và ông làm một cuốn từ điển."],
-      ["He wanted people to {express} big ideas, not only simple things, in their own language.", "Ông muốn mọi người diễn đạt được những ý tưởng lớn, chứ không chỉ những điều đơn giản, bằng chính ngôn ngữ của họ."],
-      ["Kanté died in 1987, but his students continued his work.", "Kanté mất năm 1987, nhưng học trò của ông tiếp tục công việc của ông."]
+      ["Today, there are schools for N’Ko, many books and a few newspapers.", "Ngày nay có những trường dạy N’Ko, nhiều sách và vài tờ báo."],
+      ["Every year, on April 14, N’Ko users {celebrate} N’Ko Alphabet Day.", "Mỗi năm, vào ngày 14 tháng 4, người dùng N’Ko kỷ niệm Ngày Bảng chữ cái N’Ko."],
+      ["They {celebrate} it on this day because people believe that he finished the alphabet on April 14.", "Họ kỷ niệm vào ngày này vì người ta tin rằng ông hoàn thành bảng chữ cái ngày 14 tháng 4."],
+      ["It is not a {national} holiday, but it is an important day for Manding {society}.", "Đó không phải ngày lễ quốc gia, nhưng là một ngày quan trọng với xã hội Manding."],
+      ["How many people do you know who have a birthday party for an alphabet?", "Bạn biết bao nhiêu người tổ chức sinh nhật cho một bảng chữ cái?"]
     ],
     [
-      ["N’Ko became important for Manding {society}.", "N’Ko trở nên quan trọng đối với xã hội Manding."],
-      ["Today it is used mostly in Guinea, in Côte d’Ivoire and in Mali.", "Ngày nay nó được dùng chủ yếu ở Guinea, Bờ Biển Ngà và Mali."],
-      ["There are schools that teach N’Ko, and there are a few newspapers and many books in it.", "Có những trường dạy N’Ko, và có một vài tờ báo cùng nhiều sách bằng chữ này."],
-      ["In a {society} where many people did not go to French schools, N’Ko gave them another way to read and write.", "Trong một xã hội mà nhiều người không học trường Pháp, N’Ko cho họ một cách khác để đọc và viết."]
+      ["Then the letters had to move into the computer.", "Rồi những chữ cái phải dọn vào máy tính."],
+      ["In 2006, N’Ko became part of Unicode, the system for all the letters that computers know.", "Năm 2006, N’Ko trở thành một phần của Unicode, hệ thống cho mọi chữ cái mà máy tính biết."],
+      ["Because of this, people can use N’Ko on most computers and on a {smartphone}.", "Nhờ vậy, người ta có thể dùng N’Ko trên hầu hết máy tính và trên điện thoại thông minh."],
+      ["Young people {text} their friends in N’Ko, and some teachers give classes in chat groups.", "Người trẻ nhắn tin cho bạn bằng N’Ko, và vài giáo viên dạy học trong các nhóm chat."],
+      ["In 2024, Google Translate added it, too, so more people are using it online now.", "Năm 2024, Google Dịch cũng thêm N’Ko, nên giờ có nhiều người dùng nó trên mạng hơn."],
+      ["Take your {smartphone} and look for N’Ko: you can probably read, write and {text} with these letters today.", "Hãy cầm điện thoại lên và tìm N’Ko: có lẽ ngay hôm nay bạn đã có thể đọc, viết và nhắn tin bằng những chữ này."]
     ],
     [
-      ["Every year, on 14 April, N’Ko users {celebrate} N’Ko Alphabet Day.", "Mỗi năm, vào ngày 14/4, người dùng N’Ko kỷ niệm Ngày Bảng chữ cái N’Ko."],
-      ["They {celebrate} it on that date because people believe that Kanté finished the alphabet on 14 April 1949.", "Họ kỷ niệm vào ngày đó vì người ta tin rằng Kanté hoàn thành bảng chữ cái vào ngày 14/4/1949."],
-      ["It is not a {national} holiday, but it is important to many Manding speakers.", "Đó không phải là ngày lễ quốc gia, nhưng nó quan trọng với nhiều người nói tiếng Manding."]
-    ],
-    [
-      ["Today N’Ko is not only on paper.", "Ngày nay N’Ko không chỉ có trên giấy."],
-      ["In 2006, it became part of Unicode, the computer system for the letters of the world.", "Năm 2006, nó trở thành một phần của Unicode, hệ thống máy tính dành cho chữ cái của thế giới."],
-      ["Because of this, people can use N’Ko on most computers and phones.", "Nhờ vậy, mọi người có thể dùng N’Ko trên hầu hết máy tính và điện thoại."],
-      ["Young people {text} their friends in N’Ko on their {smartphones=smartphone}, and some teachers even give N’Ko classes in chat groups.", "Người trẻ nhắn tin cho bạn bè bằng N’Ko trên điện thoại thông minh, và một số giáo viên còn dạy N’Ko trong các nhóm trò chuyện."],
-      ["In 2024, Google Translate added N’Ko too, so more people are using it online now.", "Năm 2024, Google Dịch cũng thêm N’Ko, nên giờ có nhiều người dùng nó trên mạng hơn."],
-      ["If you have a {smartphone}, you can probably see N’Ko letters on it today, and you can even {text} in N’Ko.", "Nếu bạn có điện thoại thông minh, có lẽ ngày nay bạn có thể thấy chữ N’Ko trên đó, và thậm chí có thể nhắn tin bằng N’Ko."]
-    ],
-    [
-      ["Kanté was not a king or a rich man.", "Kanté không phải là vua hay người giàu."],
-      ["He was a trader who did not like what a book said about his language.", "Ông là một người buôn bán không thích điều một cuốn sách nói về ngôn ngữ của mình."],
-      ["His answer was not an angry letter; it was a whole alphabet.", "Câu trả lời của ông không phải là một lá thư giận dữ; đó là cả một bảng chữ cái."],
-      ["His story shows that {learning} can start with one person and one good idea.", "Câu chuyện của ông cho thấy việc học có thể bắt đầu từ một người và một ý tưởng hay."]
+      ["Kanté was not a king or a rich man.", "Kanté không phải vua, cũng không giàu."],
+      ["He was a trader who did not like what a book said about his language.", "Ông là một người buôn bán không thích điều một cuốn sách nói về tiếng của mình."],
+      ["Other people close a book like that and forget it.", "Người khác gặp cuốn sách như vậy thì gấp lại rồi quên."],
+      ["His answer was a whole alphabet.", "Câu trả lời của ông là cả một bảng chữ cái."],
+      ["{Learning} can start with one person, one good idea and, sometimes, one very bad book.", "Việc học có thể bắt đầu từ một con người, một ý hay và, đôi khi, một cuốn sách rất dở."]
     ]
   ],
-  gloss: { 'd’ivoire': '(Côte d’Ivoire = Bờ Biển Ngà)', spoken: 'được nói', africa: 'châu Phi', african: 'thuộc châu Phi', manding: 'Manding (nhóm ngôn ngữ Tây Phi)', borders: 'biên giới', arabic: 'tiếng Ả Rập', tones: 'thanh điệu', tone: 'thanh điệu', trader: 'người buôn bán', alphabet: 'bảng chữ cái', vowels: 'nguyên âm', consonants: 'phụ âm', marks: 'dấu', translated: 'dịch', religion: 'tôn giáo', medicine: 'y học', dictionary: 'từ điển', users: 'người dùng', unicode: 'Unicode (chuẩn mã hóa ký tự)', online: 'trên mạng', clever: 'khéo léo', chat: 'trò chuyện (trên mạng)' },
+  gloss: { 'd’ivoire': '(Côte d’Ivoire = Bờ Biển Ngà)', 'spoken': 'được nói', 'africa': 'châu Phi', 'african': 'thuộc châu Phi', 'manding': 'Manding (nhóm ngôn ngữ Tây Phi)', 'borders': 'biên giới', 'arabic': 'tiếng Ả Rập', 'tones': 'thanh điệu', 'tone': 'thanh điệu', 'trader': 'người buôn bán', 'alphabet': 'bảng chữ cái', 'vowels': 'nguyên âm', 'consonants': 'phụ âm', 'marks': 'dấu', 'religion': 'tôn giáo', 'medicine': 'y học', 'dictionary': 'từ điển', 'users': 'người dùng', 'unicode': 'Unicode (chuẩn mã hóa ký tự)', 'online': 'trên mạng', 'clever': 'khéo léo', 'chat': 'trò chuyện (trên mạng)' },
   grammar: [['relative-clauses', 'a writer who said that African languages were like the songs of birds'], ['relative-clauses', 'a trader who did not like what a book said'], ['purpose-and-patterns', 'so that his people could write their own language correctly'], ['comparatives', 'better than French or Arabic letters'], ['comparatives', 'more people are using it online'], ['past-simple', 'he finished his alphabet'], ['present-simple-vs-continuous', 'more people are using it online now'], ['quantifiers', 'a few newspapers'], ['linking', 'Because of this, people can use N’Ko']],
   practiceNote: 'Bài lịch sử – ngôn ngữ: Solomana Kanté tạo bảng chữ cái N’Ko năm 1949 cho các ngôn ngữ Manding ở Tây Phi, vì chữ Pháp và chữ Ả Rập không thể hiện được thanh điệu. Liên hệ tiếng Việt (ngôn ngữ có thanh điệu). Ngữ pháp: mệnh đề quan hệ who, so that, so sánh hơn, quá khứ đơn, hiện tại tiếp diễn, a few, because of this.',
   practice: [
@@ -114,6 +115,6 @@ EI.reading({
     { t: 'Omniglot — N’Ko', u: 'https://omniglot.com/writing/nko.htm' },
     { t: 'Unicode — Proposal to encode N’Ko (WG2 N2765)', u: 'https://www.unicode.org/wg2/docs/n2765.pdf' }
   ],
-  note: 'Bài thay thế (2026-12-13): chuyện vua Sejong và chữ Hangul là kiến thức phổ thông, nên a2-p1-25 được viết lại thành chuyện bảng chữ cái N’Ko; giữ nguyên 9 từ mục tiêu và số lượng điểm ngữ pháp. Wikipedia N’Ko (mở trong phiên): Solomana Kanté tạo N’Ko năm 1949 ở Bingerville (Bờ Biển Ngà), rồi mang về Kankan (Guinea); phản ứng với quan niệm rằng không có chữ viết bản địa châu Phi và việc chữ Ajami (Ả Rập) không thể hiện tốt thanh điệu Manding; cuốn sách của Kamel Mrowa gọi ngôn ngữ châu Phi là “like those of the birds, impossible to transcribe”; N’Ko nghĩa là “I say” trong mọi ngôn ngữ Manding; 7 nguyên âm và khoảng 20 phụ âm; viết từ phải sang trái, chữ nối ở chân; dấu thanh điệu; Ngày Bảng chữ cái N’Ko 14/4; vào Unicode 5.0 tháng 7/2006; dùng chủ yếu ở Guinea, Bờ Biển Ngà và Mali; sách tôn giáo, khoa học, triết học, từ điển, sách giáo khoa và một số báo; Google Dịch thêm N’Ko ngày 27/6/2024; ảnh minh họa lớp học N’Ko qua WhatsApp trên điện thoại thông minh. Wikipedia Solomana Kanté (kết quả tìm kiếm): sinh 1922, mất 23/11/1987; tạo N’Ko năm 1949 sau năm năm thử nghiệm các hệ chữ. Endangered Alphabets: dùng được trên hầu hết máy tính và điện thoại; các nước dùng tiếng Manding (Mali, Guinea, Gambia, Bờ Biển Ngà, Burkina Faso, Senegal…). Unicode N2765: khoảng 20 triệu người nói. Face2Face Africa: một vài tờ báo và sách bằng N’Ko. Câu “ông là người buôn bán và giáo viên” dựa trên Stichproben (“Händler”) và Wikipedia (“educator”). Câu “người trẻ nhắn tin cho bạn bè bằng N’Ko” là khái quát từ việc N’Ko có trên điện thoại và có lớp học qua ứng dụng nhắn tin; câu “không phải ngày lễ quốc gia” là nhận định của người viết dựa trên việc nguồn chỉ nói ngày này được kỷ niệm “in some West African countries”. Kiến thức phổ thông: tiếng Việt và các ngôn ngữ Manding đều có thanh điệu.',
+  note: 'RETOLD 2026-12-26: kể lại thành chuyện từ các nguồn đã ghi, không thêm chi tiết ngoài nguồn. Bài thay thế (2026-12-13): chuyện vua Sejong và chữ Hangul là kiến thức phổ thông, nên a2-p1-25 được viết lại thành chuyện bảng chữ cái N’Ko; giữ nguyên 9 từ mục tiêu và số lượng điểm ngữ pháp. Wikipedia N’Ko (mở trong phiên): Solomana Kanté tạo N’Ko năm 1949 ở Bingerville (Bờ Biển Ngà), rồi mang về Kankan (Guinea); phản ứng với quan niệm rằng không có chữ viết bản địa châu Phi và việc chữ Ajami (Ả Rập) không thể hiện tốt thanh điệu Manding; cuốn sách của Kamel Mrowa gọi ngôn ngữ châu Phi là “like those of the birds, impossible to transcribe”; N’Ko nghĩa là “I say” trong mọi ngôn ngữ Manding; 7 nguyên âm và khoảng 20 phụ âm; viết từ phải sang trái, chữ nối ở chân; dấu thanh điệu; Ngày Bảng chữ cái N’Ko 14/4; vào Unicode 5.0 tháng 7/2006; dùng chủ yếu ở Guinea, Bờ Biển Ngà và Mali; sách tôn giáo, khoa học, triết học, từ điển, sách giáo khoa và một số báo; Google Dịch thêm N’Ko ngày 27/6/2024; ảnh minh họa lớp học N’Ko qua WhatsApp trên điện thoại thông minh. Wikipedia Solomana Kanté (kết quả tìm kiếm): sinh 1922, mất 23/11/1987; tạo N’Ko năm 1949 sau năm năm thử nghiệm các hệ chữ. Endangered Alphabets: dùng được trên hầu hết máy tính và điện thoại; các nước dùng tiếng Manding (Mali, Guinea, Gambia, Bờ Biển Ngà, Burkina Faso, Senegal…). Unicode N2765: khoảng 20 triệu người nói. Face2Face Africa: một vài tờ báo và sách bằng N’Ko. Câu “ông là người buôn bán và giáo viên” dựa trên Stichproben (“Händler”) và Wikipedia (“educator”). Câu “người trẻ nhắn tin cho bạn bè bằng N’Ko” là khái quát từ việc N’Ko có trên điện thoại và có lớp học qua ứng dụng nhắn tin; câu “không phải ngày lễ quốc gia” là nhận định của người viết dựa trên việc nguồn chỉ nói ngày này được kỷ niệm “in some West African countries”. Kiến thức phổ thông: tiếng Việt và các ngôn ngữ Manding đều có thanh điệu.',
   verified: '2026-12-13'
 });

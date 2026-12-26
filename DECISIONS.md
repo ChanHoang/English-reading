@@ -1304,3 +1304,8 @@ Yêu cầu của chủ dự án và cách làm:
 - **Bước Grammar**: chỉ mở điểm ngữ pháp chính, nút Start practice nằm ngay sau đó; các điểm khác và The verbs of this story đóng lại, cần thì mở. Trên điện thoại trang ngắn đi khoảng một phần ba.
 - **Bước viết**: chọn một trong hai, Write it hoặc Say it; trước đây năm nút thu giọng và nói nằm chung một trang. Bài nói cũng được lưu vào My sentences khi xong bài.
 - Trang Sentence frames mở nhanh hơn nhiều trên điện thoại (trước đây chờ hơn 2 giây ở máy chậm).
+
+## 139. v0.58: mười bài A2 đầu lộ trình được kể lại (2026-12-26)
+
+- Đọc lại từng bài A2 Pass 1 như người học: các bài viết ngày 13 tháng 12 đúng sự thật nhưng kể như mục từ bách khoa (định nghĩa, danh sách, câu tóm ý). Mười bài được viết lại phần chữ: a2-p1-11, 14, 15, 16, 17, 19, 21, 23, 25, 26. Mở bằng một cảnh, một câu hỏi hoặc một điều lạ; câu ngắn; bỏ câu chỉ để nhét từ mục tiêu.
+- Chỉ dùng chi tiết đã ghi nguồn trong `note` của từng bài, không thêm chi tiết mới; giữ nguyên từ mục tiêu, câu hỏi, nhiệm vụ và nguồn. Lời giải thích trích câu cũ được sửa theo câu mới.

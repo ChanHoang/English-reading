@@ -14,7 +14,7 @@ opportunity|n|/ˌɑːpərˈtuːnəti/|a time when you can do something that you 
 `);
 
 EI.reading({
-  id: 'a2-p1-21', level: 'A2', pass: 1, n: 21,
+  id: 'a2-p1-21', level: 'A2', pass: 1, n: 21, rev: 2,
   title: 'The Tapestry That Is Not a Tapestry',
   image: { q: 'Bayeux Tapestry', auto: true },
   topic: 'history', era: '1066 · nay', year: 1066, region: 'England / France',
@@ -22,66 +22,75 @@ EI.reading({
   targets: ['borrow', 'lend', 'scene', 'character', 'series', 'public', 'hall', 'gallery', 'tradition', 'ending', 'opportunity'],
   text: [
     [
-      ["Right now, in a {gallery} of the British Museum in London, people are looking at a very long piece of cloth.", "Ngay lúc này, trong một phòng trưng bày của Bảo tàng Anh ở London, mọi người đang ngắm một tấm vải rất dài."],
-      ["It is almost 1,000 years old, about 70 meters long and about 50 centimeters high.", "Nó gần 1.000 năm tuổi, dài khoảng 70 mét và cao khoảng 50 xăng-ti-mét."],
-      ["Its name is the Bayeux Tapestry, but there is a small problem with this name.", "Tên của nó là Tấm thảm Bayeux, nhưng cái tên này có một vấn đề nhỏ."],
-      ["A tapestry is a picture that people make on a special machine, and this work was not made like that.", "Tapestry là tranh được dệt trên một loại khung dệt đặc biệt, còn tác phẩm này không được làm như vậy."],
-      ["It is {actually} an embroidery: people made the pictures by hand, with wool on a long piece of linen.", "Thực ra nó là một tác phẩm thêu: người ta thêu hình bằng tay, dùng chỉ len trên một tấm vải lanh dài."]
+      ["Right now, in a {gallery} in London, people are looking at a very long piece of cloth.", "Ngay lúc này, trong một phòng trưng bày ở London, người ta đang ngắm một tấm vải rất dài."],
+      ["It is only 50 centimeters high, but it is about 70 meters long, so nobody can see it all at once.", "Nó chỉ cao 50 xăng-ti-mét, nhưng dài khoảng 70 mét, nên không ai nhìn hết được trong một lần."],
+      ["You have to walk along it, a little like reading a comic.", "Bạn phải đi dọc theo nó, hơi giống đọc truyện tranh."],
+      ["It is almost 1,000 years old, and its name is the Bayeux Tapestry.", "Nó gần 1.000 năm tuổi, và tên nó là Thảm Bayeux."],
+      ["But the name is wrong.", "Nhưng cái tên này sai."],
+      ["A tapestry is made on a special machine, and this was not.", "Thảm dệt được làm trên một loại khung đặc biệt, còn tấm này thì không."],
+      ["It is actually an embroidery: people made the pictures by hand, with wool on linen.", "Thật ra nó là một tấm thêu: người ta làm các hình bằng tay, dùng len trên vải lanh."]
     ],
     [
-      ["The embroidery tells a famous story from 1066, a little like a very long comic.", "Tấm thêu kể một câu chuyện nổi tiếng năm 1066, hơi giống một cuốn truyện tranh rất dài."],
-      ["It is a {series} of {scenes}, one after another, with short words in Latin above them.", "Đó là một chuỗi cảnh nối tiếp nhau, với những dòng chữ Latin ngắn phía trên."],
-      ["Altogether, there are 627 human {characters} and more than 700 animals in it.", "Tổng cộng, trên đó có 627 nhân vật người và hơn 700 con vật."],
-      ["The two main {characters} are Harold, who became {king} of England, and William, the duke of Normandy, in the north of France.", "Hai nhân vật chính là Harold, người trở thành vua nước Anh, và William, công tước xứ Normandy ở miền bắc nước Pháp."],
-      ["In the {scenes}, William builds {ships} and brings his {army} across the sea.", "Trong các cảnh, William đóng thuyền và đưa quân vượt biển."],
-      ["His {soldiers} {attack} Harold’s men near Hastings, and in October 1066, Harold’s army runs away.", "Binh lính của ông tấn công quân của Harold gần Hastings, và vào tháng 10 năm 1066, quân của Harold bỏ chạy."],
-      ["William wins, and after this {attack}, England has a new {king}: William the Conqueror.", "William thắng, và sau cuộc tấn công này, nước Anh có một vị vua mới: William Kẻ chinh phục."],
-      ["One small {scene} shows something in the sky: Halley’s Comet, which people saw in 1066.", "Một cảnh nhỏ cho thấy một thứ trên bầu trời: sao chổi Halley, mà người ta đã nhìn thấy năm 1066."],
-      ["It is the first European picture of this comet.", "Đó là hình vẽ đầu tiên của châu Âu về sao chổi này."]
+      ["It is a {series} of {scenes=scene}, one after another.", "Nó là một loạt cảnh nối tiếp nhau."],
+      ["There are 627 human {characters=character} and more than 700 animals in it, with short words in Latin above them.", "Trong đó có 627 nhân vật người và hơn 700 con vật, phía trên có những dòng chữ Latin ngắn."],
+      ["The two main {characters=character} are Harold, who became king of England, and William, the duke of Normandy, in France.", "Hai nhân vật chính là Harold, người trở thành vua nước Anh, và William, công tước xứ Normandy ở Pháp."],
+      ["There is only one crown, so this cannot end well.", "Chỉ có một chiếc vương miện, nên chuyện này không thể kết thúc êm đẹp."],
+      ["William builds ships and brings his army across the sea.", "William đóng tàu và đưa quân vượt biển."],
+      ["In October 1066, his soldiers fight Harold’s men near Hastings, and Harold’s army runs away.", "Tháng 10 năm 1066, lính của ông đánh nhau với quân của Harold gần Hastings, và quân Harold bỏ chạy."],
+      ["In one {scene}, there is a strange light in the sky.", "Trong một cảnh, có một ánh sáng lạ trên trời."],
+      ["It is Halley’s Comet, which people saw in 1066, and this is the first European picture of this comet.", "Đó là sao chổi Halley, thứ người ta đã nhìn thấy năm 1066, và đây là bức hình đầu tiên của châu Âu về sao chổi này."]
     ],
     [
-      ["Who made it, and where?", "Ai làm ra nó, và làm ở đâu?"],
-      ["Nobody knows for sure, because no {document} from that time tells us.", "Không ai biết chắc, vì không có tài liệu nào từ thời đó cho ta biết."],
-      ["Most experts think that it was made in England, probably in Canterbury, not long after 1066.", "Phần lớn chuyên gia cho rằng nó được làm ở Anh, có lẽ ở Canterbury, không lâu sau năm 1066."],
-      ["It was possibly made for Odo, the bishop of Bayeux, who was William’s half brother.", "Có thể nó được làm theo yêu cầu của Odo, giám mục Bayeux, em cùng mẹ khác cha của William."],
-      ["The first written record of it is from 1476, in a list of things in the cathedral of Bayeux.", "Ghi chép đầu tiên về nó có từ năm 1476, trong một danh sách đồ vật của nhà thờ lớn Bayeux."],
-      ["At that time, there was a {tradition}: once a year, the embroidery was hung inside the cathedral.", "Thời đó có một tục lệ: mỗi năm một lần, tấm thêu được treo bên trong nhà thờ lớn."],
-      ["This {tradition} helped to keep it safe for hundreds of years.", "Tục lệ ấy giúp giữ nó an toàn suốt hàng trăm năm."]
+      ["Who made it?", "Ai đã làm ra nó?"],
+      ["Nobody knows for sure.", "Không ai biết chắc."],
+      ["Most experts think that it was made in England, probably in Canterbury, not long after 1066.", "Hầu hết chuyên gia cho rằng nó được làm ở Anh, có lẽ ở Canterbury, không lâu sau năm 1066."],
+      ["If they are right, English hands made this long story of an English defeat.", "Nếu họ đúng, chính những bàn tay người Anh đã làm nên câu chuyện dài về một thất bại của nước Anh."],
+      ["It was possibly made for Odo, the bishop of Bayeux, who was William’s half brother.", "Có thể nó được làm cho Odo, giám mục xứ Bayeux, người em cùng mẹ khác cha của William."],
+      ["In 1476, somebody in Bayeux made a list of the things in the cathedral, and the long cloth was on it.", "Năm 1476, có người ở Bayeux lập danh sách đồ vật trong nhà thờ lớn, và tấm vải dài có trong đó."],
+      ["There was a {tradition}: once a year, the embroidery was hung inside the cathedral.", "Có một truyền thống: mỗi năm một lần, tấm thêu được treo bên trong nhà thờ lớn."],
+      ["This {tradition} helped to keep it safe for hundreds of years.", "Truyền thống này giúp giữ nó an toàn suốt hàng trăm năm."]
     ],
     [
-      ["Its later life had many {adventures} too, and it had a {series} of homes.", "Cuộc đời sau này của nó cũng lắm phen phiêu lưu, và nó đã qua một loạt nơi ở."],
-      ["In 1803 and 1804, Napoleon showed it to the {public} in Paris.", "Năm 1803 và 1804, Napoléon đem nó ra trưng bày cho công chúng ở Paris."],
-      ["From 1812 to 1842, it was kept in the town {hall} of Bayeux, on a big roll.", "Từ năm 1812 đến năm 1842, nó được cất trong tòa thị chính Bayeux, cuộn trên một trục lớn."],
-      ["During the Second World War, it left Bayeux.", "Trong Chiến tranh Thế giới thứ hai, nó rời Bayeux."],
-      ["The Nazi leader Heinrich Himmler ordered it to go to Germany, but his order came too late.", "Trùm Quốc xã Heinrich Himmler ra lệnh chuyển nó sang Đức, nhưng lệnh đến quá muộn."],
-      ["The {ending} of the story is {missing}: about three meters may be lost.", "Phần kết của câu chuyện bị mất: có thể khoảng ba mét đã thất lạc."],
-      ["So nobody knows what the last {scene} showed, and the story has no {ending}.", "Vì thế không ai biết cảnh cuối cùng vẽ gì, và câu chuyện không có phần kết."],
-      ["After the war, it went back to Bayeux, and today its home there is a museum, not the cathedral or the town {hall}.", "Sau chiến tranh, nó trở về Bayeux, và ngày nay nơi ở của nó là một bảo tàng, không phải nhà thờ lớn hay tòa thị chính."]
+      ["Then its life became a {series} of adventures.", "Rồi cuộc đời nó trở thành một chuỗi phiêu lưu."],
+      ["In 1803, Napoleon took it to Paris and showed it to the {public}.", "Năm 1803, Napoléon đưa nó tới Paris và trưng bày cho công chúng xem."],
+      ["From 1812 to 1842, it was in the town {hall} of Bayeux, on a big roll, like kitchen paper.", "Từ năm 1812 đến 1842, nó ở tòa thị chính Bayeux, quấn trên một trục lớn, như cuộn giấy nhà bếp."],
+      ["In the Second World War, the Nazi leader Heinrich Himmler ordered it to go to Germany, but his order came too late.", "Trong Thế chiến thứ hai, thủ lĩnh Đức Quốc xã Heinrich Himmler ra lệnh đưa nó sang Đức, nhưng lệnh của hắn tới quá muộn."],
+      ["After the war, it went back to Bayeux, and today its home there is a museum, not the cathedral or the town {hall}.", "Sau chiến tranh, nó trở về Bayeux, và ngày nay nhà của nó ở đó là một bảo tàng, không phải nhà thờ lớn hay tòa thị chính."]
     ],
     [
-      ["Why is it in London now?", "Vì sao bây giờ nó lại ở London?"],
-      ["France agreed to {lend} it to the British Museum from September 10, 2026, to July 11, 2027.", "Pháp đồng ý cho Bảo tàng Anh mượn nó từ ngày 10 tháng 9 năm 2026 đến ngày 11 tháng 7 năm 2027."],
-      ["It is the first time in more than 900 years that it has been in Britain.", "Đây là lần đầu tiên sau hơn 900 năm nó có mặt ở nước Anh."],
-      ["Until then, the {public} can see it in a special {gallery} of the museum.", "Cho đến lúc đó, công chúng có thể xem nó trong một phòng trưng bày đặc biệt của bảo tàng."],
-      ["To {borrow} it, the British Museum is also {lending=lend} famous old {items} to museums in Normandy.", "Để mượn nó, Bảo tàng Anh cũng cho các bảo tàng ở Normandy mượn những hiện vật cổ nổi tiếng."],
-      ["Two examples are the Sutton Hoo treasures and the Lewis chess pieces.", "Hai ví dụ là kho báu Sutton Hoo và bộ cờ Lewis."],
-      ["It was not easy to {borrow}, because the {condition} of the old cloth is not perfect.", "Mượn được nó không dễ, vì tình trạng của tấm vải cũ không hoàn hảo."],
-      ["So in the London {gallery} it lies {flat} and is not hung on a wall.", "Vì thế ở phòng trưng bày London nó được đặt nằm phẳng chứ không treo lên tường."],
-      ["The French government asked for this, and the two countries agreed a value of about 800 million pounds, in case something happens to it.", "Chính phủ Pháp yêu cầu như vậy, và hai nước thống nhất một mức giá trị khoảng 800 triệu bảng Anh, phòng khi có chuyện gì xảy ra với nó."],
-      ["For many British people, it is a rare {opportunity}, and the first tickets sold out in a few hours.", "Với nhiều người Anh, đây là một cơ hội hiếm có, và đợt vé đầu tiên bán hết trong vài giờ."],
-      ["If you miss this {opportunity}, the embroidery will be back in Bayeux, in France, after July 2027.", "Nếu bạn lỡ cơ hội này, tấm thêu sẽ trở về Bayeux, nước Pháp, sau tháng 7 năm 2027."]
+      ["There is one more problem.", "Còn một rắc rối nữa."],
+      ["The {ending} of the story is missing.", "Phần kết của câu chuyện bị mất."],
+      ["About three meters may be lost.", "Có thể mất khoảng ba mét."],
+      ["In real life, William won and became king of England.", "Ngoài đời, William thắng và trở thành vua nước Anh."],
+      ["But nobody knows what the last {scene} showed, so this very old comic has no {ending}.", "Nhưng không ai biết cảnh cuối vẽ gì, nên cuốn truyện tranh rất cổ này không có phần kết."]
+    ],
+    [
+      ["So why is it in London now?", "Vậy vì sao giờ nó ở London?"],
+      ["France agreed to {lend} it to the British Museum from September 10, 2026, to July 11, 2027.", "Pháp đồng ý cho Bảo tàng Anh mượn từ ngày 10 tháng 9 năm 2026 đến ngày 11 tháng 7 năm 2027."],
+      ["It is the first time in more than 900 years that it has been in Britain.", "Đây là lần đầu tiên sau hơn 900 năm nó có mặt ở Anh."],
+      ["When you {borrow} a book from a friend, you just say thank you.", "Khi bạn mượn một cuốn sách của bạn mình, bạn chỉ cần nói cảm ơn."],
+      ["This was not so easy.", "Chuyện này không dễ như vậy."],
+      ["To {borrow} it, the British Museum is also {lending=lend} some of its own famous old things to museums in Normandy.", "Để mượn nó, Bảo tàng Anh cũng cho các bảo tàng ở Normandy mượn vài món cổ vật nổi tiếng của mình."],
+      ["The two countries agreed a value of about 800 million pounds, in case something happens to the cloth.", "Hai nước thống nhất mức giá trị khoảng 800 triệu bảng, phòng khi có chuyện gì xảy ra với tấm vải."],
+      ["And the condition of the old cloth is not perfect, so in the London {gallery} it lies flat.", "Và tình trạng của tấm vải cổ không hoàn hảo, nên trong phòng trưng bày ở London nó được đặt nằm phẳng."]
+    ],
+    [
+      ["For many people in Britain, it is a rare {opportunity}, and the first tickets sold out in a few hours.", "Với nhiều người ở Anh, đây là cơ hội hiếm có, và những tấm vé đầu tiên bán hết trong vài giờ."],
+      ["Until July, the {public} can walk along those 70 meters, right up to the missing end.", "Đến tháng 7, công chúng có thể đi dọc 70 mét ấy, cho tới phần cuối bị mất."],
+      ["If you miss this {opportunity}, the embroidery will be back in Bayeux after that.", "Nếu bạn lỡ cơ hội này, sau đó tấm thêu sẽ trở về Bayeux."],
+      ["It has waited for almost 1,000 years, so it can wait for you, too.", "Nó đã chờ gần 1.000 năm, nên nó cũng có thể chờ bạn."]
     ]
   ],
-  gloss: { tapestry: 'thảm dệt (tranh dệt trên khung)', embroidery: 'đồ thêu, tác phẩm thêu', cloth: 'vải', wool: 'len (chỉ len)', linen: 'vải lanh', comic: 'truyện tranh', latin: 'tiếng Latin', duke: 'công tước', conqueror: 'người chinh phục', comet: 'sao chổi', bishop: 'giám mục', cathedral: 'nhà thờ lớn (nhà thờ chính tòa)', hung: 'được treo (quá khứ phân từ của hang)', roll: 'cuộn, trục cuộn', nazi: 'Quốc xã (Đức thời Hitler)', treasures: 'kho báu', chess: 'cờ vua', rare: 'hiếm', record: 'ghi chép, hồ sơ', perfect: 'hoàn hảo', value: 'giá trị', pounds: 'bảng Anh (tiền)' },
+  gloss: { 'tapestry': 'thảm dệt (tranh dệt trên khung)', 'embroidery': 'đồ thêu, tác phẩm thêu', 'cloth': 'vải', 'wool': 'len (chỉ len)', 'linen': 'vải lanh', 'comic': 'truyện tranh', 'latin': 'tiếng Latin', 'duke': 'công tước', 'comet': 'sao chổi', 'bishop': 'giám mục', 'cathedral': 'nhà thờ lớn (nhà thờ chính tòa)', 'hung': 'được treo (quá khứ phân từ của hang)', 'roll': 'cuộn, trục cuộn', 'nazi': 'Quốc xã (Đức thời Hitler)', 'rare': 'hiếm', 'perfect': 'hoàn hảo', 'value': 'giá trị', 'pounds': 'bảng Anh (tiền)' },
   grammar: [['present-simple-vs-continuous', 'people are looking at a very long piece of cloth'], ['passive', 'it was made in England'], ['passive', 'the embroidery was hung inside the cathedral'], ['passive', 'It was possibly made for Odo'], ['relative-clauses', 'Harold, who became king of England'], ['relative-clauses', 'Halley’s Comet, which people saw in 1066'], ['present-perfect', 'that it has been in Britain'], ['first-conditional', 'If you miss this opportunity, the embroidery will be back in Bayeux'], ['purpose-and-patterns', 'To borrow it'], ['linking', 'so in the London gallery it lies flat']],
   practiceNote: 'Bài vừa kể chuyện năm 1066 vừa kể “cuộc đời” của tấm thêu, nên phần hiểu bài có câu phân biệt hai mạch và câu xếp mốc thời gian. Từ vựng: cặp borrow/lend là lỗi kinh điển của người Việt (đều là “mượn”) nên có hai câu; ending/end, the public, opportunity to mỗi từ một câu. Ngữ pháp: bị động xuất hiện nhiều (was made, was hung, may have been ordered) nên 2 câu; câu điều kiện loại 1 một câu. Ít từ mục tiêu (12) vì chuyện lịch sử ít chỗ cho từ A2 còn lại; xem DECISIONS.',
   practice: [
     { t: 'mc', k: 'c:main', q: 'Why is the name “Bayeux Tapestry” not completely correct?', o: [['Because it is an embroidery, made by hand with wool on linen.', 'Đúng: tapestry là tranh làm trên máy dệt, còn tác phẩm này “is actually an embroidery” — thêu tay bằng len trên vải lanh.'], ['Because it is a picture made on a special machine.', 'Sai: đó là định nghĩa của tapestry — chính vì tác phẩm này KHÔNG làm trên máy nên cái tên chưa đúng.'], ['Because it was made in England, not in Bayeux.', 'Sai: bài nói vấn đề của cái tên nằm ở chữ tapestry (cách làm), không phải chữ Bayeux.']], a: 0, why: 'Tapestry là tranh dệt trên khung; tác phẩm này được thêu tay bằng chỉ len trên vải lanh.', ref: 'It is actually an embroidery' },
     { t: 'match', k: 'c:when', q: 'Match each year with what happened.', pairs: [['1066', 'William’s army won near Hastings.'], ['1476', 'The first written record of the embroidery.'], ['1803–1804', 'Napoleon showed it in Paris.'], ['2026', 'It came to the British Museum.']], why: 'Các mốc trong câu chuyện và trong “cuộc đời” của tấm thêu.' },
     { t: 'mc', k: 'c:who', q: 'Who were the two main characters?', o: [['Harold and William', 'Đúng: “The two main characters are Harold… and William, the duke of Normandy”.'], ['Napoleon and Himmler', 'Sai: họ xuất hiện trong lịch sử sau này của tấm thêu, không có trong các cảnh thêu.'], ['Odo and Halley', 'Sai: Odo có lẽ là người đặt làm tấm thêu; Halley là tên sao chổi.']], a: 0, why: 'Harold (vua Anh) và William (công tước Normandy).', ref: 'The two main characters are Harold' },
-    { t: 'mc', k: 'c:detail', q: 'What is special about the comet in the embroidery?', o: [['It is the first European picture of Halley’s Comet.', 'Đúng: “It is the first European picture of this comet.”'], ['It shows the comet that people saw in 1476.', 'Sai: người ta thấy sao chổi năm 1066; 1476 là năm của tài liệu viết đầu tiên về tấm thêu.'], ['It is the biggest picture in the embroidery.', 'Sai: bài nói đó là “One small scene” — một cảnh nhỏ.']], a: 0, why: 'Một cảnh nhỏ vẽ sao chổi Halley — hình đầu tiên của châu Âu về sao chổi này.', ref: 'the first European picture of this comet' },
-    { t: 'mc', k: 'c:why', q: 'Why does the embroidery lie flat in London?', o: [['Because the old cloth is not in perfect condition.', 'Đúng: “the condition of the old cloth is not perfect, so… it lies flat and is not hung on a wall.”'], ['Because it is too long for the walls of the gallery.', 'Sai: bài không nói gì về chiều dài so với tường; lý do là tình trạng tấm vải.'], ['Because the British Museum wanted visitors to see it from above.', 'Sai: bài nói đây là yêu cầu của chính phủ Pháp, vì tấm vải cũ không còn tốt.']], a: 0, why: 'Tình trạng tấm vải không hoàn hảo nên không treo lên tường.', ref: 'the condition of the old cloth is not perfect' },
-    { t: 'mc', k: 'c:infer', q: '“Nobody knows for sure.” What does the writer want to show?', o: [['Experts are not completely sure who made it and where.', 'Đúng: không có tài liệu thời đó, nên bài dùng “Most experts think”, “probably”, “possibly”.'], ['Nobody has seen the embroidery.', 'Sai: nhiều người đã xem nó; “for sure” nói về việc ai làm và làm ở đâu.'], ['The story of 1066 is not true, and no battle ever happened.', 'Sai: điều chưa chắc là nguồn gốc của tấm thêu, không phải trận chiến năm 1066.']], a: 0, why: 'Câu “Nobody knows for sure” đứng ngay sau câu hỏi “Who made it, and where?” — nó trả lời đúng câu hỏi đó.', ref: 'probably in Canterbury' },
+    { t: 'mc', k: 'c:detail', q: 'What is special about the comet in the embroidery?', o: [['It is the first European picture of Halley’s Comet.', 'Đúng: “this is the first European picture of this comet.”'], ['It shows the comet that people saw in 1476.', 'Sai: người ta thấy sao chổi năm 1066; 1476 là năm của tài liệu viết đầu tiên về tấm thêu.'], ['It is the biggest picture in the embroidery.', 'Sai: đó chỉ là một ánh sáng trong một cảnh.']], a: 0, why: 'Một cảnh nhỏ vẽ sao chổi Halley — hình đầu tiên của châu Âu về sao chổi này.', ref: 'the first European picture of this comet' },
+    { t: 'mc', k: 'c:why', q: 'Why does the embroidery lie flat in London?', o: [['Because the old cloth is not in perfect condition.', 'Đúng: “the condition of the old cloth is not perfect, so in the London gallery it lies flat.”'], ['Because it is too long for the walls of the gallery.', 'Sai: bài không nói gì về chiều dài so với tường; lý do là tình trạng tấm vải.'], ['Because the British Museum wanted visitors to see it from above.', 'Sai: bài nói đây là yêu cầu của chính phủ Pháp, vì tấm vải cũ không còn tốt.']], a: 0, why: 'Tình trạng tấm vải không hoàn hảo nên không treo lên tường.', ref: 'the condition of the old cloth is not perfect' },
+    { t: 'mc', k: 'c:infer', q: '“Nobody knows for sure.” What does the writer want to show?', o: [['Experts are not completely sure who made it and where.', 'Đúng: không có tài liệu thời đó, nên bài dùng “Most experts think”, “probably”, “possibly”.'], ['Nobody has seen the embroidery.', 'Sai: nhiều người đã xem nó; “for sure” nói về việc ai làm và làm ở đâu.'], ['The story of 1066 is not true, and no battle ever happened.', 'Sai: điều chưa chắc là nguồn gốc của tấm thêu, không phải trận chiến năm 1066.']], a: 0, why: 'Câu “Nobody knows for sure” đứng ngay sau câu hỏi “Who made it?” — nó trả lời đúng câu hỏi đó.', ref: 'probably in Canterbury' },
     { t: 'mc', k: 'c:tf', q: 'True or false? “Today the embroidery’s home in Bayeux is the cathedral.”', o: [['True', 'Sai: ngày xưa nó được treo trong nhà thờ mỗi năm một lần, nhưng hôm nay “its home there is a museum, not the cathedral or the town hall”.'], ['False', 'Đúng: nhà của nó ở Bayeux bây giờ là một bảo tàng.']], a: 1, why: 'Phần kết bị mất, có thể khoảng ba mét.', ref: 'today its home there is a museum, not the cathedral or the town hall' },
     { t: 'dict', k: 'c:listen', a: 'It is a series of scenes, one after another.', why: 'series /ˈsɪriːz/; scenes /siːnz/ — chữ c câm. one after another nối âm: /wʌn‿æftər‿əˈnʌðər/.' },
     { t: 'mc', k: 'w:borrow', q: 'The British Museum wanted to ______ the embroidery from France.', o: [['borrow', 'Đúng: borrow FROM somebody = mượn của ai — Bảo tàng Anh là bên nhận.'], ['lend', 'Sai: lend = cho mượn — người ĐƯA dùng lend. Câu có from France nên chủ ngữ là bên nhận.'], ['give', 'Sai: give = cho hẳn; tấm thêu sẽ về lại Bayeux sau tháng 7/2027.']], a: 0, why: 'borrow FROM somebody = mượn của ai (người nhận). lend = cho mượn (người đưa).', ref: 'To borrow it' },
@@ -103,7 +112,7 @@ EI.reading({
     { t: 'GOV.UK — Bayeux Tapestry to go on display at the British Museum in 2026', u: 'https://www.gov.uk/government/news/bayeux-tapestry-to-go-on-display-at-the-british-museum-in-2026' },
     { t: 'Malay Mail (AFP) — Britain goes tapestry-mad as Bayeux masterpiece arrives in London (2026)', u: 'https://www.malaymail.com/amp/news/life/2026/09/11/britain-goes-tapestry-mad-as-bayeux-masterpiece-arrives-in-london-exhibition-tickets-all-sold-out/234668' }
   ],
-  note: 'Hai nguồn trở lên: là đồ thêu chứ không phải thảm dệt (Britannica, The Art Newspaper); dài khoảng 70 m (Britannica, GOV.UK, Malay Mail), cao khoảng 50 cm (Malay Mail; Britannica ghi bề rộng 49,5 cm); kể cuộc chinh phục năm 1066, Harold và William, Hastings (cả bốn nguồn); có lẽ làm ở Anh (Malay Mail, The Art Newspaper ghi “có lẽ ở Canterbury, đầu thập niên 1070”; Britannica cho rằng có lý do để tin như vậy và ghi muộn nhất khoảng năm 1092 — bài viết “không lâu sau 1066”); có thể do Odo đặt làm (Britannica, The Art Newspaper); ghi chép đầu tiên năm 1476 và được treo trong nhà thờ lớn mỗi năm một lần (Britannica; The Art Newspaper ghi kiểm kê năm 1476); rời Bayeux trong Thế chiến II (Britannica 1939–1945, The Art Newspaper về lệnh của Himmler); trưng bày ở Bảo tàng Anh 10/9/2026–11/7/2027 (The Art Newspaper, Malay Mail, GOV.UK); lần đầu ở Anh sau hơn 900 năm (GOV.UK); Anh cho Normandy mượn kho báu Sutton Hoo và bộ cờ Lewis (GOV.UK, The Art Newspaper); vé đợt đầu bán hết trong vài giờ (The Art Newspaper, Malay Mail). '
+  note: 'RETOLD 2026-12-26: kể lại thành chuyện từ các nguồn đã ghi, không thêm chi tiết ngoài nguồn. Hai nguồn trở lên: là đồ thêu chứ không phải thảm dệt (Britannica, The Art Newspaper); dài khoảng 70 m (Britannica, GOV.UK, Malay Mail), cao khoảng 50 cm (Malay Mail; Britannica ghi bề rộng 49,5 cm); kể cuộc chinh phục năm 1066, Harold và William, Hastings (cả bốn nguồn); có lẽ làm ở Anh (Malay Mail, The Art Newspaper ghi “có lẽ ở Canterbury, đầu thập niên 1070”; Britannica cho rằng có lý do để tin như vậy và ghi muộn nhất khoảng năm 1092 — bài viết “không lâu sau 1066”); có thể do Odo đặt làm (Britannica, The Art Newspaper); ghi chép đầu tiên năm 1476 và được treo trong nhà thờ lớn mỗi năm một lần (Britannica; The Art Newspaper ghi kiểm kê năm 1476); rời Bayeux trong Thế chiến II (Britannica 1939–1945, The Art Newspaper về lệnh của Himmler); trưng bày ở Bảo tàng Anh 10/9/2026–11/7/2027 (The Art Newspaper, Malay Mail, GOV.UK); lần đầu ở Anh sau hơn 900 năm (GOV.UK); Anh cho Normandy mượn kho báu Sutton Hoo và bộ cờ Lewis (GOV.UK, The Art Newspaper); vé đợt đầu bán hết trong vài giờ (The Art Newspaper, Malay Mail). '
     + 'Một nguồn: chính phủ Pháp yêu cầu đặt nằm phẳng và khoản bảo đảm khoảng 800 triệu bảng (The Art Newspaper); 627 nhân vật người và hơn 700 con vật (Malay Mail); về Bayeux sau chiến tranh (Britannica: rời Bayeux 9/1939–3/1945 rồi do chính quyền Bayeux giữ; GOV.UK: gần đây trưng bày ở Bảo tàng Bayeux); chỉ len và vải lanh (Britannica); Napoléon trưng bày ở Paris năm 1803–1804 (Britannica); cất ở tòa thị chính trên trục cuộn 1812–1842, sao chổi Halley là hình đầu tiên của châu Âu, phần cuối có thể mất khoảng 3 m, ở London đặt nằm phẳng vì công tác bảo quản chưa làm (The Art Newspaper). Số cảnh khác nhau giữa các nguồn (58 theo The Art Newspaper, “hơn 70” theo Britannica) nên bài không nêu. Chữ Latin trên tấm thêu, sao chổi xuất hiện năm 1066 và việc tranh dệt làm trên khung dệt là kiến thức phổ thông. Odo là em cùng mẹ khác cha của William: Britannica ghi “half brother”, bản dịch chọn cách gọi này theo kiến thức phổ thông.',
   verified: '2026-11-13'
 });

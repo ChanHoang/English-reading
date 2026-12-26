@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p1-17', level: 'A2', pass: 1, n: 17,
+  id: 'a2-p1-17', level: 'A2', pass: 1, n: 17, rev: 2,
   title: 'The City in the Green Forest',
   image: { q: 'Ciudad Perdida Teyuna terraces', auto: true },
   topic: 'history', era: 'about AD 800 · 1970s', year: 1976, region: 'Colombia',
@@ -7,76 +7,73 @@ EI.reading({
   targets: ['stone', 'valley', 'guide', 'farm', 'site', 'argue', 'forest', 'recently', 'belong', 'based', 'collect', 'document', 'rather', 'along', 'flat', 'following', 'disagree', 'clear', 'contain', 'lost'],
   text: [
     [
-      ["In the mountains of northern Colombia, there is a thick, wet {forest}.", "Ở vùng núi phía bắc Colombia có một khu rừng rậm và ẩm ướt."],
-      ["A river called the Buritaca runs through a deep {valley} there.", "Một con sông tên là Buritaca chảy qua một thung lũng sâu ở đó."],
-      ["{Along} the river, if you know where to look, you can find {stone} steps going up the side of the mountain.", "Dọc theo con sông, nếu biết chỗ để tìm, bạn có thể thấy những bậc đá đi lên sườn núi."],
-      ["There are about 1,200 steps, and at the top there is an old city.", "Có khoảng 1.200 bậc, và ở trên cùng là một thành phố cổ."],
-      ["Spanish speakers call it Ciudad Perdida, the “{Lost=lost} City”.", "Người nói tiếng Tây Ban Nha gọi nó là Ciudad Perdida, “Thành phố đã mất”."],
-      ["The people who live in the mountains today call it Teyuna.", "Những người sống trên núi ngày nay gọi nó là Teyuna."]
+      ["In the 1970s, a family called the Sepúlvedas was in a thick, wet {forest} in the mountains of northern Colombia.", "Vào những năm 1970, một gia đình họ Sepúlveda ở trong một khu rừng rậm và ẩm ướt trên vùng núi phía bắc Colombia."],
+      ["According to one story, they were hunting in the {forest} when they followed a bird.", "Theo một câu chuyện, họ đang đi săn trong rừng thì đuổi theo một con chim."],
+      ["The bird went up some old {stone} steps.", "Con chim chạy lên những bậc đá cũ."],
+      ["Who makes {stone} steps in the middle of a {forest}?", "Ai lại làm bậc đá giữa rừng?"],
+      ["There are about 1,200 of them, and at the top, there is a city.", "Có khoảng 1.200 bậc, và trên cùng là một thành phố."],
+      ["Sources {disagree} about the exact year: some say 1972, and others say 1975.", "Các nguồn không thống nhất về năm chính xác: có nguồn nói 1972, có nguồn nói 1975."]
     ],
     [
-      ["The city was founded in about AD 800 by the Tairona people.", "Thành phố được người Tairona lập nên vào khoảng năm 800 sau Công nguyên."],
-      ["That makes it about 650 years older than Machu Picchu in Peru.", "Như vậy nó cổ hơn Machu Picchu ở Peru khoảng 650 năm."],
-      ["The Tairona built more than 160 {flat} {stone} terraces on the mountain, and they put round wooden houses with grass roofs on them.", "Người Tairona xây hơn 160 bậc thềm đá bằng phẳng trên núi, và dựng trên đó những ngôi nhà gỗ tròn lợp cỏ."],
-      ["{Stone=stone} roads and steps joined the terraces together.", "Những con đường và bậc thang bằng đá nối các bậc thềm với nhau."],
-      ["At its biggest, thousands of people may have lived in the city, perhaps between 2,000 and 8,000.", "Lúc lớn nhất, có thể hàng nghìn người đã sống trong thành phố, có lẽ từ 2.000 đến 8.000 người."],
-      ["The Tairona {farmed=farm} the land around it, and they were famous for their beautiful gold work.", "Người Tairona canh tác đất đai quanh đó, và họ nổi tiếng với những món đồ vàng tinh xảo."]
+      ["The city was founded in about AD 800 by the Tairona people.", "Thành phố được người Tairona lập ra vào khoảng năm 800."],
+      ["That makes it about 650 years older than Machu Picchu.", "Như vậy nó cổ hơn Machu Picchu khoảng 650 năm."],
+      ["The Tairona built more than 160 {flat} terraces on the side of the mountain, high above a river {valley}.", "Người Tairona xây hơn 160 bậc thềm phẳng trên sườn núi, cao bên trên một thung lũng sông."],
+      ["They put round wooden houses on them and joined everything with {stone} roads.", "Họ dựng những ngôi nhà gỗ tròn trên đó và nối tất cả bằng đường lát đá."],
+      ["Perhaps thousands of people lived there.", "Có lẽ hàng nghìn người đã sống ở đó."],
+      ["They {farmed=farm} the land, and they made beautiful things from gold.", "Họ canh tác đất đai, và làm ra những món đồ đẹp bằng vàng."],
+      ["The Tairona had no writing, so they left no {documents=document}.", "Người Tairona không có chữ viết, nên họ không để lại tài liệu nào."],
+      ["In the 1500s, Spanish visitors wrote some {documents=document} about them, but they never described this city.", "Vào những năm 1500, khách Tây Ban Nha có viết vài tài liệu về họ, nhưng chưa bao giờ mô tả thành phố này."],
+      ["In the 1600s, the people left.", "Vào những năm 1600, người dân rời đi."],
+      ["It is not {clear} why, but many experts think that diseases from Europe killed a lot of them.", "Không rõ vì sao, nhưng nhiều chuyên gia cho rằng bệnh tật từ châu Âu đã giết chết rất nhiều người."],
+      ["Nobody {farmed=farm} the land any more, and the trees came back.", "Không còn ai canh tác đất đai nữa, và cây cối mọc trở lại."]
     ],
     [
-      ["The Tairona had no writing, so they left no {documents=document} about their city.", "Người Tairona không có chữ viết, nên họ không để lại tài liệu nào về thành phố của mình."],
-      ["Spanish visitors in the 1500s wrote some {documents=document} about them, but they never described Teyuna.", "Những người Tây Ban Nha đến đây vào thế kỷ 16 có viết một số tài liệu về họ, nhưng không bao giờ mô tả Teyuna."],
-      ["In the 1600s, the people left the city.", "Vào thế kỷ 17, người dân rời bỏ thành phố."],
-      ["It is not {clear} why, but many people who study it think that diseases from Europe killed a lot of them.", "Không rõ vì sao, nhưng nhiều nhà nghiên cứu cho rằng các bệnh từ châu Âu đã giết nhiều người trong số họ."],
-      ["After that, the {forest} slowly grew over the terraces.", "Sau đó, rừng từ từ mọc phủ lên các bậc thềm."]
+      ["The Sepúlvedas were not scientists.", "Gia đình Sepúlveda không phải nhà khoa học."],
+      ["They were treasure hunters, and they were looking for old gold to sell.", "Họ là những kẻ săn kho báu, và họ đang tìm vàng cổ để bán."],
+      ["They {collected=collect} gold figures and pots from the old graves, and soon these things were on the black market.", "Họ thu gom tượng vàng và bình gốm từ những ngôi mộ cổ, và chẳng bao lâu những thứ này có mặt ở chợ đen."],
+      ["Then other treasure hunters came to the {site}, and they started to {argue} and to fight.", "Rồi những kẻ săn kho báu khác tới nơi này, và họ bắt đầu cãi nhau và đánh nhau."]
     ],
     [
-      ["In the 1970s, a family of treasure hunters called the Sepúlvedas found the steps.", "Vào những năm 1970, một gia đình săn kho báu tên là Sepúlveda tìm thấy những bậc thang."],
-      ["Sources {disagree} about the exact year: some say 1972, and others say 1975.", "Các nguồn không thống nhất về năm chính xác: có nguồn nói năm 1972, nguồn khác nói năm 1975."],
-      ["According to one story, they were hunting in the {forest} when they followed a bird up the steps.", "Theo một câu chuyện, họ đang săn trong rừng thì đi theo một con chim lên những bậc thang."],
-      ["They were not {farming=farm} or looking for a city; they were looking for old gold to sell.", "Họ không làm nông hay đi tìm một thành phố; họ đang tìm vàng cổ để bán."],
-      ["They {collected=collect} gold figures and pots from old graves, and soon these things appeared on the black market.", "Họ gom các tượng vàng và bình gốm từ những ngôi mộ cổ, và chẳng bao lâu những thứ này xuất hiện ở chợ đen."],
-      ["Other treasure hunters came, and they started to fight about the {site}.", "Những kẻ săn kho báu khác kéo đến, và họ bắt đầu đánh nhau vì khu di tích."]
-    ],
-    [
-      ["When archaeologists saw the gold on the black market, they knew there was an important {site} somewhere.", "Khi các nhà khảo cổ thấy vàng ở chợ đen, họ biết đâu đó có một khu di tích quan trọng."],
+      ["When archaeologists saw the gold on the black market, they knew that there was an important {site} somewhere.", "Khi các nhà khảo cổ thấy vàng ở chợ đen, họ biết đâu đó có một di chỉ quan trọng."],
       ["In 1976, a small team went to the mountains to protect it.", "Năm 1976, một nhóm nhỏ lên núi để bảo vệ nó."],
-      ["The team was {based} at Colombia’s national Institute of Anthropology, and it had three archaeologists and an architect.", "Nhóm này thuộc Viện Nhân học Quốc gia Colombia, và có ba nhà khảo cổ cùng một kiến trúc sư."],
-      ["Two former treasure hunters went with them to {guide} them.", "Hai cựu thợ săn kho báu đi cùng để dẫn đường cho họ."],
-      ["The trees were too thick for a helicopter to land, so the team walked through the jungle.", "Cây cối quá rậm để trực thăng hạ cánh, nên cả nhóm đi bộ xuyên rừng."],
-      ["On the main stairs they found holes and broken pots, but above them there were many old buildings and terraces.", "Trên cầu thang chính, họ thấy những cái hố và bình gốm vỡ, nhưng phía trên còn nhiều công trình và bậc thềm cổ."]
+      ["The team was {based} at a national institute, and it had three archaeologists and an architect.", "Nhóm này làm việc cho một viện quốc gia, gồm ba nhà khảo cổ và một kiến trúc sư."],
+      ["But who knew the way?", "Nhưng ai biết đường?"],
+      ["Two former treasure hunters did, so they went with them to {guide} them.", "Hai người từng săn kho báu biết đường, nên họ đi cùng để dẫn đường."],
+      ["The trees were too thick for a helicopter to land, so the team walked through the jungle.", "Cây cối quá rậm nên trực thăng không hạ cánh được, vì vậy cả nhóm đi bộ xuyên rừng."],
+      ["They stayed for three days, and it rained hard.", "Họ ở lại ba ngày, và trời mưa to."],
+      ["On the main stairs they found holes and broken pots, but above them there were many old buildings.", "Trên cầu thang chính họ thấy các hố đào và bình gốm vỡ, nhưng phía trên có nhiều công trình cổ."],
+      ["They made drawings and {collected=collect} information about everything.", "Họ vẽ lại và thu thập thông tin về mọi thứ."]
     ],
     [
-      ["The team stayed for three days in heavy rain.", "Cả nhóm ở lại ba ngày trong mưa lớn."],
-      ["They made drawings and {collected=collect} information about everything they saw.", "Họ vẽ phác thảo và thu thập thông tin về mọi thứ họ thấy."],
-      ["In the {following} years, workers repaired the terraces, roads and steps.", "Trong những năm tiếp theo, công nhân sửa lại các bậc thềm, đường đi và bậc thang."],
-      ["Today the {site} {contains=contain} about 200 old structures, such as houses, roads, steps and water channels.", "Ngày nay khu di tích có khoảng 200 công trình cổ, như nhà, đường, bậc thang và kênh dẫn nước."],
-      ["The {forest} around it {contains=contain} many more old villages, which nobody has repaired.", "Khu rừng xung quanh còn có thêm nhiều ngôi làng cổ khác, chưa ai sửa chữa."]
-    ],
-    [
-      ["Until {recently}, visiting the city was not easy or safe.", "Cho đến gần đây, việc đến thăm thành phố không dễ dàng cũng không an toàn."],
-      ["In the late 1980s, the work stopped because of drugs and war in Colombia.", "Cuối những năm 1980, công việc phải dừng lại vì ma túy và chiến tranh ở Colombia."],
-      ["In 2003, a group of armed men took eight foreign tourists from the city, and the last one was freed three months later.", "Năm 2003, một nhóm có vũ trang bắt tám du khách nước ngoài tại thành phố, và người cuối cùng được thả ba tháng sau đó."],
-      ["The work and small numbers of tourists returned in 2006.", "Công việc và một số ít du khách quay trở lại vào năm 2006."],
-      ["More {recently}, the walk has become popular with visitors, and local people {guide} them through the {valley} for several days.", "Gần đây hơn, chuyến đi bộ trở nên được ưa chuộng với khách du lịch, và người dân địa phương dẫn họ đi qua thung lũng trong nhiều ngày."]
+      ["In the {following} years, workers repaired the roads, the steps and the terraces.", "Trong những năm tiếp theo, các công nhân sửa lại đường, bậc thang và bậc thềm."],
+      ["Today, the {site} {contains=contain} about 200 old structures, such as houses, roads, steps and water channels.", "Ngày nay, di chỉ có khoảng 200 công trình cổ, như nhà, đường, bậc thang và kênh nước."],
+      ["The {forest} around it {contains=contain} many more old villages, and nobody has repaired them.", "Khu rừng xung quanh còn chứa nhiều ngôi làng cổ hơn nữa, và chưa ai sửa lại chúng."],
+      ["Until {recently}, it was not safe to go there.", "Cho tới gần đây, đến đó vẫn không an toàn."],
+      ["In 2003, a group of armed men took eight foreign tourists from the city, and the last one was free only three months later.", "Năm 2003, một nhóm có vũ trang bắt tám du khách nước ngoài ở thành phố này, và người cuối cùng ba tháng sau mới được tự do."],
+      ["More {recently}, the walk has become popular, and local people {guide} visitors {along} the {valley} for several days.", "Gần đây hơn, chuyến đi bộ này trở nên phổ biến, và người địa phương dẫn khách đi dọc thung lũng trong vài ngày."]
     ],
     [
       ["But was the city really {lost}?", "Nhưng thành phố có thật sự bị mất không?"],
-      ["The Kogi, Wiwa, Arhuaco and Kankuamo peoples, who are the descendants of the Tairona, {argue} that it was never {lost}.", "Người Kogi, Wiwa, Arhuaco và Kankuamo, con cháu của người Tairona, cho rằng nó chưa bao giờ bị mất."],
-      ["They say that they knew about Teyuna the whole time and visited it, but they did not tell outsiders.", "Họ nói rằng họ vẫn luôn biết về Teyuna và đến thăm nó, nhưng không nói cho người ngoài biết."],
-      ["Some people {argue} that the name “{Lost=lost} City” is not fair to them.", "Một số người cho rằng cái tên “Thành phố đã mất” là không công bằng với họ."],
-      ["The name is {based} on the view of outsiders, not on the view of the people of the mountains.", "Cái tên dựa trên góc nhìn của người ngoài, không dựa trên góc nhìn của người dân vùng núi."],
-      ["For them, it was {rather} a secret place than a {lost} one.", "Với họ, đó đúng hơn là một nơi bí mật chứ không phải một nơi bị mất."]
+      ["The people who live in the mountains today say no.", "Những người sống trên núi ngày nay nói là không."],
+      ["They are the Kogi, Wiwa, Arhuaco and Kankuamo, who are the descendants of the Tairona.", "Họ là người Kogi, Wiwa, Arhuaco và Kankuamo, con cháu của người Tairona."],
+      ["They say that they knew about Teyuna the whole time.", "Họ nói rằng họ vẫn luôn biết về Teyuna."],
+      ["They visited it, but they did not tell outsiders.", "Họ vẫn tới thăm, nhưng không kể cho người ngoài."],
+      ["Many of them {disagree} with the name “{Lost} City”, and some people {argue} that it is not fair.", "Nhiều người trong số họ không đồng ý với cái tên “Thành phố mất tích”, và một số người cho rằng nó không công bằng."],
+      ["The name is {based} on the view of outsiders.", "Cái tên dựa trên góc nhìn của người ngoài."],
+      ["For the people of the mountains, it was {rather} a secret place than a {lost} one.", "Với người miền núi, đó là một nơi bí mật hơn là một nơi bị mất."],
+      ["And the gold that the treasure hunters sold?", "Còn số vàng mà những kẻ săn kho báu đã bán?"],
+      ["It did not {belong} to them.", "Nó không thuộc về họ."],
+      ["It {belonged=belong} to this city.", "Nó thuộc về thành phố này."]
     ],
     [
-      ["Today, it is {clear} that the city {belongs=belong} to the history of these peoples.", "Ngày nay, rõ ràng thành phố thuộc về lịch sử của những dân tộc này."],
-      ["The gold that the treasure hunters took did not {belong} to them.", "Số vàng mà những kẻ săn kho báu lấy đi không thuộc về họ."],
-      ["Many of them {disagree} with the old name, and they prefer to call the {site} Teyuna.", "Nhiều người trong số họ không đồng tình với cái tên cũ, và họ thích gọi khu di tích là Teyuna hơn."],
-      ["Today archaeologists are still learning new things about Teyuna, and many visitors now climb the 1,200 {stone} steps.", "Ngày nay các nhà khảo cổ vẫn đang tìm hiểu thêm những điều mới về Teyuna, và nhiều du khách giờ leo 1.200 bậc đá."],
-      ["It is a {rather} hard walk, but at the top, the quiet {flat} terraces in the green {forest} tell a long story.", "Đó là một chuyến đi bộ khá vất vả, nhưng trên đỉnh, những bậc thềm phẳng lặng giữa rừng xanh kể một câu chuyện dài."],
-      ["The {following} morning, most visitors walk back down {along} the same steps.", "Sáng hôm sau, hầu hết du khách đi bộ xuống theo chính những bậc thang đó."]
+      ["Today, archaeologists are still learning new things about Teyuna.", "Ngày nay, các nhà khảo cổ vẫn đang tìm hiểu thêm những điều mới về Teyuna."],
+      ["You can go there, too, but it is a {rather} hard walk.", "Bạn cũng có thể tới đó, nhưng chuyến đi bộ khá vất vả."],
+      ["At the top, the {flat} green terraces are quiet, and one thing is {clear}: somebody loved this place.", "Trên đỉnh, những bậc thềm xanh bằng phẳng rất yên tĩnh, và có một điều rõ ràng: ai đó đã yêu nơi này."],
+      ["The {following} morning, most visitors walk back down {along} the same steps.", "Sáng hôm sau, hầu hết du khách đi bộ xuống theo chính những bậc thang ấy."],
+      ["The city stays where it has always been.", "Thành phố vẫn ở nguyên nơi nó vốn ở."]
     ]
   ],
-  gloss: { mountains: 'vùng núi', northern: 'phía bắc', thick: 'rậm, dày', steps: 'bậc thang', spanish: 'tiếng Tây Ban Nha', founded: 'được thành lập', ad: 'sau Công nguyên', terraces: 'bậc thềm', wooden: 'bằng gỗ', roofs: 'mái nhà', writing: 'chữ viết', experts: 'chuyên gia', diseases: 'bệnh tật', treasure: 'kho báu', hunters: 'người săn', hunting: 'đi săn', graves: 'ngôi mộ', pots: 'bình, lọ', figures: 'tượng nhỏ', archaeologists: 'nhà khảo cổ', institute: 'viện', anthropology: 'nhân học', architect: 'kiến trúc sư', former: 'cựu, trước đây', helicopter: 'trực thăng', jungle: 'rừng rậm', repaired: 'sửa chữa', structures: 'công trình', channels: 'kênh dẫn', villages: 'làng', drugs: 'ma túy', armed: 'có vũ trang', tourists: 'du khách', travelers: 'khách du lịch', descendants: 'con cháu', outsiders: 'người ngoài', unfair: 'không công bằng', hidden: 'được giấu kín', visitors: 'khách tham quan', market: '(black market = chợ đen)' },
+  gloss: { 'mountains': 'vùng núi', 'northern': 'phía bắc', 'thick': 'rậm, dày', 'steps': 'bậc thang', 'spanish': 'tiếng Tây Ban Nha', 'founded': 'được thành lập', 'ad': 'sau Công nguyên', 'terraces': 'bậc thềm', 'wooden': 'bằng gỗ', 'writing': 'chữ viết', 'experts': 'chuyên gia', 'diseases': 'bệnh tật', 'treasure': 'kho báu', 'hunters': 'người săn', 'hunting': 'đi săn', 'graves': 'ngôi mộ', 'pots': 'bình, lọ', 'figures': 'tượng nhỏ', 'archaeologists': 'nhà khảo cổ', 'institute': 'viện', 'architect': 'kiến trúc sư', 'former': 'cựu, trước đây', 'helicopter': 'trực thăng', 'jungle': 'rừng rậm', 'repaired': 'sửa chữa', 'structures': 'công trình', 'villages': 'làng', 'armed': 'có vũ trang', 'tourists': 'du khách', 'descendants': 'con cháu', 'outsiders': 'người ngoài', 'visitors': 'khách tham quan', 'market': '(black market = chợ đen)' },
   grammar: [['past-continuous', 'they were hunting in the forest'], ['past-continuous', 'they were looking for old gold to sell'], ['passive', 'The city was founded in about AD 800'], ['relative-clauses', 'The people who live in the mountains today'], ['relative-clauses', 'who are the descendants of the Tairona'], ['purpose-and-patterns', 'to protect it'], ['comparatives', 'about 650 years older than Machu Picchu'], ['linking', 'so the team walked through the jungle'], ['quantifiers', 'thousands of people'], ['present-simple-vs-continuous', 'archaeologists are still learning new things']],
   practiceNote: 'Bài lịch sử có nhiều mốc (khoảng năm 800, thế kỷ 17, thập niên 1970, 1976, 2003, 2006) và hai cách nhìn khác nhau về cái tên “Thành phố đã mất”, nên phần hiểu bài có câu phân biệt sự thật với ý kiến, và câu về các nguồn không thống nhất (1972 hay 1975). Ngữ pháp: quá khứ tiếp diễn, bị động, mệnh đề quan hệ who, to + V chỉ mục đích, so sánh, so, thousands of, hiện tại đơn và tiếp diễn.',
   practice: [
@@ -110,6 +107,6 @@ EI.reading({
     { t: 'Atlas Obscura — A visual tour through Colombia’s ancient Lost City', u: 'https://atlasobscura.com/articles/a-visual-tour-through-colombias-ancient-lost-city' },
     { t: 'Culture Trip — Was Colombia’s Lost City ever really lost?', u: 'https://theculturetrip.com/articles/was-colombias-lost-city-ever-really-lost' }
   ],
-  note: 'Bài thay thế (2026-12-13): chuyện Machu Picchu và Hiram Bingham là kiến thức phổ thông, nên a2-p1-17 được viết lại thành chuyện Ciudad Perdida (Teyuna); giữ nguyên 20 từ mục tiêu và các điểm ngữ pháp. Wikipedia (mở trong phiên): ở Sierra Nevada de Santa Marta, trên sông Buritaca; người Tairona lập khoảng năm 800, sớm hơn Machu Picchu khoảng 650 năm; 169 bậc thềm, đường lát đá; lối vào phải leo khoảng 1.200 bậc đá; gia đình Sepúlveda (kẻ săn kho báu) tìm thấy năm 1972 khi đi săn trong rừng (đuổi theo một con chim “pava”); tượng vàng và bình gốm xuất hiện ở chợ đen; tranh chấp giữa những kẻ săn kho báu; nhóm của Viện Nhân học Colombia đến năm 1976, phục dựng 1976–1982; người Kogi nói họ thường xuyên đến thăm trước khi nơi này được biết rộng rãi; ngày 15/9/2003 ELN bắt cóc tám du khách nước ngoài, người cuối cùng được thả ba tháng sau. National Geographic History (mở trong phiên): nhóm năm 1976 gồm ba nhà khảo cổ, một kiến trúc sư và hai cựu kẻ săn kho báu làm người dẫn đường; cây quá rậm, trực thăng không hạ cánh được nên đi bộ; ở ba ngày trong mưa lớn, vẽ phác và ghi chép; trên cầu thang chính thấy hố và mảnh gốm; nhà hình nón tường gỗ mái rơm trên bậc thềm đá; thành phố có thể có 2.000–8.000 người; người Tairona không có chữ viết, giỏi làm vàng, có dư thừa nông sản; các nhà biên niên Tây Ban Nha thế kỷ 16 viết về họ; bỏ hoang vào thế kỷ 17, nhiều người cho rằng do bệnh tật; gia đình Sepúlveda tìm thấy bậc thang năm 1975 (khác với năm 1972 của Wikipedia — bài ghi rõ các nguồn không thống nhất); khoảng 200 công trình được phục dựng (nhà, đường, cầu thang, bậc thềm, kênh nước, kho); Viện đã định vị 199 làng Tairona trong vùng; công việc dừng cuối thập niên 1980 vì ma túy và nội chiến, nối lại năm 2006 cùng với du lịch hạn chế; Wiwa, Kogi, Arhuaco và Kankuamo là con cháu người Tairona. Archaeology Magazine, Atlas Obscura, Culture Trip: với người bản địa, thành phố chưa bao giờ bị mất. Câu “nhiều người trong số họ thích gọi là Teyuna” dựa trên việc người Kogi và Wiwa gọi nơi này là Teyuna (Wikipedia, National Geographic Travel); việc “người Tairona canh tác đất đai” dựa trên “agricultural surpluses” (National Geographic). Câu chuyện đuổi theo con chim là một câu chuyện được kể lại (bài ghi “according to one story”).',
+  note: 'RETOLD 2026-12-26: kể lại thành chuyện từ các nguồn đã ghi, không thêm chi tiết ngoài nguồn. Bài thay thế (2026-12-13): chuyện Machu Picchu và Hiram Bingham là kiến thức phổ thông, nên a2-p1-17 được viết lại thành chuyện Ciudad Perdida (Teyuna); giữ nguyên 20 từ mục tiêu và các điểm ngữ pháp. Wikipedia (mở trong phiên): ở Sierra Nevada de Santa Marta, trên sông Buritaca; người Tairona lập khoảng năm 800, sớm hơn Machu Picchu khoảng 650 năm; 169 bậc thềm, đường lát đá; lối vào phải leo khoảng 1.200 bậc đá; gia đình Sepúlveda (kẻ săn kho báu) tìm thấy năm 1972 khi đi săn trong rừng (đuổi theo một con chim “pava”); tượng vàng và bình gốm xuất hiện ở chợ đen; tranh chấp giữa những kẻ săn kho báu; nhóm của Viện Nhân học Colombia đến năm 1976, phục dựng 1976–1982; người Kogi nói họ thường xuyên đến thăm trước khi nơi này được biết rộng rãi; ngày 15/9/2003 ELN bắt cóc tám du khách nước ngoài, người cuối cùng được thả ba tháng sau. National Geographic History (mở trong phiên): nhóm năm 1976 gồm ba nhà khảo cổ, một kiến trúc sư và hai cựu kẻ săn kho báu làm người dẫn đường; cây quá rậm, trực thăng không hạ cánh được nên đi bộ; ở ba ngày trong mưa lớn, vẽ phác và ghi chép; trên cầu thang chính thấy hố và mảnh gốm; nhà hình nón tường gỗ mái rơm trên bậc thềm đá; thành phố có thể có 2.000–8.000 người; người Tairona không có chữ viết, giỏi làm vàng, có dư thừa nông sản; các nhà biên niên Tây Ban Nha thế kỷ 16 viết về họ; bỏ hoang vào thế kỷ 17, nhiều người cho rằng do bệnh tật; gia đình Sepúlveda tìm thấy bậc thang năm 1975 (khác với năm 1972 của Wikipedia — bài ghi rõ các nguồn không thống nhất); khoảng 200 công trình được phục dựng (nhà, đường, cầu thang, bậc thềm, kênh nước, kho); Viện đã định vị 199 làng Tairona trong vùng; công việc dừng cuối thập niên 1980 vì ma túy và nội chiến, nối lại năm 2006 cùng với du lịch hạn chế; Wiwa, Kogi, Arhuaco và Kankuamo là con cháu người Tairona. Archaeology Magazine, Atlas Obscura, Culture Trip: với người bản địa, thành phố chưa bao giờ bị mất. Câu “nhiều người trong số họ thích gọi là Teyuna” dựa trên việc người Kogi và Wiwa gọi nơi này là Teyuna (Wikipedia, National Geographic Travel); việc “người Tairona canh tác đất đai” dựa trên “agricultural surpluses” (National Geographic). Câu chuyện đuổi theo con chim là một câu chuyện được kể lại (bài ghi “according to one story”).',
   verified: '2026-12-13'
 });

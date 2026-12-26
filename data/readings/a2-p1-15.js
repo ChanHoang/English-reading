@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p1-15', level: 'A2', pass: 1, n: 15,
+  id: 'a2-p1-15', level: 'A2', pass: 1, n: 15, rev: 2,
   title: 'A Hall Named After an Insect',
   image: { q: 'Cactoblastis Memorial Hall Boonarga', auto: true },
   topic: 'nature', era: '1788–1936', year: 1926, region: 'Australia',
@@ -7,69 +7,79 @@ EI.reading({
   targets: ['alive', 'insect', 'foreign', 'hero', 'plant', 'search', 'provide', 'enter', 'catch', 'manage', 'several', 'while', 'whose', 'against', 'among', 'almost', 'identify', 'fortunately', 'knowledge', 'including', 'abroad'],
   text: [
     [
-      ["Near the small town of Boonarga in Queensland, Australia, there is a simple yellow building next to a big road.", "Gần thị trấn nhỏ Boonarga ở bang Queensland, Úc, có một tòa nhà đơn sơ màu vàng bên cạnh một con đường lớn."],
-      ["It is called the Cactoblastis Memorial Hall, and it was built in 1936.", "Nó tên là Hội trường Tưởng niệm Cactoblastis, và được xây năm 1936."],
-      ["Many halls are named after people, but this one is named after an {insect}.", "Nhiều hội trường được đặt tên theo người, nhưng hội trường này được đặt tên theo một loài côn trùng."],
-      ["For the farmers who built it, that small {insect} was a {hero}.", "Với những người nông dân đã xây nó, loài côn trùng nhỏ đó là một người hùng."]
+      ["In a small place called Boonarga, in Queensland, Australia, there is a simple yellow building next to the road.", "Ở một nơi nhỏ tên là Boonarga, bang Queensland, nước Úc, có một tòa nhà màu vàng giản dị cạnh đường."],
+      ["It is called the Cactoblastis Memorial Hall, and it was built in 1936.", "Nó tên là Nhà tưởng niệm Cactoblastis, và được xây năm 1936."],
+      ["Many halls are named after kings or soldiers, but this one is named after an {insect}.", "Nhiều hội trường mang tên vua hoặc lính, nhưng hội trường này mang tên một loài côn trùng."],
+      ["For the farmers who built it, that small {insect} was a {hero}.", "Với những nông dân đã xây nó, con côn trùng nhỏ ấy là một người hùng."],
+      ["What does an {insect} have to do to get its own building?", "Một con côn trùng phải làm gì để được đặt tên cho cả một tòa nhà?"]
     ],
     [
-      ["The story starts with a {foreign} cactus, the prickly pear.", "Câu chuyện bắt đầu với một loài xương rồng ngoại lai, cây xương rồng lê gai."],
-      ["It comes from America, and it first {entered=enter} Australia in 1788, with the first ships from Britain.", "Nó có nguồn gốc từ châu Mỹ, và nó lần đầu vào nước Úc năm 1788, cùng những con tàu đầu tiên từ Anh."],
-      ["In the 1800s, people {planted=plant} it in their gardens and around their farms.", "Vào những năm 1800, người ta trồng nó trong vườn và quanh trang trại."],
-      ["They did not know that it would grow out of control.", "Họ không biết rằng nó sẽ phát triển ngoài tầm kiểm soát."],
-      ["In Australia, no animals or {insects=insect} ate it, so it spread very fast.", "Ở Úc, không có con vật hay côn trùng nào ăn nó, nên nó lan rất nhanh."]
+      ["The story starts with a {foreign} cactus, the prickly pear.", "Câu chuyện bắt đầu với một loài xương rồng ngoại lai, cây lê gai."],
+      ["It comes from America, and it {entered=enter} Australia in 1788, with the first ships from Britain.", "Nó có gốc ở châu Mỹ, và vào nước Úc năm 1788, cùng những con tàu đầu tiên từ Anh."],
+      ["Later, people {planted=plant} it in their gardens and around their farms.", "Về sau, người ta trồng nó trong vườn và quanh trang trại."],
+      ["They did not know that they were making a big problem for their own children.", "Họ không biết rằng mình đang tạo ra một rắc rối lớn cho chính con cháu."],
+      ["In Australia, no animals or {insects=insect} ate it, so it spread very fast.", "Ở Úc, không con vật hay côn trùng nào ăn nó, nên nó lan rất nhanh."]
     ],
     [
-      ["By 1919, the cactus covered more land than the whole of Scotland, and it was spreading by about a million acres every year.", "Đến năm 1919, cây xương rồng đã phủ nhiều đất hơn cả nước Scotland, và nó lan thêm khoảng một triệu mẫu Anh mỗi năm."],
-      ["In the middle of the 1920s, it covered about 24 million hectares in Queensland and New South Wales, {including} a lot of good farmland.", "Giữa những năm 1920, nó phủ khoảng 24 triệu héc-ta ở Queensland và New South Wales, bao gồm nhiều đất nông nghiệp tốt."],
-      ["In some places it was so thick that people could not walk through it.", "Ở một số nơi nó dày đến mức người ta không thể đi xuyên qua."],
-      ["Farmers had to leave their land, {including} houses that they had built themselves.", "Nông dân phải rời bỏ đất đai, kể cả những ngôi nhà họ tự tay xây."],
-      ["They cut the cactus and used poison, but they could not {manage} the problem.", "Họ chặt cây và dùng thuốc độc, nhưng họ không thể xử lý nổi vấn đề."],
-      ["{While} they cut one field, the cactus grew in {several} others.", "Trong khi họ dọn một cánh đồng, xương rồng lại mọc ở vài cánh đồng khác."]
+      ["By 1919, the cactus covered more land than the whole of Scotland.", "Đến năm 1919, xương rồng phủ một vùng đất rộng hơn cả Scotland."],
+      ["Every year, it took about a million acres more.", "Mỗi năm, nó chiếm thêm khoảng một triệu mẫu Anh."],
+      ["In some places it was so thick that nobody could walk through it.", "Có những nơi nó dày tới mức không ai đi qua được."],
+      ["The farmers fought {against} it with knives and poison.", "Nông dân chống lại nó bằng dao và thuốc độc."],
+      ["{While} they cut one field, the cactus grew in {several} others.", "Trong khi họ chặt một cánh đồng, xương rồng lại mọc ở vài cánh đồng khác."],
+      ["They could not {manage} it.", "Họ không xoay xở nổi."],
+      ["Many families had to leave everything, {including} houses that they had built themselves.", "Nhiều gia đình phải bỏ lại tất cả, kể cả những ngôi nhà họ đã tự tay xây."],
+      ["In the 1920s, the cactus covered about 24 million hectares, {including} a lot of good farmland.", "Trong những năm 1920, xương rồng phủ khoảng 24 triệu héc-ta, trong đó có nhiều đất trồng trọt tốt."]
     ],
     [
-      ["So the government started a {search} for a natural enemy of the cactus.", "Vì vậy chính phủ bắt đầu một cuộc tìm kiếm thiên địch của cây xương rồng."],
-      ["The {search} took the scientists to {several} countries.", "Cuộc tìm kiếm đưa các nhà khoa học đến nhiều nước."],
-      ["The {knowledge} that they needed was {abroad}, in the places where prickly pear comes from.", "Kiến thức mà họ cần nằm ở nước ngoài, ở những nơi cây xương rồng lê gai có nguồn gốc."],
-      ["Australian scientists went {abroad} to North and South America to {catch} {insects=insect} that eat it.", "Các nhà khoa học Úc ra nước ngoài, đến Bắc và Nam Mỹ, để bắt những loài côn trùng ăn loại cây này."],
-      ["They had to {identify} each {insect} and test it carefully, because a {foreign} {insect} could also attack crops.", "Họ phải xác định từng loài côn trùng và thử nghiệm cẩn thận, vì một loài côn trùng ngoại lai cũng có thể tấn công hoa màu."],
-      ["Without this {knowledge}, they could bring a new problem into the country.", "Không có hiểu biết này, họ có thể mang một vấn đề mới vào đất nước."],
-      ["They wanted an {insect} that would fight {against} the cactus and leave the farmers’ crops alone.", "Họ muốn một loài côn trùng chống lại cây xương rồng mà không động đến hoa màu của nông dân."]
+      ["People were losing the fight {against} the cactus, so the government tried another idea.", "Con người đang thua trong cuộc chiến chống xương rồng, nên chính phủ thử một ý khác."],
+      ["Somewhere {abroad}, in the places where the cactus comes from, something must eat it.", "Ở đâu đó nước ngoài, nơi xương rồng sinh ra, hẳn phải có thứ gì ăn nó."],
+      ["The {search} started.", "Cuộc tìm kiếm bắt đầu."],
+      ["Scientists went {abroad} to North and South America to {catch} {insects=insect} that eat it.", "Các nhà khoa học ra nước ngoài, tới Bắc Mỹ và Nam Mỹ, để bắt những loài côn trùng ăn nó."],
+      ["But they had to be careful, because a {foreign} {insect} could also attack crops.", "Nhưng họ phải cẩn thận, vì một loài côn trùng ngoại lai cũng có thể phá hoại mùa màng."],
+      ["Without good {knowledge}, they could bring home a second problem to stop the first one.", "Nếu không hiểu biết kỹ, họ có thể mang về một rắc rối thứ hai để chặn rắc rối thứ nhất."],
+      ["So they had to {identify} each {insect} and test it.", "Vì vậy họ phải xác định từng loài côn trùng và thử nghiệm nó."],
+      ["To {identify} the right one, you must see what it eats, and also what it does not eat.", "Để nhận ra đúng loài, bạn phải xem nó ăn gì, và cả nó không ăn gì."]
     ],
     [
-      ["{Among} the {insects=insect} that they tested, one was much better than the rest.", "Trong số các loài côn trùng họ thử nghiệm, có một loài tốt hơn hẳn những loài còn lại."],
-      ["It was a small moth from Argentina, {whose} young eat prickly pear from the inside.", "Đó là một loài bướm đêm nhỏ từ Argentina, có ấu trùng ăn cây xương rồng từ bên trong."],
+      ["{Among} the {insects=insect} that they tested, one was much better than the rest.", "Trong số các loài côn trùng họ đã thử, có một loài tốt hơn hẳn những loài còn lại."],
+      ["It was a small moth from Argentina, {whose} young eat prickly pear from the inside.", "Đó là một loài bướm đêm nhỏ từ Argentina, con non của nó ăn lê gai từ bên trong."],
       ["It is hard to {catch} them, because they live inside the cactus.", "Rất khó bắt chúng, vì chúng sống bên trong cây xương rồng."],
-      ["Its name is Cactoblastis cactorum.", "Tên của nó là Cactoblastis cactorum."],
-      ["In 1925, the scientist Alan Dodd collected some of its young in Argentina and sent them to Australia.", "Năm 1925, nhà khoa học Alan Dodd thu thập một số ấu trùng của nó ở Argentina và gửi về Úc."],
-      ["Keeping them {alive} on the long trip was not easy.", "Giữ cho chúng sống qua chuyến đi dài không dễ dàng."],
-      ["Some arrived {alive} in Brisbane in May 1925.", "Một số đã đến Brisbane còn sống vào tháng 5 năm 1925."],
-      ["There, the team {managed=manage} to raise millions more.", "Ở đó, nhóm đã xoay xở nuôi được thêm hàng triệu con."]
+      ["In 1925, the scientist Alan Dodd collected some of the young in Argentina and sent them to Australia.", "Năm 1925, nhà khoa học Alan Dodd thu thập một số con non ở Argentina và gửi về Úc."],
+      ["It was a very long trip, and they had to stay {alive}.", "Đó là một chuyến đi rất dài, và chúng phải còn sống."],
+      ["In May, some of them arrived in Brisbane, still {alive}.", "Tháng 5, một số con tới Brisbane, vẫn còn sống."],
+      ["There, the team {managed=manage} to raise millions more.", "Ở đó, cả nhóm đã nuôi được thêm hàng triệu con."]
     ],
     [
-      ["In 1926, the team {provided=provide} about 10 million moth eggs to farmers in 61 places.", "Năm 1926, nhóm cung cấp khoảng 10 triệu trứng bướm cho nông dân ở 61 địa điểm."],
-      ["Farmers put the eggs on the cactus, and the young moths {entered=enter} the cactus and ate it from the inside.", "Nông dân đặt trứng lên cây xương rồng, và ấu trùng chui vào trong cây xương rồng và ăn nó từ bên trong."],
+      ["In 1926, the team {provided=provide} about 10 million moth eggs to farmers in 61 places.", "Năm 1926, nhóm cung cấp khoảng 10 triệu trứng bướm cho nông dân ở 61 nơi."],
+      ["The farmers put the eggs on the cactus and waited.", "Nông dân đặt trứng lên xương rồng và chờ."],
+      ["The young moths {entered=enter} the cactus and began to eat.", "Những con bướm non chui vào cây xương rồng và bắt đầu ăn."],
       ["The first cactus died in September 1926.", "Cây xương rồng đầu tiên chết vào tháng 9 năm 1926."],
-      ["{While=while} the moths ate the cactus, the farmers watched and waited.", "Trong khi những con bướm ăn cây xương rồng, nông dân theo dõi và chờ đợi."],
-      ["{Fortunately}, the moth was even better than the scientists had hoped.", "May mắn là loài bướm còn tốt hơn mức các nhà khoa học mong đợi."],
-      ["By 1933, {almost} 80 percent of the cactus land in Queensland was clear again.", "Đến năm 1933, gần 80 phần trăm diện tích xương rồng ở Queensland đã sạch trở lại."],
-      ["{Almost=almost} all the thick fields had gone.", "Gần như mọi cánh đồng dày đặc đã biến mất."],
-      ["{Fortunately}, the moth did not need much help after that: it {provided=provide} the work for free.", "May mắn là sau đó loài bướm không cần nhiều sự giúp đỡ: nó làm việc miễn phí."]
+      ["{Fortunately}, the moth was even better than the scientists had hoped.", "May thay, loài bướm này còn tốt hơn cả mức các nhà khoa học mong đợi."],
+      ["It did not need much help, and it {provided=provide} its work for free.", "Nó không cần giúp gì nhiều, và làm việc không công."],
+      ["By 1933, {almost} 80 percent of the cactus land in Queensland was clear again.", "Đến năm 1933, gần 80 phần trăm vùng đất xương rồng ở Queensland đã sạch trở lại."],
+      ["The thick green walls had {almost} all gone.", "Những bức tường xanh dày đặc gần như đã biến mất hết."]
     ],
     [
-      ["The farmers came back, and they {planted=plant} crops again on the cleared land.", "Nông dân quay trở lại, và họ lại trồng hoa màu trên mảnh đất đã được dọn sạch."],
-      ["The long fight {against} the cactus was finally won.", "Cuộc chiến dài chống lại cây xương rồng cuối cùng đã thắng."],
-      ["Families {whose} land was free again could start a new life.", "Những gia đình có đất được giải phóng có thể bắt đầu cuộc sống mới."],
+      ["The farmers came back and {planted=plant} their crops.", "Nông dân trở về và gieo trồng."],
+      ["{Fortunately}, families {whose} land had disappeared under the cactus could start again.", "May thay, những gia đình có đất từng biến mất dưới xương rồng có thể làm lại từ đầu."],
+      ["But how do you thank an {insect}?", "Nhưng làm sao cảm ơn một con côn trùng?"],
+      ["It does not want money, and it cannot wear a medal.", "Nó không cần tiền, và cũng không đeo được huy chương."],
       ["In 1934, the people of Boonarga decided to name their new hall after the moth, and it has stood there since 1936.", "Năm 1934, người dân Boonarga quyết định đặt tên hội trường mới theo loài bướm, và nó đứng đó từ năm 1936."],
-      ["It may be the only building in the world that thanks an {insect}.", "Có lẽ đây là tòa nhà duy nhất trên thế giới cảm ơn một loài côn trùng."],
-      ["However, the moth is not the only {hero}: {several} scientists in Australia and {abroad} helped, but not all of them received thanks.", "Tuy nhiên, loài bướm không phải là người hùng duy nhất: vài nhà khoa học ở Úc và nước ngoài đã giúp sức, nhưng không phải ai cũng được cảm ơn."],
-      ["The Australian Dictionary of Biography says that Dodd never publicly thanked two of the people who helped him.", "Từ điển Tiểu sử Úc cho biết Dodd chưa bao giờ công khai cảm ơn hai người đã giúp ông."],
-      ["{Among=among} the people who helped was John Mann, who raised and tested the {insects=insect} in Brisbane.", "Trong số những người giúp sức có John Mann, người đã nuôi và thử nghiệm côn trùng ở Brisbane."],
-      ["Today, scientists still use this story to show how a {foreign} cactus can become a problem.", "Ngày nay, các nhà khoa học vẫn dùng câu chuyện này để cho thấy một loài xương rồng ngoại lai có thể trở thành vấn đề thế nào."],
-      ["It also shows how careful testing can {identify} a safe solution.", "Nó cũng cho thấy việc thử nghiệm cẩn thận có thể tìm ra một giải pháp an toàn ra sao."]
+      ["It may be the only building in the world that says thank you to an {insect}.", "Có lẽ đó là tòa nhà duy nhất trên thế giới nói lời cảm ơn một loài côn trùng."]
+    ],
+    [
+      ["But the moth was not the only {hero}.", "Nhưng con bướm không phải là người hùng duy nhất."],
+      ["{Several} people helped, {among} them John Mann, who raised and tested the {insects=insect} in Brisbane.", "Nhiều người đã góp sức, trong đó có John Mann, người nuôi và thử nghiệm côn trùng ở Brisbane."],
+      ["The Australian Dictionary of Biography says that Dodd never publicly thanked two of the people who helped him.", "Từ điển Tiểu sử Úc viết rằng Dodd chưa bao giờ công khai cảm ơn hai trong số những người đã giúp ông."],
+      ["So a moth got a whole building, {while} two people did not even get a thank-you.", "Vậy là một con bướm được cả một tòa nhà, trong khi hai con người không được nổi một lời cảm ơn."]
+    ],
+    [
+      ["Scientists still tell this story today.", "Ngày nay các nhà khoa học vẫn kể câu chuyện này."],
+      ["One {foreign} guest took the land away, and another one gave it back.", "Một vị khách ngoại lai lấy mất đất đai, và một vị khác trả lại."],
+      ["The difference was {knowledge}: the second time, the {search} was long, and somebody tested the guest first.", "Khác nhau ở chỗ hiểu biết: lần thứ hai, cuộc tìm kiếm kéo dài, và có người thử nghiệm vị khách trước."]
     ]
   ],
-  gloss: { memorial: 'tưởng niệm', hall: 'hội trường', named: 'được đặt tên', prickly: 'có gai', pear: 'quả lê', cactus: 'cây xương rồng', spread: 'lan ra', spreading: 'đang lan', acres: 'mẫu Anh (khoảng 0,4 héc-ta)', hectares: 'héc-ta', farmland: 'đất nông nghiệp', thick: 'dày', poison: 'thuốc độc', enemy: 'kẻ thù', crops: 'hoa màu', moth: 'bướm đêm', moths: 'bướm đêm', collected: 'thu thập', eggs: 'trứng', raise: 'nuôi', percent: 'phần trăm', cleared: 'được dọn sạch', publicly: 'công khai', biography: 'tiểu sử', dictionary: 'từ điển', solution: 'giải pháp', scientists: 'các nhà khoa học', government: 'chính phủ', 'out of control': 'ngoài tầm kiểm soát', young: 'con non, ấu trùng', cactorum: '(tên khoa học)', lying: 'nằm', tested: 'thử nghiệm', families: 'gia đình' },
+  gloss: { 'memorial': 'tưởng niệm', 'hall': 'hội trường', 'named': 'được đặt tên', 'prickly': 'có gai', 'pear': 'quả lê', 'cactus': 'cây xương rồng', 'spread': 'lan ra', 'acres': 'mẫu Anh (khoảng 0,4 héc-ta)', 'hectares': 'héc-ta', 'farmland': 'đất nông nghiệp', 'thick': 'dày', 'poison': 'thuốc độc', 'crops': 'hoa màu', 'moth': 'bướm đêm', 'moths': 'bướm đêm', 'collected': 'thu thập', 'eggs': 'trứng', 'raise': 'nuôi', 'percent': 'phần trăm', 'publicly': 'công khai', 'biography': 'tiểu sử', 'dictionary': 'từ điển', 'scientists': 'các nhà khoa học', 'government': 'chính phủ', 'young': 'con non, ấu trùng', 'tested': 'thử nghiệm', 'families': 'gia đình' },
   grammar: [['relative-clauses', 'whose young eat prickly pear from the inside'], ['relative-clauses', 'houses that they had built themselves'], ['relative-clauses', 'For the farmers who built it'], ['passive', 'it was built in 1936'], ['passive', 'this one is named after an insect'], ['passive', 'It is called the Cactoblastis Memorial Hall'], ['linking', 'While they cut one field'], ['purpose-and-patterns', 'to catch insects that eat it'], ['purpose-and-patterns', 'decided to name their new hall'], ['comparatives', 'much better than the rest'], ['past-simple', 'They did not know'], ['quantifiers', 'did not need much help'], ['present-perfect', 'it has stood there since 1936']],
   practiceNote: '12 câu. Chuyện có nguyên nhân – kết quả (cây ngoại lai không có thiên địch → lan nhanh → tìm côn trùng ở nước ngoài → bướm diệt cây → nông dân quay lại), nên có câu về nguyên nhân và trình tự. Từ khó: whose, among, while, identify, manage. Ngữ pháp: mệnh đề quan hệ (who/that/whose) và bị động.',
   practice: [
@@ -103,6 +113,6 @@ EI.reading({
     { t: 'CSIROpedia — Prickly pear control', u: 'https://csiropedia.csiro.au/Prickly-pear-control' },
     { t: 'Google Arts & Culture — The Prickly Pear Prize', u: 'https://artsandculture.google.com/story/bgXByQg7vCAhCQ' }
   ],
-  note: 'Bài thay thế (2026-12-13): chủ dự án đã biết chuyện Alexandre Yersin ở Nha Trang (chuyện Việt Nam phổ biến), nên a2-p1-15 được viết lại thành chuyện bướm Cactoblastis và cây xương rồng ở Úc; giữ nguyên 21 từ mục tiêu. Nguồn (kết quả tìm kiếm): NMA — cây xương rồng đến Úc với Hạm đội Thứ nhất năm 1788; trước khi thả bướm, nó phủ 60 triệu mẫu Anh (24,3 triệu ha) ở NSW và Queensland; năm 1926 thả bướm lần đầu; ảnh hội trường màu vàng nhạt có bảng “Boonargo Cacto-Blastis Memorial Hall”. NAA — đến 1919 phủ hơn 22 triệu mẫu Anh, lớn hơn Scotland, lan khoảng một triệu mẫu mỗi năm; hội trường xây năm 1936; năm 1965 Hội Lịch sử Phụ nữ Queensland dựng đài đá. Wikipedia (Cactoblastis Memorial Hall) — xây năm 1936; tháng 10/1934 ủy ban quyết định đặt tên theo loài bướm; cây đầu tiên bị bướm diệt ở Chinchilla tháng 9/1926; vùng lớn cuối cùng ở Queensland bị diệt năm 1933. Wikipedia (Prickly pears in Australia) — bướm từ Argentina có ấu trùng ăn xương rồng. UCR (Legner) — Alan P. Dodd thu ấu trùng ở Concordia, Argentina, cuối tháng 1/1925. Queensland DPI — mẫu đến Sherwood (Brisbane) tháng 5/1925, nuôi hàng loạt thành công; năm 1926 phát 10 triệu trứng ở 61 địa điểm; cư dân xây hội trường để tỏ lòng biết ơn. ADB — côn trùng được John Mann nuôi và thử ở Brisbane; Dodd không bao giờ công khai ghi nhận vai trò của Blanchard và (người thứ hai). Google Arts & Culture — đến 1933 khoảng 80% đất bị xâm lấn ở Queensland đã sạch. CSIRO — trong 10 năm các cánh đồng xương rồng dày đặc mục nát hoặc biến mất. Bài báo Mỹ (Utah Digital Newspapers) — nông dân xây hội trường để vinh danh côn trùng. Kiến thức phổ thông: người ta trồng xương rồng trong vườn và làm hàng rào; nông dân dùng dao chặt và thuốc độc; việc thử côn trùng để không hại cây trồng khác. Câu “có lẽ là tòa nhà duy nhất cảm ơn một loài côn trùng” là nhận xét của bài viết.',
+  note: 'RETOLD 2026-12-26: kể lại thành chuyện từ các nguồn đã ghi, không thêm chi tiết ngoài nguồn. Bài thay thế (2026-12-13): chủ dự án đã biết chuyện Alexandre Yersin ở Nha Trang (chuyện Việt Nam phổ biến), nên a2-p1-15 được viết lại thành chuyện bướm Cactoblastis và cây xương rồng ở Úc; giữ nguyên 21 từ mục tiêu. Nguồn (kết quả tìm kiếm): NMA — cây xương rồng đến Úc với Hạm đội Thứ nhất năm 1788; trước khi thả bướm, nó phủ 60 triệu mẫu Anh (24,3 triệu ha) ở NSW và Queensland; năm 1926 thả bướm lần đầu; ảnh hội trường màu vàng nhạt có bảng “Boonargo Cacto-Blastis Memorial Hall”. NAA — đến 1919 phủ hơn 22 triệu mẫu Anh, lớn hơn Scotland, lan khoảng một triệu mẫu mỗi năm; hội trường xây năm 1936; năm 1965 Hội Lịch sử Phụ nữ Queensland dựng đài đá. Wikipedia (Cactoblastis Memorial Hall) — xây năm 1936; tháng 10/1934 ủy ban quyết định đặt tên theo loài bướm; cây đầu tiên bị bướm diệt ở Chinchilla tháng 9/1926; vùng lớn cuối cùng ở Queensland bị diệt năm 1933. Wikipedia (Prickly pears in Australia) — bướm từ Argentina có ấu trùng ăn xương rồng. UCR (Legner) — Alan P. Dodd thu ấu trùng ở Concordia, Argentina, cuối tháng 1/1925. Queensland DPI — mẫu đến Sherwood (Brisbane) tháng 5/1925, nuôi hàng loạt thành công; năm 1926 phát 10 triệu trứng ở 61 địa điểm; cư dân xây hội trường để tỏ lòng biết ơn. ADB — côn trùng được John Mann nuôi và thử ở Brisbane; Dodd không bao giờ công khai ghi nhận vai trò của Blanchard và (người thứ hai). Google Arts & Culture — đến 1933 khoảng 80% đất bị xâm lấn ở Queensland đã sạch. CSIRO — trong 10 năm các cánh đồng xương rồng dày đặc mục nát hoặc biến mất. Bài báo Mỹ (Utah Digital Newspapers) — nông dân xây hội trường để vinh danh côn trùng. Kiến thức phổ thông: người ta trồng xương rồng trong vườn và làm hàng rào; nông dân dùng dao chặt và thuốc độc; việc thử côn trùng để không hại cây trồng khác. Câu “có lẽ là tòa nhà duy nhất cảm ơn một loài côn trùng” là nhận xét của bài viết.',
   verified: '2026-12-13'
 });

@@ -13,7 +13,7 @@ fit|adj|/fɪt/|healthy and strong, especially because of exercise|I walk to work
 `);
 
 EI.reading({
-  id: 'a2-p1-23', level: 'A2', pass: 1, n: 23, rev: 2,
+  id: 'a2-p1-23', level: 'A2', pass: 1, n: 23, told: 1,
   title: 'Two Peach Baskets and Thirteen Rules',
   image: { q: 'James Naismith basketball peach basket', auto: true },
   topic: 'life', era: '1891', year: 1891, region: 'USA',

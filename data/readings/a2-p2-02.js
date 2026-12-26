@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p2-02', level: 'A2', pass: 2, n: 2, rev: 2,
+  id: 'a2-p2-02', level: 'A2', pass: 2, n: 2, told: 1,
   title: 'The Princess and the Golden Fork',
   image: { q: 'antique silver fork', auto: true },
   topic: 'history', era: 'Middle Ages · 1004–1700s', year: 1004, region: 'Italy',

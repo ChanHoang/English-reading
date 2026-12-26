@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p2-08', level: 'A2', pass: 2, n: 8, rev: 2,
+  id: 'a2-p2-08', level: 'A2', pass: 2, n: 8, told: 1,
   title: 'Spiders in the Sky',
   image: { q: 'spider ballooning', auto: true },
   topic: 'science', era: '1832 · 2018', year: 2018, region: 'Britain',

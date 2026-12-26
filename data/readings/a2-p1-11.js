@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p1-11', level: 'A2', pass: 1, n: 11, rev: 2,
+  id: 'a2-p1-11', level: 'A2', pass: 1, n: 11, told: 1,
   title: 'The Lost Hammer',
   image: { q: 'Hoxne Hoard British Museum', auto: true },
   topic: 'history', era: 'about AD 408 · found 1992', year: 1992, region: 'England (Suffolk)',

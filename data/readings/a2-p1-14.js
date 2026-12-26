@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p1-14', level: 'A2', pass: 1, n: 14, rev: 2,
+  id: 'a2-p1-14', level: 'A2', pass: 1, n: 14, told: 1,
   title: 'The Year February Had 30 Days',
   image: { q: 'Gregorian calendar 1582', auto: true },
   topic: 'history', era: '1582–1923', year: 1582, region: 'Europe',

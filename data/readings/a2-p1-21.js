@@ -14,7 +14,7 @@ opportunity|n|/ˌɑːpərˈtuːnəti/|a time when you can do something that you 
 `);
 
 EI.reading({
-  id: 'a2-p1-21', level: 'A2', pass: 1, n: 21, rev: 2,
+  id: 'a2-p1-21', level: 'A2', pass: 1, n: 21, told: 1,
   title: 'The Tapestry That Is Not a Tapestry',
   image: { q: 'Bayeux Tapestry', auto: true },
   topic: 'history', era: '1066 · nay', year: 1066, region: 'England / France',

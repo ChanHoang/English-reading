@@ -17,7 +17,7 @@ further|adj|/ˈfɜːrðər/|more; extra|For {further} information, please call m
 `);
 
 EI.reading({
-  id: 'a2-p1-35', level: 'A2', pass: 1, n: 35, rev: 2,
+  id: 'a2-p1-35', level: 'A2', pass: 1, n: 35, told: 1,
   title: 'What the Iceman’s Body Tells Us',
   image: { q: 'Otzi iceman reconstruction', auto: true },
   topic: 'body', era: 'khoảng 3300 TCN', year: -3300, region: 'Italy & Austria',

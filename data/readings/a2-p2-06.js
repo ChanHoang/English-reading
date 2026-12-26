@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p2-06', level: 'A2', pass: 2, n: 6, rev: 2,
+  id: 'a2-p2-06', level: 'A2', pass: 2, n: 6, told: 1,
   title: 'Twenty-Seven Dollars',
   image: { q: 'Grameen Bank Bangladesh', auto: true },
   topic: 'work', era: '1976–2006', year: 1976, region: 'Bangladesh',

@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p2-22', level: 'A2', pass: 2, n: 22, rev: 2,
+  id: 'a2-p2-22', level: 'A2', pass: 2, n: 22, told: 1,
   title: 'Fifty Years of Doctors’ Letters',
   image: { q: 'Richard Doll', auto: true },
   topic: 'body', era: '1951–2004', year: 1951, region: 'Britain',

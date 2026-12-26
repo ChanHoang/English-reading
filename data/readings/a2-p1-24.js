@@ -10,7 +10,7 @@ zero|number|/ˈzɪroʊ/|the number 0|Set the caliper to {zero} before you measur
 `);
 
 EI.reading({
-  id: 'a2-p1-24', level: 'A2', pass: 1, n: 24, rev: 2,
+  id: 'a2-p1-24', level: 'A2', pass: 1, n: 24, told: 1,
   title: 'One Twin in Space, One Twin on Earth',
   image: { q: 'Scott Kelly Mark Kelly twins', auto: true },
   topic: 'body', era: '2015–2019', year: 2015, region: 'USA / space',

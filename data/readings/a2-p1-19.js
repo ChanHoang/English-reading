@@ -16,7 +16,7 @@ incredible|adj|/ɪnˈkredəbl/|very difficult to believe; also, very great or ve
 `);
 
 EI.reading({
-  id: 'a2-p1-19', level: 'A2', pass: 1, n: 19, rev: 2,
+  id: 'a2-p1-19', level: 'A2', pass: 1, n: 19, told: 1,
   title: 'The Slowest Drop in the World',
   image: { q: 'pitch drop experiment Queensland', auto: true },
   topic: 'science', era: '1927 · nay', year: 1927, region: 'Australia',

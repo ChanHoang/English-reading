@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p1-13', level: 'A2', pass: 1, n: 13, rev: 2,
+  id: 'a2-p1-13', level: 'A2', pass: 1, n: 13, told: 1,
   title: 'The Olympic Race With a Car, a Dog and Some Apples',
   image: { q: '1904 Olympic marathon St. Louis', auto: true },
   topic: 'life', era: '1904', year: 1904, region: 'USA',

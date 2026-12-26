@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p1-15', level: 'A2', pass: 1, n: 15, rev: 2,
+  id: 'a2-p1-15', level: 'A2', pass: 1, n: 15, told: 1,
   title: 'A Hall Named After an Insect',
   image: { q: 'Cactoblastis Memorial Hall Boonarga', auto: true },
   topic: 'nature', era: '1788–1936', year: 1926, region: 'Australia',

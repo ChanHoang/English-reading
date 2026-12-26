@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p1-16', level: 'A2', pass: 1, n: 16, rev: 2,
+  id: 'a2-p1-16', level: 'A2', pass: 1, n: 16, told: 1,
   title: 'The Dog Walk That Gave Us Velcro',
   image: { q: 'Velcro hook and loop close up', auto: true },
   topic: 'engineering', era: '1941–1955', year: 1941, region: 'Switzerland',

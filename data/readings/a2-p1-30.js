@@ -25,7 +25,7 @@ all right|adj, adv, exclamation|/ˌɔːl ˈraɪt/|well, safe or good enough; als
 `);
 
 EI.reading({
-  id: 'a2-p1-30', level: 'A2', pass: 1, n: 30, rev: 2,
+  id: 'a2-p1-30', level: 'A2', pass: 1, n: 30, told: 1,
   title: 'Eleven Days Without Agatha Christie',
   image: { q: 'Agatha Christie 1926', auto: true },
   topic: 'culture', era: '1926', year: 1926, region: 'England',

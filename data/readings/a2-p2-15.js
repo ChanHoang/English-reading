@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p2-15', level: 'A2', pass: 2, n: 15, rev: 2,
+  id: 'a2-p2-15', level: 'A2', pass: 2, n: 15, told: 1,
   title: 'A Phone the Size of a Brick',
   image: { q: 'Motorola DynaTAC 8000X', auto: true },
   topic: 'engineering', era: '1973–1983', year: 1973, region: 'USA',

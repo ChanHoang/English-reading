@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p2-03', level: 'A2', pass: 2, n: 3, rev: 2,
+  id: 'a2-p2-03', level: 'A2', pass: 2, n: 3, told: 1,
   title: 'The Train That Was Like Flying',
   image: { q: 'Shinkansen 0 series', auto: true },
   topic: 'travel', era: '1964', year: 1964, region: 'Japan',

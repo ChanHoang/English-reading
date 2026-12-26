@@ -17,7 +17,7 @@ context|n|/ˈkɑːntekst/|the situation in which something happens, or the words
 `);
 
 EI.reading({
-  id: 'a2-p1-37', level: 'A2', pass: 1, n: 37, rev: 2,
+  id: 'a2-p1-37', level: 'A2', pass: 1, n: 37, told: 1,
   title: 'The Homework That Was Not Homework',
   image: { q: 'blackboard chalk mathematics classroom', auto: true },
   topic: 'science', era: '1939 · 1986', year: 1939, region: 'USA (Berkeley)',

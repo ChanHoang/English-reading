@@ -7,7 +7,7 @@ deal|v|/diːl/|(used with “with”) to do what is needed to solve a problem or
 `);
 
 EI.reading({
-  id: 'a2-p1-53', level: 'A2', pass: 1, n: 53, rev: 2,
+  id: 'a2-p1-53', level: 'A2', pass: 1, n: 53, told: 1,
   title: 'Two Wheels, Three Wheels',
   image: { q: 'Benz Patent-Motorwagen', auto: true },
   topic: 'engineering', era: '1885–1888', year: 1885, region: 'Germany',

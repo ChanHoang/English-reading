@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p2-23', level: 'A2', pass: 2, n: 23, rev: 2,
+  id: 'a2-p2-23', level: 'A2', pass: 2, n: 23, told: 1,
   title: 'Thirteen Empty Places',
   image: { q: 'Isabella Stewart Gardner Museum empty frame', auto: true },
   topic: 'culture', era: '1990', year: 1990, region: 'USA',

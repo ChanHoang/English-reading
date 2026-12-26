@@ -15,7 +15,7 @@ digital|adj|/ˈdɪdʒɪtl/|using a computer system; storing information as numbe
 `);
 
 EI.reading({
-  id: 'a2-p1-22', level: 'A2', pass: 1, n: 22, rev: 2,
+  id: 'a2-p1-22', level: 'A2', pass: 1, n: 22, told: 1,
   title: 'The First Webcam Watched a Coffee Pot',
   image: { q: 'coffee pot filter', auto: true },
   topic: 'engineering', era: '1991–2001', year: 1991, region: 'England',

@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p2-07', level: 'A2', pass: 2, n: 7, rev: 2,
+  id: 'a2-p2-07', level: 'A2', pass: 2, n: 7, told: 1,
   title: 'A Wheel Bigger Than Paris',
   image: { q: 'Ferris Wheel 1893 Chicago', auto: true },
   topic: 'engineering', era: '1893', year: 1893, region: 'USA',

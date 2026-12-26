@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p2-14', level: 'A2', pass: 2, n: 14, rev: 2,
+  id: 'a2-p2-14', level: 'A2', pass: 2, n: 14, told: 1,
   title: 'The Country That Said No to Plastic Bags',
   image: { q: 'plastic bag', auto: true },
   topic: 'nature', era: '2017', year: 2017, region: 'Kenya',

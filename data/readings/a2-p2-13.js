@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p2-13', level: 'A2', pass: 2, n: 13, rev: 2,
+  id: 'a2-p2-13', level: 'A2', pass: 2, n: 13, told: 1,
   title: 'Dinner in a Bottle',
   image: { q: 'Nicolas Appert', auto: true },
   topic: 'food', era: '1795–1810', year: 1810, region: 'France',

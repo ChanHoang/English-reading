@@ -15,7 +15,7 @@ fun|adj|/fʌn/|making you happy because you like doing it|Our team trip was real
 `);
 
 EI.reading({
-  id: 'a2-p1-32', level: 'A2', pass: 1, n: 32, rev: 2,
+  id: 'a2-p1-32', level: 'A2', pass: 1, n: 32, told: 1,
   title: 'The President and the Bear',
   image: { q: 'teddy bear', auto: true },
   topic: 'history', era: '1902–1906', year: 1902, region: 'USA & Germany',

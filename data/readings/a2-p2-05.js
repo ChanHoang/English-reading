@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p2-05', level: 'A2', pass: 2, n: 5, rev: 2,
+  id: 'a2-p2-05', level: 'A2', pass: 2, n: 5, told: 1,
   title: 'The Nurse Who Counted',
   image: { q: 'Scutari hospital Crimean War | Selimiye Barracks', auto: true },
   topic: 'body', era: '1854–1860', year: 1854, region: 'Turkey & Britain',

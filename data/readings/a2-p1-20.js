@@ -18,7 +18,7 @@ specific|adj|/spəˈsɪfɪk/|only for one particular person, thing or use; also,
 `);
 
 EI.reading({
-  id: 'a2-p1-20', level: 'A2', pass: 1, n: 20, rev: 2,
+  id: 'a2-p1-20', level: 'A2', pass: 1, n: 20, told: 1,
   title: 'The Elephants Who Call Each Other by Name',
   image: { q: 'African elephants Amboseli', auto: true },
   topic: 'nature', era: '2024', year: 2024, region: 'Kenya',

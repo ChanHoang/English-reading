@@ -12,7 +12,7 @@ smartphone|n|/ˈsmɑːrtfoʊn/|a mobile phone that can also be used like a small
 `);
 
 EI.reading({
-  id: 'a2-p1-25', level: 'A2', pass: 1, n: 25, rev: 2,
+  id: 'a2-p1-25', level: 'A2', pass: 1, n: 25, told: 1,
   title: 'The Alphabet Called “I Say”',
   image: { q: 'Nko alphabet script', auto: true },
   topic: 'history', era: '1949 · today', year: 1949, region: 'Guinea / Côte d’Ivoire',

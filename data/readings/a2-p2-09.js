@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p2-09', level: 'A2', pass: 2, n: 9, rev: 2,
+  id: 'a2-p2-09', level: 'A2', pass: 2, n: 9, told: 1,
   title: 'A Way to Write Cherokee',
   image: { q: 'Cherokee syllabary', auto: true },
   topic: 'language', era: '1809–1830s', year: 1821, region: 'USA',

@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p2-10', level: 'A2', pass: 2, n: 10, rev: 2,
+  id: 'a2-p2-10', level: 'A2', pass: 2, n: 10, told: 1,
   title: 'The Nurse in the Sky',
   image: { q: 'Ellen Church stewardess 1930', auto: true },
   topic: 'work', era: '1930', year: 1930, region: 'USA',

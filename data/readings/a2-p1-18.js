@@ -22,7 +22,7 @@ brilliant|adj|/ˈbrɪliənt/|extremely clever or extremely good|That is a {brill
 `);
 
 EI.reading({
-  id: 'a2-p1-18', level: 'A2', pass: 1, n: 18, rev: 2,
+  id: 'a2-p1-18', level: 'A2', pass: 1, n: 18, told: 1,
   title: 'The Viking Village and the Storm on the Sun',
   image: { q: 'L\'Anse aux Meadows', auto: true },
   topic: 'history', era: '1021', year: 1021, region: 'Canada',

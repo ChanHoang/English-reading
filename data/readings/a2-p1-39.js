@@ -13,7 +13,7 @@ home|adj|/hoʊm/|of the place or the country where you live or come from|I call 
 `);
 
 EI.reading({
-  id: 'a2-p1-39', level: 'A2', pass: 1, n: 39, rev: 2,
+  id: 'a2-p1-39', level: 'A2', pass: 1, n: 39, told: 1,
   title: 'The Ice Lady',
   image: { q: 'refrigerator railroad car', auto: true },
   topic: 'science', era: '1872–1952', year: 1907, region: 'USA',

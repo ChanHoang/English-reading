@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p2-17', level: 'A2', pass: 2, n: 17, rev: 2,
+  id: 'a2-p2-17', level: 'A2', pass: 2, n: 17, told: 1,
   title: 'The Team That Was Too Good',
   image: { q: 'Dick, Kerr Ladies football', auto: true },
   topic: 'sport', era: '1917–1971', year: 1920, region: 'England',

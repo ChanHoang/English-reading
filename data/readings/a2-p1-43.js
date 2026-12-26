@@ -13,7 +13,7 @@ personality|n|/ˌpɜːrsəˈnæləti/|the kind of person you are, shown by the w
 `);
 
 EI.reading({
-  id: 'a2-p1-43', level: 'A2', pass: 1, n: 43, rev: 2,
+  id: 'a2-p1-43', level: 'A2', pass: 1, n: 43, told: 1,
   title: 'The Little Man Who Made the World Laugh',
   image: { q: 'Charlie Chaplin tramp', auto: true },
   topic: 'culture', era: '1889–1977', year: 1914, region: 'England & USA',

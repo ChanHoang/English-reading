@@ -15,7 +15,7 @@ any more|adv|/ˌeni ˈmɔːr/|no longer; not now, as in the past (American Engli
 `);
 
 EI.reading({
-  id: 'a2-p1-38', level: 'A2', pass: 1, n: 38, rev: 2,
+  id: 'a2-p1-38', level: 'A2', pass: 1, n: 38, told: 1,
   title: 'The First Train Under a City',
   image: { q: 'Metropolitan Railway 1863 Baker Street', auto: true },
   topic: 'engineering', era: '1863 · nay', year: 1863, region: 'England',

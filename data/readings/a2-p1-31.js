@@ -21,7 +21,7 @@ request|n|/rɪˈkwest/|the act of asking for something in a polite or formal way
 `);
 
 EI.reading({
-  id: 'a2-p1-31', level: 'A2', pass: 1, n: 31, rev: 2,
+  id: 'a2-p1-31', level: 'A2', pass: 1, n: 31, told: 1,
   title: 'One Day, Two Concerts, the Whole World',
   image: { q: 'Live Aid 1985 Wembley', auto: true },
   topic: 'culture', era: '1985', year: 1985, region: 'England & USA',

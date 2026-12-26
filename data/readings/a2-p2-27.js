@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p2-27', level: 'A2', pass: 2, n: 27, rev: 2,
+  id: 'a2-p2-27', level: 'A2', pass: 2, n: 27, told: 1,
   title: 'Catching the Flu on Purpose',
   image: { q: 'ferret', auto: true },
   topic: 'science', era: '1933', year: 1933, region: 'England',

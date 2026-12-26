@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p2-25', level: 'A2', pass: 2, n: 25, rev: 2,
+  id: 'a2-p2-25', level: 'A2', pass: 2, n: 25, told: 1,
   title: 'The Number Everyone Wears',
   image: { q: 'Jackie Robinson Brooklyn Dodgers', auto: true },
   topic: 'sport', era: '1947', year: 1947, region: 'USA',

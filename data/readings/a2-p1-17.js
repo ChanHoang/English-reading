@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p1-17', level: 'A2', pass: 1, n: 17, rev: 2,
+  id: 'a2-p1-17', level: 'A2', pass: 1, n: 17, told: 1,
   title: 'The City in the Green Forest',
   image: { q: 'Ciudad Perdida Teyuna terraces', auto: true },
   topic: 'history', era: 'about AD 800 · 1970s', year: 1976, region: 'Colombia',

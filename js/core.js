@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.62';
+EI.VERSION = 'v0.63';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -135,7 +135,7 @@ EI.reading = r => EI.R.push(r);
    and the text, questions and sources into part files of about 20 stories. The page starts with the short records; a story is opened
    (EI.open) the first time something asks for its text. If its part has not arrived yet, EI.WAIT is thrown and the page tries again
    when it is there. Without the bundle, all stories are complete from the start and none of this happens. */
-EI.LIGHT = ['id', 'level', 'pass', 'n', 'rev', 'title', 'topic', 'era', 'year', 'region', 'predict', 'targets', 'fact', 'image', 'wc', 'est', 'gs', 'sx'];
+EI.LIGHT = ['id', 'level', 'pass', 'n', 'rev', 'told', 'title', 'topic', 'era', 'year', 'region', 'predict', 'targets', 'fact', 'image', 'wc', 'est', 'gs', 'sx'];
 EI.HEAVY = ['text', 'gloss', 'grammar', 'practice', 'extra', 'write', 'sources', 'note', 'verified', 'unchecked', 'practiceNote', 'S'];
 EI.WAIT = { wait: true }; EI.BODY = {};
 const STORY = {};
@@ -411,6 +411,24 @@ EI.dropOldLessons = () => {
   for (const r of EI.R) { const L = S.lessons[r.id]; if (r.rev && L && (L.rev || 1) < r.rev) { delete S.lessons[r.id]; delete S.scores[r.id]; S.facts = S.facts.filter(x => x !== r.id); n++; } }
   return n;
 };
+/* A story told again (told: 1 in the reading file) is the same story in new sentences: the lesson, its score and its fact stay.
+   v0.58–v0.62 marked such stories with rev by mistake, so a finished lesson could be dropped. Its words show that it was finished
+   (words enter the schedule only at the end of a lesson), so the lesson is marked as done again, on the day of the first word. */
+EI.mendTold = () => {
+  const S = EI.S; if (S.settings.toldFix) return 0; S.settings.toldFix = 1; let n = 0;
+  for (const r of EI.R) {
+    if (!r.told || r.pass !== 1 || S.lessons[r.id]) continue;   // in Pass 2 every word was met in another story before
+    const ws = EI.focus(r).filter(w => EI.W[w]), rc = ws.map(w => S.words[w]), on = rc.filter(x => x && x.s === 'srs' && x.first);
+    if (ws.length < 5 || rc.some(x => !x) || !on.length) continue;
+    const cnt = {}; on.forEach(x => { cnt[x.first] = (cnt[x.first] || 0) + 1; }); const day = +Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a])[0];
+    if (cnt[day] < on.length / 2) continue;   // the words came from several other stories, not from this one
+    S.lessons[r.id] = { stage: 'done', pst: 'done', doneDay: day, pi: 0, q: null, added: {}, miss: {}, start: day };
+    if (!S.facts.includes(r.id)) S.facts.push(r.id); n++;
+  }
+  return n;
+};
+/* The learner knows an earlier telling of this story. */
+EI.oldTelling = r => { const L = EI.S.lessons[r.id]; return !!(r.told && L && L.doneDay && (L.told || 0) < r.told); };
 
 /* ---------- practice: a scored test in three parts ---------- */
 // Vocabulary part = "the story with gaps": every target word is blanked once, spread over the paragraphs.

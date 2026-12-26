@@ -21,7 +21,7 @@ introduction|n|/ˌɪntrəˈdʌkʃn/|the act of bringing something new into a pla
 `);
 
 EI.reading({
-  id: 'a2-p1-33', level: 'A2', pass: 1, n: 33, rev: 2,
+  id: 'a2-p1-33', level: 'A2', pass: 1, n: 33, told: 1,
   title: 'Curry on Friday',
   image: { q: 'Yokosuka navy curry', auto: true },
   topic: 'food', era: '1884–today', year: 1908, region: 'Japan',

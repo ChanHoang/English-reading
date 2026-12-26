@@ -18,7 +18,7 @@ queen|n|/kwiːn/|the woman who rules a country, or the wife of a king|The {queen
 `);
 
 EI.reading({
-  id: 'a2-p1-34', level: 'A2', pass: 1, n: 34, rev: 2,
+  id: 'a2-p1-34', level: 'A2', pass: 1, n: 34, told: 1,
   title: 'The King Who Built a Fairy-Tale Castle',
   image: { q: 'Neuschwanstein Castle', auto: true },
   topic: 'travel', era: '1869–1892', year: 1869, region: 'Germany',

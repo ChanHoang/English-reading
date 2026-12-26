@@ -5,7 +5,7 @@ educational|adj|/ˌedʒuˈkeɪʃənl/|connected with teaching and learning; givi
 fold|v|/foʊld/|to bend something such as paper or cloth so that one part lies on top of another part|{Fold} the letter and put it in the envelope.|fold something in half; fold up|gấp|2||fold (n)
 `);
 EI.reading({
-  id: 'b1-p1-45', level: 'B1', pass: 1, n: 45, rev: 2,
+  id: 'b1-p1-45', level: 'B1', pass: 1, n: 45, told: 1,
   title: 'The Man Who Gave Paper Life',
   image: { q: 'Akira Yoshizawa origami', auto: true },
   topic: 'culture', era: '1797–2012', year: 1954, region: 'Japan',

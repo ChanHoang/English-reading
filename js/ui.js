@@ -853,7 +853,7 @@ const snapRun = r => { const o = {}; SNAP.forEach(k => { if (r[k] != null && r[k
 function lReading() {
   const c = S.cur, r = EI.rById(c.rid), t = c.tr && EI.tById(c.tr);
   const li = x => { const L = S.lessons[x.id];
-    return '<button class="li' + (c.rid === x.id ? ' on' : '') + '" data-a="openR" data-id="' + x.id + '"><span class="t">' + (x.level === CAR ? x.n + '. ' : '') + esc(x.title) + '</span><span class="m"><span>' + EI.TOPICS[x.topic] + '</span>' + (x.level === CAR ? '' : '<span>' + esc(x.era) + '</span>') + (S.scores[x.id] ? '<span class="chip score">' + S.scores[x.id].last + '%</span>' : '') + (L && (L.doneDay || L.stage !== 'predict') ? '<span class="chip">' + (L.doneDay ? 'done ✓' : 'in progress') + '</span>' : EI.skipped(x.id) ? '<span class="chip">known story</span>' : '') + '</span></button>'; };
+    return '<button class="li' + (c.rid === x.id ? ' on' : '') + '" data-a="openR" data-id="' + x.id + '"><span class="t">' + (x.level === CAR ? x.n + '. ' : '') + esc(x.title) + '</span><span class="m"><span>' + EI.TOPICS[x.topic] + '</span>' + (x.level === CAR ? '' : '<span>' + esc(x.era) + '</span>') + (S.scores[x.id] ? '<span class="chip score">' + S.scores[x.id].last + '%</span>' : '') + (L && (L.doneDay || L.stage !== 'predict') ? '<span class="chip">' + (EI.oldTelling(x) ? 'done ✓ · new telling' : L.doneDay ? 'done ✓' : 'in progress') + '</span>' : EI.skipped(x.id) ? '<span class="chip">known story</span>' : '') + '</span></button>'; };
   if (c.level === CAR) return '<button class="btn ghost small up" data-a="back">' + ic('back') + 'All career stories</button><p class="eyebrow">Career · Metrology</p>' + EI.R.filter(x => x.level === CAR).map(li).join('');
   if (t) return '<button class="btn ghost small up" data-a="trail" data-id="' + t.id + '">' + ic('back') + esc(t.title) + '</button>' + t.S.map(x => trailRow(t, x, c.rid)).join('');
   return '<button class="btn ghost small up" data-a="back">' + ic('back') + 'All stories</button><p class="eyebrow">' + r.level + ' · Pass ' + r.pass + '</p>' + EI.R.filter(x => x.level === r.level && x.pass === r.pass).map(li).join('');
@@ -1114,7 +1114,7 @@ function scoreCard(r) {
     '<p class="small muted">' + (sc.n > 1 ? 'Attempt ' + sc.n + ' · best ' + sc.best + '%' : 'First attempt') + ' · a hint counts as half a point · extra practice items are not scored</p></section>';
 }
 function vLesson(r) {
-  const L = S.lessons[r.id] || (S.lessons[r.id] = { stage: 'predict', pi: 0, q: null, added: {}, miss: {}, start: EI.today(), rev: r.rev });
+  const L = S.lessons[r.id] || (S.lessons[r.id] = { stage: 'predict', pi: 0, q: null, added: {}, miss: {}, start: EI.today(), rev: r.rev, told: r.told });
   if (S.cur.tr && !L.tr) L.tr = S.cur.tr;   // the learner follows this trail: Today shows its next story
   if (L.q && (!L.sc || !L.res || L.qv !== 3 || L.q.some(x => typeof x === 'number'))) { newTest(r, L); if (L.stage === 'practice') L.pi = 0; }   // older test formats (before v0.10.5) start again in the new, shorter form   // progress saved by an older version (one question per page)
   const sKey = { predict: 'learn', learn: 'learn', drill: 'learn', read: 'read', gram: 'gram', practice: 'practice', write: 'practice', done: 'practice' }[L.stage];
@@ -1188,6 +1188,7 @@ function vLesson(r) {
       (L.tell && M.tell ? tellHTML(r, 1) : '<p class="small muted">Start: <i>Do you know…?</i> · Then: <i>So… / But…</i> · End: <i>In the end…</i></p>') + '</div><div class="rowg">' + fin + '</div></section>';
   } else {
     const nr = EI.nextReading(), q = recallQ(r), miss = Object.keys(L.miss || {});
+    if (EI.oldTelling(r)) h += '<section class="card" id="newtell"><h2>This story has a new telling</h2><p class="vi">Vẫn chuyện này, vẫn các từ này, nhưng được kể lại bằng câu mới kể từ lần bạn học. Đọc lại là một cách ôn từ nhẹ nhất; kết quả cũ của bạn giữ nguyên.</p><div><button class="btn primary" data-a="stage" data-s="read">Read the new telling</button></div></section>';
     h += scoreCard(r) + (miss.length ? '<section class="card"><h3>Words to look at again</h3><div class="rowg">' + miss.map(w => '<button class="chip" data-a="word" data-w="' + esc(w) + '">' + esc(EI.hw(w)) + '</button>').join('') + '</div></section>' : '') +
       '<section class="fact"><p class="eyebrow">Added to your fact collection</p><p>' + esc(r.fact.card) + '</p></section>' +
       '<section class="card"><h2>One more true detail</h2><p class="reader" style="font-size:1.05em">' + esc(r.fact.bonus) + '</p></section>';
@@ -1299,6 +1300,7 @@ A.lKnown = d => { EI.setKnown(d.w, EI.status(d.w) !== 'Known'); EI.save(); keep(
 A.stage = d => {
   const r = EI.rById(S.cur.rid), L = S.lessons[r.id]; let s = d.s;
   EI.audio.stop(); P.on = false; S.cur.focus = false; closeSheet();
+  if (s === 'read' && EI.oldTelling(r)) { L.told = r.told; L.scroll = 0; }   // now they know the new telling, too
   if (s === 'practice') { s = L.pst || 'practice'; if (s === 'practice' && !L.q) newTest(r, L); }
   L.stage = s; if (s === 'practice' || s === 'write' || s === 'done') L.pst = s;
   run = null; EI.save(); render(); if (!(s === 'read' && L.scroll)) $('#main').scrollTop = 0; pushNav();
@@ -2366,7 +2368,7 @@ function partOf(id) { const x = (EI.parts || []).find(x => x.ids.includes(id)); 
 const act = f => { try { f(); } catch (e) { if (e !== EI.WAIT) throw e; toast('Đang tải nội dung…'); partOf(EI.waitId).then(() => act(f), () => toast('Không tải được. Kiểm tra mạng rồi thử lại.')); } };
 const loadRest = async () => { for (const x of EI.parts || []) await loadPart(x).catch(() => {}); EI.allIn = true; if (S.cur.v === 'sents') ssPaint(); else if (S.cur.v === 'frames' && !($('#frt') && $('#frt').value)) keep(); };
 function boot() {
-  EI.index(); EI.load(); S = EI.S; if (EI.dropOldLessons()) EI.save(); EI.audio.init();
+  EI.index(); EI.load(); S = EI.S; if (EI.dropOldLessons() + EI.mendTold()) EI.save(); EI.audio.init();
   const c = S.cur || {}; // reopen exactly where the learner left off
   if ((c.v === 'reading' && c.rid && !EI.rById(c.rid)) || (c.v === 'grammar' && c.gid && !EI.gById(c.gid)) || (c.v === 'vocab' && c.w && !EI.W[c.w]) || (c.v === 'listen' && !EI.tById(c.tr)) || !c.v) S.cur = { v: 'today' };
   render(); loadRest();

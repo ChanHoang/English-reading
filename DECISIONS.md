@@ -1329,3 +1329,9 @@ Yêu cầu của chủ dự án và cách làm:
 - A2: a2-p1-13, a2-p2-06, 07, 08, 10, 14, 16, 22, 23, 26. B1: b1-p1-35, 38, 45. Chọn theo một phép đo mới: đoạn nào có hơn một phần tám số chữ là từ mục tiêu thì thường là đoạn viết ra chỉ để nhét từ (hay gặp nhất ở đoạn cuối bài).
 - Dữ kiện chỉ lấy từ bản cũ và ghi chú nguồn của bài. Câu hỏi nào hỏi điều không còn trong bài thì sửa câu hỏi theo bài mới (a2-p1-13, a2-p2-08).
 - Sửa câu kể lại của a2-p1-04: vụ kiện kết thúc bằng thỏa thuận, không phải bằng phán quyết của tòa.
+
+## 144. v0.63: sửa lỗi mất tiến độ của các bài được kể lại (2026-12-26)
+
+- **Lỗi của v0.58–v0.62:** công cụ kể lại đánh dấu 50 bài bằng `rev: 2`, nghĩa là “đã thay chuyện khác”, nên ứng dụng coi bài đã học là chưa học (mất dấu “done”, điểm và thẻ sự kiện; từ và lịch ôn không mất). Kể lại cùng một chuyện không được làm mất tiến độ.
+- Nay dùng trường riêng `told`. Bài đã học giữ nguyên trạng thái và có lời mời “Read the new telling” ở trang cuối bài.
+- Bài Pass 1 lỡ bị xóa được khôi phục một lần: từ chỉ vào lịch ôn khi học xong bài, nên nếu mọi từ của bài đã có trong lịch và phần lớn vào cùng một ngày thì bài được đánh dấu xong vào ngày đó. Điểm Practice của bài đó không khôi phục được.

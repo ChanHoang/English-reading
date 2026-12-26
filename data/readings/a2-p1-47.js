@@ -11,7 +11,7 @@ term|n|/tɜːrm/|a word or a group of words with a special meaning; also a part 
 `);
 
 EI.reading({
-  id: 'a2-p1-47', level: 'A2', pass: 1, n: 47, rev: 2,
+  id: 'a2-p1-47', level: 'A2', pass: 1, n: 47, told: 1,
   title: 'Eleven Days of Snow and Ice',
   image: { q: '1924 Winter Olympics Chamonix', auto: true },
   topic: 'sport', era: '1924', year: 1924, region: 'France',

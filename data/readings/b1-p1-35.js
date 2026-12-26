@@ -18,7 +18,7 @@ view~v|v|/vjuː/|to think about somebody or something in a particular way; also 
 whatever|determiner, pronoun|/wətˈevər/|any or every thing; it does not matter what|{Whatever} the result, we must report it.|whatever happens; whatever you want|bất cứ điều gì, dù thế nào|2||
 `);
 EI.reading({
-  id: 'b1-p1-35', level: 'B1', pass: 1, n: 35, rev: 2,
+  id: 'b1-p1-35', level: 'B1', pass: 1, n: 35, told: 1,
   title: 'The Boy Who Ran With the Ball',
   image: { q: 'William Webb Ellis rugby plaque', auto: true },
   topic: 'sport', era: '1823–1871', year: 1823, region: 'England',

@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p2-16', level: 'A2', pass: 2, n: 16, rev: 2,
+  id: 'a2-p2-16', level: 'A2', pass: 2, n: 16, told: 1,
   title: 'The Volcano and the Monster',
   image: { q: 'Tambora volcano caldera', auto: true },
   topic: 'nature', era: '1815–1818', year: 1815, region: 'Indonesia & Switzerland',

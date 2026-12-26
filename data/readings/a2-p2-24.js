@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p2-24', level: 'A2', pass: 2, n: 24, rev: 2,
+  id: 'a2-p2-24', level: 'A2', pass: 2, n: 24, told: 1,
   title: 'Puffing Billy',
   image: { q: 'Hubert Cecil Booth', auto: true },
   topic: 'engineering', era: '1901–1902', year: 1901, region: 'England',

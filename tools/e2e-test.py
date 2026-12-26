@@ -386,6 +386,17 @@ with sync_playwright() as pw:
       const nu = old(); nu.lessons[id].rev = r.rev; EI.importState({ state: nu }, 'merge'); const c = EI.lessonDone(id) && !!EI.S.scores[id] && EI.dropOldLessons() === 0;
       const back = JSON.parse(keep); Object.keys(back).forEach(k => { EI.S[k] = back[k]; }); return [n, a, b, c]; }""")
     ok('A replaced story is not studied yet; a copy from another device cannot bring the old one back', rv == [1, True, True, True])
+    # ---- a story told again (told) keeps its progress; a lesson that v0.58-v0.62 dropped by mistake comes back from its words
+    tv = p.evaluate("""() => {
+      const keep = JSON.stringify(EI.S), xs = EI.R.filter(x => x.told && x.pass === 1), [a, b, c] = xs, T = EI.today();
+      xs.forEach(r => { delete EI.S.lessons[r.id]; EI.focus(r).forEach(w => { delete EI.S.words[w]; }); }); EI.S.facts = EI.S.facts.filter(id => !xs.some(r => r.id === id));
+      EI.S.lessons[a.id] = { stage: 'done', pst: 'done', doneDay: T - 9, added: {}, miss: {} };
+      EI.focus(b).forEach(w => { EI.enroll(w, T); EI.S.words[w].first = T - 5; }); EI.focus(c).slice(0, 4).forEach(w => EI.enroll(w, T));
+      delete EI.S.settings.toldFix; const n = EI.dropOldLessons(), m = EI.mendTold(), again = EI.mendTold();
+      const out = [n, m, again, EI.lessonDone(a.id), (EI.S.lessons[b.id] || {}).doneDay === T - 5 && EI.S.facts.includes(b.id), !EI.S.lessons[c.id], EI.oldTelling(a), EI.oldTelling(b)];
+      EIui.go({ v: 'reading', level: a.level, rid: a.id }); const card = !!document.querySelector('#newtell'); document.querySelector('#newtell [data-a=stage]').click(); out.push(card, EI.S.lessons[a.id].stage === 'read', !EI.oldTelling(a), EI.lessonDone(a.id));
+      const back = JSON.parse(keep); Object.keys(back).forEach(k => { EI.S[k] = back[k]; }); EI.save(); return out; }""")
+    ok('A story told again keeps its progress and offers the new telling once', tv == [0, 1, 0, True, True, True, True, True, True, True, True, True])
     p.evaluate("() => EIui.go({v:'progress'})"); p.wait_for_selector('#p-score')
     pv = p.locator('#p-score tr').count() >= 2 and p.locator('#p-cover .lvp').count() == 3 and p.locator('#p-cover .segs span').count() == 9
     tb = lambda t: p.click(f'[data-a=proTab][data-t={t}]')

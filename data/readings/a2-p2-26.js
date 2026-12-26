@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p2-26', level: 'A2', pass: 2, n: 26, rev: 2,
+  id: 'a2-p2-26', level: 'A2', pass: 2, n: 26, told: 1,
   title: 'Thirty People in a Basement',
   image: { q: 'Lumière Cinématographe', auto: true },
   topic: 'culture', era: '1895', year: 1895, region: 'France',

@@ -12,7 +12,7 @@ reservation|n|/ˌrezərˈveɪʃn/|an arrangement to keep a table, a seat or a ro
 tire~n|n|/ˈtaɪər/|a ring of soft, strong material, usually filled with air, that fits around the wheel of a car or a bicycle|I need to change a {tire}.|a flat tire; change a tire|lốp xe|2|Chính tả Anh: tyre. tire (v) = làm mệt.|
 `);
 EI.reading({
-  id: 'b1-p1-38', level: 'B1', pass: 1, n: 38, rev: 2,
+  id: 'b1-p1-38', level: 'B1', pass: 1, n: 38, told: 1,
   title: 'A Free Book for Drivers',
   image: { q: 'Michelin Guide 1900', auto: true },
   topic: 'food', era: '1889–today', year: 1900, region: 'France',

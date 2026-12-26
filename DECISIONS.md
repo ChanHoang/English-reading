@@ -1496,3 +1496,9 @@ Yêu cầu của chủ dự án và cách làm:
 
 - Ngày kiểu 1/8 được giải thích ngay dưới câu: người Mỹ hiểu là 8 tháng 1, người Anh và châu Âu hiểu là 1 tháng 8, kèm câu hỏi lại “Do you mean January 8?”. Chỉ hiện khi cả hai số đều dưới 13 và khác nhau.
 - Thêm các kiểu nhờ việc: It'd be great if…, I was hoping to…, We're looking for…, Any chance…, dim 22 has to come down. “I need to check this with my boss” không còn bị coi là lời nhờ.
+
+## 172. v0.91: “Check my text”: thêm khoảng 85 loại lỗi, và thử ngược bằng câu đúng tự viết (2026-12-26)
+
+- Viết năm đoạn mới (hỏi đáp với đồng nghiệp, kể lại chuyện đã đọc, đời thường, email lỗi khuôn, phỏng vấn), xem lỗi nào máy bỏ sót rồi thêm quy tắc: can't send by email → send it by email, the most thing I like → what I like most, nobody hurt → nobody was hurt, have a habit is…, not brave as, cooperate long time, have you ever go, how do you call this…
+- Dòng bắt đầu bằng “A:” hoặc “B:” (hội thoại) nay được đọc như đầu câu.
+- Viết thêm khoảng 170 dòng tiếng Anh đúng, câu ngắn thông dụng, để tìm báo nhầm. Tìm ra và bỏ: “75 bar → bars”, “Do you need help? → need to help”, “She likes work → likes working”, “dimension 12 correct → 12 corrects”, “as if it will rain → as if it rains”. Các dòng này nay nằm trong bài kiểm thử, phải không có nhận xét nào.

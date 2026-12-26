@@ -1351,6 +1351,261 @@ Please take a look and let me know if have any problem.|Please take a look and l
 There is some mistakes in page 3.|There are some mistakes in page 3.
 The value of dimension 8 is wrong, it should to be 12.5.|The value of dimension 8 is wrong, it should be 12.5.
 Thanks for remind me.|Thanks for reminding me.
+Do you want help with your homework? I need your help.|
+Can I have a look? Let me have a try. I had a rest and a drink.|
+We plan work every Monday. They hope for change.|
+I like work that is hard. She likes work. He hates change.|
+My work is hard but I love it. The change was good.|
+Do you need anything? No, I don't need anything else.|
+I forgot my phone at home. She forgot to call me. I forgot about it.|
+He stopped to smoke. He stopped smoking last year.|
+I remember locking the door. Remember to lock the door.|
+She has a cold. She is cold. She had a cold last week.|
+It takes time to learn. It took me an hour to get there.|
+How long does it take to get to the airport?|
+What time does the train leave? When did you arrive?|
+Who called you last night? Who did you call?|
+What happened? What is happening here?|
+I have lived here for ten years. I lived there for ten years.|
+I have been waiting for you since eight o'clock.|
+By the time we arrived, the film had started.|
+I used to smoke. I am used to working at night. It is used to measure holes.|
+This tool is used for cutting. We use it to cut plastic.|
+He asked me where I lived. She asked if I was free.|
+Tell me what you need. I know what he wants. I don't know where she is.|
+Could you tell me where the station is?|
+There is a lot of traffic today. There are a lot of cars.|
+There used to be a cinema here. There will be a meeting tomorrow.|
+Neither of us knows the answer. Both of them are engineers.|
+Each of the parts has a number. One of my friends lives in Hue.|
+A number of people were late. The number of people is growing.|
+The news is good. Physics is hard. My trousers are new.|
+The police are here. The team is good. The staff are friendly.|
+Ten minutes is enough. Fifty dollars is a lot. Two kilometers is not far.|
+He is taller than me. She is the tallest in the class. It is much better now.|
+The more you read, the better you write.|
+It was so hot that we stayed inside. It was such a hot day.|
+She is too young to drive. He is old enough to vote.|
+I would rather stay at home. You had better go now.|
+I look forward to seeing you. I look forward to your reply.|
+I am looking for my keys. Look at this. She looks after her mother.|
+He is good at math. She is interested in art. They are afraid of dogs.|
+It depends on the weather. I agree with you. I agree to go.|
+Listen to me. He listened to the radio. She heard a noise.|
+I went home early. I went to work by bus. I go to bed at ten.|
+In the morning, at night, on Monday, in July, in 2020, at noon.|
+I will call you when I get home. If it rains, we will stay home.|
+If I were you, I would go. If I had known, I would have told you.|
+I wish I had more time. I wish you were here.|
+Let's go. Let me see. Let him try. Make him stop. Help her carry it.|
+I saw him leave. I heard her sing. I saw them playing football.|
+I want you to come. I'd like you to check this. I told him not to go.|
+He made me laugh. She let me go. They got him to sign.|
+Having finished the work, he went home. Being tired, I slept.|
+The book I bought is good. The man who called is my boss.|
+The house where I live is small. The day when we met was cold.|
+He works hard. He hardly works. It is hard work.|
+I am late. He came late. I have not seen him lately.|
+Everyone is here. Nobody knows. Somebody has taken my pen. Is anyone there?|
+I have some money. I don't have any money. Do you have any money?|
+I have few friends. I have a few friends. There is little water. There is a little water.|
+Most people like music. Most of the people here are young.|
+All of the parts are good. All parts are good. All day long.|
+Another day, another problem. The other day I saw him. Others said no.|
+He hurt himself. She did it herself. They help each other.|
+It's mine. This is a friend of mine. Is this yours?|
+I live on the third floor. The meeting is at 3 pm on Friday.|
+He arrived in Hanoi. She arrived at the station. They got home.|
+I have already eaten. Have you eaten yet? I haven't eaten yet. I just ate.|
+She said she was tired. He said he would come. They told us they were busy.|
+The parts were measured yesterday. The report has been sent. It is being checked.|
+The mold will be ready soon. It must be cleaned. It should have been done.|
+It might rain. You should see a doctor. You must not smoke here. You don't have to pay.|
+Shall we go? Would you like some tea? Would you mind waiting?|
+How about lunch? What about you? Why not? Why don't we ask him?|
+What a day! How nice! Good luck! Well done! Take care!|
+My name is Kai and I am a quality engineer. I work for a plastics company in Vietnam.|
+I have worked there for five years. My job is to measure parts and write reports.|
+I start work at eight and finish at five. I sometimes work overtime.|
+Every morning I check my email and plan my day. Then I go to the measuring room.|
+I use a coordinate measuring machine, a caliper and a micrometer.|
+The machine is accurate, but it needs to be calibrated every year.|
+Last week we received ten samples from the new mold. Two of them were out of tolerance.|
+I told the mold maker about the problem, and he said he would fix it.|
+He changed the core pin and we ran another trial on Thursday.|
+This time all the parts were within tolerance, so we sent the report to the customer.|
+The customer was happy with the result and approved the parts.|
+My English is not very good yet, but I am trying to improve it.|
+I read one story every day and write down the new words.|
+At the weekend I play football with my friends or visit my parents.|
+My parents live in the countryside, about fifty kilometers from the city.|
+They grow rice and keep chickens. My mother is a great cook.|
+I am married and have two children. My daughter is six and my son is three.|
+In the evening we have dinner together and talk about our day.|
+After dinner I help my wife wash the dishes, and then I study for an hour.|
+I am studying mechanical engineering part-time. It is hard, but I enjoy it.|
+Next year I will graduate. I hope to get a better job after that.|
+Dear John, thank you for your email. I have checked the drawing and have two questions.|
+First, is the tolerance of dimension 12 correct? It looks very tight for this material.|
+Second, could you confirm which datum we should use for the position of the holes?|
+Please let me know if you need any more information.|
+Attached is the FAI report for the T2 samples. All dimensions are within tolerance except dimension 7.|
+Dimension 7 is 0.03 mm above the upper limit. We plan to reduce the packing pressure.|
+The next trial is planned for January 8. We will send you the new report the day after.|
+I apologize for the late reply. I was on leave last week.|
+We would appreciate it if you could reply by the end of the day.|
+The hole is too small because the pin is worn. We will replace the pin tomorrow.|
+The parts shrink as they cool, so the mold must be slightly larger than the part.|
+We measured each part three times and used the average.|
+The surface is rough, and you can see a line where the two halves of the mold meet.|
+If you heat the plastic too much, it burns. If you cool it too fast, it warps.|
+Your order has been shipped. You should receive it within three days.|
+Can you hear me? Sorry, you are on mute. Let me share my screen.|
+Could you speak more slowly, please? I didn't catch the last part.|
+That sounds good. Let's meet again on Monday at ten.|
+I'm afraid I can't join the meeting because I have another one at the same time.|
+What do you think about the new design? I think it is better than the old one.|
+We ran out of material, so we had to stop the machine.|
+The supplier promised to deliver on Tuesday, but the truck broke down.|
+Nobody told me that the drawing had changed.|
+We found the cause: the sensor was dirty. After we cleaned it, the machine worked again.|
+I'm not sure. Let me check and get back to you this afternoon.|
+It rained all night, and the road to the factory was flooded.|
+She has been our manager since 2019. Before that, she was an engineer.|
+He speaks English well because he lived in Australia for two years.|
+You can find the file in the shared folder. The password is the same as before.|
+The idea is simple: keep it clean. The problem is that we have no time.|
+What matters is the result. What I want is a quiet place.|
+It is important to be on time. It is important that he be told.|
+There is nothing to do. There is no one here. There is something wrong with it.|
+I have a lot to do. She has nothing to say. We have work to do.|
+The best way to learn is to read. The first thing to do is to call them.|
+He is the one who did it. That is why I came. This is how it works.|
+Not only is it cheap, but it is also good.|
+He neither smokes nor drinks. Either you or I am wrong.|
+The faster we work, the sooner we finish.|
+As soon as he comes, I will tell him. Until then, wait here.|
+Even though it was late, he kept working. In spite of the rain, we went out.|
+Because of the rain, the match was canceled. Due to an error, the parts were scrapped.|
+He asked for help. She asked me for money. They asked for more time.|
+I paid for lunch. She paid the bill. He paid me back.|
+I borrowed a pen from her. She lent me a pen. He gave it back to me.|
+He explained the problem to me. She described the plan to us.|
+They discussed the plan. We talked about the plan. He mentioned the plan.|
+We entered the room. He married a teacher. She left the house. I reached the top.|
+He is married to a nurse. She got married in May. They have been married for years.|
+I am used to cold weather. He got used to it. She used to live here.|
+I was born in 1995. She was born on a farm. They were born in Hue.|
+The car needs washing. The house needs a new roof. My hair needs cutting.|
+I had my hair cut. We had the car repaired. He got his phone stolen.|
+He is said to be rich. It is said that he is rich. She is supposed to be here.|
+She seems tired. He looks happy. It smells good. The soup tastes salty. I feel fine.|
+You look like your father. It looks as if it will rain.|
+I can't help laughing. It is no use crying. It is worth reading.|
+I spent two hours cleaning. She spent all her money on clothes.|
+He was busy writing. They had trouble finding it. I have difficulty sleeping.|
+Let me know if there is anything I can do. Feel free to ask.|
+Does he know? Did she say anything? Has it stopped? Had they met before?|
+Isn't it great? Didn't you know? Won't you come in? Aren't they late?|
+You are coming, aren't you? He left, didn't he? She can't swim, can she?|
+So do I. Neither did she. Me too. I think so. I hope not.|
+In my opinion, it is a mistake. As far as I know, he is honest.|
+On the one hand, it is cheap. On the other hand, it breaks easily.|
+First of all, thank you all. In fact, he was right. After all, we are friends.|
+He ran out of the room. She jumped over the wall. They walked along the river.|
+Put on your coat. Turn off the light. Turn it off. Pick it up. Take them off.|
+The accident happened at night. It happened to me. What happened to him?|
+Two thirds of the parts passed. Half of the team is new. A quarter of an hour.|
+Five hundred people came. Hundreds of people came. Two million dollars were lost.|
+A ten-year-old boy won. He is ten years old. It is a two-hour film. It lasted two hours.|
+The United States is large. He comes from the Netherlands. We flew over the Alps.|
+He plays the piano. They play tennis. She is at home. He went to prison. I had breakfast.|
+I read the news on the internet. She is on the phone. It is on TV. It was on the radio.|
+I bought it online. She lives abroad. He went downstairs. Come here. Go there. Go back home.|
+He died in 1950. He has been dead for years. The plants are dying. Death came quickly.|
+The bread rose. He raised his hand. Prices rise. They raise cows. The sun rises in the east.|
+I lay on the bed. She laid the book down. Lie down. He lied to me. The city lies on a river.|
+Do you need help?|
+They do not need help with that.|
+The parts in the box only have two holes.|
+The most important of all is safety.|
+My first priority is quality.|
+We need work.|
+Do you need repair?|
+I need rest.|
+We need change.|
+We need help from you.|
+We need help to finish.|
+He needs help with English.|
+I need work with him.|
+Thank for remind me.|Thank you for reminding me.
+The holding pressure rose from 40 to 60 bar.|
+We found that 3 of 20 parts have sink mark at the boss.|We found that 3 of 20 parts have sink marks at the boss.
+We think the reason is holding pressure not enough.|We think the reason is that the holding pressure is not enough.
+The time for modify is about 5 working days.|The time needed to modify is about 5 working days.
+The position is shown by red circle.|The position is shown by a red circle.
+I am writing you to ask about the status of PO 4521.|I am writing to ask about the status of PO 4521.
+We didn't receive any response from you since last week.|We haven't received any response from you since last week.
+Please help to priority this order.|Please help to prioritize this order.
+Please prepare forklift to unload.|Please prepare a forklift to unload.
+We will send you 8D report no later than Friday.|We will send you the 8D report no later than Friday.
+Hope we can cooperate long time with your company.|Hope we can cooperate for a long time with your company.
+Why you want to change your job?|Why do you want to change your job?
+A: Why you want to change your job?|A: Why do you want to change your job?
+I want to find new challenge.|I want to find new challenges.
+Where are you come from?|Where do you come from?
+My team has 6 people, include 2 women.|My team has 6 people, including 2 women.
+Sometimes I work overtime to 8 pm.|Sometimes I work overtime until 8 pm.
+Have you ever go to China?|Have you ever been to China?
+Yes, I have gone there one time for training.|Yes, I have been there once for training.
+Who is the man stand next to the machine?|Who is the man standing next to the machine?
+How do you call this in English?|What do you call this in English?
+The meeting don't start yet.|The meeting hasn't started yet.
+He jump to the river to save a child.|He jumped into the river to save a child.
+The story teaches me never give up.|The story teaches me never to give up.
+The author writes it very easy to understand.|The author writes it in a way that is very easy to understand.
+The ship hit an iceberg and sink after two hours.|The ship hit an iceberg and sank after two hours.
+Nobody believed him at first time.|Nobody believed him at first.
+If I were him, I will do the same thing.|If I were him, I would do the same thing.
+I am not brave as him.|I am not as brave as him.
+At the end of story, she smiled.|At the end of the story, she smiled.
+They lived happy with their children.|They lived happily with their children.
+The bridge was collapse because of the wind.|The bridge collapsed because of the wind.
+Luckily, nobody hurt.|Luckily, nobody was hurt.
+Everybody said that he is crazy.|Everybody said that he was crazy.
+She was the first woman who fly across the ocean.|She was the first woman to fly across the ocean.
+I know that coffee come from Ethiopia.|I know that coffee comes from Ethiopia.
+I found it in internet.|I found it on the internet.
+The most thing I like is the ending.|What I like most is the ending.
+I smile all the day.|I smile all day.
+This is so important with our life.|This is so important in our life.
+I speak English with myself.|I speak English to myself.
+We have a habit is drink iced tea.|We have a habit of drinking iced tea.
+I go supermarket with my wife.|I go to the supermarket with my wife.
+It cost me 5 millions.|It cost me 5 million.
+My mother cooks very good.|My mother cooks very well.
+We are perfect couple.|We are a perfect couple.
+My son likes dinosaur.|My son likes dinosaurs.
+The street in front of my house was flood.|The street in front of my house was flooded.
+I think learn English need time.|I think learning English needs time.
+We can not good after one month.|We can not be good after one month.
+What surprise me most is his age.|What surprises me most is his age.
+I will follow 3D file.|I will follow the 3D file.
+In the drawing have two holes at the bottom.|In the drawing, there are two holes at the bottom.
+I will come back to you at 1 pm.|I will get back to you at 1 pm.
+The file is too heavy, I can't send by email.|The file is too heavy, I can't send it by email.
+If you can't open, please tell me.|If you can't open it, please tell me.
+The value 0.12 is mistake.|The value 0.12 is a mistake.
+No worry, I will handle it.|No worries, I will handle it.
+You don't need worry about that.|You don't need to worry about that.
+I just send you the video.|I just sent you the video.
+Please watch and give me your idea.|Please watch and tell me what you think.
+It took me whole morning to find the reason.|It took me the whole morning to find the reason.
+I am studying it at night class.|I am studying it in a night class.
+Turning, milling and drilling is three basic methods.|Turning, milling and drilling are three basic methods.
+The most important in measurement is to choose the right datum.|The most important thing in measurement is to choose the right datum.
+If the datum is wrong, everything will wrong.|If the datum is wrong, everything will be wrong.
+After graduate, I want to work for a foreign company.|After graduating, I want to work for a foreign company.
 Do you know why the result are different?|Do you know why the result is different?
 Maybe because of the part was not cooled enough.|Maybe because the part was not cooled enough.
 Have a nice weekend and see you on next Monday!|Have a nice weekend and see you next Monday!

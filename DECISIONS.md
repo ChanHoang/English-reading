@@ -1357,3 +1357,9 @@ Yêu cầu của chủ dự án và cách làm:
 - Mô phỏng một người học mỗi ngày một chuyện và ôn 30 từ: cách cũ dồn 267 từ “đến hạn” sau hai tuần và 561 từ sau bốn tháng, vì mọi từ mới đều đến hạn ngay hôm đó và lần gặp lại trong chuyện khác không được tính. Con số lớn chỉ làm nản, mà phần lớn từ đó người học vừa mới viết đúng trong bài.
 - Nay: từ viết đúng ngay lần đầu ở Learn words quay lại sau một đến ba ngày; từ sai mới được hỏi lại ngay hôm đó. Ở Pass 2, viết đúng một từ cũ trong bài được tính là một lần ôn. Chỉ đọc gặp thì lùi ngày ôn (giữ nguyên bậc); từ phải bấm tra nghĩa thì quay lại sớm. Gặp quá sớm so với ngày hẹn thì không tăng bậc. Từ của bốn chuyện sắp tới được nhường chỗ vì chuyện sẽ nhắc lại.
 - Cũng mô phỏng đó: sau bốn tháng còn 182 từ đến hạn (trước 561); với nhịp hai ngày một chuyện, lịch ôn sạch sau tám tháng. Thẻ ở Today nói “15 từ nên gặp lại hôm nay” thay cho tổng số từ đến hạn. Số ngày ôn chuẩn (1, 3, 7, 14, 30, 60, 120) không đổi.
+
+## 149. v0.68: chọn cấp của chuyện mỗi ngày, để bài đang dở sang bên (2026-12-26)
+
+- Trước đây Today đi hết 142 chuyện A2 rồi mới tới B1, không có cách nào đổi. Nay Settings → Study có **Stories on Today**: cả lộ trình, chỉ một cấp, hoặc hai cấp xen kẽ (A2 và B1, B1 và B2). Mặc định không đổi.
+- Khi đã xong từ 12 chuyện của một cấp và tám chuyện gần nhất đạt trung bình từ 85%, Today mời thử một chuyện ngắn của cấp trên. Đây là lời mời, không phải bài thi xếp lớp; “Not now” thì tám chuyện sau mới hỏi lại.
+- Bài mở ra rồi bỏ dở từng nằm mãi ở đầu Today. Nút **Để sau** đưa bài đó sang bên; mở lại thì tiếp tục từ chỗ dừng.

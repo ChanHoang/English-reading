@@ -198,9 +198,11 @@ function vToday() {
     const r = EI.rById(ls.id), L = S.lessons[r.id], step = L && ls.resume ? { predict: 0, learn: 0, drill: 0, read: 1, gram: 2, practice: 3, write: 3 }[L.stage] : -1;
     h += '<section class="card today">' + big(r) + '<div class="tt"><p class="eyebrow">' + (ls.again ? 'Read again' : ls.resume ? 'Continue your story' : 'Today’s story') + ' · ' + r.level + ' · ' + esc(r.era) + '</p><h2>' + esc(r.title) + '</h2><p class="def">' + esc(r.predict.q) + '</p>' +
       (ls.again ? '<p class="vi">Bài có điểm thấp nhất của bạn; đọc lại và làm lại phần Practice.</p>' : ls.resume ? '<ol class="steps4">' + STAGES.map((x, i) => '<li class="' + (i < step ? 'ok' : i === step ? 'on' : '') + '">' + x[1] + '</li>').join('') + '</ol>' : '') +
-      '<div class="rowg"><button class="btn primary" data-a="start">' + ic('play') + (ls.resume ? 'Continue' : 'Start') + '</button>' + (ls.resume || ls.again ? '' : '<button class="btn ghost" data-a="known" data-id="' + r.id + '">Tôi biết chuyện này rồi</button>') + '</div></div></section>';
+      '<div class="rowg"><button class="btn primary" data-a="start">' + ic('play') + (ls.resume ? 'Continue' : 'Start') + '</button>' + (ls.resume ? '<button class="btn ghost" data-a="aside" data-id="' + r.id + '">Để sau</button>' : ls.again ? '' : '<button class="btn ghost" data-a="known" data-id="' + r.id + '">Tôi biết chuyện này rồi</button>') + '</div></div></section>';
   } else h += '<section class="card"><h2>' + (ls ? 'Today’s grammar' : 'Nothing new to study') + '</h2>' + (ls ? '<p class="def">' + esc(ls.title) + '</p><div class="rowg"><button class="btn primary" data-a="start">' + ic('play') + 'Start</button></div>' : '<p class="vi">Bạn đã học hết nội dung hiện có.</p>') + '</section>';
   if (p.dueAll) h += '<section class="card due"><p><b>' + p.rev.length + ' từ nên gặp lại hôm nay.</b> <span class="vi">Đây là những từ dễ quên nhất lúc này' + (p.dueAll > p.rev.length ? '; các từ khác sẽ trở lại trong những chuyện sau' : '') + '. Chúng cũng được hỏi ở cuối bài đọc.</span></p>' + (p.rev.length ? '<button class="btn" data-a="review">Review now (' + p.rev.length + ')</button>' : '') + '</section>';
+  const up = !(ls && ls.resume) && EI.readyUp();
+  if (up) h += '<section class="card" id="readyup"><h2>You may be ready for ' + up.up + '</h2><p class="vi">Tám chuyện ' + up.lv + ' gần nhất của bạn đạt trung bình ' + up.avg + '%. Thử một chuyện ' + up.up + ' ngắn: nếu vừa sức, bạn có thể để hai cấp xen kẽ; nếu thấy nặng, cứ đi tiếp ' + up.lv + '. Đổi lại lúc nào cũng được trong Settings.</p><div class="rowg"><button class="btn" data-a="openR" data-id="' + up.next.id + '">Try: ' + esc(up.next.title) + '</button><button class="btn" data-a="pathSet" data-p="' + up.lv + '+' + up.up + '">' + up.lv + ' and ' + up.up + ' in turn</button><button class="btn ghost" data-a="upLater" data-n="' + (up.n + 8) + '">Not now</button></div></section>';
   const ct = EI.curTrail(), cn = ct && EI.trailNext(ct);
   if (ct && !(ls && ls.resume)) h += '<section class="shelf"><h2>Your trail: ' + esc(ct.q) + '</h2>' + cover(cn, { tr: ct.id, over: ct.title + ' · ' + EI.trailDone(ct) + ' of ' + ct.S.length + ' read', text: (ct.S.find(x => x[0] === cn.id) || [])[1] }) + '<div><button class="btn ghost small" data-a="trail" data-id="' + ct.id + '">See the trail</button></div></section>';
   if (ls && ls.kind === 'reading' && !ls.again) {   // two more stories to choose from, on other topics when there are any
@@ -1115,6 +1117,7 @@ function scoreCard(r) {
 }
 function vLesson(r) {
   const L = S.lessons[r.id] || (S.lessons[r.id] = { stage: 'predict', pi: 0, q: null, added: {}, miss: {}, start: EI.today(), rev: r.rev, told: r.told });
+  if (L.aside) { L.stage = L.aside; delete L.aside; }   // put aside on Today: it goes on where it stopped
   if (S.cur.tr && !L.tr) L.tr = S.cur.tr;   // the learner follows this trail: Today shows its next story
   if (L.q && (!L.sc || !L.res || L.qv !== 3 || L.q.some(x => typeof x === 'number'))) { newTest(r, L); if (L.stage === 'practice') L.pi = 0; }   // older test formats (before v0.10.5) start again in the new, shorter form   // progress saved by an older version (one question per page)
   const sKey = { predict: 'learn', learn: 'learn', drill: 'learn', read: 'read', gram: 'gram', practice: 'practice', write: 'practice', done: 'practice' }[L.stage];
@@ -1335,7 +1338,7 @@ A.wShow = () => { const L = S.lessons[S.cur.rid]; L.text = $('#wr').value; L.sho
 A.finishLesson = () => {
   const r = EI.rById(S.cur.rid), L = S.lessons[r.id], t = EI.today();
   [L.said, L.text].forEach(x => { if ((x || '').trim()) S.sentences.push({ en: x.trim(), kind: 'written', d: t, src: r.title }); }); delete L.said;
-  L.stage = L.pst = 'done'; delete L.ws; delete L.cue; L.doneDay = t; S.lastKind = 'reading';
+  L.stage = L.pst = 'done'; delete L.ws; delete L.cue; L.doneDay = t; L.at = Date.now(); S.lastKind = 'reading';
   EI.lessonWords(r, L);
   if (!S.facts.includes(r.id)) S.facts.push(r.id);
   EI.log('l', 1); EI.log('w', r.wc); EI.save(); render(); $('#main').scrollTop = 0;
@@ -2077,6 +2080,9 @@ function vProgress() {
     ({ overview: overHTML, collection: collHTML, grammar: () => gramMap() + errHTML(), words: wordsHTML, writing: writeHTML }[tab] || overHTML)() + '</div>';
 }
 A.proTab = d => go({ v: 'progress', tab: d.t });
+A.aside = d => { const L = S.lessons[d.id]; if (L) { L.aside = L.stage; L.stage = 'predict'; EI.save(); render(); toast('Put aside. It will go on where you stopped.'); } };
+A.pathSet = d => { S.settings.path = d.p; EI.save(); render(); toast('Today now takes stories from ' + d.p.replace('+', ' and ') + ' in turn. You can change this in Settings.'); };
+A.upLater = d => { S.settings.upAsk = +d.n; EI.save(); render(); };
 function overHTML() {
   const t = EI.today(), D = S.days, cov = EI.cover().filter(c => c.readings), wk = { days: 0, t: 0, r: 0, l: 0, w: 0, a: 0 }, all = { w: 0, a: 0, t: 0 }, mins = s => Math.round(s / 60);
   for (const d in D) { all.w += D[d].w; all.a += D[d].a; all.t += D[d].t; if (d > t - 7) { if (D[d].r || D[d].l || D[d].t > 60) wk.days++; for (const k of ['t', 'r', 'l', 'w', 'a']) wk[k] += D[d][k]; } }
@@ -2152,7 +2158,7 @@ function vSettings() {
   const st = S.settings, sel = (id, opts, cur) => '<select id="' + id + '">' + opts.map(o => '<option value="' + esc(o[0]) + '"' + (String(cur) === String(o[0]) ? ' selected' : '') + '>' + esc(o[1]) + '</option>').join('') + '</select>';
   let h = '<div class="ph"><h1>Settings</h1></div>';
   h += '<section class="card" id="s-look"><h2>Display</h2><label class="f">Theme' + sel('set-theme', [['system', 'Follow the device'], ['light', 'Light'], ['sepia', 'Paper (sepia)'], ['dark', 'Dark']], st.theme) + '</label><label class="f">Text size' + sel('set-fs', [[0.9, 'Small'], [1, 'Normal'], [1.15, 'Large'], [1.3, 'Extra large']], st.fs) + '</label><p class="vi">Chế độ đọc tập trung (Focus) bật ngay trong bài đọc.</p></section>';
-  h += '<section class="card" id="s-study"><h2>Study</h2><label class="f">Reviews per day, at most' + sel('set-cap', [[8, '8 (about 2 min)'], [15, '15 (about 5 min)'], [25, '25 (about 8 min)'], [40, '40 (about 12 min)'], [9999, 'No limit']], st.cap) + '</label><p class="vi">Giới hạn này giữ cho lượt ôn không lấn bài học. Khi nghỉ lâu, lượng ôn dồn lại được chia ra nhiều ngày, ưu tiên từ sắp quên nhất.</p></section>';
+  h += '<section class="card" id="s-study"><h2>Study</h2><label class="f">Stories on Today' + sel('set-path', [['', 'The whole path, A2 first'], ['A2', 'Only A2'], ['A2+B1', 'A2 and B1 in turn'], ['B1', 'Only B1'], ['B1+B2', 'B1 and B2 in turn'], ['B2', 'Only B2']], st.path || '') + '</label><p class="vi">Chọn cấp của chuyện được gợi ý mỗi ngày. Trong Reading bạn vẫn mở được mọi chuyện ở mọi cấp.</p><label class="f">Reviews per day, at most' + sel('set-cap', [[8, '8 (about 2 min)'], [15, '15 (about 5 min)'], [25, '25 (about 8 min)'], [40, '40 (about 12 min)'], [9999, 'No limit']], st.cap) + '</label><p class="vi">Giới hạn này giữ cho lượt ôn không lấn bài học. Khi nghỉ lâu, lượng ôn dồn lại được chia ra nhiều ngày, ưu tiên từ sắp quên nhất.</p></section>';
   h += '<section class="card" id="s-audio"><h2>Audio</h2><p class="audiolabel">Current source: ' + esc(EI.audio.label()) + '</p>' + (EI.audioIndex && !EI.inlined ? '<label class="f">Voice source' + sel('set-vsrc', [['ai', 'AI voice: Kokoro Heart & Bella (recommended)'], ['browser', 'Browser voice of this device']], st.vsrc || 'ai') + '</label><p class="vi">Giọng AI là file âm thanh tạo sẵn bằng mô hình Kokoro-82M, giống nhau trên mọi máy và nghe được khi mất mạng sau lần nghe đầu. Đây là giọng máy, không phải người thật. Câu bạn tự viết vẫn dùng giọng của trình duyệt.</p>' : '') + '<label class="f">Browser voice (en-US voices on this device)' + sel('set-voice', [['', 'Automatic'], ...EI.audio.voices.map(v => [v.name, v.name])], st.voice) + '</label>' + (EI.inlined || !('caches' in window) ? '' : '<h3>Saved for offline</h3><div class="rowg"><span class="num" id="vsaved"></span><button class="btn small" id="vdel" data-a="voiceDel" hidden>Remove them</button></div><p class="vi">Mỗi câu đã nghe được giữ lại trên máy. Xóa đi thì lần sau tải lại; tiến độ học không bị ảnh hưởng.</p>') + '<h3>Keyboard shortcuts (while reading)</h3><p class="vi">Bấm “Set key” rồi nhấn phím bạn muốn (có thể kèm Ctrl, Alt, Shift). Esc để hủy. Phím chỉ có tác dụng ở bước Read &amp; listen, khi bạn không gõ chữ vào ô nào. Số giây lùi/tiến chọn ngay trên thanh phát.</p>' +
     KEYACT.map(([k, t]) => { const v = (st.keys || {})[k]; return '<div class="mrow keyrow"><span>' + esc(t) + '</span><span class="rowg"><span class="chip num">' + (keyCap === k ? 'Press a key…' : v ? esc(v.label) : 'none') + '</span><button class="btn small' + (keyCap === k ? ' on' : '') + '" data-a="keySet" data-k="' + k + '">Set key</button>' + (v ? '<button class="btn ghost small" data-a="keyClear" data-k="' + k + '">Clear</button>' : '') + '</span></div>'; }).join('') + '<div class="rowg"><button class="btn" data-a="say" data-t="This is the voice you will hear in English Improve.">' + ic('phones') + 'Test the voice</button></div></section>';
   h += '<section class="card" id="s-topics"><h2>Topic mix</h2><p class="vi">Số càng lớn, chủ đề đó càng được gợi ý nhiều. Mặc định: lịch sử 2, mỗi chủ đề khác 1 (lịch sử nhỉnh hơn một chút). Đặt 0 để tạm không gợi ý một chủ đề.</p>' + Object.keys(EI.TOPICS).map(k => '<div class="mrow"><span>' + EI.TOPICS[k] + '</span><input type="number" min="0" max="10" data-topic="' + k + '" value="' + st.topics[k] + '" aria-label="' + EI.TOPICS[k] + ' weight"></div>').join('') + '</section>';
@@ -2311,6 +2317,7 @@ document.addEventListener('change', e => {
   else if (t.id === 'set-theme') { st.theme = t.value; applyTheme(); }
   else if (t.id === 'set-fs') { st.fs = +t.value; applyTheme(); }
   else if (t.id === 'set-cap') st.cap = +t.value;
+  else if (t.id === 'set-path') st.path = t.value;
   else if (t.id === 'set-voice') st.voice = t.value;
   else if (t.id === 'set-vsrc') { st.vsrc = t.value; EI.save(); render(); return; }
   else if (t.id === 'pstep') { st.seek = +t.value; const b = $('[data-a=pBack]'), f = $('[data-a=pFwd]'); if (b) b.textContent = '−' + st.seek + 's'; if (f) f.textContent = '+' + st.seek + 's'; }

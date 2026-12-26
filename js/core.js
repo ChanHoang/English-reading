@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.67';
+EI.VERSION = 'v0.68';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -655,17 +655,32 @@ EI.noteCheck = (text, line) => {
 // the list Today offers: the best next story first, then stories on other topics; stories marked "I know this one" are left out
 EI.skipped = id => !!((EI.S.skip || {})[id] || [])[0];
 EI.setSkip = (id, on) => { (EI.S.skip || (EI.S.skip = {}))[id] = [on ? 1 : 0, Date.now()]; };
+/* Which level Today takes its stories from: '' = the whole path, A2 first; one level; or two levels in turn ('A2+B1'). */
+EI.pathLevel = () => {
+  const p = EI.S.settings.path || '', [a, b] = p.split('+'); if (!b) return a;
+  const last = EI.R.filter(r => (r.level === a || r.level === b) && EI.lessonDone(r.id)).map((r, i) => [EI.S.lessons[r.id].at || EI.S.lessons[r.id].doneDay * 864e5, i, r.level]).sort((x, y) => x[0] - y[0] || x[1] - y[1]).pop();
+  return last && last[2] === a ? b : a;
+};
+/* The last eight stories of a level went very well: offer one story of the next level, once in a while. */
+EI.readyUp = () => {
+  const S = EI.S, p = S.settings.path || '', lv = p.includes('+') || p === 'B2' ? '' : p || (['A2', 'B1'].find(l => EI.R.some(r => r.level === l && !EI.lessonDone(r.id) && !EI.skipped(r.id))) || ''), up = { A2: 'B1', B1: 'B2' }[lv]; if (!up) return null;
+  const done = EI.R.filter(r => r.level === lv && EI.lessonDone(r.id) && S.scores[r.id]).sort((a, b) => S.scores[b.id].d - S.scores[a.id].d || b.n - a.n);
+  if (done.length < 12 || done.length < (S.settings.upAsk || 0)) return null;
+  const avg = Math.round(done.slice(0, 8).reduce((n, r) => n + S.scores[r.id].last, 0) / 8); if (avg < 85) return null;
+  const tries = EI.R.filter(r => r.level === up && EI.lessonDone(r.id)).length, next = EI.R.filter(r => r.level === up && r.pass === 1 && !EI.lessonDone(r.id) && !EI.skipped(r.id)).sort((a, b) => a.est - b.est || a.n - b.n)[0];
+  return next ? { lv, up, avg, next, n: done.length, tries } : null;
+};
 EI.nextReading = () => EI.nextReadings()[0] || null;
 EI.nextReadings = () => {
   const S = EI.S, all = EI.R.filter(r => r.level !== 'CAREER' && !EI.lessonDone(r.id)), left = all.filter(r => !EI.skipped(r.id));   // Career readings are opened from the Career menu, not from Today
   if (!left.length) return [];
-  const first = left[0], pool = left.filter(r => r.level === first.level && r.pass === first.pass);
+  const lv = EI.pathLevel(), ofLv = lv ? left.filter(r => r.level === lv) : [], first = (ofLv.length ? ofLv : left)[0], pool = left.filter(r => r.level === first.level && r.pass === first.pass);
   const done = EI.R.filter(r => EI.lessonDone(r.id)), cnt = {}, W = S.settings.topics;
   done.forEach(r => { cnt[r.topic] = (cnt[r.topic] || 0) + 1; });
   const sum = Object.values(W).reduce((a, b) => a + b, 0) || 1;
   const order = done.slice().sort((a, b) => S.lessons[a.id].doneDay - S.lessons[b.id].doneDay), last2 = order.slice(-2);
   const score = r => (W[r.topic] || 0) / sum - (cnt[r.topic] || 0) / Math.max(1, done.length)
-    - (last2.length === 2 && last2.every(x => x.region === r.region) ? 1 : 0) - ((W[r.topic] || 0) === 0 ? 5 : 0);
+    - (last2.length === 2 && last2.every(x => x.region === r.region) ? 1 : 0) - ((W[r.topic] || 0) === 0 ? 5 : 0) - ((S.lessons[r.id] || {}).aside ? 9 : 0);
   return pool.slice().sort((a, b) => score(b) - score(a) || a.n - b.n);
 };
 // "Meanwhile": the unread story closest in time to this one that happens in another place

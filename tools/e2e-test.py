@@ -376,6 +376,17 @@ with sync_playwright() as pw:
     p.evaluate("() => { const w = Object.keys(EI.S.words)[0]; EI.S.words[w].h = []; EI.S.words[w].step = 0; EI.save(); }")
     p.evaluate("txt => { EI.importState(EI.parseBackup(txt), 'merge'); EI.save(); }", txt)
     ok('Merge keeps the copy with more history', state(p)['words'] == before['words'])
+    pt = p.evaluate("""() => {
+      const keep = JSON.stringify(EI.S), S = EI.S, T = EI.today(), out = [], A2 = EI.R.filter(r => r.level === 'A2' && r.pass === 1);
+      S.lessons = {}; S.scores = {}; S.skip = {}; A2.slice(0, 13).forEach((r, i) => { S.lessons[r.id] = { stage: 'done', pst: 'done', doneDay: T - 14 + i, added: {}, miss: {}, rev: r.rev, told: r.told }; S.scores[r.id] = { last: 90, best: 90, n: 1, parts: { c: [1, 1], w: [1, 1], g: [1, 1] }, d: T - 14 + i }; });
+      EIui.go({ v: 'today' }); out.push(EI.nextReading().level === 'A2', !!document.querySelector('#readyup'));
+      document.querySelector('#readyup [data-a=pathSet]').click(); out.push(EI.nextReading().level === 'B1', !document.querySelector('#readyup'));
+      const b = EI.nextReading(); S.lessons[b.id] = { stage: 'done', pst: 'done', doneDay: T, at: Date.now(), added: {}, miss: {} }; out.push(EI.nextReading().level === 'A2');
+      const n = EI.nextReading(); S.lessons[n.id] = { stage: 'read', added: {}, miss: {}, rev: n.rev, told: n.told }; EIui.go({ v: 'today' }); document.querySelector('[data-a=aside]').click(); out.push(EI.nextReading().id !== n.id, EI.plan().lesson.id !== n.id);
+      EIui.go({ v: 'reading', level: 'A2', rid: n.id }); out.push(S.lessons[n.id].stage === 'read' && !S.lessons[n.id].aside);
+      S.settings.path = 'B2'; delete S.lessons[n.id]; out.push(EI.nextReading().level === 'B2'); delete S.settings.path;
+      const back = JSON.parse(keep); Object.keys(back).forEach(k => { EI.S[k] = back[k]; }); EI.save(); EIui.go({ v: 'today' }); return out; }""")
+    ok('Level of the stories on Today: offered when ready, two levels in turn, one level; a story can be put aside', pt == [True] * 9)
     lw = p.evaluate("""() => {
       const keep = JSON.stringify(EI.S), T = EI.today(), out = [], r = EI.R.find(x => x.pass === 1 && !EI.S.lessons[x.id] && EI.focus(x).every(w => !EI.S.words[w]) && x.S.some(o => o.tk.some(t => t.tg && t.lem && !x.targets.includes(t.lem) && EI.W[t.lem]))), fo = EI.focus(r), S = EI.S;
       const ext = [...new Set(r.S.flatMap(o => o.tk.filter(t => t.tg && t.lem && !r.targets.includes(t.lem) && EI.W[t.lem]).map(t => t.lem)))][0], old = EI.enroll(ext, T - 1); old.first = T - 8; old.step = 3; old.due = T - 1; old.h = [[T - 8, 'A', 'ok']];

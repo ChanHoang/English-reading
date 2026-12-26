@@ -5189,16 +5189,16 @@ EI.imgIndex = {
 },
 "b2-p3-13": {
 "f": "b2-p3-13.webp",
-"v": "272570a5",
-"w": 800,
-"h": 1143,
-"t": "Titelbladet till \"Summa de arithmetica ...\".jpg",
-"by": "Stockholms Universitetsbibliotek from Stockholm, Sweden",
-"lic": "CC BY 2.0",
-"lu": "https://creativecommons.org/licenses/by/2.0",
-"src": "https://commons.wikimedia.org/wiki/File:Titelbladet_till_%22Summa_de_arithmetica_...%22.jpg",
-"q": "Luca Pacioli Summa de arithmetica 1494",
-"tv": "272570a5"
+"v": "677ea57e",
+"w": 960,
+"h": 640,
+"t": "Panoramic view from Montmajour Abbey towards Arles skyline.jpg",
+"by": "Rolf Kranz",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Panoramic_view_from_Montmajour_Abbey_towards_Arles_skyline.jpg",
+"q": "Arles street old town | Arles France old photograph | Arles Van Gogh cafe",
+"tv": "677ea57e"
 },
 "b2-p3-14": {
 "f": "b2-p3-14.webp",

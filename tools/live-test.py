@@ -19,9 +19,10 @@ with sync_playwright() as pw:
         cx.close(); time.sleep(30)
     ok('The site opens with version ' + want, v == want, v + ', %.1f s' % sec)
     p.wait_for_function("() => !!EI.audioIndex", timeout=60000)
-    r = p.evaluate("""async () => { const o = []; for (const r of [EI.R[0], EI.R[7], EI.R[19]]) { let s; for (let i = 0; i < 40 && !s; i++) { try { s = r.S; } catch (e) { await new Promise(z => setTimeout(z, 250)); } }
-      const f = EI.audio.fileFor(s[2].plain), t = performance.now(), x = await EI.audio.grab(f.url), b = await x.arrayBuffer(); o.push([x.url, b.byteLength, Math.round(performance.now() - t)]); } return o; }""")
-    ok('Three sentences could be fetched' + (' from the voice store' if store else ''), all(n > 500 and u.startswith(store or URL) for u, n, ms in r), r)
-    said = p.evaluate("() => new Promise(r => { const t = EI.R[0].S[0].plain; EI.audio.say(t, {}); setTimeout(() => r(!!EI.audio.playing), 5000); })"); ok('A sentence is played with the recorded voice', said, got[-1:])
+    r = p.evaluate("""async () => { const o = []; for (const r of [EI.R[0], EI.R[7], EI.R[19], EI.R[60], EI.R[200]]) { let s; for (let i = 0; i < 40 && !s; i++) { try { s = r.S; } catch (e) { await new Promise(z => setTimeout(z, 250)); } }
+      const y = s.slice(2).find(z => EI.audio.fileFor(z.plain)); if (!y) continue;   /* a story told again waits some minutes for its new voice */
+      const f = EI.audio.fileFor(y.plain), t = performance.now(), x = await EI.audio.grab(f.url), b = await x.arrayBuffer(); o.push([x.url, b.byteLength, Math.round(performance.now() - t)]); } return o; }""")
+    ok('Sentences could be fetched' + (' from the voice store' if store else ''), len(r) >= 3 and all(n > 500 and u.startswith(store or URL) for u, n, ms in r), r)
+    said = p.evaluate("() => new Promise(r => { const t = EI.R[0].S.map(x => x.plain).find(x => EI.audio.fileFor(x)) || EI.R[0].S[0].plain; EI.audio.say(t, {}); setTimeout(() => r(!!EI.audio.playing), 5000); })"); ok('A sentence is played with the recorded voice', said, got[-1:])
     ok('No JavaScript errors', not errs, errs[:3]); b.close()
 sys.exit(1 if bad else 0)

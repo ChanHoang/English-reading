@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p2-04', level: 'A2', pass: 2, n: 4,
+  id: 'a2-p2-04', level: 'A2', pass: 2, n: 4, told: 1,
   title: 'The Glue That Did Not Hold',
   image: { q: 'Post-it notes', auto: true },
   topic: 'work', era: '1968–1980', year: 1968, region: 'USA',
@@ -7,72 +7,72 @@ EI.reading({
   targets: ['colleague', 'boss', 'manager', 'manage', 'assistant', 'secretary', 'conference', 'organization', 'professional', 'suggest', 'suggestion', 'support', 'decision', 'discussion', 'disagree', 'process', 'helpful', 'sort', 'chemistry', 'method', 'use', 'purpose', 'react', 'stupid', 'bit', 'accept'],
   text: [
     [
-      ["Look around any office, and you will probably see small yellow notes on computers, desks and walls.", "Nhìn quanh bất kỳ văn phòng nào, có lẽ bạn sẽ thấy những mẩu giấy nhỏ màu vàng trên máy tính, bàn làm việc và tường."],
-      ["A {manager} writes a short message for her {assistant}, a {secretary} writes a phone number, and a student marks a page in a book.", "Một người quản lý viết lời nhắn ngắn cho trợ lý, một thư ký ghi số điện thoại, và một sinh viên đánh dấu một trang sách."],
-      ["The notes stay where you put them, but you can take them off {easily}.", "Những mẩu giấy dính đúng chỗ bạn đặt, nhưng bạn có thể bóc ra dễ dàng."],
-      ["They started with a mistake in {chemistry}.", "Chúng bắt đầu từ một sai lầm trong hóa học."]
+      ["Look for small yellow notes in any office.", "Hãy tìm những tờ giấy vàng nhỏ ở bất cứ văn phòng nào."],
+      ["They started with a mistake in {chemistry}.", "Chúng bắt đầu từ một sai sót trong hóa học."],
+      ["In 1968, a scientist called Spencer Silver had a plan: he was trying to make a very strong glue.", "Năm 1968, một nhà khoa học tên là Spencer Silver có một kế hoạch: ông đang cố làm ra một loại keo thật chắc."],
+      ["He worked for 3M, a big American {organization} that makes thousands of products, and it was his job.", "Ông làm việc cho 3M, một tổ chức lớn của Mỹ làm ra hàng nghìn sản phẩm, và đó là công việc của ông."],
+      ["But his {method} gave him a different {sort} of glue.", "Nhưng phương pháp của ông lại cho ra một loại keo khác."],
+      ["It was a weak {sort}.", "Đó là loại yếu."],
+      ["It held two pieces of paper together, but you could pull them apart easily, again and again.", "Nó giữ hai mẩu giấy với nhau, nhưng bạn có thể tách ra dễ dàng, hết lần này tới lần khác."],
+      ["Who needs a weak glue?", "Ai cần một loại keo yếu?"]
     ],
     [
-      ["In 1968, Spencer Silver was a scientist at 3M, a big American {organization} that makes thousands of products.", "Năm 1968, Spencer Silver là một nhà khoa học ở 3M, một tổ chức lớn của Mỹ làm ra hàng nghìn sản phẩm."],
-      ["His job was {chemistry}, and he was trying to make a very strong glue.", "Công việc của ông là hóa học, và ông đang cố làm ra một loại keo thật chắc."],
-      ["But his {method} gave him a different {sort} of glue: it was {weak}.", "Nhưng phương pháp của ông lại cho ra một loại keo khác: nó yếu."],
-      ["It held two pieces of paper together, but you could {pull} them apart without tearing them, and the glue worked again and again.", "Nó giữ hai tờ giấy dính với nhau, nhưng bạn có thể kéo chúng ra mà không bị rách, và keo vẫn dính được nhiều lần."],
-      ["Who needs a {weak} glue?", "Ai cần một loại keo yếu?"],
-      ["It looked like a {stupid} mistake.", "Nó trông như một sai lầm ngớ ngẩn."],
-      ["But it is not a {stupid} question, and for about five years, nobody at 3M had a good answer.", "Nhưng đó không phải câu hỏi ngớ ngẩn, và trong khoảng năm năm, không ai ở 3M có câu trả lời hay."]
+      ["It is not a {stupid} question, and for about five years, nobody at 3M had a good answer.", "Đó không phải câu hỏi ngớ ngẩn, và suốt khoảng năm năm, không ai ở 3M có câu trả lời hay."],
+      ["Silver did not stop.", "Silver không dừng lại."],
+      ["He showed the glue to {colleagues=colleague}, and he talked about it at meetings.", "Ông cho đồng nghiệp xem loại keo, và nói về nó trong các cuộc họp."],
+      ["He even {suggested=suggest} a {use} for it: a board for short notices that you could change every day.", "Ông còn gợi ý một công dụng cho nó: một tấm bảng dán thông báo ngắn mà bạn có thể thay hằng ngày."],
+      ["It was not a {stupid} idea, but it never became a product.", "Đó không phải ý tưởng ngớ ngẩn, nhưng nó không bao giờ thành sản phẩm."],
+      ["In a big {organization}, a new idea has to pass many people, and every {manager} needs a reason to {support} it.", "Trong một tổ chức lớn, ý tưởng mới phải qua nhiều người, và quản lý nào cũng cần một lý do để ủng hộ."],
+      ["The glue had no clear {purpose}.", "Loại keo đó không có mục đích rõ ràng."]
     ],
     [
-      ["Silver did not stop.", "Silver không bỏ cuộc."],
-      ["He showed the glue to {colleagues=colleague} and talked about it at meetings and seminars {inside} the company.", "Ông giới thiệu loại keo với đồng nghiệp và nói về nó trong các buổi họp, hội thảo trong công ty."],
-      ["He had a few ideas for its {use}: for example, a {board} for short notices that you could change every day.", "Ông có vài ý tưởng về công dụng của nó: chẳng hạn, một tấm bảng cho các thông báo ngắn mà bạn có thể thay mỗi ngày."],
-      ["But none of his ideas became a product.", "Nhưng không ý tưởng nào trở thành sản phẩm."],
-      ["What {sort} of product could it be?", "Nó có thể là loại sản phẩm gì?"],
-      ["In a big {organization} like 3M, a new idea has to pass many people, so finding a {use} was a slow {process}.", "Trong một tổ chức lớn như 3M, một ý tưởng mới phải qua nhiều người, nên việc tìm công dụng là một quá trình chậm."],
-      ["The glue had no {clear} {purpose}.", "Loại keo chưa có mục đích sử dụng rõ ràng."]
+      ["Then Art Fry, another scientist at 3M, went to one of Silver’s talks.", "Rồi Art Fry, một nhà khoa học khác ở 3M, tới dự một buổi nói chuyện của Silver."],
+      ["Fry had a problem, but it was not a {chemistry} problem.", "Fry có một rắc rối, nhưng không phải rắc rối về hóa học."],
+      ["He was not a {professional} singer, but every week he sang in his church.", "Ông không phải ca sĩ chuyên nghiệp, nhưng tuần nào cũng hát ở nhà thờ."],
+      ["He marked the songs in his book with small pieces of paper, and they often fell out.", "Ông đánh dấu các bài hát trong sách bằng những mẩu giấy nhỏ, và chúng hay rơi ra."],
+      ["In the early 1970s, during a long talk in church, he had an idea.", "Đầu những năm 1970, trong một bài giảng dài ở nhà thờ, ông nảy ra một ý."],
+      ["A {bit} of Silver’s glue could keep the papers in the book!", "Một chút keo của Silver có thể giữ những mẩu giấy trong sách!"],
+      ["Now the weak glue had a {purpose}.", "Giờ loại keo yếu đã có mục đích."]
     ],
     [
-      ["Art Fry, another scientist at 3M, went to one of Silver’s seminars.", "Art Fry, một nhà khoa học khác ở 3M, đã dự một buổi hội thảo của Silver."],
-      ["Fry was not a {professional} singer, but he sang in his church {choir} every week.", "Fry không phải ca sĩ chuyên nghiệp, nhưng tuần nào ông cũng hát trong dàn hợp xướng nhà thờ."],
-      ["He put small pieces of paper in it to mark the songs in his book, and they often fell out.", "Ông kẹp những mẩu giấy nhỏ vào để đánh dấu các bài hát trong cuốn sách, và chúng hay rơi ra."],
-      ["In the early 1970s, during a long talk in church, he had an idea.", "Đầu những năm 1970, trong một bài giảng dài ở nhà thờ, ông nảy ra ý tưởng."],
-      ["A {bit} of Silver’s glue could keep the papers in the book.", "Một chút keo của Silver có thể giữ những mẩu giấy trong sách."],
-      ["Now the {weak} glue had a {purpose}.", "Giờ thì loại keo yếu đã có mục đích."]
+      ["Fry wrote down his {suggestion} and showed it to his {bosses=boss}.", "Fry viết đề xuất của mình ra và đưa cho các sếp xem."],
+      ["At first, some {managers=manager} worried that people would see the notes as a waste of paper.", "Lúc đầu, vài quản lý lo người ta sẽ coi những tờ giấy này là lãng phí giấy."],
+      ["Fry did not start a long {discussion}.", "Fry không bắt đầu một cuộc tranh luận dài."],
+      ["He gave samples to people in the company: a {colleague} here, a {secretary} there.", "Ông đưa mẫu cho người trong công ty: một đồng nghiệp chỗ này, một thư ký chỗ kia."],
+      ["Soon they wanted more, so they {disagreed=disagree} with that worry.", "Chẳng bao lâu họ xin thêm, vậy là họ không đồng ý với nỗi lo đó."],
+      ["After some more {discussion}, 3M gave the idea its full {support}.", "Sau vài cuộc thảo luận nữa, 3M ủng hộ hoàn toàn ý tưởng này."],
+      ["But the {process} was slow.", "Nhưng quá trình đó rất chậm."],
+      ["Other scientists changed the glue a {bit}, so it stayed on the note but came off other things.", "Các nhà khoa học khác thay đổi keo một chút, để nó dính trên tờ giấy nhưng bóc được khỏi những thứ khác."],
+      ["Then they needed machines, and the whole {process} took about five more years.", "Rồi họ cần máy móc, và cả quá trình mất thêm khoảng năm năm."]
     ],
     [
-      ["Fry wrote down his {suggestion} and showed it to his {bosses=boss}.", "Fry viết đề xuất của mình ra giấy và trình cho các sếp."],
-      ["He {suggested=suggest} a bookmark that could stay in a book and come out with no damage.", "Ông đề xuất một loại thẻ đánh dấu sách có thể nằm yên trong sách và rút ra không hư hại gì."],
-      ["People still {disagree} about the year of his idea: one source says 1973, and others say 1974.", "Người ta vẫn chưa thống nhất về năm ông nảy ra ý tưởng: một nguồn nói 1973, các nguồn khác nói 1974."],
-      ["At first, some {managers=manager} worried that people would see the notes as a waste of paper.", "Lúc đầu, một số người quản lý lo rằng mọi người sẽ coi những mẩu giấy này là lãng phí giấy."],
-      ["But Fry gave samples to people in the company, and they wanted more, so they {disagreed=disagree} with that worry.", "Nhưng Fry phát mẫu thử cho người trong công ty, và họ muốn có thêm, nên họ không đồng tình với nỗi lo đó."],
-      ["After many {discussions=discussion}, 3M gave the idea its full {support}.", "Sau nhiều cuộc thảo luận, 3M ủng hộ ý tưởng hoàn toàn."],
-      ["Other scientists changed the glue a {bit}, so it stayed on the note but came off other things {easily}.", "Các nhà khoa học khác chỉnh loại keo một chút, để nó dính chặt vào mẩu giấy nhưng bóc ra khỏi các thứ khác dễ dàng."],
-      ["The whole {process}, from the right glue to the machines that made the notes, took about five more years.", "Toàn bộ quá trình, từ loại keo phù hợp đến máy móc làm ra giấy nhớ, mất thêm khoảng năm năm."]
-    ],
-    [
-      ["In 1977, 3M tried selling the notes, with the name “Press ’n Peel,” in a few big cities.", "Năm 1977, 3M thử bán những mẩu giấy này với tên “Press ’n Peel” ở vài thành phố lớn."],
-      ["People did not {react} well, and the company almost stopped.", "Mọi người không hưởng ứng nhiều, và công ty suýt dừng lại."],
-      ["Then 3M made a different {decision}.", "Rồi 3M đưa ra một quyết định khác."],
-      ["In 1978, it gave free notes to people in one city, Boise, so they could try them.", "Năm 1978, công ty phát miễn phí giấy nhớ cho người dân ở một thành phố, Boise, để họ dùng thử."],
-      ["This time, people {reacted=react} very differently: about 90 percent of them said that they would buy the notes.", "Lần này, mọi người phản ứng rất khác: khoảng 90 phần trăm nói họ sẽ mua."],
+      ["In 1977, the notes were in the shops of a few big cities.", "Năm 1977, những tờ giấy có mặt ở cửa hàng tại vài thành phố lớn."],
+      ["People did not {react} well.", "Người ta không phản ứng tốt."],
+      ["Why should they pay for small pieces of paper?", "Sao họ phải trả tiền cho những mẩu giấy nhỏ?"],
+      ["The company almost stopped.", "Công ty suýt nữa dừng lại."],
+      ["Then it made a different {decision}: do not sell the notes, give them away.", "Rồi họ đưa ra một quyết định khác: đừng bán, hãy cho không."],
+      ["In 1978, it gave free notes to people in one city, Boise.", "Năm 1978, công ty phát giấy miễn phí cho người dân ở một thành phố, Boise."],
+      ["This time, people {reacted=react} very differently: about 90 percent said that they would buy them.", "Lần này người ta phản ứng khác hẳn: khoảng 90 phần trăm nói rằng họ sẽ mua."],
+      ["Now they knew how {helpful} a small yellow note can be.", "Giờ họ biết một tờ giấy vàng nhỏ có thể hữu ích thế nào."],
       ["That {decision} saved the product.", "Quyết định đó đã cứu sản phẩm."]
     ],
     [
-      ["In 1980, Post-it Notes went on {sale} across the United States.", "Năm 1980, giấy nhớ Post-it được bán trên khắp nước Mỹ."],
-      ["Within two years, offices {accepted=accept} them as something they needed every day, and schools, libraries and homes had them, too.", "Trong vòng hai năm, các văn phòng coi chúng là thứ cần dùng hằng ngày, và trường học, thư viện, gia đình cũng dùng chúng."],
-      ["It took 3M years to {accept} that a {weak} glue could be a good product.", "3M đã mất nhiều năm mới chấp nhận rằng keo yếu có thể là một sản phẩm tốt."],
-      ["Both men later won {awards=award} from 3M and from {professional} {engineers=engineer} around the world.", "Cả hai người sau này đều nhận giải thưởng từ 3M và từ giới kỹ sư chuyên nghiệp trên thế giới."],
-      ["Today, many teams put the notes on walls at a {conference} or a meeting.", "Ngày nay, nhiều nhóm dán giấy nhớ lên tường tại hội nghị hay cuộc họp."],
-      ["Each person writes one idea, and the group moves the ideas around.", "Mỗi người viết một ý, và cả nhóm di chuyển các ý tưởng xung quanh."],
-      ["It is a {helpful} {method} to {manage} a {discussion} when many people want to speak.", "Đó là một cách hữu ích để điều hành một cuộc thảo luận khi nhiều người muốn nói."],
-      ["At the next {conference} that you go to, look at the walls.", "Ở hội nghị tiếp theo bạn tham dự, hãy nhìn lên tường."],
-      ["In an office, a {secretary} or an {assistant} can stick a note on a letter for the {boss}.", "Trong văn phòng, thư ký hay trợ lý có thể dán một mẩu giấy lên lá thư cho sếp."],
-      ["Then nobody has to write on the letter itself.", "Như vậy không ai phải viết lên chính lá thư."],
-      ["If a {colleague} sticks a note there with a {suggestion}, remember the {weak} glue, and the choir book that helped it find a {purpose}.", "Nếu một đồng nghiệp dán lên đó một mẩu giấy với một đề xuất, hãy nhớ đến loại keo yếu, và cuốn sách hát đã giúp nó tìm ra mục đích."],
-      ["Sometimes a “failed” idea only needs a person who can {suggest} a new {use} for it.", "Đôi khi một ý tưởng “thất bại” chỉ cần một người có thể gợi ý một công dụng mới cho nó."],
-      ["A good {boss} can {manage} that by listening, and a {helpful} {colleague} can {support} it by trying it.", "Một người sếp giỏi có thể làm được điều đó bằng cách lắng nghe, và một đồng nghiệp tốt bụng có thể ủng hộ nó bằng cách dùng thử."]
+      ["In 1980, Post-it Notes went on sale across the United States.", "Năm 1980, giấy nhớ Post-it được bán trên khắp nước Mỹ."],
+      ["Within two years, offices {accepted=accept} them as something that they needed every day.", "Trong vòng hai năm, các văn phòng coi chúng là thứ cần dùng hằng ngày."],
+      ["People still {disagree} about the year of Fry’s idea, 1973 or 1974, but nobody asks about the {use} any more.", "Người ta vẫn không thống nhất về năm Fry nảy ra ý tưởng, 1973 hay 1974, nhưng không ai còn hỏi về công dụng nữa."],
+      ["A {secretary} writes down a phone number, and an {assistant} leaves a message on the {boss}’s door.", "Một thư ký ghi số điện thoại, và một trợ lý để lại lời nhắn trên cửa phòng sếp."],
+      ["If the {assistant} is away, the note is still there.", "Nếu trợ lý đi vắng, tờ giấy vẫn còn đó."],
+      ["At the next {conference} that you go to, look at the walls.", "Ở hội nghị tiếp theo mà bạn dự, hãy nhìn lên tường."],
+      ["How can fifty people at a {conference} {manage} to speak in ten minutes?", "Làm sao năm mươi người trong một hội nghị kịp phát biểu trong mười phút?"],
+      ["People write one idea on each note and stick them all there.", "Người ta viết mỗi ý lên một tờ và dán hết lên đó."],
+      ["It is a {helpful} {method} to {manage} a {discussion} when everybody wants to speak.", "Đó là một cách hữu ích để điều khiển cuộc thảo luận khi ai cũng muốn nói."],
+      ["Both men won prizes for their work from {professional} engineers.", "Cả hai người giành giải thưởng cho công trình của mình từ giới kỹ sư chuyên nghiệp."],
+      ["Perhaps a bad idea is only an idea that has not met the right person.", "Có lẽ ý tưởng tồi chỉ là một ý tưởng chưa gặp đúng người."],
+      ["If a {colleague} sticks a note there with a {suggestion}, remember the weak glue.", "Nếu một đồng nghiệp dán lên đó một tờ giấy với một đề xuất, hãy nhớ tới loại keo yếu."],
+      ["The world could not {accept} it for the first job, and somebody had to {suggest} a second one.", "Thế giới không chấp nhận nó cho việc đầu tiên, và phải có người gợi ý một việc thứ hai."]
     ]
   ],
-  gloss: { glue: 'keo dán', scientist: 'nhà khoa học', products: 'sản phẩm', product: 'sản phẩm', tearing: 'làm rách', seminars: 'buổi hội thảo', 'silver’s': 'của Silver', choir: 'dàn hợp xướng', samples: 'mẫu thử', worry: 'nỗi lo', waste: 'sự lãng phí', libraries: 'thư viện', sticks: 'dán', peel: 'bóc', press: 'ấn', whole: 'toàn bộ', apart: 'rời ra', within: 'trong vòng', worried: 'lo lắng', failed: 'thất bại', notices: 'thông báo', bookmark: 'thẻ đánh dấu sách', damage: 'hư hại', itself: 'chính nó', stick: 'dán' },
+  gloss: { 'glue': 'keo dán', 'scientist': 'nhà khoa học', 'products': 'sản phẩm', 'product': 'sản phẩm', 'silver’s': 'của Silver', 'samples': 'mẫu thử', 'waste': 'sự lãng phí', 'sticks': 'dán', 'whole': 'toàn bộ', 'apart': 'rời ra', 'within': 'trong vòng', 'worried': 'lo lắng', 'notices': 'thông báo', 'stick': 'dán' },
   grammar: [
     ['past-continuous', 'he was trying to make a very strong glue'],
     ['past-simple', 'Fry wrote down his suggestion'],
@@ -85,9 +85,9 @@ EI.reading({
   practice: [
     { t: 'mc', k: 'c:main', q: 'What is the story mainly about?', o: [['How a weak glue became Post-it Notes', 'Đúng: keo yếu của Silver (1968) + ý tưởng đánh dấu sách của Fry → giấy nhớ Post-it (1980).'], ['How to make strong glue', 'Sai: ngược lại — Silver muốn làm keo mạnh nhưng ra keo yếu, và bài kể chuyện keo yếu đó.'], ['The life of a church choir in Minnesota', 'Sai: dàn hợp xướng chỉ là nơi Fry nảy ra ý tưởng.']], a: 0, why: 'Keo yếu của Silver (1968) + ý tưởng của Fry → giấy nhớ Post-it (1980).', ref: 'They started with a mistake in chemistry.' },
     { t: 'mc', k: 'c:weak', q: 'What was Spencer Silver trying to make?', o: [['A very strong glue', 'Đúng: “he was trying to make a very strong glue.”'], ['A weak glue', 'Sai: keo yếu là kết quả ngoài ý muốn — “his method gave him a different sort of glue”.'], ['Yellow paper for schools', 'Sai: giấy vàng là sản phẩm sau này; công việc của Silver là hóa học, làm keo.']], a: 0, why: 'Phân biệt điều ông ĐỊNH làm (was trying to make) với điều ông THỰC SỰ làm ra (gave him a different sort of glue).', ref: 'he was trying to make a very strong glue' },
-    { t: 'mc', k: 'c:fry', q: 'What problem gave Art Fry his idea?', o: [['The papers that marked songs in his book often fell out.', 'Đúng: “He put small pieces of paper in it to mark the songs in his book, and they often fell out.”'], ['The glue was too weak for his book.', 'Sai: ngược lại — chính vì keo yếu (dán được, gỡ ra không rách) nên nó hợp với cuốn sách.'], ['Silver’s notice board was too small for all of his papers.', 'Sai: bảng thông báo là một ý tưởng của Silver, không phải vấn đề của Fry.']], a: 0, why: 'Những mẩu giấy đánh dấu bài hát hay rơi ra khỏi sách.', ref: 'they often fell out' },
+    { t: 'mc', k: 'c:fry', q: 'What problem gave Art Fry his idea?', o: [['The papers that marked songs in his book often fell out.', 'Đúng: “He marked the songs in his book with small pieces of paper, and they often fell out.”'], ['The glue was too weak for his book.', 'Sai: ngược lại — chính vì keo yếu (dán được, gỡ ra không rách) nên nó hợp với cuốn sách.'], ['Silver’s notice board was too small for all of his papers.', 'Sai: bảng thông báo là một ý tưởng của Silver, không phải vấn đề của Fry.']], a: 0, why: 'Những mẩu giấy đánh dấu bài hát hay rơi ra khỏi sách.', ref: 'they often fell out' },
     { t: 'mc', k: 'c:managers', q: 'What did some managers worry about at first?', o: [['People would see the notes as a waste of paper.', 'Đúng: “some managers worried that people would see the notes as a waste of paper.”'], ['The glue was too strong.', 'Sai: keo này yếu — đó chính là đặc điểm của nó.'], ['The notes were too expensive to make.', 'Sai: bài không nói gì về giá sản xuất.']], a: 0, why: '“people would see the notes as a waste of paper”.', ref: 'some managers worried that people would see the notes as a waste of paper' },
-    { t: 'mc', k: 'c:boise', q: 'Why was the Boise test different from the 1977 test?', o: [['3M gave the notes free, so people could use them first.', 'Đúng: năm 1978 ở Boise, 3M phát miễn phí “so they could try them” — khoảng 90% nói sẽ mua.'], ['3M sold the notes at a much lower price in Boise.', 'Sai: ở Boise giấy không được bán rẻ hơn mà được phát MIỄN PHÍ.'], ['3M changed the color.', 'Sai: bài không nói 3M đổi màu.']], a: 0, why: 'Ở Boise năm 1978, 3M phát miễn phí để người dân dùng thử; khoảng 90% nói sẽ mua.', ref: 'it gave free notes to people in one city, Boise' },
+    { t: 'mc', k: 'c:boise', q: 'Why was the Boise test different from the 1977 test?', o: [['3M gave the notes free, so people could use them first.', 'Đúng: năm 1978 ở Boise, 3M “gave free notes to people in one city, Boise”, nên họ dùng thử được — khoảng 90% nói sẽ mua.'], ['3M sold the notes at a much lower price in Boise.', 'Sai: ở Boise giấy không được bán rẻ hơn mà được phát MIỄN PHÍ.'], ['3M changed the color.', 'Sai: bài không nói 3M đổi màu.']], a: 0, why: 'Ở Boise năm 1978, 3M phát miễn phí để người dân dùng thử; khoảng 90% nói sẽ mua.', ref: 'it gave free notes to people in one city, Boise' },
     { t: 'order', k: 'c:sequence', a: 'In 1980, Post-it Notes went on sale across the United States.', why: 'go on sale = được bán ra; across the United States = khắp nước Mỹ.', ref: 'In 1980, Post-it Notes went on sale across the United States.' },
     { t: 'mc', k: 'c:tf', q: 'True or false? “Art Fry had his idea during a long talk in church.”', o: [['True', 'Đúng: ông hát trong dàn hợp xướng mỗi tuần, nhưng ý tưởng đến trong một bài nói dài ở nhà thờ.'], ['False', 'Sai: câu này đúng với bài. Ông hát trong dàn hợp xướng mỗi tuần, nhưng ý tưởng đến trong một bài nói dài ở nhà thờ.']], a: 0, why: 'Ông hát trong dàn hợp xướng mỗi tuần, nhưng ý tưởng đến trong một bài nói dài ở nhà thờ.', ref: 'In the early 1970s, during a long talk in church, he had an idea' },
     { t: 'dict', k: 'c:listen', a: 'Who needs a weak glue?', why: 'needs /niːdz/; weak /wiːk/ (yếu), đừng nhầm với week /wiːk/ (tuần): cùng cách đọc.' },
@@ -110,6 +110,6 @@ EI.reading({
     { t: 'MNopedia (Minnesota Historical Society) — Post-it Notes', u: 'https://www.mnopedia.org/thing/post-it-notes' },
     { t: 'Lemelson-MIT — Art Fry & Spencer Silver', u: 'https://lemelson.mit.edu/resources/art-fry-spencer-silver' }
   ],
-  note: 'MNopedia: năm 1968 Silver, nhà khoa học 3M, tình cờ làm ra keo nhẹ, bóc được khi đang cố làm keo chắc; khoảng năm năm tìm công dụng trong 3M; Fry nảy ý tưởng vì giấy đánh dấu rơi khỏi sách hát của dàn hợp xướng (dòng thời gian ghi năm 1973; nguồn khác ghi 1974, nên bài viết “đầu những năm 1970”); Henry Courtney và Roger Merrill chỉnh keo để dính vào một tờ giấy mà bóc khỏi bề mặt khác (bài viết “các nhà khoa học khác”); tên ban đầu “Press n’ Peel”; 1977 thử ở vài thành phố lớn, kết quả lẫn lộn, 3M suýt ngừng; 1978 “Boise Blitz” phát mẫu miễn phí, khoảng 90% nói sẽ mua; 1980 bán toàn quốc; MoMA trưng bày năm 2004. Lemelson-MIT: keo “low-tack”, giữ giấy mà bóc ra không rách, dùng lại nhiều lần; Silver muốn bán dưới dạng bình xịt hoặc bảng thông báo tạm; năm năm giới thiệu với đồng nghiệp và trong các buổi hội thảo; Fry dự một buổi hội thảo của Silver, hát trong dàn hợp xướng nhà thờ, nảy ý tưởng trong một bài giảng dài; viết đề xuất trình cấp trên; ban quản lý lúc đầu lo sản phẩm bị coi là lãng phí, nhưng nhân viên muốn mẫu thử Fry phát, và 3M ủng hộ hoàn toàn; thêm khoảng năm năm hoàn thiện và làm máy; trong hai năm thành vật cần thiết ở văn phòng, có mặt ở trường học, thư viện, gia đình; cả hai nhận giải nghiên cứu cao nhất của 3M và giải từ giới kỹ sư quốc tế. Câu mở đầu (văn phòng, thư ký, sinh viên dùng giấy nhớ) và câu về dán ý tưởng lên tường trong hội nghị là kiến thức phổ thông. Câu “Đôi khi một ý tưởng thất bại chỉ cần…” và câu cuối là nhận xét của bài, không phải lời nhân vật.',
+  note: 'RETOLD 2026-12-26: kể lại thành chuyện từ các nguồn đã ghi, không thêm chi tiết ngoài nguồn. MNopedia: năm 1968 Silver, nhà khoa học 3M, tình cờ làm ra keo nhẹ, bóc được khi đang cố làm keo chắc; khoảng năm năm tìm công dụng trong 3M; Fry nảy ý tưởng vì giấy đánh dấu rơi khỏi sách hát của dàn hợp xướng (dòng thời gian ghi năm 1973; nguồn khác ghi 1974, nên bài viết “đầu những năm 1970”); Henry Courtney và Roger Merrill chỉnh keo để dính vào một tờ giấy mà bóc khỏi bề mặt khác (bài viết “các nhà khoa học khác”); tên ban đầu “Press n’ Peel”; 1977 thử ở vài thành phố lớn, kết quả lẫn lộn, 3M suýt ngừng; 1978 “Boise Blitz” phát mẫu miễn phí, khoảng 90% nói sẽ mua; 1980 bán toàn quốc; MoMA trưng bày năm 2004. Lemelson-MIT: keo “low-tack”, giữ giấy mà bóc ra không rách, dùng lại nhiều lần; Silver muốn bán dưới dạng bình xịt hoặc bảng thông báo tạm; năm năm giới thiệu với đồng nghiệp và trong các buổi hội thảo; Fry dự một buổi hội thảo của Silver, hát trong dàn hợp xướng nhà thờ, nảy ý tưởng trong một bài giảng dài; viết đề xuất trình cấp trên; ban quản lý lúc đầu lo sản phẩm bị coi là lãng phí, nhưng nhân viên muốn mẫu thử Fry phát, và 3M ủng hộ hoàn toàn; thêm khoảng năm năm hoàn thiện và làm máy; trong hai năm thành vật cần thiết ở văn phòng, có mặt ở trường học, thư viện, gia đình; cả hai nhận giải nghiên cứu cao nhất của 3M và giải từ giới kỹ sư quốc tế. Câu mở đầu (văn phòng, thư ký, sinh viên dùng giấy nhớ) và câu về dán ý tưởng lên tường trong hội nghị là kiến thức phổ thông. Câu “Đôi khi một ý tưởng thất bại chỉ cần…” và câu cuối là nhận xét của bài, không phải lời nhân vật.',
   verified: '2026-11-14'
 });

@@ -24,7 +24,7 @@ trend|n|/trend/|a general change or development|There is a {trend} toward smalle
 typically|adv|/ˈtɪpɪkli/|usually; in a way that is normal for somebody or something|A CMM program {typically} takes two hours to write.|typically, …; typically used for …|thường thì, điển hình là|2||typical (adj)
 `);
 EI.reading({
-  id: 'b1-p1-20', level: 'B1', pass: 1, n: 20,
+  id: 'b1-p1-20', level: 'B1', pass: 1, n: 20, told: 1,
   title: 'The Store Where You Helped Yourself',
   image: { q: 'Piggly Wiggly store 1918', auto: true },
   topic: 'work', era: '1916–1923', year: 1916, region: 'United States',
@@ -32,83 +32,90 @@ EI.reading({
   targets: ['brand', 'cheap', 'consumer', 'convenient', 'cool', 'effective', 'fence', 'flour', 'goods', 'improvement', 'mall', 'market', 'marketing', 'package', 'practical', 'promote', 'share', 'shelf', 'spending', 'tin', 'trend', 'typically'],
   text: [
     [
-      ["Today, when you go to a supermarket, you take a basket, walk along the aisles and choose what you want from the {shelves=shelf}.", "Ngày nay, khi đi siêu thị, bạn lấy một chiếc giỏ, đi dọc các lối đi và chọn những gì mình muốn trên kệ."],
-      ["It seems totally normal, but a little more than a hundred years ago, nobody shopped like this.", "Điều đó có vẻ hoàn toàn bình thường, nhưng hơn một trăm năm trước, chẳng ai mua sắm như vậy."]
+      ["Imagine that you need sugar and {flour} in 1915.", "Hãy tưởng tượng bạn cần đường và bột mì vào năm 1915."],
+      ["You walk into a grocery store, and you cannot touch anything.", "Bạn bước vào một cửa hàng tạp hóa, và không được chạm vào thứ gì."],
+      ["At that time, a grocery store in the United States {typically} had a long counter.", "Thời đó, một cửa hàng tạp hóa ở Mỹ thường có một quầy dài."],
+      ["The {goods} were behind it, and you were in front of it.", "Hàng hóa ở phía sau, còn bạn ở phía trước."],
+      ["A customer handed a list to a clerk, and the clerk walked around the store and collected everything.", "Khách đưa danh sách cho nhân viên, và nhân viên đi quanh cửa hàng gom đủ mọi thứ."],
+      ["The {flour} was in a large barrel, so he had to weigh it and fill a paper bag by hand.", "Bột mì để trong một thùng lớn, nên anh ta phải cân và tự tay đổ vào túi giấy."],
+      ["Then he did the same with the sugar, while you and everybody else waited.", "Rồi anh ta làm y như vậy với đường, trong khi bạn và mọi người khác chờ."],
+      ["{Typically}, the store also sold on credit and brought the {goods} to your home.", "Thường thì cửa hàng còn bán chịu và mang hàng tới tận nhà."],
+      ["It sounds pleasant, but somebody had to pay for all those clerks, and that somebody was you.", "Nghe thật dễ chịu, nhưng phải có người trả tiền cho ngần ấy nhân viên, và người đó là bạn."]
     ],
     [
-      ["Before 1916, a grocery store in the United States {typically} had a long counter.", "Trước năm 1916, một cửa hàng tạp hóa ở Mỹ thường có một quầy dài."],
-      ["The {goods} were behind it, and customers could not touch them.", "Hàng hóa nằm phía sau quầy, và khách không được chạm vào."],
-      ["A customer handed a list to a clerk, and the clerk walked around the store and collected everything.", "Khách đưa danh sách cho một nhân viên bán hàng, và người đó đi quanh cửa hàng gom đủ mọi thứ."],
-      ["The customer {typically} had to wait at the counter until everything was ready.", "Khách thường phải chờ ở quầy cho đến khi mọi thứ xong xuôi."],
-      ["Many foods, such as sugar and {flour}, were kept in large barrels, so the clerk had to weigh them for each customer.", "Nhiều loại thực phẩm, như đường và bột mì, được để trong những thùng lớn, nên nhân viên phải cân cho từng khách."],
-      ["If a customer wanted two kilograms of {flour}, the clerk filled a paper bag by hand.", "Nếu khách muốn hai ki-lô-gam bột mì, nhân viên phải tự tay đổ đầy một túi giấy."],
-      ["Many shops also sold {goods} on credit and delivered them to customers’ homes.", "Nhiều cửa hàng còn bán chịu và giao hàng tận nhà cho khách."],
-      ["It was a slow system, and all those clerks made the food more expensive.", "Đó là một cách làm chậm chạp, và tất cả những nhân viên ấy khiến thực phẩm đắt hơn."]
-    ],
-    [
-      ["In September 1916, a shop owner in Memphis, Tennessee, called Clarence Saunders opened a new kind of store.", "Tháng 9 năm 1916, một chủ cửa hàng ở Memphis, bang Tennessee, tên là Clarence Saunders mở một kiểu cửa hàng mới."],
-      ["He called it Piggly Wiggly.", "Ông gọi nó là Piggly Wiggly."],
-      ["Customers came in through a turnstile, took a wooden basket and walked along aisles where all the products were on open {shelves=shelf}.", "Khách đi vào qua một cửa xoay, lấy một chiếc giỏ gỗ và đi dọc các lối đi nơi mọi sản phẩm được bày trên kệ mở."],
+      ["In September 1916, a shop owner in Memphis, Tennessee, turned the whole thing around.", "Tháng 9 năm 1916, một chủ cửa hàng ở Memphis, bang Tennessee, đảo ngược tất cả."],
+      ["His name was Clarence Saunders.", "Tên ông là Clarence Saunders."],
+      ["In his new store, customers came in through a turnstile, took a wooden basket and walked along the aisles.", "Trong cửa hàng mới của ông, khách đi vào qua cửa xoay, lấy một chiếc giỏ gỗ và đi dọc các lối đi."],
+      ["Everything was on an open {shelf}, right in front of them.", "Mọi thứ nằm trên kệ mở, ngay trước mặt họ."],
       ["Every product had a clear price on it.", "Mỗi sản phẩm đều có giá ghi rõ ràng."],
-      ["Workers filled the {shelves=shelf}, but they politely refused to choose things for the customers.", "Nhân viên xếp hàng lên kệ, nhưng họ lịch sự từ chối chọn hàng giúp khách."],
-      ["At the end, customers paid for what they had chosen and carried it home.", "Cuối cùng, khách trả tiền cho những gì mình đã chọn và tự mang về nhà."],
-      ["Clear prices were also {convenient}: customers did not have to ask how much anything cost.", "Giá ghi rõ cũng rất tiện: khách không phải hỏi món nào giá bao nhiêu."]
+      ["There were workers, too, but if you asked one of them to choose something for you, he politely refused.", "Cũng có nhân viên, nhưng nếu bạn nhờ chọn hàng giúp, anh ta lịch sự từ chối."],
+      ["You had to do it yourself, and you had to carry it home yourself.", "Bạn phải tự làm, và phải tự mang về nhà."]
     ],
     [
-      ["The idea was simple and {practical}.", "Ý tưởng vừa đơn giản vừa thiết thực."],
-      ["Because customers served themselves, the store needed fewer clerks.", "Vì khách tự phục vụ, cửa hàng cần ít nhân viên hơn."],
-      ["For the workers, the system was also {practical}: they only had to keep the {shelves=shelf} full.", "Với nhân viên, cách làm này cũng thiết thực: họ chỉ cần giữ cho kệ luôn đầy."],
-      ["Saunders also stopped selling on credit and stopped delivering food, so his costs were much lower and he could sell food {cheap}.", "Saunders còn ngừng bán chịu và ngừng giao hàng, nên chi phí của ông thấp hơn nhiều và ông có thể bán thực phẩm rẻ."],
-      ["Customers no longer had their food delivered, but they paid less.", "Khách không còn được giao hàng tận nhà, nhưng họ trả ít tiền hơn."],
-      ["Many working families wanted to buy food {cheap}, so the new store was popular from the start.", "Nhiều gia đình lao động muốn mua thực phẩm rẻ, nên cửa hàng mới được ưa chuộng ngay từ đầu."],
-      ["Saunders believed that customers who saw more products would buy more, and this turned out to be very {effective}.", "Saunders tin rằng khách nhìn thấy nhiều sản phẩm hơn sẽ mua nhiều hơn, và điều này hóa ra rất hiệu quả."],
-      ["When people walked past every {shelf}, their {spending} often went up, because they saw things that they had not planned to buy.", "Khi người ta đi ngang qua mọi kệ hàng, số tiền họ chi thường tăng lên, vì họ thấy những thứ mà họ không định mua."],
-      ["For the store, more {spending} by each customer meant more money.", "Với cửa hàng, mỗi khách chi tiêu nhiều hơn nghĩa là thu được nhiều tiền hơn."],
-      ["For many families, the new store was also more {convenient}, because they did not have to wait for a clerk.", "Với nhiều gia đình, cửa hàng mới còn tiện lợi hơn, vì họ không phải chờ nhân viên."]
+      ["Why would anybody want that?", "Sao lại có người muốn như thế?"],
+      ["The answer was {practical}: money.", "Câu trả lời rất thực tế: tiền."],
+      ["Because the customers did the work, the store needed fewer clerks.", "Vì khách làm phần việc đó, cửa hàng cần ít nhân viên hơn."],
+      ["He could sell {cheap} for another reason, too.", "Ông bán được giá rẻ còn vì một lý do nữa."],
+      ["Saunders did not sell on credit, and he did not deliver, so his costs were much lower.", "Saunders không bán chịu và không giao hàng, nên chi phí của ông thấp hơn nhiều."],
+      ["Customers no longer had their food delivered, but they could buy it {cheap}.", "Khách không còn được giao hàng tận nhà, nhưng họ mua được giá rẻ."],
+      ["For many families, the new store was also more {convenient}, because nobody had to wait for a clerk.", "Với nhiều gia đình, cửa hàng mới còn tiện hơn, vì không ai phải chờ nhân viên."],
+      ["The clear prices were {convenient}, too: you did not have to ask how much anything cost.", "Giá ghi rõ cũng tiện: bạn không phải hỏi món nào giá bao nhiêu."]
     ],
     [
-      ["And what about that strange name?", "Còn cái tên kỳ lạ kia thì sao?"],
+      ["Saunders had one more idea, and it was a clever one.", "Saunders còn một ý nữa, và đó là một ý khôn ngoan."],
+      ["He believed that people who saw more would buy more.", "Ông tin rằng người ta thấy nhiều hơn thì sẽ mua nhiều hơn."],
+      ["So his customers did not go straight to the sugar; they walked past {shelf} after {shelf}.", "Vì vậy khách của ông không đi thẳng tới chỗ đường; họ đi qua hết kệ này tới kệ khác."],
+      ["On the way, they saw things that they had not planned to buy, and they put them in the basket.", "Trên đường đi, họ thấy những thứ mà họ không định mua, và bỏ vào giỏ."],
+      ["It was simple and {practical}, and this turned out to be very {effective}: their {spending} often went up.", "Cách đó đơn giản và thiết thực, và hóa ra rất hiệu quả: số tiền họ chi thường tăng lên."],
+      ["More {spending} by each customer meant more money for the store.", "Mỗi khách chi tiêu nhiều hơn nghĩa là cửa hàng thu được nhiều tiền hơn."],
+      ["If you have ever gone out for milk and come home with a full bag, you know how it works.", "Nếu bạn từng đi mua sữa rồi về nhà với một túi đầy, bạn biết nó hoạt động ra sao."]
+    ],
+    [
+      ["And then there was the name of the store.", "Rồi còn cái tên của cửa hàng."],
+      ["He called it Piggly Wiggly.", "Ông gọi nó là Piggly Wiggly."],
       ["Nobody knows for sure where it came from.", "Không ai biết chắc nó từ đâu mà có."],
-      ["One story says that Saunders saw some little pigs trying to get under a {fence} from the window of a train.", "Một câu chuyện kể rằng Saunders nhìn qua cửa sổ tàu hỏa và thấy mấy chú lợn con đang cố chui qua một hàng rào."],
-      ["It is a nice story, but nobody has proved it, and the pigs under the {fence} may be only a legend.", "Đó là một câu chuyện dễ thương, nhưng chưa ai chứng minh được, và những chú lợn dưới hàng rào có thể chỉ là truyền thuyết."],
-      ["When someone asked Saunders why he chose the name, according to one story, he answered: “So people will ask that very question.”", "Khi có người hỏi Saunders vì sao chọn cái tên đó, theo một câu chuyện, ông trả lời: “Để mọi người hỏi đúng câu đó.”"],
-      ["Saunders understood {marketing} long before most shop owners did, and a funny name was an easy way to {promote} the store.", "Saunders hiểu về tiếp thị từ rất lâu trước phần lớn các chủ cửa hàng khác, và một cái tên ngộ nghĩnh là cách dễ dàng để quảng bá cửa hàng."]
+      ["One story says that Saunders looked out of the window of a train and saw some little pigs under a {fence}.", "Một câu chuyện kể rằng Saunders nhìn ra cửa sổ tàu hỏa và thấy mấy chú lợn con dưới một hàng rào."],
+      ["They were trying to get to the other side of the {fence}.", "Chúng đang cố chui sang phía bên kia hàng rào."],
+      ["It is a nice story, but nobody has proved it.", "Đó là một câu chuyện dễ thương, nhưng chưa ai chứng minh được."],
+      ["But when someone asked him why he had chosen such a strange name, he is said to have answered: “So people will ask that very question.”", "Nhưng khi có người hỏi vì sao ông chọn cái tên lạ như vậy, người ta kể ông đáp: “Để mọi người hỏi đúng câu đó.”"],
+      ["That is {marketing}, and Saunders understood it long before most shop owners did.", "Đó là tiếp thị, và Saunders hiểu nó từ rất lâu trước phần lớn các chủ cửa hàng khác."],
+      ["A funny name was an easy way to {promote} the store, and it was the cheapest kind of {marketing}.", "Một cái tên ngộ nghĩnh là cách dễ dàng để quảng bá cửa hàng, và là kiểu tiếp thị rẻ nhất."]
     ],
     [
-      ["In 1917, he got a patent for his idea of a self-service store, and the business grew very fast.", "Năm 1917, ông được cấp bằng sáng chế cho ý tưởng cửa hàng tự phục vụ, và việc kinh doanh phát triển rất nhanh."],
+      ["To {promote} his idea, he let other people open Piggly Wiggly stores, but they had to follow his plans.", "Để quảng bá ý tưởng, ông cho người khác mở cửa hàng Piggly Wiggly, nhưng họ phải theo đúng kế hoạch của ông."],
+      ["In 1917, he got a patent for his self-service store.", "Năm 1917, ông được cấp bằng sáng chế cho cửa hàng tự phục vụ."],
       ["By the end of the first year, there were nine stores around Memphis.", "Đến cuối năm đầu tiên, đã có chín cửa hàng quanh Memphis."],
-      ["Saunders let other people open Piggly Wiggly stores, but they had to follow his plans: the same signs, the same uniforms for the workers and the same design inside.", "Saunders cho người khác mở cửa hàng Piggly Wiggly, nhưng họ phải theo đúng kế hoạch của ông: cùng biển hiệu, cùng đồng phục cho nhân viên và cùng thiết kế bên trong."],
-      ["Piggly Wiggly was also the first grocery store with refrigerated cases, which {cooled=cool} milk, meat and other fresh food.", "Piggly Wiggly cũng là cửa hàng tạp hóa đầu tiên có tủ lạnh trưng bày, làm mát sữa, thịt và các loại thực phẩm tươi khác."],
-      ["Shoppers liked food that had been {cooled=cool} and kept fresh, and this was another big {improvement}.", "Người mua thích thực phẩm được làm mát và giữ tươi, và đây là một cải tiến lớn nữa."],
-      ["By 1922, there were about 1,200 stores in 29 states.", "Đến năm 1922, đã có khoảng 1.200 cửa hàng ở 29 bang."]
+      ["By 1922, there were about 1,200, in 29 states, all with the same signs and the same uniforms.", "Đến năm 1922, có khoảng 1.200 cửa hàng, ở 29 bang, tất cả cùng biển hiệu và cùng đồng phục."],
+      ["They were also the first grocery stores with refrigerated cases, which {cooled=cool} milk, meat and other fresh food.", "Đó cũng là những cửa hàng tạp hóa đầu tiên có tủ lạnh trưng bày, làm mát sữa, thịt và các thực phẩm tươi khác."],
+      ["Shoppers liked food that had been {cooled=cool} and kept fresh, and this was another big {improvement}.", "Người mua thích thực phẩm được làm mát và giữ tươi, và đây là một cải tiến lớn nữa."]
     ],
     [
-      ["Self-service also changed the products themselves.", "Tự phục vụ còn làm thay đổi chính các sản phẩm."],
-      ["When there is no clerk to help you, the {package} has to speak to you.", "Khi không có nhân viên giúp, chính bao bì phải lên tiếng với bạn."],
-      ["The {package} became part of the {marketing}, and it was a very {effective} kind of ad.", "Bao bì trở thành một phần của việc tiếp thị, và nó là một kiểu quảng cáo rất hiệu quả."],
-      ["A bright {package} with a well-known {brand} name on it helps a product to stand out on a full {shelf}.", "Một bao bì bắt mắt mang tên một thương hiệu quen thuộc giúp sản phẩm nổi bật trên một kệ hàng chật kín."],
-      ["Food in {tins=tin} and boxes with famous {brands=brand} became more and more popular, and companies started to {market} their products directly to the {consumer}.", "Thực phẩm đóng hộp thiếc và hộp giấy mang thương hiệu nổi tiếng ngày càng được ưa chuộng, và các công ty bắt đầu tiếp thị sản phẩm thẳng tới người tiêu dùng."],
-      ["A bright {tin} of soup could {market} itself.", "Một hộp súp thiếc màu sắc bắt mắt có thể tự quảng bá cho chính nó."],
-      ["Companies used their {packages=package} to {promote} their {brands=brand} in every store.", "Các công ty dùng bao bì để quảng bá thương hiệu của mình ở mọi cửa hàng."],
-      ["For the {consumer}, the choice was now much bigger.", "Với người tiêu dùng, sự lựa chọn giờ lớn hơn nhiều."]
+      ["The {goods} themselves had to change, too.", "Chính hàng hóa cũng phải thay đổi."],
+      ["In the old stores, a clerk could tell you which soup was good.", "Ở những cửa hàng cũ, nhân viên có thể nói cho bạn biết món súp nào ngon."],
+      ["When there is no clerk, the {package} has to speak to you.", "Khi không có nhân viên, chính bao bì phải lên tiếng với bạn."],
+      ["A plain paper bag says nothing.", "Một túi giấy trơn chẳng nói gì."],
+      ["A bright {tin} with a well-known {brand} on it says, “Take me!”", "Một hộp thiếc bắt mắt mang thương hiệu quen thuộc thì nói: “Lấy tôi đi!”"],
+      ["Companies understood this quickly, and they started to {market} their food directly to the {consumer}.", "Các công ty hiểu ra điều này rất nhanh, và bắt đầu tiếp thị thực phẩm thẳng tới người tiêu dùng."],
+      ["A {package} was now an ad, and a very {effective} one, and a {tin} of soup could almost sell itself.", "Bao bì giờ là một quảng cáo, mà lại rất hiệu quả, và một hộp súp gần như có thể tự bán chính nó."],
+      ["Every {brand} could {market} itself in this way, and the {consumer} had more to choose from than ever.", "Thương hiệu nào cũng có thể tự tiếp thị theo cách này, và người tiêu dùng có nhiều lựa chọn hơn bao giờ hết."]
     ],
     [
-      ["Saunders’s own story did not end happily.", "Câu chuyện của chính Saunders thì không kết thúc có hậu."],
-      ["To get money for the growing business, he sold {shares=share} in the company to the public.", "Để có tiền cho việc kinh doanh đang mở rộng, ông bán cổ phần của công ty ra công chúng."],
-      ["In 1922 and 1923, there was a financial scandal around those {shares=share}, and he lost control of the company.", "Năm 1922 và 1923, xảy ra một vụ bê bối tài chính liên quan đến số cổ phần đó, và ông mất quyền kiểm soát công ty."],
-      ["Later, he tried to build fully automatic stores, but they did not succeed.", "Về sau, ông thử xây những cửa hàng hoàn toàn tự động, nhưng chúng không thành công."],
+      ["You would expect this story to end with a very rich man, but it does not.", "Bạn sẽ nghĩ câu chuyện này kết thúc với một người rất giàu, nhưng không phải."],
+      ["To get money for new stores, he sold {shares=share} in the company to the public.", "Để có tiền mở cửa hàng mới, ông bán cổ phần của công ty."],
+      ["In 1922 and 1923, there was a financial scandal around those {shares=share}, and he lost control of Piggly Wiggly.", "Năm 1922 và 1923, xảy ra một vụ bê bối tài chính quanh số cổ phần đó, và ông mất quyền kiểm soát Piggly Wiggly."],
+      ["Later, he tried again with fully automatic stores, but they did not succeed.", "Về sau, ông thử lại với những cửa hàng hoàn toàn tự động, nhưng không thành công."],
       ["He had once said: “One day Memphis shall be proud of Piggly Wiggly.”", "Ông từng nói: “Một ngày nào đó Memphis sẽ tự hào về Piggly Wiggly.”"]
     ],
     [
       ["His idea, however, became a world {trend}.", "Tuy nhiên, ý tưởng của ông đã trở thành một xu hướng thế giới."],
-      ["Supermarkets, and later the shopping {mall}, grew out of the simple idea that people like to choose for themselves.", "Siêu thị, và sau này là trung tâm mua sắm, đều bắt nguồn từ ý tưởng đơn giản rằng con người thích tự mình lựa chọn."],
-      ["Today, a big {mall} in Hanoi or Ho Chi Minh City has the same open {shelves=shelf} and clear prices as that first store in Memphis.", "Ngày nay, một trung tâm mua sắm lớn ở Hà Nội hay Thành phố Hồ Chí Minh cũng có những kệ hàng mở và giá niêm yết rõ ràng như cửa hàng đầu tiên ở Memphis."],
-      ["Self-checkout machines are the latest part of the same {trend}.", "Máy tự thanh toán là phần mới nhất của cùng xu hướng đó."],
-      ["The chain is still open today, with about 600 stores in 17 states, and the {improvement} that Saunders made to shopping is now so normal that most people never think about it.", "Chuỗi cửa hàng vẫn còn, với khoảng 600 cửa hàng ở 17 bang, và cải tiến mà Saunders mang lại cho việc mua sắm nay bình thường đến mức phần lớn mọi người chẳng bao giờ nghĩ đến."],
-      ["Next time you take a basket from the door, you are doing something that was a big change in 1916.", "Lần tới khi bạn lấy một chiếc giỏ ở cửa, bạn đang làm một việc từng là một thay đổi lớn vào năm 1916."]
+      ["Every supermarket and every {mall} grew out of it.", "Mọi siêu thị và mọi trung tâm mua sắm đều bắt nguồn từ đó."],
+      ["Walk into a {mall} in Hanoi tonight, and you will find the same open {shelves=shelf} and the same clear prices.", "Tối nay hãy bước vào một trung tâm mua sắm ở Hà Nội, bạn sẽ thấy vẫn những kệ mở và giá ghi rõ ấy."],
+      ["At the end, perhaps a machine will ask you to scan everything yourself: the {trend} goes on.", "Ở cuối, có thể một chiếc máy sẽ yêu cầu bạn tự quét mọi thứ: xu hướng ấy vẫn tiếp tục."],
+      ["Saunders’s {improvement} is now so normal that most people never think about it.", "Cải tiến của Saunders nay bình thường đến mức phần lớn mọi người chẳng bao giờ nghĩ đến."],
+      ["But the next time you go out for one thing and come back with five, think of a man in Memphis who had planned it.", "Nhưng lần tới khi bạn đi mua một món mà về với năm món, hãy nghĩ tới một người ở Memphis đã tính trước điều đó."]
     ]
   ],
-  gloss: { according: "theo", chosen: 'đã chọn', supermarket: 'siêu thị', supermarkets: 'siêu thị', basket: 'cái giỏ', aisles: 'lối đi (giữa các kệ)', completely: 'hoàn toàn', grocery: 'tạp hóa', counter: 'quầy hàng', clerk: 'nhân viên bán hàng', clerks: 'nhân viên bán hàng', barrels: 'thùng gỗ', weigh: 'cân', credit: 'tín dụng, mua chịu', delivered: 'giao (hàng)', businessman: 'doanh nhân', turnstile: 'cửa xoay', wooden: 'bằng gỗ', politely: 'lịch sự', served: 'phục vụ', legend: 'truyền thuyết', reportedly: 'được cho là', patent: 'bằng sáng chế', uniforms: 'đồng phục', design: 'thiết kế', refrigerated: 'được làm lạnh', cases: 'tủ trưng bày', fresh: 'tươi', crowded: 'chật kín', soup: 'súp', financial: '(thuộc) tài chính', scandal: 'vụ bê bối', control: 'quyền kiểm soát', automatic: 'tự động', chain: 'chuỗi (cửa hàng)', revolution: 'cuộc cách mạng', checkout: 'thanh toán', colorful: 'nhiều màu sắc', proud: 'tự hào', exists: 'tồn tại' },
+  gloss: { 'chosen': 'đã chọn', 'supermarket': 'siêu thị', 'basket': 'cái giỏ', 'aisles': 'lối đi (giữa các kệ)', 'grocery': 'tạp hóa', 'counter': 'quầy hàng', 'clerk': 'nhân viên bán hàng', 'clerks': 'nhân viên bán hàng', 'weigh': 'cân', 'credit': 'tín dụng, mua chịu', 'delivered': 'giao (hàng)', 'turnstile': 'cửa xoay', 'wooden': 'bằng gỗ', 'politely': 'lịch sự', 'patent': 'bằng sáng chế', 'uniforms': 'đồng phục', 'refrigerated': 'được làm lạnh', 'cases': 'tủ trưng bày', 'fresh': 'tươi', 'soup': 'súp', 'financial': '(thuộc) tài chính', 'scandal': 'vụ bê bối', 'control': 'quyền kiểm soát', 'automatic': 'tự động', 'proud': 'tự hào' },
   grammar: [
     ['causative-have', 'Customers no longer had their food delivered'],
     ['past-perfect', 'they saw things that they had not planned to buy'],
@@ -120,9 +127,9 @@ EI.reading({
   practice: [
     { t: 'mc', k: 'c:main', q: 'What is the main idea of the story?', o: [['In 1916, Piggly Wiggly let customers choose goods themselves, and this idea changed shopping around the world.', 'Đúng: cửa hàng tự phục vụ đầu tiên ra đời năm 1916, và “His idea … became a world trend.”'], ['Piggly Wiggly was the first store with friendly clerks who took the food from the shelves and delivered it to people’s homes.', 'Sai ngược: Saunders BỎ giao hàng và bỏ việc nhân viên lấy hàng hộ; điểm mới là khách tự chọn.'], ['Clarence Saunders invented the shopping mall in 1916.', 'Sai: trung tâm thương mại xuất hiện về sau, “grew out of” ý tưởng tự phục vụ; năm 1916 ông chỉ mở một cửa hàng tạp hóa.']], a: 0, why: 'Cửa hàng tự phục vụ đầu tiên; ý tưởng trở thành xu hướng thế giới.', ref: 'His idea, however, became a world trend' },
     { t: 'mc', k: 'c:before', q: 'How did people usually shop before 1916?', o: [['They gave a list to a clerk, who collected the goods.', 'Đúng: hàng ở sau quầy, nhân viên đi quanh cửa hàng lấy từng thứ trong danh sách.'], ['They chose the goods themselves from open shelves.', 'Sai: đó là cách mua MỚI ở Piggly Wiggly; trước 1916 khách không được chạm vào hàng.'], ['They weighed the flour themselves.', 'Sai: nhân viên là người cân đường, bột từ các thùng lớn cho từng khách.']], a: 0, why: 'Đưa danh sách cho nhân viên lấy hàng.', ref: 'A customer handed a list to a clerk' },
-    { t: 'mc', k: 'c:cheap', q: 'Why could Piggly Wiggly sell food cheap?', o: [['It needed fewer clerks and did not sell on credit or deliver.', 'Đúng: khách tự phục vụ nên cần ít nhân viên; bỏ bán chịu và giao hàng nên chi phí thấp hơn nhiều.'], ['Customers paid extra money for the delivery of large and heavy things.', 'Sai ngược: cửa hàng BỎ hẳn giao hàng; khách tự mang đồ về.'], ['It sold food on credit.', 'Sai ngược: Saunders “stopped selling on credit” — đó là một trong những lý do chi phí thấp.']], a: 0, why: 'Ít nhân viên, không bán chịu, không giao hàng.', ref: 'his costs were much lower' },
+    { t: 'mc', k: 'c:cheap', q: 'Why could Piggly Wiggly sell food cheap?', o: [['It needed fewer clerks and did not sell on credit or deliver.', 'Đúng: khách tự phục vụ nên cần ít nhân viên; bỏ bán chịu và giao hàng nên chi phí thấp hơn nhiều.'], ['Customers paid extra money for the delivery of large and heavy things.', 'Sai ngược: cửa hàng BỎ hẳn giao hàng; khách tự mang đồ về.'], ['It sold food on credit.', 'Sai ngược: Saunders “did not sell on credit” — đó là một trong những lý do chi phí thấp.']], a: 0, why: 'Ít nhân viên, không bán chịu, không giao hàng.', ref: 'his costs were much lower' },
     { t: 'mc', k: 'c:name', q: 'What is true about the name “Piggly Wiggly”?', o: [['Nobody knows for sure where it came from.', 'Đúng: “Nobody knows for sure where it came from.” — các câu chuyện về cái tên chưa được chứng minh.'], ['Saunders named it after pigs that he saw from a train.', 'Sai: đó chỉ là một câu chuyện mà “nobody has proved”, có thể chỉ là truyền thuyết.'], ['Saunders explained it in his patent.', 'Sai: bằng sáng chế năm 1917 là cho ý tưởng cửa hàng tự phục vụ, không giải thích cái tên.']], a: 0, why: 'Nguồn gốc không rõ; chuyện lợn chui hàng rào chưa được chứng minh.', ref: 'Nobody knows for sure where it came from' },
-    { t: 'mc', k: 'c:package', q: 'Why did packages and brands become more important?', o: [['Without a clerk, the package had to help the product to sell.', 'Đúng: “When there is no clerk to help you, the package has to speak to you.”'], ['Clerks chose the brands for the customers and wrapped them.', 'Sai ngược: ở Piggly Wiggly nhân viên “politely refused to choose things for the customers”; chính vì không ai chọn hộ nên bao bì phải tự thu hút.'], ['Saunders made all the packages himself.', 'Sai: các công ty làm bao bì và tiếp thị “directly to the consumer”; Saunders là người bán hàng.']], a: 0, why: 'Không có nhân viên, bao bì phải tự “lên tiếng”.', ref: 'the package has to speak to you' },
+    { t: 'mc', k: 'c:package', q: 'Why did packages and brands become more important?', o: [['Without a clerk, the package had to help the product to sell.', 'Đúng: “When there is no clerk, the package has to speak to you.”'], ['Clerks chose the brands for the customers and wrapped them.', 'Sai ngược: ở Piggly Wiggly nhân viên “politely refused” khi khách nhờ chọn hàng; chính vì không ai chọn hộ nên bao bì phải tự thu hút.'], ['Saunders made all the packages himself.', 'Sai: các công ty làm bao bì và tiếp thị “directly to the consumer”; Saunders là người bán hàng.']], a: 0, why: 'Không có nhân viên, bao bì phải tự “lên tiếng”.', ref: 'the package has to speak to you' },
     { t: 'mc', k: 'c:infer', q: 'Why did walking past every shelf make people spend more?', o: [['They saw things that they had not planned to buy.', 'Đúng: đi qua mọi kệ, khách thấy nhiều hàng hơn và mua thêm cả những thứ không định mua.'], ['Clear prices made every product look cheap.', 'Sai: giá ghi rõ giúp khách khỏi phải hỏi (thuận tiện); lý do chi tiêu tăng là họ thấy nhiều hàng hơn.'], ['They had to buy one thing from every shelf.', 'Sai: không ai bắt buộc; khách tự chọn — họ mua nhiều hơn chỉ vì thấy nhiều hơn.']], a: 0, why: 'Thấy những thứ không định mua.', ref: 'they saw things that they had not planned to buy' },
     { t: 'mc', k: 'c:tf', q: 'True or false? “After one year, all of the Piggly Wiggly stores were still around Memphis.”', o: [['True', 'Đúng: “By the end of the first year, there were nine stores around Memphis.”'], ['False', 'Sai: câu này đúng với bài. “By the end of the first year, there were nine stores around Memphis.”']], a: 0, why: '“By the end of the first year, there were nine stores around Memphis.”', ref: 'By the end of the first year, there were nine stores around Memphis.' },
     { t: 'order', k: 'c:sequence', a: 'Every product had a clear price on it.', why: 'Every + danh từ số ít + had.', ref: 'Every product had a clear price on it' },
@@ -149,6 +156,6 @@ EI.reading({
     { t: 'Smithsonian Magazine — The Bizarre Story of Piggly Wiggly, the First Self-Service Grocery Store', u: 'https://www.smithsonianmag.com/smart-news/bizarre-story-piggly-wiggly-first-self-service-grocery-store-180964708/' },
     { t: 'Tennessee Encyclopedia — Piggly Wiggly Supermarkets', u: 'https://tennesseeencyclopedia.net/?p=1435' }
   ],
-  note: 'Smithsonian: cửa hàng đầu tiên ở Memphis năm 1916; trước đó nhân viên gom đơn hàng cho khách, cân hàng khô từ các thùng lớn, kể cả ở chuỗi cửa hàng; ở Piggly Wiggly khách lấy giỏ gỗ, tự chọn hàng; nhân viên xếp hàng lên kệ nhưng “lịch sự từ chối chọn hàng giúp khách”; Saunders đăng ký bằng sáng chế năm sau (1917); nguồn gốc cái tên không rõ, một chuyện kể về những chú lợn cố chui dưới hàng rào nhìn từ tàu hỏa, và câu trả lời “So people will ask that very question”; chín cửa hàng quanh Memphis sau năm đầu; bán cổ phần ra công chúng và mất quyền kiểm soát đầu thập niên 1920; các cửa hàng tự động Keedoozle và Foodelectric thất bại; câu “One day Memphis shall be proud of Piggly Wiggly”; hiện hơn 530 cửa hàng ở 17 bang. Tennessee Encyclopedia: mở tháng 9/1916; chuỗi tạp hóa tự phục vụ đầu tiên; giảm chi phí vì cần ít nhân viên, bỏ bán chịu và giao hàng; khách đi qua cửa xoay, lối đi bày hàng, giá ghi rõ; Saunders tin khách thấy nhiều sẽ mua nhiều; bằng sáng chế năm 1917; nhượng quyền với đồng phục, biển hiệu, thiết kế nội thất chuẩn; cấm nhân viên chọn hàng giúp khách; cửa hàng tạp hóa đầu tiên có tủ lạnh trưng bày; khoảng 1.200 cửa hàng ở 29 bang năm 1922; vụ bê bối tài chính 1922–1923 làm Saunders mất quyền kiểm soát; đỉnh cao khoảng 2.600 cửa hàng thập niên 1930; nay khoảng 600 cửa hàng ở khoảng 17 bang (hai nguồn ghi hơn 530 và khoảng 600; bài viết “khoảng 600”). Kiến thức phổ thông: đường và bột mì đựng trong thùng; khách trả tiền ở cuối cửa hàng; tủ lạnh làm mát sữa, thịt; tự phục vụ khiến bao bì và thương hiệu quan trọng hơn, các công ty tiếp thị thẳng tới người tiêu dùng; siêu thị, trung tâm mua sắm và máy tự thanh toán phát triển từ ý tưởng tự phục vụ. Câu “khách thường phải chờ ở quầy”, “giá ghi rõ cũng tiện”, “với nhân viên cách làm cũng thiết thực”, “gia đình lao động muốn mua rẻ”, “bao bì là một kiểu quảng cáo hiệu quả”, câu “hộp súp thiếc có thể tự quảng bá”, ví dụ trung tâm mua sắm ở Hà Nội, Thành phố Hồ Chí Minh và câu kết là nhận xét của bài.',
+  note: 'RETOLD 2026-12-26: kể lại thành chuyện từ các nguồn đã ghi, không thêm chi tiết ngoài nguồn. Smithsonian: cửa hàng đầu tiên ở Memphis năm 1916; trước đó nhân viên gom đơn hàng cho khách, cân hàng khô từ các thùng lớn, kể cả ở chuỗi cửa hàng; ở Piggly Wiggly khách lấy giỏ gỗ, tự chọn hàng; nhân viên xếp hàng lên kệ nhưng “lịch sự từ chối chọn hàng giúp khách”; Saunders đăng ký bằng sáng chế năm sau (1917); nguồn gốc cái tên không rõ, một chuyện kể về những chú lợn cố chui dưới hàng rào nhìn từ tàu hỏa, và câu trả lời “So people will ask that very question”; chín cửa hàng quanh Memphis sau năm đầu; bán cổ phần ra công chúng và mất quyền kiểm soát đầu thập niên 1920; các cửa hàng tự động Keedoozle và Foodelectric thất bại; câu “One day Memphis shall be proud of Piggly Wiggly”; hiện hơn 530 cửa hàng ở 17 bang. Tennessee Encyclopedia: mở tháng 9/1916; chuỗi tạp hóa tự phục vụ đầu tiên; giảm chi phí vì cần ít nhân viên, bỏ bán chịu và giao hàng; khách đi qua cửa xoay, lối đi bày hàng, giá ghi rõ; Saunders tin khách thấy nhiều sẽ mua nhiều; bằng sáng chế năm 1917; nhượng quyền với đồng phục, biển hiệu, thiết kế nội thất chuẩn; cấm nhân viên chọn hàng giúp khách; cửa hàng tạp hóa đầu tiên có tủ lạnh trưng bày; khoảng 1.200 cửa hàng ở 29 bang năm 1922; vụ bê bối tài chính 1922–1923 làm Saunders mất quyền kiểm soát; đỉnh cao khoảng 2.600 cửa hàng thập niên 1930; nay khoảng 600 cửa hàng ở khoảng 17 bang (hai nguồn ghi hơn 530 và khoảng 600; bài viết “khoảng 600”). Kiến thức phổ thông: đường và bột mì đựng trong thùng; khách trả tiền ở cuối cửa hàng; tủ lạnh làm mát sữa, thịt; tự phục vụ khiến bao bì và thương hiệu quan trọng hơn, các công ty tiếp thị thẳng tới người tiêu dùng; siêu thị, trung tâm mua sắm và máy tự thanh toán phát triển từ ý tưởng tự phục vụ. Câu “khách thường phải chờ ở quầy”, “giá ghi rõ cũng tiện”, “với nhân viên cách làm cũng thiết thực”, “gia đình lao động muốn mua rẻ”, “bao bì là một kiểu quảng cáo hiệu quả”, câu “hộp súp thiếc có thể tự quảng bá”, ví dụ trung tâm mua sắm ở Hà Nội, Thành phố Hồ Chí Minh và câu kết là nhận xét của bài.',
   verified: '2026-11-15'
 });

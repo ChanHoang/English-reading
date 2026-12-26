@@ -1335,3 +1335,8 @@ Yêu cầu của chủ dự án và cách làm:
 - **Lỗi của v0.58–v0.62:** công cụ kể lại đánh dấu 50 bài bằng `rev: 2`, nghĩa là “đã thay chuyện khác”, nên ứng dụng coi bài đã học là chưa học (mất dấu “done”, điểm và thẻ sự kiện; từ và lịch ôn không mất). Kể lại cùng một chuyện không được làm mất tiến độ.
 - Nay dùng trường riêng `told`. Bài đã học giữ nguyên trạng thái và có lời mời “Read the new telling” ở trang cuối bài.
 - Bài Pass 1 lỡ bị xóa được khôi phục một lần: từ chỉ vào lịch ôn khi học xong bài, nên nếu mọi từ của bài đã có trong lịch và phần lớn vào cùng một ngày thì bài được đánh dấu xong vào ngày đó. Điểm Practice của bài đó không khôi phục được.
+
+## 145. v0.64: hết các bài A2 viết theo lối bách khoa (2026-12-26)
+
+- Kể lại a2-p2-01, 04, 11, 12, 18, 19, 20, 21 và b1-p1-20. Đọc lại đoạn cuối của mọi bài A2 · Pass 2 còn lại (28–68): các bài này đã viết dạng chuyện từ đầu, để nguyên.
+- Bài thử trang thật (`tools/live-test.py`) không còn báo lỗi khi câu đầu bài vừa đổi và giọng đọc của câu đó đang được làm; nó thử câu đầu tiên đã có giọng.

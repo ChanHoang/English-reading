@@ -1,5 +1,5 @@
 EI.reading({
-  id: 'a2-p2-01', level: 'A2', pass: 2, n: 1,
+  id: 'a2-p2-01', level: 'A2', pass: 2, n: 1, told: 1,
   title: 'The Man Who Won Without Shoes',
   image: { q: 'Abebe Bikila Rome 1960', auto: true },
   topic: 'sport', era: '1960 · 1964', year: 1960, region: 'Ethiopia & Italy',
@@ -7,71 +7,72 @@ EI.reading({
   targets: ['athlete', 'runner', 'running', 'race', 'compete', 'competition', 'winner', 'award', 'coach', 'trainer', 'training', 'train', 'speed', 'distance', 'beat', 'succeed', 'successful', 'achieve', 'extremely', 'incredible', 'final', 'finish', 'international'],
   text: [
     [
-      ["In 1960, a man from Ethiopia ran 42 kilometers through Rome with no shoes on his feet.", "Năm 1960, một người đàn ông từ Ethiopia chạy 42 km qua thành Rome mà chân không đi giày."],
-      ["He became the {winner} of the Olympic marathon.", "Ông trở thành người chiến thắng môn marathon Olympic."],
-            ["It sounds {incredible}, but it is true.", "Nghe thật khó tin, nhưng đó là sự thật."],
-      ["His name was Abebe Bikila.", "Tên anh là Abebe Bikila."]
+      ["It is evening in Rome, on September 10, 1960, and 69 {athletes=athlete} from 35 countries are ready to {compete} in the Olympic marathon.", "Đó là buổi tối ở Rome, ngày 10 tháng 9 năm 1960, và 69 vận động viên từ 35 nước đã sẵn sàng cho cuộc thi marathon Olympic."],
+      ["One of them has no shoes on.", "Một người trong số họ không đi giày."],
+      ["Before midnight, he will be the {winner}.", "Trước nửa đêm, anh sẽ là người thắng cuộc."],
+      ["It sounds {incredible}, but it is true.", "Nghe thật khó tin, nhưng đó là sự thật."]
     ],
     [
-      ["Abebe was born in Ethiopia in 1932, and his father was a shepherd.", "Abebe sinh ra ở Ethiopia năm 1932, và cha anh là một người chăn cừu."],
-      ["As a young man, he moved to the capital, Addis Ababa, and became a {soldier} in the emperor’s guard.", "Khi còn trẻ, anh chuyển đến thủ đô Addis Ababa và trở thành một người lính trong đội cận vệ của hoàng đế."],
-      ["The Ethiopian {government} paid a Swedish man, Onni Niskanen, to work as a {trainer} for its {athletes=athlete}.", "Chính phủ Ethiopia trả lương cho một người Thụy Điển, Onni Niskanen, để làm huấn luyện viên cho các vận động viên của nước này."],
-      ["This {coach} saw that Abebe was a very good {runner}.", "Vị huấn luyện viên này nhận ra Abebe là một người chạy rất giỏi."],
-      ["The {coach} gave him a {careful} {training} plan, and Abebe started to {train} with it.", "Vị huấn luyện viên đưa cho anh một kế hoạch tập luyện cẩn thận, và Abebe bắt đầu tập theo kế hoạch đó."],
-      ["At first, he ran shorter {races=race} of 5,000 and 10,000 meters.", "Lúc đầu, anh chạy những cuộc đua ngắn hơn: 5.000 và 10.000 mét."],
-      ["Then he ran his first {marathon} in 1959.", "Rồi anh chạy marathon lần đầu tiên vào năm 1959."],
-      ["A marathon is a very long {race}: the {distance} from the start to the {finish} is 42.195 kilometers.", "Marathon là một cuộc đua rất dài: quãng đường từ điểm xuất phát đến đích là 42,195 km."]
+      ["His name was Abebe Bikila, and he came from Ethiopia.", "Tên anh là Abebe Bikila, và anh đến từ Ethiopia."],
+      ["Abebe was born in Ethiopia in 1932, and his father was a shepherd.", "Abebe sinh ở Ethiopia năm 1932, và cha anh là người chăn cừu."],
+      ["He became a soldier, and soon a {trainer} from Sweden saw how he ran.", "Anh trở thành lính, và chẳng bao lâu một huấn luyện viên người Thụy Điển thấy cách anh chạy."],
+      ["A good {runner} needs more than fast legs: he needs a {coach}.", "Một người chạy giỏi cần nhiều hơn đôi chân nhanh: anh cần một huấn luyện viên."],
+      ["The {coach} gave him a careful {training} plan, and Abebe started to {train} with it.", "Huấn luyện viên cho anh một kế hoạch tập cẩn thận, và Abebe bắt đầu tập theo."],
+      ["At first, he ran shorter {races=race} of 5,000 and 10,000 meters.", "Lúc đầu anh chạy những cuộc đua ngắn hơn, 5.000 và 10.000 mét."],
+      ["Then he ran his first marathon in 1959.", "Rồi anh chạy marathon lần đầu năm 1959."],
+      ["A marathon is a very long {race}: the {distance} from the start to the {finish} is 42.195 kilometers.", "Marathon là một cuộc đua rất dài: quãng đường từ điểm xuất phát tới đích là 42,195 ki-lô-mét."]
     ],
     [
-      ["In the last days before the {competition} in Rome, Abebe had a problem.", "Trong những ngày cuối trước cuộc thi ở Rome, Abebe gặp một rắc rối."],
-      ["His old {running} shoes fell apart.", "Đôi giày chạy bộ cũ của anh bị hỏng."],
-      ["He bought a new pair in a shop in Rome, but they did not fit well, and they gave him blisters.", "Anh mua một đôi mới ở một cửa hàng tại Rome, nhưng giày không vừa, và chúng làm chân anh bị phồng rộp."],
-      ["So he decided to run barefoot.", "Vì vậy anh quyết định chạy chân trần."],
-      ["{Running} 42 kilometers on old {stone} roads with no shoes sounds {extremely} hard.", "Chạy 42 km trên những con đường đá cũ mà không có giày nghe cực kỳ vất vả."],
-      ["And it was a big {international} {race} with the best {runners=runner} in the world.", "Đó lại là một cuộc đua quốc tế lớn với những người chạy giỏi nhất thế giới."]
+      ["In Rome, a few days before the {competition}, he had a problem.", "Ở Rome, vài ngày trước cuộc thi, anh gặp rắc rối."],
+      ["His old {running} shoes fell apart.", "Đôi giày chạy cũ của anh bị bung ra."],
+      ["He bought a new pair in a shop in Rome, but they did not fit well, and they gave him blisters.", "Anh mua một đôi mới ở một cửa hàng tại Rome, nhưng chúng không vừa, và làm chân anh phồng rộp."],
+      ["What would you do?", "Bạn sẽ làm gì?"],
+      ["Abebe took them off.", "Abebe cởi chúng ra."],
+      ["{Running} 42 kilometers with no shoes, on old stone roads, sounds {extremely} hard.", "Chạy 42 ki-lô-mét không giày, trên những con đường đá cũ, nghe cực kỳ khó."],
+      ["And this was a big {international} {race}, with the best {runners=runner} in the world.", "Mà đây lại là một cuộc đua quốc tế lớn, với những người chạy giỏi nhất thế giới."]
     ],
     [
-      ["The marathon was on September 10, 1960, and 69 {athletes=athlete} from 35 countries {competed=compete} in it.", "Cuộc thi marathon diễn ra ngày 10 tháng 9 năm 1960, và 69 vận động viên từ 35 quốc gia tranh tài."],
-      ["It started at 5:30 in the evening to {avoid} the worst of the heat, and the {finish} was after sunset.", "Cuộc đua bắt đầu lúc 5 giờ 30 chiều để tránh lúc nóng nhất, và về đích sau khi mặt trời lặn."],
-      ["Near the end, the {runners=runner} went {along} the Appian Way, an {ancient} Roman road.", "Gần cuối, các vận động viên chạy dọc đường Appia, một con đường La Mã cổ."],
-      ["It was dark, so hundreds of Italian {soldiers=soldier} held torches next to the road.", "Trời đã tối, nên hàng trăm người lính Ý cầm đuốc đứng dọc con đường."],
-      ["The {finish} was at the Arch of Constantine, near the Colosseum.", "Đích đến là Khải hoàn môn Constantine, gần Đấu trường La Mã."]
+      ["It started at 5:30 in the evening to avoid the worst of the heat.", "Cuộc đua bắt đầu lúc 5 giờ 30 chiều để tránh lúc nóng nhất."],
+      ["At the end, the {athletes=athlete} ran along the Appian Way, an old Roman road.", "Đoạn cuối, các vận động viên chạy dọc đường Appia, một con đường La Mã cổ."],
+      ["It was dark, so hundreds of Italian soldiers held torches next to it.", "Trời tối, nên hàng trăm lính Ý cầm đuốc đứng bên đường."],
+      ["For a long time, two men were moving side by side at the front: Abebe and Rhadi Ben Abdesselam from Morocco.", "Suốt một thời gian dài, hai người đàn ông chạy cạnh nhau ở phía trước: Abebe và Rhadi Ben Abdesselam từ Morocco."],
+      ["Only 48 hours before, Rhadi had run in the 10,000-meter {final}.", "Chỉ 48 giờ trước đó, Rhadi đã chạy chung kết 10.000 mét."],
+      ["In that {final}, he came fourteenth.", "Trong trận chung kết đó, anh về thứ mười bốn."],
+      ["Then they came to a tall stone obelisk, about 500 meters before the {finish}.", "Rồi họ tới một cột đá cao, cách đích khoảng 500 mét."],
+      ["It was not an Italian stone.", "Đó không phải cột đá của Ý."],
+      ["Italian soldiers took that obelisk from Ethiopia in 1937, when Italy was in control of the country.", "Lính Ý đã lấy cột đá đó từ Ethiopia năm 1937, khi Ý kiểm soát nước này."],
+      ["Right there, Abebe went faster, and the {distance} between the two men grew.", "Đúng chỗ đó, Abebe chạy nhanh hơn, và khoảng cách giữa hai người tăng dần."],
+      ["Rhadi could not stay with him at that {speed}.", "Rhadi không theo kịp anh ở tốc độ đó."]
     ],
     [
-      ["For a long time, two men were moving side by side at the front: Abebe and Rhadi Ben Abdesselam from Morocco.", "Trong một thời gian dài, hai người chạy song song ở tốp đầu: Abebe và Rhadi Ben Abdesselam đến từ Morocco."],
-      ["Only 48 hours before, Rhadi ran in the 10,000-meter {final}.", "Chỉ 48 giờ trước đó, Rhadi đã chạy trận chung kết 10.000 mét."],
-      ["In that {final}, he came fourteenth.", "Trong trận chung kết ấy, anh về thứ mười bốn."],
-      ["About 500 meters before the {finish}, near a tall {stone} obelisk, Abebe went faster, and the {distance} between the two men grew.", "Còn khoảng 500 mét nữa là tới đích, gần một cột tháp đá cao, Abebe tăng tốc, và khoảng cách giữa hai người lớn dần."],
-      ["Rhadi could not stay with him at that {speed}.", "Rhadi không bám được anh ở tốc độ đó."],
-      ["Italian {soldiers=soldier} took that obelisk from Ethiopia in 1937, when Italy was in {control} of Abebe’s country.", "Lính Ý đã lấy cột tháp đó từ Ethiopia năm 1937, khi Ý đang chiếm đóng đất nước của Abebe."],
-      ["Abebe {beat} Rhadi by 25 seconds, and his time, 2 hours, 15 minutes and 16 seconds, was a new world record.", "Abebe thắng Rhadi 25 giây, và thời gian của anh, 2 giờ 15 phút 16 giây, là một kỷ lục thế giới mới."],
-      ["To run a marathon in that time, a {runner} needs an {average} {speed} of about 18.7 kilometers an hour.", "Để chạy xong marathon trong thời gian đó, người chạy cần tốc độ trung bình khoảng 18,7 km/giờ."],
-      ["A {gold} medal is the top {award} at the Olympic Games, and Abebe was the first person from Ethiopia to win one.", "Huy chương vàng là giải thưởng cao nhất ở Thế vận hội, và Abebe là người Ethiopia đầu tiên giành được nó."],
-      ["Rhadi got the {silver} medal, the {award} for second place.", "Rhadi nhận huy chương bạc, giải thưởng cho vị trí thứ hai."],
-      ["Niskanen was a {successful} {trainer}: in {less} than two years, Abebe went from his first marathon to an Olympic gold medal.", "Niskanen là một huấn luyện viên thành công: chưa đầy hai năm, Abebe đi từ cuộc marathon đầu tiên đến huy chương vàng Olympic."]
+      ["For more than two hours, his average {speed} was about 18.7 kilometers an hour.", "Suốt hơn hai giờ, tốc độ trung bình của anh là khoảng 18,7 ki-lô-mét một giờ."],
+      ["Abebe {beat} Rhadi by 25 seconds.", "Abebe thắng Rhadi 25 giây."],
+      ["He became the {winner} of the Olympic marathon, with a new world record: 2 hours, 15 minutes and 16 seconds.", "Anh trở thành người thắng cuộc marathon Olympic, với kỷ lục thế giới mới: 2 giờ 15 phút 16 giây."],
+      ["Rhadi won silver, the {award} for second place.", "Rhadi giành bạc, giải dành cho vị trí thứ hai."],
+      ["A gold medal is the top {award} at the Olympic Games, and nobody from Ethiopia had ever won one.", "Huy chương vàng là giải thưởng cao nhất ở Thế vận hội, và chưa ai từ Ethiopia từng giành được."],
+      ["It was {incredible} for a man who had started with this {distance} only one year before.", "Thật khó tin với một người mới bắt đầu với quãng đường này chỉ một năm trước."]
     ],
     [
-      ["Four years later, the Olympic Games were in Tokyo.", "Bốn năm sau, Thế vận hội diễn ra ở Tokyo."],
-      ["About 40 days before the Games, Abebe started to feel {pain} during {training}, and doctors operated on his appendix.", "Khoảng 40 ngày trước Thế vận hội, Abebe bắt đầu thấy đau trong lúc tập, và các bác sĩ đã mổ ruột thừa cho anh."],
-      ["After the operation, he had very little time to {train}.", "Sau ca mổ, anh có rất ít thời gian để tập luyện."],
-      ["Could he {succeed} in Tokyo?", "Liệu anh có thể thành công ở Tokyo?"],
-      ["He did {succeed}: this time he ran in shoes, and he {beat} the second {runner} by more than four minutes.", "Anh đã thành công: lần này anh chạy có giày, và thắng người về nhì hơn bốn phút."],
-      ["Abebe was the {winner} again, and his time, 2:12:11, was a new world record.", "Abebe lại là người chiến thắng, và thời gian của anh, 2 giờ 12 phút 11 giây, là một kỷ lục thế giới mới."],
-      ["Winning a marathon only 40 days after an operation is {incredible}.", "Thắng một cuộc marathon chỉ 40 ngày sau ca mổ là điều phi thường."],
-      ["He was the first {athlete} to win the Olympic marathon two times, and nobody {achieved=achieve} that before him.", "Anh là vận động viên đầu tiên hai lần vô địch marathon Olympic, và trước anh chưa ai đạt được điều đó."],
-      ["He {achieved=achieve} something else, too: between 1960 and 1966, he won 12 of the 13 marathons that he completed.", "Anh còn đạt được một điều nữa: từ năm 1960 đến 1966, anh thắng 12 trong 13 cuộc marathon mà anh chạy đến đích."],
-      ["He was an {extremely} {successful} {runner}.", "Anh là một vận động viên chạy cực kỳ thành công."]
+      ["Four years later, the {competition} was in Tokyo.", "Bốn năm sau, cuộc thi diễn ra ở Tokyo."],
+      ["About 40 days before it, Abebe felt a pain during {training}, and doctors operated on his appendix.", "Khoảng 40 ngày trước đó, Abebe thấy đau khi tập, và bác sĩ mổ ruột thừa cho anh."],
+      ["It was {extremely} bad luck, and he had almost no time to {train}.", "Thật cực kỳ xui, và anh gần như không còn thời gian để tập."],
+      ["Could he {succeed} in Tokyo?", "Liệu anh có thành công ở Tokyo không?"],
+      ["This time he ran in shoes, and he {beat} the second {runner} by more than four minutes.", "Lần này anh chạy có giày, và thắng người thứ hai hơn bốn phút."],
+      ["He was the first person to win the Olympic marathon two times, and he {achieved=achieve} a new world record again.", "Anh là người đầu tiên thắng marathon Olympic hai lần, và lại lập kỷ lục thế giới mới."],
+      ["Between 1960 and 1966, he won 12 of the 13 marathons that he completed.", "Từ năm 1960 tới 1966, anh thắng 12 trong 13 cuộc marathon mà anh chạy hết."],
+      ["Very few {runners=runner} are so {successful}, and nobody had {achieved=achieve} that before.", "Rất ít người chạy thành công đến thế, và trước đó chưa ai đạt được điều này."],
+      ["His {trainer} from Sweden was {successful}, too: he had made a champion in less than two years.", "Huấn luyện viên người Thụy Điển cũng thành công: ông tạo ra một nhà vô địch trong chưa đầy hai năm."]
     ],
     [
-      ["His life did not have a happy {ending}.", "Cuộc đời anh không có một kết thúc có hậu."],
-      ["In 1969, he had a car {accident}, and after it, he could not walk.", "Năm 1969, anh gặp tai nạn ô tô, và sau đó anh không thể đi lại được nữa."],
-      ["But he did not stop: in 1970, he {competed=compete} in archery at the Stoke Mandeville Games, an {international} sports {competition} for people in wheelchairs.", "Nhưng anh không dừng lại: năm 1970, anh thi đấu bắn cung tại Stoke Mandeville Games, một cuộc thi thể thao quốc tế dành cho người ngồi xe lăn."],
+      ["In 1969, Abebe had a car accident, and he never walked again.", "Năm 1969, Abebe gặp tai nạn ô tô, và không bao giờ đi lại được nữa."],
+      ["But a man like that does not stop.", "Nhưng một người như thế không dừng lại."],
+      ["The next year, he {competed=compete} in archery, in an {international} {competition} for people in wheelchairs.", "Năm sau, anh thi bắn cung, trong một cuộc thi quốc tế dành cho người ngồi xe lăn."],
       ["He died in 1973, when he was only 41.", "Anh mất năm 1973, khi mới 41 tuổi."],
-      ["And the obelisk from his country?", "Còn cột tháp của đất nước anh thì sao?"],
-      ["In 2005, Italy sent it back to Ethiopia.", "Năm 2005, Ý đã gửi trả nó về Ethiopia."]
+      ["And the stone from his country?", "Còn cột đá của đất nước anh?"],
+      ["In 2005, Italy sent it back to Ethiopia.", "Năm 2005, Ý trả nó về Ethiopia."]
     ]
   ],
-  gloss: { marathon: 'chạy marathon (42,195 km)', olympic: 'thuộc Thế vận hội Olympic', shepherd: 'người chăn cừu', emperor: 'hoàng đế', 'emperor’s': 'của hoàng đế', guard: 'đội cận vệ', swedish: 'người Thụy Điển', blisters: 'vết phồng rộp', barefoot: 'chân trần', sunset: 'lúc mặt trời lặn', torches: 'ngọn đuốc', heat: 'cái nóng', obelisk: 'cột tháp đá (một khối đá cao, nhọn đầu)', medal: 'huy chương', appendix: 'ruột thừa', operated: 'mổ, phẫu thuật', fourteenth: 'thứ mười bốn', completed: 'hoàn thành, chạy đến đích', side: 'bên (side by side = song song, cạnh nhau)', operation: 'ca mổ', archery: 'môn bắn cung', wheelchairs: 'xe lăn', record: 'kỷ lục', apart: 'rời ra (fall apart = hỏng, bung ra)' },
+  gloss: { 'marathon': 'chạy marathon (42,195 km)', 'olympic': 'thuộc Thế vận hội Olympic', 'shepherd': 'người chăn cừu', 'blisters': 'vết phồng rộp', 'torches': 'ngọn đuốc', 'heat': 'cái nóng', 'obelisk': 'cột tháp đá (một khối đá cao, nhọn đầu)', 'medal': 'huy chương', 'appendix': 'ruột thừa', 'operated': 'mổ, phẫu thuật', 'fourteenth': 'thứ mười bốn', 'completed': 'hoàn thành, chạy đến đích', 'side': 'bên (side by side = song song, cạnh nhau)', 'archery': 'môn bắn cung', 'wheelchairs': 'xe lăn', 'record': 'kỷ lục', 'apart': 'rời ra (fall apart = hỏng, bung ra)' },
   grammar: [
     ['past-simple', 'He bought a new pair in a shop in Rome'],
     ['past-simple', 'His old running shoes fell apart'],
@@ -114,6 +115,6 @@ EI.reading({
     { t: 'Encyclopaedia Britannica — Abebe Bikila', u: 'https://www.britannica.com/biography/Abebe-Bikila' },
     { t: 'Wikipedia — Obelisk of Axum', u: 'https://en.wikipedia.org/wiki/Obelisk_of_Axum' }
   ],
-  note: 'World Athletics: 69 vận động viên từ 35 nước, xuất phát 17:30 để tránh nóng, 23°C, về đích sau hoàng hôn, hàng trăm lính Ý cầm đuốc; giày cũ hỏng, đôi mới mua ở cửa hàng địa phương gây phồng rộp nên chạy chân trần; huấn luyện viên Thụy Điển Onni Niskanen, kế hoạch tập luyện có cấu trúc; chạy 5.000 và 10.000 m trước, marathon đầu tiên năm 1959; Rhadi ben Abdesselem về thứ 14 chung kết 10.000 m 48 giờ trước; Abebe tăng tốc ở Piazza di Porta Capena, khoảng 500 m trước đích, gần cột tháp Axum; 2:15:16.2 kỷ lục thế giới, Rhadi bạc sau khoảng 25 giây; Tokyo 1964 kỷ lục 2:12:11.2, thắng hơn bốn phút, mổ ruột thừa 40 ngày trước; thắng 12/13 marathon chạy hết 1960–1966; tai nạn 1969 bị liệt; mất năm 1973, 41 tuổi. Wikipedia: ngày 10/9/1960; đích ở Khải hoàn môn Constantine gần Đấu trường; đường Appia; Niskanen do chính phủ Ethiopia thuê; người Ethiopia đầu tiên giành vàng Olympic; ở Tokyo đi giày (Puma); bắt đầu đau khi tập khoảng 40 ngày trước; bắn cung tại Stoke Mandeville Games 1970. Britannica: con của một người chăn cừu; người đầu tiên thắng hai marathon Olympic. Wikipedia (Obelisk of Axum): bị lấy từ Ethiopia năm 1937 thời Ý chiếm đóng, dựng ở quảng trường Porta Capena, trả về Ethiopia năm 2005. Cách gọi tên Rhadi: World Athletics viết “Abdesselem”, Wikipedia viết “Abdesselam”; bài dùng cách viết của Wikipedia. “Kiến thức phổ thông”: quãng đường marathon 42,195 km; Đấu trường La Mã (Colosseum) ở Rome.',
+  note: 'RETOLD 2026-12-26: kể lại thành chuyện từ các nguồn đã ghi, không thêm chi tiết ngoài nguồn. World Athletics: 69 vận động viên từ 35 nước, xuất phát 17:30 để tránh nóng, 23°C, về đích sau hoàng hôn, hàng trăm lính Ý cầm đuốc; giày cũ hỏng, đôi mới mua ở cửa hàng địa phương gây phồng rộp nên chạy chân trần; huấn luyện viên Thụy Điển Onni Niskanen, kế hoạch tập luyện có cấu trúc; chạy 5.000 và 10.000 m trước, marathon đầu tiên năm 1959; Rhadi ben Abdesselem về thứ 14 chung kết 10.000 m 48 giờ trước; Abebe tăng tốc ở Piazza di Porta Capena, khoảng 500 m trước đích, gần cột tháp Axum; 2:15:16.2 kỷ lục thế giới, Rhadi bạc sau khoảng 25 giây; Tokyo 1964 kỷ lục 2:12:11.2, thắng hơn bốn phút, mổ ruột thừa 40 ngày trước; thắng 12/13 marathon chạy hết 1960–1966; tai nạn 1969 bị liệt; mất năm 1973, 41 tuổi. Wikipedia: ngày 10/9/1960; đích ở Khải hoàn môn Constantine gần Đấu trường; đường Appia; Niskanen do chính phủ Ethiopia thuê; người Ethiopia đầu tiên giành vàng Olympic; ở Tokyo đi giày (Puma); bắt đầu đau khi tập khoảng 40 ngày trước; bắn cung tại Stoke Mandeville Games 1970. Britannica: con của một người chăn cừu; người đầu tiên thắng hai marathon Olympic. Wikipedia (Obelisk of Axum): bị lấy từ Ethiopia năm 1937 thời Ý chiếm đóng, dựng ở quảng trường Porta Capena, trả về Ethiopia năm 2005. Cách gọi tên Rhadi: World Athletics viết “Abdesselem”, Wikipedia viết “Abdesselam”; bài dùng cách viết của Wikipedia. “Kiến thức phổ thông”: quãng đường marathon 42,195 km; Đấu trường La Mã (Colosseum) ở Rome.',
   verified: '2026-11-14'
 });

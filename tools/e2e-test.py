@@ -96,7 +96,7 @@ def review(p, bad=False, seen=None):   # go through a review: pages of sentences
             answer(p); nxt(p)
         else: break
     return miss
-def state(p): return p.evaluate("() => JSON.parse(localStorage.getItem('ei.v1'))")
+def state(p): return p.evaluate("() => { EI.saveNow(); return JSON.parse(localStorage.getItem('ei.v1')); }")
 def shot(p, name):
     if SHOTS: p.screenshot(path=f'{SHOTS}/{name}.png')
 def finish_test(p, right=True):
@@ -376,6 +376,16 @@ with sync_playwright() as pw:
     p.evaluate("() => { const w = Object.keys(EI.S.words)[0]; EI.S.words[w].h = []; EI.S.words[w].step = 0; EI.save(); }")
     p.evaluate("txt => { EI.importState(EI.parseBackup(txt), 'merge'); EI.save(); }", txt)
     ok('Merge keeps the copy with more history', state(p)['words'] == before['words'])
+    lg = p.evaluate("""async () => {
+      const keep = JSON.stringify(EI.S), w = Object.keys(EI.S.words)[0], r = EI.S.words[w], T = EI.today(), out = []; EI.saveNow();
+      r.s = 'srs'; r.h = []; delete r.n; for (let i = 0; i < 60; i++) EI.met(r, [T - 60 + i, 'A', 'ok']); r.step = 6; out.push(r.h.length === 24 && EI.times(r) === 60);
+      const ty = new Set(); for (let i = 0; i < 8; i++) { ty.add((EI.reviewItem('w|' + w) || { rv: {} }).rv.ty); EI.met(r, [T, 'A', 'ok']); } out.push(ty.size > 1);   // the kind of task still changes after many reviews
+      const inc = { words: { [w]: JSON.parse(JSON.stringify(r)) }, lessons: {} }; EI.met(inc.words[w], [T, 'B', 'ok']); inc.words[w].due = 99999; EI.importState({ state: inc }, 'merge'); out.push(EI.S.words[w].due === 99999);
+      const id = EI.R[30].id; EI.S.lessons[id] = { stage: 'done', pst: 'done', doneDay: T - 2, q: ['m'], res: { 0: 'ok' }, sc: {}, dr: { first: { a: 1 } }, added: { a: 1 }, miss: { x: 1 }, text: 'kept' }; EI.lean(); const L = EI.S.lessons[id]; out.push(!L.q && !L.res && !L.dr && L.text === 'kept' && L.miss.x === 1);
+      const a = localStorage.getItem('ei.v1'); EI.S.settings.zz = 1; EI.save(); const b = localStorage.getItem('ei.v1'); await new Promise(z => setTimeout(z, 700)); const c = localStorage.getItem('ei.v1'); out.push(a === b && c !== b && c.includes('"zz":1'));
+      EI.S.settings.zz = 2; EI.save(); window.dispatchEvent(new Event('pagehide')); out.push(localStorage.getItem('ei.v1').includes('"zz":2'));
+      const back = JSON.parse(keep); Object.keys(back).forEach(k => { EI.S[k] = back[k]; }); EI.save(); EI.saveNow(); return out; }""")
+    ok('Long use: histories stay short, merging still takes the newer copy, saving waits a moment but never past closing', lg == [True] * 6)
     # ---- a story replaced under the same id (rev) starts again; words stay
     rv = p.evaluate("""() => {
       const r = EI.R.find(x => x.rev && !EI.S.lessons[x.id]), id = r.id, keep = JSON.stringify(EI.S), w0 = JSON.stringify(EI.S.words);
@@ -516,7 +526,7 @@ with sync_playwright() as pw:
     w.click('[data-a=ckRule] >> nth=0'); ok('Check my text: the rule opens beside the text', w.locator('.dialog .gtable').count() == 1); w.click('.dialog [data-a=closeModal]')
     w.fill('#deskt', 'She works in our team, and we have measured five samples.'); w.click('[data-a=ck]'); ok('Check my text: a correct text gets no remark, and says what it cannot see', w.locator('.ckl').count() == 0 and 'Máy không hiểu ý câu' in w.inner_text('.ck'))
     w.fill('#deskt', 'I went home, and I cooked dinner. My brother had eaten before I came.'); w.click('[data-a=ck]'); w.wait_for_selector('.ckv'); ok('Check my text: the verbs of the text by tense', 'Past simple 3' in w.inner_text('.ckv summary') and 'Past perfect 1' in w.inner_text('.ckv summary'), w.inner_text('.ckv summary'))
-    ok('Writing desk: the text is not stored', 'five samples' not in w.evaluate("() => localStorage.getItem('ei.v1')"))
+    ok('Writing desk: the text is not stored', 'five samples' not in w.evaluate("() => { EI.saveNow(); return localStorage.getItem('ei.v1'); }"))
     w.click('.shelf [data-a=backGo] >> nth=0'); n = w.locator('[data-bk]').count(); w.fill('[data-bk="0"]', 'Take a cold glass plate from the fridge and put it in a hot oven.'); w.click('[data-a=bkShow]'); w.wait_for_selector('.bko')
     ok('Write it back: my sentence beside the original, differences underlined', w.locator('.bko').count() == n and w.inner_text('.bko u') == 'dish' and w.inner_text('.bky u') == 'plate' and w.evaluate("() => !!EI.S.lessons['a2-p1-01'].back[0]"))
     w.evaluate("() => EIui.A.back()"); w.evaluate("() => EIui.go({v:'vocab', lv:'A2', per:20, pg:1})"); w.click('[data-a=go][data-v=themes]')
@@ -723,7 +733,7 @@ with sync_playwright() as pw:
     m.evaluate("() => EIui.go({ v: 'nums' })"); m.wait_for_selector('.nub'); n0 = m.locator('.nub').count(); m.locator('.nub').first.click(); m.wait_for_timeout(150)
     ok('Numbers: a covered number is shown when it is tapped', m.locator('.nub').count() == n0 - 1 and n0 >= 6, n0)
     m.evaluate("() => EIui.go({ v: 'desk' })"); m.fill('#deskt', 'I have finish the report. Please recieve it.'); m.click('[data-a=ck]'); m.wait_for_selector('.ck .fb'); m.click('[data-a=ck]'); m.wait_for_timeout(200)
-    ok('Kinds of mistakes are counted once for the same text, and no text is stored', m.evaluate("() => { const s = EI.S.slips; return s['present-perfect'][0] === 1 && s.spelling[0] === 1 && !/finish the|recieve/.test(localStorage.getItem('ei.state') || JSON.stringify(EI.S)); }"), m.evaluate("() => EI.S.slips"))
+    ok('Kinds of mistakes are counted once for the same text, and no text is stored', m.evaluate("() => { EI.saveNow(); const s = EI.S.slips; return s['present-perfect'][0] === 1 && s.spelling[0] === 1 && !/finish the|recieve/.test(localStorage.getItem('ei.state') || JSON.stringify(EI.S)); }"), m.evaluate("() => EI.S.slips"))
     m.evaluate("() => EIui.go({ v: 'progress', tab: 'writing' })"); ok('Progress: kinds of mistakes with their rules', m.locator('#p-slips .gm').count() == 2)
     m.wait_for_function("() => EI.allIn", timeout=60000); m.evaluate("() => EIui.go({ v: 'sents', q: 'depend on' })"); m.wait_for_selector('.ssr b')
     ok('Sentence search: every form of the word, with the words around it', m.evaluate("() => { const x = EI.sentFind('depend on'), f = new Set(x.hits.map(h => h.s.en.slice(h.i, h.i + h.n).toLowerCase())); return x.hits.length > 40 && f.has('depends on') && f.has('depended on') && x.aft[0][0] === 'the'; }"))

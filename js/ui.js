@@ -1300,7 +1300,7 @@ A.lKnown = d => { EI.setKnown(d.w, EI.status(d.w) !== 'Known'); EI.save(); keep(
 A.stage = d => {
   const r = EI.rById(S.cur.rid), L = S.lessons[r.id]; let s = d.s;
   EI.audio.stop(); P.on = false; S.cur.focus = false; closeSheet();
-  if (s === 'read' && EI.oldTelling(r)) { L.told = r.told; L.scroll = 0; }   // now they know the new telling, too
+  if (s === 'read' && EI.oldTelling(r)) { L.told = r.told; L.scroll = 0; delete L.back; }   // now they know the new telling, too
   if (s === 'practice') { s = L.pst || 'practice'; if (s === 'practice' && !L.q) newTest(r, L); }
   L.stage = s; if (s === 'practice' || s === 'write' || s === 'done') L.pst = s;
   run = null; EI.save(); render(); if (!(s === 'read' && L.scroll)) $('#main').scrollTop = 0; pushNav();
@@ -1339,7 +1339,7 @@ A.finishLesson = () => {
   EI.focus(r).forEach(w => { if (EI.status(w) === 'New') EI.enroll(w, t); });   // only focus words go into the review schedule
   const seen = new Set(); // words from earlier stories met again here, in the right sense: a light re-meeting
   r.S.forEach(o => o.tk.forEach(x => { if (x.tg && x.lem && !r.targets.includes(x.lem)) seen.add(x.lem); }));
-  seen.forEach(w => { const rc = S.words[w]; if (rc && rc.s === 'srs') { rc.enc = (rc.enc || 0) + 1; rc.m = Math.min(1.6, rc.m * 1.03); rc.h.push([t, 'seen', 'ok']); } });
+  seen.forEach(w => { const rc = S.words[w]; if (rc && rc.s === 'srs') { rc.enc = (rc.enc || 0) + 1; rc.m = Math.min(1.6, rc.m * 1.03); EI.met(rc, [t, 'seen', 'ok']); } });
   if (!S.facts.includes(r.id)) S.facts.push(r.id);
   EI.log('l', 1); EI.log('w', r.wc); EI.save(); render(); $('#main').scrollTop = 0;
 };
@@ -2214,7 +2214,7 @@ A.importRead = async () => {
 };
 A.importDo = d => { EI.importState(pending, d.m); S = EI.S; pending = null; EI.save(); A.closeModal(); go({ v: 'progress' }); toast(d.m === 'merge' ? 'Backup merged.' : 'Progress replaced from the backup.'); };
 A.resetAsk = () => modal('<h2>Erase all progress?</h2><p class="vi">Xóa toàn bộ tiến độ, lịch ôn, câu đã lưu và cài đặt trên trình duyệt này. Không hoàn tác được. Hãy Export trước nếu bạn còn muốn giữ.' + (EI.sync.on() ? ' Máy này cũng ngừng đồng bộ; bản trực tuyến và các máy khác không bị xóa.' : '') + '</p><div class="rowg"><button class="btn" data-a="resetDo">Erase everything</button><button class="btn primary" data-a="closeModal">Keep my progress</button></div>');
-A.resetDo = () => { try { localStorage.removeItem('ei.v1'); } catch (e) { /* ignore */ } EI.sync.stop(); EI.load(); S = EI.S; A.closeModal(); go({ v: 'today' }); toast('All progress erased.'); };
+A.resetDo = () => { EI.dropSave(); try { localStorage.removeItem('ei.v1'); } catch (e) { /* ignore */ } EI.sync.stop(); EI.load(); S = EI.S; A.closeModal(); go({ v: 'today' }); toast('All progress erased.'); };
 
 /* ================= Info ================= */
 function vInfo() {
@@ -2368,7 +2368,8 @@ function partOf(id) { const x = (EI.parts || []).find(x => x.ids.includes(id)); 
 const act = f => { try { f(); } catch (e) { if (e !== EI.WAIT) throw e; toast('Đang tải nội dung…'); partOf(EI.waitId).then(() => act(f), () => toast('Không tải được. Kiểm tra mạng rồi thử lại.')); } };
 const loadRest = async () => { for (const x of EI.parts || []) await loadPart(x).catch(() => {}); EI.allIn = true; if (S.cur.v === 'sents') ssPaint(); else if (S.cur.v === 'frames' && !($('#frt') && $('#frt').value)) keep(); };
 function boot() {
-  EI.index(); EI.load(); S = EI.S; if (EI.dropOldLessons() + EI.mendTold()) EI.save(); EI.audio.init();
+  EI.index(); EI.load(); S = EI.S; if (EI.dropOldLessons() + EI.mendTold() + EI.lean()) EI.save();
+  let warned = 0; EI.onSaveFail = () => { if (!warned++) toast('Không lưu được tiến độ trên máy này: bộ nhớ của trình duyệt đã đầy hoặc bị chặn. Hãy tạo bản sao lưu trong Settings.'); }; EI.audio.init();
   const c = S.cur || {}; // reopen exactly where the learner left off
   if ((c.v === 'reading' && c.rid && !EI.rById(c.rid)) || (c.v === 'grammar' && c.gid && !EI.gById(c.gid)) || (c.v === 'vocab' && c.w && !EI.W[c.w]) || (c.v === 'listen' && !EI.tById(c.tr)) || !c.v) S.cur = { v: 'today' };
   render(); loadRest();

@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.65';
+EI.VERSION = 'v0.66';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -252,7 +252,14 @@ EI.load = () => {
     EI.S.settings.keys = k === 'Alt+R' ? { again: { code: 'KeyR', alt: 1, label: 'Alt+R' } } : k === 'R' ? { again: { code: 'KeyR', label: 'R' } } : k === 'Space' ? { again: { code: 'Space', label: 'Space' } } : {};
   }
 };
-EI.save = () => { try { localStorage.setItem(KEY, JSON.stringify(EI.S)); return true; } catch (e) { return false; } };
+/* Writing the whole progress takes time after a year of study (0.2 s on a slow phone), and nearly every tap saves something.
+   So a save only marks the progress as changed; it is written a moment later, and at once when the page is hidden or closed. */
+let dirty = false, saveT = 0;
+EI.saveNow = () => { clearTimeout(saveT); saveT = 0; if (!dirty) return true; dirty = false;
+  try { localStorage.setItem(KEY, JSON.stringify(EI.S)); return true; } catch (e) { if (EI.onSaveFail) EI.onSaveFail(e); return false; } };
+EI.save = () => { dirty = true; if (!saveT) saveT = setTimeout(EI.saveNow, 400); return true; };
+EI.dropSave = () => { clearTimeout(saveT); saveT = 0; dirty = false; };
+if (typeof document !== 'undefined' && document.addEventListener) { document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') EI.saveNow(); }); window.addEventListener('pagehide', () => EI.saveNow()); }
 EI.day = () => { const t = EI.today(), D = EI.S.days; return D[t] || (D[t] = { t: 0, r: 0, l: 0, w: 0, a: 0 }); };
 EI.log = (k, n) => { EI.day()[k] += n; };
 EI.streak = () => {
@@ -293,20 +300,23 @@ EI.schedule = (r, res, easy) => {
     r.lap++; r.m = Math.max(0.5, r.m * 0.85); r.step = 1; r.due = t + 1;
   }
 };
+// one more meeting with a word or a question: the last 24 are kept with their day, n counts them all
+EI.met = (r, x) => { r.n = EI.times(r) + 1; r.h.push(x); if (r.h.length > 24) r.h.splice(0, r.h.length - 24); };
+EI.times = r => Math.max(r.n || 0, (r.h || []).length);
 EI.answer = (key, res, ty, si) => {
   const S = EI.S, t = EI.today();
   if (key[0] === 'm') {
     const r = S.mine[key.slice(2)]; if (!r) return;
-    EI.schedule(r, res, false); r.lt = ty; r.h.push([t, ty, res]); if (r.h.length > 40) r.h.shift();
+    EI.schedule(r, res, false); r.lt = ty; EI.met(r, [t, ty, res]);
   } else if (key[0] === 'w') {
     const w = key.slice(2), r = S.words[w]; if (!r || r.s !== 'srs') return;
     EI.schedule(r, res, EI.W[w] && EI.W[w].diff === 1);
     r.lt = ty; if (si != null) r.ls = si;
-    r.h.push([t, ty, res]); if (r.h.length > 40) r.h.shift();
+    EI.met(r, [t, ty, res]);
   } else {
     const r = S.gq[key]; if (!r) return;
     EI.schedule(r, res, false);
-    r.h.push([t, 'G', res]); if (r.h.length > 20) r.h.shift();
+    EI.met(r, [t, 'G', res]);
     if (r.step >= 5) delete S.gq[key]; // a grammar question answered right over a month apart is retired
   }
   EI.log('r', 1);
@@ -359,7 +369,7 @@ EI.addMine = (r, si, j) => {
 };
 EI.mineItem = key => {
   const m = EI.S.mine[key.slice(2)], x = m && EI.mineSent(m); if (!x) return null;
-  const order = ['A', 'C', 'E'].filter(ty => ty !== 'C' || EI.audio.ok); let ty = order[m.h.length % order.length]; if (ty === m.lt) ty = order[(order.indexOf(ty) + 1) % order.length];
+  const order = ['A', 'C', 'E'].filter(ty => ty !== 'C' || EI.audio.ok); let ty = order[EI.times(m) % order.length]; if (ty === m.lt) ty = order[(order.indexOf(ty) + 1) % order.length];
   const cloze = x.o.tk.map((t, i) => i === m.j ? '_____' : t.t).join(''), rv = { key, ty };
   const why = (m.vi ? m.surf + ': ' + m.vi + '. ' : '') + 'Cả câu: ' + x.o.vi;
   if (ty === 'E') return { t: 'write', q: 'Write your own sentence with “' + m.surf.toLowerCase() + '”.', model: x.o.plain, why, self: true, rv, head: 'Your word · use it' };
@@ -371,14 +381,14 @@ EI.reviewItem = key => {
   const w = key.slice(2), e = EI.W[w], rec = EI.S.words[w]; if (!e || !rec) return null;
   const ss = EI.sentsOf(w), order = ['A', 'C', 'V', 'B', 'E'];   // from v0.10.5: story gap → listen → Vietnamese to English → new sentence → own sentence
   const avail = ty => ty === 'A' ? ss.some(s => s.kind === 'r') : ty === 'C' ? EI.audio.ok : ty === 'D' ? Object.keys(EI.W).length > 3 : ty === 'V' ? !!e.vi : true;
-  let ty = rec.lap >= 3 ? 'D' : rec.step >= 5 ? order[1 + rec.h.length % 4] : order[Math.min(4, rec.step)];
+  let ty = rec.lap >= 3 ? 'D' : rec.step >= 5 ? order[1 + EI.times(rec) % 4] : order[Math.min(4, rec.step)];
   for (let i = 0; i < 5 && (ty === rec.lt || !avail(ty)); i++) ty = order[(order.indexOf(ty) + 1) % 5];
   const read = i => ss[i].kind === 'r' && EI.lessonDone(ss[i].rid);   // prefer sentences from stories the learner has read
   let pool = ss.map((s, i) => i).filter(i => ty === 'A' ? read(i) : (ty === 'B' || ty === 'V') ? (ss[i].kind === 'x' || ss.length === 1) : (ss[i].kind === 'x' || read(i)));
   if (!pool.length && ty === 'A') pool = ss.map((s, i) => i).filter(i => ss[i].kind === 'r');
   const cands = pool.length ? pool : ss.map((s, i) => i);
   const fresh = cands.filter(i => i !== rec.ls), from = fresh.length ? fresh : cands; // after a miss, never the same sentence again
-  const s = ss[from[rec.h.length % from.length]], rv = { key, ty, si: ss.indexOf(s), w };
+  const s = ss[from[EI.times(rec) % from.length]], rv = { key, ty, si: ss.indexOf(s), w };
   const hard = rec.lap >= 3;
   if (ty === 'V')   // production: the Vietnamese meaning is given, the learner recalls the English word
     return { t: 'gap', vi: 'Tiếng Việt: ' + e.vi + ' (' + e.pos + ')', q: s.cloze, a: [s.surf, e.hw], why: e.hw + ' — ' + e.def, rv, hard, head: 'Vietnamese → English · type the word' };
@@ -391,10 +401,10 @@ EI.reviewItem = key => {
     const story = s.kind === 'r' ? (EI.rById(s.rid) || {}).targets || [] : [];
     const near = x => (x.pos === e.pos ? 4 : 0) + (story.includes(x.w) ? 2 : 0) + (x.level === e.level ? 1 : 0);
     const others = Object.values(EI.W).filter(x => x.hw !== e.hw && x.def !== e.def)
-      .sort((a, b) => near(b) - near(a) || hash(a.w + w + rec.h.length) - hash(b.w + w + rec.h.length)).slice(0, 2);
+      .sort((a, b) => near(b) - near(a) || hash(a.w + w + EI.times(rec)) - hash(b.w + w + EI.times(rec))).slice(0, 2);
     const o = [[e.def, 'Đúng: ở câu này “' + s.surf + '” là ' + e.hw + ' (' + e.pos + ') = ' + e.vi + '.'],
       ...others.map(x => [x.def, 'Sai: đây là nghĩa của ' + x.hw + ' (' + x.pos + ') = ' + x.vi + ', không phải của “' + s.surf + '”.'])];
-    const ord = [0, 1, 2].sort((a, b) => hash(o[a][0] + rec.h.length) - hash(o[b][0] + rec.h.length));
+    const ord = [0, 1, 2].sort((a, b) => hash(o[a][0] + EI.times(rec)) - hash(o[b][0] + EI.times(rec)));
     return { t: 'mc', q: s.plain, mark: s.surf, sub: 'In this sentence, “' + s.surf + '” means…', o: ord.map(i => o[i]), a: ord.indexOf(0), why: e.hw + ' — ' + e.def, rv, hard, head: 'Meaning in context', fixed: true };
   }
   return { t: 'write', q: 'Write your own sentence with “' + e.hw + '”.', model: e.exPlain, self: true, rv, hard, head: 'Use the word' };
@@ -415,7 +425,10 @@ EI.dropOldLessons = () => {
    v0.58–v0.62 marked such stories with rev by mistake, so a finished lesson could be dropped. Its words show that it was finished
    (words enter the schedule only at the end of a lesson), so the lesson is marked as done again, on the day of the first word. */
 EI.mendTold = () => {
-  const S = EI.S; if (S.settings.toldFix) return 0; S.settings.toldFix = 1; let n = 0;
+  const S = EI.S; let n = 0;
+  // the words tapped in the story are kept as places in the old text: drop them; a lesson still going on simply continues with the new text
+  for (const r of EI.R) { const L = r.told && S.lessons[r.id]; if (L && (L.told || 0) < r.told) { if (L.tp) { delete L.tp; n++; } if (!L.doneDay) { L.told = r.told; n++; } } }
+  if (S.settings.toldFix) return n; S.settings.toldFix = 1;
   for (const r of EI.R) {
     if (!r.told || r.pass !== 1 || S.lessons[r.id]) continue;   // in Pass 2 every word was met in another story before
     const ws = EI.focus(r).filter(w => EI.W[w]), rc = ws.map(w => S.words[w]), on = rc.filter(x => x && x.s === 'srs' && x.first);
@@ -428,6 +441,13 @@ EI.mendTold = () => {
   return n;
 };
 /* The learner knows an earlier telling of this story. */
+/* The answers of a finished practice are only needed until the next day (the score is kept apart); older ones go, and so do long histories. */
+EI.lean = () => {
+  const S = EI.S, t = EI.today(); let n = 0;
+  for (const id in S.lessons) { const L = S.lessons[id]; if (L.doneDay && L.doneDay < t && (L.stage === 'done' || L.pst === 'done')) for (const k of ['res', 'q', 'dr', 'sc', 'ws', 'cue', 'added', 'kw', 'ks']) if (L[k] && (typeof L[k] !== 'object' || Object.keys(L[k]).length)) { if (k === 'added') L[k] = {}; else delete L[k]; n++; } }
+  for (const w in S.words) { const r = S.words[w]; if (r.h && r.h.length > 24) { r.n = EI.times(r); r.h.splice(0, r.h.length - 24); n++; } }
+  return n;
+};
 EI.oldTelling = r => { const L = EI.S.lessons[r.id]; return !!(r.told && L && L.doneDay && (L.told || 0) < r.told); };
 
 /* ---------- practice: a scored test in three parts ---------- */
@@ -900,9 +920,10 @@ EI.importState = (o, mode) => {
   if (mode === 'replace') { EI.S = Object.assign(EI.blank(), inc); EI.S.settings = Object.assign(EI.blank().settings, inc.settings || {}); EI.S.cur = { v: 'today' }; EI.dropOldLessons(); return; }
   EI.dropOldLessons();
   const oldStory = id => { const r = EI.rById(id), b = (inc.lessons || {})[id]; return !!(r && r.rev && !(b && (b.rev || 1) >= r.rev)); };   // the other device has only studied the story that was replaced
-  // merge: for every item keep the copy with more study history; nothing is deleted
-  for (const w in inc.words) { const a = S.words[w], b = inc.words[w]; if (!a || (b.h || []).length > (a.h || []).length || (a.s !== 'known' && b.s === 'known' && !(a.h || []).length)) S.words[w] = b; }
-  for (const k in inc.gq || {}) { const a = S.gq[k], b = inc.gq[k]; if (!a || b.h.length > a.h.length) S.gq[k] = b; }
+  // merge: for every item keep the copy that was met more often (then: more recently); nothing is deleted
+  const last = r => ((r.h || [])[(r.h || []).length - 1] || [0])[0], more = (b, a) => EI.times(b) > EI.times(a) || EI.times(b) === EI.times(a) && last(b) > last(a);
+  for (const w in inc.words) { const a = S.words[w], b = inc.words[w]; if (!a || more(b, a) || (a.s !== 'known' && b.s === 'known' && !(a.h || []).length)) S.words[w] = b; }
+  for (const k in inc.gq || {}) { const a = S.gq[k], b = inc.gq[k]; if (!a || more(b, a)) S.gq[k] = b; }
   for (const id in inc.lessons || {}) { if (oldStory(id)) continue; const a = S.lessons[id], b = inc.lessons[id]; if (!a || (b.doneDay && !a.doneDay)) S.lessons[id] = b; }
   for (const id in inc.scores || {}) { if (oldStory(id)) continue; const a = S.scores[id], b = inc.scores[id]; if (!a || b.n > a.n) S.scores[id] = b; else a.best = Math.max(a.best, b.best); }
   for (const id in inc.gram || {}) { const a = S.gram[id], b = inc.gram[id]; if (!a || (b.done && !a.done)) S.gram[id] = b; }
@@ -912,7 +933,7 @@ EI.importState = (o, mode) => {
   S.sentences = uniq([...S.sentences, ...(inc.sentences || [])], x => x.en + '|' + x.kind);
   S.errors = uniq([...S.errors, ...(inc.errors || [])], x => x.d + '|' + x.k + '|' + x.q).slice(-300);
   Object.assign(S.scanned, inc.scanned || {});
-  S.mine = S.mine || {}; for (const k in inc.mine || {}) { const a = S.mine[k], b = inc.mine[k]; if (!a || b.h.length > a.h.length) S.mine[k] = b; }
+  S.mine = S.mine || {}; for (const k in inc.mine || {}) { const a = S.mine[k], b = inc.mine[k]; if (!a || more(b, a)) S.mine[k] = b; }
   S.skip = S.skip || {}; for (const k in inc.skip || {}) { const a = S.skip[k], b = inc.skip[k]; if (!a || b[1] > a[1]) S.skip[k] = b; }
   S.gstat = S.gstat || {}; for (const k in inc.gstat || {}) { const a = S.gstat[k], b = inc.gstat[k]; if (!a || b.n > a.n) S.gstat[k] = b; }
   S.calls = S.calls || {}; for (const k in inc.calls || {}) if (!S.calls[k] || inc.calls[k] > S.calls[k]) S.calls[k] = inc.calls[k];

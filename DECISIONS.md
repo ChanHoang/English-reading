@@ -1344,3 +1344,10 @@ Yêu cầu của chủ dự án và cách làm:
 ## 146. v0.65: ba bài B1 · Pass 1 giống bách khoa nhất được kể lại (2026-12-26)
 
 - b1-p1-12 (Photo 51), 24 (quyền bầu cử ở New Zealand), 39 (sáu người lập trình ENIAC). Các bài B1 · Pass 1 khác đã có diễn biến; chưa cần viết lại.
+
+## 147. v0.66: web vẫn nhanh sau một hai năm học (2026-12-26)
+
+- Thử với tiến độ giả lập của người đã học hết 433 chuyện (3.368 từ trong lịch ôn, 700 ngày, 2,3 triệu ký tự): mỗi lần bấm phải ghi lại toàn bộ tiến độ, mất khoảng 0,19 giây trên máy yếu. Nay một lần bấm chỉ đánh dấu “có thay đổi”; tiến độ được ghi sau 0,4 giây, và ghi ngay khi trang bị ẩn hoặc đóng. Today từ 250 ms còn 52 ms, Review từ 709 ms còn 214 ms (máy yếu giả lập, chậm 4 lần).
+- **Hai lỗi chỉ lộ ra sau nhiều lần ôn:** (1) lịch sử của một từ đầy 40 mục thì kiểu câu hỏi của từ đó đứng yên, không đổi nữa; (2) khi đồng bộ, hai máy cùng đầy thì máy này không nhận kết quả mới của máy kia. Nay mỗi từ có bộ đếm riêng, và khi bằng nhau thì bản mới hơn thắng.
+- Câu trả lời của bài Practice đã xong từ hôm trước được bỏ khỏi bộ nhớ (điểm giữ riêng); mỗi từ giữ 24 lần ôn gần nhất. Tiến độ sau khi dọn nhỏ hơn khoảng một phần tư (iPhone chỉ cho khoảng 2,5 triệu ký tự).
+- Nếu trình duyệt không cho ghi (đầy hoặc bị chặn), web báo ra thay vì im lặng.

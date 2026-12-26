@@ -2,7 +2,9 @@
 EI.files = [
   'data/words-a2.js',
   'data/words-a2-02.js',
+  'data/irregular.js',
   'data/verbs.js',
+  'data/lens.js',
   'data/gramart.js',
   'data/grammar-a2.js',
   'data/readings/a2-p1-01.js',

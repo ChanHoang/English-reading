@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b1-p2-50', level: 'B1', pass: 2, n: 50,
   title: 'Two Green Children',
-  image: { q: 'Woolpit village sign | Woolpit church | Woolpit Suffolk', auto: true },
+  image: { q: 'Woolpit sign | Woolpit | Woolpit Suffolk church', auto: true },
   topic: 'history', era: 'c. 1150–1998', year: 1150, region: 'Woolpit, England',
   predict: { q: 'Thế kỷ 12, dân làng Woolpit ở Anh tìm thấy hai đứa trẻ có làn da màu xanh lá. Thứ đầu tiên chúng chịu ăn là gì?', o: ['Đậu sống', 'Bánh mì', 'Táo xanh'] },
   targets: ['familiar', 'identity', 'frighten', 'bell', 'indicate', 'separate~v', 'once~conj'],

@@ -1260,3 +1260,11 @@ Yêu cầu của chủ dự án và cách làm:
 - b1-p2-51 dựa trên phần trích của các nguồn, không mở trọn trang; ghi rõ trong phần nguồn của bài.
 - Từ “fart” là từ suồng sã, có ghi chú khi nào dùng.
 - Câu hỏi ngữ pháp trong Practice của từng bài khớp với chủ điểm chính mà ứng dụng chọn cho bài đó.
+
+## 132. v0.52: động từ trong câu thật (2026-12-26)
+
+- `data/lens.js` nhận ra động từ và thì của nó trong một câu bất kỳ. Nguyên tắc: chỉ gọi tên khi các từ xung quanh không cho cách hiểu khác (“a man called William” bị bỏ qua), nên có câu máy im lặng. Đọc mắt 110 câu ngẫu nhiên: một chỗ sai (tính từ “convincing”), đã sửa. Kiểm thử: `tools/test-lens.js`.
+- Dùng ở bốn chỗ: nút **Verbs** trong bảng câu khi đọc; **The verbs of this story** ở bước Grammar (bao nhiêu động từ mỗi thì, mở ra xem câu); thêm câu thật vào bài ngữ pháp về thì; và một dòng đếm thì sau Check my text, để người học tự nhìn lại, không tính là lỗi.
+- **Three forms:** 138 động từ bất quy tắc xếp theo cách biến đổi (sing, sang, sung…), nghĩa tiếng Việt viết riêng cho động từ, kèm câu trong chuyện đã đọc. Không có bài kiểm tra ở trang này.
+- Bảng động từ bất quy tắc chuyển sang `data/irregular.js`, dùng chung cho Check my text, lens và trang này.
+

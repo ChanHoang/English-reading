@@ -1,7 +1,7 @@
 EI.reading({
   id: 'a2-p2-40', level: 'A2', pass: 2, n: 40,
   title: 'Light in a Bottle',
-  image: { q: 'Liter of Light | solar bottle bulb | bottle light roof', auto: true },
+  image: { q: 'Liter of Light Philippines | solar bottle bulb Manila | Alfredo Moser bottle | bottle bulb roof', auto: true },
   topic: 'engineering', era: '2002–2013', year: 2002, region: 'Uberaba, Brazil',
   predict: { q: 'Một thợ máy ở Brazil thắp sáng xưởng của mình giữa lúc mất điện bằng thứ gì?', o: ['Một cái chai nhựa đựng nước', 'Một tấm gương lớn', 'Một chiếc ô tô nổ máy'] },
   targets: ['hole', 'clear', 'electricity', 'ordinary', 'invention', 'fix'],

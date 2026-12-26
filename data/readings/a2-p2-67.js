@@ -1,7 +1,7 @@
 EI.reading({
   id: 'a2-p2-67', level: 'A2', pass: 2, n: 67,
   title: 'The Knight Who Was Afraid of a Snail',
-  image: { q: 'knight snail manuscript | Gorleston Psalter snail | Smithfield Decretals snail', auto: true },
+  image: { q: 'knight fighting snail marginalia | snail knight manuscript margin | knight snail manuscript', auto: true },
   topic: 'culture', era: 'c. 1290–1500', year: 1310, region: 'London, England',
   predict: { q: 'Trong lề của nhiều cuốn sách thời Trung cổ có vẽ hiệp sĩ mặc áo giáp đánh nhau với một con vật. Con gì?', o: ['Ốc sên', 'Rồng', 'Sư tử'] },
   targets: ['cartoon', 'size', 'queen', 'media', 'essay', 'adult', 'brain'],

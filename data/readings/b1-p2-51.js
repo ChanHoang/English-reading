@@ -1,7 +1,7 @@
 EI.reading({
   id: 'b1-p2-51', level: 'B1', pass: 2, n: 51,
   title: 'The Man Who Did Not Invent Glasses',
-  image: { q: 'Tommaso da Modena spectacles fresco | Hugh of Saint-Cher spectacles Treviso | medieval spectacles', auto: true },
+  image: { q: 'rivet spectacles | Tommaso da Modena occhiali | medieval eyeglasses painting | spectacles 15th century', auto: true },
   topic: 'science', era: 'c. 1286–1956', year: 1306, region: 'Florence, Italy',
   predict: { q: 'Một tấm bia ở Florence ghi tên người phát minh ra mắt kính. Tấm bia đó có gì sai?', o: ['Người đó chưa từng tồn tại như bia viết', 'Người đó bị mù', 'Người đó sống ở Trung Quốc'] },
   targets: ['cheat', 'importance', 'annoyed', 'commercial', 'represent', 'reflect'],

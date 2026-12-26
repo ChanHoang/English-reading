@@ -184,6 +184,7 @@ with sync_playwright() as pw:
     ok('Tapping a word opens meaning, IPA and a listen button', p.locator('.sheet .def').count() == 1 and p.locator('.sheet .ipa').count() == 1 and p.locator('.sheet [data-a=say]').count() == 1)
     p.click('[data-a=shSave]'); ok('Sentence saved to My sentences', len([s for s in state(p)['sentences'] if s['kind'] == 'saved']) == 1)
     p.click('[data-a=shVi]'); ok('Sentence translation shows in the sheet', p.locator('.sheet .viline').count() == 1)
+    p.click('[data-a=shVbs]'); ok('Sentence sheet: the verbs of the sentence with their tense', p.locator('.sheet .lxr .lv').count() >= 1 and p.locator('.sheet .lxr svg').count() >= 1); p.click('[data-a=shVbs]')
     p.click('[data-a=closeSheet]')
     box = p.locator('#reader .sn >> nth=2').bounding_box(); p.mouse.move(box['x'] + 5, box['y'] + 5); p.mouse.down(); p.clock.run_for(600); p.mouse.up()
     ok('Press and hold a sentence shows its Vietnamese translation', p.locator('#reader .viline').count() == 1)
@@ -192,6 +193,7 @@ with sync_playwright() as pw:
     p.click('[data-a=tFocus]'); ok('Focus mode hides the menus', p.locator('.shell.focus').count() == 1); p.click('[data-a=tFocus]')
     # ---- step pills: go forward and back
     p.click('.stages [data-s=gram]'); p.wait_for_selector('.formula')
+    ok('Grammar step: picture first, and the verbs of this story by tense', p.locator('.main-g .gfig svg').count() >= 1 and p.locator('#sv details').count() >= 2); p.click('#sv summary >> nth=0'); ok('Verbs of the story: sentences with the verb marked', p.locator('#sv details[open] .lv').count() >= 3)
     ok('Grammar in this story: explains the story’s structures with its own sentences', p.locator('.card .formula').count() >= 2 and p.locator('.card .exl li b').count() >= 2 and p.locator('.stages .on').inner_text() == 'Grammar')
     shot(p, '02-grammar-in-story')
     p.click('.stages [data-s=learn]'); back1 = p.locator('.wsn').count() > 0
@@ -312,6 +314,9 @@ with sync_playwright() as pw:
     ok('Verb machine: the sentence in every tense, long tenses closed for a short action', p.locator('.vmall button').count() == 9 and p.locator('.vmall .off').count() == 3); shot(p, '06-verb-machine')
     for _ in range(12): p.click('[data-a=vmAny]')
     ok('Verb machine: any other sentence is whole', bool(re.match(r"^[A-Z].*[.?]$", p.inner_text('.vms'))) and 'undefined' not in p.inner_text('#vm'))
+    p.evaluate("() => EIui.go({v:'grammar'})"); p.click('[data-v=forms]'); p.wait_for_selector('.f3r')
+    ok('Three forms: every common irregular verb once, with its meaning', p.evaluate("() => { const a = [...document.querySelectorAll('.f3r button b')].map(x => x.textContent); return a.length > 80 && new Set(a).size === a.length && document.querySelectorAll('.f3r > .vi').length === a.length; }"))
+    p.click('[data-a=f3][data-x="1"]'); ok('Three forms: all of them', p.locator('.f3r').count() == p.evaluate("() => EI.IRR.length - 3")); shot(p, '06-three-forms')
     # ---- grammar lesson
     p.evaluate("() => EIui.go({v:'grammar', gid:'past-simple'})"); p.wait_for_selector('.gtable')
     ok('Grammar lesson: picture and verb machine set to its tense', p.locator('.gfig svg').count() == 1 and p.locator('#gvm [data-k=t].on').get_attribute('data-x') == 's')
@@ -486,6 +491,7 @@ with sync_playwright() as pw:
     w.click('[data-a=ckFix] >> nth=0'); ok('Check my text: Fix this changes the text and checks again', 'have measured 5' in w.input_value('#deskt') and w.locator('.ckl li').count() == 4)
     w.click('[data-a=ckRule] >> nth=0'); ok('Check my text: the rule opens beside the text', w.locator('.dialog .gtable').count() == 1); w.click('.dialog [data-a=closeModal]')
     w.fill('#deskt', 'She works in our team, and we have measured five samples.'); w.click('[data-a=ck]'); ok('Check my text: a correct text gets no remark, and says what it cannot see', w.locator('.ckl').count() == 0 and 'Máy không hiểu ý câu' in w.inner_text('.ck'))
+    w.fill('#deskt', 'I went home, and I cooked dinner. My brother had eaten before I came.'); w.click('[data-a=ck]'); w.wait_for_selector('.ckv'); ok('Check my text: the verbs of the text by tense', 'Past simple 3' in w.inner_text('.ckv summary') and 'Past perfect 1' in w.inner_text('.ckv summary'), w.inner_text('.ckv summary'))
     ok('Writing desk: the text is not stored', 'five samples' not in w.evaluate("() => localStorage.getItem('ei.v1')"))
     w.click('.shelf [data-a=backGo] >> nth=0'); n = w.locator('[data-bk]').count(); w.fill('[data-bk="0"]', 'Take a cold glass plate from the fridge and put it in a hot oven.'); w.click('[data-a=bkShow]'); w.wait_for_selector('.bko')
     ok('Write it back: my sentence beside the original, differences underlined', w.locator('.bko').count() == n and w.inner_text('.bko u') == 'dish' and w.inner_text('.bky u') == 'plate' and w.evaluate("() => !!EI.S.lessons['a2-p1-01'].back[0]"))

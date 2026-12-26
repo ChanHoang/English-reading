@@ -1286,3 +1286,9 @@ Yêu cầu của chủ dự án và cách làm:
 - Năm chuyện A2 mới của v0.51 cũng có năm từ đánh dấu sai nghĩa (heat, document, lead, check, human); đã viết lại câu hoặc bỏ đánh dấu.
 - **My book** (Progress → Collection hoặc Writing): các chuyện đã đọc thành một cuốn sách dàn trang sẵn: bìa, mục lục, mỗi chuyện một chương có hình, bản kể nửa phút, bài người học tự viết (hoặc dòng kẻ để viết tay) và từ mới. In ra giấy hoặc lưu PDF. Tên trên bìa chỉ nằm trong máy người học.
 
+
+## 136. v0.55: trả lời bằng giọng nói (2026-12-26)
+
+- Tin nhắn trong Practice và **Practice a call** có thêm nút **Say your answer**: người học nói một trong các câu trả lời, trình duyệt đổi thành chữ, ứng dụng chọn câu khớp nhất. Trắc nghiệm vì vậy thành bài nói. Vẫn bấm được như cũ.
+- So khớp theo số từ chung tính từ hai phía; nếu hai câu quá giống nhau hoặc máy nghe không rõ thì không chọn bừa mà báo lại điều máy nghe được. Kiểm thử: cả 2.299 câu trả lời của mọi tin nhắn và cuộc gọi đều phân biệt được với nhau.
+- Trên điện thoại, tên chuyện trong bài học nhỏ lại một chút để nội dung lên cao hơn.

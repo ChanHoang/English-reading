@@ -353,7 +353,7 @@ function chatHTML(it) {
     h += you(t.m); if (i < run.ct || run.done) { h += me(t.o[t.a][0]); return; }
     const p = run.cp[i];
     h += '</div>' + (p.length ? '<p class="vi">' + esc(t.o[p[p.length - 1]][1]) + '</p>' : '<p class="small muted">Choose your reply:</p>') +
-      '<div class="opts">' + run.cv[i].map(j => '<button class="btn opt' + (p.includes(j) ? ' wrong' : '') + '" data-a="chatPick" data-j="' + j + '"' + (p.includes(j) ? ' disabled' : '') + '>' + esc(t.o[j][0]) + '</button>').join('') + '</div><div>';
+      '<div class="opts">' + run.cv[i].map(j => '<button class="btn opt' + (p.includes(j) ? ' wrong' : '') + '" data-a="chatPick" data-j="' + j + '"' + (p.includes(j) ? ' disabled' : '') + '>' + esc(t.o[j][0]) + '</button>').join('') + '</div>' + sayBtn('chatSay') + '<div>';
   });
   if (run.done && it.end) h += you(it.end);
   return h + '</div>';
@@ -1543,11 +1543,24 @@ const hearOnce = (plain, start, end) => {
   EI.audio.stop(); let said = '', err = '';
   const x = HEAR.x = new (SR())(); x.lang = 'en-US'; x.interimResults = false; x.continuous = false; x.maxAlternatives = 3;
   // of up to three guesses, take the one closest to the sentence: the aim is to be understood, not to beat the machine
-  x.onresult = e => { const n = t => EI.heard(plain, t).filter(w => w.ok).length; said = [...e.results[0]].map(a => a.transcript).sort((a, b) => n(b) - n(a))[0].trim(); };
+  x.onresult = e => { const n = t => Math.max(...[].concat(plain).map(p => EI.heard(p, t).filter(w => w.ok).length)); said = [...e.results[0]].map(a => a.transcript).sort((a, b) => n(b) - n(a))[0].trim(); };
   x.onerror = e => { if (e.error !== 'aborted') err = hearErr(e.error); };
   x.onend = () => { HEAR.on = 0; end(said, err); };
   HEAR.on = 1; start(); try { x.start(); } catch (e) { HEAR.on = 0; end('', hearErr('')); }
 };
+/* Answer by speaking: the learner says one of the replies, and the one that was heard is chosen */
+const sayWhich = (opts, said) => {   // shared words, counted from both sides, so that "eight miles" and "a hundred miles" stay apart
+  const W = t => t.toLowerCase().replace(/[’']/g, '').match(/[a-z0-9]+/g) || [], b = W(said), sc = opts.map(o => { const a = W(o), c = b.slice(); let n = 0; a.forEach(x => { const k = c.indexOf(x); if (k >= 0) { n++; c.splice(k, 1); } }); return 2 * n / Math.max(1, a.length + b.length); });
+  const ord = sc.map((v, i) => [v, i]).sort((a, b) => b[0] - a[0]); return ord[0][0] >= .5 && (ord.length < 2 || ord[0][0] - ord[1][0] >= .04) ? ord[0][1] : -1; };
+function sayPick(el, opts, pick) {
+  if (HEAR.on) { try { HEAR.x.stop(); } catch (e) { /* already stopped */ } return; }
+  if (!S.settings.dictok) { S.settings.dictok = 1; EI.save(); toast('Giọng nói được gửi tới máy chủ của hãng làm trình duyệt để đổi thành chữ. Bấm lần nữa để bắt đầu.'); return; }
+  const lab = t => { if (el.isConnected) el.lastChild.textContent = t; };
+  hearOnce(opts, () => lab('Listening…'), (said, err) => { lab('Say your answer'); if (!el.isConnected) return; if (err || !said) { if (err) toast(err); return; } const k = sayWhich(opts, said); if (k < 0) toast('Máy nghe: “' + said + '”. Đọc to trọn một câu trả lời nhé.'); else pick(k, said); });
+}
+const sayBtn = a => SR() ? '<button class="btn sayb" data-a="' + a + '">' + ic('mic') + 'Say your answer</button>' : '';
+A.chatSay = (d, el) => { const R = run, i = R.ct, js = R.cv[i].filter(j => !R.cp[i].includes(j)); sayPick(el, js.map(j => R.it.turns[i].o[j][0]), k => { run = R; A.chatPick({ j: js[k] }); }); };
+A.clSay = (d, el) => { const t = clOf().ts[cl.k]; sayPick(el, t.as.map(a => a[0]), k => A.clPick({ i: k })); };
 A.hear1 = () => {
   if (HEAR.on) { try { HEAR.x.stop(); } catch (e) { /* already stopped */ } return; }
   P.seq++; P.on = false; paintPlayer(); const o = sh.o; HEAR.err = ''; sh.said = '';
@@ -1962,7 +1975,7 @@ function vCalls() {
   const mic = '<div class="rowg"><button class="btn' + (rec.on ? ' primary' : '') + '" data-a="recToggle">' + ic('mic') + (rec.on ? 'Stop recording' : rec.url && rec.owner === 'call' ? 'Record again' : 'Record my answer') + '</button>' + (rec.url && rec.owner === 'call' && !rec.on ? '<button class="btn" data-a="rtPlay">' + ic('play') + 'Hear myself</button>' : '') + '</div>' + (rec.err && rec.owner === 'call' ? '<p class="small" style="color:var(--bad)">' + esc(rec.err) + '</p>' : '');
   h += '<section class="card" id="clturn"><p class="eyebrow">Your turn · ' + (cl.k + 1) + ' of ' + c.ts.length + '</p><p class="clask">' + esc(t.ask) + '</p>' + mic;
   h += cl.ph === 'say' ? '<div class="rowg"><button class="btn primary" data-a="clShow">I said it: show good answers</button></div><p class="vi small">Nói thành tiếng, chưa cần đúng hết. Thu giọng thì nghe lại được; bản thu không lưu, không gửi đi đâu.</p>'
-    : '<p class="small muted">Good answers. Choose one to go on:</p>' + t.as.map((a, i) => '<div class="clans"><button class="btn icon ghost" data-a="say" data-t="' + esc(a[0]) + '" aria-label="Hear this answer">' + ic('phones') + '</button><button class="clpick" data-a="clPick" data-i="' + i + '"><b>' + esc(a[0]) + '</b><span class="vi">' + esc(a[1]) + '</span></button></div>').join('');
+    : '<div class="rowg" style="justify-content:space-between"><span class="small muted">Good answers. Say one, or tap one, to go on:</span>' + sayBtn('clSay') + '</div>' + t.as.map((a, i) => '<div class="clans"><button class="btn icon ghost" data-a="say" data-t="' + esc(a[0]) + '" aria-label="Hear this answer">' + ic('phones') + '</button><button class="clpick" data-a="clPick" data-i="' + i + '"><b>' + esc(a[0]) + '</b><span class="vi">' + esc(a[1]) + '</span></button></div>').join('');
   return page(h + '</section>');
 }
 const clDraw = turn => { keep(); if (turn) { const x = $('#clturn') || $('.callc .now'); if (x) x.scrollIntoView({ block: 'nearest' }); } };
@@ -2339,5 +2352,5 @@ function boot() {
 const first = () => { try { const c = JSON.parse(localStorage.getItem('ei.v1')).cur; if (c.v === 'reading' && c.rid) partOf2(c.rid); } catch (e) { /* nothing saved yet */ } };
 const partOf2 = id => { const x = (EI.parts || []).find(x => x.ids.includes(id)); if (x) loadPart(x).catch(() => {}); };
 (EI.inlined ? Promise.resolve() : (() => { const q = loadScripts(dataFiles()); first(); return q; })()).then(boot).catch(e => { $('#app').innerHTML = '<p class="boot">' + esc(e.message) + '. Reload the page while online.</p>'; });
-window.EIui = { go, render, A, rv: () => rvm, cur: () => run || [...runs.values()].find(x => !x.done) || null };
+window.EIui = { sayWhich, go, render, A, rv: () => rvm, cur: () => run || [...runs.values()].find(x => !x.done) || null };
 })();

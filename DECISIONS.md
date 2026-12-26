@@ -1508,3 +1508,9 @@ Yêu cầu của chủ dự án và cách làm:
 - Vế trước có was / were mà vế sau (and, but, so, because) thiếu chia động từ thì đề nghị quá khứ: “it was old and it have a hole → had”, trước đây đề nghị “has”.
 - Thêm các lỗi hay gặp khi viết thư xin việc và báo sự cố: with major mechanical, use fluently Excel, My weak point is I…, help to your company, during the machine was stopped, avoid this problem happen.
 - Thử thêm 59 dòng đúng có từ nhiều nghĩa (can, will, set, left, lead, present): bỏ báo nhầm “The can is empty → can be”. Các dòng này nằm trong bài kiểm thử.
+
+## 174. v0.93: “Read an email” kèm câu trước; “Check my text” thêm lỗi khi viết cảm nghĩ (2026-12-26)
+
+- Lời nhờ rất ngắn (“Mind resending?”) hiện cùng câu đứng trước nó, vì đứng một mình thì không biết gửi lại cái gì.
+- Thêm các lỗi: than human, why cats afraid, the museum open at 9, the ticket is cost, without bored, it very useful.
+- Bộ kiểm thử nay có 2.134 câu, trong đó khoảng 280 dòng là tiếng Anh đúng phải được để yên.

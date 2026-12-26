@@ -1612,6 +1612,15 @@ We must avoid this problem happen again.|We must prevent this problem from happe
 The floor was very slip.|The floor was very slippery.
 It is not expensive than we thought.|It is not as expensive as we thought.
 My English skill is good.|My English skills are good.
+Dogs are more loyal than human.|Dogs are more loyal than humans.
+Do you know why cats afraid of water?|Do you know why cats are afraid of water?
+The museum open at 9 am.|The museum opens at 9 am.
+The ticket is cost 50 thousand.|The ticket costs 50 thousand.
+It is depend on the weather.|It depends on the weather.
+I can eat it all day without bored.|I can eat it all day without getting bored.
+I like to working in team.|I like working in a team.
+Thanks for your advice, it very useful for me.|Thanks for your advice, it is very useful for me.
+My favorite food is beef noodle.|My favorite food is beef noodles.
 Thank for remind me.|Thank you for reminding me.
 The holding pressure rose from 40 to 60 bar.|
 We found that 3 of 20 parts have sink mark at the boss.|We found that 3 of 20 parts have sink marks at the boss.

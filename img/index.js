@@ -3174,16 +3174,16 @@ EI.imgIndex = {
 },
 "b1-p2-51": {
 "f": "b1-p2-51.webp",
-"v": "aabdaba9",
+"v": "05f888f0",
 "w": 960,
-"h": 730,
-"t": "Post-medieval spectacles, Spectacles case (FindID 468635).jpg",
-"by": "Oxfordshire County Council, Anni Byard, 2011-11-08 10:50:29",
-"lic": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"src": "https://commons.wikimedia.org/wiki/File:Post-medieval_spectacles,_Spectacles_case_(FindID_468635).jpg",
-"q": "rivet spectacles | Tommaso da Modena occhiali | medieval eyeglasses painting | spectacles 15th century",
-"tv": "aabdaba9"
+"h": 823,
+"t": "Tommaso da modena, ritratti di domenicani (Ugo di Provenza) 1352 150cm, treviso, ex convento di san niccolò, sala del capitolo (cropped).jpg",
+"by": "Tommaso da Modena",
+"lic": "Public domain",
+"lu": "",
+"src": "https://commons.wikimedia.org/wiki/File:Tommaso_da_modena,_ritratti_di_domenicani_(Ugo_di_Provenza)_1352_150cm,_treviso,_ex_convento_di_san_niccol%C3%B2,_sala_del_capitolo_(cropped).jpg",
+"q": "Hugh of Saint-Cher spectacles | Tommaso da Modena Treviso | apostle spectacles altar",
+"tv": "05f888f0"
 },
 "b1-p3-01": {
 "f": "b1-p3-01.webp",

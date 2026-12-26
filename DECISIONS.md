@@ -1393,3 +1393,9 @@ Yêu cầu của chủ dự án và cách làm:
 
 - b1-p1-29 (cỗ máy đánh cờ), b1-p1-37 (Thomas Cook), b1-p1-43 (gia đình von Trapp), b1-p1-49 (Nhà hát Opera Sydney): trước đây viết theo kiểu bách khoa (năm sinh, danh sách sự kiện). Nay mở bằng một cảnh, giữ bí mật tới đúng chỗ, dùng lại đúng các chi tiết đã có nguồn, đủ từ mục tiêu và câu mẫu ngữ pháp. Đánh dấu `told`, tiến độ cũ được giữ.
 - Tổng số chuyện đã kể lại: 61.
+
+## 155. v0.74: từ cùng nghĩa không bị tính là quên (2026-12-26)
+
+- 1.190 cặp từ trong bộ từ có chung một nghĩa tiếng Việt (huge/enormous/massive, goal/target/aim…), chưa kể các từ cơ bản như big, large, begin. Trước đây gõ “large” cho chỗ cần “huge” bị chấm sai, từ quay về mốc 1 ngày và có thể bị đánh dấu là từ khó, dù người học hiểu đúng.
+- `EI.close(từ, chữ đã gõ)`: `syn` (từ khác cùng nghĩa) và `fam` (cùng gốc, khác từ loại: success cho succeed) được báo và cho thử lại một lần, không trừ gì; nếu vẫn chưa ra thì tính nửa điểm. `form` (đúng từ, sai dạng) tính nửa điểm. Câu nghe – gõ không áp dụng, vì ở đó phải viết đúng từ nghe được.
+- Áp dụng ở trang ôn, câu điền từ của Practice và Learn words (chỉ sai dạng).

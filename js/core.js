@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.73';
+EI.VERSION = 'v0.74';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -754,6 +754,22 @@ EI.phraseAt = (o, j) => {
     if (ok && at.includes(p) && (!best || ph.ws.length > best.n)) best = { en: ph.en, vi: ph.vi, n: ph.ws.length, at: at.map(k => ix[k]) };
   }
   return best;
+};
+/* A word typed into a gap that is not the one the sentence was made for (v0.74).
+   'form': the right word in another form (invents for invented). 'syn': another English word with a meaning they share (large for huge): right in sense, so it is not counted as forgotten.
+   'fam': another word of the same family (success for succeed): one more try, for the part of speech. */
+const senses = v => String(v || '').replace(/\([^)]*\)/g, '').split(/[,;/…·]/).map(x => x.trim().toLowerCase().replace(/^(rất|sự|bị|được|một cách) /, '')).filter(x => x.length > 1 && !/^(bia|từ|để|đã|làm|mà|có|bị|lấy|đặt|sau|ông|người|với|lịch sử)$/.test(x));
+const NOF = new Set('asset assess|bill billion|celebration celebrity|chart charity|counter county|count county|count counter|courage court|factor factory|general generous|generation generous|hearing heart|import importance|liter literary|liter literature|magnification magnificent|median medical|mental mention|mental mentor|mention mentor|mineral miner|mine mineral|pass passion|passage passion|past paste|port portion|prevent previous|probable probe|secret secretary|several severe|star stare|star start|stare start|tail tailor|though thought|unit unite|will willing|parting partly|text texture|proceed process|intend intent|creation creature|creative creature'.split('|').map(x => x.split(' ').sort().join(' ')));
+const SUF = /^(|e|y|d?e|s?ion|a?tion|al|ial|[iu]?ous|ly|i?ly|ment|i?ness|ful|less|er|or|ing|i?ty|ive|i?cal|ic|i?an|[ae]nce|[ae]nt|ist|t|th|age|ure|ss|ed|able|ible|ize|ism|ary|ery)$/;
+EI.close = (w, typed) => {
+  const e = EI.W[w], v = String(typed || '').trim().toLowerCase().replace(/’/g, "'"); if (!e || !/^[a-z][a-z' -]+$/.test(v)) return null;
+  const hw = e.hw.toLowerCase(), x = EI.look(v), k = EI.lemma(v), m = senses(e.vi), pos = p => String(p || '').split(/[ ,]+/);
+  if ((k && EI.hw(k).toLowerCase() === hw) || (x && x.base.toLowerCase() === hw)) return { k: 'form', base: hw };
+  if (!x || v.includes(' ')) return null;
+  const b = x.base.toLowerCase(), n = [...b].findIndex((c, i) => c !== hw[i]), p = n < 0 ? b.length : n;   // success for succeed: the same family, another part of speech
+  if ((p >= 4 && !NOF.has([b, hw].sort().join(' ')) && SUF.test(b.slice(p)) && SUF.test(hw.slice(p))) || (e.fam || '').split(/[^a-z]+/i).includes(b)) return { k: 'fam', base: b, pos: e.pos };
+  const all = (x.e ? Object.values(EI.W).filter(y => y.hw === x.e.hw && pos(y.pos).some(p => pos(e.pos).includes(p))).map(y => y.vi) : [x.vi]).concat(x.alt || []);
+  const hit = all.flatMap(senses).find(q => m.includes(q)); return hit ? { k: 'syn', base: x.base, vi: hit } : null;
 };
 EI.look = w0 => {
   const w = String(w0).toLowerCase().replace(/’/g, "'"), W = EI.W, G = glAll(), B = EI.BA;

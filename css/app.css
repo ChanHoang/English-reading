@@ -453,6 +453,7 @@ details.note summary{cursor:pointer;font-weight:600}
 @media (max-width:440px){ .topbar .ver{display:none} }
 @media (max-width:560px){ .flt select{flex:1 1 9rem} }
 .wq .blank{color:var(--ink)}
+.near{border-left:3px solid var(--accent);padding-left:.6rem}
 .cue .pic{border:0;background:none;padding:.2rem;min-height:2.6rem;gap:.2rem;justify-content:center} .cue .pic img{width:1.9rem;height:1.9rem} [data-theme=dark] .cue .pic{background:#f4f6f8}
 @media (prefers-color-scheme:dark){ :root:not([data-theme=light]):not([data-theme=sepia]) .cue .pic{background:#f4f6f8} }
 @media (max-width:560px){ .stages{gap:.2rem} .stages button{padding:.3rem .55rem} .cue .pic img{width:1.5rem;height:1.5rem} }

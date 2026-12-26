@@ -254,3 +254,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.71** (2026-12-26): trang Info theo lịch ôn mới, sửa tràn ngang ở một chuyện, sửa hai chi tiết trong lời kể mẫu.
 - **v0.72** (2026-12-26): câu True or false và câu đoán trước khi đọc không còn tự lộ đáp án (291 câu được viết lại).
 - **v0.73** (2026-12-26): kể lại bốn chuyện B1 (cỗ máy đánh cờ, Thomas Cook, gia đình von Trapp, Nhà hát Opera Sydney).
+- **v0.74** (2026-12-26): gõ một từ khác cùng nghĩa hoặc cùng gốc không còn bị tính là quên; được thử lại.

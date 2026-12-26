@@ -30,10 +30,53 @@ BITRATE = '40k'   # new files; the first 26,000 are 48k (the published site must
 CFG = f'v1.1|{SPEED}|{PAUSE_COMMA}|{PAUSE_MID}|{PAUSE_STOP}|{PAUSE_WORD}|{LEAD}|48k'   # the last part stays as it was, so a new bitrate does not make every file again
 ABBR = r'(?:St|Dr|Mr|Mrs|Ms|Jr|Sr|vs|etc|e\.g|i\.e|a\.m|p\.m|U\.S|[A-Z])\.'
 
+ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
+TENS = 'x x twenty thirty forty fifty sixty seventy eighty ninety'.split()
+ORD = {'I': 'First', 'II': 'Second', 'III': 'Third', 'IV': 'Fourth', 'V': 'Fifth', 'VI': 'Sixth', 'VII': 'Seventh', 'VIII': 'Eighth', 'IX': 'Ninth', 'X': 'Tenth', 'XI': 'Eleventh', 'XII': 'Twelfth', 'XIII': 'Thirteenth', 'XIV': 'Fourteenth', 'XV': 'Fifteenth', 'XVI': 'Sixteenth'}
+CARD = {'I': 'One', 'II': 'Two', 'III': 'Three', 'IV': 'Four', 'V': 'Five'}
+two = lambda n: ONES[n] if n < 20 else TENS[n // 10] + ('-' + ONES[n % 10] if n % 10 else '')
+def year(m):
+    """1905: nineteen oh five; 1966: nineteen sixty-six; 1900: nineteen hundred; 2008: two thousand eight; 2019: twenty nineteen; 1930s: nineteen thirties.
+    The sounds program alone says “nineteen hundred sixty six” (v0.78). Numbers in the thousands are written with a comma, so four digits without one are a year, a flight or a room."""
+    n, s = int(m.group(1)), m.group(2) or ''
+    a, b = divmod(n, 100)
+    if a == 20 and b < 10 or n == 1000:
+        w = ('one' if n == 1000 else 'two') + ' thousand' + (' ' + ONES[b] if b else '')
+    elif not b:
+        w = two(a) + ' hundred'
+    else:
+        w = two(a) + (' oh ' + ONES[b] if b < 10 else ' ' + two(b))
+    if s:
+        w = w[:-1] + 'ies' if w.endswith('y') else w + 's'
+    return w
+def numbers(s):
+    s = re.sub(r'(?<![\d,.–-])(1\d{3}|20\d\d)–(\d\d)\b(?!\d)', lambda m: m.group(1) + ' to ' + two(int(m.group(2))), s)   # 1940–41
+    s = re.sub(r'(?<=\d)–0\b(?![.,]?\d)', ' to nothing', s)          # a score: 1–0
+    s = re.sub(r'(?<=\d)–(?=\d)', ' to ', s)                        # 6–1, 1883–1890, 0–25 mm
+    s = re.sub(r'(?<![\d,.$£€Ø±/])(?<!\d-)(?<!A-)\b(1\d{3}|20\d\d|3327|3615|3103)(s?)\b(?![,.]\d|/|°| ?(?:mm|cm|km|kg|g|m|ml|meters|kilometers|dollars|pounds|rpm|bar)\b)', year, s)
+    s = re.sub(r'\b(\d{1,2}):(\d\d):(\d\d)\b', lambda m: ' '.join([m.group(1)] + ['oh ' + x[1] if x[0] == '0' else x for x in m.groups()[1:]]), s)   # 1:59:40
+    s = re.sub(r'\b0?(\d{1,2}):00\b(?! ?[ap]\.m)', r"\1 o'clock", s)
+    s = re.sub(r'\b(\d{1,2}):00\b', r'\1', s)
+    s = re.sub(r'\b(\d{1,2}):0(\d)\b', r'\1 oh \2', s)
+    s = re.sub(r'\b(\d{1,2}):(\d\d)\b(?!:)', r'\1 \2', s)           # 10:30: no pause in the middle
+    s = re.sub(r'\b7([0-9])7\b(?= (?:jumbo|jet|plane|MAX|was|had|crashed|of)|s\b)|(?<=Boeing )7([0-9])7\b', lambda m: 'seven ' + two(int((m.group(1) or m.group(2)) + '7')), s)
+    s = re.sub(r'\b(War|Mark|Cullinan|Piltdown|Lascaux|Coke|Habakkuk) (I{1,3}|IV|V)\b(?!’)', lambda m: m.group(1) + ' ' + CARD[m.group(2)], s)
+    s = re.sub(r'\b(Louis|Henry|Edward|Benedict|Rainier|Ptolemy|Charles|Suryavarman|Carol|Elizabeth|Gregory|George|William|James|Albert|Ludwig|Gustav|Napoleon|Pius|Philip|Peter|Alexander|Frederick|Leopold|Wilhelm|Nicholas|Catherine|Ramesses|Richard|Edward|John|Paul) ([IVX]{1,4})\b(?!’[a-z]{2})', lambda m: m.group(1) + ' the ' + ORD[m.group(2)] if m.group(2) in ORD and not (m.group(2) == 'I' and not re.match(r'(?:Carol|Henry|Elizabeth|Charles|Napoleon|Wilhelm)$', m.group(1))) else m.group(0), s)
+    s = re.sub(r'\bNo\. (?=\d)|#(?=\d)', 'number ', s)
+    s = re.sub(r'\b([2-9])0s\b', lambda m: TENS[int(m.group(1))][:-1] + 'ies', s)      # in his 40s
+    s = re.sub(r'\b([1-9])00s\b', lambda m: ONES[int(m.group(1))] + ' hundreds', s)
+    s = re.sub(r'\b7([0-9])7s\b', lambda m: 'seven ' + two(int(m.group(1) + '7')) + 's', s)
+    s = re.sub(r'\bB-(\d\d)s\b', lambda m: 'B ' + two(int(m.group(1))) + 's', s)
+    s = re.sub(r'\b0(\d)/(\d\d)/(\d\d)\b', r'oh \1, \2, \3', s)
+    s = s.replace('1/64 of', 'one sixty-fourth of').replace('1/200 of', 'one two-hundredth of').replace('10⁻³⁴', '10 to the minus 34')
+    s = re.sub(r'(?<=[a-zA-Z])/(?=[a-zA-Z])', ' ', s)                  # go/no-go
+    s = re.sub(r'(?<=\d)-(?=\d)', ' ', s)                             # 50-50, 4-9-4
+    return re.sub(r'Ø ?(?=\d)', 'diameter ', s)
+
 def spoken(text, rules, het=(), phon=(), words={}):
     if text in words:
         return '/' + words[text] + '/'   # sounds instead of letters
-    s = text
+    s = numbers(text)
     for pat, rep in rules:
         s = re.sub(pat, rep, s)
     for w, say, how, pat in het:   # one spelling, two sounds (live, lead, read, use …): the words around decide

@@ -258,3 +258,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.75** (2026-12-26): chính tả Anh và số viết bằng chữ được chấm đúng; bài đọc dùng thống nhất chính tả Mỹ.
 - **v0.76** (2026-12-26): Check my text thêm khoảng 60 luật, đo trên bảy đoạn văn mới; sửa ba nhận xét sai.
 - **v0.77** (2026-12-26): Check my text đọc cả đoạn: kể chuyện đã qua mà quên chia quá khứ thì được nhắc.
+- **v0.78** (2026-12-26): giọng đọc năm, giờ, tỉ số và số La Mã theo lối nói thật (1966 = nineteen sixty-six); 3.420 câu làm lại giọng.

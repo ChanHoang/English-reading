@@ -1416,4 +1416,11 @@ Yêu cầu của chủ dự án và cách làm:
 
 - Lỗi nhiều nhất trong hai đoạn thử cuối (chuyến đi Nha Trang, một ngày tệ) là quên chia quá khứ ở giữa đoạn: “Yesterday was a bad day. I wake up late …”. Công cụ trước đó chỉ xét từng câu nên bỏ qua.
 - Nay cả đoạn được đọc trước: nếu một trong hai câu đầu có mốc quá khứ, đoạn có I / we / my, và đủ nhiều động từ đã ở quá khứ, thì các động từ hiện tại sau đó được nhắc. Dừng lại khi gặp câu bắt đầu bằng now / today, và bỏ qua câu nói thói quen, sở thích, sự thật chung.
-- Trong hai đoạn thử, số lỗi bắt được tăng từ khoảng 13/30 lên 24/30 và từ 9/26 lên 21/26. Trên 5.036 đoạn của các chuyện và bài mẫu (đều đúng), không thêm báo nhầm nào.
+- Trong hai đoạn thử, số lỗi bắt được tăng từ khoảng 13/30 lên 24/30 và từ 14/26 lên 21/26. Trên 5.036 đoạn của các chuyện và bài mẫu (đều đúng), không thêm báo nhầm nào.
+
+## 159. v0.78: giọng đọc năm, giờ, tỉ số cho đúng (2026-12-26)
+
+- Soát phần đổi chữ thành âm của giọng Kokoro trên cả 38.011 câu (chạy đúng chương trình mà máy làm giọng dùng). Lỗi lớn: mọi năm viết bằng số được đọc kiểu số đếm: 1966 thành “nineteen hundred sixty six”, 1066 thành “one thousand sixty six”, “the 1930s” thành “nineteen hundred thirty z”. Có 3.044 câu chứa năm. Tỉ số “6–1” đọc thành “six minus one”; “10:30” bị ngắt giữa chừng; “World War I” đọc là “war eye”; Louis XVI đọc là “Louis roman sixteen”.
+- `numbers()` trong tools/make-audio.py đổi các số này thành chữ trước khi làm giọng: nineteen sixty-six, ten sixty-six, nineteen oh five, two thousand eight, twenty nineteen, nineteen thirties, six to one, World War One, Louis the Sixteenth.
+- Từ một chữ hai âm: sửa khoảng 40 câu (read thì quá khứ, lead là chì hay dẫn đầu, live, lives, close, wind, suspect…). “used to”, “have to”, “has to”, “supposed to” đọc theo lối nói thật /juːstə/, /hæftə/, /hæstə/, /səˈpoʊstə/ như bài ngữ pháp đã dạy.
+- 3.420 câu được làm lại giọng. Chữ trên màn hình không đổi.

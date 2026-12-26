@@ -1211,16 +1211,16 @@ EI.imgIndex = {
 },
 "a2-p2-40": {
 "f": "a2-p2-40.webp",
-"v": "101fb3ff",
-"w": 716,
-"h": 960,
-"t": "Moserlamp.jpg",
-"by": "Leems330",
-"lic": "CC BY-SA 3.0",
-"lu": "https://creativecommons.org/licenses/by-sa/3.0",
-"src": "https://commons.wikimedia.org/wiki/File:Moserlamp.jpg",
-"q": "Liter of Light | solar bottle bulb | bottle light roof",
-"tv": "101fb3ff"
+"v": "997291a2",
+"w": 960,
+"h": 540,
+"t": "Exposicao Lampada de Moser.jpg",
+"by": "Edvaldo LL Souza",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Exposicao_Lampada_de_Moser.jpg",
+"q": "Liter of Light Philippines | solar bottle bulb Manila | Alfredo Moser bottle | bottle bulb roof",
+"tv": "997291a2"
 },
 "a2-p2-41": {
 "f": "a2-p2-41.webp",
@@ -1570,7 +1570,7 @@ EI.imgIndex = {
 "lic": "CC BY 2.0",
 "lu": "https://creativecommons.org/licenses/by/2.0",
 "src": "https://commons.wikimedia.org/wiki/File:DUR-04365D_face_(FindID_923171-1036162).jpg",
-"q": "knight snail manuscript | Gorleston Psalter snail | Smithfield Decretals snail",
+"q": "knight fighting snail marginalia | snail knight manuscript margin | knight snail manuscript",
 "tv": "7dc76b1b"
 },
 "a2-p2-68": {
@@ -3158,6 +3158,32 @@ EI.imgIndex = {
 "src": "https://commons.wikimedia.org/wiki/File:Scipio_Lying_in_Bed_Dreaming;_Guillaume_de_Lorris_Lying_in_Bed_Dreaming_-_Google_Art_Project.jpg",
 "q": "medieval bed manuscript | box bed museum | candle bedroom painting",
 "tv": "70e69c55"
+},
+"b1-p2-50": {
+"f": "b1-p2-50.webp",
+"v": "8ff2710c",
+"w": 960,
+"h": 646,
+"t": "Woolpit village sign - geograph.org.uk - 6788018.jpg",
+"by": "Adrian S Pye",
+"lic": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Woolpit_village_sign_-_geograph.org.uk_-_6788018.jpg",
+"q": "Woolpit sign | Woolpit | Woolpit Suffolk church",
+"tv": "8ff2710c"
+},
+"b1-p2-51": {
+"f": "b1-p2-51.webp",
+"v": "aabdaba9",
+"w": 960,
+"h": 730,
+"t": "Post-medieval spectacles, Spectacles case (FindID 468635).jpg",
+"by": "Oxfordshire County Council, Anni Byard, 2011-11-08 10:50:29",
+"lic": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Post-medieval_spectacles,_Spectacles_case_(FindID_468635).jpg",
+"q": "rivet spectacles | Tommaso da Modena occhiali | medieval eyeglasses painting | spectacles 15th century",
+"tv": "aabdaba9"
 },
 "b1-p3-01": {
 "f": "b1-p3-01.webp",

@@ -16,7 +16,7 @@ viewer|n|/ˈvjuːər/|a person who watches something, for example television|The
 wrong|adv|/rɔːŋ/|in a way that is not correct|You spelled my name {wrong}.|go wrong; get something wrong; guess wrong|sai|2|go wrong = hỏng, gặp trục trặc.|wrong (adj)
 `);
 EI.reading({
-  id: 'b1-p1-29', level: 'B1', pass: 1, n: 29,
+  id: 'b1-p1-29', level: 'B1', pass: 1, n: 29, told: 1,
   title: 'The Chess Machine With a Secret',
   image: { q: 'Mechanical Turk chess | chess automaton', auto: true },
   topic: 'science', era: '1770–1854', year: 1770, region: 'Austria, Europe & USA',
@@ -24,73 +24,73 @@ EI.reading({
   targets: ['advise', 'annoyed', 'annoying', 'application', 'channel', 'cheat', 'define', 'latest', 'repeat', 'revise', 'robot', 'summarize', 'viewer', 'wrong'],
   text: [
     [
-      ["In 1770, at a palace in Vienna, a Hungarian inventor named Wolfgang von Kempelen showed Empress Maria Theresa his {latest} invention.", "Năm 1770, tại một cung điện ở Vienna, nhà phát minh người Hungary Wolfgang von Kempelen trình diễn cho Nữ hoàng Maria Theresa phát minh mới nhất của ông."],
-      ["Some months earlier, after watching a magic show at the palace, he had promised the empress an invention that would be even more surprising.", "Vài tháng trước đó, sau khi xem một buổi biểu diễn ảo thuật ở cung điện, ông đã hứa với nữ hoàng một phát minh còn gây ngạc nhiên hơn."],
-      ["It was a life-sized wooden figure dressed in Turkish clothes, sitting behind a large wooden cabinet with a chessboard on top.", "Đó là một hình nhân bằng gỗ to bằng người thật, mặc trang phục Thổ Nhĩ Kỳ, ngồi sau một chiếc tủ gỗ lớn có bàn cờ ở trên."],
-      ["People soon called it “the Turk”.", "Mọi người sớm gọi nó là “Người Thổ”."],
-      ["Kempelen said that the machine could play chess against anyone, and the members of the court who played against it lost.", "Kempelen nói rằng cỗ máy có thể đánh cờ với bất kỳ ai, và những người trong triều đánh với nó đều thua."]
+      ["In 1770, at a palace in Vienna, the Empress Maria Theresa and her court were looking at a large wooden cabinet with a chessboard on top.", "Năm 1770, trong một cung điện ở Vienna, Nữ hoàng Maria Theresa và triều thần đang nhìn một chiếc tủ gỗ lớn, trên mặt có bàn cờ vua."],
+      ["Behind it sat a life-sized wooden figure in Turkish clothes.", "Phía sau tủ là một hình nhân gỗ to bằng người thật, mặc đồ Thổ Nhĩ Kỳ."],
+      ["The man who showed it to them was a Hungarian inventor, Wolfgang von Kempelen, and this was his {latest} invention.", "Người giới thiệu nó là nhà phát minh Hungary Wolfgang von Kempelen, và đây là phát minh mới nhất của ông."],
+      ["Some months earlier, after a magic show at the palace, he had promised the empress an invention that would be even more surprising.", "Vài tháng trước, sau một buổi ảo thuật ở cung điện, ông đã hứa với nữ hoàng một phát minh còn đáng kinh ngạc hơn."],
+      ["Now he made his claim: this machine could play chess against anyone.", "Giờ ông tuyên bố: cỗ máy này có thể đánh cờ với bất kỳ ai."]
     ],
     [
-      ["Before each game, Kempelen opened the doors of the cabinet one by one and showed the {viewers=viewer} gears, wheels and other machinery inside.", "Trước mỗi ván, Kempelen mở từng cánh cửa của chiếc tủ và cho người xem thấy bánh răng, bánh xe và máy móc khác bên trong."],
-      ["He even held a candle behind it so that people could see through it.", "Ông thậm chí còn cầm nến phía sau để mọi người nhìn xuyên qua nó."],
-      ["Then he closed the doors, and the Turk began to play, moving the pieces with its own left hand.", "Rồi ông đóng cửa lại, và Người Thổ bắt đầu chơi, di chuyển quân cờ bằng chính tay trái của nó."],
-      ["To most {viewers=viewer}, it looked like a thinking {robot}, more than a hundred years before the word “{robot}” existed.", "Với hầu hết người xem, nó trông như một rô-bốt biết suy nghĩ, hơn một trăm năm trước khi từ “rô-bốt” ra đời."],
-      ["The word “{robot}” first appeared in a play in 1920.", "Từ “rô-bốt” lần đầu xuất hiện trong một vở kịch năm 1920."],
-      ["If the doors had shown an empty cabinet, the trick would not have worked.", "Nếu cánh cửa để lộ một chiếc tủ trống, mánh khóe đã không thành công."]
+      ["First, he opened the doors of the cabinet one by one and showed the {viewers=viewer} gears, wheels and other machinery inside.", "Trước tiên, ông mở từng cánh cửa tủ và cho người xem thấy bánh răng, bánh xe và máy móc bên trong."],
+      ["He even held a candle behind it so that people could see through it.", "Ông còn cầm một ngọn nến phía sau để mọi người nhìn xuyên qua được."],
+      ["Then he closed the doors, and the wooden man began to play.", "Rồi ông đóng cửa lại, và người gỗ bắt đầu chơi."],
+      ["It moved the pieces with its own left hand, and the members of the court who played against it lost.", "Nó tự đi quân bằng tay trái, và những người trong triều đánh với nó đều thua."],
+      ["People soon called it “the Turk”.", "Người ta sớm gọi nó là “Người Thổ”."],
+      ["To most {viewers=viewer}, it looked like a thinking {robot}.", "Với phần lớn người xem, nó trông như một con rô-bốt biết suy nghĩ."],
+      ["But this was long before {robots=robot}: the word first appeared in a play in 1920.", "Nhưng đó là rất lâu trước khi có rô-bốt: từ này xuất hiện lần đầu trong một vở kịch năm 1920."]
     ],
     [
-      ["The truth was simple: a strong human chess player was hidden inside.", "Sự thật rất đơn giản: một kỳ thủ giỏi bằng xương bằng thịt được giấu bên trong."],
-      ["He sat on a sliding seat and moved out of the way while the doors were open.", "Ông ta ngồi trên một chiếc ghế trượt và dịch người tránh đi khi các cánh cửa mở."],
-      ["During the game, he followed the moves from below with the help of magnets, and he controlled the Turk’s arm with levers.", "Trong lúc chơi, ông ta theo dõi nước đi từ bên dưới nhờ nam châm, và điều khiển cánh tay của Người Thổ bằng các đòn bẩy."],
-      ["Kempelen himself did not seem very proud of it.", "Bản thân Kempelen dường như không tự hào lắm về nó."],
-      ["It is easy to {summarize} the trick: the gears were only for show.", "Có thể tóm tắt mánh khóe rất dễ: những bánh răng chỉ để làm cảnh."],
-      ["He later said that it was only a “trifle”, and for some years he took it apart and showed it very rarely.", "Sau này ông nói rằng nó chỉ là một “trò vặt”, và trong một số năm ông tháo nó ra và hiếm khi đem trình diễn."]
+      ["After Kempelen died in 1804, a German showman, Johann Maelzel, bought the Turk and took it on tour across Europe.", "Sau khi Kempelen mất năm 1804, một ông bầu người Đức, Johann Maelzel, mua Người Thổ và đưa nó đi lưu diễn khắp châu Âu."],
+      ["There were no TV {channels=channel} at that time, so he used posters and newspaper articles to bring in crowds.", "Hồi đó chưa có kênh truyền hình nào, nên ông dùng áp phích và bài báo để kéo khán giả."],
+      ["He also {revised=revise} the show to make it more exciting: he added a small voice box, so the Turk could say “Échec!”, the French word for “check”.", "Ông cũng sửa lại màn diễn cho hấp dẫn hơn: ông thêm một hộp phát tiếng nhỏ, để Người Thổ nói được “Échec!”, tiếng Pháp nghĩa là “chiếu”."]
     ],
     [
-      ["After Kempelen died in 1804, a German showman, Johann Maelzel, bought the Turk.", "Sau khi Kempelen mất năm 1804, một nhà trình diễn người Đức, Johann Maelzel, mua lại Người Thổ."],
-      ["Maelzel was a clever businessman, and he {revised=revise} the show to make it more exciting.", "Maelzel là một doanh nhân khôn khéo, và ông sửa đổi màn trình diễn cho hấp dẫn hơn."],
-      ["He took the Turk on tour across Europe.", "Ông đưa Người Thổ đi lưu diễn khắp châu Âu."],
-      ["There were no TV {channels=channel} at that time, so he used posters and newspaper articles to bring in crowds.", "Thời đó chưa có kênh truyền hình, nên ông dùng áp phích và bài báo để thu hút đám đông."],
-      ["For example, he added a small voice box, so the Turk could say “Échec!”, the French word for “check”.", "Ví dụ, ông thêm một hộp phát âm nhỏ, để Người Thổ có thể nói “Échec!”, tiếng Pháp nghĩa là “chiếu tướng”."],
-      ["He also needed good players to hide inside, so he hired some of the best players he could find, and one of them, William Schlumberger, traveled with him as his “secretary”.", "Ông cũng cần những kỳ thủ giỏi để trốn bên trong, nên ông thuê một số người chơi giỏi nhất ông tìm được, và một trong số đó, William Schlumberger, đi cùng ông với vai “thư ký”."]
+      ["Its most famous game was in Vienna in 1809, and the other player was Napoleon.", "Ván nổi tiếng nhất của nó diễn ra ở Vienna năm 1809, và người chơi bên kia là Napoleon."],
+      ["Accounts of the game do not agree, but according to several of them, the emperor tried to {cheat}.", "Các lời kể về ván cờ không thống nhất, nhưng theo vài lời kể, vị hoàng đế đã thử chơi gian."],
+      ["He moved his pieces {wrong} on purpose to test the machine.", "Ông cố ý đi quân sai để thử cỗ máy."],
+      ["Each time, the Turk seemed {annoyed}: it put the piece back, and after the third time, it swept all the pieces off the board.", "Mỗi lần, Người Thổ có vẻ bực mình: nó đặt quân cờ về chỗ cũ, và sau lần thứ ba, nó gạt hết quân cờ khỏi bàn."],
+      ["There was no {repeat} of the {cheating=cheat}: according to one account, Napoleon then played a fair game and gave up after nineteen moves.", "Chuyện chơi gian không lặp lại: theo một lời kể, sau đó Napoleon chơi một ván đàng hoàng và chịu thua sau mười chín nước."],
+      ["For an emperor, losing to a machine must have been very {annoying}.", "Với một hoàng đế, thua một cỗ máy hẳn là rất bực."],
+      ["Losing is always {annoying}, but losing to a wooden box is worse.", "Thua lúc nào cũng bực, nhưng thua một cái hộp gỗ thì còn tệ hơn."]
     ],
     [
-      ["The Turk’s most famous game was against Napoleon in Vienna in 1809.", "Ván cờ nổi tiếng nhất của Người Thổ là ván đấu với Napoleon ở Vienna năm 1809."],
-      ["Accounts of the game do not agree, but according to several of them, Napoleon tried to {cheat}.", "Các tài liệu về ván cờ không thống nhất, nhưng theo một số tài liệu, Napoleon đã cố gian lận."],
-      ["He moved his pieces {wrong} on purpose, making illegal moves to test the machine.", "Ông cố tình đi quân sai luật, thực hiện những nước đi phạm luật để thử cỗ máy."],
-      ["Each time, the Turk seemed {annoyed}: it put the piece back, and after the third time, it swept all the pieces off the board.", "Mỗi lần như vậy, Người Thổ có vẻ bực mình: nó đặt quân cờ về chỗ cũ, và sau lần thứ ba, nó gạt tất cả quân cờ khỏi bàn."],
-      ["For an emperor, losing to a machine must have been very {annoying}.", "Với một hoàng đế, thua một cỗ máy hẳn là rất bực bội."],
-      ["Losing is always {annoying}, but losing to a wooden box is worse.", "Thua bao giờ cũng bực bội, nhưng thua một chiếc hộp gỗ còn tệ hơn."],
-      ["There was no {repeat} of the {cheating}: according to one account, Napoleon then played a fair game and gave up after nineteen moves.", "Không có sự lặp lại của việc gian lận: theo một tài liệu, sau đó Napoleon chơi một ván đàng hoàng và chịu thua sau mười chín nước."]
+      ["In 1826, Maelzel took the Turk to the United States, and crowds paid to see it in many cities.", "Năm 1826, Maelzel đưa Người Thổ sang Mỹ, và đám đông trả tiền để xem nó ở nhiều thành phố."],
+      ["Every show was almost a {repeat} of the one before: the doors, the candle, the gears and then the game.", "Buổi diễn nào cũng gần như lặp lại buổi trước: những cánh cửa, ngọn nến, bánh răng rồi ván cờ."],
+      ["But some people began to ask questions.", "Nhưng vài người bắt đầu đặt câu hỏi."],
+      ["In 1836, the writer Edgar Allan Poe published a long essay that tried to prove that a man was hidden inside.", "Năm 1836, nhà văn Edgar Allan Poe đăng một bài luận dài cố chứng minh rằng có người trốn bên trong."],
+      ["Poe was right about the main idea, but he guessed many details {wrong}, so later writers had to {revise} his explanation.", "Poe đúng về ý chính, nhưng ông đoán sai nhiều chi tiết, nên các tác giả sau này phải sửa lại lời giải thích của ông."]
     ],
     [
-      ["Maelzel took the Turk to the United States in 1826, and crowds paid to see it in many cities.", "Maelzel đưa Người Thổ sang Mỹ năm 1826, và đám đông trả tiền để xem nó ở nhiều thành phố."],
-      ["Every show was almost a {repeat} of the one before: the doors, the candle, the gears and then the game.", "Mỗi buổi diễn gần như là sự lặp lại của buổi trước: những cánh cửa, ngọn nến, bánh răng rồi đến ván cờ."],
-      ["But some people began to ask questions.", "Nhưng một số người bắt đầu đặt câu hỏi."],
-      ["In 1836, the writer Edgar Allan Poe published a long essay that tried to prove that a man was hidden inside.", "Năm 1836, nhà văn Edgar Allan Poe xuất bản một bài luận dài cố gắng chứng minh rằng có một người trốn bên trong."],
-      ["Poe was right about the main idea, but he guessed many details {wrong}, so later writers had to {revise} his explanation.", "Poe đúng về ý chính, nhưng ông đoán sai nhiều chi tiết, nên những người viết sau phải sửa lại lời giải thích của ông."]
+      ["The Turk was destroyed by fire in a museum in Philadelphia on 5 July 1854.", "Người Thổ bị lửa thiêu hủy trong một bảo tàng ở Philadelphia ngày 5/7/1854."],
+      ["Three years later, the son of its last owner wrote an article that finally explained the whole secret.", "Ba năm sau, con trai của người chủ cuối cùng viết một bài báo rốt cuộc giải thích toàn bộ bí mật."],
+      ["The truth was simple: a strong human chess player was hidden inside.", "Sự thật rất đơn giản: một kỳ thủ giỏi trốn bên trong."],
+      ["He sat on a sliding seat and moved out of the way while the doors were open.", "Anh ta ngồi trên một chiếc ghế trượt và né sang bên khi cửa đang mở."],
+      ["During the game, he followed the moves from below with the help of magnets, and he controlled the Turk’s arm with levers.", "Trong ván cờ, anh ta theo dõi các nước đi từ bên dưới nhờ nam châm, và điều khiển cánh tay Người Thổ bằng cần gạt."],
+      ["Maelzel had hired some of the best players he could find, and one of them, William Schlumberger, traveled with him as his “secretary”.", "Maelzel đã thuê vài kỳ thủ giỏi nhất mà ông tìm được, và một người trong số đó, William Schlumberger, đi cùng ông với tư cách “thư ký”."],
+      ["It is easy to {summarize} the trick: the gears were only for show.", "Tóm tắt mánh này rất dễ: các bánh răng chỉ để trưng ra."],
+      ["If the doors had shown an empty cabinet, the trick would not have worked.", "Nếu các cánh cửa để lộ một chiếc tủ trống, mánh này đã không thành công."]
     ],
     [
-      ["The Turk was destroyed by fire in a museum in Philadelphia on 5 July 1854.", "Người Thổ bị lửa thiêu rụi trong một bảo tàng ở Philadelphia ngày 5/7/1854."],
-      ["Three years later, the son of its last owner wrote an article that finally explained the whole secret.", "Ba năm sau, con trai của người chủ cuối cùng viết một bài báo cuối cùng đã giải thích toàn bộ bí mật."],
-      ["To {summarize} its life: for 84 years, a wooden man in a cabinet fooled emperors, writers and scientists, and it is said to have beaten Benjamin Franklin in Paris.", "Tóm tắt cuộc đời của nó: trong 84 năm, một người gỗ trong chiếc tủ đã đánh lừa các hoàng đế, nhà văn và nhà khoa học, và người ta nói nó từng thắng Benjamin Franklin ở Paris."],
-      ["Even the inventor Charles Babbage, who later designed early computing machines, played against it and lost.", "Ngay cả nhà phát minh Charles Babbage, người sau này thiết kế những cỗ máy tính toán đầu tiên, cũng đánh với nó và thua."]
+      ["Kempelen himself did not seem very proud of it.", "Bản thân Kempelen có vẻ không tự hào lắm về nó."],
+      ["He later said that it was only a “trifle”, and for some years he took it apart and showed it very rarely.", "Về sau ông nói nó chỉ là một “trò vặt”, và trong vài năm ông tháo nó ra và rất hiếm khi đem trưng bày."],
+      ["But to {summarize} its life: for 84 years, a wooden man in a cabinet fooled emperors, writers and scientists, and it is said to have beaten Benjamin Franklin in Paris.", "Nhưng tóm lại cuộc đời của nó: suốt 84 năm, một người gỗ trong chiếc tủ đã đánh lừa các hoàng đế, nhà văn và nhà khoa học, và người ta nói nó đã thắng Benjamin Franklin ở Paris."],
+      ["Even Charles Babbage, who later designed early computing machines, played against it and lost.", "Ngay cả Charles Babbage, người sau này thiết kế những cỗ máy tính toán đầu tiên, cũng đánh với nó và thua."]
     ],
     [
-      ["Why does this old trick still matter?", "Vì sao mánh khóe cũ này vẫn còn quan trọng?"],
-      ["Because people still argue about how to {define} a thinking machine.", "Vì người ta vẫn tranh luận về cách định nghĩa một cỗ máy biết suy nghĩ."],
-      ["It is hard to {define} intelligence, and it is easy to believe that a machine is clever when we cannot see inside it.", "Định nghĩa trí thông minh rất khó, và rất dễ tin rằng một cỗ máy thông minh khi ta không thể nhìn vào bên trong nó."],
-      ["In 2005, the company Amazon gave the Turk’s name to a new web {application}, Amazon Mechanical Turk.", "Năm 2005, công ty Amazon đặt tên Người Thổ cho một ứng dụng web mới, Amazon Mechanical Turk."],
-      ["In this {application}, real people do small tasks that computers cannot do well, such as describing pictures, so the work looks automatic but is really done by humans, just like the old Turk.", "Trong ứng dụng này, người thật làm những việc nhỏ mà máy tính chưa làm tốt, như mô tả hình ảnh, nên công việc trông như tự động nhưng thực ra do con người làm, giống hệt Người Thổ ngày xưa."]
+      ["Why does this old trick still matter?", "Vì sao mánh cũ này vẫn đáng quan tâm?"],
+      ["Because people still argue about how to {define} a thinking machine.", "Vì người ta vẫn tranh cãi về việc định nghĩa một cỗ máy biết nghĩ."],
+      ["It is hard to {define} intelligence, and it is easy to believe that a machine is clever when we cannot see inside it.", "Rất khó định nghĩa trí thông minh, và rất dễ tin rằng một cỗ máy thông minh khi ta không nhìn được bên trong nó."],
+      ["In 2005, the company Amazon gave the Turk’s name to a new web {application}, Amazon Mechanical Turk.", "Năm 2005, công ty Amazon lấy tên Người Thổ đặt cho một ứng dụng web mới, Amazon Mechanical Turk."],
+      ["In this {application}, real people do small tasks that computers cannot do well, such as describing pictures, so the work looks automatic but is really done by humans.", "Trong ứng dụng này, người thật làm những việc nhỏ mà máy tính làm chưa tốt, chẳng hạn mô tả hình ảnh, nên công việc trông như tự động nhưng thật ra do con người làm."]
     ],
     [
-      ["Today, many TV {channels=channel} and YouTube {channels=channel} tell the story of the Turk, and some museums have built copies of it.", "Ngày nay, nhiều kênh truyền hình và kênh YouTube kể câu chuyện về Người Thổ, và một số bảo tàng đã làm bản sao của nó."],
-      ["When you see the {latest} “smart” machine, ask one simple question: who is really doing the work?", "Khi bạn thấy cỗ máy “thông minh” mới nhất, hãy đặt một câu hỏi đơn giản: thực ra ai đang làm việc?"],
-      ["I would {advise} every student of technology to remember this story.", "Tôi khuyên mọi người học công nghệ hãy nhớ câu chuyện này."],
-      ["I would also {advise} you not to {cheat} if you ever play chess against a machine, because it may be {annoyed} too.", "Tôi cũng khuyên bạn đừng gian lận nếu có lần đánh cờ với một cỗ máy, vì có thể nó cũng sẽ bực mình."]
+      ["Today, many TV {channels=channel} and YouTube {channels=channel} tell the story of the Turk.", "Ngày nay, nhiều kênh truyền hình và kênh YouTube kể chuyện Người Thổ."],
+      ["I would {advise} every student of technology to remember it.", "Tôi khuyên mọi sinh viên công nghệ nên nhớ chuyện này."],
+      ["When you see the {latest} “smart” machine, ask one simple question: who is really doing the work?", "Khi bạn thấy cỗ máy “thông minh” mới nhất, hãy hỏi một câu đơn giản: ai mới thật sự đang làm việc?"],
+      ["And I would {advise} you not to {cheat} if you ever play chess against a machine, because it may be {annoyed} too.", "Và tôi khuyên bạn đừng chơi gian nếu có lúc đánh cờ với máy, vì nó cũng có thể bực mình đấy."]
     ]
   ],
-  gloss: { inventor: 'nhà phát minh', von: '(phần tên quý tộc Đức)', empress: 'nữ hoàng', chessboard: 'bàn cờ vua', chess: 'cờ vua', magnets: 'nam châm', levers: 'đòn bẩy', trifle: 'trò vặt, thứ vặt vãnh', showman: 'nhà trình diễn', according: '(according to = theo)', swept: 'gạt, quét', emperor: 'hoàng đế', emperors: 'hoàng đế', beaten: 'đánh bại', cabinet: 'tủ', gears: 'bánh răng', machinery: 'máy móc', candle: 'cây nến', hidden: 'được giấu', sliding: 'trượt', fooled: 'đánh lừa', computing: 'tính toán', automatic: 'tự động', palace: 'cung điện', posters: 'áp phích', crowds: 'đám đông', illegal: 'phạm luật', essay: 'bài luận', museum: 'bảo tàng', tasks: 'nhiệm vụ', intelligence: 'trí thông minh', invention: 'phát minh', figure: 'hình nhân' },
+  gloss: { 'inventor': 'nhà phát minh', 'von': '(phần tên quý tộc Đức)', 'empress': 'nữ hoàng', 'chessboard': 'bàn cờ vua', 'chess': 'cờ vua', 'magnets': 'nam châm', 'levers': 'đòn bẩy', 'trifle': 'trò vặt, thứ vặt vãnh', 'showman': 'nhà trình diễn', 'according': '(according to = theo)', 'swept': 'gạt, quét', 'emperor': 'hoàng đế', 'emperors': 'hoàng đế', 'cabinet': 'tủ', 'gears': 'bánh răng', 'machinery': 'máy móc', 'candle': 'cây nến', 'hidden': 'được giấu', 'sliding': 'trượt', 'fooled': 'đánh lừa', 'computing': 'tính toán', 'automatic': 'tự động', 'palace': 'cung điện', 'posters': 'áp phích', 'crowds': 'đám đông', 'essay': 'bài luận', 'museum': 'bảo tàng', 'tasks': 'nhiệm vụ', 'intelligence': 'trí thông minh', 'invention': 'phát minh', 'figure': 'hình nhân', 'beaten': 'thắng (V3 của beat)' },
   grammar: [
     ['third-conditional', 'If the doors had shown an empty cabinet, the trick would not have worked'],
     ['modals-deduction', 'losing to a machine must have been very annoying'],
@@ -134,6 +134,6 @@ EI.reading({
     { t: 'Nature — Book review on Kempelen’s automaton (2003)', u: 'https://doi.org/10.1038/421214a' },
     { t: 'Big Think — The Mechanical Turk', u: 'https://bigthink.com/the-past/mechanical-turk/' }
   ],
-  note: 'Bài thay thế (2026-12-13): chuyện Deep Blue thắng Kasparov năm 1997 là kiến thức phổ thông, nên b1-p1-29 được viết lại thành chuyện cỗ máy đánh cờ “Người Thổ”; giữ nguyên 14 từ mục tiêu và các điểm ngữ pháp; ví dụ câu điều kiện loại 3 trong bài ngữ pháp B1 được thay bằng câu của bài mới. Wikipedia (mở trong phiên): sau một buổi trình diễn ảo thuật ở cung điện, Kempelen hứa sẽ trở lại với một phát minh vượt qua nó; Kempelen làm để gây ấn tượng với Nữ hoàng Maria Theresa, ra mắt năm 1770 ở cung Schönbrunn; quân cờ thực ra được di chuyển bằng đòn bẩy và nam châm bởi một kỳ thủ giấu trong khoang dưới; hình nhân cỡ người thật mặc áo choàng Ottoman, đội khăn xếp, ngồi trên chiếc tủ có bàn cờ; Kempelen mở cửa và ngăn kéo cho khán giả xem bên trong; Kempelen tháo nó ra và gọi là “trifle”; Maelzel mua sau khi Kempelen mất (con trai bán năm 1805); Napoleon năm 1809 đi những nước phạm luật, Người Thổ gạt các quân cờ, rồi Napoleon chơi một ván thật và chịu thua sau 19 nước — các lời kể mâu thuẫn nhau; ván cuối ở Paris với Benjamin Franklin; bài luận 1836 của Poe nổi tiếng nhưng nhiều giả thuyết sai; Schlumberger lộ diện năm 1827 ở Baltimore; bài báo năm 1857 của Silas Mitchell tiết lộ toàn bộ bí mật; cháy ngày 5/7/1854. Kết quả tìm kiếm: HISTORY — Kempelen mất năm 1804; Maelzel thêm hộp phát âm nói “check” (“Échec!” theo American Heritage); Schlumberger đóng vai thư ký; Napoleon thử vài nước phạm luật, Người Thổ lắc đầu và đặt quân về chỗ cũ; The Paris Review — nạn nhân gồm Franklin, Catherine Đại đế, Napoleon; JSTOR Daily — Maelzel đưa sang Mỹ năm 1826; Nature — Người Thổ “testy when opponents cheated”; Big Think — đánh hai ván với Charles Babbage và thắng cả hai, Napoleon ba lần đi sai luật; Google Slides “Cold Open” — người chơi ngồi trên ghế trượt, Kempelen cầm nến (chi tiết ngọn nến có trong nhiều bản kể). Big Think: lưu diễn khắp châu Âu; HISTORY: Maelzel quảng bá bằng quảng cáo và bài báo. Kiến thức phổ thông: từ “robot” xuất hiện năm 1920 (vở kịch R.U.R.); Amazon Mechanical Turk (2005) được đặt tên theo cỗ máy này. Các câu khuyên ở đoạn cuối là lời của người viết; câu “nhiều kênh truyền hình và YouTube kể chuyện, một số bảo tàng có bản sao” là khái quát của người viết.',
+  note: 'RETOLD 2026-12-26: kể lại thành chuyện từ các nguồn đã ghi, không thêm chi tiết ngoài nguồn. Bài thay thế (2026-12-13): chuyện Deep Blue thắng Kasparov năm 1997 là kiến thức phổ thông, nên b1-p1-29 được viết lại thành chuyện cỗ máy đánh cờ “Người Thổ”; giữ nguyên 14 từ mục tiêu và các điểm ngữ pháp; ví dụ câu điều kiện loại 3 trong bài ngữ pháp B1 được thay bằng câu của bài mới. Wikipedia (mở trong phiên): sau một buổi trình diễn ảo thuật ở cung điện, Kempelen hứa sẽ trở lại với một phát minh vượt qua nó; Kempelen làm để gây ấn tượng với Nữ hoàng Maria Theresa, ra mắt năm 1770 ở cung Schönbrunn; quân cờ thực ra được di chuyển bằng đòn bẩy và nam châm bởi một kỳ thủ giấu trong khoang dưới; hình nhân cỡ người thật mặc áo choàng Ottoman, đội khăn xếp, ngồi trên chiếc tủ có bàn cờ; Kempelen mở cửa và ngăn kéo cho khán giả xem bên trong; Kempelen tháo nó ra và gọi là “trifle”; Maelzel mua sau khi Kempelen mất (con trai bán năm 1805); Napoleon năm 1809 đi những nước phạm luật, Người Thổ gạt các quân cờ, rồi Napoleon chơi một ván thật và chịu thua sau 19 nước — các lời kể mâu thuẫn nhau; ván cuối ở Paris với Benjamin Franklin; bài luận 1836 của Poe nổi tiếng nhưng nhiều giả thuyết sai; Schlumberger lộ diện năm 1827 ở Baltimore; bài báo năm 1857 của Silas Mitchell tiết lộ toàn bộ bí mật; cháy ngày 5/7/1854. Kết quả tìm kiếm: HISTORY — Kempelen mất năm 1804; Maelzel thêm hộp phát âm nói “check” (“Échec!” theo American Heritage); Schlumberger đóng vai thư ký; Napoleon thử vài nước phạm luật, Người Thổ lắc đầu và đặt quân về chỗ cũ; The Paris Review — nạn nhân gồm Franklin, Catherine Đại đế, Napoleon; JSTOR Daily — Maelzel đưa sang Mỹ năm 1826; Nature — Người Thổ “testy when opponents cheated”; Big Think — đánh hai ván với Charles Babbage và thắng cả hai, Napoleon ba lần đi sai luật; Google Slides “Cold Open” — người chơi ngồi trên ghế trượt, Kempelen cầm nến (chi tiết ngọn nến có trong nhiều bản kể). Big Think: lưu diễn khắp châu Âu; HISTORY: Maelzel quảng bá bằng quảng cáo và bài báo. Kiến thức phổ thông: từ “robot” xuất hiện năm 1920 (vở kịch R.U.R.); Amazon Mechanical Turk (2005) được đặt tên theo cỗ máy này. Các câu khuyên ở đoạn cuối là lời của người viết; câu “nhiều kênh truyền hình và YouTube kể chuyện, một số bảo tàng có bản sao” là khái quát của người viết.',
   verified: '2026-12-13'
 });

@@ -1388,3 +1388,8 @@ Yêu cầu của chủ dự án và cách làm:
 - Đo toàn bộ câu trắc nghiệm. Hai chỗ lệch: B2 Pass 1 có 66/71 câu True or false là False (đoán “False” mà không đọc vẫn đúng 93%); câu đoán trước khi đọc có đáp án đúng là dòng dài nhất ở 69% (A2), 74% (B1), 84% (B2) số chuyện (ngẫu nhiên là 33%).
 - 48 câu True or false được viết lại thành câu đúng, diễn đạt khác câu trong bài để vẫn phải hiểu; nay mỗi nhóm khoảng một nửa True. 243 phương án sai của câu đoán được viết lại dài hơn và có lý hơn; nay 34%, 31% và 43%.
 - Công cụ kiểm tra cảnh báo khi một cấp lệch trở lại (True ngoài khoảng 35–65%, hoặc đáp án đoán dài nhất quá 50%).
+
+## 154. v0.73: bốn chuyện B1 kể lại (2026-12-26)
+
+- b1-p1-29 (cỗ máy đánh cờ), b1-p1-37 (Thomas Cook), b1-p1-43 (gia đình von Trapp), b1-p1-49 (Nhà hát Opera Sydney): trước đây viết theo kiểu bách khoa (năm sinh, danh sách sự kiện). Nay mở bằng một cảnh, giữ bí mật tới đúng chỗ, dùng lại đúng các chi tiết đã có nguồn, đủ từ mục tiêu và câu mẫu ngữ pháp. Đánh dấu `told`, tiến độ cũ được giữ.
+- Tổng số chuyện đã kể lại: 61.

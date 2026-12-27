@@ -289,3 +289,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v1.06** (2026-12-27): thêm mười phim vẽ, hết A2 · Pass 1 và ba bài đầu của Pass 2 (`DECISIONS.md` §187).
 - **v1.07** (2026-12-27): thêm mười phim vẽ, từ The Glue That Did Not Hold đến Dinner in a Bottle (`DECISIONS.md` §188).
 - **v1.08** (2026-12-27): thêm mười phim vẽ, từ The Country That Said No to Plastic Bags đến Thirteen Empty Places (`DECISIONS.md` §189).
+- **v1.09** (2026-12-27): ký hiệu màn hình nhỏ ở các bài có phim và bộ lọc “With a film”; học và ôn từ A2 từng bước (chọn từ đã biết, nhìn, nghe, đặt vào câu, ghép từ), khoảng hai tuần sau mới gõ (`DECISIONS.md` §190).

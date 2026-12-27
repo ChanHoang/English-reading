@@ -76,7 +76,22 @@ def nxt(p):   # single-question views have Continue; story practice shows a whol
 def review(p, bad=False, seen=None):   # go through a review: pages of sentences to complete, words to match, single questions. bad: the first word is answered wrong; returns its key
     miss = None
     for _ in range(80):
-        if p.locator('[data-rv]').count():
+        if p.locator('.flb').count():   # A2, step by step: tap the word into its sentence
+            for _ in range(12):
+                F = p.evaluate("() => { const f = EIui.rv().f, x = f.xs[f.at]; return [f.xs.every(x => f.res[x.id]), EI.low1(x.surf, x.w), f.bank, x.id, x.q]; }")
+                if F[0]: break
+                if bad and miss is None: miss = F[3]; [p.click(f'.flb [data-t="{o}"]') for o in [x for x in F[2] if x != F[1] and not p.evaluate("([a, b]) => { const f = EIui.rv().f, y = f.xs.find(x => EI.low1(x.surf, x.w) === a); return !!y && EI.sameSense(y.w, b); }", [x, F[3][2:]])][:2]]
+                else: p.click(f'.flb [data-t="{F[1]}"]')
+                if seen is not None: seen.append(F[4])
+            p.click('[data-a=rvNext]')
+        elif p.locator('.bld').count():   # put the word together
+            for _ in range(60):
+                i = p.evaluate("() => { const b = EIui.rv().b, x = b.xs[b.i]; if (!x) return null; const ps = EI.bits(EI.hw(x.w)).ps; return b.til.find(y => y.t === ps[b.got] && !y.u).i; }")
+                if i is None: break
+                p.click(f'[data-a=blPick][data-i="{i}"]')
+            if seen is not None: seen += p.evaluate("() => EIui.rv().xs.map(x => x.it.q)")
+            p.click('[data-a=rvNext]')
+        elif p.locator('[data-rv]').count():
             xs = p.evaluate("() => EIui.rv().xs.map(x => [x.key, [].concat(x.it.a)[0], x.it.q])")
             for k, a, q in xs:
                 w = bad and miss is None
@@ -116,6 +131,7 @@ with sync_playwright() as pw:
     errs = []; p.on('console', lambda m: errs.append(m.text) if m.type == 'error' and 'Failed to load resource' not in m.text else None)  # web-font fetch may be blocked offline
     p.on('pageerror', lambda e: errs.append(str(e)))
     p.clock.install(time=T0); p.goto(URL); up(p)
+    TYPED = "() => { EI.S.settings.wtap = 0; EI.save(); }"; p.evaluate(TYPED)   # A2 words typed from the start, as in the other levels; the step-by-step way has its own block (tap)
     # ---- Today: Start goes straight into a story
     ok('Today shows the story of the day, without a time estimate', 'min' not in p.inner_text('.today h1') and p.locator('[data-a=start]').count() == 1)
     dt = p.evaluate("() => new Date().toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' })")
@@ -703,7 +719,7 @@ with sync_playwright() as pw:
     p3.keyboard.press('Control+k'); p3.fill('#sq', 'cầu'); r1 = p3.inner_text('#sres')
     ok('Search (Ctrl K): stories and words together, a Vietnamese word finds its English word', 'Stories' in r1 and 'bridge' in r1 and 'Bridge' in p3.inner_text('#sres .sr >> nth=0'), r1[:200])
     p3.fill('#sq', 'present perfect'); ok('Search finds grammar lessons', 'Grammar' in p3.inner_text('#sres')); p3.keyboard.press('Enter'); ok('Search: Enter opens the first result', not p3.locator('#sq').count())
-    p3.evaluate("() => EIui.go({v:'reading', level:'A2', rid:'a2-p3-01'})"); p3.wait_for_selector('[data-a=guess]'); p3.click('[data-a=guess] >> nth=0'); p3.wait_for_selector('.lw')
+    p3.evaluate(TYPED); p3.evaluate("() => EIui.go({v:'reading', level:'A2', rid:'a2-p3-01'})"); p3.wait_for_selector('[data-a=guess]'); p3.click('[data-a=guess] >> nth=0'); p3.wait_for_selector('.lw')
     ok('Pass 3 Learn words says how many of its review words you have learned', 'Bạn đã học' in p3.inner_text('main') and p3.evaluate("() => EI.rById('a2-p3-01').wc") >= 1000)
     p3.close()
     # ---- picture for a reading (img/index.js, made by tools/fetch-images.py)
@@ -720,6 +736,78 @@ with sync_playwright() as pw:
         ok('Picture: img/index.js has no pictures yet (skipped)', True)
     ok('No JavaScript errors with pictures', not perr, perr[:3])
     cx.close()
+
+    # ---- A2 words step by step (the default): sort, look, hear, fill, build; no typing for about two weeks
+    cx = b.new_context(viewport={'width': 1280, 'height': 860}); tp = cx.new_page(); terr = []; tp.on('pageerror', lambda x: terr.append(str(x))); tp.goto(URL); up(tp)
+    ID = 'a2-p2-24'; go = lambda i, lv='A2': tp.evaluate("([id, lv]) => EIui.go({v: 'reading', level: lv, rid: id})", [i, lv]); ws = lambda: tp.evaluate("() => EI.S.lessons[EI.S.cur.rid].ws")
+    ok('Word pieces: every A2 word can be put together from its pieces, and has enough of them', tp.evaluate("() => Object.keys(EI.W).filter(w => EI.W[w].level === 'A2').filter(w => { const b = EI.bits(EI.hw(w)); return b.ps.join('') !== EI.hw(w) || b.ps.length + b.bad.length < 3; })") == [])
+    go(ID); tp.click('[data-a=guess] >> nth=0'); tp.wait_for_selector('.srw'); n = tp.locator('.srw').count()
+    ok('A2 Learn words starts by asking which words you know', n == tp.evaluate("id => EI.focus(EI.rById(id)).length", ID) and tp.locator('main input').count() == 0)
+    for i in (0, 3, 5): tp.click(f'.srw >> nth={i}')
+    kn3 = ws()['know']; tp.click('[data-a=wkGo]'); H = ws()['h']; bad = [x for x in H['ord'] if x != H['ord'][0]][0]; tp.click(f'.tile[data-w="{bad}"]'); no = H['ord'][0]
+    def hear():
+        while True:
+            H = ws()['h']
+            if H['i'] >= len(H['ord']): break
+            tp.click(f'.tile[data-w="{H["ord"][H["i"]]}"]')
+    hear(); tp.click('[data-a=wkNext]'); W = ws(); L = tp.evaluate("id => EI.S.lessons[id]", ID)
+    ok('A word you said you know, but missed by ear, is taught after all; the others are not', no in sum(W['sets'], []) and all(w not in sum(W['sets'], []) for w in kn3 if w != no) and sorted(L['kn']) == sorted(w for w in kn3 if w != no), (no, L.get('kn')))
+    ok('A2 sets are small: five words, six at most', max(len(x) for x in W['sets']) <= 6 and len(sum(W['sets'], [])) == n - 2, [len(x) for x in W['sets']])
+    ok('A2 Look: meaning and translation are there at once', tp.locator('.lw .lvi').count() == tp.locator('.lw').count() == len(W['sets'][0]) and tp.locator('.lw .exvi').count() == tp.locator('.lw').count())
+    def fill(wrong=None):
+        for _ in range(9):
+            F = ws()['f']
+            if all(x['id'] in F['res'] for x in F['xs']): return
+            x = F['xs'][F['at']]; t = tp.evaluate("([a, w]) => EI.low1(a, w)", [x['surf'], x['w']])
+            if wrong is not None and not wrong:
+                o = [y for y in F['bank'] if y != t][-1]; tp.click(f'.flb [data-t="{o}"]'); wrong.append(x['w'])
+            tp.click(f'.flb [data-t="{t}"]')
+    def build(wrong=None):
+        for _ in range(80):
+            B = ws()['b']
+            if B['i'] >= len(B['xs']): return
+            w1 = B['xs'][B['i']]['w']; ps = tp.evaluate("w => EI.bits(EI.hw(w)).ps", w1)
+            if wrong is not None and not wrong: tp.click('[data-a=blHelp]') if tp.locator('[data-a=blHelp]').count() else None; wrong.append(w1); continue
+            tp.click(f'[data-a=blPick][data-i="{[y for y in B["til"] if y["t"] == ps[B["got"]] and not y.get("u")][0]["i"]}"]')
+    miss = []; typed = 0; kinds = []
+    for k in range(len(W['sets'])):
+        tp.click('[data-a=wsStep][data-s=hear] >> nth=-1'); hear(); tp.click('[data-a=wsStep][data-s=fill] >> nth=-1')
+        if k == 1: ok('Fill: the box holds the words of the set and two more', len(ws()['f']['bank']) == len(ws()['f']['xs']) + 2)
+        fill(miss if k == 0 else None)
+        if k == 1: kinds = [x['w'] for x in ws()['f']['xs']]
+        if tp.locator('[data-a=wsStep][data-s=build]').count():
+            tp.click('[data-a=wsStep][data-s=build] >> nth=-1'); build()
+            if k == 1: ok('Build brings back the words of the set before', set(W['sets'][0]) <= {x['w'] for x in ws()['b']['xs']} and not set(kinds) & {x['w'] for x in ws()['b']['xs']})
+        typed += tp.locator('main input[type=text], main textarea').count()
+        if k == 1: tp.reload(); up(tp); ok('A2 Learn words: a reload keeps the place', ws()['k'] == 1 and tp.locator('[data-a=wsNext]').count() == 1)
+        tp.click('[data-a=wsNext]')
+    L = tp.evaluate("id => EI.S.lessons[id]", ID); f = L['dr']['first']
+    ok('A2 Learn words: every word was asked, nothing was typed', typed == 0 and len(f) == n and tp.locator('main [data-a=stage][data-s=read]').count() >= 1, (typed, len(f), n))
+    ok('Only the words that were missed go on to Practice', sorted(k[2:] for k, v in f.items() if v != 'ok') == sorted(set(miss)) and len(miss) == 1, (f, miss))
+    ok('Words you knew already come back for review later than new ones', tp.evaluate("""id => { const S0 = EI.S; EI.S = JSON.parse(JSON.stringify(S0)); const r = EI.rById(id), L = EI.S.lessons[id]; EI.lessonWords(r, L); const kn = L.kn, o = EI.focus(r).filter(w => !kn.includes(w)), x = kn.length === 2 && kn.every(w => EI.S.words[w].step === 2 && EI.S.words[w].due >= Math.max(...o.map(v => EI.S.words[v].due))); EI.S = S0; return x; }""", ID))
+    go('a2-p2-26'); tp.click('[data-a=guess] >> nth=0'); tp.click('.srw >> nth=1'); tp.click('[data-a=wkGo]'); ok('One known word is checked among three meanings', tp.locator('.tile').count() == 3); hear(); tp.click('[data-a=wkNext]')
+    go('a2-p2-27'); tp.click('[data-a=guess] >> nth=0'); m = tp.locator('.srw').count()
+    for i in range(m): tp.click(f'.srw >> nth={i}')
+    tp.click('[data-a=wkGo]')
+    while ws()['ph'] == 'check': hear(); tp.click('[data-a=wkNext]')
+    ok('All words known: straight to the story', ws().get('end') is True and tp.locator('main .btn.primary[data-s=read]').count() == 1)
+    # Practice: a box of words instead of typing
+    go('a2-p1-05'); tp.evaluate("""() => { const id = 'a2-p1-05', r = EI.rById(id), L = EI.S.lessons[id], ws = EI.focus(r); L.guess = 1; L.dr = {first: Object.fromEntries(ws.map((w, i) => ['V|' + w, i > 4 ? 'ok' : 'bad']))}; L.q = ['k']; L.qv = 3; L.sc = {c: [0, 0], w: [0, 0], g: [0, 0]}; L.res = {}; L.pi = 0; L.kw = EI.keepWords(r, L); L.stage = L.pst = 'practice'; EI.save(); EIui.go({v: 'reading', level: 'A2', rid: id}); }""")
+    tp.wait_for_selector('.qcard .wbox'); cz = [w for w in cur(tp)['czs']]; tp.click(f'.wbox [data-w="{cz[1]}"]'); tp.click('.slot >> nth=0'); ok('Practice, A2: a word can be taken out of its gap again', tp.inner_text('.slot >> nth=0').strip() == '' and tp.locator('.qcard input').count() == 0)
+    for w in cz: tp.click(f'.wbox [data-w="{w}"]:not([disabled])')
+    tp.click('.qcard [data-a=check]'); ok('Practice, A2: the gaps are filled from the box and marked', tp.locator('.qcard .fb.ok, .qcard .ok').count() > 0 and tp.evaluate("() => Object.keys(EI.S.lessons['a2-p1-05'].res).length") == 1)
+    # review: one step further each time
+    got = tp.evaluate("""() => { const w = Object.keys(EI.W).filter(x => EI.W[x].level === 'A2')[7], t = EI.today(); EI.enroll(w, t - 1); return [0, 1, 2, 3, 4, 5].map(s => { EI.S.words[w].step = s; const o = EI.reviewItem('w|' + w); return [o.rv.ty, o.t, o.lead || 0]; }); }""")
+    ok('Review, A2: meaning, choose, hear and choose, build, then type with the first letter', [x[0] for x in got[:5]] == ['D', 'A', 'C', 'K', 'V'] and got[3][1] == 'build' and got[4][2] == 1, got)
+    ok('Review, B1: typed as before', tp.evaluate("""() => { const w = Object.keys(EI.W).filter(x => EI.W[x].level === 'B1')[7]; EI.enroll(w, EI.today() - 1); return [1, 2, 3].map(s => { EI.S.words[w].step = s; const o = EI.reviewItem('w|' + w); return o.t !== 'build' && !o.tap && !o.lead; }).every(Boolean); }"""))
+    tp.evaluate("""() => { const t = EI.today(), q = Object.keys(EI.W).filter(w => EI.W[w].level === 'A2').slice(20, 45); q.forEach((w, i) => { EI.enroll(w, t - 1); EI.S.words[w].step = i % 5; }); EIui.go({v: 'review', q: q.map(w => 'w|' + w), i: 0, tag: 'due'}); }""")
+    seen = []; review(tp, bad=True, seen=seen); lg = tp.evaluate("() => EI.S.cur.log"); ok('Review, A2: all five kinds of page work to the end, and one wrong choice is recorded', len(lg) == 25 and sum(1 for v in lg.values() if v != 'ok') >= 1, lg)
+    # the setting, and films on the list
+    tp.evaluate("() => EIui.go({v: 'settings'})"); tp.select_option('#set-wtap', '0'); go('a2-p2-25'); tp.click('[data-a=guess] >> nth=0'); tp.wait_for_selector('.lw'); ok('Settings: A2 words can be typed from the start', tp.locator('.srw').count() == 0 and 'Write' in tp.inner_text('.wst'))
+    tp.evaluate("() => EIui.go({v: 'settings'})"); tp.select_option('#set-wtap', '1')
+    tp.evaluate("() => EIui.go({v: 'reading'})"); tp.wait_for_selector('text=With a film'); tp.click('text=With a film'); nf = tp.evaluate("() => EI.R.filter(r => r.level !== 'CAREER' && EI.FILMS.includes(r.id)).length")
+    ok('Library: "With a film" leaves the stories that have one, each with the small screen', nf > 60 and f'{nf} stories' in tp.inner_text('main') and tp.evaluate("() => { const g = [...document.querySelectorAll('main section.shelf')].pop(); return g.querySelectorAll('.flm').length; }") >= 40, nf)
+    ok('No JavaScript errors with A2 words step by step', not terr, terr[:3]); cx.close()
 
     # ---- wide screen: word and sentence beside the story, back / forward arrows
     cx = b.new_context(viewport={'width': 1920, 'height': 1000}); wd = cx.new_page(); werr = []; wd.on('pageerror', lambda x: werr.append(str(x)))

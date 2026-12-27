@@ -1624,3 +1624,25 @@ Yêu cầu của chủ dự án và cách làm:
 - Bài về vụ trộm ở bảo tàng: không vẽ lại bức tranh nào, chỉ có khung và mảng màu trơn; kẻ trộm chỉ là bóng người.
 - Bài về thư gửi bác sĩ: các cột và đường biểu diễn chỉ minh họa xu hướng, phim có ghi chú điều này.
 - Tiếp theo nếu làm nữa: từ a2-p2-24. Bỏ a2-p2-35 (chuyện gắn với gương mặt của một diễn viên có thật).
+
+## 190. v1.09: ký hiệu phim ở ngoài bài; học từ A2 từng bước, chưa phải gõ (2026-12-27)
+
+Chủ dự án: “bài đọc nào có video thì có ký hiệu màn hình nhỏ ở ngoài”; “việc học từ vựng và bắt nhập lại từ tôi cảm thấy khá khó … tham khảo các nghiên cứu … làm phần A2 trước để tôi xem”.
+
+**Ký hiệu phim.** Màn hình nhỏ ở góc ảnh bìa (Today, Reading), trong danh sách bên trái, Trails và Time. Reading có thêm bộ lọc “With a film”.
+
+**Nghiên cứu đã đọc (phần lớn ở mức tóm tắt)**
+- Barcroft 2007: người mới học 24 danh từ Tây Ban Nha; nhóm không phải viết nhớ tốt nhất. Bắt tạo ra dạng chữ quá sớm chiếm phần sức chú ý dành cho việc ghi dạng từ mới.
+- Kết quả ngược: một nghiên cứu làm lại (38 người, kho của UWE Bristol) không thấy viết có hại khi thời gian bằng nhau, và thấy có lợi khi người học được dùng thời gian tùy ý (lâu gấp khoảng ba lần). Vì vậy gõ được **lùi lại**, không bỏ.
+- Fiechter & Benjamin 2018, 2019: tự nhớ lại với gợi ý bớt dần có ích cả khi kiểm tra thông thường không có tác dụng vì lần học đầu còn yếu.
+- Nakata & Webb 2016: khi khoảng cách lặp như nhau thì học nhóm to hay nhỏ ít khác nhau; điều quan trọng là khoảng cách. Vì vậy từ của nhóm trước được gọi lại ở nhóm sau.
+- van den Broek và cộng sự 2018: ngữ cảnh cho sẵn nghĩa giúp hiểu câu; phải tự nhớ nghĩa thì giúp nhớ lâu. Vì vậy câu ôn vẫn hỏi trước, cho nghĩa sau.
+
+**Learn words, A2** (`learnTap` trong `js/ui.js`)
+1. “Which words do you know?”: bấm các từ đã biết. Các từ đó chỉ được kiểm tra nhanh bằng tai; đúng thì vào lịch ôn ở bước 2 (3–5 ngày sau), sai thì được dạy như từ mới.
+2. Mỗi nhóm năm từ: Look (nghĩa và bản dịch hiện sẵn) → Hear → Fill (bấm từ trong khung vào câu, khung có hai từ thừa; sai một lần hiện nghĩa, sai lần nữa hiện đáp án) → Build (từ nhóm thứ hai: ghép các từ của nhóm **trước** từ các mảnh theo âm tiết, có một hai mảnh sai).
+3. Practice chỉ hỏi lại từ đã sai, bằng khung từ, không gõ.
+
+**Ôn từ A2:** nghĩa của từ trong câu → chọn từ cho câu → nghe câu rồi chọn → ghép từ → gõ, có sẵn chữ cái đầu và nghĩa. Mỗi lần ôn đúng tiến một bước, nên khoảng hai tuần sau mới gõ. Từ bước 5 (30 ngày) trở đi như cũ.
+
+**Không đổi:** B1, B2, Career; lịch giãn cách; cách tính Known. Settings → Study → “Practicing A2 words” cho phép quay lại cách gõ từ đầu (`settings.wtap = 0`). Chờ chủ dự án xem A2 rồi mới quyết định có làm cho B1, B2 không.

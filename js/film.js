@@ -83,12 +83,19 @@ const arrow = (x0, y0, x1, y1, c, w) => { const a = Math.atan2(y1 - y0, x1 - x0)
 const cross = (x, y, r, c, w) => { ln([[x - r, y - r], [x + r, y + r]], c, w); ln([[x + r, y - r], [x - r, y + r]], c, w); };
 const speech = (x, y, w, h, tx, ty, c) => { rr(x, y, w, h, Math.min(w, h) * .3, c || '#fff'); P(`M${cl(tx, x + 30, x + w - 60)} ${ty > y ? y + h - 4 : y + 4} L${tx} ${ty} L${cl(tx, x + 30, x + w - 60) + 44} ${ty > y ? y + h - 4 : y + 4}Z`, c || '#fff'); };
 const say_ = (s, x, y, f, c, al) => { X.textBaseline = 'middle'; txt(s, x, y, f, c, al || 'center'); X.textBaseline = 'alphabetic'; };
-const soft = (x, y, r, c, a) => save(() => { X.translate(x, y); const g = X.createRadialGradient(0, 0, 0, 0, 0, r); g.addColorStop(0, c); g.addColorStop(1, c + '00'); X.globalAlpha *= a == null ? 1 : a; X.fillStyle = g; X.fillRect(-r, -r, 2 * r, 2 * r); });   // a glow; c = #rrggbb
+const soft = (x, y, r, c, a) => save(() => { if (c.length === 4) c = '#' + c[1] + c[1] + c[2] + c[2] + c[3] + c[3]; X.translate(x, y); const g = X.createRadialGradient(0, 0, 0, 0, 0, r); g.addColorStop(0, c); g.addColorStop(1, c + '00'); X.globalAlpha *= a == null ? 1 : a; X.fillStyle = g; X.fillRect(-r, -r, 2 * r, 2 * r); });   // a glow; c = #rrggbb
+
+const fade = (a, f) => { if (a > 0) save(() => { X.globalAlpha *= Math.min(1, a); f(); }); }, at = (x, y, s, f) => save(() => { X.translate(x, y); X.scale(s, s); f(); });
+const pop = (t, s, x, y, z, f, d) => { if (t > s) at(x, y, z * back((t - s) / (d || .4)), f); };   // f appears at the moment s
+const pill = (s, x, y, z, o = {}) => { const f = (o.w || 700) + ' ' + z + 'px ' + (o.f || LIT); X.font = f; const w = X.measureText(s).width + z * .9, h = z * 1.62; rr(x - w / 2, y - h / 2, w, h, z * .32, o.bg || '#fff'); say_(s, x, y + z * .04, f, o.c || INK); };   // a word on a label
+const CLOUD = new Path2D('M-380 20 C-440 -120 -330 -230 -200 -210 C-150 -300 40 -310 100 -240 C220 -290 370 -200 340 -90 C430 -20 370 130 240 120 C180 200 0 210 -60 150 C-190 200 -350 130 -380 20Z');
+const think = (x, y, s, f, tx, ty, bg) => { at(x, y, s, () => { P(CLOUD, bg || '#fff'); save(() => { X.clip(CLOUD); f(); }); }); if (tx != null) { el(L(x, tx, .72), L(y, ty, .72), 32 * s, 26 * s, bg || '#fff'); el(L(x, tx, .9), L(y, ty, .9), 17 * s, 14 * s, bg || '#fff'); } };   // a thought; the dots go towards tx, ty
+const seq = q => T => { let x = q[0]; for (const y of q) if (y[0] <= T) x = y; return x[1] ? { [x[1]]: x[2] } : {}; }, times = (n, f) => Array.from({ length: n }, (_, k) => f(k));
 
 // paper grain, drawn once
 const G = document.createElement('canvas'); G.width = 960; G.height = 432; { const g = G.getContext('2d'), d = g.createImageData(960, 432); for (let i = 0; i < d.data.length; i += 4) { const v = rnd(i * .37) * 255; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = 13; } g.putImageData(d, 0, 0); }
 const LIT = 'Literata,Georgia,serif', BVP = '"Be Vietnam Pro",sans-serif';
-const kit = { X, W, H, PI, sin, cos, cl, L, ea, E, out, back, rnd, INK, Y, LIT, BVP, save, P, el, rr, ln, vg, wave, limb, bub, deep, sky, stars, cloud, txt, SK, person, bust, arrow, cross, speech, mid: say_, soft };
+const kit = { X, W, H, PI, sin, cos, cl, L, ea, E, out, back, rnd, INK, Y, LIT, BVP, save, P, el, rr, ln, vg, wave, limb, bub, deep, sky, stars, cloud, txt, SK, person, bust, arrow, cross, speech, mid: say_, soft, fade, at, pop, pill, think, seq, times };
 
 /* ---------- sounds, made in the browser ---------- */
 let ac = null, bus = null, NZ = null;

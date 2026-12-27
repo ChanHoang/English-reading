@@ -1579,3 +1579,13 @@ Yêu cầu của chủ dự án và cách làm:
 - **Bỏ qua a2-p1-12** (The Doctor Who Asked Doctors to Wash Their Hands): chuyện xoay quanh các bà mẹ tử vong và việc mổ tử thi, trái với quy định không vẽ cảnh thương vong (`CONTENT_GUIDE.md` mục 4e).
 - Cuộc đua năm 1904 vẽ không có máu hay vết thương; phần William Garcia bị thương nặng không đưa vào phim.
 - Bài kế tiếp nếu làm tiếp: từ a2-p1-17 (The City in the Green Forest).
+
+## 184. v1.03: thêm mười phim vẽ (2026-12-27)
+
+- Chủ dự án: “tiếp tục 10 bài”. Đi tiếp từ a2-p1-17; cả mười bài đều vẽ được, không bỏ bài nào.
+- Đã làm: a2-p1-17 (The City in the Green Forest), a2-p1-18 (The Viking Village and the Storm on the Sun), a2-p1-19 (The Slowest Drop in the World), a2-p1-20 (The Elephants Who Call Each Other by Name), a2-p1-21 (The Tapestry That Is Not a Tapestry), a2-p1-22 (The First Webcam Watched a Coffee Pot), a2-p1-23 (Two Peach Baskets and Thirteen Rules), a2-p1-24 (One Twin in Space, One Twin on Earth), a2-p1-25 (The Alphabet Called “I Say”), a2-p1-26 (A Hello in Vietnamese, Far Out in Space).
+- Người thật đang sống không có mặt trong phim: hai anh em phi hành gia chỉ là dáng người màu, hai nhà khoa học của chiếc webcam chỉ thấy từ sau lưng. Người đọc lời chào tiếng Việt được thay bằng micro và sóng âm.
+- Tấm thêu Bayeux: cảnh trên vải vẽ mới theo kiểu đồ thêu cổ, không chép hình thật; câu về Himmler không đưa vào phim. Đĩa Vàng: mặt đĩa vẽ riêng, không chép hình của NASA.
+- Chữ N’Ko trong phim là chữ thật, lấy đường nét từ phông Noto Sans NKo (SIL Open Font License 1.1), vì nhiều máy không có phông này.
+- `js/film.js` có thêm hàm dùng chung `at`, `fade`, `pop`, `pill`, `think`, `seq`, `times`.
+- Bài kế tiếp nếu làm tiếp: từ a2-p1-27 (The Little Book in Every Soldier’s Pocket).

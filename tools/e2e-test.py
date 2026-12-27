@@ -79,7 +79,7 @@ def review(p, bad=False, seen=None):   # go through a review: pages of sentences
         if p.locator('.flb').count():   # A2, step by step: tap the word into its sentence
             if p.locator('[data-a=flOpen]').count(): p.click('[data-a=flOpen]')
             for _ in range(12):
-                F = p.evaluate("() => { const f = EIui.rv().f, x = f.xs[f.at]; return [f.xs.every(x => f.res[x.id]), EI.low1(x.surf, x.w), f.bank, x.id, x.q]; }")
+                F = p.evaluate("() => { const f = EIui.rv().f, x = f.xs[f.at]; return [f.xs.every(x => f.res[x.id]), EI.low1(x.surf, x.w), f.bank.filter(b => !f.xs.some(y => f.res[y.id] && EI.low1(y.surf, y.w) === b)), x.id, x.q]; }")
                 if F[0]: break
                 if bad and miss is None: miss = F[3]; [p.click(f'.flb [data-t="{o}"]') for o in [x for x in F[2] if x != F[1] and not p.evaluate("([a, b]) => { const f = EIui.rv().f, y = f.xs.find(x => EI.low1(x.surf, x.w) === a); return !!y && EI.sameSense(y.w, b); }", [x, F[3][2:]])][:2]]
                 else: p.click(f'.flb [data-t="{F[1]}"]')

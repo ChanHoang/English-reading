@@ -256,7 +256,7 @@ if (!only) ['A2', 'B1', 'B2'].forEach(l => {
 // films drawn in the page (v1.00): the sentences they speak must still be the sentences of the story
 if (!only) (EI.FILMS || []).forEach(id => {
   const r = EI.rById(id), f = 'data/films/' + id + '.js'; if (!r || !fs.existsSync(path.join(root, f))) { E(id, 'EI.FILMS names it, but the story or ' + f + ' is missing'); return; }
-  let D = null; ctx.Path2D = class {}; EI.film = { add: (i, make) => { if (i === id) D = make(new Proxy({}, { get: () => () => 0 })); } }; run(f); delete EI.film;
+  let D = null; ctx.Path2D = class {}; EI.film = { add: (i, make) => { if (i === id) D = EI.filmRows(make(new Proxy({}, { get: () => () => 0 }))); } }; run(f); delete EI.film;
   if (!D) { E(id, f + ' does not add a film for this story'); return; }
   D.say.forEach(([i, , t]) => { if (!r.S[i] || !r.S[i].plain.startsWith(t)) E(id, 'film: sentence ' + i + ' does not begin with “' + t + '”'); });
   const at = D.say.map(x => x[0]); D.scenes.forEach(([n, a, b]) => { if (!D.draw[n] || (a != null && !(at.includes(a) && at.includes(b)))) E(id, 'film: scene ' + n + ' has no picture or names a sentence the film does not speak'); });

@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v1.03';
+EI.VERSION = 'v1.04';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -1165,7 +1165,15 @@ EI.SYNC_URL = 'https://ei-sync.chanhoang226.workers.dev';   // the deployed Work
 })();
 
 /* ---------- recorded AI voice: file name for a text (same function in tools/audio-items.js) ---------- */
-EI.FILMS = ['a2-p1-02', 'a2-p1-05', 'a2-p1-06', 'a2-p1-07', 'a2-p1-09', 'a2-p1-10', 'a2-p1-11', 'a2-p1-13', 'a2-p1-14', 'a2-p1-15', 'a2-p1-16', 'a2-p1-17', 'a2-p1-18', 'a2-p1-19', 'a2-p1-20', 'a2-p1-21', 'a2-p1-22', 'a2-p1-23', 'a2-p1-24', 'a2-p1-25', 'a2-p1-26'];   // stories with a film drawn in the page: data/films/<id>.js, played by js/film.js
+EI.FILMS = ['a2-p1-02', 'a2-p1-05', 'a2-p1-06', 'a2-p1-07', 'a2-p1-09', 'a2-p1-10', 'a2-p1-11', 'a2-p1-13', 'a2-p1-14', 'a2-p1-15', 'a2-p1-16', 'a2-p1-17', 'a2-p1-18', 'a2-p1-19', 'a2-p1-20', 'a2-p1-21', 'a2-p1-22', 'a2-p1-23', 'a2-p1-24', 'a2-p1-25', 'a2-p1-26', 'a2-p1-27', 'a2-p1-28', 'a2-p1-29', 'a2-p1-30', 'a2-p1-31', 'a2-p1-32', 'a2-p1-33', 'a2-p1-34', 'a2-p1-35', 'a2-p1-36'];   // stories with a film drawn in the page: data/films/<id>.js, played by js/film.js
+// A film can be written as rows [sentence, gap after it, 'its first words', picture]: every row with a picture is a scene, a row without one goes on with the scene before it.
+// picture(t, w, s): t = seconds in the scene, w('word', k) = just before that word of the k-th sentence is said, s(k) = when the k-th sentence begins
+EI.filmRows = D => {
+  if (!D.rows) return D;
+  D.say = []; D.scenes = [['title']]; D.draw = { title: D.title }; D.start = D.start || 3.5; D.poster = D.poster || 2.4;
+  D.rows.forEach(([i, g, s, f]) => { D.say.push([i, g, s]); if (f) { D.scenes.push(['s' + i, i, i]); D.draw['s' + i] = (t, sl) => f(t, (w, k) => sl.w(k || 0, w) - .3, sl); } else D.scenes[D.scenes.length - 1][2] = i; });
+  return D;
+};
 EI.audioKey = str => {   // cyrb53 hash, base 36
   let h1 = 0xdeadbeef, h2 = 0x41c6ce57;
   for (let i = 0, ch; i < str.length; i++) { ch = str.charCodeAt(i); h1 = Math.imul(h1 ^ ch, 2654435761); h2 = Math.imul(h2 ^ ch, 1597334677); }

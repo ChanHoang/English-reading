@@ -1589,3 +1589,10 @@ Yêu cầu của chủ dự án và cách làm:
 - Chữ N’Ko trong phim là chữ thật, lấy đường nét từ phông Noto Sans NKo (SIL Open Font License 1.1), vì nhiều máy không có phông này.
 - `js/film.js` có thêm hàm dùng chung `at`, `fade`, `pop`, `pill`, `think`, `seq`, `times`.
 - Bài kế tiếp nếu làm tiếp: từ a2-p1-27 (The Little Book in Every Soldier’s Pocket).
+
+## 185. v1.04: phim vẽ đợt 1 trong 50 bài (2026-12-27)
+
+- Chủ dự án: “tiếp tục 50 bài”. Làm năm đợt, mỗi đợt mười phim, đi tiếp từ a2-p1-27.
+- Đã làm: a2-p1-27 … a2-p1-36, không bỏ bài nào.
+- Cách viết phim gọn hơn: phim khai báo `rows` (câu, số giây nghỉ, vài từ đầu, hình của câu); `EI.filmRows` trong `js/core.js` đổi thành dạng cũ, dùng chung cho trang và công cụ kiểm tra. `js/film.js` có thêm bộ đồ vật dùng chung (nhà, cây, xe, tàu, máy bay, đám đông từ phía sau, tờ báo, lịch, đồng hồ, điện thoại, TV…).
+- Bài về người băng Ötzi không vẽ xác ướp và bỏ phần vết thương; bài Live Aid chỉ vẽ bóng dáng nghệ sĩ; bài về con gấu của Roosevelt bỏ đoạn con gấu bị trói và bị giết.

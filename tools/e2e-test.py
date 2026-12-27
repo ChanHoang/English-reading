@@ -616,7 +616,7 @@ with sync_playwright() as pw:
     cx = b.new_context(viewport={'width': 1280, 'height': 860}, service_workers='block'); sl = cx.new_page(); serr = []; sl.on('pageerror', lambda x: serr.append(str(x))); held = []
     sl.route(re.compile(r'/data/s\d+\.'), lambda rt: held.append(rt)); sl.goto(URL, wait_until='commit'); sl.wait_for_selector('.shell')
     if sl.evaluate("() => !!EI.parts"):
-        sl.click('[data-a=start]'); sl.wait_for_selector('[data-a=guess]'); sl.click('[data-a=guess] >> nth=0'); ok('Slow connection: Today and Learn words work before the story text arrives', sl.locator('.lw').count() > 0)
+        sl.click('[data-a=start]'); sl.wait_for_selector('[data-a=guess]'); sl.click('[data-a=guess] >> nth=0'); n0 = sl.locator('.srw').count(); sl.click('[data-a=wkGo]'); n1 = sl.locator('.lw').count(); sl.click('[data-a=wsStep][data-s=hear] >> nth=-1'); n2 = sl.locator('.tile').count(); sl.click('[data-a=wsStep][data-s=fill] >> nth=-1'); ok('Slow connection: Today and Learn words work before the story text arrives', n0 > 0 and n1 > 0 and n2 > 0 and sl.locator('.flb .wchip').count() > 2, (n0, n1, n2))
         sl.click('.stages [data-s=read]'); ok('Slow connection: the story says it is loading', 'Loading' in sl.inner_text('#main'))
         def let():
             while held: held.pop(0).continue_()

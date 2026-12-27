@@ -1,4 +1,4 @@
-EI.words('CAREER', `
+EI.words('A2+job', `
 # ---- car-13 The Kickoff Call
 kickoff|n|/ˈkɪkɔːf/|(here) the first meeting of a new project, where the team agrees on goals, roles and dates|The {kickoff} for the new cover mold is on Tuesday.|kickoff meeting; project kickoff; kickoff call|buổi họp khởi động dự án|3|Cũng viết kick-off.|kick off (v)
 attendee|n|/əˌtenˈdiː/|a person who is at a meeting or an event|Send the agenda to every {attendee} a day before.|meeting attendees; list of attendees|người tham dự|3||attend (v); attendance (n)
@@ -18,10 +18,10 @@ momentum|n|/moʊˈmentəm/|the energy that keeps something moving forward after 
 `);
 
 EI.reading({
-  id: 'car-13', level: 'CAREER', pass: 1, n: 13,
+  id: 'car-13', level: 'A2', job: 1, pass: 1, n: 60,
   title: 'The Kickoff Call',
   image: { q: 'videoconference', auto: true },
-  topic: 'work', era: 'today', year: 2026, region: 'Vietnam / USA',
+  topic: 'work', era: 'today', year: null, region: 'Vietnam / USA',
   predict: { q: 'Theo các hướng dẫn quản lý dự án, phần nào thường mở đầu một buổi họp khởi động dự án?', o: ['Phần giới thiệu từng người và vai trò', 'Phần báo giá', 'Phần ăn trưa'] },
   targets: ['kickoff', 'attendee', 'counterpart', 'liaison', 'facilitator', 'mute', 'unmute', 'webcam', 'microphone', 'minutes', 'milestone', 'deliverable', 'timeline', 'scope', 'momentum'],
   text: [

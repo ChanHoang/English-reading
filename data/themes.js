@@ -1,6 +1,6 @@
 /* Picture dictionary: words of the course grouped by theme (Vocabulary → Themes). One line per theme: id | title | Vietnamese | words.
    A word is in one theme only. Words that have no clear theme (although, seem, process…) are left out; they stay in the list and the stories.
-   CAREER words are added to "measure" by the page. tools/check-content.js checks the file. */
+   Words of the work stories are added to "measure" by the page. tools/check-content.js checks the file. */
 EI.themes(`
 food | Food and drink | đồ ăn, thức uống | recipe bowl fork knife cook beef bean sauce chef biscuit lemon nut jam ingredient alcohol flour mixture pan powder grain slice bee spice herb vitamin protein dairy grocery nutrition crop wheat sticky cream~adj sweet bitter fresh raw spicy alcoholic boil taste fry mix bake feed consume swallow absorb melt spill hunger starve steam spoon cupboard fridge oven cooker bubble pot flavor packet pour stuff drunk
 home | At home | trong nhà | towel lamp furniture curtain carpet blanket ceiling stair roof garage yard fence basement cabin household housing shelf mirror candle pipe wire bin rubbish litter tap brush soap basket bell indoor indoors upstairs downstairs tidy cottage neighborhood accommodation accommodate decorate repair fix wash dirt dust hang lay fold sweep rent mortgage tent shelter needle string rope net tape

@@ -1672,3 +1672,23 @@ Chủ dự án thường không làm hết các bước, chủ yếu đọc bài
 - Mô phỏng bằng mã thật (120 ngày, ôn 15 từ mỗi ngày, đúng 85%, chỉ đọc, hai ngày một chuyện): 86% số từ được nhớ lại ở ít nhất ba ngày; mọi từ đều được ôn.
 
 **Cảnh phim trong Review.** Trả lời xong, nếu câu có trong phim thì có nút “See the scene” phát đúng cảnh đó. Danh sách câu của từng phim: `EI.FSAY`, tạo bằng `tools/film-index.js`.
+
+## 192. v1.11: mục Career nhập vào A2 và B1; bảng My words và Known words (2026-12-28)
+
+**Career.** Chủ dự án yêu cầu bỏ mục riêng, chia 20 bài vào A2 và B1, từ đi theo bài. Cách chia: tỉ lệ từ khó và độ dài câu đo được (20–28% từ trên cấp A2, 16–21 từ mỗi câu; bài A2 thường: 19,6% và 12,3; bài B1 thường: 25,4% và 16,3), cộng với việc bài nói về giao tiếp hằng ngày hay về kỹ thuật.
+- A2 (7 bài): car-01 giới thiệu bản thân, 09 phỏng vấn, 10 khách hàng và người vận hành, 11 elevator pitch, 12 ngày đầu với nhóm mới, 13 họp khởi động, 14 email giới thiệu.
+- B1 (13 bài): car-02 đến 08 và 15 đến 20.
+- Các bài này vẫn dài và khó hơn bài cùng cấp, nên xếp cuối Pass 1, có `job: 1` và nhãn “At work”; lọc được trong Reading. Bài có `job` được miễn giới hạn độ dài câu và tỉ lệ từ vượt cấp. Mỗi bài có thêm bản kể trong một phút (`data/tells-job.js`) và vị trí trên bản đồ.
+- Từ: `EI.words('A2+job' | 'B1+job', …)`, trường `job` của mục từ.
+
+**Bỏ** Build an MSOP step và Write up FAI results (`data/msop.js`, `data/fai.js`). Giữ các câu mẫu cho báo cáo đo trong Writing desk, vì đó là câu tiếng Anh, không phải công cụ. **Email và cuộc gọi** nằm ở Today; Practice a call vẫn có trong Vocabulary.
+
+**My words**: mọi từ trong lịch ôn, không gồm Known. Met = số lần được hỏi + số chuyện đã đọc có từ đó; Right = tỉ lệ đúng; Days recalled = số ngày khác nhau nhớ đúng (đủ ba là bắt đầu chắc); Next review = ngày ôn sau. **Known words**: bảng riêng, có Ask me again.
+
+**Mã số riêng để đồng bộ.** Ô nhập mã nhận thêm dãy 8–12 chữ số. Máy kéo dãy đó thành mã 16 ký tự bằng PBKDF2-SHA256 (400.000 vòng), nên máy chủ và mã của người khác không đổi gì. Mã số ngắn đoán được; trang nói rõ điều đó trước khi bắt đầu dùng. Không ghi mã của bất kỳ ai vào repo, kể cả dạng băm.
+
+**Trí nhớ**
+- Ôn bằng cách bấm từ đầu, gõ sau, nay áp dụng cho cả B1, B2 và các từ người học tự mở nghĩa. Lý do: từ vào lịch chỉ nhờ đọc, nên câu hỏi đầu tiên không nên bắt nhớ chính tả.
+- Từ tự mở nghĩa mà trả lời sai cũng quay lại cuối buổi.
+- Đã thử cho từ đúng ngay lần đầu tiến hai bậc: mô phỏng không cho lợi ích (26/60/100% so với 27/60/100% khi không có), nên bỏ.
+- Mô phỏng 120 ngày, mỗi ngày một chuyện, đúng 85%, có ôn trước bài: 15 từ mỗi ngày thì 60% số từ được nhớ lại ở ít nhất ba ngày; 20 từ thì 100%. Hai ngày một chuyện: 85% và 100%. Vì vậy mặc định đổi từ 15 thành 20 (thêm khoảng một phút). Đây là mô phỏng với giả định cố định, không phải số đo trên người học thật.

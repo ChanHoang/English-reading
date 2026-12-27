@@ -1,4 +1,4 @@
-EI.words('CAREER', `
+EI.words('A2+job', `
 # ---- car-12 Day One: Meeting a New Team
 newcomer|n|/ˈnuːkʌmər/|a person who has recently arrived in a place or joined a group|As a {newcomer}, you are not expected to know everything.|a newcomer to the team; welcome a newcomer|người mới đến|2||
 icebreaker|n|/ˈaɪsbreɪkər/|something you say or do to help people who do not know each other start talking|A simple question about the weekend is a good {icebreaker}.|a good icebreaker; an icebreaker question; as an icebreaker|câu mở lời, hoạt động phá băng|3||break the ice (idiom)
@@ -18,10 +18,10 @@ punctual|adj|/ˈpʌŋktʃuəl/|arriving or doing something at the right time; no
 `);
 
 EI.reading({
-  id: 'car-12', level: 'CAREER', pass: 1, n: 12,
+  id: 'car-12', level: 'A2', job: 1, pass: 1, n: 59,
   title: 'Day One: Meeting a New Team',
   image: { q: 'engineers meeting | team meeting office', auto: true },
-  topic: 'work', era: 'today', year: 2026, region: 'any workplace',
+  topic: 'work', era: 'today', year: null, region: 'any workplace',
   predict: { q: 'Theo các hướng dẫn nghề nghiệp, ngày đầu đi làm nên đến sớm khoảng bao lâu?', o: ['15–30 phút', 'Đúng giờ, không sớm hơn', '2 tiếng'] },
   targets: ['newcomer', 'icebreaker', 'nickname', 'hometown', 'workstation', 'orientation', 'cafeteria', 'coworker', 'acquaintance', 'handshake', 'supervisor', 'roster', 'locker', 'rapport', 'punctual'],
   text: [

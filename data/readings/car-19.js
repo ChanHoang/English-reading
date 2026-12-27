@@ -1,4 +1,4 @@
-EI.words('CAREER', `
+EI.words('B1+job', `
 # ---- car-19 Twenty Degrees: Temperature in the Lab
 thermal|adj|/ˈθɜːrml/|connected with heat|{Thermal} growth is the main reason a warm part measures bigger.|thermal expansion; thermal growth; thermal effect|thuộc nhiệt|3||thermometer (n)
 coefficient|n|/ˌkoʊɪˈfɪʃnt/|a number that shows how much something changes when something else changes|Aluminum has a larger expansion {coefficient} than steel.|coefficient of thermal expansion; a high coefficient|hệ số|3|CTE = coefficient of thermal expansion (hệ số giãn nở nhiệt).|
@@ -18,7 +18,7 @@ fluctuate|v|/ˈflʌktʃueɪt/|to change often, going up and down|If the room tem
 `);
 
 EI.reading({
-  id: 'car-19', level: 'CAREER', pass: 1, n: 19,
+  id: 'car-19', level: 'B1', job: 1, pass: 1, n: 64,
   title: 'Twenty Degrees: Temperature in the Lab',
   image: { q: 'gauge blocks', auto: true },
   topic: 'science', era: '1931–today', year: 1931, region: 'France / USA / Sweden',

@@ -316,7 +316,7 @@ span.blank{cursor:default;font-weight:600;color:var(--ink)}
   .list{border:0;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
   .shell.detail .list{display:none}
   .shell:not(.detail):not(.no-list) .main{display:none}
-  .tabs{display:grid;grid-template-columns:repeat(6,1fr);border-top:1px solid var(--line);background:var(--surface);padding-bottom:env(safe-area-inset-bottom,0px)}
+  .tabs{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);background:var(--surface);padding-bottom:env(safe-area-inset-bottom,0px)}
   .tab{display:flex;flex-direction:column;align-items:center;gap:.1rem;padding:.45rem .1rem .4rem;border:0;background:none;font-size:.68em;color:var(--muted);cursor:pointer;min-height:3.4rem}
   .tab.on{color:var(--ink);font-weight:600} .tab .ic{padding:.1rem .55rem;box-sizing:content-box} .tab.on .ic{background:var(--swipe);color:var(--swipe-ink);border-radius:.7rem .25rem .6rem .3rem/.35rem .6rem .3rem .7rem}
   .tab .ic{width:1.35rem;height:1.35rem}
@@ -727,3 +727,10 @@ details.note summary{cursor:pointer;font-weight:600}
 @media (max-width:820px){ #wu .fil:has(.wq.on) .wq:not(.on){display:none} #wu .flb{position:static} .main:has(#wu .flb) .player{display:none} } .hear .bdone .vi{display:inline}
 #wu:empty{display:none} #wu{display:grid;gap:.9rem} #wu .flb{bottom:var(--plh,6rem)} #wu .fil .wq.on{scroll-margin-bottom:20rem}
 .sheet.still{animation:none}
+
+/* v1.11: My words and Known words */
+.wtb{display:grid;width:100%} .wtr{display:grid;grid-template-columns:minmax(11rem,2.4fr) 1.1fr .6fr .6fr .6fr 1.1fr .8fr 1fr;gap:.4rem 1rem;align-items:center;width:100%;padding:.6rem .7rem;border:0;border-top:1px solid var(--line);background:none;color:inherit;font:inherit;text-align:left} button.wtr{cursor:pointer} button.wtr:hover{background:var(--soft)}
+.wtb.kn .wtr{grid-template-columns:minmax(11rem,2.4fr) .5fr 1fr 1fr 1fr}
+.wth{border-top:0;color:var(--muted);font-size:.85em} .wtw{display:flex;flex-direction:column;min-width:0;border:0;background:none;padding:0;color:inherit;font:inherit;text-align:left;cursor:pointer} .wtw b{font-family:var(--font-read);font-size:1.08em} .wtr .nw{color:var(--accent);font-weight:600}
+.dts{display:inline-flex;gap:.2rem;vertical-align:middle} .dts i{width:.5rem;height:.5rem;border-radius:50%;border:1px solid var(--muted)} .dts i.on{background:var(--good);border-color:var(--good)}
+@media (max-width:820px){ .wth{display:none} .wtr,.wtb.kn .wtr{grid-template-columns:1fr 1fr 1fr;gap:.25rem .8rem;padding:.8rem .2rem} .wtw,.wtb.kn .wtr>span:last-child{grid-column:1/-1} .wtr>span[data-l]{font-size:.92em} .wtr>span[data-l]::before{content:attr(data-l);display:block;color:var(--muted);font-size:.82em} }

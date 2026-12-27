@@ -1,4 +1,4 @@
-EI.words('CAREER', `
+EI.words('A2+job', `
 # ---- car-01 Introducing Myself
 metrology|n|/məˈtrɑːlədʒi/|the science and work of measuring things very exactly|I have worked in {metrology} for three years, first at Bosch and now at Good View.|dimensional metrology; a metrology lab; metrology engineer|đo lường học, ngành đo lường|3|Không đếm được. Metrology (đo lường) khác meteorology (khí tượng học).|metrologist (n); metrological (adj)
 dimensional|adj|/dəˈmenʃənl/|connected with the size of something: how long, wide or high it is|{Dimensional} inspection checks that every size on the drawing is correct.|dimensional inspection; dimensional report; three-dimensional (3D)|thuộc kích thước|3|dimensional inspection = kiểm tra kích thước.|dimension (n)
@@ -18,10 +18,10 @@ independently|adv|/ˌɪndɪˈpendəntli/|without help from other people|I now wr
 `);
 
 EI.reading({
-  id: 'car-01', level: 'CAREER', pass: 1, n: 1,
+  id: 'car-01', level: 'A2', job: 1, pass: 1, n: 55,
   title: 'Introducing Myself',
   image: { q: 'coordinate measuring machine', auto: true },
-  topic: 'work', era: '2019–2026', year: 2026, region: 'Vietnam',
+  topic: 'work', era: '2019–2026', year: null, region: 'Vietnam',
   predict: { q: 'Trong buổi phỏng vấn cho vị trí Metrology Programmer, câu “Tell me about yourself” nên tập trung vào điều gì trước?', o: ['Kinh nghiệm đo lường và kỹ năng lập trình máy đo', 'Sở thích cá nhân', 'Quê quán và gia đình'] },
   targets: ['metrology', 'dimensional', 'inspection', 'precision', 'automotive', 'injection', 'mold', 'stamping', 'technician', 'apprenticeship', 'internship', 'competency', 'resume', 'programmer', 'independently'],
   text: [

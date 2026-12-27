@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v1.10';
+EI.VERSION = 'v1.11';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -30,11 +30,12 @@ const links = () => {   // word -> the sentences it is a target word in, in stor
     else r.S.forEach(o => o.tk.forEach(t => { if (t.tg && t.lem && EI.W[t.lem]) put(t.lem, { rid: r.id, si: o.i, surf: t.t }); }));
 };
 EI.words = (level, table, meta) => {
+  const job = /\+job$/.test(level); level = level.replace('+job', '');   // words of the work stories: they have the level of their story, whatever the CEFR list says
   table.split('\n').forEach(line => {
     line = line.trim();
     if (!line || line[0] === '#') return;
     const [w, pos, ipa, def, ex, col, vi, diff, note, fam] = line.split('|').map(x => x.trim());
-    EI.W[w] = Object.assign(Object.create(WORD), { w, hw: EI.hw(w), pos, ipa, def, ex, vi, level, diff: +diff || 2, note: note || '', fam: fam || '',
+    EI.W[w] = Object.assign(Object.create(WORD), { w, hw: EI.hw(w), pos, ipa, def, ex, vi, level, diff: +diff || 2, note: note || '', fam: fam || '', job: job ? 1 : 0,
       col: col ? col.split(';').map(x => x.trim()).filter(Boolean) : [] });
   });
   if (meta) EI.meta[level] = meta;
@@ -68,7 +69,7 @@ EI.trails = txt => blocks(txt).forEach(([hd, ls]) => {
 EI.PL = [];
 EI.places = txt => txt.trim().split('\n').forEach(l => { const [name, la, lo, ids] = l.split('|').map(x => x.trim()); EI.PL.push({ name, la: la === '' ? null : +la, lo: lo === '' ? null : +lo, ids: ids.split(/\s+/) }); });
 EI.map = m => { EI.MAP = m; };
-/* Picture dictionary: data/themes.js. The CAREER words are one more theme. */
+/* Picture dictionary: data/themes.js. The words of the work stories are one more theme. */
 /* Lines for work emails: data/phrases.js */
 EI.PH = []; EI.phrases = txt => blocks(txt).forEach(([hd, ls]) => { const [title, vi] = hd.split('|').map(x => x.trim()); EI.PH.push({ title, vi, ls: ls.map(l => l.split('|').map(x => x.trim())) }); });
 /* Sounds: data/sounds.js */
@@ -93,7 +94,7 @@ EI.ipaOf = w => { const e = EI.W[w] || EI.W[EI.lemma(w)]; return e ? e.ipa : '';
 EI.syll = ipa => { const s = ipa.replace(/\(.*?\)/g, ''), V = /(aɪ|aʊ|eɪ|oʊ|ɔɪ|[iɪeæʌɑɔʊuəɜ])ː?|(?<=[tdsʃzʒfkpbnvɡ])[ln](?=[^iɪeæʌɑɔʊuəɜaoː]|$)/g; const n = (s.replace(/[/ˈˌ]/g, '').match(V) || []).length, k = s.indexOf('ˈ'); return [n, k < 0 ? 0 : (s.slice(0, k).replace(/[/ˈˌ]/g, '').match(V) || []).length]; };
 EI.TH = [];
 EI.themes = txt => { txt.trim().split('\n').forEach(l => { const [id, title, vi, ws] = l.split(' | '); EI.TH.push({ id, title, vi, ws: ws.trim().split(/\s+/) }); }); };
-EI.theme = id => id === 'career' ? { id, title: 'Measuring parts', vi: 'nghề đo lường', ws: Object.values(EI.W).filter(e => e.level === 'CAREER').map(e => e.w) } : EI.TH.find(t => t.id === id);
+EI.theme = id => id === 'career' ? { id, title: 'Measuring parts', vi: 'nghề đo lường', ws: Object.values(EI.W).filter(e => e.job).map(e => e.w) } : EI.TH.find(t => t.id === id);
 EI.placeOf = rid => EI.PL.find(p => p.ids.includes(rid));
 EI.xy = p => { const M = EI.MAP, k = M.w / (2 * Math.PI), y = (M.top - 1.25 * Math.log(Math.tan(Math.PI / 4 + 0.4 * p.la * Math.PI / 180))) * k; return [(p.lo + 180) / 360 * M.w, Math.min(M.h - 6, y)]; };
 EI.tById = id => EI.T.find(t => t.id === id);
@@ -135,7 +136,7 @@ EI.reading = r => EI.R.push(r);
    and the text, questions and sources into part files of about 20 stories. The page starts with the short records; a story is opened
    (EI.open) the first time something asks for its text. If its part has not arrived yet, EI.WAIT is thrown and the page tries again
    when it is there. Without the bundle, all stories are complete from the start and none of this happens. */
-EI.LIGHT = ['id', 'level', 'pass', 'n', 'rev', 'told', 'title', 'topic', 'era', 'year', 'region', 'predict', 'targets', 'fact', 'image', 'wc', 'est', 'gs', 'sx'];
+EI.LIGHT = ['job', 'id', 'level', 'pass', 'n', 'rev', 'told', 'title', 'topic', 'era', 'year', 'region', 'predict', 'targets', 'fact', 'image', 'wc', 'est', 'gs', 'sx'];
 EI.HEAVY = ['text', 'gloss', 'grammar', 'practice', 'extra', 'write', 'sources', 'note', 'verified', 'unchecked', 'practiceNote', 'S'];
 EI.WAIT = { wait: true }; EI.BODY = {};
 const STORY = {};
@@ -235,7 +236,7 @@ const KEY = 'ei.v1';
 EI.TOPICS = { history: 'History', science: 'Science', engineering: 'Engineering & making', nature: 'Nature', body: 'Human body & health', space: 'Space', life: 'Everyday life', work: 'Work & money', travel: 'Places & travel', food: 'Food & cooking', culture: 'Arts & media', sport: 'Sport', language: 'Words & language' };
 EI.blank = () => ({
   v: 1, created: EI.today(), lastExport: null, lastKind: null,
-  settings: { theme: 'sepia', paper: 1, fs: 1, cap: 15, replayKey: 'Alt+R', keys: null, seek: 5, voice: '', vsrc: 'ai', rate: 1, hl: true,
+  settings: { theme: 'sepia', paper: 1, fs: 1, cap: 20, replayKey: 'Alt+R', keys: null, seek: 5, voice: '', vsrc: 'ai', rate: 1, hl: true,
     topics: { history: 2, science: 1, engineering: 1, nature: 1, body: 1, space: 1, life: 1, work: 1, travel: 1, food: 1, culture: 1, sport: 1, language: 1 } },
   words: {}, gq: {}, lessons: {}, gram: {}, days: {}, errors: [], facts: [], sentences: [], scanned: {}, scores: {}, mine: {}, gstat: {}, skip: {}, trail: {}, calls: {}, slips: {}, own: {},
   cur: { v: 'today' }
@@ -375,10 +376,10 @@ EI.lookedUp = (r, si, j, other) => {   // other: the meaning here, when it is no
   if (e && !other) { const o = S.words[w]; if (o && o.s === 'known') { o.lk = t; return 'known'; } const c = o && o.s === 'srs' ? o : EI.enroll(w, t + 1); if (c.lk !== t) { c.lk = t; c.due = Math.min(c.due, t + 1); EI.met(c, [t, 'Q', 'look']); } return 'w'; }
   if (!/\p{L}{2}/u.test(x.t)) return ''; const k = x.t.toLowerCase(), had = S.mine[k]; EI.addMine(r, si, j); if (!had) { S.mine[k].due = t + 1; if (other) S.mine[k].vi = other; } S.mine[k].lk = t; return 'm';
 };
-/* old A2 words that are due and stand in this story: asked just before reading, then met again in the text */
+/* old words that are due and stand in this story: asked just before reading, then met again in the text */
 EI.warm = (r, n) => {
   const S = EI.S, t = EI.today(), here = EI.inStory(r), f = ((S.lessons[r.id] || {}).dr || {}).first || {};
-  return EI.due().filter(k => k[0] === 'w').map(k => k.slice(2)).filter(w => here.has(w) && EI.W[w].level === 'A2' && !(('V|' + w) in f) && S.words[w].first < t).slice(0, n || 5);
+  return EI.due().filter(k => k[0] === 'w').map(k => k.slice(2)).filter(w => here.has(w) && !(('V|' + w) in f) && S.words[w].first < t).slice(0, n || 5);
 };
 /* one sentence with a gap for such a word, never from the story that is about to be read */
 EI.warmX = (w, rid) => {
@@ -469,6 +470,7 @@ EI.mineItem = key => {
   const order = ['A', 'C', 'E'].filter(ty => ty !== 'C' || EI.audio.ok); let ty = order[EI.times(m) % order.length]; if (ty === m.lt) ty = order[(order.indexOf(ty) + 1) % order.length];
   const cloze = x.o.tk.map((t, i) => i === m.j ? '_____' : t.t).join(''), rv = { key, ty };
   const why = (m.vi ? m.surf + ': ' + m.vi + '. ' : '') + 'Cả câu: ' + x.o.vi;
+  if (EI.tapOn() && m.step < 5) return { t: 'gap', tap: 1, mine: 1, q: cloze, sv: m.step === 2 && EI.audio.ok ? '' : x.o.vi, a: [m.surf], why, rv: { key, ty: 'A' }, audio: m.step === 2 && EI.audio.ok ? x.o.plain : null, head: 'Your word · choose it' };
   if (ty === 'E') return { t: 'write', q: 'Write your own sentence with “' + m.surf.toLowerCase() + '”.', model: x.o.plain, why, self: true, rv, head: 'Your word · use it' };
   return { t: 'gap', q: cloze, sv: ty === 'C' ? '' : x.o.vi, a: [m.surf], why, rv, audio: ty === 'C' ? x.o.plain : null, head: ty === 'A' ? 'Your word · from “' + x.r.title + '” · type the missing word' : 'Your word · listen, then type the missing word' };
 };
@@ -495,7 +497,7 @@ EI.reviewItem = key => {
   if (key[0] === 'm') return EI.mineItem(key);
   if (key[0] === 'g') { const x = EI.gItem(key); return x ? Object.assign({}, x.it, { rv: { key, ty: 'G' }, head: 'Grammar · ' + x.g.title }) : null; }
   const w = key.slice(2), e = EI.W[w], rec = EI.S.words[w]; if (!e || !rec) return null;
-  const tap = EI.tapW(w) && rec.step < 5, ss = EI.sentsOf(w), order = tap ? ['D', 'A', 'C', 'K', 'V'] : ['A', 'C', 'V', 'B', 'E'];   // A2, step by step: meaning → choose the word → listen and choose → build it → type it with the first letter given   // from v0.10.5: story gap → listen → Vietnamese to English → new sentence → own sentence
+  const tap = EI.tapW(w) && rec.step < 5, ss = EI.sentsOf(w), order = tap ? ['D', 'A', 'C', 'K', 'V'] : ['A', 'C', 'V', 'B', 'E'];   // step by step: meaning → choose the word → listen and choose → build it → type it with the first letter given   // from v0.10.5: story gap → listen → Vietnamese to English → new sentence → own sentence
   const avail = ty => ty === 'A' ? ss.some(s => s.kind === 'r') : ty === 'C' ? EI.audio.ok : ty === 'D' ? Object.keys(EI.W).length > 3 : ty === 'V' ? !!e.vi : true;
   let ty = tap ? (rec.lap >= 3 && rec.step < 2 && EI.times(rec) % 2 ? 'D' : order[rec.step]) : rec.lap >= 3 ? 'D' : rec.step >= 5 ? order[1 + EI.times(rec) % 4] : order[Math.min(4, rec.step)];
   for (let i = 0; i < 5 && (ty === rec.lt || !avail(ty)); i++) ty = order[(order.indexOf(ty) + 1) % 5];
@@ -608,10 +610,10 @@ EI.wordSets = (r, only, m0) => {
    The meaning first, then the word chosen for a sentence, then the word built from its pieces; it is typed only when it has stayed in memory
    for two weeks. Each step gives less help than the one before (diminishing cues). settings.wtap = 0: every step is typed, as before. */
 EI.tapOn = () => EI.S.settings.wtap !== 0;
-EI.tapW = w => EI.tapOn() && !!EI.W[w] && EI.W[w].level === 'A2';
-EI.tapR = r => EI.tapOn() && r.level === 'A2';
+EI.tapW = w => EI.tapOn() && !!EI.W[w];   // from v1.11 at every level: words come into the plan by reading, so the first questions must not ask for spelling
+EI.tapR = () => EI.tapOn();
 EI.low1 = (surf, w) => { const e = EI.W[w]; return e && /[A-Z]/.test(e.hw) ? surf : surf.charAt(0).toLowerCase() + surf.slice(1); };   // a capital letter would show which word starts the sentence
-EI.sameSense = (a, b) => { if (EI.hw(a) === EI.hw(b)) return true; const A = senses(EI.W[a].vi), B = senses(EI.W[b].vi); return A.some(x => B.includes(x)); };
+EI.sameSense = (a, b) => { if (EI.hw(a) === EI.hw(b)) return true; if (!EI.W[a] || !EI.W[b]) return false; const A = senses(EI.W[a].vi), B = senses(EI.W[b].vi); return A.some(x => B.includes(x)); };
 /* n other words that could stand beside this one: the same ending and part of speech when possible, never the same meaning */
 EI.others = (ws, n, seed, pool) => {
   const e = EI.W[ws[0]], f = FORM(e.exSurf), ok = x => EI.W[x] && !ws.some(w => EI.sameSense(w, x)), k = x => (EI.W[x].pos.split(',')[0] === e.pos.split(',')[0] ? 0 : 2) + (FORM(EI.W[x].exSurf) === f ? 0 : 1);
@@ -809,7 +811,7 @@ EI.readyUp = () => {
 };
 EI.nextReading = () => EI.nextReadings()[0] || null;
 EI.nextReadings = () => {
-  const S = EI.S, all = EI.R.filter(r => r.level !== 'CAREER' && !EI.lessonDone(r.id)), left = all.filter(r => !EI.skipped(r.id));   // Career readings are opened from the Career menu, not from Today
+  const S = EI.S, all = EI.R.filter(r => !EI.lessonDone(r.id)), left = all.filter(r => !EI.skipped(r.id));
   if (!left.length) return [];
   const lv = EI.pathLevel(), ofLv = lv ? left.filter(r => r.level === lv) : [], first = (ofLv.length ? ofLv : left)[0], pool = left.filter(r => r.level === first.level && r.pass === first.pass);
   const done = EI.R.filter(r => EI.lessonDone(r.id)), cnt = {}, W = S.settings.topics;
@@ -823,11 +825,11 @@ EI.nextReadings = () => {
 // "Meanwhile": the unread story closest in time to this one that happens in another place
 EI.meanwhile = r => {
   if (r.year == null) return null; const pl = EI.placeOf(r.id), T = EI.trailOf(r.id);
-  const xs = EI.R.filter(x => x !== r && x.level !== 'CAREER' && x.year != null && !EI.lessonDone(x.id) && !EI.skipped(x.id) && EI.placeOf(x.id) !== pl && !(T && EI.trailOf(x.id) === T) && LVN[x.level] <= LVN[r.level] + 1);
+  const xs = EI.R.filter(x => x !== r && x.year != null && !EI.lessonDone(x.id) && !EI.skipped(x.id) && EI.placeOf(x.id) !== pl && !(T && EI.trailOf(x.id) === T) && LVN[x.level] <= LVN[r.level] + 1);
   const d = x => Math.abs(x.year - r.year), y = xs.sort((a, b) => d(a) - d(b) || LVN[a.level] - LVN[b.level] || a.n - b.n)[0];
   return y && d(y) <= Math.max(5, (2026 - r.year) / 12) ? y : null;
 };
-const LVN = { A2: 0, B1: 1, B2: 2, CAREER: 9 };
+const LVN = { A2: 0, B1: 1, B2: 2 };
 /* Search in stories, words and grammar; English or Vietnamese, with or without accents. */
 const flat = x => String(x || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/[’']/g, "'").trim();
 EI.flat = flat;
@@ -1094,7 +1096,7 @@ EI.sentFind = (q, exact) => {
       mk.forEach((m, k) => { if (!m) return; let v = 0; for (let i = 0; i < pt.length; i++) if (m >> i & 1) v += wt[i]; if (v / sum >= .36) out.push({ s: all[k], i: 0, n: 0, x: false, v: v / sum - all[k].en.length / 3000 }); }); return out; };
     const a = ascii ? near(true) : [], b = a.length > 2 ? [] : near(false), best = (a.concat(b)).sort((m, n) => n.v - m.v).slice(0, 12); if (best.length) return { vi: !a.includes(best[0]), near: true, hits: best, bef: [], aft: [] };
   }
-  const LV3 = { A2: 0, B1: 1, B2: 2, CAREER: 1 }, S = EI.S, rank = h => (h.x ? 0 : 30) + (h.s.r ? (S.lessons[h.s.r.id] && EI.lessonDone(h.s.r.id) ? 0 : 1 + LV3[h.s.r.level]) : 1) * 40 + Math.abs(h.s.en.length - 60) / 2;
+  const LV3 = { A2: 0, B1: 1, B2: 2 }, S = EI.S, rank = h => (h.x ? 0 : 30) + (h.s.r ? (S.lessons[h.s.r.id] && EI.lessonDone(h.s.r.id) ? 0 : 1 + LV3[h.s.r.level]) : 1) * 40 + Math.abs(h.s.en.length - 60) / 2;
   hits.forEach(h => { h.k = rank(h); }); hits.sort((a, b) => a.k - b.k);
   const top = o => Object.entries(o).filter(x => x[1] > 1).sort((a, b) => b[1] - a[1]).slice(0, 8);
   return { vi, hits, bef: top(bef), aft: top(aft) };
@@ -1185,6 +1187,13 @@ EI.SYNC_URL = 'https://ei-sync.chanhoang226.workers.dev';   // the deployed Work
   Y.newCode = () => { const b = new Uint8Array(16); crypto.getRandomValues(b); return Array.from(b, x => AL[x & 31]).join(''); };
   Y.clean = s => String(s || '').toUpperCase().replace(/[\s-]/g, '').replace(/[IL]/g, '1').replace(/O/g, '0');
   Y.valid = c => /^[0-9A-HJKMNP-TV-Z]{16}$/.test(c);
+  /* A code of the learner's own, 8 to 12 digits (v1.11): it is stretched into a normal code on the device, so the server and the other learners see no difference.
+     Short codes are easy to remember and easy to guess; the page says so when one is started. */
+  Y.short = s => { const x = String(s || '').replace(/[\s-]/g, ''); return /^\d{8,12}$/.test(x) ? x : ''; };
+  Y.stretch = async x => {
+    const te = new TextEncoder(), k = await crypto.subtle.importKey('raw', te.encode(x), 'PBKDF2', false, ['deriveBits']);
+    const b = new Uint8Array(await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: te.encode('english-improve/own-code/1'), iterations: 400000 }, k, 128)); return Array.from(b, y => AL[y & 31]).join('');
+  };
   Y.show = c => String(c || '').replace(/(.{4})(?=.)/g, '$1-');
   Y.payload = () => { const o = {}; FIELDS.forEach(k => { o[k] = EI.S[k]; }); return o; };
   // order-free fingerprint: the same progress gives the same text on every device, so nothing is written twice
@@ -1231,9 +1240,9 @@ EI.SYNC_URL = 'https://ei-sync.chanhoang226.workers.dev';   // the deployed Work
       return note(c, 'busy');
     } catch (e) { return note(c, 'network'); }
   }
-  Y.create = () => { Y.setCfg({ code: Y.newCode() }); return Y.run({ create: true }); };
-  Y.join = async code => {
-    const prev = Y.cfg(); Y.setCfg({ code });
+  Y.create = own => { Y.setCfg(own || { code: Y.newCode() }); return Y.run({ create: true }); };
+  Y.join = async (code, short) => {
+    const prev = Y.cfg(); Y.setCfg(short ? { code, short } : { code });
     const r = await Y.run({});
     if (!r.ok && r.why !== 'deleted') Y.setCfg(prev.code ? prev : null);
     return r;

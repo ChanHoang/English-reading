@@ -13,10 +13,10 @@ run('js/core.js'); run('data/manifest.js');
 const EI = ctx.EI;
 EI.files.forEach(run); EI.index();
 const REF = JSON.parse(fs.readFileSync(path.join(__dirname, 'cefr-reference.json'), 'utf8'));
-const RANK = { A1: 1, A2: 2, B1: 3, B2: 4, C1: 5, CAREER: 3 };   // Career (metrology words for work) reads at B1
+const RANK = { A1: 1, A2: 2, B1: 3, B2: 4, C1: 5 };
 const low = w => { const o = REF[w]; return o ? Object.values(o).sort((a, b) => RANK[a] - RANK[b])[0] : null; };
 const UNITS = new Set(['kilogram', 'kilograms', 'centimeter', 'centimeters', 'meter', 'meters', 'kilometer', 'kilometers', 'toward', 'ok']);
-const LEN = { A2: [600, 820], B1: [800, 1050], B2: [1000, 1340], C1: [1300, 1600], CAREER: [900, 1300] };
+const LEN = { A2: [600, 820], B1: [800, 1050], B2: [1000, 1340], C1: [1300, 1600] }, JOB = [900, 1300];   // the work stories (car-…) keep their length in A2 and B1
 const LEN3 = { A2: [1000, 1300], B1: [1300, 1600], B2: [1600, 2000] };   // Pass 3: long readings, no new words (tasks/v0.11.md)
 const IRR = { was: 'be', were: 'be', is: 'be', are: 'be', am: 'be', been: 'be', had: 'have', has: 'have', did: 'do', does: 'do', done: 'do', went: 'go', gone: 'go', came: 'come', saw: 'see', seen: 'see', took: 'take', taken: 'take', made: 'make', gave: 'give', given: 'give', got: 'get', knew: 'know', known: 'know', found: 'find', left: 'leave', told: 'tell', said: 'say', put: 'put', kept: 'keep', sent: 'send', built: 'build', became: 'become', began: 'begin', begun: 'begin', wrote: 'write', written: 'write', thought: 'think', lost: 'lose', held: 'hold', met: 'meet', fell: 'fall', fallen: 'fall', grew: 'grow', grown: 'grow', led: 'lead', paid: 'pay', sold: 'sell', sat: 'sit', stood: 'stand', understood: 'understand', won: 'win', broke: 'break', chose: 'choose', drew: 'draw', ate: 'eat', flew: 'fly', flown: 'fly', heard: 'hear', bought: 'buy', brought: 'bring', taught: 'teach', slept: 'sleep', cut: 'cut', hurt: 'hurt', men: 'man', women: 'woman', children: 'child', people: 'person', feet: 'foot', lives: 'life', better: 'good', best: 'good', worse: 'bad', worst: 'bad', more: 'more', most: 'most', less: 'little', these: 'this', those: 'that', an: 'a', its: 'it', their: 'they', them: 'they', his: 'he', him: 'he', her: 'she', us: 'we', our: 'we', me: 'i', my: 'i', your: 'you', himself: 'he', themselves: 'they', itself: 'it', cannot: 'can', could: 'can', would: 'will', might: 'may', drove: 'drive', forgot: 'forget', forgotten: 'forget', fed: 'feed', woke: 'wake', spent: 'spend', felt: 'feel', meant: 'mean', read: 'read', shown: 'show', caught: 'catch', threw: 'throw', wore: 'wear', worn: 'wear', sang: 'sing', swam: 'swim', drank: 'drink', spoke: 'speak', stole: 'steal', froze: 'freeze', rode: 'ride', shook: 'shake', hung: 'hang', dug: 'dig', lay: 'lie', laid: 'lay', shot: 'shoot', struck: 'strike', bit: 'bite', blew: 'blow', burnt: 'burn', dealt: 'deal', forgave: 'forgive', leaves: 'leaf', knives: 'knife', teeth: 'tooth', geese: 'goose', ran: 'run', rose: 'rise', hid: 'hide', fought: 'fight', mice: 'mouse', nobody: 'nobody', centimeters: 'centimetre', meters: 'metre', kilometers: 'kilometre', kilometer: 'kilometre', kilograms: 'kilogram', meter: 'metre', centimeter: 'centimetre', color: 'colour', colors: 'colour', colorful: 'colourful', favorite: 'favourite', neighbor: 'neighbour', center: 'centre', meters: 'metre', liters: 'litre', gray: 'grey', traveled: 'travel', travelers: 'traveller', traveler: 'traveller', behavior: 'behaviour', jewelry: 'jewellery', math: 'maths', organisation: 'organization', anymore: 'any more', toward: 'towards', percent: 'per cent', realize: 'realise', realized: 'realise', recognize: 'recognise', analyze: 'analyse', analyzed: 'analyse', analyzing: 'analyse', colored: 'coloured', favor: 'favour', favors: 'favour', neighborhood: 'neighbourhood', neighborhoods: 'neighbourhood', tire: 'tyre', tires: 'tyre', centered: 'centre', centers: 'centre', defense: 'defence', inquiry: 'enquiry', inquiries: 'enquiry', flavor: 'flavour', flavors: 'flavour', fulfill: 'fulfil', fulfilled: 'fulfil', harbor: 'harbour', harbors: 'harbour', honor: 'honour', honored: 'honour', honors: 'honour', humor: 'humour', judgment: 'judgement', judgments: 'judgement', labor: 'labour', license: 'licence', licenses: 'licence', liter: 'litre', offense: 'offence', offenses: 'offence', favored: 'favour', favoring: 'favour' };
 function levelOf(tok) {
@@ -56,7 +56,7 @@ Object.entries(EI.MS).forEach(([id, M]) => {
   if (M.tell) {   // the one-minute retelling: short, easy, every line translated
     const n = M.tell.map(o => o.plain).join(' ').split(/\s+/).length; if (M.tell.length < 4 || M.tell.length > 8 || n < 40 || n > 95) E(id, 'retelling: needs 4–8 sentences and 40–95 words, has ' + M.tell.length + ' and ' + n);
     M.tell.forEach(o => { if (!o.vi) E(id, 'retelling: line without Vietnamese: ' + o.plain); else if (o.plain.split(/\s+/).length > 24) E(id, 'retelling: sentence too long: ' + o.plain); else if (!/[.?!…]”?$/.test(o.plain)) E(id, 'retelling: no full stop: ' + o.plain); });
-  } else if (!id.startsWith('car-')) E(id, 'no one-minute retelling (data/tells-<level>.js)');
+  } else E(id, 'no one-minute retelling (data/tells-<level>.js)');
   if (M.ev && (M.ev.length < 4 || new Set(M.ev).size !== M.ev.length)) E(id, 'ev: needs 4–6 different events');
   if (M.fix) segCheck(id, M.fix, 3);
   if (M.fix && EI.rById(id)) {   // [wrong|right|…]: in most pairs the story itself says the right word more often; the other way round in many = the order is swapped
@@ -92,7 +92,7 @@ EI.R.forEach(r => { if (!EI.MS[r.id]) E(r.id, 'no practice task: add a block to 
     if (p.la != null && !(p.la >= -90 && p.la <= 90 && p.lo >= -180 && p.lo <= 180)) E('place ' + p.name, 'wrong latitude or longitude');
     for (const id of p.ids) { if (!EI.rById(id)) E('place ' + p.name, 'unknown reading ' + id); if (at[id]) E(id, 'is in two places: ' + at[id] + ', ' + p.name); at[id] = p.name; }
   }
-  EI.R.filter(r => r.level !== 'CAREER' && !at[r.id]).forEach(r => E(r.id, 'has no place on the story map (add it to data/places.js)'));
+  EI.R.filter(r => !at[r.id]).forEach(r => E(r.id, 'has no place on the story map (add it to data/places.js)'));
   console.log('MAP\n  ' + EI.PL.length + ' places');
 }
 
@@ -139,11 +139,11 @@ for (const e of wl) {
   if (!e.exVi) E(e.w, 'missing Vietnamese translation of the example: add it to data/ex-vi-' + e.level.toLowerCase() + '.js');
   if (new RegExp('\\b' + e.hw + '\\b', 'i').test(e.def)) Wn(e.w, 'definition uses the word itself');
   const ro = (IRR[e.hw] && REF[IRR[e.hw]] && !(REF[e.hw] || {})[e.pos.split(',')[0].trim()] ? REF[IRR[e.hw]] : REF[e.hw] || REF[IRR[e.hw]]), poss = e.pos.split(',').map(x => x.trim());
-  if (e.level === 'CAREER') { /* job words: no CEFR level to compare */ }
+  if (e.job) { /* job words: no CEFR level to compare */ }
   else if (!ro) Wn(e.w, 'not found in the CEFR reference list');
   else if (!poss.some(p => ro[p] === e.level)) Wn(e.w, 'level in data is ' + e.level + ' (' + e.pos + ') but the reference list says ' + JSON.stringify(ro));
   const hard = e.def.replace(/\b[A-Z][a-z]+/g, (m, i) => i ? '' : m).toLowerCase().match(/[a-z]+/g).filter(x => { const l = levelOf(x); return !l || RANK[l] > RANK[e.level]; });
-  if (hard.length) Wn(e.w, 'definition has words above ' + e.level + ': ' + [...new Set(hard)].join(', '));
+  if (hard.length && !e.job) Wn(e.w, 'definition has words above ' + e.level + ': ' + [...new Set(hard)].join(', '));
   if (!e.rids.length) Wn(e.w, 'is not a marked target in any reading');
 }
 console.log('  ' + wl.length + ' words checked');
@@ -188,7 +188,7 @@ const rows = [];
 for (const r of EI.R) {
   if (only && r.id !== only) continue;
   console.log(' ' + r.id + '  ' + r.title);
-  const [lo0, hi] = (r.pass === 3 && LEN3[r.level]) || LEN[r.level], lo = r.pass === 2 ? { A2: 590, B1: 650, B2: 700 }[r.level] || lo0 : lo0;   // Pass 2 may be shorter since v0.46
+  const [lo0, hi] = r.job ? JOB : (r.pass === 3 && LEN3[r.level]) || LEN[r.level], lo = r.job ? lo0 : r.pass === 2 ? { A2: 590, B1: 650, B2: 700 }[r.level] || lo0 : lo0;   // Pass 2 may be shorter since v0.46
   if (r.wc < lo || r.wc > hi) Wn(r.id, 'length ' + r.wc + ' words, guide for ' + r.level + ' is ' + lo + '–' + hi);
   if (!r.sources || !r.sources.length) E(r.id, 'needs at least one source');
   if (!r.verified) E(r.id, 'missing verified date');
@@ -197,7 +197,7 @@ for (const r of EI.R) {
   const occ = {}, sents = {};
   let tgTok = 0; const above = {}, unknown = {}; let aboveN = 0, wordsN = 0; const glossCount = {};
   r.S.forEach(o => {
-    { const n = o.plain.split(/\s+/).filter(w => /[\p{L}\d]/u.test(w)).length, mx = { A2: 24, B1: 33 }[r.level]; if (mx && n > mx) Wn(r.id, 'a sentence of ' + n + ' words is too long for ' + r.level + ' (at most ' + mx + '): ' + o.plain.slice(0, 60) + '…'); }
+    { const n = o.plain.split(/\s+/).filter(w => /[\p{L}\d]/u.test(w)).length, mx = { A2: 24, B1: 33 }[r.level]; if (mx && n > mx && !r.job) Wn(r.id, 'a sentence of ' + n + ' words is too long for ' + r.level + ' (at most ' + mx + '): ' + o.plain.slice(0, 60) + '…'); }
     if (!o.vi) E(r.id, 'sentence without Vietnamese: ' + o.plain);
     if (o.vi && /[{}|]/.test(o.vi)) E(r.id, 'mark-up left in the Vietnamese: ' + o.vi);
     if (o.vi) { const V = (o.vi.match(/\d[\d.,]*\d|\d/g) || []).map(v => +v.replace(/\.(?=\d{3}(\D|$))/g, '').replace(',', '.')), yr = n => /^\d{2}00$/.test(n) && o.plain.includes(n + 's'), miss = (o.plain.match(/\d[\d,.]*\d|\d/g) || []).map(n => n.replace(/,/g, '')).filter(n => +n > 12 && !yr(n) && !V.includes(+n)); if (miss.length && !/mươi|mười|trăm|nghìn|ngàn/.test(o.vi)) Wn(r.id, 'number missing in the Vietnamese (' + miss.join(', ') + '): ' + o.plain); }
@@ -239,7 +239,7 @@ for (const r of EI.R) {
   const dens = tgTok / r.wc * 100, ab = aboveN / wordsN * 100;
   // topic words = glossed words that the story is about (used 3+ times); the rest are incidental
   const topicN = Object.values(glossCount).filter(n => n >= 3).reduce((a, b) => a + b, 0), inc = (aboveN - topicN) / wordsN * 100;
-  if (inc > 5) Wn(r.id, 'incidental above-level words are ' + inc.toFixed(1) + '% of the text (guide: under 5%)');
+  if (inc > 5 && !r.job) Wn(r.id, 'incidental above-level words are ' + inc.toFixed(1) + '% of the text (guide: under 5%)');
   if (only) console.log('  topic words (glossed, 3+ uses): ' + Object.keys(glossCount).filter(k => glossCount[k] >= 3).map(k => k + '×' + glossCount[k]).join(', '));
   rows.push([r.id, r.wc, r.targets.length, (r.targets.length / r.wc * 100).toFixed(1) + '%', dens.toFixed(1) + '%', r.targets.filter(w => occ[w] && sents[w].size >= 2).length + '/' + r.targets.length, ab.toFixed(1) + '%', inc.toFixed(1) + '%', Q.length + ' (' + parts.c + '/' + parts.w + '/' + parts.g + ')', r.est + ' min']);
   if (only) console.log('  above level (glossed unless noted): ' + Object.keys(above).join(', '));

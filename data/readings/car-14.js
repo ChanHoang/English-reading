@@ -1,4 +1,4 @@
-EI.words('CAREER', `
+EI.words('A2+job', `
 # ---- car-14 Introducing Yourself by Email
 introductory|adj|/ˌɪntrəˈdʌktəri/|written or said to introduce someone or something for the first time|I sent a short {introductory} email to the customer's quality team.|introductory email; introductory meeting; an introductory note|mang tính giới thiệu|3||introduce (v); introduction (n)
 recipient|n|/rɪˈsɪpiənt/|a person who receives something, for example an email or a letter|The subject line is the first thing the {recipient} sees.|the email recipient; recipients list; the recipient of|người nhận|3||receive (v)
@@ -18,10 +18,10 @@ jargon|n|/ˈdʒɑːrɡən/|special words used by a group of people that others f
 `);
 
 EI.reading({
-  id: 'car-14', level: 'CAREER', pass: 1, n: 14,
+  id: 'car-14', level: 'A2', job: 1, pass: 1, n: 61,
   title: 'Introducing Yourself by Email',
   image: { q: 'typing on laptop | laptop keyboard', auto: true },
-  topic: 'work', era: 'today', year: 2026, region: 'Vietnam / USA',
+  topic: 'work', era: 'today', year: null, region: 'Vietnam / USA',
   predict: { q: 'Theo các hướng dẫn viết email, phần nào của email giới thiệu là thứ đầu tiên người nhận nhìn thấy?', o: ['Dòng tiêu đề (subject line)', 'Chữ ký cuối thư', 'Tệp đính kèm'] },
   targets: ['introductory', 'recipient', 'salutation', 'regards', 'sincerely', 'inbox', 'proofread', 'cc', 'bcc', 'typo', 'etiquette', 'template', 'placeholder', 'referral', 'jargon'],
   text: [

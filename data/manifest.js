@@ -375,7 +375,7 @@ EI.files = [
   'data/readings/b1-p3-18.js',
   'data/readings/b1-p3-19.js',
   'data/readings/b1-p3-20.js',
-  // Career (v0.13: car-01..10; v0.14: car-11..20): readings and metrology words for work, introductions and job interviews, written from Kai's CV and the Samtec Metrology Programmer posting
+  // Work stories (v0.13, v0.14; from v1.11 inside A2 and B1, see DECISIONS.md §192): measuring, introductions and job interviews; from Kai's CV and the Samtec Metrology Programmer posting
   'data/readings/car-01.js',
   'data/readings/car-02.js',
   'data/readings/car-03.js',
@@ -633,6 +633,7 @@ EI.files = [
   'data/tells-a2.js',
   'data/tells-b1.js',
   'data/tells-b2.js',
+  'data/tells-job.js',
   'data/emails.js',
   'data/emails-b.js',
   'data/trails.js',
@@ -641,8 +642,7 @@ EI.files = [
   'data/themes.js',
   'data/sounds.js',
   'data/phrases.js',
-  'data/family.js', 'data/msop.js',
-  'data/fai.js', 'data/phrasal.js', 'data/orders.js', 'data/calls.js', 'data/mixups.js',
+  'data/family.js', 'data/phrasal.js', 'data/orders.js', 'data/calls.js', 'data/mixups.js',
   'data/numbers.js',
   'data/basic.js',
   'data/senses.js',

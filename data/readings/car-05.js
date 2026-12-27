@@ -1,4 +1,4 @@
-EI.words('CAREER', `
+EI.words('B1+job', `
 # ---- car-05 The First Article
 specification|n|/ˌspesɪfɪˈkeɪʃn/|a detailed description of what something must be, for example its size, material or performance|The customer {specification} asks for a gloss level on the top face.|meet the specification; customer specification; material specification|thông số kỹ thuật, yêu cầu kỹ thuật|3|Thường viết tắt spec.|specify (v); specific (adj)
 cavity|n|/ˈkævəti/|(here) the empty space inside a metal block that gives one plastic part its shape|This mold has four {cavities}, so each shot makes four parts.|a four-cavity mold; cavity number; cavity to cavity|lòng khuôn|3|Mỗi lòng khuôn có số riêng, khắc trên chi tiết.|
@@ -18,10 +18,10 @@ checklist|n|/ˈtʃeklɪst/|a list of things that you must check or do|Our FAI {c
 `);
 
 EI.reading({
-  id: 'car-05', level: 'CAREER', pass: 1, n: 5,
+  id: 'car-05', level: 'B1', job: 1, pass: 1, n: 56,
   title: 'The First Article',
   image: { q: 'micrometer measuring | micrometer', auto: true },
-  topic: 'work', era: 'today', year: 2026, region: 'Vietnam / USA',
+  topic: 'work', era: 'today', year: null, region: 'Vietnam / USA',
   predict: { q: 'Báo cáo FAI theo chuẩn AS9102 của ngành hàng không gồm mấy biểu mẫu (form)?', o: ['Ba', 'Một', 'Mười'] },
   targets: ['specification', 'cavity', 'tooling', 'dimension', 'deviation', 'shrinkage', 'warpage', 'nonconforming', 'discrepancy', 'conformance', 'ejector', 'verify', 'duplicate', 'resin', 'checklist'],
   text: [

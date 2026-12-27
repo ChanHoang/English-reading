@@ -1,4 +1,4 @@
-EI.words('CAREER', `
+EI.words('B1+job', `
 # ---- car-20 8D and the Five Whys
 containment|n|/kənˈteɪnmənt/|actions that stop a problem from spreading or from reaching the customer while the cause is still being found|{Containment} started the same day: every part in stock was checked.|containment action; quick containment; containment plan|sự khoanh vùng, ngăn chặn (lỗi)|3||contain (v)
 corrective|adj|/kəˈrektɪv/|meant to fix a problem and remove its cause|The {corrective} action was a new core pin and a change to the control plan.|corrective action; corrective measures|khắc phục|3||correct (v); correction (n)
@@ -18,7 +18,7 @@ chronic|adj|/ˈkrɑːnɪk/|(of a problem) lasting for a long time or coming back
 `);
 
 EI.reading({
-  id: 'car-20', level: 'CAREER', pass: 1, n: 20,
+  id: 'car-20', level: 'B1', job: 1, pass: 1, n: 65,
   title: '8D and the Five Whys',
   image: { q: 'fishbone diagram | cause and effect diagram', auto: true },
   topic: 'work', era: '1987–today', year: 1987, region: 'USA / Japan',

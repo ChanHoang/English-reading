@@ -1,4 +1,4 @@
-EI.words('CAREER', `
+EI.words('B1+job', `
 # ---- car-17 From T0 to T2: Mold Trials
 sprue|n|/spruː/|the channel through which hot plastic enters the closed metal shape from the machine; also the piece of plastic that stays in it|Cut the {sprue} off before you measure the part.|sprue bushing; cut the sprue; sprue mark|cuống phun (kênh dẫn nhựa chính)|3||
 vent|n, v|/vent/|(n) a very small opening that lets air out; (v) to let air or gas out|Without a {vent}, trapped air can burn the end of the part.|add a vent; vent depth; a blocked vent|(n) rãnh thoát khí; (v) thoát khí|2||venting (n)
@@ -18,10 +18,10 @@ defect|n|/ˈdiːfekt/|something wrong with a part that makes it not as good as i
 `);
 
 EI.reading({
-  id: 'car-17', level: 'CAREER', pass: 1, n: 17,
+  id: 'car-17', level: 'B1', job: 1, pass: 1, n: 62,
   title: 'From T0 to T2: Mold Trials',
   image: { q: 'injection molding machine', auto: true },
-  topic: 'engineering', era: 'today', year: 2026, region: 'any molding plant',
+  topic: 'engineering', era: 'today', year: null, region: 'any molding plant',
   predict: { q: 'Theo hướng dẫn của các hãng làm khuôn, mẫu thử khuôn nào thường là mẫu đầu tiên gửi cho khách hàng?', o: ['T1', 'T0', 'T3'] },
   targets: ['sprue', 'vent', 'texture', 'polish', 'cooling', 'shot', 'parting', 'streak', 'void', 'dent', 'debug', 'iteration', 'weld', 'shrink', 'defect'],
   text: [

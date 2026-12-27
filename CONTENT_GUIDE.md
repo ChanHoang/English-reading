@@ -109,6 +109,7 @@ EI.reading({
 > - Mọi từ mục tiêu của bài đều được học, hỏi và đưa vào lịch ôn (v0.10.6 bỏ cơ chế 10–12 từ trọng tâm của v0.10.5).
 > - **Từ v1.10 (`DECISIONS.md` §191): đọc tới cuối bài là đủ.** Đọc, nghe hoặc xem hết phim thì từ của bài vào lịch ôn; Grammar và Practice là phần làm thêm. Vì vậy chuyện phải tự đứng được: từ mục tiêu phải hiểu được ngay trong câu có nó, không chờ Learn words hay Practice giải thích.
 > - **Cấp A2 (từ v1.09, `DECISIONS.md` §190): không bắt gõ từ mới.** Learn words: chọn từ đã biết → kiểm tra nhanh bằng tai → từng nhóm năm từ: Look, Hear, Fill (bấm từ trong khung vào câu ví dụ), Build (ghép từ của nhóm trước từ các mảnh, `EI.bits`). Practice dùng khung từ thay cho ô gõ. Ôn: nghĩa → chọn từ → nghe rồi chọn → ghép → gõ có chữ cái đầu. Vì câu ví dụ được dùng để điền từ, nó phải chỉ hợp với một từ trong nhóm. Hai gạch đầu dòng dưới đây là cách của B1, B2 và của A2 khi chọn “Type from the start” trong Settings.
+> - **Bài ở chỗ làm (từ v1.11, `DECISIONS.md` §192):** 20 bài `car-…` thuộc A2 hoặc B1 với `job: 1`, từ khai báo bằng `EI.words('A2+job', …)` / `'B1+job'`. Bài có `job` được miễn giới hạn độ dài câu và tỉ lệ từ vượt cấp của cấp đó.
 > - Learn words chia từ của bài thành nhóm 5–6 từ (không chấm điểm): nhìn (hình, nghĩa, câu ví dụ), nghe rồi chọn đúng nghĩa, viết từ vào câu ví dụ; từ viết sai quay lại ở nhóm sau. Vì câu ví dụ của từ (`ex`) nay là bài viết, câu phải đủ rõ để đoán được từ khi biết nghĩa tiếng Việt và chữ cái đầu.
 > - Practice 11–18 câu: 4 câu hiểu bài (bỏ bớt câu đúng/sai trước) + 1 câu nghe chép; “The story with gaps” chỉ gồm các câu có chỗ trống, khoảng 4 chỗ mỗi câu hỏi, **gõ từ nhớ** (có chữ cái đầu, không có khung từ; đúng từ sai dạng được nửa điểm); tối đa 2 câu từ vựng; 4 câu về **chủ điểm ngữ pháp chính** của bài (`EI.mainGram`), ưu tiên câu phải gõ (gap, error, order) từ bài ngữ pháp đó.
 > - **Không để lộ đáp án bằng hình thức**: câu trả lời đúng không được dài hơn hẳn các câu sai (công cụ cảnh báo từ 1,4 lần); câu sai có một chi tiết cụ thể, nghe hợp lý, và sai theo bài. Trong các câu True or false của một cấp, khoảng một nửa phải là True. Câu đoán trước khi đọc cũng vậy: đáp án đúng không được thường xuyên là dòng dài nhất, các dòng sai phải nghe có lý. Công cụ cảnh báo khi cả cấp bị lệch.
@@ -215,7 +216,7 @@ n: 1776 · David Bushnell · build · small boat = In 1776, David Bushnell built
 ~ …
 ```
 
-- Bắt buộc với mọi bài ngoài Career: 4–8 câu, 40–95 từ, mỗi câu tối đa 24 từ, có dịch.
+- Bắt buộc với mọi bài: 4–8 câu, 40–95 từ, mỗi câu tối đa 24 từ, có dịch.
 - Là lời **kể miệng** cho một người bạn, không phải tóm tắt: câu ngắn, từ dễ (cả với bài B2), giữ một thì từ đầu tới cuối, kết bằng điều đáng nhớ. Chỉ dùng chi tiết có trong bài.
 - Dùng ở ba chỗ: lời kể mẫu sau Practice, bản dễ trước bài B1/B2, và One-minute stories.
 
@@ -227,7 +228,7 @@ n: 1776 · David Bushnell · build · small boat = In 1776, David Bushnell built
 
 ## 4d. Bản đồ chuyện (`data/places.js`)
 
-- Mỗi bài ngoài Career có tên trong **đúng một dòng**: `Tên nơi | vĩ độ | kinh độ | các mã bài`. Bài mới xảy ra ở nơi đã có thì thêm mã vào dòng đó. `check-content.js` báo lỗi khi thiếu hoặc trùng.
+- Mỗi bài có tên trong **đúng một dòng**: `Tên nơi | vĩ độ | kinh độ | các mã bài`. Bài mới xảy ra ở nơi đã có thì thêm mã vào dòng đó. `check-content.js` báo lỗi khi thiếu hoặc trùng.
 - Chọn nơi phần chính của chuyện xảy ra, theo nội dung bài. Chuyện ngoài Trái Đất để ở dòng `space`, chuyện không gắn với nơi nào ở `everywhere` (hai dòng này không có tọa độ).
 - `data/map.js` là đường viền đất liền (Natural Earth, phạm vi công cộng), do `tools/make-map.mjs` tạo; không sửa tay.
 

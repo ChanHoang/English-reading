@@ -1,4 +1,4 @@
-EI.words('CAREER', `
+EI.words('B1+job', `
 # ---- car-15 Presenting FAI Results
 verdict|n|/ˈvɜːrdɪkt/|a decision or an opinion that you give after you have checked something carefully|Give the {verdict} first: "T1 is not approved yet."|the final verdict; give a verdict; a clear verdict|kết luận, phán quyết|3|Nghĩa gốc: phán quyết của tòa.|
 findings|n|/ˈfaɪndɪŋz/|the information that you discover after a study or a check|Our main {findings} are three dimensions out of tolerance in cavity 2.|main findings; key findings; report your findings|các phát hiện, kết quả|3|Thường dùng số nhiều.|find (v)
@@ -18,10 +18,10 @@ rehearsal|n|/rɪˈhɜːrsl/|a practice of a talk or a show before the real one|O
 `);
 
 EI.reading({
-  id: 'car-15', level: 'CAREER', pass: 1, n: 15,
+  id: 'car-15', level: 'B1', job: 1, pass: 1, n: 60,
   title: 'Presenting FAI Results',
   image: { q: 'Pareto chart', auto: true },
-  topic: 'work', era: 'today', year: 2026, region: 'Vietnam',
+  topic: 'work', era: 'today', year: null, region: 'Vietnam',
   predict: { q: 'Theo nhiều hướng dẫn trình bày, khi báo cáo kết quả cho cấp quản lý, nên nói điều gì trước?', o: ['Kết luận chính', 'Toàn bộ dữ liệu theo thứ tự đo', 'Lịch sử dự án'] },
   targets: ['verdict', 'findings', 'presenter', 'appendix', 'rework', 'pareto', 'breakdown', 'readout', 'narrate', 'spotlight', 'scrap', 'yield', 'disposition', 'dashboard', 'rehearsal'],
   text: [

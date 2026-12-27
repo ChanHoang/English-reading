@@ -1,4 +1,4 @@
-EI.words('CAREER', `
+EI.words('B1+job', `
 # ---- car-03 Building a CMM Program
 coordinate|adj, n|/koʊˈɔːrdɪnət/|using numbers on lines X, Y and Z to show where a point is; also one of these numbers|A {coordinate} measuring machine finds the X, Y and Z position of each point.|coordinate measuring machine (CMM); coordinate system; X coordinate|(adj) thuộc tọa độ; (n) tọa độ|2|CMM = coordinate measuring machine (máy đo tọa độ).|coordinate (v) = điều phối (nghĩa khác)
 probe|n|/proʊb/|(here) the part of a measuring machine that touches the part to take a point|The {probe} touches the hole at eight points.|a touch probe; a scanning probe; probe head|đầu dò|2||
@@ -18,10 +18,10 @@ workpiece|n|/ˈwɜːrkpiːs/|a part that is being measured or made on a machine|
 `);
 
 EI.reading({
-  id: 'car-03', level: 'CAREER', pass: 1, n: 3,
+  id: 'car-03', level: 'B1', job: 1, pass: 1, n: 54,
   title: 'Building a CMM Program',
   image: { q: 'coordinate measuring machine', auto: true },
-  topic: 'engineering', era: 'today', year: 2026, region: 'Vietnam / Germany',
+  topic: 'engineering', era: 'today', year: null, region: 'Vietnam / Germany',
   predict: { q: 'Bước nào phải làm trước khi một chương trình CMM đo được bất kỳ kích thước nào?', o: ['Hiệu chuẩn đầu dò và dựng hệ tọa độ chi tiết', 'In báo cáo', 'Gửi kết quả cho khách hàng'] },
   targets: ['coordinate', 'probe', 'stylus', 'sphere', 'alignment', 'axis', 'nominal', 'clearance', 'collision', 'simulation', 'offline', 'granite', 'scanning', 'retract', 'workpiece'],
   text: [

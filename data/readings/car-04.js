@@ -1,4 +1,4 @@
-EI.words('CAREER', `
+EI.words('B1+job', `
 # ---- car-04 Reading the Print
 datum|n|/ˈdeɪtəm/|(here) an exact plane, line or point on a drawing that other sizes are measured from|{Datum} A is the flat bottom face of the part.|datum feature; datum reference frame; primary datum|chuẩn (chuẩn đo)|3|Số nhiều trong GD&T: datums.|
 tolerance|n|/ˈtɑːlərəns/|the amount that a size or shape may be different from the exact value and still be accepted|The {tolerance} on this diameter is only ±0.02 mm.|tight tolerance; out of tolerance; tolerance zone|dung sai|2|out of tolerance = ngoài dung sai. Nghĩa khác: sự khoan dung.|tolerate (v); tolerant (adj)
@@ -18,7 +18,7 @@ conform|v|/kənˈfɔːrm/|to match a rule or a standard|Every feature must {conf
 `);
 
 EI.reading({
-  id: 'car-04', level: 'CAREER', pass: 1, n: 4,
+  id: 'car-04', level: 'B1', job: 1, pass: 1, n: 55,
   title: 'Reading the Print: Datums and GD&T',
   image: { q: 'geometric dimensioning and tolerancing', auto: true },
   topic: 'engineering', era: 'today', year: 2018, region: 'USA / International',

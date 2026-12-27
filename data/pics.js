@@ -3073,7 +3073,7 @@ EI.pics('b797e3e5', {
   "mosque": "1f54c",
   "temple": "1f6d5|1f64f",
   "wind~v": "1f6e3|27b0|1f40d",
-  // CAREER
+  // work stories
   "metrology": "t-cmm|t-caliper",
   "dimensional": "t-dim|t-cmm",
   "inspection": "1f9d0|t-caliper|1f4cb",

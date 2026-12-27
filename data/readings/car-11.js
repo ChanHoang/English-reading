@@ -1,4 +1,4 @@
-EI.words('CAREER', `
+EI.words('A2+job', `
 # ---- car-11 Thirty Seconds: The Elevator Pitch
 elevator|n|/ˈelɪveɪtər/|a machine like a small room that carries people up and down in a building|An {elevator} ride from the bottom to the top of a building takes about thirty seconds.|take the elevator; elevator ride; elevator pitch|thang máy|1|Anh–Anh: lift. elevator pitch = phần tự giới thiệu ngắn khoảng 30 giây.|
 concise|adj|/kənˈsaɪs/|giving the important information in a few words|Keep your introduction {concise}: thirty seconds, not three minutes.|short and concise; a concise answer; be concise|ngắn gọn, súc tích|3||concisely (adv)
@@ -18,10 +18,10 @@ stopwatch|n|/ˈstɑːpwɑːtʃ/|a watch that you can start and stop to measure e
 `);
 
 EI.reading({
-  id: 'car-11', level: 'CAREER', pass: 1, n: 11,
+  id: 'car-11', level: 'A2', job: 1, pass: 1, n: 58,
   title: 'Thirty Seconds: The Elevator Pitch',
   image: { q: 'elevator doors | elevator lobby', auto: true },
-  topic: 'work', era: 'today', year: 2026, region: 'USA / Vietnam',
+  topic: 'work', era: 'today', year: null, region: 'USA / Vietnam',
   predict: { q: 'Một “elevator pitch” (phần tự giới thiệu ngắn) thường dài bao lâu?', o: ['Khoảng 30–60 giây', 'Khoảng 5 phút', 'Khoảng 15 phút'] },
   targets: ['elevator', 'concise', 'rehearse', 'tailor', 'takeaway', 'overview', 'accomplishment', 'fluent', 'filler', 'networking', 'verifiable', 'memorize', 'snapshot', 'succinct', 'stopwatch'],
   text: [

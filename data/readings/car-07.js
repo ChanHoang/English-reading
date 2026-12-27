@@ -1,4 +1,4 @@
-EI.words('CAREER', `
+EI.words('B1+job', `
 # ---- car-07 Cp, Cpk and the Control Chart
 capability|n|/ˌkeɪpəˈbɪləti/|(here) how well a process can make parts inside the allowed limits, shown by numbers such as Cp and Cpk|The customer asked for a {capability} study on five key dimensions.|process capability; capability study; capability index|năng lực (quá trình)|3||capable (adj)
 sigma|n|/ˈsɪɡmə/|(statistics) the Greek letter σ, a number that shows how much results spread around their average|If {sigma} gets smaller, the parts are more alike.|three sigma; six sigma; sigma level|sigma (độ lệch chuẩn)|3|σ = standard deviation (độ lệch chuẩn).|
@@ -18,7 +18,7 @@ tighten|v|/ˈtaɪtn/|to make something tighter, or a rule harder to meet|The cus
 `);
 
 EI.reading({
-  id: 'car-07', level: 'CAREER', pass: 1, n: 7,
+  id: 'car-07', level: 'B1', job: 1, pass: 1, n: 58,
   title: 'Cp, Cpk and the Control Chart',
   image: { file: 'Control Chart (tr).png' },
   topic: 'science', era: '1924–today', year: 1924, region: 'USA',

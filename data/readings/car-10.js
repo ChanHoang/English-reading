@@ -1,4 +1,4 @@
-EI.words('CAREER', `
+EI.words('A2+job', `
 # ---- car-10 Customers, Operators and Support Tickets
 stakeholder|n|/ˈsteɪkhoʊldər/|a person or group who is affected by a project or has an interest in its result|Before writing the program, talk to every {stakeholder}: design, tooling and production.|key stakeholder; stakeholder meeting; involve stakeholders|bên liên quan|3||
 ticket|n|/ˈtɪkɪt/|(here) a written request for help, kept in a system until the problem is solved|The operator opened a {ticket} because the program stopped at feature 12.|support ticket; open a ticket; close a ticket|phiếu yêu cầu (hỗ trợ)|2|Nghĩa thường: vé.|
@@ -18,10 +18,10 @@ calibrate|v|/ˈkælɪbreɪt/|to check a measuring tool against a known standard 
 `);
 
 EI.reading({
-  id: 'car-10', level: 'CAREER', pass: 1, n: 10,
+  id: 'car-10', level: 'A2', job: 1, pass: 1, n: 57,
   title: 'Customers, Operators and Support Tickets',
   image: { q: 'help desk | customer service desk', auto: true },
-  topic: 'work', era: 'today', year: 2026, region: 'Vietnam / USA',
+  topic: 'work', era: 'today', year: null, region: 'Vietnam / USA',
   predict: { q: 'Khi khách hàng báo một kích thước ngoài dung sai mà bạn đo lại thấy đạt, việc đầu tiên nên làm là gì?', o: ['So sánh phương pháp đo của hai bên', 'Trả lời ngay là khách hàng sai', 'Không trả lời'] },
   targets: ['stakeholder', 'ticket', 'consumable', 'escalate', 'workaround', 'downtime', 'concession', 'notify', 'courteous', 'responsive', 'inventory', 'onboarding', 'trainee', 'recap', 'calibrate'],
   text: [

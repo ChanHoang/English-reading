@@ -1,4 +1,4 @@
-EI.words('CAREER', `
+EI.words('B1+job', `
 # ---- car-18 PPAP: Proving the Process
 submission|n|/səbˈmɪʃn/|the act of giving a document or a set of documents to someone for a decision; also the documents themselves|The customer asked for a Level 3 {submission}.|PPAP submission; submission level; a late submission|việc nộp hồ sơ; bộ hồ sơ nộp|3||submit (v)
 warrant|n|/ˈwɔːrənt/|(here) a signed paper in which a supplier promises that something is true|The {warrant} is signed by the supplier and approved by the customer.|Part Submission Warrant (PSW); sign the warrant|giấy cam kết, bản bảo đảm|3|Nghĩa khác: lệnh (của tòa án).|
@@ -18,7 +18,7 @@ manual|n|/ˈmænjuəl/|a book that tells you how to do something or how to use s
 `);
 
 EI.reading({
-  id: 'car-18', level: 'CAREER', pass: 1, n: 18,
+  id: 'car-18', level: 'B1', job: 1, pass: 1, n: 63,
   title: 'PPAP: Proving the Process',
   image: { q: 'process flowchart', auto: true },
   topic: 'work', era: '1993–today', year: 1993, region: 'USA / worldwide',

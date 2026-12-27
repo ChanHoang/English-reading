@@ -1,4 +1,4 @@
-EI.words('CAREER', `
+EI.words('B1+job', `
 # ---- car-06 Can We Trust the Gauge?
 gauge|n|/ɡeɪdʒ/|a tool or machine for measuring something|A pin {gauge} checks a hole quickly on the production line.|pin gauge; height gauge; gauge study|dụng cụ đo, dưỡng đo|2|Mỹ cũng viết gage, nhất là trong “Gage R&R”.|gauge (v)
 repeatability|n|/rɪˌpiːtəˈbɪləti/|how close the results are when the same person measures the same part many times with the same tool|Poor {repeatability} usually points to the gauge or the fixture.|equipment repeatability; check repeatability; repeatability study|độ lặp lại|3|Trong Gage R&R gọi là equipment variation (EV).|repeat (v); repeatable (adj)
@@ -18,10 +18,10 @@ repeatable|adj|/rɪˈpiːtəbl/|giving the same result when done again in the sa
 `);
 
 EI.reading({
-  id: 'car-06', level: 'CAREER', pass: 1, n: 6,
+  id: 'car-06', level: 'B1', job: 1, pass: 1, n: 57,
   title: 'Can We Trust the Gauge? Gage R&R',
   image: { q: 'micrometer', auto: true },
-  topic: 'science', era: 'today', year: 2026, region: 'USA / International',
+  topic: 'science', era: 'today', year: null, region: 'USA / International',
   predict: { q: 'Theo tiêu chí AIAG thường dùng, %GRR bao nhiêu thì hệ thống đo được coi là chấp nhận được?', o: ['Dưới 10%', 'Dưới 50%', 'Trên 30%'] },
   targets: ['gauge', 'repeatability', 'reproducibility', 'appraiser', 'variance', 'linearity', 'calibration', 'traceability', 'randomize', 'validate', 'decimal', 'increment', 'spreadsheet', 'percent', 'repeatable'],
   text: [

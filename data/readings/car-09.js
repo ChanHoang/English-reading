@@ -1,4 +1,4 @@
-EI.words('CAREER', `
+EI.words('A2+job', `
 # ---- car-09 The Interview
 interviewer|n|/ˈɪntərvjuːər/|the person who asks the questions in a job interview|The {interviewer} asked me to explain a CMM program I had written.|the interviewer asks; a technical interviewer; thank the interviewer|người phỏng vấn|2||interview (n, v); interviewee (n)
 recruiter|n|/rɪˈkruːtər/|a person whose job is to find people for jobs in a company|The {recruiter} called me first to check my English and my experience.|a company recruiter; talk to a recruiter; recruiter call|chuyên viên tuyển dụng|2||recruit (v)
@@ -18,10 +18,10 @@ adaptable|adj|/əˈdæptəbl/|able to change your ideas or ways of working when 
 `);
 
 EI.reading({
-  id: 'car-09', level: 'CAREER', pass: 1, n: 9,
+  id: 'car-09', level: 'A2', job: 1, pass: 1, n: 56,
   title: 'The Interview',
   image: { file: 'Interviewees queueing for social worker interview at Xibeiwang Town (20220914080525).jpg' },
-  topic: 'work', era: 'today', year: 2026, region: 'USA / Vietnam',
+  topic: 'work', era: 'today', year: null, region: 'USA / Vietnam',
   predict: { q: 'Tin tuyển dụng Metrology Programmer của Samtec ghi mong muốn bao nhiêu năm kinh nghiệm đo lường?', o: ['6 năm trở lên', '1 năm', 'Không yêu cầu'] },
   targets: ['interviewer', 'recruiter', 'troubleshoot', 'urgency', 'motivated', 'curiosity', 'prioritize', 'onsite', 'collaborate', 'mentor', 'relocate', 'multitask', 'proficient', 'versatile', 'adaptable'],
   text: [

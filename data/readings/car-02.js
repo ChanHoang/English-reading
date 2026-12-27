@@ -1,4 +1,4 @@
-EI.words('CAREER', `
+EI.words('B1+job', `
 # ---- car-02 From Apprentice to Engineer
 vocational|adj|/voʊˈkeɪʃənl/|connected with the skills you need for a particular job|I studied at a {vocational} college before I went to university.|vocational training; a vocational school; vocational education|thuộc dạy nghề, hướng nghiệp|3||vocation (n)
 dual|adj|/ˈduːəl/|having two parts or two uses|In {dual} training, you learn at a company and at a school at the same time.|dual training; a dual system; dual purpose|kép, hai phần|2|dual vocational training = đào tạo nghề kép (doanh nghiệp + trường).|
@@ -18,10 +18,10 @@ tuition|n|/tuˈɪʃn/|the money you pay to study at a school or university|Appre
 `);
 
 EI.reading({
-  id: 'car-02', level: 'CAREER', pass: 1, n: 2,
+  id: 'car-02', level: 'B1', job: 1, pass: 1, n: 53,
   title: 'From Apprentice to Engineer',
   image: { q: 'machinist lathe | lathe operator', auto: true },
-  topic: 'work', era: '2019–2026', year: 2026, region: 'Vietnam',
+  topic: 'work', era: '2019–2026', year: null, region: 'Vietnam',
   predict: { q: 'Trong chương trình học nghề kép của Đức tại Bosch Việt Nam, học viên học thực hành ở đâu là chủ yếu?', o: ['Tại trung tâm đào tạo của doanh nghiệp', 'Hoàn toàn ở trường', 'Học trực tuyến ở nhà'] },
   targets: ['vocational', 'dual', 'machining', 'assembly', 'diploma', 'bachelor', 'semester', 'enroll', 'transcript', 'lathe', 'milling', 'theoretical', 'graduation', 'chamber', 'tuition'],
   text: [

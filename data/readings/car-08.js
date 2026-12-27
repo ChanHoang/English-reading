@@ -1,4 +1,4 @@
-EI.words('CAREER', `
+EI.words('B1+job', `
 # ---- car-08 Measuring with Light
 optical|adj|/ˈɑːptɪkl/|connected with light or seeing|An {optical} measuring machine uses a camera instead of a touch probe.|optical measurement; optical comparator; optical system|thuộc quang học|2||optics (n)
 magnification|n|/ˌmæɡnɪfɪˈkeɪʃn/|making something look bigger than it really is; the amount by which it looks bigger|At high {magnification}, a 0.1 mm edge fills the screen.|high magnification; 10x magnification; change the magnification|độ phóng đại|3||magnify (v)
@@ -18,10 +18,10 @@ coaxial|adj|/koʊˈæksiəl/|(of light) shining along the same line as the camer
 `);
 
 EI.reading({
-  id: 'car-08', level: 'CAREER', pass: 1, n: 8,
+  id: 'car-08', level: 'B1', job: 1, pass: 1, n: 59,
   title: 'Measuring with Light',
   image: { q: 'optical comparator', auto: true },
-  topic: 'engineering', era: 'today', year: 2026, region: 'USA / Japan / Vietnam',
+  topic: 'engineering', era: 'today', year: null, region: 'USA / Japan / Vietnam',
   predict: { q: 'Với một chi tiết nhựa mỏng, phẳng, loại đèn nào thường cho đường biên rõ nhất khi đo trên máy đo hình ảnh?', o: ['Đèn nền chiếu từ dưới lên (backlight)', 'Đèn phòng thông thường', 'Không cần đèn'] },
   targets: ['optical', 'magnification', 'illumination', 'pixel', 'contour', 'backlight', 'silhouette', 'zoom', 'reflective', 'transparent', 'telecentric', 'glare', 'camera', 'comparator', 'coaxial'],
   text: [

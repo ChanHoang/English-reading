@@ -1,4 +1,4 @@
-EI.words('CAREER', `
+EI.words('B1+job', `
 # ---- car-16 Hand Tools on the Bench
 caliper|n|/ˈkælɪpər/|a measuring tool with two parts that close on an object to measure how wide it is, the size of a hole, or how deep something is|A digital {caliper} reads to 0.01 mm.|a digital caliper; vernier caliper; dial caliper|thước cặp|2|Thường dùng số nhiều: calipers.|
 micrometer|n|/maɪˈkrɑːmɪtər/|a tool that measures small sizes very exactly: you turn one part, and one end moves forward very slowly|Use a {micrometer} when a caliper is not exact enough.|outside micrometer; digital micrometer; a 0–25 mm micrometer|panme|3|Khác micrometre/micron (đơn vị µm).|
@@ -18,10 +18,10 @@ analog|adj|/ˈænəlɔːɡ/|showing a value with a needle or with lines and mark
 `);
 
 EI.reading({
-  id: 'car-16', level: 'CAREER', pass: 1, n: 16,
+  id: 'car-16', level: 'B1', job: 1, pass: 1, n: 61,
   title: 'Hand Tools on the Bench',
   image: { q: 'vernier caliper', auto: true },
-  topic: 'engineering', era: 'today', year: 2026, region: 'any workshop',
+  topic: 'engineering', era: 'today', year: null, region: 'any workshop',
   predict: { q: 'Với chốt đo lỗ (pin gauge), khi nào lỗ được coi là đạt dung sai?', o: ['Chốt “go” vào được và chốt “no-go” không vào được', 'Cả hai chốt đều vào được', 'Cả hai chốt đều không vào được'] },
   targets: ['caliper', 'micrometer', 'vernier', 'anvil', 'spindle', 'ratchet', 'thimble', 'jaw', 'parallax', 'burr', 'plug', 'slider', 'knob', 'clamp', 'analog'],
   text: [

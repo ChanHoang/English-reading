@@ -1608,3 +1608,10 @@ Yêu cầu của chủ dự án và cách làm:
 
 - Đã làm: a2-p1-48 … a2-p1-54 (hết A2 · Pass 1) và a2-p2-01 … a2-p2-03. Không bỏ bài nào.
 - Người thật còn sống trong bài về buổi hòa nhạc ở Cologne chỉ hiện từ phía sau. Bài về vỏ hộp trơn chỉ vẽ một chiếc hộp xanh không nhãn, không vẽ điếu thuốc. Bài về tàu siêu tốc vẽ đoàn tàu đơn giản, không có biểu tượng của hãng.
+
+## 188. v1.07: phim vẽ đợt 4 trong 50 bài (2026-12-27)
+
+- Đã làm: a2-p2-04 … a2-p2-13. Không bỏ bài nào.
+- Người còn sống chỉ vẽ từ phía sau: Muhammad Yunus, Michael Bates. Hai nhà khoa học trong bài về nhện chỉ hiện bàn tay.
+- Bài về chữ Cherokee dùng nét chữ thật (85 ký hiệu của bảng Unicode, vẽ thành đường nét từ Noto Sans Cherokee, giấy phép SIL OFL). Trên các tờ giấy, ký hiệu xếp ngẫu nhiên và phim có ghi chú điều này.
+- Bài về chín thợ mỏ: cả chín người được cứu; phim bỏ đoạn viết thư cho gia đình và buộc dây vào nhau.

@@ -282,3 +282,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v0.99** (2026-12-27): tốc độ đọc có thêm 0,8× và 0,9×, bỏ 0,5× (`DECISIONS.md` §180).
 - **v1.00** (2026-12-27): phim vẽ trong trang, bài thử đầu tiên ở “One Man Inside a Wooden Egg”: dùng giọng đọc và câu của bài, bấm được vào từ, tắt bật phụ đề và tiếng nền (`DECISIONS.md` §181).
 - **v1.01** (2026-12-27): thêm năm phim vẽ: The Red Face You Cannot Hide, The Golden City Made of Mud, The Button That Nobody Pressed, The Palace Made of Plywood, The Machine That Said the Boy Was Awake (`DECISIONS.md` §182).
+- **v1.02** (2026-12-27): thêm năm phim vẽ: The Lost Hammer, The Olympic Race With a Car, a Dog and Some Apples, The Year February Had 30 Days, A Hall Named After an Insect, The Dog Walk That Gave Us Velcro (`DECISIONS.md` §183).

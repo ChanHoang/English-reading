@@ -1571,3 +1571,11 @@ Yêu cầu của chủ dự án và cách làm:
 - `js/film.js` có thêm nhân vật dùng chung (`person`, `bust`) và cách canh hình theo từng từ đang đọc (`sl.w`), nên phim sau làm nhanh hơn.
 - Không vẽ mặt Don Eyles (người thật); hai phi hành gia không xuất hiện mặt. Darwin, Caillié, Aserinsky, Henry Cobb chỉ là hình người minh họa, ghi rõ trong ghi chú dưới phim.
 - Bài kế tiếp nếu làm tiếp: từ a2-p1-11 (The Lost Hammer).
+
+## 183. v1.02: thêm năm phim vẽ nữa (2026-12-27)
+
+- Chủ dự án: “làm tiếp 5 bài”. Đi tiếp từ a2-p1-11, bài nào không hợp thì bỏ qua.
+- Đã làm: a2-p1-11 (The Lost Hammer), a2-p1-13 (The Olympic Race With a Car, a Dog and Some Apples), a2-p1-14 (The Year February Had 30 Days), a2-p1-15 (A Hall Named After an Insect), a2-p1-16 (The Dog Walk That Gave Us Velcro).
+- **Bỏ qua a2-p1-12** (The Doctor Who Asked Doctors to Wash Their Hands): chuyện xoay quanh các bà mẹ tử vong và việc mổ tử thi, trái với quy định không vẽ cảnh thương vong (`CONTENT_GUIDE.md` mục 4e).
+- Cuộc đua năm 1904 vẽ không có máu hay vết thương; phần William Garcia bị thương nặng không đưa vào phim.
+- Bài kế tiếp nếu làm tiếp: từ a2-p1-17 (The City in the Green Forest).

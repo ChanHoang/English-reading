@@ -33,10 +33,11 @@ const SK = ['#e6b48a', '#c98a5a', '#8a5636', '#5f3a26'];
 function person(x, y, s, o = {}) {
   save(() => {
     X.translate(x, y); X.scale(o.flip ? -s : s, s); if (o.rot) X.rotate(o.rot);
-    const sk = o.skin || SK[0], top = o.top || '#3a5eac', leg = o.leg || '#2b2a4f', shoe = o.shoe || '#1d1833', w = o.walk, sit = o.sit, hip = sit ? -100 : -140 + (w != null ? Math.abs(cos(w)) * -5 : 0), hd = o.hd || 0;
+    const sk = o.skin || SK[0], top = o.top || '#3a5eac', leg = o.leg || '#2b2a4f', shoe = o.shoe || '#1d1833', shorts = o.shorts || (leg === sk ? '#2b2a4f' : 0), w = o.walk, sit = o.sit, hip = sit ? -100 : -140 + (w != null ? Math.abs(cos(w)) * -5 : 0), hd = o.hd || 0;
     const f1 = sit ? [62, 0] : w != null ? [sin(w) * 40, -Math.max(0, cos(w)) * 16] : [17, 0], f2 = sit ? [48, 0] : w != null ? [-sin(w) * 40, -Math.max(0, -cos(w)) * 16] : [-17, 0], sw = w != null ? sin(w) * 34 : 0;
     const far = o.la || [w != null ? 12 + sw : sit ? 46 : -44, sit ? -92 : -134], near = o.ra || [w != null ? 6 - sw : sit ? 52 : 44, sit ? -96 : -134], dk = 'rgba(20,14,50,.2)', d = sit ? -140 : -140 - hip;
-    const lg = (f, dim) => { limb(sit ? 4 : f[0] > 0 && w == null ? 12 : w == null ? -12 : 0, hip + 2, f[0], f[1] - 8, sit || w != null ? 68 : 65.6, sit || w != null ? 70 : 65.6, sit || w != null ? -1 : f[0] > 0 ? -1 : 1, leg, 25); ln([[f[0] - 3, f[1] - 5], [f[0] + 17, f[1] - 5]], shoe, 13); };
+    const lg = (f, dim) => { limb(sit ? 4 : f[0] > 0 && w == null ? 12 : w == null ? -12 : 0, hip + 2, f[0], f[1] - 8, sit || w != null ? 68 : 65.6, sit || w != null ? 70 : 65.6, sit || w != null ? -1 : f[0] > 0 ? -1 : 1, leg, 25); if (shorts) { const hx = sit ? 4 : f[0] > 0 && w == null ? 12 : w == null ? -12 : 0, hy = hip + 2, l1 = sit || w != null ? 68 : 65.6, l2 = sit || w != null ? 70 : 65.6, dx = f[0] - hx, dy = f[1] - 8 - hy, q = Math.min(l1 + l2 - .5, Math.hypot(dx, dy)), b = Math.atan2(dy, dx) + Math.acos(cl((l1 * l1 + q * q - l2 * l2) / (2 * l1 * q), -1, 1)) * (sit || w != null || f[0] > 0 ? -1 : 1); ln([[hx, hy], [hx + cos(b) * l1 * .62, hy + sin(b) * l1 * .62]], shorts, 33); }   // bare legs: shorts on top
+      ln([[f[0] - 3, f[1] - 5], [f[0] + 17, f[1] - 5]], shoe, 13); };
     if (!o.robe) { lg(f2); lg(f1); } else { ln([[f2[0] - 3, f2[1] - 5], [f2[0] + 15, f2[1] - 5]], shoe, 12); ln([[f1[0] - 3, f1[1] - 5], [f1[0] + 15, f1[1] - 5]], shoe, 12); }
     const Y0 = hip - 96;   // shoulders
     limb(-24, Y0 + 14, far[0], far[1], 54, 54, o.lb || -1, top, 20); limb(-24, Y0 + 14, far[0], far[1], 54, 54, o.lb || -1, dk, 20); el(far[0], far[1], 11, 11, sk);
@@ -52,7 +53,7 @@ function person(x, y, s, o = {}) {
       if (o.hs !== 'none') P(`M-31 ${hy + 2} C-36 ${hy - 30} -16 ${hy - 40} 2 ${hy - 40} C22 ${hy - 40} 36 ${hy - 26} 31 ${hy - 4} C24 ${hy - 14} 20 ${hy - 20} 8 ${hy - 19} C-6 ${hy - 18} -20 ${hy - 18} -24 ${hy - 6}Z`, hc);
       if (o.glasses) { el(lk + 9, hy - 1, 9, 8, null, INK, 2.4); el(lk - 10, hy - 1, 9, 8, null, INK, 2.4); ln([[lk - 1, hy - 1], [lk, hy - 1]], INK, 2.4); }
       if (o.turban) { P(`M-36 ${hy - 8} C-40 ${hy - 44} -14 ${hy - 56} 4 ${hy - 54} C30 ${hy - 52} 42 ${hy - 32} 36 ${hy - 8} C14 ${hy - 20} -14 ${hy - 20} -36 ${hy - 8}Z`, o.turban); ln([[-32, hy - 18], [6, hy - 34], [34, hy - 20]], 'rgba(60,40,20,.22)', 4); ln([[-26, hy - 34], [10, hy - 46]], 'rgba(60,40,20,.22)', 4); P(`M-34 ${hy - 10} C-44 ${hy + 10} -40 ${hy + 40} -30 ${hy + 50} L-18 ${hy + 46} C-28 ${hy + 26} -30 ${hy + 8} -26 ${hy - 8}Z`, o.turban); }
-      if (o.cap) { P(`M-34 ${hy - 14} C-40 ${hy - 46} 30 ${hy - 52} 38 ${hy - 26} L32 ${hy - 12} C10 ${hy - 20} -14 ${hy - 20} -34 ${hy - 14}Z`, o.cap); P(`M-6 ${hy - 17} C14 ${hy - 20} 34 ${hy - 16} 46 ${hy - 8} C30 ${hy - 6} 10 ${hy - 8} -6 ${hy - 11}Z`, '#14122e'); el(8, hy - 32, 6, 6, '#e8c04a'); } });
+      if (o.cap) { P(`M-34 ${hy - 14} C-40 ${hy - 46} 30 ${hy - 52} 38 ${hy - 26} L32 ${hy - 12} C10 ${hy - 20} -14 ${hy - 20} -34 ${hy - 14}Z`, o.cap); P(`M-6 ${hy - 17} C14 ${hy - 20} 34 ${hy - 16} 46 ${hy - 8} C30 ${hy - 6} 10 ${hy - 8} -6 ${hy - 11}Z`, '#14122e'); if (o.badge !== 0) el(8, hy - 32, 6, 6, '#e8c04a'); } });
     limb(24, Y0 + 14, near[0], near[1], 54, 54, o.rb || 1, top, 20); el(near[0], near[1], 11, 11, sk); if (o.hold) o.hold(near[0], near[1]);
   });
 }

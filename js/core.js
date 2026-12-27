@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v1.01';
+EI.VERSION = 'v1.02';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -1165,7 +1165,7 @@ EI.SYNC_URL = 'https://ei-sync.chanhoang226.workers.dev';   // the deployed Work
 })();
 
 /* ---------- recorded AI voice: file name for a text (same function in tools/audio-items.js) ---------- */
-EI.FILMS = ['a2-p1-02', 'a2-p1-05', 'a2-p1-06', 'a2-p1-07', 'a2-p1-09', 'a2-p1-10'];   // stories with a film drawn in the page: data/films/<id>.js, played by js/film.js
+EI.FILMS = ['a2-p1-02', 'a2-p1-05', 'a2-p1-06', 'a2-p1-07', 'a2-p1-09', 'a2-p1-10', 'a2-p1-11', 'a2-p1-13', 'a2-p1-14', 'a2-p1-15', 'a2-p1-16'];   // stories with a film drawn in the page: data/films/<id>.js, played by js/film.js
 EI.audioKey = str => {   // cyrb53 hash, base 36
   let h1 = 0xdeadbeef, h2 = 0x41c6ce57;
   for (let i = 0, ch; i < str.length; i++) { ch = str.charCodeAt(i); h1 = Math.imul(h1 ^ ch, 2654435761); h2 = Math.imul(h2 ^ ch, 1597334677); }

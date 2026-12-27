@@ -1692,3 +1692,10 @@ Chủ dự án thường không làm hết các bước, chủ yếu đọc bài
 - Từ tự mở nghĩa mà trả lời sai cũng quay lại cuối buổi.
 - Đã thử cho từ đúng ngay lần đầu tiến hai bậc: mô phỏng không cho lợi ích (26/60/100% so với 27/60/100% khi không có), nên bỏ.
 - Mô phỏng 120 ngày, mỗi ngày một chuyện, đúng 85%, có ôn trước bài: 15 từ mỗi ngày thì 60% số từ được nhớ lại ở ít nhất ba ngày; 20 từ thì 100%. Hai ngày một chuyện: 85% và 100%. Vì vậy mặc định đổi từ 15 thành 20 (thêm khoảng một phút). Đây là mô phỏng với giả định cố định, không phải số đo trên người học thật.
+
+## 193. v1.12: phim cho ba bài đầu còn thiếu (2026-12-28)
+
+Chủ dự án yêu cầu phim cho năm bài đầu. a2-p1-02 và 05 đã có; làm thêm a2-p1-01, 03, 04 (tổng 74 phim).
+- **01**: đồng hồ nhiệt có số cụ thể nhưng hình dạng lò và đồng hồ là tưởng tượng; hoa xanh trên đĩa là hoa tự vẽ, không theo mẫu của hãng.
+- **03**: không vẽ cá voi chết; câu nói chín con cá voi chết chỉ có hình đàn cá mờ dần dưới băng. Người của viện bảo tàng còn sống nên chỉ vẽ từ phía sau.
+- **04**: huy chương vẽ trơn, không theo mẫu thật. Phim giữ câu về thỏa thuận năm 1950 công nhận hai người tìm ra thuốc, để phần giải Nobel không gây hiểu sai; ghi chú của phim nhắc tới Elizabeth Bugie, người không có trong phim.

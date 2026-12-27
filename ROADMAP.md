@@ -288,3 +288,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v1.05** (2026-12-27): thêm mười phim vẽ, từ The Homework That Was Not Homework đến Eleven Days of Snow and Ice (`DECISIONS.md` §186).
 - **v1.06** (2026-12-27): thêm mười phim vẽ, hết A2 · Pass 1 và ba bài đầu của Pass 2 (`DECISIONS.md` §187).
 - **v1.07** (2026-12-27): thêm mười phim vẽ, từ The Glue That Did Not Hold đến Dinner in a Bottle (`DECISIONS.md` §188).
+- **v1.08** (2026-12-27): thêm mười phim vẽ, từ The Country That Said No to Plastic Bags đến Thirteen Empty Places (`DECISIONS.md` §189).

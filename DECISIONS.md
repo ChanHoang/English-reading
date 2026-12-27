@@ -1615,3 +1615,12 @@ Yêu cầu của chủ dự án và cách làm:
 - Người còn sống chỉ vẽ từ phía sau: Muhammad Yunus, Michael Bates. Hai nhà khoa học trong bài về nhện chỉ hiện bàn tay.
 - Bài về chữ Cherokee dùng nét chữ thật (85 ký hiệu của bảng Unicode, vẽ thành đường nét từ Noto Sans Cherokee, giấy phép SIL OFL). Trên các tờ giấy, ký hiệu xếp ngẫu nhiên và phim có ghi chú điều này.
 - Bài về chín thợ mỏ: cả chín người được cứu; phim bỏ đoạn viết thư cho gia đình và buộc dây vào nhau.
+
+## 189. v1.08: phim vẽ đợt 5, đủ 50 bài (2026-12-27)
+
+- Đã làm: a2-p2-14 … a2-p2-23. Không bỏ bài nào. Tổng cộng 71 bài có phim (21 bài trước đó và 50 bài lần này).
+- Người còn sống chỉ vẽ từ phía sau: Martin Cooper, Evelyn Glennie (có cảnh chỉ vẽ bàn tay, bàn chân).
+- Bài về Frankenstein: “sinh vật” là một cái bóng tự nghĩ ra, không dùng tạo hình của phim điện ảnh; bỏ câu nói về số người chết. Bài về Nam Cực dừng ở lúc đoàn Amundsen tới nơi, không kể đoạn cuối của đoàn Scott và chuyện những con chó.
+- Bài về vụ trộm ở bảo tàng: không vẽ lại bức tranh nào, chỉ có khung và mảng màu trơn; kẻ trộm chỉ là bóng người.
+- Bài về thư gửi bác sĩ: các cột và đường biểu diễn chỉ minh họa xu hướng, phim có ghi chú điều này.
+- Tiếp theo nếu làm nữa: từ a2-p2-24. Bỏ a2-p2-35 (chuyện gắn với gương mặt của một diễn viên có thật).

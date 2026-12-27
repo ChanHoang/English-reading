@@ -77,6 +77,7 @@ def review(p, bad=False, seen=None):   # go through a review: pages of sentences
     miss = None
     for _ in range(80):
         if p.locator('.flb').count():   # A2, step by step: tap the word into its sentence
+            if p.locator('[data-a=flOpen]').count(): p.click('[data-a=flOpen]')
             for _ in range(12):
                 F = p.evaluate("() => { const f = EIui.rv().f, x = f.xs[f.at]; return [f.xs.every(x => f.res[x.id]), EI.low1(x.surf, x.w), f.bank, x.id, x.q]; }")
                 if F[0]: break
@@ -173,9 +174,9 @@ with sync_playwright() as pw:
             H = W()['h']
             if H['i'] >= len(H['ord']): return
             p.click(f'.tile[data-w="{H["ord"][H["i"]]}"]')
-    p.click('[data-a=wsStep][data-s=hear] >> nth=-1'); H = W()['h']; p.click(f'.tile[data-w="{H["ord"][2]}"]')
+    p.click('[data-a=wsStep][data-s=hear] >> nth=-1'); H = W()['h']; p.click('.tile:not([data-w="' + H['ord'][0] + '"]) >> nth=0'); ok('Hear and find: four meanings for every word', p.locator('.tile').count() == 4)
     ok('Hear and find: a wrong tile is marked and the same word stays', p.locator('.tile.no').count() == 1 and W()['h']['i'] == 0)
-    hear(); ok('Hear and find: every word of the set is found', p.locator('.tile.got').count() == n1 and p.locator('.bigear').count() == 0)
+    hear(); ok('Hear and find: every word of the set is found', p.locator('.hear .bdone').count() == n1 and p.locator('.bigear').count() == 0)
     p.click('[data-a=wsStep][data-s=write] >> nth=-1'); w0 = W()['xs']['ws'][0]
     def write(bad=None):
         for w in W()['xs']['ws']: p.fill(f'[data-ws="{w}"]', 'zzzz' if w == bad else p.evaluate("w => EI.W[w].exSurf", w))
@@ -267,7 +268,7 @@ with sync_playwright() as pw:
     shot(p, '07-lesson-done')
     # ---- end-of-lesson recall
     p.click('[data-a=recall]'); p.wait_for_selector('.ph .meter'); nrec = state(p)['cur']['n']; pgs = state(p)['cur']['pages']; pg0 = pgs[0][1]
-    ok('Review: up to five or so sentences on one page, not one page for every word', (max(len(x[1]) for x in pgs) >= 2 or nrec <= 3) and all(len(x[1]) <= 6 for x in pgs) and p.locator('[data-rv], .tile').count() >= len(pg0), p.evaluate("() => [EI.S.cur.pages, EI.S.cur.q, EI.S.cur.q.map(k => { const i = EI.reviewItem(k); return i && [i.t, i.rv.ty, i.q]; })]"))
+    ok('Review: up to five or so sentences on one page, not one page for every word', (max(len(x[1]) for x in pgs) >= 2 or nrec <= 3) and all(len(x[1]) <= 6 for x in pgs) and p.locator('[data-rv], .tile, .fil .wq').count() >= min(4, len(pg0)), p.evaluate("() => [EI.S.cur.pages, EI.S.cur.q, EI.S.cur.q.map(k => { const i = EI.reviewItem(k); return i && [i.t, i.rv.ty, i.q]; })]"))
     key = review(p, bad=True); s = state(p); w_bad = key[2:]
     ok('Review ends with what was remembered and which words come back tomorrow', 'remembered without help' in p.inner_text('#main') and p.locator('.lw').count() == 1 and f'{nrec - 1} of {nrec}' in p.inner_text('#main'))
     ok('Quick recall at the end of the lesson is short', 1 <= nrec <= 15, nrec)
@@ -434,7 +435,7 @@ with sync_playwright() as pw:
       const keep = JSON.stringify(EI.S), T = EI.today(), out = [], r = EI.R.find(x => x.pass === 1 && !EI.S.lessons[x.id] && EI.focus(x).every(w => !EI.S.words[w]) && x.S.some(o => o.tk.some(t => t.tg && t.lem && !x.targets.includes(t.lem) && EI.W[t.lem]))), fo = EI.focus(r), S = EI.S;
       const ext = [...new Set(r.S.flatMap(o => o.tk.filter(t => t.tg && t.lem && !r.targets.includes(t.lem) && EI.W[t.lem]).map(t => t.lem)))][0], old = EI.enroll(ext, T - 1); old.first = T - 8; old.step = 3; old.due = T - 1; old.h = [[T - 8, 'A', 'ok']];
       EI.lessonWords(r, { dr: { first: { ['V|' + fo[0]]: 'ok', ['V|' + fo[1]]: 'bad' } }, miss: { [fo[1]]: 1 } });
-      out.push(S.words[fo[0]].step === 1 && S.words[fo[0]].due > T, S.words[fo[1]].step === 0 && S.words[fo[1]].due === T, S.words[ext].step === 3 && S.words[ext].due > T);
+      out.push(S.words[fo[0]].step === 1 && S.words[fo[0]].due > T, S.words[fo[1]].step === 0 && S.words[fo[1]].due === T, S.words[ext].step === 3 && S.words[ext].due === T - 1 && S.words[ext].enc === 1);   // from v1.10 reading an old word again is noted, its day stays
       const w = S.words[fo[0]]; w.step = 4; w.due = T - 1; w.h = [[T - 15, 'A', 'ok']]; EI.lessonWords(r, { dr: { first: { ['V|' + fo[0]]: 'ok' } }, miss: {} }); out.push(w.step === 5 && w.due > T + 20);   // Pass 2: writing the word in the lesson is a review
       w.due = T + 28; w.step = 5; EI.lessonWords(r, { dr: { first: { ['V|' + fo[0]]: 'ok' } }, miss: {} }); out.push(w.step === 5);   // too early to say anything about memory
       const back = JSON.parse(keep); Object.keys(back).forEach(k => { EI.S[k] = back[k]; }); return out; }""")
@@ -744,7 +745,7 @@ with sync_playwright() as pw:
     go(ID); tp.click('[data-a=guess] >> nth=0'); tp.wait_for_selector('.srw'); n = tp.locator('.srw').count()
     ok('A2 Learn words starts by asking which words you know', n == tp.evaluate("id => EI.focus(EI.rById(id)).length", ID) and tp.locator('main input').count() == 0)
     for i in (0, 3, 5): tp.click(f'.srw >> nth={i}')
-    kn3 = ws()['know']; tp.click('[data-a=wkGo]'); H = ws()['h']; bad = [x for x in H['ord'] if x != H['ord'][0]][0]; tp.click(f'.tile[data-w="{bad}"]'); no = H['ord'][0]
+    kn3 = ws()['know']; tp.click('[data-a=wkGo]'); H = ws()['h']; tp.click('.tile:not([data-w="' + H['ord'][0] + '"]) >> nth=0'); no = H['ord'][0]
     def hear():
         while True:
             H = ws()['h']
@@ -772,7 +773,7 @@ with sync_playwright() as pw:
     miss = []; typed = 0; kinds = []
     for k in range(len(W['sets'])):
         tp.click('[data-a=wsStep][data-s=hear] >> nth=-1'); hear(); tp.click('[data-a=wsStep][data-s=fill] >> nth=-1')
-        if k == 1: ok('Fill: the box holds the words of the set and two more', len(ws()['f']['bank']) == len(ws()['f']['xs']) + 2)
+        if k == 1: ok('Fill: the box holds the words of the set and three more', len(ws()['f']['bank']) == len(ws()['f']['xs']) + 3)
         fill(miss if k == 0 else None)
         if k == 1: kinds = [x['w'] for x in ws()['f']['xs']]
         if tp.locator('[data-a=wsStep][data-s=build]').count():
@@ -785,7 +786,7 @@ with sync_playwright() as pw:
     ok('A2 Learn words: every word was asked, nothing was typed', typed == 0 and len(f) == n and tp.locator('main [data-a=stage][data-s=read]').count() >= 1, (typed, len(f), n))
     ok('Only the words that were missed go on to Practice', sorted(k[2:] for k, v in f.items() if v != 'ok') == sorted(set(miss)) and len(miss) == 1, (f, miss))
     ok('Words you knew already come back for review later than new ones', tp.evaluate("""id => { const S0 = EI.S; EI.S = JSON.parse(JSON.stringify(S0)); const r = EI.rById(id), L = EI.S.lessons[id]; EI.lessonWords(r, L); const kn = L.kn, o = EI.focus(r).filter(w => !kn.includes(w)), x = kn.length === 2 && kn.every(w => EI.S.words[w].step === 2 && EI.S.words[w].due >= Math.max(...o.map(v => EI.S.words[v].due))); EI.S = S0; return x; }""", ID))
-    go('a2-p2-26'); tp.click('[data-a=guess] >> nth=0'); tp.click('.srw >> nth=1'); tp.click('[data-a=wkGo]'); ok('One known word is checked among three meanings', tp.locator('.tile').count() == 3); hear(); tp.click('[data-a=wkNext]')
+    go('a2-p2-26'); tp.click('[data-a=guess] >> nth=0'); tp.click('.srw >> nth=1'); tp.click('[data-a=wkGo]'); ok('One known word is checked among four meanings', tp.locator('.tile').count() == 4); hear(); tp.click('[data-a=wkNext]')
     go('a2-p2-27'); tp.click('[data-a=guess] >> nth=0'); m = tp.locator('.srw').count()
     for i in range(m): tp.click(f'.srw >> nth={i}')
     tp.click('[data-a=wkGo]')
@@ -807,6 +808,34 @@ with sync_playwright() as pw:
     tp.evaluate("() => EIui.go({v: 'settings'})"); tp.select_option('#set-wtap', '1')
     tp.evaluate("() => EIui.go({v: 'reading'})"); tp.wait_for_selector('text=With a film'); tp.click('text=With a film'); nf = tp.evaluate("() => EI.R.filter(r => r.level !== 'CAREER' && EI.FILMS.includes(r.id)).length")
     ok('Library: "With a film" leaves the stories that have one, each with the small screen', nf > 60 and f'{nf} stories' in tp.inner_text('main') and tp.evaluate("() => { const g = [...document.querySelectorAll('main section.shelf')].pop(); return g.querySelectorAll('.flm').length; }") >= 40, nf)
+    # ---- v1.10: reading to the end is enough; old words before the story; looked-up words; Easy; missed words once more; scenes
+    tp.evaluate("""() => { const t = EI.today(); EI.S.words = {}; EI.S.mine = {}; EI.S.lessons = {}; EIui.go({v: 'today'}); ['a2-p1-02', 'a2-p1-05', 'a2-p1-06', 'a2-p1-07', 'a2-p1-09'].forEach(id => { const r = EI.rById(id); EI.S.lessons[id] = {stage: 'read', guess: 0}; EI.readDone(r); EI.S.lessons[id].rd = t - 5; EI.focus(r).forEach((w, i) => { const x = EI.S.words[w]; x.first = t - 5; x.due = t - i % 3; x.step = 1 + i % 3; }); }); }""")
+    ID = 'a2-p1-11'; tp.evaluate("id => { EI.S.lessons[id] = {stage: 'read', guess: 0, pi: 0, added: {}, miss: {}, start: EI.today()}; EIui.go({v: 'reading', level: 'A2', rid: id}); }", ID); tp.wait_for_selector('#wu .flb')
+    wu = tp.evaluate("id => { const F = EI.S.lessons[id].wu.f, r = EI.rById(id), here = EI.inStory(r); return [F.xs.length, F.xs.every(x => here.has(x.w)), F.xs.every(x => !r.S.some(o => o.plain === x.full)), F.xs.map(x => x.w)]; }", ID)
+    ok('Before the story: up to five old words that stand in it, never in its own sentences', 1 <= wu[0] <= 5 and wu[1] and wu[2], wu)
+    for _ in wu[3]: tp.click('#wu [data-t="' + tp.evaluate("id => { const F = EI.S.lessons[id].wu.f, x = F.xs[F.at]; return EI.low1(x.surf, x.w); }", ID) + '"]')
+    ok('Old words before the story count as a review', tp.evaluate("ws => ws.every(w => EI.S.words[w].due > EI.today() && EI.okDays(EI.S.words[w]) === 1)", wu[3]) and tp.locator('[data-a=wuSum]').count() == 1); tp.click('[data-a=wuSum]')
+    ok('Old words are marked in the text', tp.locator('#reader .ow').count() > 3)
+    tp.click('#reader .tk.tg >> nth=1'); tp.wait_for_timeout(250); hid = tp.locator('.vim').count(); a = tp.locator('[data-a=shViW]').bounding_box(); tp.click('[data-a=shViW]'); a2 = tp.locator('[data-a=shViW]').bounding_box(); w1 = tp.evaluate("() => Object.keys(EI.S.words).find(w => EI.S.words[w].lk)"); tp.click('[data-a=closeSheet]')
+    tp.click('#reader .tk:not(.tg):not(.ow) >> nth=2'); tp.wait_for_timeout(250); hid += tp.locator('.vim').count(); c1 = tp.locator('[data-a=shViW]').bounding_box(); tp.click('[data-a=shViW]'); tp.click('[data-a=closeSheet]')
+    ok('Word panel: every meaning is hidden at first, behind one button that never moves', hid == 0 and all(abs(x[k] - a[k]) < 2 for x in (a2, c1) for k in 'xy'), (a, a2, c1))
+    ok('A word whose meaning was opened is asked from tomorrow', tp.evaluate("w => EI.S.words[w].due === EI.today() + 1", w1) and tp.evaluate("() => Object.values(EI.S.mine).filter(x => x.lk && x.vi).length") == 1)
+    n0 = tp.evaluate("id => EI.focus(EI.rById(id)).filter(w => EI.S.words[w]).length", ID); tp.click('[data-a=rdDone]')
+    ok('Reading to the end puts the words of the story in the plan, without grammar or practice', tp.evaluate("id => EI.focus(EI.rById(id)).every(w => EI.S.words[w]) && EI.lessonDone(id) && !EI.S.lessons[id].doneDay && EI.plan().lesson.id !== id", ID) and n0 < 5, n0)
+    w2 = tp.get_attribute('[data-a=rdEz] >> nth=3', 'data-w'); tp.click('[data-a=rdEz] >> nth=3'); d1 = tp.evaluate("w => EI.S.words[w].due - EI.today()", w2); tp.click('[data-a=rdEz] >> nth=3'); ok('Easy: asked again in about a month, and it can be taken back', 28 <= d1 <= 40 and tp.evaluate("w => EI.S.words[w].due - EI.today()", w2) == 1, d1)
+    q0 = tp.evaluate("([id, w]) => { const S0 = EI.S; EI.S = JSON.parse(JSON.stringify(S0)); const r = EI.rById(id), L = EI.S.lessons[id], a = JSON.stringify(EI.S.words); EI.lessonWords(r, L); const x = JSON.stringify(EI.S.words) === a; EI.S = S0; return x; }", [ID, w2]); ok('Finishing the lesson later does not count the same words twice', q0)
+    tp.evaluate("() => EIui.go({v: 'vocab', lv: 'A2', st: 'looked'})"); ok('Vocabulary has a list of the words that were looked up', tp.locator('#vrows .wrow').count() == 2)
+    tp.evaluate("() => { const r = EI.rById('a2-p1-13'); EI.S.lessons[r.id] = {stage: 'read', guess: 0, pi: 0, added: {}, miss: {}, start: EI.today()}; EIui.go({v: 'reading', level: 'A2', rid: r.id}); }"); tp.wait_for_selector('.film'); tp.evaluate("() => document.querySelector('.film').scrollIntoView()"); tp.wait_for_function("() => EI.film && EI.film.total() > 0 && EI.film.data().id === 'a2-p1-13'"); tp.evaluate("() => { EI.film.seek(EI.film.total() - .6); EI.film.play(); }"); tp.wait_for_function("() => EI.lessonDone('a2-p1-13')", timeout=15000); ok('Watching the film to its end counts as reading the story', True)
+    tp.evaluate("() => { const t = EI.today(); EIui.go({v: 'review', q: Object.keys(EI.S.words).filter(w => EI.S.words[w].step === 1 && EI.S.words[w].due <= t).slice(0, 5).map(w => 'w|' + w), i: 0, tag: 'due'}); }"); tp.wait_for_selector('.flb'); k0 = tp.evaluate("() => { const f = EIui.rv().f; return f.xs[f.at].id; }"); 
+    if tp.locator('[data-a=flOpen]').count(): tp.click('[data-a=flOpen]')
+    tp.click('.fil .wq.on [data-a=rvEz]'); ok('Review: Easy settles a word without an answer', tp.evaluate("k => EI.S.cur.log[k] === 'easy' && EI.isEasy(k)", k0)); again = tp.locator('[data-a=scene]').count(); miss = review(tp, bad=True); ok('Review: a missed word comes back until it is right once, and still tomorrow', tp.evaluate("k => EI.S.cur.re[k] === 1 && EI.S.cur.log[k] === 'bad' && EI.S.words[k.slice(2)].due === EI.today() + 1", miss) and 'Review complete' in tp.inner_text('main'))
+    pr = tp.evaluate("""() => { const S0 = EI.S, t = EI.today(); EI.S = EI.blank(); const ws = Object.keys(EI.W).slice(0, 4), mk = (w, n, step, due) => { const r = EI.enroll(w, due); r.step = step; r.h = Array.from({length: n}, (_, i) => [t - 30 + i, 'A', 'ok']); }; mk(ws[0], 5, 3, t); mk(ws[1], 1, 3, t); mk(ws[2], 2, 4, t); mk(ws[3], 0, 1, t - 20); const o = EI.due().map(k => ws.indexOf(k.slice(2)));
+      const Z = Object.keys(EI.W).slice(10, 60); Z.forEach(w => { const r = EI.enroll(w, t + 9); r.h = [[t - 9, 'A', 'ok'], [t - 2, 'A', 'ok']]; }); EI.S.days[t] = {r: 1}; const f1 = EI.fit(3); Z.slice(0, 30).forEach(w => { EI.S.words[w].h[1][2] = 'bad'; }); EI.S.days[t] = {r: 2}; const f2 = EI.fit(3); EI.S = S0; return [o, f1, f2, EI.fit(6)]; }""")
+    ok('Plan: a word that waited very long first, then words recalled on fewer than three days', pr[0] == [3, 2, 1, 0], pr[0])
+    ok('Plan: the pauses follow the learner’s own memory once there are enough answers', pr[1] > 1 and pr[2] < 1 and pr[3] == 1, pr[1:])
+    tp.evaluate("() => { EI.S.words = {}; const t = EI.today(), id = 'a2-p1-07', r = EI.rById(id), q = EI.FSAY[id].split(' ').map(Number), w = EI.focus(r).find(w => EI.W[w].sents.some(x => x.rid === id && q.includes(x.si))); EI.enroll(w, t).step = 1; EIui.go({v: 'review', q: ['w|' + w], i: 0, tag: 'due'}); }")
+    if tp.locator('[data-a=flOpen]').count(): tp.click('[data-a=flOpen]')
+    tp.click('.flb [data-t="' + tp.evaluate("() => { const x = EIui.rv().f.xs[0]; return EI.low1(x.surf, x.w); }") + '"]'); tp.click('[data-a=scene]'); tp.wait_for_function("() => EI.film && EI.film.on()"); t0 = tp.evaluate("() => EI.film.time()"); tp.wait_for_function("() => !EI.film.on()", timeout=20000); t1 = tp.evaluate("() => EI.film.time()"); ok('Review: the scene of the sentence plays from the film and stops', 1 < t1 - t0 < 14, (t0, t1)); tp.click('[data-a=closeModal]')
     ok('No JavaScript errors with A2 words step by step', not terr, terr[:3]); cx.close()
 
     # ---- wide screen: word and sentence beside the story, back / forward arrows

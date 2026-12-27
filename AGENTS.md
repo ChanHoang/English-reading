@@ -33,6 +33,7 @@ tools/make-map.mjs                                tạo lại data/map.js khi c�
 data/tells-*.js                                   chuyện kể lại trong một phút, tiếng Anh dễ (bắt buộc với bài ngoài Career)
 js/film.js, data/films/<mã bài>.js                phim vẽ trong trang (CONTENT_GUIDE mục 4e), chỉ tải khi mở bài có phim
 tools/check-content.js                            kiểm tra nội dung — phải 0 error
+tools/film-index.js                               chạy lại sau khi thêm hoặc sửa phim: câu nào có trong phim nào (EI.FSAY)
 tools/tag-targets.js                              tìm từ mục tiêu chưa đánh dấu
 tools/mc-review.js                                rà và sửa giải thích từng phương án trắc nghiệm (status, dump, apply)
 tools/e2e-test.py                                 kiểm thử giao diện (Playwright)

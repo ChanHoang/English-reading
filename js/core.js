@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v1.09';
+EI.VERSION = 'v1.10';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -102,7 +102,7 @@ EI.trailDone = t => t.S.filter(x => EI.lessonDone(x[0])).length;
 EI.trailNext = t => { const x = t.S.find(x => !EI.lessonDone(x[0]) && !EI.skipped(x[0])); return x ? EI.rById(x[0]) : null; };
 // the trail the learner is following: a story opened from the trail has been finished, and there are stories left
 EI.curTrail = () => {
-  const L = EI.S.lessons, last = t => Math.max(...t.S.map(x => { const l = L[x[0]] || {}; return l.tr === t.id ? l.doneDay || 0 : 0; })), ts = EI.T.filter(t => last(t) > 0 && EI.trailNext(t));
+  const L = EI.S.lessons, last = t => Math.max(...t.S.map(x => { const l = L[x[0]] || {}; return l.tr === t.id ? l.doneDay || l.rd || 0 : 0; })), ts = EI.T.filter(t => last(t) > 0 && EI.trailNext(t));
   return ts.sort((a, b) => last(b) - last(a))[0] || null;
 };
 EI.missions = txt => blocks(txt).forEach(([id, ls]) => {
@@ -305,14 +305,35 @@ EI.schedule = (r, res, easy) => {
   if (res === 'ok') {
     r.step = Math.min(7, r.step + (easy && (r.step === 0 || r.step === 2) ? 2 : 1));
     r.m = Math.min(1.6, r.m * 1.03);
-    r.due = t + Math.max(1, Math.round(EI.IV[r.step] * r.m));
+    r.due = t + Math.max(1, Math.round(EI.IV[r.step] * r.m * EI.fit(r.step)));
   } else if (res === 'hint') {
     r.step = Math.max(1, r.step);
-    r.due = t + Math.max(1, Math.round(EI.IV[r.step] * r.m));
+    r.due = t + Math.max(1, Math.round(EI.IV[r.step] * r.m * EI.fit(r.step)));
   } else {
     r.lap++; r.m = Math.max(0.5, r.m * 0.85); r.step = 1; r.due = t + 1;
   }
 };
+/* "I know this one well": the word leaves the short steps and is asked once more in about a month. It does not become Known:
+   how sure a learner feels says little about what is remembered later (Karpicke & Roediger 2008), so it is checked one time. */
+EI.easy = (key, on) => {
+  const w = key.slice(2), r = key[0] === 'w' ? EI.S.words[w] : key[0] === 'm' ? EI.S.mine[w] : null, t = EI.today(); if (!r) return;
+  if (on === false) { if (r.ez) { r.step = r.ez[0]; r.due = r.ez[1]; delete r.ez; if ((r.h[r.h.length - 1] || [])[1] === 'Z') { r.h.pop(); r.n--; } } return; }
+  if (r.ez && r.ez[2] === t) return; r.ez = [r.step, r.due, t]; r.step = Math.max(5, r.step); r.due = t + EI.IV[r.step] + EI.hash(w) % 7; EI.met(r, [t, 'Z', 'easy']);
+};
+EI.isEasy = key => { const r = key[0] === 'w' ? EI.S.words[key.slice(2)] : EI.S.mine[key.slice(2)]; return !!(r && r.ez && r.ez[2] === EI.today()); };
+/* on how many different days the word was recalled (reading it again does not count) */
+EI.okDays = r => new Set((r.h || []).filter(x => x[2] === 'ok' && x[1] !== 'seen').map(x => x[0])).size;
+/* the learner's own memory: how often a word was right after a pause of about n days */
+EI.GAPS = [[1, 1, 1], [3, 2, 4], [7, 5, 10], [14, 11, 21], [30, 22, 45], [60, 46, 90], [120, 91, 999]];
+let memC = null;
+EI.memory = () => {
+  const S = EI.S, k = EI.today() + '|' + Object.keys(S.words).length + '|' + ((S.days[EI.today()] || {}).r || 0); if (memC && memC.k === k && memC.S === S) return memC.v;
+  const v = EI.GAPS.map(g => ({ d: g[0], n: 0, ok: 0 }));
+  for (const w in S.words) { const h = (S.words[w].h || []).filter(x => !/^(seen|R|Z|Q)$/.test(x[1])); for (let i = 1; i < h.length; i++) { const g = h[i][0] - h[i - 1][0], j = EI.GAPS.findIndex(x => g >= x[1] && g <= x[2]); if (j >= 0) { v[j].n++; if (h[i][2] !== 'bad') v[j].ok++; } } }
+  memC = { k, S, v }; return v;
+};
+/* enough answers after such a pause: nearly all right = the pause may be longer, many wrong = shorter (Lindsey et al. 2014 found that review fitted to the learner beats one plan for all) */
+EI.fit = step => { const x = EI.memory()[step - 1]; if (!x || x.n < 40) return 1; const p = x.ok / x.n; return p >= 0.95 ? 1.3 : p < 0.65 ? 0.6 : p < 0.8 ? 0.8 : 1; };
 // one more meeting with a word or a question: the last 24 are kept with their day, n counts them all
 EI.met = (r, x) => { r.n = EI.times(r) + 1; r.h.push(x); if (r.h.length > 24) r.h.splice(0, r.h.length - 24); };
 EI.times = r => Math.max(r.n || 0, (r.h || []).length);
@@ -321,24 +342,48 @@ EI.times = r => Math.max(r.n || 0, (r.h || []).length);
    A word met long before its day keeps its step: only a meeting near the day says something about memory. */
 EI.meet = (w, res) => {
   const r = EI.S.words[w], t = EI.today(); if (!r || r.s !== 'srs') return;
-  const iv = Math.max(1, EI.IV[r.step] * r.m), near = r.due - t < iv * 0.5, gap = r.h.length ? t - r.h[r.h.length - 1][0] : t - (r.first || t);
-  if (res === 'seen') { r.enc = (r.enc || 0) + 1; r.m = Math.min(1.6, r.m * 1.03); if (near && gap > 0) r.due = t + Math.max(1, Math.round(iv * 0.7)); }
+  const iv = Math.max(1, EI.IV[r.step] * r.m), near = r.due - t < iv * 0.5;
+  if (res === 'seen') { r.enc = (r.enc || 0) + 1; r.sn = t; return; }   // from v1.10: reading a word again is noted, but does not take the place of recalling it
   else if (res === 'ok' && !near) r.due = Math.max(r.due, t + Math.round(iv * 0.7));
   else EI.schedule(r, res, false);
-  EI.met(r, [t, res === 'seen' ? 'seen' : 'L', res === 'seen' ? 'ok' : res]);
+  EI.met(r, [t, 'L', res]);
 };
-EI.lessonWords = (r, L) => {
+EI.lessonWords = (r, L, read) => {
   const S = EI.S, t = EI.today(), fo = EI.focus(r), f = (L.dr && L.dr.first) || {}, miss = L.miss || {}, tap = new Set(); let k = 0;
   (L.tp || []).forEach(([i, j]) => { const x = r.S[i] && r.S[i].tk[j]; if (x) tap.add(x.lem || EI.lem1(x.t)); });
+  const again = !read && L.rd ? new Set(L.rf || []) : null; if (read) L.rf = Object.keys(f);   // already counted when the story was read
   fo.forEach(w => {
-    const st = EI.status(w), res = f['V|' + w];
+    const st = EI.status(w), res = f['V|' + w]; if (again && !miss[w] && (again.has('V|' + w) || !res)) return; if (again && again.has('V|' + w) && f['V|' + w] !== 'ok') return;
     if (st === 'New') {   // only focus words go into the review schedule; a word right at the first try comes back in one to three days, the others today
-      const c = EI.enroll(w, t); if (res === 'ok' && !miss[w]) { const kn = (L.kn || []).includes(w); c.step = kn ? 2 : 1; c.due = t + (kn ? 3 : 1) + k++ % 3; EI.met(c, [t, 'L', 'ok']); }
+      const c = EI.enroll(w, read ? t + 1 : t); if (res === 'ok' && !miss[w]) { const kn = (L.kn || []).includes(w); c.step = kn ? 2 : 1; c.due = t + (kn ? 3 : 1) + k++ % 3; EI.met(c, [t, 'L', 'ok']); }
     } else if (st !== 'Known') EI.meet(w, miss[w] && res === 'ok' ? 'hint' : res || 'seen');
   });
-  const seen = new Set();   // words from earlier stories met again here, in the right sense; one that had to be looked up comes back tomorrow
-  r.S.forEach(o => o.tk.forEach(x => { if (x.tg && x.lem && !r.targets.includes(x.lem)) seen.add(x.lem); }));
-  seen.forEach(w => EI.meet(w, tap.has(w) ? 'hint' : 'seen'));
+  if (!read && L.rd) return;   // the old words of the story were noted when it was read
+  EI.inStory(r).forEach(w => { if (!fo.includes(w) && S.words[w]) EI.meet(w, 'seen'); });   // words from earlier stories met again here
+};
+/* the words of the lists that stand in the text of a story, marked or not */
+EI.inStory = r => { if (r._in && r._in.n === r.S.length) return r._in.s; const s = new Set(); r.S.forEach(o => o.tk.forEach(x => { if (!x.w) return; const l = x.lem || EI.lem1(x.t); if (l && EI.W[l]) s.add(l); })); r._in = { n: r.S.length, s }; return s; };
+/* The story was read to its end (or its film was watched): from v1.10 this is enough. The words go into the review plan and the next story can come;
+   grammar and practice stay open for who wants them. */
+EI.readDone = r => {
+  const S = EI.S, L = S.lessons[r.id], t = EI.today(); if (!L || L.rd || L.doneDay || !r.S.length) return false;
+  L.rd = t; L.fin = Date.now(); EI.lessonWords(r, L, 1); S.lastKind = 'reading'; if (!S.facts.includes(r.id)) S.facts.push(r.id); EI.log('l', 1); EI.log('w', r.wc); return true;
+};
+/* a word whose meaning was opened while reading: kept in the list "Looked up", and asked from tomorrow */
+EI.lookedUp = (r, si, j, other) => {   // other: the meaning here, when it is not the one in the word list (fair in World’s Fair)
+  const S = EI.S, x = r.S[si].tk[j], t = EI.today(), w = x.lem || EI.lem1(x.t), e = w && EI.W[w];
+  if (e && !other) { const o = S.words[w]; if (o && o.s === 'known') { o.lk = t; return 'known'; } const c = o && o.s === 'srs' ? o : EI.enroll(w, t + 1); if (c.lk !== t) { c.lk = t; c.due = Math.min(c.due, t + 1); EI.met(c, [t, 'Q', 'look']); } return 'w'; }
+  if (!/\p{L}{2}/u.test(x.t)) return ''; const k = x.t.toLowerCase(), had = S.mine[k]; EI.addMine(r, si, j); if (!had) { S.mine[k].due = t + 1; if (other) S.mine[k].vi = other; } S.mine[k].lk = t; return 'm';
+};
+/* old A2 words that are due and stand in this story: asked just before reading, then met again in the text */
+EI.warm = (r, n) => {
+  const S = EI.S, t = EI.today(), here = EI.inStory(r), f = ((S.lessons[r.id] || {}).dr || {}).first || {};
+  return EI.due().filter(k => k[0] === 'w').map(k => k.slice(2)).filter(w => here.has(w) && EI.W[w].level === 'A2' && !(('V|' + w) in f) && S.words[w].first < t).slice(0, n || 5);
+};
+/* one sentence with a gap for such a word, never from the story that is about to be read */
+EI.warmX = (w, rid) => {
+  const all = EI.sentsOf(w), rec = EI.S.words[w] || {}, i = all.map((s, k) => [s, k]).filter(([s]) => s.rid !== rid && (s.kind === 'x' || EI.lessonDone(s.rid) && EI.has(s.rid))), p = i.length ? i[EI.times(rec) % i.length] : [all[all.length - 1], all.length - 1], s = p[0];
+  return { id: 'w|' + w, w, q: s.cloze, surf: s.surf, sv: s.vi, vi: EI.W[w].vi, full: s.plain, si: p[1] };
 };
 EI.answer = (key, res, ty, si) => {
   const S = EI.S, t = EI.today();
@@ -364,7 +409,9 @@ EI.answer = (key, res, ty, si) => {
 };
 EI.due = () => {
   const S = EI.S, t = EI.today(), out = [];
-  const pri = r => (t - r.due + 1) / (EI.IV[r.step] || 0.5) * (1 + 0.15 * r.lap);
+  /* Words recalled on fewer than three different days come first: one right answer on each of three days keeps far more than three in one sitting
+     (Rawson & Dunlosky 2022). A word that has waited very long goes ahead of them, so that none is left behind. */
+  const pri = r => { const p = (t - r.due + 1) / (EI.IV[r.step] || 0.5) * (1 + 0.15 * r.lap), n = r.h ? EI.okDays(r) : 3; return n >= 3 ? p : 1000 + (t - r.due > 10 ? 500 + (t - r.due) : 100 * n + Math.min(99, p)); };
   for (const w in S.words) { const r = S.words[w]; if (r.s === 'srs' && r.due <= t && EI.W[w]) out.push({ k: 'w|' + w, p: pri(r) }); }
   for (const k in S.gq) { const r = S.gq[k]; if (r.due <= t && EI.gItem(k)) out.push({ k, p: pri(r) }); }
   for (const k in S.mine) { const r = S.mine[k]; if (r.due <= t && (EI.has(r.rid) ? EI.mineSent(r) : EI.rById(r.rid))) out.push({ k: 'm|' + k, p: pri(r) }); }
@@ -485,7 +532,8 @@ function hash(s) { let h = 7; for (let i = 0; i < s.length; i++) h = (h * 31 + s
 EI.hash = hash;
 
 /* ---------- what to study next ---------- */
-EI.lessonDone = id => !!(EI.S.lessons[id] || {}).doneDay;
+EI.dayOf = id => { const L = EI.S.lessons[id] || {}; return L.doneDay || L.rd || 0; };   // the day the lesson was finished, or the story read
+EI.lessonDone = id => EI.dayOf(id) > 0;
 /* A story can be replaced under the same id (rev: 2, 3 … in the reading file). Progress on the old story does not belong to the new one:
    the lesson and its score start again; the words, grammar and mistakes the learner has collected stay. */
 EI.dropOldLessons = () => {
@@ -747,7 +795,7 @@ EI.setSkip = (id, on) => { (EI.S.skip || (EI.S.skip = {}))[id] = [on ? 1 : 0, Da
 /* Which level Today takes its stories from: '' = the whole path, A2 first; one level; or two levels in turn ('A2+B1'). */
 EI.pathLevel = () => {
   const p = EI.S.settings.path || '', [a, b] = p.split('+'); if (!b) return a;
-  const last = EI.R.filter(r => (r.level === a || r.level === b) && EI.lessonDone(r.id)).map((r, i) => [EI.S.lessons[r.id].fin || EI.S.lessons[r.id].doneDay * 864e5, i, r.level]).sort((x, y) => x[0] - y[0] || x[1] - y[1]).pop();
+  const last = EI.R.filter(r => (r.level === a || r.level === b) && EI.lessonDone(r.id)).map((r, i) => [EI.S.lessons[r.id].fin || EI.dayOf(r.id) * 864e5, i, r.level]).sort((x, y) => x[0] - y[0] || x[1] - y[1]).pop();
   return last && last[2] === a ? b : a;
 };
 /* The last eight stories of a level went very well: offer one story of the next level, once in a while. */
@@ -767,7 +815,7 @@ EI.nextReadings = () => {
   const done = EI.R.filter(r => EI.lessonDone(r.id)), cnt = {}, W = S.settings.topics;
   done.forEach(r => { cnt[r.topic] = (cnt[r.topic] || 0) + 1; });
   const sum = Object.values(W).reduce((a, b) => a + b, 0) || 1;
-  const order = done.slice().sort((a, b) => S.lessons[a.id].doneDay - S.lessons[b.id].doneDay), last2 = order.slice(-2);
+  const order = done.slice().sort((a, b) => EI.dayOf(a.id) - EI.dayOf(b.id)), last2 = order.slice(-2);
   const score = r => (W[r.topic] || 0) / sum - (cnt[r.topic] || 0) / Math.max(1, done.length)
     - (last2.length === 2 && last2.every(x => x.region === r.region) ? 1 : 0) - ((W[r.topic] || 0) === 0 ? 5 : 0) - ((S.lessons[r.id] || {}).aside ? 9 : 0);
   return pool.slice().sort((a, b) => score(b) - score(a) || a.n - b.n);
@@ -1060,7 +1108,7 @@ EI.nextGrammar = () => {
 };
 EI.plan = () => {
   const S = EI.S, due = EI.due(), cap = S.settings.cap, rev = due.slice(0, cap);
-  const started = L => L && !L.doneDay && L.stage !== 'predict';
+  const started = L => L && !L.doneDay && !L.rd && L.stage !== 'predict';
   const R = r => ({ kind: 'reading', id: r.id, title: r.title, mins: r.est });
   const G = g => ({ kind: 'grammar', id: g.id, title: g.title, mins: g.mins || 8 });
   const openR = EI.R.find(r => started(S.lessons[r.id])), nr = EI.nextReading();
@@ -1099,9 +1147,9 @@ EI.importState = (o, mode) => {
   // merge: for every item keep the copy that was met more often (then: more recently); nothing is deleted
   const last = r => ((r.h || [])[(r.h || []).length - 1] || [0])[0], more = (b, a) => EI.times(b) > EI.times(a) || EI.times(b) === EI.times(a) && last(b) > last(a);
   for (const w in inc.words) { const a = S.words[w], b = inc.words[w]; if (!a || more(b, a) || (a.s !== 'known' && b.s === 'known' && !(a.h || []).length && !a.kt)) S.words[w] = b;
-    const ka = (a && a.kt) || 0, kb = b.kt || 0, x = S.words[w], z = kb > ka ? b : a; if (a && ka !== kb && x.s !== z.s) S.words[w] = Object.assign({}, x, { s: z.s, due: z.due, kt: z.kt, nw: z.nw }); }   // Known or not: the choice made last
+    const ka = (a && a.kt) || 0, kb = b.kt || 0, x = S.words[w], z = kb > ka ? b : a; if (a && ka !== kb && x.s !== z.s) S.words[w] = Object.assign({}, x, { s: z.s, due: z.due, kt: z.kt, nw: z.nw }); const lk = Math.max((a && a.lk) || 0, b.lk || 0); if (lk) S.words[w].lk = lk; }   // Known or not: the choice made last
   for (const k in inc.gq || {}) { const a = S.gq[k], b = inc.gq[k]; if (!a || more(b, a)) S.gq[k] = b; }
-  for (const id in inc.lessons || {}) { if (oldStory(id)) continue; const a = S.lessons[id], b = inc.lessons[id]; if (!a || (b.doneDay && !a.doneDay) || !a.doneDay === !b.doneDay && (b.at || 0) > (a.at || 0)) S.lessons[id] = b; }   // finished wins; otherwise the copy that was changed last
+  for (const id in inc.lessons || {}) { if (oldStory(id)) continue; const a = S.lessons[id], b = inc.lessons[id]; if (!a || (b.doneDay && !a.doneDay) || !a.doneDay === !b.doneDay && (b.at || 0) > (a.at || 0)) S.lessons[id] = b; const rd = Math.max((a && a.rd) || 0, b.rd || 0); if (rd) S.lessons[id].rd = rd; }   // finished wins; otherwise the copy that was changed last
   for (const id in inc.scores || {}) { if (oldStory(id)) continue; const a = S.scores[id], b = inc.scores[id]; if (!a || b.n > a.n) S.scores[id] = b; else a.best = Math.max(a.best, b.best); }
   for (const id in inc.gram || {}) { const a = S.gram[id], b = inc.gram[id]; if (!a || (b.done && !a.done)) S.gram[id] = b; }
   for (const d in inc.days || {}) { const a = S.days[d], b = inc.days[d]; S.days[d] = a ? { t: Math.max(a.t, b.t), r: Math.max(a.r, b.r), l: Math.max(a.l, b.l), w: Math.max(a.w, b.w), a: Math.max(a.a, b.a) } : b; }
@@ -1217,6 +1265,7 @@ EI.SYNC_URL = 'https://ei-sync.chanhoang226.workers.dev';   // the deployed Work
 
 /* ---------- recorded AI voice: file name for a text (same function in tools/audio-items.js) ---------- */
 EI.FILMS = ['a2-p1-02', 'a2-p1-05', 'a2-p1-06', 'a2-p1-07', 'a2-p1-09', 'a2-p1-10', 'a2-p1-11', 'a2-p1-13', 'a2-p1-14', 'a2-p1-15', 'a2-p1-16', 'a2-p1-17', 'a2-p1-18', 'a2-p1-19', 'a2-p1-20', 'a2-p1-21', 'a2-p1-22', 'a2-p1-23', 'a2-p1-24', 'a2-p1-25', 'a2-p1-26', 'a2-p1-27', 'a2-p1-28', 'a2-p1-29', 'a2-p1-30', 'a2-p1-31', 'a2-p1-32', 'a2-p1-33', 'a2-p1-34', 'a2-p1-35', 'a2-p1-36', 'a2-p1-37', 'a2-p1-38', 'a2-p1-39', 'a2-p1-40', 'a2-p1-41', 'a2-p1-42', 'a2-p1-44', 'a2-p1-45', 'a2-p1-46', 'a2-p1-47', 'a2-p1-48', 'a2-p1-49', 'a2-p1-50', 'a2-p1-51', 'a2-p1-52', 'a2-p1-53', 'a2-p1-54', 'a2-p2-01', 'a2-p2-02', 'a2-p2-03', 'a2-p2-04', 'a2-p2-05', 'a2-p2-06', 'a2-p2-07', 'a2-p2-08', 'a2-p2-09', 'a2-p2-10', 'a2-p2-11', 'a2-p2-12', 'a2-p2-13', 'a2-p2-14', 'a2-p2-15', 'a2-p2-16', 'a2-p2-17', 'a2-p2-18', 'a2-p2-19', 'a2-p2-20', 'a2-p2-21', 'a2-p2-22', 'a2-p2-23'];   // stories with a film drawn in the page: data/films/<id>.js, played by js/film.js
+EI.FSAY = {"a2-p1-02":"0 3 6 7 9 11 14 15 16 19 21 22 27 28 30 34 35 37 47","a2-p1-05":"0 1 2 4 5 8 11 12 22 26 29 31 32 33 35 38 39 43 45 52 54","a2-p1-06":"0 1 4 9 10 16 18 19 20 26 29 30 31 32 34 42 49 53","a2-p1-07":"0 3 5 10 11 13 14 16 19 22 24 29 30 36 43 45 46 47 48 52 53","a2-p1-09":"0 2 6 7 11 13 16 20 23 26 31 32 33 35 37 39 44 55","a2-p1-10":"0 3 4 6 7 10 13 14 16 18 19 21 27 28 31 33 35 41 47","a2-p1-11":"0 2 4 5 6 7 11 13 14 17 24 28 32 38 41 49 58 59 60","a2-p1-13":"0 1 3 4 8 9 10 12 13 14 17 19 20 22 24 31 32 34 36 48","a2-p1-14":"0 5 7 9 10 11 12 13 14 21 40 42 43 44 45 46 52","a2-p1-15":"0 2 5 9 10 12 13 19 21 26 27 33 35 39 41 43 44 46","a2-p1-16":"0 1 3 5 7 8 9 15 16 17 18 19 20 22 24 33 36 50 53","a2-p1-17":"0 1 2 4 6 8 9 11 14 16 18 19 22 30 36 37 39 40 43 51","a2-p1-18":"0 2 4 6 8 11 12 15 21 24 25 27 28 30 32 33 34 44","a2-p1-19":"0 1 3 7 8 9 11 13 14 15 17 18 19 26 28 29 30 36 39 40 49","a2-p1-20":"0 1 2 3 6 7 12 15 16 18 19 21 23 25 27 28 29 31 32 36 37 51","a2-p1-21":"0 1 2 3 5 6 9 10 11 12 13 14 21 24 25 29 30 32 42","a2-p1-22":"0 1 2 3 4 5 8 12 13 16 17 19 25 27 28 29 30 31 35 37 38 39 47","a2-p1-23":"0 3 4 5 10 11 13 14 19 20 22 23 25 26 28 34 35 36 48","a2-p1-24":"2 4 5 7 8 10 11 12 15 16 20 21 22 24 35 37 42 47 50","a2-p1-25":"0 2 4 8 9 10 14 15 16 17 18 19 21 22 25 27 41 45 47","a2-p1-26":"0 1 2 3 5 6 7 8 13 14 16 22 30 31 40 41 42 46","a2-p1-27":"0 3 5 6 7 8 9 10 13 14 16 20 21 25 26 38 39 40 54 55","a2-p1-28":"0 1 6 7 9 10 12 14 16 17 23 25 31 35 36 37 38 45 55","a2-p1-29":"0 2 3 9 10 5 12 13 14 15 17 25 33 35 36 40 47 51","a2-p1-30":"0 1 2 3 5 8 15 16 17 18 20 27 28 29 33 35 38 42 43 59","a2-p1-31":"0 1 4 7 15 16 20 22 24 29 30 40 41 42 43 45 50","a2-p1-32":"0 1 6 9 12 15 16 19 21 24 26 28 29 34 35 38 42 48 49","a2-p1-33":"0 4 7 11 13 15 16 17 18 19 20 24 25 27 30 31 33 40 48","a2-p1-34":"1 2 3 5 8 9 11 15 16 18 21 22 26 27 33 36 38 51","a2-p1-35":"0 2 4 5 11 14 15 20 21 22 23 27 28 33 34 36 46 47","a2-p1-36":"0 3 4 6 7 9 10 12 13 16 18 20 23 25 27 30 31 34 46","a2-p1-37":"6 7 9 11 14 15 16 17 18 20 21 22 24 25 27 28 31 33 34 43 54","a2-p1-38":"0 1 2 3 5 8 9 10 15 17 18 23 37 42 44","a2-p1-39":"0 1 2 3 4 6 10 13 17 19 21 22 24 30 32 37 41 44","a2-p1-40":"0 4 5 8 11 12 17 18 21 22 25 26 27 29 30 31 42 43","a2-p1-41":"0 8 10 11 12 17 19 23 24 26 27 29 32 35 37 38 48 57 62","a2-p1-42":"0 1 3 4 6 10 12 15 17 18 20 22 23 28 35 37 38 40 44 51","a2-p1-44":"3 4 5 7 9 10 14 17 20 24 25 26 29 30 31 32 38 39 40 41 44","a2-p1-45":"0 5 6 15 17 19 23 24 26 27 29 30 33 39 40 44 45 48 49 60 61","a2-p1-46":"0 4 6 8 9 16 19 21 22 23 25 27 30 32 35 36 37 38 46 57","a2-p1-47":"0 2 7 8 12 15 16 18 19 20 29 30 31 32 36 37 40 42 45","a2-p1-48":"0 3 4 5 8 15 17 19 20 22 23 24 26 29 36 37 40 42 55 56","a2-p1-49":"0 1 2 3 5 8 14 17 19 21 22 23 24 25 29 31 35 36 45","a2-p1-50":"0 4 6 9 11 13 14 16 17 25 26 27 31 32 35 36 37 40 44 50","a2-p1-51":"0 4 6 7 9 12 14 17 19 21 23 24 25 27 29 32 33 44 46","a2-p1-52":"0 2 4 6 7 9 15 19 21 23 27 28 30 33 36 37 39 42 49 50","a2-p1-53":"0 1 2 3 18 19 22 24 27 28 30 33 34 35 39 40 44","a2-p1-54":"0 2 5 6 10 13 15 17 18 19 21 22 24 29 32 42 43 45 46 51 61 62","a2-p2-01":"0 1 2 6 13 14 16 17 21 22 25 27 28 32 36 40 49 50","a2-p2-02":"0 1 2 3 7 12 13 15 16 17 19 24 29 31 38 40 42 46","a2-p2-03":"0 1 2 3 6 7 8 17 18 26 29 30 31 42 44 48 50 52","a2-p2-04":"0 2 4 6 7 10 16 17 18 20 23 25 32 33 35 37 40 43 50","a2-p2-05":"0 1 2 3 11 12 14 19 20 23 25 26 28 33 35 36 37 41 46 50","a2-p2-06":"1 4 9 12 13 14 20 21 22 23 26 28 29 32 34 36 45 47 50 54","a2-p2-07":"0 1 4 6 7 9 13 15 17 19 21 25 27 29 31 42 43 48","a2-p2-08":"0 2 3 4 6 7 8 9 10 15 17 20 24 27 28 29 30 35 44 51","a2-p2-09":"0 3 4 5 6 10 12 13 17 22 24 26 27 28 30 41 45 48","a2-p2-10":"0 2 3 5 7 8 11 15 17 18 20 22 23 24 28 40 48","a2-p2-11":"0 1 2 4 9 12 13 14 16 20 21 25 32 33 35 48 49 50","a2-p2-12":"0 1 2 3 5 6 7 12 13 15 17 18 22 23 28 35 42 45 47 53 54","a2-p2-13":"0 1 5 6 9 11 13 14 16 17 18 20 25 27 32 33 35 45","a2-p2-14":"0 1 5 6 7 14 16 18 22 29 30 36 37 41 44 45","a2-p2-15":"0 1 5 8 9 10 11 12 13 14 15 19 21 24 25 27 29 32 46 48","a2-p2-16":"0 1 2 3 4 8 9 11 12 13 18 19 23 25 27 28 34 35 50 53","a2-p2-17":"0 3 5 6 8 9 11 13 15 16 22 23 31 34 37 41 48","a2-p2-18":"0 1 4 5 7 9 10 14 16 17 20 25 30 31 34 36 38 42","a2-p2-19":"0 1 3 5 12 13 18 23 24 27 28 29 30 31 32 33 37 44 52","a2-p2-20":"0 1 2 3 4 8 11 14 15 19 21 23 28 29 31 40 42 50","a2-p2-21":"0 2 6 8 12 13 14 15 21 23 25 32 33 39 41 43 52","a2-p2-22":"0 1 2 3 5 6 7 8 9 20 21 22 24 33 38 41 48 49","a2-p2-23":"0 1 3 4 6 7 9 10 11 18 20 21 22 37 42 43 45 46 49"};   // made by tools/film-index.js: the sentences each film speaks
 // A film can be written as rows [sentence, gap after it, 'its first words', picture]: every row with a picture is a scene, a row without one goes on with the scene before it.
 // picture(t, w, s): t = seconds in the scene, w('word', k) = just before that word of the k-th sentence is said, s(k) = when the k-th sentence begins
 EI.filmRows = D => {

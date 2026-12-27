@@ -712,3 +712,18 @@ details.note summary{cursor:pointer;font-weight:600}
 @media (max-width:560px){ .srg{grid-template-columns:1fr 1fr} .bword{font-size:1.6em} }
 .fil .wq.on{scroll-margin:4rem 0 14rem} .bld .wbox{scroll-margin:9rem 0 7rem}
 @media (max-width:560px){ .bdone .vi{display:none} .bld{gap:.55rem} .bld .pic img{width:2.2rem;height:2.2rem} }
+
+/* v1.10: the same button in the same place, words before and after a story, Easy, scenes */
+.vit{align-items:flex-start} .vit>.btn{min-width:9.4rem;justify-content:flex-start} .vim{padding-top:.42rem}
+.shw{flex-wrap:nowrap} .shw .sw{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap} .sidecard .vit,.sheet .vit{flex-wrap:wrap}
+.reader .tk.ow{text-decoration:underline dotted 1px;text-underline-offset:.28em;text-decoration-color:var(--muted)}
+.wuh{display:flex;gap:1rem;justify-content:space-between;align-items:flex-start} .wuh p{margin:.2rem 0 0} .wus p{margin:0} .wus .ic,.rdend h2 .ic{color:var(--good)}
+.ezb{color:var(--muted)} .ezb.on{color:var(--good)} .wq .ezb,.wq [data-a=scene]{margin-left:0} .ezr{display:flex;flex-wrap:wrap;align-items:center;gap:.2rem .8rem;width:100%}
+.shut{flex-direction:column;align-items:flex-start} .shut p{margin:0}
+.t4{grid-template-columns:repeat(4,minmax(0,1fr))} @media (max-width:560px){ .t4{grid-template-columns:1fr 1fr} }
+.kept{display:grid;gap:.5rem} .kept>div{display:grid;grid-template-columns:8.5rem minmax(4rem,1fr) 3.2rem 5.5rem;gap:.8rem;align-items:center}
+.scn .film{margin:0} .dialog:has(.scn){width:min(52rem,100%)}
+@media (max-width:820px){ .sheet.wd{height:min(66%,34rem)} } @media (min-width:821px){ #sheet:has(.wd){align-items:flex-start;padding-top:14vh} }
+@media (max-width:820px){ #wu .fil:has(.wq.on) .wq:not(.on){display:none} #wu .flb{position:static} .main:has(#wu .flb) .player{display:none} } .hear .bdone .vi{display:inline}
+#wu:empty{display:none} #wu{display:grid;gap:.9rem} #wu .flb{bottom:var(--plh,6rem)} #wu .fil .wq.on{scroll-margin-bottom:20rem}
+.sheet.still{animation:none}

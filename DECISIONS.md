@@ -1646,3 +1646,29 @@ Chủ dự án: “bài đọc nào có video thì có ký hiệu màn hình nh�
 **Ôn từ A2:** nghĩa của từ trong câu → chọn từ cho câu → nghe câu rồi chọn → ghép từ → gõ, có sẵn chữ cái đầu và nghĩa. Mỗi lần ôn đúng tiến một bước, nên khoảng hai tuần sau mới gõ. Từ bước 5 (30 ngày) trở đi như cũ.
 
 **Không đổi:** B1, B2, Career; lịch giãn cách; cách tính Known. Settings → Study → “Practicing A2 words” cho phép quay lại cách gõ từ đầu (`settings.wtap = 0`). Chờ chủ dự án xem A2 rồi mới quyết định có làm cho B1, B2 không.
+
+## 191. v1.10: đọc xong là từ vào lịch ôn; ôn ngay trong Reading (2026-12-27)
+
+Chủ dự án thường không làm hết các bước, chủ yếu đọc bài và xem phim. Trước đây từ chỉ vào lịch khi bấm Finish the lesson, nên phần lớn từ của người học này không bao giờ được ôn. Kế hoạch và nguồn: `PLAN-NHO-LAU.md` trong Project.
+
+**Đọc tới cuối là đủ** (`EI.readDone`, trường `L.rd`). Tính là đã đọc khi: nghe tới câu cuối; phim chạy tới cuối; bấm “I have read it”; hoặc cuối bài đã hiện trên màn hình và đã ở trang đủ lâu (300 từ một phút). Từ của bài được hỏi từ ngày hôm sau, chuyện tính là đã đọc, Today chuyển sang chuyện mới. Áp dụng cho mọi cấp. Làm tiếp Practice sau đó thì không bị tính hai lần (`L.rf`).
+
+**Ôn trong Reading.** Đầu bài: tối đa năm từ A2 cũ đến hạn có trong chuyện, câu hỏi lấy từ chuyện khác (`EI.warm`, `EI.warmX`). Trong bài: từ cũ còn đang ôn có gạch chấm. Cuối bài: ôn tiếp các từ cũ, hoặc sang chuyện sau.
+
+**Từ đã mở nghĩa** (`EI.lookedUp`, trường `lk`): vào danh sách Vocabulary → Looked up và được hỏi từ ngày mai. Không cho vào Known, vì Known nghĩa là không bao giờ hỏi lại; chủ dự án viết “bỏ vào known và cũng nên được sắp xếp vào ôn lại”, hai việc này trái nhau nên làm thành một danh sách riêng.
+
+**Khung nghĩa của từ.** Trước đây từ trong bộ từ của bài thì ẩn nghĩa tiếng Việt, từ ngoài bộ từ thì hiện sẵn. Đây là thiết kế cũ, không phải lỗi, nhưng khó hiểu. Nay mọi từ đều ẩn, và nút hiện/ẩn nằm cố định ngay dưới từ.
+
+**Nghe rồi chọn hình.** Mỗi câu có bốn nghĩa được chọn lại từ đầu; từ đã tìm được không nằm lại, nên câu cuối không còn đoán được bằng loại trừ. Khung điền từ có ba từ thừa.
+
+**Easy** (`EI.easy`): từ nhớ chắc thì khoảng một tháng nữa mới hỏi lại một lần. Không chuyển thẳng sang Known: người học tự thấy nhớ không dự đoán được việc còn nhớ về sau (Karpicke & Roediger 2008). Bấm lại thì hủy.
+
+**Lịch ôn**
+- Từ sai quay lại cuối buổi tới khi đúng một lần (`['again', …]`), ngày mai vẫn hỏi.
+- Từ nhớ đúng chưa đủ ba ngày khác nhau được hỏi trước; từ trễ hơn mười ngày đi trước nữa để không từ nào bị bỏ quên.
+- Chỉ đọc gặp thì đếm (`enc`), không lùi ngày ôn.
+- Từ lần gặp thứ hai, khung từ đóng lúc đầu: tự nhớ rồi mới mở.
+- `EI.memory`, `EI.fit`: đo tỉ lệ nhớ sau mỗi khoảng nghỉ; từ 40 câu trả lời thì khoảng đó dài ra 1,3 lần (nhớ từ 95%), ngắn còn 0,8 (dưới 80%) hoặc 0,6 (dưới 65%). Các ngưỡng này là lựa chọn của người làm, chưa có nghiên cứu nào cho đúng con số đó. Bảng ở Progress → Words.
+- Mô phỏng bằng mã thật (120 ngày, ôn 15 từ mỗi ngày, đúng 85%, chỉ đọc, hai ngày một chuyện): 86% số từ được nhớ lại ở ít nhất ba ngày; mọi từ đều được ôn.
+
+**Cảnh phim trong Review.** Trả lời xong, nếu câu có trong phim thì có nút “See the scene” phát đúng cảnh đó. Danh sách câu của từng phim: `EI.FSAY`, tạo bằng `tools/film-index.js`.

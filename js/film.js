@@ -183,7 +183,7 @@ function make(id, r) {
 }
 
 /* ---------- player ---------- */
-let F = null, T = 0, on = false, box = null, raf = 0, last = 0, tag = 0, cur = null, voice = null, hook = {}, ei = 0;
+let F = null, T = 0, on = false, box = null, raf = 0, last = 0, tag = 0, cur = null, voice = null, hook = {}, ei = 0, lim = 0;
 const $ = q => box && box.querySelector(q), mmss = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
 const slotAt = t => F.sl.find(s => t >= s.t0 - .12 && t < s.t1 - .12) || null;
 function size() { const w = Math.min(W, Math.round((C.clientWidth || 640) * Math.min(3, window.devicePixelRatio || 1))), h = Math.round(w * H / W); if (C.width !== w || C.height !== h) { C.width = w; C.height = h; } X.setTransform(w / W, 0, 0, w / W, 0, 0); X.globalAlpha = 1; }
@@ -212,7 +212,8 @@ function step(now) {
   T = n;
   if (ac && fx && EI.S.settings.fsnd !== 0) { while (ei < F.ev.length && F.ev[ei][0] <= T) { const e = F.ev[ei++]; if (e[0] > was - .4) fx.fire(e[1], ac.currentTime + .01, e.slice(2)); } fx.beds(F.beds(T), ac.currentTime); }
   show();
-  if (T >= F.total - .02) { T = F.total; stop(true); box.classList.add('fin'); return; }
+  if (lim && T >= lim) { T = lim; lim = 0; stop(); return; }   // one scene only (Review)
+  if (T >= F.total - .02) { T = F.total; stop(true); box.classList.add('fin'); if (hook.end) hook.end(); return; }
   raf = requestAnimationFrame(step);
 }
 function paint() { if (!box) return; box.classList.toggle('playing', on); const b = $('.fctl [data-a=fPlay]'); if (b) b.innerHTML = hook.icon(on ? 'pause' : 'play'); }
@@ -224,10 +225,11 @@ function play() {
   const s = F.sl.find(x => T >= x.t0 && T < x.t0 + x.d - .25); if (s) say(s, T - s.t0);
   paint(); raf = requestAnimationFrame(step);
 }
-function seek(t) { const p = on; stop(); T = Math.max(0, Math.min(F.total, t)); box.classList.remove('fin'); box.classList.add('begun'); show(); if (p) play(); }
+function seek(t) { const p = on; stop(); lim = 0; T = Math.max(0, Math.min(F.total, t)); box.classList.remove('fin'); box.classList.add('begun'); show(); if (p) play(); }
 Object.assign(EI.film, {
   play, stop, seek, on: () => on, time: () => T, total: () => F ? F.total : 0, slots: () => F ? F.sl : [], draw: t => { T = t; show(); }, show: () => show(), note: () => F ? F.note : '', data: () => F, canvas: C,
   toggle: () => on ? stop() : play(),
+  clip: i => { const s = F && F.sl.find(x => x.i === i); if (!s) return; seek(Math.max(0, s.t0 - .5)); lim = Math.min(F.total, s.t1); play(); },   // only the moment of this sentence
   sentence: d => { const xs = F.sl, k = xs.findIndex(s => T < s.t1 - .12), i = k < 0 ? xs.length - 1 : k, s = xs[i]; seek(d < 0 ? (T > s.t0 + 1.2 || i === 0 ? s.t0 : xs[i - 1].t0) - .1 : d ? (T < s.t0 - .12 ? s : xs[Math.min(xs.length - 1, i + 1)]).t0 - .1 : s.t0 - .1); },
   sound: () => { if (EI.S.settings.fsnd === 0) hush(); else if (on) wake(); },
   mount: (b, r, h) => {   // the page was drawn (again): put the canvas in its place; a film that is running goes on

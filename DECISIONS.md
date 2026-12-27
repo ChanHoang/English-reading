@@ -1554,3 +1554,11 @@ Yêu cầu của chủ dự án và cách làm:
 ## 180. v0.99: tốc độ đọc 0,8 và 0,9 (2026-12-27)
 
 - Theo yêu cầu của chủ dự án: bỏ 0,5×, thêm 0,8× và 0,9×. Các mức: 0,75 · 0,8 · 0,9 · 1 · 1,25 · 1,5 · 2, giống nhau ở bài đọc và khi nghe mạch chuyện. Máy đang để 0,5× chuyển sang 0,75×.
+
+## 181. v1.00: phim vẽ trong trang, bài thử đầu tiên (2026-12-27)
+
+- Chủ dự án hỏi về việc làm clip cho bài đọc, xem một clip mp4 thử của bài a2-p1-02 rồi yêu cầu: “hãy thử 1 bài vẽ trong trang như cách bạn nói”.
+- Phim **Watch the story** nằm cuối phần đọc của “One Man Inside a Wooden Egg”: 1 phút 44 giây, 19 câu lấy nguyên từ bài, dùng giọng đọc có sẵn. Đặt sau bài đọc vì phim cho biết phần kết. Không có câu hỏi, không tính vào tiến độ.
+- Vẽ bằng mã thay vì file video: khoảng 42 KB so với 9–38 MB, bấm được vào từng từ, tắt bật được tiếng Anh, tiếng Việt và tiếng nền, theo đúng tốc độ đọc đang chọn, xem được khi không có mạng.
+- Hình chờ giọng đọc, không phải ngược lại: mạng chậm thì hình đợi. Khi thứ khác trên trang phát tiếng thì phim dừng.
+- Đây là bài thử. Chưa làm thêm phim khi chủ dự án chưa chọn.

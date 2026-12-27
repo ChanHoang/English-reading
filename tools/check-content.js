@@ -253,6 +253,14 @@ if (!only) ['A2', 'B1', 'B2'].forEach(l => {
   const g = rs.filter(r => { const n = r.predict.o.map(o => tx(o).length); return n[r.predict.a || 0] === Math.max(...n); }).length / (rs.length || 1);
   if (g > .5) Wn(l, 'the right guess before the story is the longest option in ' + Math.round(g * 100) + '% of the stories (keep it under 50%)');
 });
+// films drawn in the page (v1.00): the sentences they speak must still be the sentences of the story
+if (!only) (EI.FILMS || []).forEach(id => {
+  const r = EI.rById(id), f = 'data/films/' + id + '.js'; if (!r || !fs.existsSync(path.join(root, f))) { E(id, 'EI.FILMS names it, but the story or ' + f + ' is missing'); return; }
+  let D = null; ctx.Path2D = class {}; EI.film = { add: (i, make) => { if (i === id) D = make(new Proxy({}, { get: () => () => 0 })); } }; run(f); delete EI.film;
+  if (!D) { E(id, f + ' does not add a film for this story'); return; }
+  D.say.forEach(([i, , t]) => { if (!r.S[i] || !r.S[i].plain.startsWith(t)) E(id, 'film: sentence ' + i + ' does not begin with “' + t + '”'); });
+  const at = D.say.map(x => x[0]); D.scenes.forEach(([n, a, b]) => { if (!D.draw[n] || (a != null && !(at.includes(a) && at.includes(b)))) E(id, 'film: scene ' + n + ' has no picture or names a sentence the film does not speak'); });
+});
 console.log('\n id          words  targets  new/words  target-tokens  in≥2 sent.  above-level  (incidental)  test items (c/w/g)  lesson');
 rows.forEach(x => console.log(' ' + x[0].padEnd(11) + String(x[1]).padStart(6) + String(x[2]).padStart(9) + x[3].padStart(11) + x[4].padStart(15) + x[5].padStart(12) + x[6].padStart(13) + x[7].padStart(14) + String(x[8]).padStart(20) + x[9].padStart(9)));
 console.log('\n' + errors + ' error(s), ' + warns + ' warning(s)');

@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v0.99';
+EI.VERSION = 'v1.00';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -1165,6 +1165,7 @@ EI.SYNC_URL = 'https://ei-sync.chanhoang226.workers.dev';   // the deployed Work
 })();
 
 /* ---------- recorded AI voice: file name for a text (same function in tools/audio-items.js) ---------- */
+EI.FILMS = ['a2-p1-02'];   // stories with a film drawn in the page: data/films/<id>.js, played by js/film.js
 EI.audioKey = str => {   // cyrb53 hash, base 36
   let h1 = 0xdeadbeef, h2 = 0x41c6ce57;
   for (let i = 0, ch; i < str.length; i++) { ch = str.charCodeAt(i); h1 = Math.imul(h1 ^ ch, 2654435761); h2 = Math.imul(h2 ^ ch, 1597334677); }
@@ -1213,6 +1214,7 @@ A.label = text => {
   return !A.tts ? 'No speech voice on this device' : 'Machine voice (browser, en-US)' + (A.voice() ? ' · ' + A.voice().name : '');
 };
 let el = null, seq = 0, blobUrl = null;
+Object.defineProperty(A, 'tag', { get: () => seq });   // changes whenever something else starts or stops the voice
 // Files of the next sentences are fetched while this one plays, so there is no wait between two sentences on a slow network.
 const pre = new Map();
 // When the voice comes from R2 and cannot be reached, the file published with the site is tried before the browser voice.
@@ -1232,6 +1234,12 @@ const speak = (text, opt, done) => {
   A.cur = u; // keep a reference so the browser does not drop the utterance early
   speechSynthesis.speak(u);
 };
+// phones let a sound start later only if its media element was first used inside a tap
+A.prime = () => {
+  if (!A.rec()) return; if (!el) el = new Audio();
+  try { el.pause(); } catch (e) { /* ignore */ }
+  if (!el.dataset || !el.dataset.unlocked) { el.src = SILENT; el.play().then(() => { el.dataset.unlocked = '1'; }).catch(() => {}); }
+};
 A.say = (text, opt) => {
   opt = opt || {}; EI.radio.pause();
   const my = ++seq, t0 = Date.now();
@@ -1242,9 +1250,7 @@ A.say = (text, opt) => {
   A.playing = null;
   if (!f) { speak(text, opt, done); return; }
   // one media element, started inside the tap so phones allow later plays; the file comes as a blob (no range requests)
-  if (!el) el = new Audio();
-  try { el.pause(); } catch (e) { /* ignore */ }
-  if (!el.dataset || !el.dataset.unlocked) { el.src = SILENT; el.play().then(() => { el.dataset.unlocked = '1'; }).catch(() => {}); }
+  A.prime();
   getFile(f.url).then(b => {
     if (my !== seq) return;
     if (blobUrl) URL.revokeObjectURL(blobUrl);

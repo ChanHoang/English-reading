@@ -31,6 +31,7 @@ data/verbs.js, data/gramart.js, tools/test-verbs.js   máy dựng câu 12 thì; 
 tools/test-check.js, tools/make-forms.js          đo chất lượng của js/check.js; tạo lại data/forms.js
 tools/make-map.mjs                                tạo lại data/map.js khi cần
 data/tells-*.js                                   chuyện kể lại trong một phút, tiếng Anh dễ (bắt buộc với bài ngoài Career)
+js/film.js, data/films/<mã bài>.js                phim vẽ trong trang (CONTENT_GUIDE mục 4e), chỉ tải khi mở bài có phim
 tools/check-content.js                            kiểm tra nội dung — phải 0 error
 tools/tag-targets.js                              tìm từ mục tiêu chưa đánh dấu
 tools/mc-review.js                                rà và sửa giải thích từng phương án trắc nghiệm (status, dump, apply)

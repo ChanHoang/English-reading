@@ -1,0 +1,140 @@
+/* English Improve: films drawn in the page. Loaded only when a story with a film is on screen (EI.FILMS in core.js; how to add one: CONTENT_GUIDE.md).
+   A film is a function of time: draw(T) paints one moment, so it can stop, jump and change speed. The voice is the recorded voice of the
+   story's own sentences; the film waits for it. Background sounds are made in the browser, there are no sound or video files. */
+(function () {
+'use strict';
+const C = document.createElement('canvas'), X = C.getContext('2d', { alpha: false }), W = 1920, H = 864, PI = Math.PI, A = EI.audio;   // one canvas for all films: it moves along when the page is drawn again
+C.setAttribute('role', 'img');
+
+/* ---------- drawing kit, in units of a picture 1920 × 864 ---------- */
+const cl=(x,a=0,b=1)=>x<a?a:x>b?b:x, L=(a,b,k)=>a+(b-a)*k, ea=k=>{k=cl(k);return k*k*(3-2*k)}, E=(t,a,b)=>ea((t-a)/(b-a)), out=k=>1-Math.pow(1-cl(k),3), back=k=>{k=cl(k);const c=1.7;return 1+(c+1)*Math.pow(k-1,3)+c*Math.pow(k-1,2)}, sin=Math.sin,cos=Math.cos;
+const rnd=s=>{let x=sin(s*127.1+311.7)*43758.5453;return x-Math.floor(x)};
+const INK='#201e4b',Y='#ffd43b';
+function save(f){X.save();f();X.restore()}
+function P(d,fill,st,lw){const p=d instanceof Path2D?d:new Path2D(d);if(fill){X.fillStyle=fill;X.fill(p)}if(st){X.strokeStyle=st;X.lineWidth=lw||4;X.lineJoin='round';X.lineCap='round';X.stroke(p)}return p}
+function el(x,y,a,b,fill,st,lw,r){X.beginPath();X.ellipse(x,y,Math.abs(a),Math.abs(b),r||0,0,2*PI);if(fill){X.fillStyle=fill;X.fill()}if(st){X.strokeStyle=st;X.lineWidth=lw||4;X.stroke()}}
+function rr(x,y,w,h,r,fill,st,lw){X.beginPath();X.roundRect(x,y,w,h,r);if(fill){X.fillStyle=fill;X.fill()}if(st){X.strokeStyle=st;X.lineWidth=lw||4;X.stroke()}}
+function ln(pts,st,lw){X.beginPath();pts.forEach((p,i)=>i?X.lineTo(p[0],p[1]):X.moveTo(p[0],p[1]));X.strokeStyle=st;X.lineWidth=lw;X.lineCap='round';X.lineJoin='round';X.stroke()}
+const gc={};function vg(y0,y1,...cs){const k=y0+'|'+y1+cs;if(!gc[k]){const g=X.createLinearGradient(0,y0,0,y1);cs.forEach((c,i)=>g.addColorStop(i/(cs.length-1),c));gc[k]=g}return gc[k]}
+function wave(y,amp,len,ph,fill){X.beginPath();X.moveTo(-60,H+60);for(let x=-60;x<=W+60;x+=24)X.lineTo(x,y+sin(x/len+ph)*amp+sin(x/len*2.3+ph*1.7)*amp*.35);X.lineTo(W+60,H+60);X.closePath();X.fillStyle=fill;X.fill()}
+// two-bone limb: from a to b with bend side s
+function limb(ax,ay,bx,by,l1,l2,s,col,w){let dx=bx-ax,dy=by-ay,d=Math.hypot(dx,dy);const m=l1+l2-.5;if(d>m){bx=ax+dx/d*m;by=ay+dy/d*m;dx=bx-ax;dy=by-ay;d=m}const a=Math.acos(cl((l1*l1+d*d-l2*l2)/(2*l1*d),-1,1)),b=Math.atan2(dy,dx)+a*s,kx=ax+cos(b)*l1,ky=ay+sin(b)*l1;ln([[ax,ay],[kx,ky],[bx,by]],col,w);return[bx,by]}
+function bub(n,x,y,t,sp,hh,seed,wd=40){for(let i=0;i<n;i++){const p=(t*sp*(.7+rnd(i+seed)*.6)+rnd(i*3+seed))%1,r=(3+rnd(i*7+seed)*9)*(.6+p*.6);X.globalAlpha=cl((1-p)*1.4)*.75;el(x+(rnd(i*5+seed)-.5)*wd+sin(t*3+i)*8*p,y-p*hh,r,r,null,'#d6ecff',2.5)}X.globalAlpha=1}
+function deep(t,d,sx,cs){ // background under water; d = depth 0..1, sx = distance travelled
+ X.fillStyle=vg(0,H,...(cs||['#2f7197','#1b4478','#0f1f4d']));X.fillRect(0,0,W,H);X.fillStyle='rgba(7,10,42,'+(d*.42)+')';X.fillRect(0,0,W,H);
+ save(()=>{X.globalAlpha=(1-d*.75)*.16;for(let i=0;i<6;i++){const x=((i*380-sx*.3)%2280+2280)%2280-180,w=70+rnd(i)*90;P(`M${x} -20 L${x+w} -20 L${x+w-240} ${H} L${x-w*1.4-240} ${H}Z`,'#dff4ff')}});
+ for(let i=0;i<46;i++){const z=.4+rnd(i)*.9,x=((rnd(i*3)*2100-sx*z+t*6)%2100+2100)%2100-60,y=((rnd(i*9)*1000-d*900*z+sin(t+i)*6)%1000+1000)%1000-60;X.globalAlpha=.16+z*.22;el(x,y,2.6*z,2.6*z,'#dcecff')}X.globalAlpha=1}
+function sky(c,sun){X.fillStyle=c;X.fillRect(0,0,W,H);if(sun){el(sun[0],sun[1],sun[2]*1.5,sun[2]*1.5,sun[4]||'rgba(255,212,59,.18)');el(sun[0],sun[1],sun[2],sun[2],sun[3])}}
+function stars(t){for(let i=0;i<70;i++){X.globalAlpha=.35+.5*Math.abs(sin(t*.8+i));el(rnd(i*2)*W,rnd(i*5)*430,1.5+rnd(i)*2,1.5+rnd(i)*2,'#fff')}X.globalAlpha=1}
+function cloud(x,y,s,c){save(()=>{X.translate(x,y);X.scale(s,s);P('M-150 20 C-170 -10 -130 -34 -104 -24 C-96 -62 -34 -70 -14 -38 C10 -66 66 -54 70 -20 C110 -34 150 -8 136 20Z',c)})}
+function txt(s,x,y,f,c,al){X.font=f;X.fillStyle=c;X.textAlign=al||'left';X.fillText(s,x,y)}
+// paper grain, drawn once
+const G = document.createElement('canvas'); G.width = 960; G.height = 432; { const g = G.getContext('2d'), d = g.createImageData(960, 432); for (let i = 0; i < d.data.length; i += 4) { const v = rnd(i * .37) * 255; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = 13; } g.putImageData(d, 0, 0); }
+const LIT = 'Literata,Georgia,serif', BVP = '"Be Vietnam Pro",sans-serif';
+const kit = { X, W, H, PI, sin, cos, cl, L, ea, E, out, back, rnd, INK, Y, LIT, BVP, save, P, el, rr, ln, vg, wave, limb, bub, deep, sky, stars, cloud, txt };
+
+/* ---------- sounds, made in the browser ---------- */
+let ac = null, bus = null, NZ = null;
+const SND = EI.filmSound = (ctx, dest) => {   // also used by the test with an OfflineAudioContext
+  const sr = ctx.sampleRate; if (!NZ || NZ.sampleRate !== sr) { NZ = ctx.createBuffer(1, sr * 4, sr); const d = NZ.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; }
+  const gn = v => { const g = ctx.createGain(); g.gain.value = v; return g; };
+  const noise = (lo, hi, loop) => { const s = ctx.createBufferSource(), a = ctx.createBiquadFilter(), b = ctx.createBiquadFilter(), g = gn(.25 / (.577 * Math.sqrt((hi - lo) * 1.15 / (sr / 2)))); s.buffer = NZ; s.loop = true; a.type = 'highpass'; a.frequency.value = Math.max(10, lo); b.type = 'lowpass'; b.frequency.value = hi; s.connect(a); a.connect(b); b.connect(g); if (loop) s.start(0, Math.random() * 3); return [s, g]; };
+  const env = (g, t, a, peak, d) => { g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(peak, t + a); g.gain.setTargetAtTime(0, t + a, d); };   // fast rise, slow fall
+  const puff = (g, t, d, peak) => { g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(peak, t + d / 2); g.gain.linearRampToValueAtTime(0, t + d); };
+  const nz = (t, lo, hi, d, f) => { const [s, n] = noise(lo, hi), g = gn(0); f(g); n.connect(g); g.connect(dest); s.start(t, Math.random() * 3); s.stop(t + d); };
+  const osc = (t, f, d, f2, fn) => { const o = ctx.createOscillator(), g = gn(0); o.frequency.setValueAtTime(f, t); if (f2) o.frequency.linearRampToValueAtTime(f2, t + d); fn(g); o.connect(g); g.connect(dest); o.start(t); o.stop(t + d); };
+  const one = {
+    tone: (t, f, v) => [[1, 1, .7], [2, .35, .1], [3.01, .12, .05]].forEach(([m, a, d]) => osc(t, f * m, d * 5, 0, g => env(g, t, .005, v * a, d))),
+    tick: (t, v, hi) => { nz(t, 1500, 5200, .06, g => env(g, t, .001, v * 1.4, .008)); osc(t, hi ? 2300 : 1800, .05, 0, g => env(g, t, .001, v * .5, .006)); },
+    bubble: (t, v) => { const f = 420 + Math.random() * 560; osc(t, f, .1, f * 1.55, g => puff(g, t, .1, v)); },
+    rub: (t, lo, hi, d, v) => nz(t, lo, hi, d, g => puff(g, t, d, v)),
+    splash: (t, v) => nz(t, 250, 4200, 1.8, g => env(g, t, .03, v, .35)),
+    clang: (t, v) => [[523, 1], [1187, .6], [1933, .4], [2710, .25]].forEach(([f, a]) => osc(t, f, .7, 0, g => env(g, t, .001, v * a, .14))),
+    boom: (t, v) => { nz(t, 20, 160, 3.4, g => env(g, t, .004, v * 1.6, .75)); osc(t, 62, 1.8, 30, g => env(g, t, .004, v * .55, .45)); nz(t + .08, 300, 3800, 3.4, g => env(g, t + .08, .12, v * .28, .8)); }
+  };
+  const bed = { sea: [120, 900], deep: [30, 190], wind: [200, 700] }, on = {};
+  return {
+    fire: (k, t, a) => one[k](t, ...a),
+    beds: (lv, t) => { for (const k in bed) { const v = lv[k] || 0; if (!on[k]) { if (!v) continue; const [, n] = noise(...bed[k], 1), g = gn(0), m = gn(1), l = ctx.createOscillator(), q = gn(.3); l.frequency.value = .19; l.connect(q); q.connect(m.gain); l.start(); n.connect(m); m.connect(g); g.connect(dest); on[k] = g; } on[k].gain.setTargetAtTime(v, t, .25); } }
+  };
+};
+let fx = null;
+const wake = () => { if (EI.S.settings.fsnd === 0) return; try { if (!ac) { ac = new (window.AudioContext || window.webkitAudioContext)(); bus = ac.createGain(); bus.gain.value = .6; bus.connect(ac.destination); fx = SND(ac, bus); } ac.resume(); } catch (e) { ac = null; } };
+const hush = () => { if (ac) ac.suspend().catch(() => {}); };
+
+/* ---------- one film: its time line and its picture ---------- */
+const DEF = {}, LEAD = .35, FD = .45;   // LEAD: a scene starts this long before its first sentence; FD: length of a scene change
+EI.film = { add: (id, f) => { DEF[id] = f; }, has: id => !!DEF[id] };
+function make(id, r) {
+  const D = DEF[id](kit), sl = []; let t = D.start;
+  D.say.forEach(([i, gap]) => { const o = r.S[i], d = A.dur(o.plain).s; sl.push({ i, o, d, t0: t, t1: t + d + gap }); t += d + gap; });
+  const at = i => sl.find(s => s.i === i), sc = D.scenes.map(a => ({ n: a[0], a: a[1] == null ? 0 : at(a[1]).t0 - LEAD, b: a[1] == null ? 0 : at(a[2]).t1 - LEAD, s: a[1] == null ? [] : sl.filter(s => s.i >= a[1] && s.i <= a[2]).map(s => s.t0) }));
+  if (!sc[0].b) sc[0].b = sc[1].a; const total = sc[sc.length - 1].b, b = i => at(i).t0 - LEAD;
+  const ev = D.sounds(b, total).sort((p, q) => p[0] - q[0]), beds = D.beds(b, total);
+  const paint = (c, t) => save(() => { X.beginPath(); X.rect(0, 0, W, H); X.clip(); D.draw[c.n](t, k => (c.s[k] == null ? c.b : c.s[k]) - c.a); });
+  return { id, sl, total, ev, beds, poster: D.poster, note: D.note, title: r.title, draw: T => {
+    T = Math.max(0, Math.min(T, total - .001)); const n = Math.max(0, sc.findIndex(c => T < c.b)), c = sc[n], p = sc[n - 1], q = T - c.a; paint(c, q);
+    if (p && q < FD) { const e = W * ea(q / FD) * 1.12 - 60; save(() => { X.beginPath(); X.moveTo(e, 0); for (let y = 0; y <= H; y += 24) X.lineTo(e + sin(y / 70 + 3) * 26, y); X.lineTo(W, H); X.lineTo(W, 0); X.closePath(); X.clip(); paint(p, p.b - p.a + q * .3); }); }
+    X.drawImage(G, 0, 0, W, H); } };
+}
+
+/* ---------- player ---------- */
+let F = null, T = 0, on = false, box = null, raf = 0, last = 0, tag = 0, cur = null, voice = null, hook = {}, ei = 0;
+const $ = q => box && box.querySelector(q), mmss = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+const slotAt = t => F.sl.find(s => t >= s.t0 - .12 && t < s.t1 - .12) || null;
+function size() { const w = Math.min(W, Math.round((C.clientWidth || 640) * Math.min(3, window.devicePixelRatio || 1))), h = Math.round(w * H / W); if (C.width !== w || C.height !== h) { C.width = w; C.height = h; } X.setTransform(w / W, 0, 0, w / W, 0, 0); X.globalAlpha = 1; }
+function show() {   // picture, caption and position for the time T
+  if (!F || !box) return; size(); F.draw(T);
+  const s = slotAt(T); if (s !== cur || !$('.fc.on')) { box.querySelectorAll('.fc.on').forEach(x => x.classList.remove('on')); const x = $('.fc[data-k="' + (s ? F.sl.indexOf(s) : -1) + '"]'); if (x) x.classList.add('on'); cur = s; }
+  if (s) box.querySelectorAll('.fc.on .tg').forEach(x => x.classList.toggle('lit', T >= s.t0 + x.dataset.f * s.d * .97));
+  const k = $('.fseek'); if (k) k.value = T.toFixed(1); const m = $('.ftime'); if (m) m.textContent = mmss(T) + ' / ' + mmss(F.total);
+}
+function say(s, from) {
+  const v = voice = { s, at: performance.now(), end: false, file: !!A.fileFor(s.o.plain) }, k = F.sl.indexOf(s);
+  A.say(s.o.plain, { start: from > .15 && v.file ? from : 0, next: F.sl.slice(k + 1, k + 3).map(x => x.o.plain), onend: ok => { if (voice !== v) return; v.end = true; if (ok) T = Math.max(T, s.t0 + s.d - .15); } });
+  tag = A.tag;
+}
+function step(now) {
+  if (!on) return; if (!box || !box.isConnected) { stop(); return; }
+  if (A.tag !== tag) { stop(true); return; }   // something else on the page speaks now
+  const dt = Math.min(.1, (now - last) / 1000) * (EI.S.settings.rate || 1), was = T; last = now;
+  const v = voice, s = v && !v.end ? v.s : null; let n = T + dt;
+  if (s) {   // the voice leads
+    const p = A.pos();
+    if (p != null) { const g = s.t0 + p - n; n = Math.abs(g) > .3 ? s.t0 + p : Math.max(T, n + g * .15); }
+    else if (v.file && now - v.at < 2500) n = Math.min(n, Math.max(T, s.t0 + .25));   // still loading
+    n = Math.min(n, s.t0 + s.d);
+  } else { const x = F.sl.find(q => q.t0 > T - .001 && q.t0 <= n && !(v && v.s === q)); if (x) { n = x.t0; T = n; say(x, 0); } }
+  T = n;
+  if (ac && fx && EI.S.settings.fsnd !== 0) { while (ei < F.ev.length && F.ev[ei][0] <= T) { const e = F.ev[ei++]; if (e[0] > was - .4) fx.fire(e[1], ac.currentTime + .01, e.slice(2)); } fx.beds(F.beds(T), ac.currentTime); }
+  show();
+  if (T >= F.total - .02) { T = F.total; stop(true); box.classList.add('fin'); return; }
+  raf = requestAnimationFrame(step);
+}
+function paint() { if (!box) return; box.classList.toggle('playing', on); const b = $('.fctl [data-a=fPlay]'); if (b) b.innerHTML = hook.icon(on ? 'pause' : 'play'); }
+function stop(quiet) { if (!on) return; on = false; cancelAnimationFrame(raf); if (!quiet) A.stop(); voice = null; hush(); paint(); }
+function play() {
+  if (on || !F) return; if (T >= F.total - .05) T = 0; box.classList.remove('fin'); box.classList.add('begun');
+  if (hook.before) hook.before(); A.prime(); wake(); on = true; last = performance.now(); voice = null; ei = F.ev.findIndex(e => e[0] >= T); if (ei < 0) ei = F.ev.length;
+  A.ahead(F.sl.filter(s => s.t1 > T).slice(0, 2).map(s => s.o.plain)); tag = A.tag;
+  const s = F.sl.find(x => T >= x.t0 && T < x.t0 + x.d - .25); if (s) say(s, T - s.t0);
+  paint(); raf = requestAnimationFrame(step);
+}
+function seek(t) { const p = on; stop(); T = Math.max(0, Math.min(F.total, t)); box.classList.remove('fin'); box.classList.add('begun'); show(); if (p) play(); }
+Object.assign(EI.film, {
+  play, stop, seek, on: () => on, time: () => T, total: () => F ? F.total : 0, slots: () => F ? F.sl : [], draw: t => { T = t; show(); }, show: () => show(), note: () => F ? F.note : '', data: () => F, canvas: C,
+  toggle: () => on ? stop() : play(),
+  sentence: d => { const xs = F.sl, k = xs.findIndex(s => T < s.t1 - .12), i = k < 0 ? xs.length - 1 : k, s = xs[i]; seek(d < 0 ? (T > s.t0 + 1.2 || i === 0 ? s.t0 : xs[i - 1].t0) - .1 : d ? (T < s.t0 - .12 ? s : xs[Math.min(xs.length - 1, i + 1)]).t0 - .1 : s.t0 - .1); },
+  sound: () => { if (EI.S.settings.fsnd === 0) hush(); else if (on) wake(); },
+  mount: (b, r, h) => {   // the page was drawn (again): put the canvas in its place; a film that is running goes on
+    hook = h; box = b; if (!F || F.id !== r.id || F.voice !== A.rec()) { on = false; F = make(r.id, r); F.voice = A.rec(); T = 0; }
+    cur = null; b.querySelector('.fpic').prepend(C); C.setAttribute('aria-label', r.title + ': drawn film');
+    if (T > 0) b.classList.add('begun'); if (T >= F.total) b.classList.add('fin'); const k = $('.fseek'); if (k) k.max = F.total.toFixed(1);
+    const go = () => { if (box !== b) return; const t = T; if (!t && !on) T = F.poster; show(); if (!t && !on) { T = 0; const m = $('.ftime'); if (m) m.textContent = mmss(F.total); if (k) k.value = 0; const c = b.querySelector('.fc.on'); if (c && c.dataset.k !== '-1') { c.classList.remove('on'); } } };
+    go(); paint(); Promise.all(['700 80px Literata', '800 80px Literata', '500 40px "Be Vietnam Pro"'].map(f => document.fonts.load(f, 'A'))).then(go, () => {});
+  },
+  resize: () => { if (F && box && box.isConnected && !on) { const t = T; if (!t && !box.classList.contains('begun')) { size(); F.draw(F.poster); } else show(); } }
+});
+window.addEventListener('resize', () => EI.film.resize());
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') stop(); });
+})();

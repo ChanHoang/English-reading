@@ -120,7 +120,7 @@ function render() {
   if (wait) { if (!partErr) partOf(wait).then(() => { if (S.cur === c) keep(); }, () => { partErr = true; if (S.cur === c) keep(); }); return; }
   partErr = false; const L = v === 'reading' && c.rid && S.lessons[c.rid];
   if (v === 'reading' && !c.rid && c.level !== CAR) afterLib();
-  if (L && L.stage === 'read') { const m = $('#main'); if (L.scroll) m.scrollTop = L.scroll; m.onscroll = () => { L.scroll = m.scrollTop; paintRead(); }; paintRead(); paintPlayer(); if (sh) drawSheet(); }
+  if (L && L.stage === 'read') { const m = $('#main'); filmIn(); if (L.scroll) m.scrollTop = L.scroll; m.onscroll = () => { L.scroll = m.scrollTop; paintRead(); }; paintRead(); paintPlayer(); if (sh) drawSheet(); }
   const er = $('.tmb .on'); if (er) er.parentNode.scrollLeft = er.offsetLeft - er.parentNode.offsetLeft - er.parentNode.clientWidth / 2 + 20;
   if (v === 'listen') paintListen(); if (v === 'mini') paintMini();
   if (v === 'today') paintOff(); if (v === 'settings') paintVoices();
@@ -1156,7 +1156,7 @@ function vLesson(r) {
     const c = S.cur;
     h += '<div class="tools"><button class="chip' + (S.settings.hl ? ' on' : '') + '" data-a="tHl">Target words</button><button class="chip' + (c.gr ? ' on' : '') + '" data-a="tGr">Grammar</button><button class="chip' + (c.veil ? ' on' : '') + '" data-a="tVeil">' + ic('phones') + ' first, text after</button><button class="chip' + (c.focus ? ' on' : '') + '" data-a="tFocus">Focus</button><button class="chip" data-a="tType" aria-label="Text size and paper">Aa</button><button class="chip" data-a="spk">' + ic('mic') + ' Say six lines</button></div>' +
       (S.facts.length < 3 ? '<p class="vi">' + TAPS + '</p>' : '<details class="taps"><summary class="small muted">What can I tap?</summary><p class="vi">' + TAPS + '</p></details>') +
-      heroHTML(r) + '<article class="reader' + (S.settings.hl ? ' hl' : '') + (c.gr ? ' gr' : '') + (c.veil ? ' veil' : '') + '" id="reader">' + readerHTML(r) + '</article><div id="tapped">' + tappedHTML(r, L) + '</div>' + (c.veil ? '' : storyTime(r)) + predictRev(r, L, L.prevOpen !== false) +
+      heroHTML(r) + '<article class="reader' + (S.settings.hl ? ' hl' : '') + (c.gr ? ' gr' : '') + (c.veil ? ' veil' : '') + '" id="reader">' + readerHTML(r) + '</article>' + (c.veil ? '' : filmHTML(r)) + '<div id="tapped">' + tappedHTML(r, L) + '</div>' + (c.veil ? '' : storyTime(r)) + predictRev(r, L, L.prevOpen !== false) +
       '<div class="rowg"><button class="btn primary" data-a="stage" data-s="gram">Next: grammar in this story</button><button class="btn" data-a="stage" data-s="practice">Go to practice</button></div>';
     // wide screen: the picture sits in the free column on the left of the story (above the word / sentence panel), so the story stays short
     return '<div class="rdbar" aria-hidden="true"><i></i></div><div class="rdgrid"><aside class="side" aria-label="Picture, word and sentence">' + (heroHTML(r) ? '<div class="sidepic">' + heroHTML(r) + '</div>' : '') + '<div class="sidebox" id="side">' + SIDE0 + '</div></aside>' + page(h) + '</div>' + playerHTML();
@@ -1444,6 +1444,39 @@ const keyLabel = e => { const c = e.code, base = c === 'Space' ? 'Space' : /^Key
 const keyHit = (k, e) => k && k.code === e.code && !!k.alt === e.altKey && !!k.ctrl === e.ctrlKey && !!k.shift === e.shiftKey && !!k.meta === e.metaKey;
 A.keySet = d => { keyCap = d.k; keep(); };
 A.keyClear = d => { delete S.settings.keys[d.k]; keyCap = null; EI.save(); keep(); };
+
+/* ----- a film at the end of the text: drawn in the page from js/film.js + data/films/<id>.js, with the voice of the story ----- */
+function filmHTML(r) {
+  if (EI.inlined || !EI.FILMS.includes(r.id)) return '';
+  const b = (a, i, t) => '<button class="btn icon" data-a="' + a + '" aria-label="' + t + '" title="' + t + '">' + ic(i) + '</button>', tg = (k, t) => '<button class="chip' + (S.settings[k] === 0 ? '' : ' on') + '" data-a="fSet" data-k="' + k + '" aria-pressed="' + (S.settings[k] !== 0) + '">' + t + '</button>';
+  return '<section class="filmc" id="film"><div class="fhd"><h2>Watch the story</h2><p class="vi">Phim vẽ, kể lại bằng chính các câu trong bài. Xem sau khi đọc, vì phim cho biết phần kết.</p></div>' +
+    '<figure class="film' + (S.settings.fen === 0 ? ' noen' : '') + (S.settings.fvi === 0 ? ' novi' : '') + '" data-id="' + r.id + '"><div class="fpic" data-a="fPlay"><button class="fbig" data-a="fPlay" aria-label="Play the film">' + ic('play') + '</button></div><div class="fcap" lang="en"></div>' +
+    '<div class="fctl">' + b('fPlay', 'play', 'Play or pause the film') + b('fPrev', 'prev', 'Previous sentence of the film') + b('fAgain', 'again', 'Hear this sentence of the film again') + b('fNext', 'next', 'Next sentence of the film') +
+    '<input type="range" class="fseek" min="0" max="1" step="0.1" value="0" aria-label="Position in the film"><span class="ftime num"></span>' + (document.fullscreenEnabled ? b('fFull', 'zoom', 'Full screen') : '') + '</div></figure>' +
+    '<div class="rowg fset"><span class="small muted">Show:</span>' + tg('fen', 'English') + tg('fvi', 'Tiếng Việt') + tg('fsnd', 'Sound effects') + '</div><p class="vi small fnote"></p></section>';
+}
+let filmIO = null;
+function filmIn() {   // the code of a film is loaded when its place comes near the screen
+  if (filmIO) { filmIO.disconnect(); filmIO = null; } const x = $('.film'); if (!x) return;
+  const id = x.dataset.id, go = () => { if (x.isConnected) filmMount(x, EI.rById(id)); };
+  if (EI.film && EI.film.has(id)) { go(); return; }
+  const load = () => (EI.film ? Promise.resolve() : loadScripts(['js/film.js'])).then(() => EI.film.has(id) || loadScripts(['data/films/' + id + '.js'])).then(go).catch(() => { const n = $('.fnote'); if (n) n.textContent = 'Không tải được phim. Kiểm tra mạng rồi mở lại bài.'; });
+  if (typeof IntersectionObserver === 'undefined') { load(); return; }
+  filmIO = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { filmIO.disconnect(); filmIO = null; load(); } }, { root: $('#main'), rootMargin: '900px' }); filmIO.observe(x);
+}
+function filmMount(x, r) {
+  EI.film.mount(x, r, { icon: ic, before: () => { if (P.on) { P.on = false; P.seq++; paintPlayer(); } if (sh) closeSheet(); } });
+  // all captions lie on top of each other, so the space under the picture always fits the longest one
+  x.querySelector('.fcap').innerHTML = '<div class="fc on" data-k="-1"><p class="vi" lang="vi">Bấm vào một từ dưới hình: phim dừng lại và hiện nghĩa của từ đó.</p></div>' + EI.film.slots().map((s, k) => { const n = s.o.plain.length; let c = 0;
+    return '<div class="fc" data-k="' + k + '"><p class="fen"><span class="sn" data-si="' + s.i + '">' + s.o.tk.map((t, j) => { const f = (c / n).toFixed(3); c += t.t.length; return t.w ? '<span class="tk' + (t.tg ? ' tg' : '') + '" data-j="' + j + '" data-f="' + f + '">' + esc(t.t) + '</span>' : esc(t.t); }).join('') + '</span></p><p class="fvi" lang="vi">' + esc(s.o.vi) + '</p></div>'; }).join('');
+  const n = $('.fnote'); if (n) n.textContent = EI.film.note(); if (EI.film.time() > 0) EI.film.show();
+}
+A.fPlay = () => { if (EI.film) EI.film.toggle(); };
+A.fPrev = () => { if (EI.film) EI.film.sentence(-1); }; A.fNext = () => { if (EI.film) EI.film.sentence(1); }; A.fAgain = () => { if (EI.film) EI.film.sentence(0); };
+A.fFull = () => { const x = $('.film'); if (document.fullscreenElement) document.exitFullscreen(); else if (x && x.requestFullscreen) x.requestFullscreen().catch(() => {}); };
+A.fSet = (d, e) => { const v = S.settings[d.k] === 0 ? 1 : 0; S.settings[d.k] = v; EI.save(); e.classList.toggle('on', !!v); e.setAttribute('aria-pressed', !!v); const x = $('.film'); if (d.k === 'fsnd') { if (EI.film) EI.film.sound(); } else if (x) x.classList.toggle(d.k === 'fen' ? 'noen' : 'novi', !v); };
+document.addEventListener('fullscreenchange', () => { if (EI.film) EI.film.resize(); });
+document.addEventListener('input', e => { if (e.target.classList && e.target.classList.contains('fseek') && EI.film) EI.film.seek(+e.target.value); });
 
 /* ----- word / sentence sheet ----- */
 function openSheet(si, j) {
@@ -2330,7 +2363,8 @@ document.addEventListener('click', e => {
     act(() => f(el.dataset, el)); return;
   }
   const tk = e.target.closest('.tk'), sn = e.target.closest('.sn');
-  if (sn && sn.closest('#reader')) openSheet(+sn.dataset.si, tk ? +tk.dataset.j : null);
+  if (sn && sn.closest('.film')) { EI.film.stop(); if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); }   // a tap on a word stops the film and shows the word
+  if (sn && sn.closest('#reader, .film')) openSheet(+sn.dataset.si, tk ? +tk.dataset.j : null);
 });
 // press and hold a sentence -> Vietnamese translation
 document.addEventListener('pointerdown', e => { const sn = e.target.closest && e.target.closest('#reader .sn'); if (!sn) return; clearTimeout(lp.t); lp.x = e.clientX; lp.y = e.clientY; lp.t = setTimeout(() => { lp.fired = true; toggleVi(sn); }, 480); });
@@ -2416,8 +2450,9 @@ document.addEventListener('keydown', e => {
   const L = S.cur.v === 'reading' && S.cur.rid && S.lessons[S.cur.rid];
   if (!L || L.stage !== 'read' || typing) return;
   const ks = S.settings.keys || {}, act = KEYACT.map(x => x[0]).find(a => keyHit(ks[a], e)); if (!act) return;
-  e.preventDefault();
-  if (act === 'play') A.pPlay(); else if (act === 'back') A.pBack(); else if (act === 'fwd') A.pFwd(); else speakIdx(P.on);
+  e.preventDefault(); const fm = EI.film && EI.film.on();   // while the film plays, the keys belong to it
+  if (fm && act !== 'play') EI.film.sentence(act === 'back' ? -1 : act === 'fwd' ? 1 : 0); else if (fm) EI.film.stop();
+  else if (act === 'play') A.pPlay(); else if (act === 'back') A.pBack(); else if (act === 'fwd') A.pFwd(); else speakIdx(P.on);
 });
 setInterval(() => { if (document.visibilityState === 'visible' && S) { EI.log('t', 15); EI.save(); } }, 15000);
 
@@ -2448,7 +2483,7 @@ function boot() {
   if (!EI.inlined) loadScripts([IMG_LIST]).then(() => { if (EI.imgIndex && /^(today|reading|career|progress|trail|listen)$/.test(S.cur.v) && !$('figure.hero') && !typing()) keep(); });   // pictures for readings (Wikimedia Commons); optional; the list arrives after the first page is shown
   if (!EI.inlined && 'serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
     navigator.serviceWorker.register('sw.js').then(() => navigator.serviceWorker.ready).then(reg => {
-      const urls = ['./', 'index.html', 'css/app.css', ...['literata', 'literata-vi', 'bvp-400', 'bvp-400-vi', 'bvp-500', 'bvp-500-vi', 'bvp-600', 'bvp-600-vi', 'bvp-700', 'bvp-700-vi', 'ipa', 'ipa-base'].map(f => 'css/fonts/' + f + '.woff2'), 'js/core.js', 'js/ui.js', 'js/check.js', 'data/forms.js', 'data/manifest.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', ...dataFiles(), ...(EI.parts || []).map(x => x.f), AUDIO_LIST, IMG_LIST];
+      const urls = ['./', 'index.html', 'css/app.css', ...['literata', 'literata-vi', 'bvp-400', 'bvp-400-vi', 'bvp-500', 'bvp-500-vi', 'bvp-600', 'bvp-600-vi', 'bvp-700', 'bvp-700-vi', 'ipa', 'ipa-base'].map(f => 'css/fonts/' + f + '.woff2'), 'js/core.js', 'js/ui.js', 'js/check.js', 'js/film.js', ...EI.FILMS.map(f => 'data/films/' + f + '.js'), 'data/forms.js', 'data/manifest.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', ...dataFiles(), ...(EI.parts || []).map(x => x.f), AUDIO_LIST, IMG_LIST];
       if (reg.active) reg.active.postMessage({ cache: urls });
     }).catch(() => {});
   }

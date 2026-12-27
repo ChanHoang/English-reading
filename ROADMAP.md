@@ -285,3 +285,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v1.02** (2026-12-27): thêm năm phim vẽ: The Lost Hammer, The Olympic Race With a Car, a Dog and Some Apples, The Year February Had 30 Days, A Hall Named After an Insect, The Dog Walk That Gave Us Velcro (`DECISIONS.md` §183).
 - **v1.03** (2026-12-27): thêm mười phim vẽ, từ The City in the Green Forest đến A Hello in Vietnamese, Far Out in Space (`DECISIONS.md` §184).
 - **v1.04** (2026-12-27): thêm mười phim vẽ, từ The Little Book in Every Soldier’s Pocket đến The Plane That Flew Upside Down (`DECISIONS.md` §185).
+- **v1.05** (2026-12-27): thêm mười phim vẽ, từ The Homework That Was Not Homework đến Eleven Days of Snow and Ice (`DECISIONS.md` §186).

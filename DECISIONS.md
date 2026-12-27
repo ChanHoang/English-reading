@@ -1596,3 +1596,10 @@ Yêu cầu của chủ dự án và cách làm:
 - Đã làm: a2-p1-27 … a2-p1-36, không bỏ bài nào.
 - Cách viết phim gọn hơn: phim khai báo `rows` (câu, số giây nghỉ, vài từ đầu, hình của câu); `EI.filmRows` trong `js/core.js` đổi thành dạng cũ, dùng chung cho trang và công cụ kiểm tra. `js/film.js` có thêm bộ đồ vật dùng chung (nhà, cây, xe, tàu, máy bay, đám đông từ phía sau, tờ báo, lịch, đồng hồ, điện thoại, TV…).
 - Bài về người băng Ötzi không vẽ xác ướp và bỏ phần vết thương; bài Live Aid chỉ vẽ bóng dáng nghệ sĩ; bài về con gấu của Roosevelt bỏ đoạn con gấu bị trói và bị giết.
+
+## 186. v1.05: phim vẽ đợt 2 trong 50 bài (2026-12-27)
+
+- Đã làm: a2-p1-37 … a2-p1-42, a2-p1-44 … a2-p1-47.
+- **Bỏ qua a2-p1-43** (The Little Man Who Made the World Laugh): chuyện xoay quanh nhân vật và gương mặt của một diễn viên có thật, vẽ lại là chép hình một nhân vật nổi tiếng.
+- `person` có thêm `back: 1` (nhìn từ phía sau) cho người thật còn sống hoặc người chỉ xuất hiện thoáng qua: Afroz Shah, viên cảnh sát Richard Griffin, hai người bạn trong chuyện vé số, bạn học sinh người Ai Cập.
+- Bài về tàu điện ngầm dùng một bản đồ tự nghĩ ra, không vẽ bản đồ hay biểu tượng thật; bỏ đoạn vụ cháy năm 1987.

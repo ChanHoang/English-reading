@@ -1603,3 +1603,8 @@ Yêu cầu của chủ dự án và cách làm:
 - **Bỏ qua a2-p1-43** (The Little Man Who Made the World Laugh): chuyện xoay quanh nhân vật và gương mặt của một diễn viên có thật, vẽ lại là chép hình một nhân vật nổi tiếng.
 - `person` có thêm `back: 1` (nhìn từ phía sau) cho người thật còn sống hoặc người chỉ xuất hiện thoáng qua: Afroz Shah, viên cảnh sát Richard Griffin, hai người bạn trong chuyện vé số, bạn học sinh người Ai Cập.
 - Bài về tàu điện ngầm dùng một bản đồ tự nghĩ ra, không vẽ bản đồ hay biểu tượng thật; bỏ đoạn vụ cháy năm 1987.
+
+## 187. v1.06: phim vẽ đợt 3 trong 50 bài (2026-12-27)
+
+- Đã làm: a2-p1-48 … a2-p1-54 (hết A2 · Pass 1) và a2-p2-01 … a2-p2-03. Không bỏ bài nào.
+- Người thật còn sống trong bài về buổi hòa nhạc ở Cologne chỉ hiện từ phía sau. Bài về vỏ hộp trơn chỉ vẽ một chiếc hộp xanh không nhãn, không vẽ điếu thuốc. Bài về tàu siêu tốc vẽ đoàn tàu đơn giản, không có biểu tượng của hãng.

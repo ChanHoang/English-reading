@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v1.05';
+EI.VERSION = 'v1.06';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -1165,7 +1165,7 @@ EI.SYNC_URL = 'https://ei-sync.chanhoang226.workers.dev';   // the deployed Work
 })();
 
 /* ---------- recorded AI voice: file name for a text (same function in tools/audio-items.js) ---------- */
-EI.FILMS = ['a2-p1-02', 'a2-p1-05', 'a2-p1-06', 'a2-p1-07', 'a2-p1-09', 'a2-p1-10', 'a2-p1-11', 'a2-p1-13', 'a2-p1-14', 'a2-p1-15', 'a2-p1-16', 'a2-p1-17', 'a2-p1-18', 'a2-p1-19', 'a2-p1-20', 'a2-p1-21', 'a2-p1-22', 'a2-p1-23', 'a2-p1-24', 'a2-p1-25', 'a2-p1-26', 'a2-p1-27', 'a2-p1-28', 'a2-p1-29', 'a2-p1-30', 'a2-p1-31', 'a2-p1-32', 'a2-p1-33', 'a2-p1-34', 'a2-p1-35', 'a2-p1-36', 'a2-p1-37', 'a2-p1-38', 'a2-p1-39', 'a2-p1-40', 'a2-p1-41', 'a2-p1-42', 'a2-p1-44', 'a2-p1-45', 'a2-p1-46', 'a2-p1-47'];   // stories with a film drawn in the page: data/films/<id>.js, played by js/film.js
+EI.FILMS = ['a2-p1-02', 'a2-p1-05', 'a2-p1-06', 'a2-p1-07', 'a2-p1-09', 'a2-p1-10', 'a2-p1-11', 'a2-p1-13', 'a2-p1-14', 'a2-p1-15', 'a2-p1-16', 'a2-p1-17', 'a2-p1-18', 'a2-p1-19', 'a2-p1-20', 'a2-p1-21', 'a2-p1-22', 'a2-p1-23', 'a2-p1-24', 'a2-p1-25', 'a2-p1-26', 'a2-p1-27', 'a2-p1-28', 'a2-p1-29', 'a2-p1-30', 'a2-p1-31', 'a2-p1-32', 'a2-p1-33', 'a2-p1-34', 'a2-p1-35', 'a2-p1-36', 'a2-p1-37', 'a2-p1-38', 'a2-p1-39', 'a2-p1-40', 'a2-p1-41', 'a2-p1-42', 'a2-p1-44', 'a2-p1-45', 'a2-p1-46', 'a2-p1-47', 'a2-p1-48', 'a2-p1-49', 'a2-p1-50', 'a2-p1-51', 'a2-p1-52', 'a2-p1-53', 'a2-p1-54', 'a2-p2-01', 'a2-p2-02', 'a2-p2-03'];   // stories with a film drawn in the page: data/films/<id>.js, played by js/film.js
 // A film can be written as rows [sentence, gap after it, 'its first words', picture]: every row with a picture is a scene, a row without one goes on with the scene before it.
 // picture(t, w, s): t = seconds in the scene, w('word', k) = just before that word of the k-th sentence is said, s(k) = when the k-th sentence begins
 EI.filmRows = D => {

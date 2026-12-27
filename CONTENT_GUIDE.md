@@ -235,7 +235,9 @@ Chỉ làm khi chủ dự án yêu cầu. Hợp với bài có máy móc, địa
 
 - Phim **chỉ nói câu có sẵn trong bài** (khoảng 15–20 câu, đủ mở, giữa, kết), nên dùng luôn giọng đọc và bản dịch đã có. `say` liệt kê: số thứ tự câu, số giây nghỉ sau câu, vài từ đầu của câu. Công cụ kiểm tra so các từ đầu này với bài, nên sửa bài mà quên sửa phim là báo lỗi.
 - Hình vẽ phải đúng với câu đang đọc và với nguồn. Thứ gì tưởng tượng (khuôn mặt, quần áo, khoảng cách) thì ghi trong `note`. Không vẽ chân dung người thật đang sống, không vẽ cảnh thương vong.
-- `draw.<cảnh>(t, sl)` vẽ một thời điểm: cùng `t` thì cùng hình, để dừng và tua được. Khung hình 1920 × 864, đồ dùng chung nằm trong `kit` của `js/film.js`.
+- `draw.<cảnh>(t, sl)` vẽ một thời điểm: cùng `t` thì cùng hình, để dừng và tua được. `sl(k)` là lúc câu thứ k của cảnh bắt đầu, `sl.w(k, 'word')` là lúc từ đó được đọc: cho hình xuất hiện đúng từ. Người dùng `person` (cả người) và `bust` (khuôn mặt gần).
+- Người thật trong chuyện không được nói câu nào không có trong bài, kể cả trong khung lời thoại: dùng dấu “?” hoặc một từ của câu đang đọc. Không vẽ mặt người còn sống, không vẽ nhãn hiệu, logo.
+- Khung hình 1920 × 864, đồ dùng chung nằm trong `kit` của `js/film.js`.
 - Tiếng nền làm bằng mã, nhỏ hơn giọng đọc ít nhất 10 dB. Không dùng nhạc hay hình có bản quyền.
 - Thêm mã bài vào `EI.FILMS` (`js/core.js`). Xem thử ở 390 và 2.500 px.
 

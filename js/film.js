@@ -28,10 +28,66 @@ function sky(c,sun){X.fillStyle=c;X.fillRect(0,0,W,H);if(sun){el(sun[0],sun[1],s
 function stars(t){for(let i=0;i<70;i++){X.globalAlpha=.35+.5*Math.abs(sin(t*.8+i));el(rnd(i*2)*W,rnd(i*5)*430,1.5+rnd(i)*2,1.5+rnd(i)*2,'#fff')}X.globalAlpha=1}
 function cloud(x,y,s,c){save(()=>{X.translate(x,y);X.scale(s,s);P('M-150 20 C-170 -10 -130 -34 -104 -24 C-96 -62 -34 -70 -14 -38 C10 -66 66 -54 70 -20 C110 -34 150 -8 136 20Z',c)})}
 function txt(s,x,y,f,c,al){X.font=f;X.fillStyle=c;X.textAlign=al||'left';X.fillText(s,x,y)}
+/* people. person(): whole figure, feet at 0,0, about 320 high, facing right (flip: left). bust(): head and shoulders, face centre at 0,0, face about 250 high */
+const SK = ['#e6b48a', '#c98a5a', '#8a5636', '#5f3a26'];
+function person(x, y, s, o = {}) {
+  save(() => {
+    X.translate(x, y); X.scale(o.flip ? -s : s, s); if (o.rot) X.rotate(o.rot);
+    const sk = o.skin || SK[0], top = o.top || '#3a5eac', leg = o.leg || '#2b2a4f', shoe = o.shoe || '#1d1833', w = o.walk, sit = o.sit, hip = sit ? -100 : -140 + (w != null ? Math.abs(cos(w)) * -5 : 0), hd = o.hd || 0;
+    const f1 = sit ? [62, 0] : w != null ? [sin(w) * 40, -Math.max(0, cos(w)) * 16] : [17, 0], f2 = sit ? [48, 0] : w != null ? [-sin(w) * 40, -Math.max(0, -cos(w)) * 16] : [-17, 0], sw = w != null ? sin(w) * 34 : 0;
+    const far = o.la || [w != null ? 12 + sw : sit ? 46 : -44, sit ? -92 : -134], near = o.ra || [w != null ? 6 - sw : sit ? 52 : 44, sit ? -96 : -134], dk = 'rgba(20,14,50,.2)', d = sit ? -140 : -140 - hip;
+    const lg = (f, dim) => { limb(sit ? 4 : f[0] > 0 && w == null ? 12 : w == null ? -12 : 0, hip + 2, f[0], f[1] - 8, sit || w != null ? 68 : 65.6, sit || w != null ? 70 : 65.6, sit || w != null ? -1 : f[0] > 0 ? -1 : 1, leg, 25); ln([[f[0] - 3, f[1] - 5], [f[0] + 17, f[1] - 5]], shoe, 13); };
+    if (!o.robe) { lg(f2); lg(f1); } else { ln([[f2[0] - 3, f2[1] - 5], [f2[0] + 15, f2[1] - 5]], shoe, 12); ln([[f1[0] - 3, f1[1] - 5], [f1[0] + 15, f1[1] - 5]], shoe, 12); }
+    const Y0 = hip - 96;   // shoulders
+    limb(-24, Y0 + 14, far[0], far[1], 54, 54, o.lb || -1, top, 20); limb(-24, Y0 + 14, far[0], far[1], 54, 54, o.lb || -1, dk, 20); el(far[0], far[1], 11, 11, sk);
+    if (o.hs === 'long') save(() => { X.translate(2, Y0 - 10); X.rotate(hd); P('M-34 -40 C-44 -6 -44 26 -36 44 L30 44 C40 20 40 -10 34 -42Z', o.hair || '#3a2417'); });
+    if (o.robe) P(`M-34 ${Y0 + 6} C-46 ${Y0 + 70} -52 -60 ${-50 - sw * .3} -16 L${50 - sw * .3} -16 C52 -60 46 ${Y0 + 70} 34 ${Y0 + 6} C20 ${Y0 - 8} -20 ${Y0 - 8} -34 ${Y0 + 6}Z`, top);
+    else P(`M-34 ${Y0 + 8} C-38 ${Y0 + 50} -30 ${hip - 20} -30 ${hip + 12} L30 ${hip + 12} C30 ${hip - 20} 38 ${Y0 + 50} 34 ${Y0 + 8} C20 ${Y0 - 6} -20 ${Y0 - 6} -34 ${Y0 + 8}Z`, top);
+    if (o.shirt) P(`M-10 ${Y0 - 2} L12 ${Y0 - 2} L2 ${Y0 + 46}Z`, o.shirt); if (o.tie) P(`M-2 ${Y0} L6 ${Y0} L8 ${Y0 + 38} L2 ${Y0 + 46} L-4 ${Y0 + 38}Z`, o.tie); if (o.belt) rr(-34, hip - 26, 68, 11, 4, o.belt);
+    save(() => { X.translate(2, Y0 - 10); X.rotate(hd); rr(-10, -8, 20, 24, 8, sk); rr(-10, 4, 20, 8, 4, dk); const hy = -36, lk = o.look == null ? 5 : o.look, hc = o.hair || '#3a2417';
+      el(0, hy, 29, 33, sk); el(lk > 0 ? -24 : 24, hy + 3, 6, 8, sk); if (o.red) { X.globalAlpha = o.red * .75; el(lk + 12, hy + 9, 10, 7, '#e2482f'); el(lk - 14, hy + 9, 9, 7, '#e2482f'); X.globalAlpha = 1; }
+      if (o.eyes === 0) { ln([[lk + 5, hy], [lk + 13, hy]], INK, 2.6); ln([[lk - 13, hy], [lk - 6, hy]], INK, 2.6); } else { el(lk + 9, hy - 1, 3, o.eyes || 4, INK); el(lk - 10, hy - 1, 3, o.eyes || 4, INK); }
+      const m = o.mouth || 'n'; if (m === 'smile') { X.beginPath(); X.arc(lk, hy + 10, 9, .2, PI - .2); X.strokeStyle = '#8a3a2c'; X.lineWidth = 3; X.stroke(); } else if (m === 'sad') { X.beginPath(); X.arc(lk, hy + 21, 8, PI + .3, -.3); X.strokeStyle = '#8a3a2c'; X.lineWidth = 3; X.stroke(); } else if (m === 'o') el(lk, hy + 16, 5, 4 + 4 * (o.m == null ? .6 : o.m), '#7a2a24'); else ln([[lk - 6, hy + 16], [lk + 6, hy + 16]], '#8a3a2c', 2.8);
+      if (o.beard) P(`M-27 ${hy + 4} C-26 ${hy + 40} -12 ${hy + 48} 4 ${hy + 46} C22 ${hy + 44} 30 ${hy + 28} 29 ${hy + 4} C22 ${hy + 14} 12 ${hy + 10} ${lk} ${hy + 10} C-8 ${hy + 10} -18 ${hy + 14} -27 ${hy + 4}Z`, o.beard);
+      if (o.hs !== 'none') P(`M-31 ${hy + 2} C-36 ${hy - 30} -16 ${hy - 40} 2 ${hy - 40} C22 ${hy - 40} 36 ${hy - 26} 31 ${hy - 4} C24 ${hy - 14} 20 ${hy - 20} 8 ${hy - 19} C-6 ${hy - 18} -20 ${hy - 18} -24 ${hy - 6}Z`, hc);
+      if (o.glasses) { el(lk + 9, hy - 1, 9, 8, null, INK, 2.4); el(lk - 10, hy - 1, 9, 8, null, INK, 2.4); ln([[lk - 1, hy - 1], [lk, hy - 1]], INK, 2.4); }
+      if (o.turban) { P(`M-36 ${hy - 8} C-40 ${hy - 44} -14 ${hy - 56} 4 ${hy - 54} C30 ${hy - 52} 42 ${hy - 32} 36 ${hy - 8} C14 ${hy - 20} -14 ${hy - 20} -36 ${hy - 8}Z`, o.turban); ln([[-32, hy - 18], [6, hy - 34], [34, hy - 20]], 'rgba(60,40,20,.22)', 4); ln([[-26, hy - 34], [10, hy - 46]], 'rgba(60,40,20,.22)', 4); P(`M-34 ${hy - 10} C-44 ${hy + 10} -40 ${hy + 40} -30 ${hy + 50} L-18 ${hy + 46} C-28 ${hy + 26} -30 ${hy + 8} -26 ${hy - 8}Z`, o.turban); }
+      if (o.cap) { P(`M-34 ${hy - 14} C-40 ${hy - 46} 30 ${hy - 52} 38 ${hy - 26} L32 ${hy - 12} C10 ${hy - 20} -14 ${hy - 20} -34 ${hy - 14}Z`, o.cap); P(`M-6 ${hy - 17} C14 ${hy - 20} 34 ${hy - 16} 46 ${hy - 8} C30 ${hy - 6} 10 ${hy - 8} -6 ${hy - 11}Z`, '#14122e'); el(8, hy - 32, 6, 6, '#e8c04a'); } });
+    limb(24, Y0 + 14, near[0], near[1], 54, 54, o.rb || 1, top, 20); el(near[0], near[1], 11, 11, sk); if (o.hold) o.hold(near[0], near[1]);
+  });
+}
+function bust(x, y, s, o = {}) {
+  save(() => {
+    X.translate(x, y); X.scale(o.flip ? -s : s, s); X.rotate(o.rot || 0);
+    const sk = o.skin || SK[0], hc = o.hair || '#3a2417', red = o.red || 0, lx = o.lx || 0, ly = o.ly || 0, long = o.hs === 'long', RC = o.rc || '#e03c28', op = o.open == null ? 1 : o.open;
+    const blot = (bx, by, r, a) => { if (a <= 0) return; save(() => { X.translate(bx, by); const g = X.createRadialGradient(0, 0, 0, 0, 0, r); g.addColorStop(0, RC); g.addColorStop(.45, RC + 'cc'); g.addColorStop(1, RC + '00'); X.globalAlpha = a; X.fillStyle = g; X.fillRect(-r, -r, 2 * r, 2 * r); }); };
+    if (long) P('M-112 -40 C-140 60 -140 170 -118 230 L118 230 C140 170 140 60 112 -40Z', hc);
+    P('M-210 330 C-210 220 -150 196 -60 176 L60 176 C150 196 210 220 210 330Z', o.top || '#3a5eac'); P('M-44 90 L44 90 L46 176 C40 206 -40 206 -46 176Z', sk); P('M-44 112 C-20 140 20 140 44 112 L44 128 C18 158 -18 158 -44 128Z', 'rgba(20,14,50,.14)');
+    if (o.neck) { save(() => { X.beginPath(); X.rect(-46, 100, 92, 100); X.clip(); blot(0, 100 + o.neck * 30, 90, o.neck * .75); }); }
+    if (o.shirt) P('M-60 176 L0 236 L60 176 L84 190 L20 290 L0 250 L-20 290 L-84 190Z', o.shirt);
+    for (const k of [-1, 1]) { el(k * 104, 6, 20, 28, sk); if (red) { X.globalAlpha = red * .8; el(k * 104, 6, 20, 28, RC); X.globalAlpha = 1; } el(k * 106, 8, 9, 15, 'rgba(120,50,30,.25)'); }
+    P('M-102 -30 C-108 60 -70 128 0 130 C70 128 108 60 102 -30 C100 -110 50 -136 0 -136 C-50 -136 -100 -110 -102 -30Z', sk);
+    if (red) save(() => { X.clip(new Path2D('M-102 -30 C-108 60 -70 128 0 130 C70 128 108 60 102 -30 C100 -110 50 -136 0 -136 C-50 -136 -100 -110 -102 -30Z')); blot(-56, 34, 78, red * .85); blot(56, 34, 78, red * .85); blot(0, 24, 44, red * .5); blot(0, 60, 150, red * .28); });
+    for (const k of [-1, 1]) { const ex = k * 40; if (op < .15) { X.beginPath(); X.arc(ex, -16, 20, .25, PI - .25); X.strokeStyle = INK; X.lineWidth = 5; X.lineCap = 'round'; X.stroke(); } else { el(ex, -10, 21, 17 * op * (o.wide ? 1.3 : 1), '#fffdf6'); save(() => { X.beginPath(); X.ellipse(ex, -10, 21, 17 * op * (o.wide ? 1.3 : 1), 0, 0, 2 * PI); X.clip(); el(ex + lx * 9, -10 + ly * 7, 10, 11, INK); el(ex + lx * 9 + 3, -14 + ly * 7, 3, 3, '#fff'); }); }
+      const br = o.brow || 0; ln([[ex - k * 24, -44 - br * 12], [ex + k * 22, -44 + (o.sad ? 8 : 0) - br * 6]], hc, 7); }
+    P('M-4 0 C-10 22 -14 30 -4 34 L8 33', null, 'rgba(120,60,35,.5)', 5);
+    const m = o.mouth || 'n', mc = '#8a3a2c'; if (m === 'smile') { X.beginPath(); X.arc(0, 52, 30, .3, PI - .3); X.strokeStyle = mc; X.lineWidth = 6; X.lineCap = 'round'; X.stroke(); } else if (m === 'sad') { X.beginPath(); X.arc(0, 98, 26, PI + .5, -.5); X.strokeStyle = mc; X.lineWidth = 6; X.lineCap = 'round'; X.stroke(); } else if (m === 'o') { el(0, 76, 14 + 8 * (o.m || 0), 6 + 20 * (o.m == null ? .5 : o.m), '#6d211d'); } else P('M-22 74 C-8 70 8 70 22 74', null, mc, 6);
+    if (o.beard) P('M-100 0 C-104 90 -60 190 0 196 C60 190 104 90 100 0 C88 40 60 52 40 54 C20 46 -20 46 -40 54 C-60 52 -88 40 -100 0Z M-24 78 C-10 88 10 88 24 78 C10 72 -10 72 -24 78Z', o.beard);
+    if (o.hs !== 'none') P(long ? 'M-108 10 C-124 -90 -80 -160 0 -160 C80 -160 124 -90 108 10 C96 -40 80 -80 30 -92 C-10 -60 -80 -60 -108 10Z' : 'M-108 -10 C-126 -100 -70 -164 6 -160 C80 -158 124 -100 108 -10 C100 -50 90 -74 70 -84 C30 -70 -40 -76 -72 -88 C-92 -70 -100 -46 -108 -10Z', hc);
+    if (o.glasses) { el(-40, -10, 32, 28, null, INK, 5); el(40, -10, 32, 28, null, INK, 5); ln([[-9, -12], [9, -12]], INK, 5); }
+  });
+}
+// a sheet of small signs used in many films
+const arrow = (x0, y0, x1, y1, c, w) => { const a = Math.atan2(y1 - y0, x1 - x0), h = w * 2.6; ln([[x0, y0], [x1 - cos(a) * h * .7, y1 - sin(a) * h * .7]], c, w); save(() => { X.translate(x1, y1); X.rotate(a); P(`M0 0 L${-h} ${-h * .62} L${-h} ${h * .62}Z`, c, c, 3); }); };
+const cross = (x, y, r, c, w) => { ln([[x - r, y - r], [x + r, y + r]], c, w); ln([[x + r, y - r], [x - r, y + r]], c, w); };
+const speech = (x, y, w, h, tx, ty, c) => { rr(x, y, w, h, Math.min(w, h) * .3, c || '#fff'); P(`M${cl(tx, x + 30, x + w - 60)} ${ty > y ? y + h - 4 : y + 4} L${tx} ${ty} L${cl(tx, x + 30, x + w - 60) + 44} ${ty > y ? y + h - 4 : y + 4}Z`, c || '#fff'); };
+const say_ = (s, x, y, f, c, al) => { X.textBaseline = 'middle'; txt(s, x, y, f, c, al || 'center'); X.textBaseline = 'alphabetic'; };
+const soft = (x, y, r, c, a) => save(() => { X.translate(x, y); const g = X.createRadialGradient(0, 0, 0, 0, 0, r); g.addColorStop(0, c); g.addColorStop(1, c + '00'); X.globalAlpha *= a == null ? 1 : a; X.fillStyle = g; X.fillRect(-r, -r, 2 * r, 2 * r); });   // a glow; c = #rrggbb
+
 // paper grain, drawn once
 const G = document.createElement('canvas'); G.width = 960; G.height = 432; { const g = G.getContext('2d'), d = g.createImageData(960, 432); for (let i = 0; i < d.data.length; i += 4) { const v = rnd(i * .37) * 255; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = 13; } g.putImageData(d, 0, 0); }
 const LIT = 'Literata,Georgia,serif', BVP = '"Be Vietnam Pro",sans-serif';
-const kit = { X, W, H, PI, sin, cos, cl, L, ea, E, out, back, rnd, INK, Y, LIT, BVP, save, P, el, rr, ln, vg, wave, limb, bub, deep, sky, stars, cloud, txt };
+const kit = { X, W, H, PI, sin, cos, cl, L, ea, E, out, back, rnd, INK, Y, LIT, BVP, save, P, el, rr, ln, vg, wave, limb, bub, deep, sky, stars, cloud, txt, SK, person, bust, arrow, cross, speech, mid: say_, soft };
 
 /* ---------- sounds, made in the browser ---------- */
 let ac = null, bus = null, NZ = null;
@@ -68,10 +124,13 @@ EI.film = { add: (id, f) => { DEF[id] = f; }, has: id => !!DEF[id] };
 function make(id, r) {
   const D = DEF[id](kit), sl = []; let t = D.start;
   D.say.forEach(([i, gap]) => { const o = r.S[i], d = A.dur(o.plain).s; sl.push({ i, o, d, t0: t, t1: t + d + gap }); t += d + gap; });
-  const at = i => sl.find(s => s.i === i), sc = D.scenes.map(a => ({ n: a[0], a: a[1] == null ? 0 : at(a[1]).t0 - LEAD, b: a[1] == null ? 0 : at(a[2]).t1 - LEAD, s: a[1] == null ? [] : sl.filter(s => s.i >= a[1] && s.i <= a[2]).map(s => s.t0) }));
-  if (!sc[0].b) sc[0].b = sc[1].a; const total = sc[sc.length - 1].b, b = i => at(i).t0 - LEAD;
+  const at = i => sl.find(s => s.i === i), sc = D.scenes.map(a => ({ n: a[0], a: a[1] == null ? 0 : at(a[1]).t0 - LEAD, b: a[1] == null ? 0 : at(a[2]).t1 - LEAD, s: a[1] == null ? [] : sl.filter(s => s.i >= a[1] && s.i <= a[2]).map(s => s.t0), q: a[1] == null ? [] : sl.filter(s => s.i >= a[1] && s.i <= a[2]) }));
+  if (!sc[0].b) sc[0].b = sc[1].a;
+  // sl(k): when the k-th sentence of the scene begins; sl.w(k, 'word'): about when that word is said
+  sc.forEach(c => { c.f = k => (c.s[k] == null ? c.b : c.s[k]) - c.a; c.f.w = (k, w) => { const x = c.q[k]; if (!x) return c.b - c.a; const j = x.o.plain.toLowerCase().indexOf(w.toLowerCase()); return x.t0 - c.a + Math.max(0, j) / x.o.plain.length * x.d * .97; }; });
+  const total = sc[sc.length - 1].b, b = i => at(i).t0 - LEAD;
   const ev = D.sounds(b, total).sort((p, q) => p[0] - q[0]), beds = D.beds(b, total);
-  const paint = (c, t) => save(() => { X.beginPath(); X.rect(0, 0, W, H); X.clip(); D.draw[c.n](t, k => (c.s[k] == null ? c.b : c.s[k]) - c.a); });
+  const paint = (c, t) => save(() => { X.beginPath(); X.rect(0, 0, W, H); X.clip(); D.draw[c.n](t, c.f, c.b - c.a); });
   return { id, sl, total, ev, beds, poster: D.poster, note: D.note, title: r.title, draw: T => {
     T = Math.max(0, Math.min(T, total - .001)); const n = Math.max(0, sc.findIndex(c => T < c.b)), c = sc[n], p = sc[n - 1], q = T - c.a; paint(c, q);
     if (p && q < FD) { const e = W * ea(q / FD) * 1.12 - 60; save(() => { X.beginPath(); X.moveTo(e, 0); for (let y = 0; y <= H; y += 24) X.lineTo(e + sin(y / 70 + 3) * 26, y); X.lineTo(W, H); X.lineTo(W, 0); X.closePath(); X.clip(); paint(p, p.b - p.a + q * .3); }); }

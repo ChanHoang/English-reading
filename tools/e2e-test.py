@@ -643,6 +643,15 @@ with sync_playwright() as pw:
     ok('Film: a picture is there before Play', au.evaluate(px) > 8, au.evaluate(px))
     bad = au.evaluate("() => { const t = EI.film.total(), out = []; for (let x = 0; x < t; x += .7) { try { EI.film.draw(x); } catch (e) { out.push(x + ': ' + e.message); } } EI.film.seek(0); return out; }")
     ok('Film: every moment of it can be drawn', not bad, bad[:3])
+    # every film: opens, belongs to its story, and every moment and sound of it works
+    fbad = []
+    for fid in au.evaluate("() => EI.FILMS"):
+        au.evaluate("id => { EI.S.lessons[id] = { stage: 'read', guess: 0, added: {}, miss: {} }; EIui.go({ v: 'reading', level: EI.rById(id).level, rid: id }); document.querySelector('#film').scrollIntoView({ block: 'center' }); }", fid)
+        try: au.wait_for_function("id => EI.film && EI.film.data() && EI.film.data().id === id", arg=fid, timeout=8000)
+        except Exception: fbad.append(fid + ': does not open'); continue
+        fbad += [fid + ' ' + x for x in au.evaluate("id => { const F = EI.film.data(), out = [], r = EI.rById(id); for (let x = 0; x < F.total; x += .9) { try { EI.film.draw(x); } catch (e) { out.push(x.toFixed(1) + ': ' + e.message); } } if (!EI.film.slots().every(s => s.o === r.S[s.i])) out.push('sentences'); if (F.ev.some(e => !(e[0] >= 0 && e[0] < F.total))) out.push('a sound outside the film'); if (F.total < 60 || F.total > 150) out.push('length ' + F.total); if (!F.note) out.push('no note'); EI.film.seek(0); return out; }", fid)]
+    ok('Films: each one opens with its own story and can be drawn from start to end', not fbad, fbad[:4])
+    au.evaluate("() => { EIui.go({ v: 'reading', level: 'A2', rid: 'a2-p1-02' }); document.querySelector('#film').scrollIntoView({ block: 'center' }); }"); au.wait_for_timeout(400)
     au.evaluate("() => EI.film.seek(EI.film.slots()[1].t0 - .4)"); au.click('.fctl [data-a=fPlay]'); au.wait_for_timeout(1800)
     fs_ = au.evaluate("() => { const s = EI.film.slots()[1]; return [EI.film.on(), EI.film.time() > s.t0, document.querySelector('.fc.on .fen').textContent === s.o.plain, EI.film.slots().every(x => x.o === EI.rById('a2-p1-02').S[x.i])]; }")
     ok('Film: it plays, and shows the sentence of the story that is being spoken', fs_ == [True, True, True, True], fs_)

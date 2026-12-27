@@ -1562,3 +1562,12 @@ Yêu cầu của chủ dự án và cách làm:
 - Vẽ bằng mã thay vì file video: khoảng 42 KB so với 9–38 MB, bấm được vào từng từ, tắt bật được tiếng Anh, tiếng Việt và tiếng nền, theo đúng tốc độ đọc đang chọn, xem được khi không có mạng.
 - Hình chờ giọng đọc, không phải ngược lại: mạng chậm thì hình đợi. Khi thứ khác trên trang phát tiếng thì phim dừng.
 - Đây là bài thử. Chưa làm thêm phim khi chủ dự án chưa chọn.
+
+## 182. v1.01: thêm năm phim vẽ (2026-12-27)
+
+- Chủ dự án: “hãy bắt đầu từ bài the red face you can not hide đổ đi chọn 5 bài liên tục. nếu bài nào không phù hợp thì hãy skip”.
+- Đã làm: a2-p1-05 (The Red Face You Cannot Hide), a2-p1-06 (The Golden City Made of Mud), a2-p1-07 (The Button That Nobody Pressed), a2-p1-09 (The Palace Made of Plywood), a2-p1-10 (The Machine That Said the Boy Was Awake). Mỗi phim gần 2 phút, 18–21 câu của bài, khoảng 20 KB.
+- **Bỏ qua a2-p1-08** (The Man on the Can Was Real): chuyện xoay quanh khuôn mặt in trên lon, là hình nhãn hiệu, không vẽ lại.
+- `js/film.js` có thêm nhân vật dùng chung (`person`, `bust`) và cách canh hình theo từng từ đang đọc (`sl.w`), nên phim sau làm nhanh hơn.
+- Không vẽ mặt Don Eyles (người thật); hai phi hành gia không xuất hiện mặt. Darwin, Caillié, Aserinsky, Henry Cobb chỉ là hình người minh họa, ghi rõ trong ghi chú dưới phim.
+- Bài kế tiếp nếu làm tiếp: từ a2-p1-11 (The Lost Hammer).

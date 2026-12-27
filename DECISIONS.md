@@ -1699,3 +1699,11 @@ Chủ dự án yêu cầu phim cho năm bài đầu. a2-p1-02 và 05 đã có; l
 - **01**: đồng hồ nhiệt có số cụ thể nhưng hình dạng lò và đồng hồ là tưởng tượng; hoa xanh trên đĩa là hoa tự vẽ, không theo mẫu của hãng.
 - **03**: không vẽ cá voi chết; câu nói chín con cá voi chết chỉ có hình đàn cá mờ dần dưới băng. Người của viện bảo tàng còn sống nên chỉ vẽ từ phía sau.
 - **04**: huy chương vẽ trơn, không theo mẫu thật. Phim giữ câu về thỏa thuận năm 1950 công nhận hai người tìm ra thuốc, để phần giải Nobel không gây hiểu sai; ghi chú của phim nhắc tới Elizabeth Bugie, người không có trong phim.
+
+## 194. v1.13: hai mươi phim nữa (2026-12-28)
+
+Chủ dự án: “Làm thêm 20 phim nữa”. Đi tiếp từ a2-p2-24, theo thứ tự: 24, 26–34, 36–45 (tổng 94 phim).
+- **Bỏ qua** a2-p2-25 (Jackie Robinson: nội dung chính là phân biệt chủng tộc, vẽ hoạt hình dễ thành xem nhẹ) và a2-p2-35 (Shirley Temple: cả chuyện xoay quanh khuôn mặt và mái tóc của một đứa trẻ có thật).
+- **Người còn sống hoặc là người bình thường** chỉ được vẽ từ phía sau hoặc bằng bàn tay: hai gia đình tìm thấy nhẫn (30), Alfredo Moser (40), người mang túi ổ cứng ở Havana (42), Abel Cruz (44), Dixon Chibanda (45).
+- **Không vẽ** vết thương (32, 37), số người chết vì cúm (27), nhãn hiệu xe, đội bóng, công ty mạng (31, 32, 36, 41). Các cảnh phim của anh em Lumière (26) là hình vẽ mới theo lời kể. Con mèo Kaspar (34) là một con mèo gỗ đen bình thường. Hải đồ que (43) vẽ theo ý tưởng, không chép tấm thật.
+- **Lỗi tìm thấy khi đo:** `X.filter` làm khung hình của phim 26 mất tới 159 ms và không chạy trên Safari; đã thay bằng phép phủ màu, còn dưới 10 ms.

@@ -243,6 +243,7 @@ Chỉ làm khi chủ dự án yêu cầu. Hợp với bài có máy móc, địa
 - Người thật trong chuyện không được nói câu nào không có trong bài, kể cả trong khung lời thoại: dùng dấu “?” hoặc một từ của câu đang đọc. Không vẽ mặt người còn sống, không vẽ nhãn hiệu, logo.
 - Khung hình 1920 × 864, đồ dùng chung nằm trong `kit` của `js/film.js`.
 - Tiếng nền làm bằng mã, nhỏ hơn giọng đọc ít nhất 10 dB. Không dùng nhạc hay hình có bản quyền.
+- Phim dài 60–150 giây (kiểm thử chặn ngoài khoảng này): thường là 18–23 câu. Dài hơn thì bỏ câu, không nới giới hạn.
 - Từ v1.13 bộ đồ dùng chung có thêm: `horse`, `cat`, `cart`, `door`, `folk` (một hàng người khác nhau), `inC` (hình trong vòng tròn), `bg` (nền chuyển màu), `big` và `num` (chữ lớn, số lớn), `NT` (kiểu chữ số cho `tag`).
 - **Không dùng `X.filter`**: Safari không hỗ trợ, và máy khác vẽ chậm gấp nhiều lần. Muốn thành đen trắng thì phủ màu xám với `globalCompositeOperation = 'saturation'`.
 - Vẽ kín cả khung hình ở mọi cảnh; chỗ không tô sẽ lộ hình của cảnh trước. Nhãn chữ không che mặt người.

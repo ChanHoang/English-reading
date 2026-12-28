@@ -294,3 +294,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v1.11** (2026-12-28): 20 bài Career nhập vào A2 (7 bài) và B1 (13 bài), từ đi theo bài, lọc bằng At work; bỏ mục Career, Build an MSOP step và Write up FAI results; Emails and calls ở Today; bảng My words và Known words; mã số riêng để đồng bộ; ôn bằng cách bấm trước, gõ sau cho mọi cấp; mặc định 20 từ mỗi lần ôn (`DECISIONS.md` §192).
 - **v1.12** (2026-12-28): thêm phim vẽ cho The Plate That Did Not Break, The Heart That Needed Its Own Plane Ticket, The Student in the Basement; năm bài đầu của A2 đều có phim (`DECISIONS.md` §193).
 - **v1.13** (2026-12-28): thêm hai mươi phim vẽ, từ Puffing Billy đến A Bench and a Grandmother; tổng 94 phim (`DECISIONS.md` §194).
+- **v1.14** (2026-12-28): thêm phim vẽ cho The Number Everyone Wears; tổng 95 phim (`DECISIONS.md` §195).

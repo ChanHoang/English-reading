@@ -1707,3 +1707,11 @@ Chủ dự án: “Làm thêm 20 phim nữa”. Đi tiếp từ a2-p2-24, theo t
 - **Người còn sống hoặc là người bình thường** chỉ được vẽ từ phía sau hoặc bằng bàn tay: hai gia đình tìm thấy nhẫn (30), Alfredo Moser (40), người mang túi ổ cứng ở Havana (42), Abel Cruz (44), Dixon Chibanda (45).
 - **Không vẽ** vết thương (32, 37), số người chết vì cúm (27), nhãn hiệu xe, đội bóng, công ty mạng (31, 32, 36, 41). Các cảnh phim của anh em Lumière (26) là hình vẽ mới theo lời kể. Con mèo Kaspar (34) là một con mèo gỗ đen bình thường. Hải đồ que (43) vẽ theo ý tưởng, không chép tấm thật.
 - **Lỗi tìm thấy khi đo:** `X.filter` làm khung hình của phim 26 mất tới 159 ms và không chạy trên Safari; đã thay bằng phép phủ màu, còn dưới 10 ms.
+
+## 195. v1.14: phim cho The Number Everyone Wears (2026-12-28)
+
+Mục §194 đã bỏ qua a2-p2-25 vì nội dung chính là phân biệt chủng tộc. Chủ dự án trả lời là không sao, nên bài này có phim (tổng 95 phim).
+- Phim giữ đúng các câu của bài về luật tách chỗ ngồi, những lời la hét và những lá thư: thư chỉ là phong bì, không có chữ; không viết hay vẽ lời xúc phạm nào.
+- Bản đầu dài 173 giây, quá giới hạn 60–150 giây của kiểm thử. Đã bỏ các câu 17, 21, 22, 29, 44 (sĩ quan, phiên tòa, nắm đấm, luật về số 42) thay vì nới giới hạn; phiên tòa vẫn có trong bài đọc.
+- Robinson, Mack và Rickey có khuôn mặt tưởng tượng; không vẽ tên đội, huy hiệu đội hay biểu tượng của Thế vận hội 1936. Quả bóng ném vào đầu không trúng người. Cầu thủ ngày nay chỉ vẽ từ phía sau.
+- a2-p2-35 (Shirley Temple) vẫn chưa có phim, với lý do đã ghi ở §194.

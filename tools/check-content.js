@@ -260,7 +260,7 @@ if (!only) (EI.FILMS || []).forEach(id => {
   if (!D) { E(id, f + ' does not add a film for this story'); return; }
   if ((EI.FSAY || {})[id] !== D.say.map(x => x[0]).join(' ')) E(id, 'EI.FSAY is out of date: run node tools/film-index.js');
   D.say.forEach(([i, , t]) => { if (!r.S[i] || !r.S[i].plain.startsWith(t)) E(id, 'film: sentence ' + i + ' does not begin with “' + t + '”'); });
-  const at = D.say.map(x => x[0]); D.scenes.forEach(([n, a, b]) => { if (!D.draw[n] || (a != null && !(at.includes(a) && at.includes(b)))) E(id, 'film: scene ' + n + ' has no picture or names a sentence the film does not speak'); });
+  const at = D.say.map(x => x[0]); if (at.some((x, i) => D.more && i && x <= at[i - 1])) E(id, 'film: a sentence stands twice'); D.scenes.forEach(([n, a, b]) => { if (!D.draw[n] || (a != null && !(at.includes(a) && at.includes(b)))) E(id, 'film: scene ' + n + ' has no picture or names a sentence the film does not speak'); });
 });
 console.log('\n id          words  targets  new/words  target-tokens  in≥2 sent.  above-level  (incidental)  test items (c/w/g)  lesson');
 rows.forEach(x => console.log(' ' + x[0].padEnd(11) + String(x[1]).padStart(6) + String(x[2]).padStart(9) + x[3].padStart(11) + x[4].padStart(15) + x[5].padStart(12) + x[6].padStart(13) + x[7].padStart(14) + String(x[8]).padStart(20) + x[9].padStart(9)));

@@ -243,7 +243,10 @@ Chỉ làm khi chủ dự án yêu cầu. Hợp với bài có máy móc, địa
 - Người thật trong chuyện không được nói câu nào không có trong bài, kể cả trong khung lời thoại: dùng dấu “?” hoặc một từ của câu đang đọc. Không vẽ mặt người còn sống, không vẽ nhãn hiệu, logo.
 - Khung hình 1920 × 864, đồ dùng chung nằm trong `kit` của `js/film.js`.
 - Tiếng nền làm bằng mã, nhỏ hơn giọng đọc ít nhất 10 dB. Không dùng nhạc hay hình có bản quyền.
-- Phim dài 60–150 giây (kiểm thử chặn ngoài khoảng này): thường là 18–23 câu. Dài hơn thì bỏ câu, không nới giới hạn.
+- **Phim đủ cả bài (từ v1.15):** mọi câu của bài đều được đọc và có hình đúng với câu đó; dài 180–480 giây (thường 4 phút rưỡi – 6 phút). Phim bản ngắn còn lại dài 60–150 giây và sẽ được làm đủ theo từng đợt 20 bài. Kiểm thử chặn ngoài hai khoảng này.
+- Phim cũ được làm đủ bằng `more: [[số câu, giây nghỉ, 'vài từ đầu', (t, w, s) => …], …]` đặt trước `note`; không sửa cảnh cũ. Một cảnh thêm có thể chen vào giữa một cảnh cũ: cảnh cũ đứng yên rồi chạy tiếp khi tới câu của nó, và tiếng nền của nó nhỏ lại. Câu không có hình thì đi tiếp hình đang có.
+- Có sẵn từ v1.15: `day`, `night` (trời và đất), `room` (phòng; `win`, `pic`), `water`, `stage`, `split` (hai cảnh cạnh nhau), `bldg`, `temple`, `globe`, `shelf`, `sick` (người nằm trên giường), `boat`, `flame`, `jar`, `hand`, `lens` (kính lúp), `qm` (dấu hỏi), `zz`, `line` và `axes` (đường vẽ dần, trục). Phim đã có tên trùng thì gọi `K.room`…
+- Mỗi hình trả lời một câu hỏi: người chưa hiểu câu đó nhìn vào có đoán được nghĩa không? Chỉ có một dấu hỏi trên nền trống là chưa đạt.
 - Từ v1.13 bộ đồ dùng chung có thêm: `horse`, `cat`, `cart`, `door`, `folk` (một hàng người khác nhau), `inC` (hình trong vòng tròn), `bg` (nền chuyển màu), `big` và `num` (chữ lớn, số lớn), `NT` (kiểu chữ số cho `tag`).
 - **Không dùng `X.filter`**: Safari không hỗ trợ, và máy khác vẽ chậm gấp nhiều lần. Muốn thành đen trắng thì phủ màu xám với `globalCompositeOperation = 'saturation'`.
 - Vẽ kín cả khung hình ở mọi cảnh; chỗ không tô sẽ lộ hình của cảnh trước. Nhãn chữ không che mặt người.

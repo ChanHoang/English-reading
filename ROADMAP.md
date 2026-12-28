@@ -295,3 +295,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v1.12** (2026-12-28): thêm phim vẽ cho The Plate That Did Not Break, The Heart That Needed Its Own Plane Ticket, The Student in the Basement; năm bài đầu của A2 đều có phim (`DECISIONS.md` §193).
 - **v1.13** (2026-12-28): thêm hai mươi phim vẽ, từ Puffing Billy đến A Bench and a Grandmother; tổng 94 phim (`DECISIONS.md` §194).
 - **v1.14** (2026-12-28): thêm phim vẽ cho The Number Everyone Wears; tổng 95 phim (`DECISIONS.md` §195).
+- **v1.15** (2026-12-28): hai mươi phim đầu của A2 kể đủ cả bài, từng câu một (4–6 phút mỗi phim); phim bản ngắn chỉ đưa vào lịch ôn những từ nó có đọc (`DECISIONS.md` §196). Còn 75 phim, làm theo bốn đợt.

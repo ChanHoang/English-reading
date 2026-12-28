@@ -1715,3 +1715,12 @@ Mục §194 đã bỏ qua a2-p2-25 vì nội dung chính là phân biệt chủn
 - Bản đầu dài 173 giây, quá giới hạn 60–150 giây của kiểm thử. Đã bỏ các câu 17, 21, 22, 29, 44 (sĩ quan, phiên tòa, nắm đấm, luật về số 42) thay vì nới giới hạn; phiên tòa vẫn có trong bài đọc.
 - Robinson, Mack và Rickey có khuôn mặt tưởng tượng; không vẽ tên đội, huy hiệu đội hay biểu tượng của Thế vận hội 1936. Quả bóng ném vào đầu không trúng người. Cầu thủ ngày nay chỉ vẽ từ phía sau.
 - a2-p2-35 (Shirley Temple) vẫn chưa có phim, với lý do đã ghi ở §194.
+
+## 196. v1.15: phim kể đủ cả bài, đợt 1 (2026-12-28)
+
+Chủ dự án hỏi phim ngắn có đủ ý không. Đo cả 95 phim: phim chỉ có 30–49% số câu của bài, nên chỉ đủ mạch chuyện, thiếu lý do và chi tiết. Chủ dự án chọn: “làm đầy đủ tất cả các bài… chia theo lộ trình 20 bài 1 lần”.
+- **Đợt 1:** a2-p1-01 đến 07, 09, 10, 11, 13 đến 22 (20 phim). Tất cả câu của bài đều có trong phim, thêm 650 cảnh; phim dài 4 phút 24 giây đến gần 6 phút.
+- **Các đợt sau** theo thứ tự trong `EI.FILMS`: đợt 2 a2-p1-23 đến 42; đợt 3 a2-p1-44 đến a2-p2-09; đợt 4 a2-p2-10 đến 29; đợt 5 a2-p2-30 đến 45 (15 phim).
+- **Từ vựng khi chỉ xem phim:** phim đủ thì mọi từ của bài vào lịch ôn. Phim bản ngắn chỉ đưa vào những từ có trong câu phim đọc (`L.rp`); các từ còn lại vào khi đọc hoặc nghe hết bài.
+- Dòng dưới “Watch the story” nói phim đủ cả bài hay bản ngắn.
+- Người còn sống (Jacqueline Miller, Don Eyles, Margot Kuitems, Michael Dee, Andrew White, Joyce Poole, Mickey Pardo, Quentin Stafford-Fraser, Paul Jardetzky) chỉ được vẽ từ phía sau trong các cảnh mới.

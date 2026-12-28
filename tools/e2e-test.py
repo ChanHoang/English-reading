@@ -652,7 +652,8 @@ with sync_playwright() as pw:
     au.evaluate("() => { EI.audio.say = window.__say; EI.audio.stop(); }")
     # ---- a film drawn in the page
     au.set_viewport_size({'width': 1440, 'height': 900}); au.evaluate("() => { EI.S.settings.rate = 1; EIui.go({v:'reading', level:'A2', rid:'a2-p1-02'}); }"); au.wait_for_selector('.stages')
-    lazy = au.evaluate("() => !EI.film"); au.click('.stages [data-s=read]'); au.wait_for_selector('#film'); au.evaluate("() => document.querySelector('#film').scrollIntoView({ block: 'center' })"); au.wait_for_selector('.film canvas'); au.wait_for_timeout(500)
+    lz = cx.new_page(); lz.goto(URL); lz.wait_for_selector('main'); lz.wait_for_timeout(600); lazy = lz.evaluate("() => !EI.film"); lz.close()   # a new page: the story opened before this one may have loaded it
+    au.click('.stages [data-s=read]'); au.wait_for_selector('#film'); au.evaluate("() => document.querySelector('#film').scrollIntoView({ block: 'center' })"); au.wait_for_selector('.film canvas'); au.wait_for_timeout(500)
     ok('Film: its code is loaded only when a story with a film is open', lazy and au.evaluate("() => !!EI.film"))
     px = "() => { const c = EI.film.canvas, d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data, s = new Set(); for (let i = 0; i < d.length; i += 4004) s.add(d[i] >> 4 << 8 | d[i + 1] >> 4 << 4 | d[i + 2] >> 4); return s.size; }"
     ok('Film: a picture is there before Play', au.evaluate(px) > 8, au.evaluate(px))
@@ -664,11 +665,12 @@ with sync_playwright() as pw:
         au.evaluate("id => { EI.S.lessons[id] = { stage: 'read', guess: 0, added: {}, miss: {} }; EIui.go({ v: 'reading', level: EI.rById(id).level, rid: id }); document.querySelector('#film').scrollIntoView({ block: 'center' }); }", fid)
         try: au.wait_for_function("id => EI.film && EI.film.data() && EI.film.data().id === id", arg=fid, timeout=8000)
         except Exception: fbad.append(fid + ': does not open'); continue
-        fbad += [fid + ' ' + x for x in au.evaluate("id => { const F = EI.film.data(), out = [], r = EI.rById(id); for (let x = 0; x < F.total; x += .9) { try { EI.film.draw(x); } catch (e) { out.push(x.toFixed(1) + ': ' + e.message); } } if (!EI.film.slots().every(s => s.o === r.S[s.i])) out.push('sentences'); if (F.ev.some(e => !(e[0] >= 0 && e[0] < F.total))) out.push('a sound outside the film'); if (F.total < 60 || F.total > 150) out.push('length ' + F.total); if (!F.note) out.push('no note'); EI.film.seek(0); return out; }", fid)]
+        fbad += [fid + ' ' + x for x in au.evaluate("id => { const F = EI.film.data(), out = [], r = EI.rById(id); for (let x = 0; x < F.total; x += .9) { try { EI.film.draw(x); } catch (e) { out.push(x.toFixed(1) + ': ' + e.message); } } if (!EI.film.slots().every(s => s.o === r.S[s.i])) out.push('sentences'); if (F.ev.some(e => !(e[0] >= 0 && e[0] < F.total))) out.push('a sound outside the film'); const all = EI.fullFilm(id); if (F.total < (all ? 180 : 60) || F.total > (all ? 480 : 150)) out.push('length ' + F.total); if (all !== (F.sl.length === r.S.length)) out.push('full or not'); if (!F.note) out.push('no note'); EI.film.seek(0); return out; }", fid)]
+    ok('Films: the first twenty tell every sentence of their stories', au.evaluate("() => EI.FILMS.slice(0, 20).filter(id => !EI.fullFilm(id))") == [])
     ok('Films: each one opens with its own story and can be drawn from start to end', not fbad, fbad[:4])
     au.evaluate("() => { EIui.go({ v: 'reading', level: 'A2', rid: 'a2-p1-02' }); document.querySelector('#film').scrollIntoView({ block: 'center' }); }"); au.wait_for_timeout(400)
-    au.evaluate("() => EI.film.seek(EI.film.slots()[1].t0 - .4)"); au.click('.fctl [data-a=fPlay]'); au.wait_for_timeout(1800)
-    fs_ = au.evaluate("() => { const s = EI.film.slots()[1]; return [EI.film.on(), EI.film.time() > s.t0, document.querySelector('.fc.on .fen').textContent === s.o.plain, EI.film.slots().every(x => x.o === EI.rById('a2-p1-02').S[x.i])]; }")
+    au.evaluate("() => EI.film.seek(EI.film.slots().find(s => s.i === 3).t0 - .4)"); au.click('.fctl [data-a=fPlay]'); au.wait_for_timeout(1800)
+    fs_ = au.evaluate("() => { const s = EI.film.slots().find(s => s.i === 3); return [EI.film.on(), EI.film.time() > s.t0, document.querySelector('.fc.on .fen').textContent === s.o.plain, EI.film.slots().every(x => x.o === EI.rById('a2-p1-02').S[x.i])]; }")
     ok('Film: it plays, and shows the sentence of the story that is being spoken', fs_ == [True, True, True, True], fs_)
     au.click('.film .fc.on .tk >> nth=3'); au.wait_for_timeout(200)
     ok('Film: tapping a word stops it and shows the word', au.evaluate("() => !EI.film.on()") and au.locator('.sw').inner_text() == 'huge'); au.keyboard.press('Escape')
@@ -804,6 +806,8 @@ with sync_playwright() as pw:
     # the setting, and films on the list
     tp.evaluate("() => EIui.go({v: 'settings'})"); tp.select_option('#set-wtap', '0'); go('a2-p2-25'); tp.click('[data-a=guess] >> nth=0'); tp.wait_for_selector('.lw'); ok('Settings: A2 words can be typed from the start', tp.locator('.srw').count() == 0 and 'Write' in tp.inner_text('.wst'))
     tp.evaluate("() => EIui.go({v: 'settings'})"); tp.select_option('#set-wtap', '1')
+    pf = tp.evaluate("() => { const id = EI.FILMS.find(x => !EI.fullFilm(x)); if (!id) return [1, 2, 2]; const r = EI.rById(id), n = () => EI.focus(r).filter(w => EI.S.words[w]).length; EI.S.words = {}; EI.S.lessons[id] = {stage: 'read', guess: 0}; EI.readDone(r, true); const a = n(); EI.readDone(r); const o = [a, n(), EI.focus(r).length]; EI.S.words = {}; delete EI.S.lessons[id]; return o; }")
+    ok('A short film gives only the words it speaks; reading the story to its end gives the others', 0 < pf[0] < pf[1] == pf[2] or pf == [1, 2, 2], pf)
     tp.evaluate("() => EIui.go({v: 'reading'})"); tp.wait_for_selector('text=With a film'); tp.click('text=With a film'); nf = tp.evaluate("() => EI.R.filter(r => EI.FILMS.includes(r.id)).length")
     ok('Library: "With a film" leaves the stories that have one, each with the small screen', nf > 60 and f'{nf} stories' in tp.inner_text('main') and tp.evaluate("() => { const g = [...document.querySelectorAll('main section.shelf')].pop(); return g.querySelectorAll('.flm').length; }") >= 40, nf)
     # ---- v1.10: reading to the end is enough; old words before the story; looked-up words; Easy; missed words once more; scenes

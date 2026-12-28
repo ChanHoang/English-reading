@@ -43,7 +43,7 @@ const ICON = {
   progress: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
   film: '<rect x="3" y="4" width="18" height="13" rx="2"/><path d="M10.2 7.8l4.6 2.7-4.6 2.7zM8 20.5h8"/>',
 };
-const flm = r => !EI.inlined && EI.FILMS.includes(r.id) ? '<span class="flm" role="img" aria-label="Has a film" title="Có phim">' + ic('film') + '</span>' : '';   // a small screen: this story has a film
+const flm = r => !EI.inlined && EI.FILMS.includes(r.id) ? '<span class="flm" role="img" aria-label="Has a film" title="' + (EI.fullFilm(r.id) ? 'Có phim đủ cả bài' : 'Có phim bản ngắn') + '">' + ic('film') + '</span>' : '';   // a small screen: this story has a film
 const ic = n => '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">' + ICON[n] + '</svg>';
 const NAV = [['today', 'Today'], ['vocab', 'Vocabulary'], ['grammar', 'Grammar'], ['reading', 'Reading'], ['progress', 'Progress']];
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -1327,7 +1327,7 @@ function endRead(r, L) {
     '<div class="rowg">' + (due.length ? '<button class="btn primary" data-a="rdRev">Review ' + due.length + (due.length > 1 ? ' old words' : ' old word') + ' now</button>' : '') + (nx && nx !== r ? '<button class="btn' + (due.length ? '' : ' primary') + '" data-a="openR" data-id="' + nx.id + '">Next story: ' + esc(nx.title) + '</button>' : '') + '</div></section>';
 }
 const rdPaint = () => { const r = S.cur.v === 'reading' && S.cur.rid && EI.rById(S.cur.rid), b = r && $('#rdend'); if (b) b.innerHTML = endRead(r, S.lessons[r.id]); };
-const rdMark = () => { const r = S.cur.v === 'reading' && S.cur.rid && EI.rById(S.cur.rid); if (r && EI.readDone(r)) { EI.save(); rdPaint(); return true; } return false; };
+const rdMark = film => { const r = S.cur.v === 'reading' && S.cur.rid && EI.rById(S.cur.rid); if (r && EI.readDone(r, film === 1)) { EI.save(); rdPaint(); return true; } return false; };
 A.rdDone = () => { rdMark(); };
 A.rdEz = d => { const k = 'w|' + d.w; EI.easy(k, !EI.isEasy(k)); EI.save(); rdPaint(); };
 A.rdRev = () => { const id = S.cur.rid, q = EI.plan().rev; if (q.length) go({ v: 'review', q, i: 0, tag: 'due', then: { kind: 'done', id } }); };
@@ -1642,7 +1642,7 @@ A.keyClear = d => { delete S.settings.keys[d.k]; keyCap = null; EI.save(); keep(
 function filmHTML(r) {
   if (EI.inlined || !EI.FILMS.includes(r.id)) return '';
   const b = (a, i, t) => '<button class="btn icon" data-a="' + a + '" aria-label="' + t + '" title="' + t + '">' + ic(i) + '</button>', tg = (k, t) => '<button class="chip' + (S.settings[k] === 0 ? '' : ' on') + '" data-a="fSet" data-k="' + k + '" aria-pressed="' + (S.settings[k] !== 0) + '">' + t + '</button>';
-  return '<section class="filmc" id="film"><div class="fhd"><h2>Watch the story</h2><p class="vi">Phim vẽ, kể lại bằng chính các câu trong bài. Xem sau khi đọc, vì phim cho biết phần kết.</p></div>' +
+  return '<section class="filmc" id="film"><div class="fhd"><h2>Watch the story</h2><p class="vi">' + (EI.fullFilm(r.id) ? 'Phim vẽ kể đủ cả bài, từng câu một.' : 'Phim vẽ bản ngắn, kể bằng một phần các câu trong bài.') + ' Xem sau khi đọc, vì phim cho biết phần kết.</p></div>' +
     '<figure class="film' + (S.settings.fen === 0 ? ' noen' : '') + (S.settings.fvi === 0 ? ' novi' : '') + '" data-id="' + r.id + '"><div class="fpic" data-a="fPlay"><button class="fbig" data-a="fPlay" aria-label="Play the film">' + ic('play') + '</button></div><div class="fcap" lang="en"></div>' +
     '<div class="fctl">' + b('fPlay', 'play', 'Play or pause the film') + b('fPrev', 'prev', 'Previous sentence of the film') + b('fAgain', 'again', 'Hear this sentence of the film again') + b('fNext', 'next', 'Next sentence of the film') +
     '<input type="range" class="fseek" min="0" max="1" step="0.1" value="0" aria-label="Position in the film"><span class="ftime num"></span>' + (document.fullscreenEnabled ? b('fFull', 'zoom', 'Full screen') : '') + '</div></figure>' +
@@ -1658,7 +1658,7 @@ function filmIn() {   // the code of a film is loaded when its place comes near 
   filmIO = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { filmIO.disconnect(); filmIO = null; load(); } }, { root: $('#main'), rootMargin: '900px' }); filmIO.observe(x);
 }
 function filmMount(x, r) {
-  EI.film.mount(x, r, { icon: ic, end: rdMark, before: () => { if (P.on) { P.on = false; P.seq++; paintPlayer(); } if (sh) closeSheet(); } });
+  EI.film.mount(x, r, { icon: ic, end: () => rdMark(1), before: () => { if (P.on) { P.on = false; P.seq++; paintPlayer(); } if (sh) closeSheet(); } });
   // all captions lie on top of each other, so the space under the picture always fits the longest one
   x.querySelector('.fcap').innerHTML = '<div class="fc on" data-k="-1"><p class="vi" lang="vi">Bấm vào một từ dưới hình: phim dừng lại và hiện nghĩa của từ đó.</p></div>' + EI.film.slots().map((s, k) => { const n = s.o.plain.length; let c = 0;
     return '<div class="fc" data-k="' + k + '"><p class="fen"><span class="sn" data-si="' + s.i + '">' + s.o.tk.map((t, j) => { const f = (c / n).toFixed(3); c += t.t.length; return t.w ? '<span class="tk' + (t.tg ? ' tg' : '') + '" data-j="' + j + '" data-f="' + f + '">' + esc(t.t) + '</span>' : esc(t.t); }).join('') + '</span></p><p class="fvi" lang="vi">' + esc(s.o.vi) + '</p></div>'; }).join('');

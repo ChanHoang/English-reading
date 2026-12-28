@@ -1724,3 +1724,14 @@ Chủ dự án hỏi phim ngắn có đủ ý không. Đo cả 95 phim: phim ch�
 - **Từ vựng khi chỉ xem phim:** phim đủ thì mọi từ của bài vào lịch ôn. Phim bản ngắn chỉ đưa vào những từ có trong câu phim đọc (`L.rp`); các từ còn lại vào khi đọc hoặc nghe hết bài.
 - Dòng dưới “Watch the story” nói phim đủ cả bài hay bản ngắn. Nhận biết bằng dãy số câu trong `EI.FSAY` (0, 1, 2… không đứt), không dùng `r.S`: trang Today hỏi điều này trước khi chữ của bài tải về, và v1.15 đã đứng ở bước đó khi mạng chậm (sửa ở v1.15.1).
 - Người còn sống (Jacqueline Miller, Don Eyles, Margot Kuitems, Michael Dee, Andrew White, Joyce Poole, Mickey Pardo, Quentin Stafford-Fraser, Paul Jardetzky) chỉ được vẽ từ phía sau trong các cảnh mới.
+
+## 197. v1.16: đăng nhập bằng ID, và ai học tới đâu ở Today (2026-12-28)
+
+Chủ dự án yêu cầu: vào web phải đăng nhập bằng tài khoản được cấp (ID 001, 002, 003), và Today cho biết ai học tới đâu. Quyết định này thay cho “không tài khoản” trước đây.
+- **Worker riêng `ei-login` + D1**, không sửa `ei-sync`. D1 thay cho KV vì cần đếm số lần nhập sai và đổi mật khẩu có hiệu lực ngay. Chi tiết và cách thêm người: `login/README.md`.
+- **Không có mật khẩu hay mã băm trong repo**: repo công khai và mật khẩu ngắn.
+- Dấu chấm và dấu cách ở cuối mật khẩu được bỏ qua, vì bàn phím điện thoại tự thêm khi bấm cách hai lần. ID `1` được hiểu là `001`.
+- Mỗi máy đăng nhập một lần; sau đó mở được cả khi mất mạng. Mã đồng bộ của tài khoản lấy từ mã trình duyệt đang dùng (nếu người học nhận tiến độ đó là của mình), nên tiến độ cũ không mất.
+- Bảng “Who is learning” đặt ngay dưới chuyện của hôm nay: chuyện đang đọc, số chuyện của cấp, số từ đang ôn, số ngày học trong 7 ngày, lần học gần nhất. Xếp theo ID, không xếp hạng, không thi đua. Người chưa đặt tên thì chỉ hiện ID.
+- Settings: đặt tên hiển thị, đổi mật khẩu (ít nhất 6 ký tự, các máy khác phải đăng nhập lại), đăng xuất. Thẻ mã đồng bộ ẩn khi đã đăng nhập.
+- “Erase all progress” khi đã đăng nhập xóa cả tiến độ trên mạng: tài khoản nhận mã đồng bộ mới.

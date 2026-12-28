@@ -3,7 +3,7 @@
 Run:  python3 -m http.server 8765 --directory .   (in another terminal, from the project folder)
       python3 tools/e2e-test.py [http://localhost:8765/] [folder-for-screenshots]
 Walks the acceptance list and prints PASS/FAIL per check."""
-import sys, os, re, datetime, time
+import sys, os, json, re, datetime, time
 from playwright.sync_api import sync_playwright
 URL = sys.argv[1] if len(sys.argv) > 1 else 'http://localhost:8765/'
 SHOTS = sys.argv[2] if len(sys.argv) > 2 else None
@@ -1019,6 +1019,40 @@ with sync_playwright() as pw:
     ms = q.evaluate("() => { const old = EI.audioIndex, big = {}; for (let i = 0; i < 40000; i++) big['k' + i] = 'h:0000:30'; EI.audioIndex = big; const t = performance.now(); for (let i = 0; i < 400; i++) EI.audio.fileFor('sentence ' + i); const d = performance.now() - t; EI.audioIndex = old; return d; }")
     ok('Asking for the voice of 400 sentences is quick even with 40,000 files in the list', ms < 120, ms)
     ok('No JavaScript errors in trails', not er2, er2[:3]); cx.close()
+    # ---- accounts: local copies of login/worker.js (8788) and sync/worker.js (8787); on localhost there is no sign-in unless ei.loginUrl is set
+    HERE = os.path.dirname(os.path.abspath(__file__)); two = [subprocess.Popen(['node', os.path.join(HERE, f), port], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL) for f, port in (('sync-dev-server.mjs', '8787'), ('login-dev-server.mjs', '8788'))]
+    try:
+        for port in (8787, 8788):
+            for _ in range(80):
+                try: urllib.request.urlopen(f'http://localhost:{port}/health'); break
+                except urllib.error.HTTPError: break
+                except Exception: time.sleep(0.1)
+        ger = []; LG = "localStorage.setItem('ei.syncUrl', 'http://localhost:8787'); localStorage.setItem('ei.loginUrl', 'http://localhost:8788');"
+        def dev(more=''):
+            cx = b.new_context(viewport={'width': 1280, 'height': 860}, service_workers='block'); cx.add_init_script(LG + more); g = cx.new_page(); g.on('pageerror', lambda x: ger.append(str(x))); g.goto(URL); g.wait_for_selector('#gid, .shell'); return g
+        def sign(g, i, pw): g.wait_for_selector('#gid'); g.fill('#gid', i); g.fill('#gpass', pw); g.click('#gbtn')
+        g1 = dev(); ok('Accounts: the page is closed until somebody signs in', g1.locator('.shell').count() == 0 and g1.locator('#gform').count() == 1)
+        sign(g1, '001', 'nonsense'); g1.wait_for_function("() => document.querySelector('#gerr').textContent"); ok('Accounts: a wrong password is refused', 'Sai ID' in g1.inner_text('#gerr') and g1.locator('.shell').count() == 0)
+        sign(g1, '1', 'test-one. '); g1.wait_for_selector('.shell'); ok('Accounts: 1 is 001, and a dot from the phone keyboard does not matter', g1.evaluate("() => EI.acct.who().id") == '001')
+        g1.wait_for_function("() => EI.sync.cfg().at"); g1.evaluate("() => { const r = EI.R.find(r => r.level === 'A2'), t = EI.today(); EI.S.lessons[r.id] = {stage: 'read', guess: 0, miss: {}, rev: r.rev}; EI.readDone(r); EI.S.days[t] = {t: 900, r: 1, l: 1, w: 600, a: 1}; EI.save(); return EI.sync.run().then(() => EI.acct.pull()); }")
+        g2 = dev(); sign(g2, '002', 'test-two'); g2.wait_for_selector('#t-board'); g2.wait_for_function("() => document.querySelectorAll('.brd li').length === 3"); t2 = g2.inner_text('#t-board')
+        ok('Accounts: Today shows how far everybody is, by ID', re.search(r'001[\s\S]*Last story[\s\S]*1 / \d+[\s\S]*1 story read[\s\S]*002\s*you\s*Has not started yet[\s\S]*003', t2) is not None, t2)
+        g3 = dev(); sign(g3, '001', 'test-one'); g3.wait_for_selector('.shell'); g3.wait_for_function("() => Object.keys(EI.S.lessons).length === 1", timeout=8000); ok('Accounts: the same progress on another device after signing in', True)
+        w0 = g3.evaluate("() => { const w = Object.keys(EI.W)[3]; EI.setKnown(w, true); EI.save(); return w; }"); g3.evaluate("() => EIui.go({v: 'settings'})"); g3.click('[data-a=accOut]'); g3.wait_for_selector('#gid'); sign(g3, '003', 'test-three'); g3.wait_for_selector('.shell')
+        a = g3.evaluate("w => [Object.keys(EI.S.lessons).length, EI.status(w)]", w0); g3.evaluate("() => EIui.go({v: 'settings'})"); g3.wait_for_function("() => EI.sync.cfg().at"); g3.click('[data-a=accOut]'); sign(g3, '001', 'test-one'); g3.wait_for_selector('.shell')
+        ok('Accounts: two people in one browser never see each other’s progress', a == [0, 'New'] and g3.evaluate("w => [Object.keys(EI.S.lessons).length, EI.status(w)]", w0) == [1, 'Known'], a)
+        old = "if (!localStorage.getItem('z')) { localStorage.setItem('z', 1); localStorage.setItem('ei.v1', JSON.stringify({v: 1, created: 20000, words: {%s: {s: 'known', h: [], enc: 0}}, lessons: {}, settings: {}, cur: {v: 'today'}})); }" % json.dumps(w0)
+        g4 = dev(old); sign(g4, '003', 'test-three'); g4.wait_for_selector('[data-a=gMine]'); g4.click('[data-a=gMine]:not([data-y])'); g4.wait_for_selector('.shell'); n4 = g4.evaluate("w => [EI.status(w), !!localStorage.getItem('ei.v1@?')]", w0)
+        g5 = dev(old); sign(g5, '002', 'test-two'); g5.wait_for_selector('[data-a=gMine]'); g5.click('[data-a=gMine][data-y]'); g5.wait_for_selector('.shell'); n5 = g5.evaluate("w => EI.status(w)", w0)
+        ok('Accounts: progress already in the browser joins the account only when the learner says it is theirs', n4 == ['New', True] and n5 == 'Known', [n4, n5])
+        g5.evaluate("() => EIui.go({v: 'settings'})"); g5.fill('#acname', 'Mai'); g5.click('[data-a=accName]'); g5.wait_for_function("() => EI.acct.who().name === 'Mai'"); g5.click('[data-a=accPassOpen]'); g5.fill('#pold', 'test-two'); g5.fill('#pnew', 'abc'); g5.click('[data-a=accPass]'); e5 = g5.inner_text('#perr'); g5.fill('#pnew', 'longer-one'); g5.click('[data-a=accPass]'); g5.wait_for_function("() => document.querySelector('#modal').hidden")
+        g2.reload(); g2.wait_for_selector('#gid', timeout=8000); ok('Accounts: a name for the others, and a new password signs the other devices out', '6 ký tự' in e5 and g2.locator('.shell').count() == 0)
+        g1.evaluate("() => EI.acct.pull()"); g1.evaluate("() => EIui.go({v: 'today'})"); ok('Accounts: the others see the name', 'Mai' in g1.inner_text('#t-board'))
+        g1.route('http://localhost:8788/**', lambda rt: rt.abort()); g1.reload(); g1.wait_for_selector('.shell'); ok('Accounts: a device that is signed in opens without the server', g1.locator('.brd li').count() == 3)
+        ok('No JavaScript errors with accounts', not ger, ger[:3])
+        for g in (g1, g2, g3, g4, g5): g.context.close()
+    finally:
+        for x in two: x.kill(); x.wait()
     srv = subprocess.Popen(['node', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'sync-dev-server.mjs'), '8787'], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     try:
         for _ in range(60):

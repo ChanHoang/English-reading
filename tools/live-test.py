@@ -14,10 +14,15 @@ with sync_playwright() as pw:
     for i in range(8):   # the new version can take a minute to reach every server
         cx = b.new_context(viewport={'width': 390, 'height': 844}); p = cx.new_page(); errs = []; got = []
         p.on('pageerror', lambda e: errs.append(str(e))); p.on('response', lambda r: got.append((r.url, r.status, r.headers.get('x-voice', ''))) if '.mp3' in r.url else None)
-        t = time.time(); p.goto(URL + '?t=' + str(int(t))); p.wait_for_selector('.shell', timeout=60000); sec = time.time() - t; v = p.evaluate("() => EI.VERSION")
+        t = time.time(); p.goto(URL + '?t=' + str(int(t))); p.wait_for_selector('#gid, .shell', timeout=60000); sec = time.time() - t; v = p.evaluate("() => EI.VERSION")
         if v == want or i == 7: break
         cx.close(); time.sleep(30)
     ok('The site opens with version ' + want, v == want, v + ', %.1f s' % sec)
+    # the site is closed until somebody signs in; this visitor has no account, and tries an ID that does not exist
+    shut = p.locator('.shell').count() == 0; p.fill('#gid', '999'); p.fill('#gpass', 'nobody'); p.click('#gbtn'); p.wait_for_function("() => document.querySelector('#gerr').textContent", timeout=30000); msg = p.inner_text('#gerr')
+    ok('The site asks for an ID and a password, and the server answers', shut and 'Sai ID' in msg, msg)
+    h = p.evaluate("() => fetch(EI.LOGIN_URL + '/health').then(r => r.json(), String)") if store else {}; ok('The database of the accounts is there', 'db' in str(h) and h.get('db') is True if isinstance(h, dict) else False, h)
+    p.evaluate("() => new Promise(r => { EI.S = EI.blank(); EI.audio.init(); const s = document.createElement('script'); s.src = 'audio/index.js'; s.onload = r; document.head.append(s); (EI.parts || []).forEach(x => { const q = document.createElement('script'); q.src = x.f; document.head.append(q); }); })")
     p.wait_for_function("() => !!EI.audioIndex", timeout=60000)
     r = p.evaluate("""async () => { const o = []; for (const r of [EI.R[0], EI.R[7], EI.R[19], EI.R[60], EI.R[200]]) { let s; for (let i = 0; i < 40 && !s; i++) { try { s = r.S; } catch (e) { await new Promise(z => setTimeout(z, 250)); } }
       const y = s.slice(2).find(z => EI.audio.fileFor(z.plain)); if (!y) continue;   /* a story told again waits some minutes for its new voice */

@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v1.15.1';
+EI.VERSION = 'v1.16';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -1220,7 +1220,7 @@ EI.SYNC_URL = 'https://ei-sync.chanhoang226.workers.dev';   // the deployed Work
     try {
       let r = await req('GET', c.code);
       if (r.status === 410) return gone();
-      if (r.status === 404 && opt.create) r = { status: 200, data: { rev: '', state: null } };
+      if (r.status === 404 && (opt.create || c.acct)) r = { status: 200, data: { rev: '', state: null } };
       if (r.status === 404) return note(c, 'not_found');
       if (r.status !== 200 || !r.data) return note(c, 'error', r.status);
       for (let i = 0; i < 3; i++) {
@@ -1272,6 +1272,67 @@ EI.SYNC_URL = 'https://ei-sync.chanhoang226.workers.dev';   // the deployed Work
     document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') Y.flush(); else if (Date.now() - (Y.cfg().at || 0) > 60000) go(true); });
     setInterval(() => { if (document.visibilityState === 'visible') go(false); }, 5 * 60 * 1000);
   };
+})();
+
+/* ---------- accounts (v1.16) ----------
+   Three IDs given out by the owner; the passwords are checked by a second small Worker (login/worker.js), never here: this file is public.
+   Signing in is needed once on a device; after that the page also opens without internet. The account knows only its sync code; the progress goes the same way as before.
+   One browser can be used by several people: the progress of the others waits in ei.v1@<ID> until they sign in again. */
+EI.LOGIN_URL = 'https://ei-login.chanhoang226.workers.dev';
+(function () {
+  const C = EI.acct = {}, ls = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { /* storage blocked */ } return null; }, js = k => { try { return JSON.parse(ls(k)); } catch (e) { return null; } };
+  const WHO = 'ei.who', OWN = 'ei.own', DATA = ['ei.v1', 'ei.sync'], local = () => /^(localhost|127\.0\.0\.1|)$/.test(location.hostname);
+  C.url = () => (ls('ei.loginUrl') || (local() ? '' : EI.LOGIN_URL)).replace(/\/+$/, '');   // on localhost there is no sign-in unless a test asks for it
+  C.on = () => !EI.inlined && !!C.url() && !!(window.crypto && crypto.subtle);
+  C.who = () => js(WHO); C.need = () => C.on() && !C.who();
+  C.id = s => { const x = String(s || '').trim(); return /^\d{1,3}$/.test(x) ? x.padStart(3, '0') : x; };
+  // a dot or a space at the end is taken away: phone keyboards add them. 400,000 rounds make a guessed list slow; the password itself is never sent
+  C.key = async (id, pass) => { const te = new TextEncoder(), k = await crypto.subtle.importKey('raw', te.encode(String(pass).trim().replace(/[.\s]+$/, '')), 'PBKDF2', false, ['deriveBits']); return Array.from(new Uint8Array(await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: te.encode('english-improve/login/1/' + id), iterations: 400000 }, k, 256)), x => x.toString(16).padStart(2, '0')).join(''); };
+  const req = async (method, path, body, tok, keepalive) => {
+    try { const r = await fetch(C.url() + path, { method, cache: 'no-store', keepalive: !!keepalive, headers: Object.assign(body ? { 'content-type': 'application/json' } : {}, tok ? { authorization: 'Bearer ' + tok } : {}), body: body ? JSON.stringify(body) : undefined }); let d = null; try { d = await r.json(); } catch (e) { /* no body */ } return { s: r.status, d: d || {} }; } catch (e) { return { s: 0, d: {} }; }
+  };
+  const call = (method, path, body, keepalive) => req(method, path, body, (C.who() || {}).token, keepalive);
+  const put = id => DATA.forEach(k => { const v = ls(k); if (v !== null) ls(k + '@' + id, v); ls(k, null); }), take = id => DATA.forEach(k => { const v = ls(k + '@' + id); ls(k, v); ls(k + '@' + id, null); });
+  const some = () => { const s = js('ei.v1') || {}, n = Object.keys(s.lessons || {}).length, w = Object.keys(s.words || {}).length; return n || w ? { n, w } : null; };
+  let got = null;
+  /* -> {ok} | {why: 'wrong' | 'locked' | 'network'} | {ask: {n, w}}: progress of nobody known is in this browser; C.settle(true) makes it part of the account */
+  C.enter = async (id, pass) => {
+    id = C.id(id); const r = await req('POST', '/login', { id, key: await C.key(id, pass) }); if (r.s !== 200) return { why: r.s === 401 ? 'wrong' : r.s === 429 ? 'locked' : 'network', wait: r.d.wait };
+    got = r.d; const own = ls(OWN); if (own && own !== got.id) { put(own); ls(OWN, null); if (ls('ei.v1@' + got.id) === null && ls('ei.v1@?') !== null) take('?'); }
+    if (ls(OWN) !== got.id && ls('ei.v1@' + got.id) === null) { const x = some(); if (x) return { ask: x }; }
+    return C.settle(true);
+  };
+  C.settle = async claim => {
+    if (!got) return { why: 'network' };
+    if (ls(OWN) !== got.id) { if (ls('ei.v1@' + got.id) !== null) { if (some()) put('?'); take(got.id); } else if (!claim) put('?'); }
+    ls(OWN, got.id); ls(WHO, JSON.stringify({ id: got.id, name: got.name, token: got.token })); await code(got.code); got = null; return { ok: true };
+  };
+  // the sync code of the account: the one this browser already used, or a new one
+  const code = async c => {
+    const Y = EI.sync, had = Y.cfg(); if (!c) { const r = await call('PUT', '/me', { code: had.code || Y.newCode() }); if (r.s !== 200) return false; c = r.d.code; }
+    Y.setCfg(had.code === c ? Object.assign(had, { acct: 1 }) : { code: c, acct: 1 }); return true;
+  };
+  /* once at every start -> 'out': the account was signed out from here; 'new': its progress was erased on another device; else nothing */
+  C.check = async () => {
+    const w = C.who(); if (!w) return ''; const r = await call('GET', '/me'); if (r.s === 401) { ls(WHO, null); return 'out'; } if (r.s !== 200) return '';
+    if (r.d.name !== w.name) ls(WHO, JSON.stringify(Object.assign(w, { name: r.d.name })));
+    const y = EI.sync.cfg(); if (y.acct && y.code && r.d.code && y.code !== r.d.code) { EI.dropSave(); ls('ei.v1', null); EI.sync.setCfg({ code: r.d.code, acct: 1 }); return 'new'; }
+    if (!y.code) await code(r.d.code); return '';
+  };
+  C.leave = async () => { await call('POST', '/logout', {}); ls(WHO, null); ls('ei.board', null); ls('ei.sum', null); };
+  C.fresh = async () => { const c = EI.sync.newCode(), r = await call('PUT', '/me', { fresh: c }); if (r.s !== 200) return false; EI.sync.setCfg({ code: c, acct: 1 }); return true; };
+  C.rename = async name => { const r = await call('PUT', '/me', { name }); if (r.s !== 200) return false; ls(WHO, JSON.stringify(Object.assign(C.who(), { name: r.d.name }))); return true; };
+  C.pass = async (old, neu) => { const id = C.who().id, r = await call('POST', '/pass', { old: await C.key(id, old), key: await C.key(id, neu) }); return r.s === 200 ? 'ok' : r.s === 403 ? 'wrong' : r.s === 429 ? 'locked' : 'network'; };
+  /* ----- how far everybody is (Today): numbers and the id of a story, nothing else ----- */
+  C.sum = () => {
+    const S = EI.S, L = S.lessons, t = EI.today(), D = S.days, act = d => D[d] && (D[d].r || D[d].l || D[d].t > 60), lv = {}; let n = 0, last = '', lt = 0, now = '', nt = 0;
+    for (const id in L) { const r = EI.rById(id), x = L[id]; if (!r) continue; if (EI.lessonDone(id)) { n++; lv[r.level] = (lv[r.level] || 0) + 1; const a = x.fin || EI.dayOf(id) * 864e5; if (a > lt) { lt = a; last = id; } } else if (x.stage && (x.at || 1) > nt) { nt = x.at || 1; now = id; } }
+    const days = Object.keys(D).map(Number).filter(act), w = Object.values(S.words); return { n, lv, last, now: nt > lt ? now : '', w: w.filter(x => x.s === 'srs').length, k: w.filter(x => x.s === 'known').length, d7: days.filter(d => d > t - 7).length, day: days.length ? Math.max(...days) : 0 };
+  };
+  C.push = keepalive => { if (!C.on() || !C.who() || !EI.S || !EI.sync.cfg().at) return Promise.resolve(false);   // a device that has not fetched the progress yet has nothing true to say
+     const s = C.sum(), j = JSON.stringify(s); if (j === ls('ei.sum')) return Promise.resolve(false); ls('ei.sum', j); return call('PUT', '/me', { sum: s }, keepalive).then(r => { if (r.s !== 200) ls('ei.sum', null); return r.s === 200; }); };
+  C.board = () => js('ei.board') || [];
+  C.pull = async () => { await C.push(); const r = await call('GET', '/board'); if (r.s !== 200 || !r.d.list) return false; const j = JSON.stringify(r.d.list), ch = j !== ls('ei.board'); ls('ei.board', j); return ch; };
 })();
 
 /* ---------- recorded AI voice: file name for a text (same function in tools/audio-items.js) ---------- */

@@ -297,3 +297,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v1.14** (2026-12-28): thêm phim vẽ cho The Number Everyone Wears; tổng 95 phim (`DECISIONS.md` §195).
 - **v1.15** (2026-12-28): hai mươi phim đầu của A2 kể đủ cả bài, từng câu một (4–6 phút mỗi phim); phim bản ngắn chỉ đưa vào lịch ôn những từ nó có đọc (`DECISIONS.md` §196). Còn 75 phim, làm theo bốn đợt.
 - **v1.15.1** (2026-12-28): sửa lỗi trang Today bị đứng khi mạng chậm, do v1.15 đếm số câu của bài trước khi chữ của bài tải về.
+- **v1.16** (2026-12-28): đăng nhập bằng ID và mật khẩu được cấp, tiến độ đi theo tài khoản; Today cho biết ai học tới đâu; đặt tên hiển thị và đổi mật khẩu trong Settings (`DECISIONS.md` §197, `login/README.md`).

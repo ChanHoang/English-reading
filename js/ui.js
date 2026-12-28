@@ -123,7 +123,7 @@ function render() {
   if (L && L.stage === 'read') { const m = $('#main'); filmIn(); if (L.scroll) m.scrollTop = L.scroll; m.onscroll = () => { L.scroll = m.scrollTop; paintRead(); }; paintRead(); paintPlayer(); const pl = $('.player'); if (pl) m.style.setProperty('--plh', (pl.offsetHeight + 8) + 'px'); if (sh) drawSheet(); }
   const er = $('.tmb .on'); if (er) er.parentNode.scrollLeft = er.offsetLeft - er.parentNode.offsetLeft - er.parentNode.clientWidth / 2 + 20;
   if (v === 'listen') paintListen(); if (v === 'mini') paintMini();
-  if (v === 'today') paintOff(); if (v === 'settings') paintVoices();
+  if (v === 'today') { paintOff(); if (EI.acct.on()) paintBoard(); } if (v === 'settings') paintVoices();
   const tb = $('.ltabs'), to = $('.ltabs .on'); if (tb && to && to.offsetLeft + to.offsetWidth > tb.offsetLeft + tb.clientWidth) tb.scrollLeft = to.offsetLeft - tb.offsetLeft - 40;
   const inp = $('#ans'); if (inp && !inp.disabled && !matchMedia('(max-width:820px)').matches) inp.focus();
 }
@@ -208,7 +208,8 @@ function vToday() {
       (ls.again ? '<p class="vi">Bài có điểm thấp nhất của bạn; đọc lại và làm lại phần Practice.</p>' : ls.resume ? '<ol class="steps4">' + STAGES.map((x, i) => '<li class="' + (i < step ? 'ok' : i === step ? 'on' : '') + '">' + x[1] + '</li>').join('') + '</ol>' : '') +
       '<div class="rowg"><button class="btn primary" data-a="start">' + ic('play') + (ls.resume ? 'Continue' : 'Start') + '</button>' + (ls.resume ? '<button class="btn ghost" data-a="aside" data-id="' + r.id + '">Để sau</button>' : ls.again ? '' : '<button class="btn ghost" data-a="known" data-id="' + r.id + '">Tôi biết chuyện này rồi</button>') + '</div></div></div></section>';
   } else h += '<section class="card"><h2>' + (ls ? 'Today’s grammar' : 'Nothing new to study') + '</h2>' + (ls ? '<p class="def">' + esc(ls.title) + '</p><div class="rowg"><button class="btn primary" data-a="start">' + ic('play') + 'Start</button></div>' : '<p class="vi">Bạn đã học hết nội dung hiện có.</p>') + '</section>';
-  if (!Object.keys(S.lessons).length && EI.sync.available() && !EI.sync.on()) h += '<section class="card" id="t-code"><p><b>Already learning on another device?</b> <span class="vi">Nhập mã của bạn để mở tiến độ.</span></p><button class="btn" data-a="syncJoinOpen">Enter my code</button></section>';
+  if (EI.acct.on() && EI.acct.who()) h += '<section class="plain" id="t-board">' + boardHTML() + '</section>';
+  if (!Object.keys(S.lessons).length && EI.sync.available() && !EI.sync.on() && !(EI.acct.on() && EI.acct.who())) h += '<section class="card" id="t-code"><p><b>Already learning on another device?</b> <span class="vi">Nhập mã của bạn để mở tiến độ.</span></p><button class="btn" data-a="syncJoinOpen">Enter my code</button></section>';
   let side = '';
   if (p.dueAll) h += '<section class="card due"><p><b>' + p.rev.length + ' từ nên gặp lại hôm nay.</b> <span class="vi">Đây là những từ dễ quên nhất lúc này' + (p.dueAll > p.rev.length ? '; các từ khác sẽ trở lại trong những chuyện sau' : '') + '. Chúng cũng được hỏi trước và sau bài đọc.' + (p.dueAll > S.settings.cap * 4 ? ' Đang có nhiều từ chờ: hôm nay ôn thêm một lượt có ích hơn mở chuyện mới.' : '') + '</span></p>' + (p.rev.length ? '<button class="btn" data-a="review">Review now (' + p.rev.length + ')</button>' : '') + '</section>';
   const up = !(ls && ls.resume) && EI.readyUp();
@@ -227,6 +228,18 @@ function vToday() {
   const cut = h.indexOf('</section>') + 10;   // under the cover: what to do next on the left, the days and the offline copies in the margin
   return '<div class="page wide tdy">' + h.slice(0, cut) + '<div class="tcols"><div>' + h.slice(cut) + '</div><div>' + side + offHTML() + '</div></div></div>';
 }
+/* ----- how far everybody is: every learner with an account sees the others here; in the order of the IDs, not a ranking ----- */
+function boardLi(u, me) {
+  const x = u.id === me ? EI.acct.sum() : u.sum, t = EI.today(), r = x && EI.rById(x.now || x.last), lv = r ? r.level : 'A2', all = EI.R.filter(y => y.level === lv).length, n = x ? +(x.lv || {})[lv] || 0 : 0, d = x && x.day ? t - x.day : -1;
+  return '<li' + (u.id === me ? ' class="me"' : '') + '><p class="bw"><b class="num">' + esc(u.id) + '</b>' + (u.name ? '<span>' + esc(u.name) + '</span>' : '') + (u.id === me ? '<small>you</small>' : '') + '</p>' +
+    (x && (x.n || r || x.w) ? (r ? '<p class="bs"><small class="muted">' + (x.now ? 'Reading now' : 'Last story') + '</small><b>' + esc(r.title) + '</b></p>' : '') +
+      '<p class="bb"><span class="lbn l-' + lv + '">' + lv + '</span><span class="bbar" role="img" aria-label="' + n + ' of ' + all + ' stories"><i class="l-' + lv + '" style="width:' + (all ? Math.max(n ? 2 : 0, Math.round(n / all * 100)) : 0) + '%"></i></span><span class="num">' + n + ' / ' + all + '</span></p>' +
+      '<p class="small">' + '<b>' + (+x.n || 0) + '</b> ' + (+x.n === 1 ? 'story' : 'stories') + ' read in all, <b>' + (+x.w || 0) + '</b> ' + (+x.w === 1 ? 'word' : 'words') + ' in review<br>Studied <b>' + (+x.d7 || 0) + '</b> of the last 7 days' + (d >= 0 ? '; last time ' + (d < 1 ? 'today' : d === 1 ? 'yesterday' : d + ' days ago') : '') + '</p>'
+      : '<p class="small muted">Has not started yet.</p>') + '</li>';
+}
+const boardHTML = () => { const w = EI.acct.on() && EI.acct.who(); if (!w) return ''; const l = EI.acct.board(); return '<h2>Who is learning</h2><ul class="brd">' + (l.length ? l : [{ id: w.id, name: w.name }]).map(u => boardLi(u, w.id)).join('') + '</ul>'; };
+let boardT = 0;
+function paintBoard(now) { if (!$('#t-board') || (!now && Date.now() - boardT < 60000)) return; boardT = Date.now(); EI.acct.pull().then(ch => { const b = $('#t-board'); if (ch && b) act(() => { b.innerHTML = boardHTML(); }); }); }
 /* ----- take it with you: text, voice and pictures of the next stories are stored on the device, to study without internet ----- */
 const OFF = { on: 0, n: 0, all: 0, bad: 0 }, VOICES = 'ei-audio-v1';   // the same cache as in sw.js
 const offIds = () => { const ls = EI.plan().lesson, a = ls && ls.kind === 'reading' ? [ls.id] : []; EI.nextReadings().forEach(r => { if (a.length < 3 && !a.includes(r.id)) a.push(r.id); }); return a; };
@@ -2432,13 +2445,41 @@ function vSettings() {
   h += '<section class="card" id="s-audio"><h2>Audio</h2><p class="audiolabel">Current source: ' + esc(EI.audio.label()) + '</p>' + (EI.audioIndex && !EI.inlined ? '<label class="f">Voice source' + sel('set-vsrc', [['ai', 'AI voice: Kokoro Heart & Bella (recommended)'], ['browser', 'Browser voice of this device']], st.vsrc || 'ai') + '</label><p class="vi">Giọng AI là file âm thanh tạo sẵn bằng mô hình Kokoro-82M, giống nhau trên mọi máy và nghe được khi mất mạng sau lần nghe đầu. Đây là giọng máy, không phải người thật. Câu bạn tự viết vẫn dùng giọng của trình duyệt.</p>' : '') + '<label class="f">Browser voice (en-US voices on this device)' + sel('set-voice', [['', 'Automatic'], ...EI.audio.voices.map(v => [v.name, v.name])], st.voice) + '</label>' + (EI.inlined || !('caches' in window) ? '' : '<h3>Saved for offline</h3><div class="rowg"><span class="num" id="vsaved"></span><button class="btn small" id="vdel" data-a="voiceDel" hidden>Remove them</button></div><p class="vi">Mỗi câu đã nghe được giữ lại trên máy. Xóa đi thì lần sau tải lại; tiến độ học không bị ảnh hưởng.</p>') + '<h3>Keyboard shortcuts (while reading)</h3><p class="vi">Bấm “Set key” rồi nhấn phím bạn muốn (có thể kèm Ctrl, Alt, Shift). Esc để hủy. Phím chỉ có tác dụng ở bước Read &amp; listen, khi bạn không gõ chữ vào ô nào. Số giây lùi/tiến chọn ngay trên thanh phát.</p>' +
     KEYACT.map(([k, t]) => { const v = (st.keys || {})[k]; return '<div class="mrow keyrow"><span>' + esc(t) + '</span><span class="rowg"><span class="chip num">' + (keyCap === k ? 'Press a key…' : v ? esc(v.label) : 'none') + '</span><button class="btn small' + (keyCap === k ? ' on' : '') + '" data-a="keySet" data-k="' + k + '">Set key</button>' + (v ? '<button class="btn ghost small" data-a="keyClear" data-k="' + k + '">Clear</button>' : '') + '</span></div>'; }).join('') + '<div class="rowg"><button class="btn" data-a="say" data-t="This is the voice you will hear in English Improve.">' + ic('phones') + 'Test the voice</button></div></section>';
   h += '<section class="card" id="s-topics"><h2>Topic mix</h2><p class="vi">Số càng lớn, chủ đề đó càng được gợi ý nhiều. Mặc định: lịch sử 2, mỗi chủ đề khác 1 (lịch sử nhỉnh hơn một chút). Đặt 0 để tạm không gợi ý một chủ đề.</p>' + Object.keys(EI.TOPICS).map(k => '<div class="mrow tpr"><span>' + EI.TOPICS[k] + '</span><input type="number" min="0" max="10" data-topic="' + k + '" value="' + st.topics[k] + '" aria-label="' + EI.TOPICS[k] + ' weight"></div>').join('') + '</section>';
-  if (EI.sync.available()) h += syncCard();
+  if (EI.acct.on() && EI.acct.who()) h = accCard() + h; else if (EI.sync.available()) h += syncCard();
   h += '<section class="card" id="s-data"><h2>Backup file</h2><p class="vi">' + (EI.sync.on() ? 'Đồng bộ đang bật nên tiến độ đã có bản trên mạng; file sao lưu không bắt buộc. Nên xuất một file trước khi làm việc lớn (xóa dữ liệu, dùng thử Replace): đồng bộ chép cả lỗi sang mọi máy, còn file thì không đổi.' : 'Tiến độ chỉ lưu trong trình duyệt này. Hãy bật Sync ở trên, hoặc xuất file định kỳ, nhất là trước khi đổi máy hoặc xóa dữ liệu trình duyệt.') + (S.lastExport != null ? ' Lần xuất gần nhất: ' + EI.fmtDay(S.lastExport) + '.' : ' Bạn chưa xuất lần nào.') + '</p><div class="rowg"><button class="btn primary" data-a="export">Export progress</button><button class="btn" data-a="importOpen">Import progress</button><button class="btn" data-a="resetAsk">Erase all progress</button></div>' +
     '<p class="vi">Cài lên màn hình chính: mở web bằng Chrome/Edge/Safari qua địa chỉ https, chọn “Add to Home screen / Install app”. Sau lần tải đầu, web mở được khi mất mạng.</p></section>';
   return wide('<div class="ph"><h1>Settings</h1></div><div class="panels">' + h + '</div>');
 }
 function modal(h) { const m = $('#modal'); m.innerHTML = '<div class="dialog" role="dialog">' + h + '</div>'; m.hidden = false; }
 A.closeModal = () => { const m = $('#modal'); m.hidden = true; m.innerHTML = ''; };
+
+/* ---------- accounts: signing in, the account card in Settings ---------- */
+const ACC_ERR = { wrong: 'Sai ID hoặc mật khẩu.', network: 'Không kết nối được máy chủ. Kiểm tra mạng rồi thử lại.' }, accErr = r => r.why === 'locked' ? 'Nhập sai quá nhiều lần. Hãy thử lại sau ' + (r.wait || 15) + ' phút.' : ACC_ERR[r.why] || ACC_ERR.network;
+function gate() {   // the whole page until somebody signs in; S stays empty, so nothing on this page can write progress
+  try { const th = (JSON.parse(localStorage.getItem('ei.v1')).settings || {}).theme; if (th === 'system') document.documentElement.removeAttribute('data-theme'); else if (th) document.documentElement.setAttribute('data-theme', th); } catch (e) { /* no progress in this browser yet */ }
+  $('#app').innerHTML = '<div class="gate"><main class="gin"><h1>English <span>Improve</span></h1><p class="gsub">True stories, one at a time.</p><form id="gform" class="gform"><label class="f">ID<input type="text" id="gid" name="username" inputmode="numeric" autocomplete="username" autocapitalize="off" spellcheck="false" maxlength="12" required></label><label class="f">Password<span class="gpw"><input id="gpass" name="password" type="password" autocomplete="current-password" maxlength="60" required><button type="button" class="btn ghost small" data-a="gShow" aria-pressed="false">Show</button></span></label><p id="gerr" class="vi" role="alert"></p><button class="btn primary" id="gbtn">Sign in</button><p class="vi">Dùng ID và mật khẩu bạn được cấp. Mỗi máy chỉ cần đăng nhập một lần.</p></form></main></div>';
+  $('#gform').addEventListener('submit', async e => {
+    e.preventDefault(); const b = $('#gbtn'), er = $('#gerr'); if (b.disabled) return; b.disabled = true; b.textContent = 'Signing in…'; er.textContent = ''; let r; try { r = await EI.acct.enter($('#gid').value, $('#gpass').value); } catch (x) { r = { why: 'network' }; }
+    if (r.ok) { location.reload(); return; }
+    if (r.ask) { $('#gform').innerHTML = '<h2>Is this progress yours?</h2><p class="vi">Trình duyệt này đang có sẵn tiến độ học: <b>' + r.ask.n + '</b> chuyện đã mở và <b>' + r.ask.w + '</b> từ. Nếu là của bạn, nó sẽ được gộp vào tài khoản. Nếu của người khác, nó được giữ riêng cho người đó đăng nhập sau.</p><div class="rowg"><button type="button" class="btn primary" data-a="gMine" data-y="1">Yes, it is mine</button><button type="button" class="btn" data-a="gMine">No, not mine</button></div>'; return; }
+    b.disabled = false; b.textContent = 'Sign in'; er.textContent = accErr(r); $('#gpass').select();
+  });
+  $('#gid').focus();
+}
+A.gShow = (d, b) => { const p = $('#gpass'), on = p.type === 'password'; p.type = on ? 'text' : 'password'; b.textContent = on ? 'Hide' : 'Show'; b.setAttribute('aria-pressed', on); };
+A.gMine = d => { document.querySelectorAll('#gform .btn').forEach(b => { b.disabled = true; }); EI.acct.settle(!!d.y).then(() => location.reload()); };
+const freeze = () => { EI.saveNow(); EI.dropSave(); EI.save = () => true; };   // from here on this page writes nothing more: it is about to be loaded again
+function accCard() {
+  const w = EI.acct.who(), c = EI.sync.cfg();
+  return '<section class="card" id="s-acc"><h2>Account</h2><p>Signed in as <b class="num">' + esc(w.id) + '</b>' + (w.name ? ' (' + esc(w.name) + ')' : '') + '.</p><p class="vi">' + (c.err ? '<span style="color:var(--bad)">' + esc(SYNC_ERR[c.err] || SYNC_ERR.error) + '</span> ' : '') + 'Tiến độ đi theo tài khoản: đăng nhập trên máy khác là học tiếp được. ' + (c.at ? 'Lần lưu lên mạng gần nhất: ' + syncWhen(c.at) + '.' : 'Chưa lưu lên mạng lần nào.') + '</p>' +
+    '<label class="f">Name shown to the others on Today<span class="gpw"><input type="text" id="acname" maxlength="24" autocomplete="off" value="' + esc(w.name || '') + '"><button class="btn" data-a="accName">Save</button></span></label>' +
+    '<div class="rowg"><button class="btn primary" data-a="syncNow">Sync now</button><button class="btn" data-a="accPassOpen">Change password</button><button class="btn" data-a="accOut">Sign out</button></div></section>';
+}
+A.accName = () => EI.acct.rename($('#acname').value).then(ok => { if (ok) { boardT = 0; keep(); } toast(ok ? 'Name saved.' : 'Could not reach the server. Nothing was changed.'); });
+A.accPassOpen = () => modal('<h2>Change password</h2><p class="vi">Mật khẩu mới có ít nhất 6 ký tự. Các máy khác đang dùng tài khoản này sẽ phải đăng nhập lại.</p><form id="pform" class="gform"><label class="f">Current password<input id="pold" type="password" autocomplete="current-password" maxlength="60"></label><label class="f">New password<input id="pnew" type="password" autocomplete="new-password" maxlength="60"></label><p id="perr" class="small" style="color:var(--bad)" role="alert"></p><div class="rowg"><button type="button" class="btn primary" data-a="accPass">Change password</button><button type="button" class="btn" data-a="closeModal">Cancel</button></div></form>');
+A.accPass = async (d, b) => { const n = $('#pnew').value.trim().replace(/[.\s]+$/, ''), e = $('#perr'); if (n.length < 6) { e.textContent = 'Mật khẩu mới cần ít nhất 6 ký tự.'; return; } b.disabled = true; const r = await EI.acct.pass($('#pold').value, n); if (r === 'ok') { A.closeModal(); toast('Password changed.'); } else { b.disabled = false; e.textContent = r === 'wrong' ? 'Mật khẩu hiện tại không đúng.' : accErr({ why: r }); } };
+A.accOut = async (d, b) => { b.disabled = true; EI.saveNow(); const r = await EI.sync.run(); if (!r.ok && EI.sync.dirty()) { modal('<h2>Sign out without saving online?</h2><p class="vi">Chưa lưu được tiến độ mới nhất lên mạng. Tiến độ vẫn nằm trong trình duyệt này và sẽ được lưu khi bạn đăng nhập lại ở đây.</p><div class="rowg"><button class="btn" data-a="accOutDo">Sign out</button><button class="btn primary" data-a="closeModal">Stay signed in</button></div>'); b.disabled = false; return; } A.accOutDo(); };
+A.accOutDo = async () => { await EI.acct.push(); freeze(); await EI.acct.leave(); location.reload(); };
 
 /* ---------- sync between devices ---------- */
 const SYNC_ERR = { offline: 'Máy đang mất mạng. Sẽ đồng bộ khi có mạng lại.', network: 'Không kết nối được máy chủ đồng bộ. Sẽ thử lại sau.', not_found: 'Không tìm thấy mã này. Kiểm tra lại từng ký tự.', busy: 'Hai máy vừa đồng bộ cùng lúc. Bấm Sync now để thử lại.', error: 'Máy chủ đồng bộ báo lỗi.', deleted: 'Bản trực tuyến đã bị xóa từ một máy khác, nên máy này đã ngừng đồng bộ. Tiến độ trên máy này vẫn còn.' };
@@ -2494,8 +2535,8 @@ A.importRead = async () => {
   } catch (e) { const el = $('#ime'); if (el) el.textContent = e.message || 'This file could not be read.'; }
 };
 A.importDo = d => { EI.importState(pending, d.m); S = EI.S; pending = null; EI.save(); A.closeModal(); go({ v: 'progress' }); toast(d.m === 'merge' ? 'Backup merged.' : 'Progress replaced from the backup.'); };
-A.resetAsk = () => modal('<h2>Erase all progress?</h2><p class="vi">Xóa toàn bộ tiến độ, lịch ôn, câu đã lưu và cài đặt trên trình duyệt này. Không hoàn tác được. Hãy Export trước nếu bạn còn muốn giữ.' + (EI.sync.on() ? ' Máy này cũng ngừng đồng bộ; bản trực tuyến và các máy khác không bị xóa.' : '') + '</p><div class="rowg"><button class="btn" data-a="resetDo">Erase everything</button><button class="btn primary" data-a="closeModal">Keep my progress</button></div>');
-A.resetDo = () => { EI.dropSave(); try { localStorage.removeItem('ei.v1'); } catch (e) { /* ignore */ } EI.sync.stop(); EI.load(); S = EI.S; A.closeModal(); go({ v: 'today' }); toast('All progress erased.'); };
+A.resetAsk = () => modal('<h2>Erase all progress?</h2><p class="vi">Xóa toàn bộ tiến độ, lịch ôn, câu đã lưu và cài đặt trên trình duyệt này. Không hoàn tác được. Hãy Export trước nếu bạn còn muốn giữ.' + (EI.acct.on() && EI.acct.who() ? ' Tiến độ của tài khoản này trên mạng và trên các máy khác cũng mất.' : EI.sync.on() ? ' Máy này cũng ngừng đồng bộ; bản trực tuyến và các máy khác không bị xóa.' : '') + '</p><div class="rowg"><button class="btn" data-a="resetDo">Erase everything</button><button class="btn primary" data-a="closeModal">Keep my progress</button></div>');
+A.resetDo = async () => { const ac = EI.acct.on() && EI.acct.who(); if (ac && !(await EI.acct.fresh())) { toast('Could not reach the server. Nothing was erased.'); return; } EI.dropSave(); try { localStorage.removeItem('ei.v1'); } catch (e) { /* ignore */ } if (!ac) EI.sync.stop(); EI.load(); S = EI.S; A.closeModal(); go({ v: 'today' }); toast('All progress erased.'); };
 
 /* ================= Info ================= */
 function vInfo() {
@@ -2572,6 +2613,7 @@ document.addEventListener('input', e => {
 });
 document.addEventListener('input', e => { if (e.target.id === 'pseek') { P.drag = +e.target.value; paintTime(); } });
 document.addEventListener('change', e => {
+  if (!S || e.target.closest('.gform')) return;
   if (e.target.id === 'vmv') { VM.v = e.target.value; if (!vmV().ps) VM.p = 0; EI.audio.stop(); keep(); return; }
   const t = e.target, st = S.settings;
   if (t.id === 'bkby') { st.book.by = t.value.trim().slice(0, 60); EI.save(); keep(); return; }
@@ -2603,6 +2645,7 @@ document.addEventListener('change', e => {
   EI.save();
 });
 document.addEventListener('keydown', e => {
+  if (!S) return;   // the page for signing in
   if (keyCap) {   // recording a shortcut
     if (['Shift', 'Control', 'Alt', 'Meta'].includes(e.key)) return;
     e.preventDefault(); e.stopPropagation();
@@ -2650,7 +2693,7 @@ function partOf(id) { const x = (EI.parts || []).find(x => x.ids.includes(id)); 
 const act = f => { try { f(); } catch (e) { if (e !== EI.WAIT) throw e; toast('Đang tải nội dung…'); partOf(EI.waitId).then(() => act(f), () => toast('Không tải được. Kiểm tra mạng rồi thử lại.')); } };
 const loadRest = async () => { for (const x of EI.parts || []) await loadPart(x).catch(() => {}); EI.allIn = true; if (S.cur.v === 'sents') ssPaint(); else if (S.cur.v === 'frames' && !($('#frt') && $('#frt').value)) keep(); };
 function boot() {
-  EI.index(); EI.load(); S = EI.S; if (EI.dropOldLessons() + EI.mendTold() + EI.lean()) EI.save();
+  EI.index(); if (EI.acct.need()) { gate(); return; } EI.load(); S = EI.S; if (EI.dropOldLessons() + EI.mendTold() + EI.lean()) EI.save();
   let warned = 0; EI.onSaveFail = () => { if (!warned++) toast('Không lưu được tiến độ trên máy này: bộ nhớ của trình duyệt đã đầy hoặc bị chặn. Hãy tạo bản sao lưu trong Settings.'); }; EI.audio.init();
   const c = S.cur || {}; // reopen exactly where the learner left off
   if (c.lv === 'CAREER') c.lv = 'A2'; if (c.level === 'CAREER') c.level = c.rid && EI.rById(c.rid) ? EI.rById(c.rid).level : undefined; delete S.msop; delete S.msl; if (!S.settings.cap20) { if (S.settings.cap === 15) S.settings.cap = 20; S.settings.cap20 = 1; EI.save(); }   // 20 a day keeps up with one story a day, 15 does not (DECISIONS §192). Career became part of A2 and B1, the MSOP and FAI tools were taken out (v1.11)
@@ -2658,8 +2701,11 @@ function boot() {
   render(); loadRest();
   try { const hs = history.state; if (hs && hs.ei) { NAVI = hs.i || 0; NAVMAX = NAVI; history.replaceState({ ei: snap(), i: NAVI }, ''); } else history.replaceState({ ei: snap(), i: 0 }, ''); } catch (e) {}
   paintNav();
-  EI.sync.start(r => { if (r.ok && r.changed && ['today', 'progress'].includes(S.cur.v)) keep(); else if (S.cur.v === 'settings') keep(); },
-    () => { const L = S.cur.v === 'reading' && S.cur.rid && S.lessons[S.cur.rid]; return !!(L && !L.doneDay && !L.rd) || !!run; });
+  const inTime = EI.acct.on() ? EI.acct.check() : Promise.resolve('');
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') EI.acct.push(true); });
+  inTime.then(x => { if (x) { if (x === 'new') { EI.dropSave(); EI.save = () => true; } else freeze(); location.reload(); return; }
+  EI.sync.start(r => { if (r.ok && EI.acct.on()) paintBoard(!boardT || r.changed); if (r.ok && r.changed && ['today', 'progress'].includes(S.cur.v)) keep(); else if (S.cur.v === 'settings') keep(); },
+    () => { const L = S.cur.v === 'reading' && S.cur.rid && S.lessons[S.cur.rid]; return !!(L && !L.doneDay && !L.rd) || !!run; }); });
   setTimeout(() => { if (EI.audio.ok && $('#s-audio')) keep(); }, 700);   // voices load late in some browsers; keep() so the page does not jump to the top
   const typing = () => { const a = document.activeElement; return !!(a && /^(INPUT|TEXTAREA)$/.test(a.tagName) && a.value); };   // never draw the page again under somebody's hands
   if (!EI.inlined) loadScripts([AUDIO_LIST]).then(() => { if (EI.audioIndex && ($('#s-audio, #i-audio') || /^(listen|today)$/.test(S.cur.v))) { if (S.cur.v === 'listen' && !EI.radio.q.length) S.cur.m === 'tell' ? A.listenTell() : A.listen({ tr: S.cur.tr }); else if (!typing()) keep(); } });

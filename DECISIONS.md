@@ -1722,5 +1722,5 @@ Chủ dự án hỏi phim ngắn có đủ ý không. Đo cả 95 phim: phim ch�
 - **Đợt 1:** a2-p1-01 đến 07, 09, 10, 11, 13 đến 22 (20 phim). Tất cả câu của bài đều có trong phim, thêm 650 cảnh; phim dài 4 phút 24 giây đến gần 6 phút.
 - **Các đợt sau** theo thứ tự trong `EI.FILMS`: đợt 2 a2-p1-23 đến 42; đợt 3 a2-p1-44 đến a2-p2-09; đợt 4 a2-p2-10 đến 29; đợt 5 a2-p2-30 đến 45 (15 phim).
 - **Từ vựng khi chỉ xem phim:** phim đủ thì mọi từ của bài vào lịch ôn. Phim bản ngắn chỉ đưa vào những từ có trong câu phim đọc (`L.rp`); các từ còn lại vào khi đọc hoặc nghe hết bài.
-- Dòng dưới “Watch the story” nói phim đủ cả bài hay bản ngắn.
+- Dòng dưới “Watch the story” nói phim đủ cả bài hay bản ngắn. Nhận biết bằng dãy số câu trong `EI.FSAY` (0, 1, 2… không đứt), không dùng `r.S`: trang Today hỏi điều này trước khi chữ của bài tải về, và v1.15 đã đứng ở bước đó khi mạng chậm (sửa ở v1.15.1).
 - Người còn sống (Jacqueline Miller, Don Eyles, Margot Kuitems, Michael Dee, Andrew White, Joyce Poole, Mickey Pardo, Quentin Stafford-Fraser, Paul Jardetzky) chỉ được vẽ từ phía sau trong các cảnh mới.

@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v1.15';
+EI.VERSION = 'v1.15.1';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -366,7 +366,7 @@ EI.lessonWords = (r, L, read) => {
 EI.inStory = r => { if (r._in && r._in.n === r.S.length) return r._in.s; const s = new Set(); r.S.forEach(o => o.tk.forEach(x => { if (!x.w) return; const l = x.lem || EI.lem1(x.t); if (l && EI.W[l]) s.add(l); })); r._in = { n: r.S.length, s }; return s; };
 /* The story was read to its end (or its film was watched): from v1.10 this is enough. The words go into the review plan and the next story can come;
    grammar and practice stay open for who wants them. */
-EI.fullFilm = id => { const q = EI.FSAY[id], r = EI.rById(id); return !!q && !!r && q.split(' ').length === r.S.length; };   // the film tells every sentence of the story
+EI.fullFilm = id => { const q = (EI.FSAY[id] || '').split(' '); return q.length > 1 && +q[q.length - 1] === q.length - 1; };   // the film tells every sentence of the story: 0, 1, 2 … without a gap (asked before the text of the story has arrived, so without r.S)
 EI.readDone = (r, film) => {   // film: only its film was watched. A short film leaves sentences out: the words of those wait until the text is read to its end (L.rp)
   const S = EI.S, L = S.lessons[r.id], t = EI.today(), part = film && !EI.fullFilm(r.id); if (!L || L.doneDay || !r.S.length) return false;
   if (L.rd) { if (!L.rp || part) return false; delete L.rp; EI.lessonWords(r, L, 1); return true; }

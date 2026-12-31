@@ -1754,9 +1754,26 @@ Chủ dự án gửi một bài kiểu TikTok về gốc *spect*, hỏi có chí
 Chủ dự án xem v1.17 và nêu năm lỗi: không giải thích vì sao *sup-* là “từ dưới lên”, *ex-* là “ra”; *port* cũng là “cảng”; mỗi gốc chỉ có một hình, từng từ không có; thiếu nhiều từ (ví dụ *pressing*); giải thích tối nghĩa (*pro-* + *duc* sao lại thành “sản xuất”). Cả năm đều đúng.
 
 - **Mỗi từ được giải thích theo bốn bước**: Ghép lại (nghĩa đen) → Hình dung (một tình huống cụ thể nối nghĩa đen với nghĩa nay) → Nên nghĩa là → Trong từ điển. Mũi tên “nghĩa đen → nghĩa nay” của v1.17 bỏ mất bước giữa, nên đọc không hiểu.
-- **Tiền tố được giải thích ngay dưới từ**: dạng gốc (*sup-* chính là *sub-*), vì sao viết khác, nghĩa, một từ quen làm bằng chứng (*subway*). Có trang Prefixes gom 35 tiền tố với mọi từ dùng nó.
+- **Tiền tố được giải thích ngay dưới từ**: dạng gốc (*sup-* chính là *sub-*), vì sao viết khác, nghĩa, một từ quen làm bằng chứng (*subway*). Có trang Prefixes gom 33 tiền tố với mọi từ dùng nó.
 - **Mỗi gốc có phần “Vì sao … là …?”** và câu trả lời cho điều dễ thắc mắc: *port* cảng (portus) / mang (portare), *vent*, *captain*, *perform*, *cid*, *cur*, *serve*.
 - **258 từ chính đều có cảnh riêng** (dòng `%` trong `data/roots.js`, ghép từ `img/w` bằng `EI.rootScene`), mũi tên cam là hướng của tiền tố hoặc của gốc; 216 từ phái sinh có hình nhỏ.
 - **Từ 295 lên 474 từ.** Quét từ điển Webster 1913 (GCIDE) trên toàn bộ từ của web để tìm từ bị sót (promote, tent, component, unexpected, occupy…). Thêm cả từ ngoài bộ từ (pressing, compress, inspect, portable, scissors…): các từ này có phiên âm, nghĩa, câu và tiếng riêng, nhưng không vào lịch ôn. Bỏ quy tắc “chỉ dùng từ trong bài đọc” của §198.
 - **Nguồn gốc**: mọi từ chính đã đối chiếu với GCIDE hoặc Etymonline; từ phái sinh theo từ chính của nó. *face*, *fashion*, *necessary* không đưa vào vì nguồn gốc hoặc nghĩa chưa rõ.
 - Từ ngoài bộ từ đọc bằng câu trong chuyện nếu có, không thì câu tự viết, ưu tiên cảnh ở xưởng.
+
+## §200 · v1.19 · Word roots: đối chiếu nguồn, học từng từ một, 2026-12-31
+
+Chủ dự án yêu cầu: bảo đảm nghĩa đúng, không phải tự nghĩ ra; dễ tiếp cận, dễ hiểu, dễ nhớ hơn; lập kế hoạch phủ hết từ ghép được trong bộ từ.
+
+- **Đối chiếu lại cả 258 từ chính** với phần nguồn gốc trong Webster 1913 (GCIDE); 9 từ dễ sai mở thêm trên Etymonline (conversation, resign, commit, occupy, sufficient, education, addiction, deceive, attend). Câu “mọi từ chính đã đối chiếu” ở §199 là nói quá: lúc đó chưa so nghĩa ghép của từng từ. Các chỗ sửa:
+  - *conversation*: không phải “quay về phía nhau” mà là “sống, qua lại thường xuyên với ai” (conversari).
+  - *resign*: đánh dấu ngược lại để hủy, không phải “rút lại chữ ký”.
+  - *commit*: giao hẳn vào tay ai. *decide*: chỉ là “cắt đứt”, phần “các lựa chọn khác” là cách nhớ. *deceive*: bắt được bằng bẫy.
+  - *education*: nuôi dạy (educare). *differ*: mang ra hai phía. *specific*: làm thành một loại riêng. *efficient*: làm ra được kết quả. *occupy*: oc- là “trùm lên”. *attendance*: sự có mặt, số người dự.
+- **Mỗi từ chính có dòng nguồn** (dòng `~`) hiện trên trang, kèm link Etymonline để tự kiểm. Công cụ kiểm tra báo lỗi nếu thiếu. *television, video, motivation, pesticide* mới hơn từ điển 1913 nên tra theo từng phần và ghi rõ như vậy.
+- **“Hình dung” đổi tên thành “Cách nhớ”**, và trang đầu nói rõ: cách nhớ và hình do web soạn, không phải lịch sử của từ.
+- **Mỗi lần một từ**: bên trên là mọi hình của gốc, từ đã mở thì hiện nghĩa; bên dưới là một từ, với nút Previous/Next. Bỏ “Take it apart” và “Open all”: chủ dự án thấy khó tiếp cận, nên không bắt bấm mới thấy.
+- **Nghĩa ngắn lấy nghĩa hay gặp trước** (report: báo cáo; provide: cung cấp).
+- **Bảng Prefix + root**: 14 tiền tố × 30 gốc, 174 từ. Không phải trò chơi hay bài kiểm tra.
+- Trang của từ và bảng nghĩa khi đọc hiện hình của từ và phần ghép.
+- **Kế hoạch phủ bộ từ** nằm trong file dự án `PLAN-GOC-TU.md`: 346 → khoảng 1.880 trên 3.212 từ (58%), 6 đợt, từ ghép và đuôi tiếng Anh trước. Khoảng 1.200 từ là từ đơn, 133 từ có họ Latin nhưng nhìn không ra: không ép vào. Chưa làm, chờ chủ dự án đồng ý.

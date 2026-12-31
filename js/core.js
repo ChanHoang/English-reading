@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v1.18';
+EI.VERSION = 'v1.19';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -83,16 +83,16 @@ EI.FA = []; EI.FV = {}; EI.families = (txt, vi) => {
   txt.trim().split('\n').forEach(l => { const [id, title, ft, end, how, x, y] = l.split(' | ').map(t => t.replace(/\s*\|?$/, '').trim()), [f, t] = (ft || '').split(' '); EI.FA.push({ id, title, from: f || '', to: t || '', re: end && end !== '-' ? new RegExp(end) : null, vi: how, x: x ? [x, y] : null }); });
   vi.split(/;(?! )/).forEach(l => { const i = l.indexOf('='); EI.FV[l.slice(0, i)] = l.slice(i + 1); });
 };
-EI.RTP = []; EI.RPX = []; EI.RT = []; EI.rootPics = {}; EI.roots = (parts, pre, txt) => {   // word roots (data/roots.js): rows { w, ps: [[piece, meaning]], lit: [literal, …, today], how, pic, x: a word outside the lists, ds: [{ w, why, x }] }
+EI.RTP = []; EI.RPX = []; EI.RT = []; EI.rootPics = {}; EI.roots = (parts, pre, txt) => {   // word roots (data/roots.js): rows { w, ps: [[piece, meaning]], lit: [literal, …, today], how, src: its origin in the dictionary, pic, x: a word outside the lists, ds: [{ w, why, x }] }
   const ex = (w, c) => ({ w, ipa: c[0], vi: c[1], en: c[2], evi: c[3] });
   EI.RTP = parts.trim().split('\n').map(l => { const [n, title, vi] = cells(l); return { n: +n, title, vi }; });
   EI.RPX = pre.trim().split('\n').map(l => { const [id, sp, vi, known, pic] = cells(l); return { id, sp: sp.split(' '), vi, known, pic: pic.slice(1) }; });
   EI.RT = txt.trim().split(/\n\s*\n/).map(b => { const ls = b.split('\n'), [id, part, root, vi, forms, latin, cap] = cells(ls[0].slice(2)), g = { id, part: +part, root, vi, forms: forms.split(', '), latin, cap, note: '', qs: [], rows: [], no: [] };
     ls.slice(1).forEach(l => { const k = l.slice(0, 2), t = l.slice(2), r = g.rows[g.rows.length - 1];
-      if (k === '! ') g.note = t; else if (k === '? ') g.qs.push(cells(t)); else if (k === 'x ') g.no.push(cells(t)); else if (k === '= ') r.how = t; else if (k === '% ') r.pic = t;
+      if (k === '! ') g.note = t; else if (k === '? ') g.qs.push(cells(t)); else if (k === 'x ') g.no.push(cells(t)); else if (k === '= ') r.how = t; else if (k === '% ') r.pic = t; else if (k === '~ ') r.src = t;
       else if (k === '@ ') { const c = cells(t); r.x = Object.assign(ex(r.w, c), { k: +c[4] }); } else if (k === '+ ') { const [w, why] = cells(t); r.ds.push({ w, why: why || '' }); }
       else if (k === '* ') { const [w, ipa, v, why, en, evi, pic] = cells(t); r.ds.push({ w, why, x: Object.assign(ex(w, [ipa, v, en, evi]), { pic }) }); }
-      else { const [w, ps, lit] = cells(l); g.rows.push({ w, ps: ps.split(' + ').map(x => { const i = x.indexOf(':'); return i < 0 ? [x, ''] : [x.slice(0, i), x.slice(i + 1)]; }), lit: lit.split(' → '), how: '', pic: '', x: null, ds: [] }); } });
+      else { const [w, ps, lit] = cells(l); g.rows.push({ w, ps: ps.split(' + ').map(x => { const i = x.indexOf(':'); return i < 0 ? [x, ''] : [x.slice(0, i), x.slice(i + 1)]; }), lit: lit.split(' → '), how: '', src: '', pic: '', x: null, ds: [] }); } });
     return g; });
 };
 let RTW = null; EI.rootOf = hw => { if (!RTW) { RTW = {}; EI.RT.forEach(g => g.rows.forEach(r => [r.w, ...r.ds.map(d => d.w)].forEach(w => { RTW[w] = { g, r }; }))); } return RTW[String(hw || '').toLowerCase()] || null; };

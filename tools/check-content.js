@@ -253,13 +253,13 @@ if (!only) ['A2', 'B1', 'B2'].forEach(l => {
   const g = rs.filter(r => { const n = r.predict.o.map(o => tx(o).length); return n[r.predict.a || 0] === Math.max(...n); }).length / (rs.length || 1);
   if (g > .5) Wn(l, 'the right guess before the story is the longest option in ' + Math.round(g * 100) + '% of the stories (keep it under 50%)');
 });
-// word roots (v1.17, v1.18): no word stands twice, every word is explained, has a sentence and a picture; the pieces give the word; every prefix is known
+// word roots (v1.17–v1.19): no word stands twice, every word is explained, has a sentence and a picture; the pieces give the word; every prefix is known
 if (!only) {
   const seen = {}, st = s => String(s || '').replace(/[-()]/g, ''), full = (id, w, x) => { if (!x.ipa || !x.vi || !x.en || !x.evi) E(id, w + ': sound, meaning, sentence or translation is missing'); else if (!new RegExp('\\b' + w.slice(0, Math.max(3, w.length - 1)), 'i').test(x.en)) E(id, w + ' is not in its sentence'); };
   EI.RPX.forEach(x => { if (!x.known.includes(': ') || !x.vi) E('prefix ' + x.id, 'meaning or known word is missing'); if (!picFiles.has(x.pic)) E('prefix ' + x.id, 'picture not found: ' + x.pic); });
   EI.RT.forEach(g => {
     const id = 'root ' + g.id; if (!(EI.rootPics || {})[g.id]) E(id, 'no picture in data/rootpics.js'); if (!EI.RTP.some(p => p.n === g.part)) E(id, 'part ' + g.part + ' does not exist'); if (!g.vi || !g.latin || !g.cap || !g.note) E(id, 'meaning, Latin word, caption or note is missing');
-    g.rows.forEach(r => { if (r.lit.length < 2 && r.w !== 'close') E(id, r.w + ': literal meaning → today’s meaning is missing'); if (!r.how) E(id, r.w + ': no explanation'); if (!r.pic) E(id, r.w + ': no picture');
+    g.rows.forEach(r => { if (r.lit.length < 2 && r.w !== 'close') E(id, r.w + ': literal meaning → today’s meaning is missing'); if (!r.how) E(id, r.w + ': no explanation'); if (!/^[A-Za-z0-9.() ]+/.test(r.src) || r.src.length < 12) E(id, r.w + ': no source line (~)'); if (!r.pic) E(id, r.w + ': no picture');
       r.pic.split(' ').forEach(q => { const m = q.match(/^([a-z0-9-]+)@(-?[\d.]+,){2}[\d.]+(,r-?\d+)?(<-?[\d.]+,-?[\d.]+)?$/); if (m) { if (!picFiles.has(m[1])) E(id, r.w + ': picture piece not found: ' + m[1]); } else if (!/^(_|[~|[>"-].+)$/.test(q)) E(id, r.w + ': unknown sign ' + q); });
       if (r.ps.length > 1 && r.ps.filter(p => !p[1] && !/^-|-$/.test(p[0])).length !== 1) E(id, r.w + ': the pieces must hold the root exactly once'); r.ps.forEach(p => { if (/-$/.test(p[0]) && !EI.rootPre(p)) E(id, r.w + ': unknown prefix ' + p[0]); });
       const glue = r.ps.map(p => st(p[0])).join(''); if (glue !== r.w && r.ps.map(p => st(p[0].replace(/\([a-z]\)/, ''))).join('') !== r.w) E(id, r.w + ': the pieces give “' + glue + '”');

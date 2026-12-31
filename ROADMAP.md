@@ -300,3 +300,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v1.16** (2026-12-28): đăng nhập bằng ID và mật khẩu được cấp, tiến độ đi theo tài khoản; Today cho biết ai học tới đâu; đặt tên hiển thị và đổi mật khẩu trong Settings (`DECISIONS.md` §197, `login/README.md`).
 - **v1.17** (2026-12-31): Vocabulary có thêm Word roots: 31 gốc Latin, mỗi gốc một hình chuyển động, giải thích 295 từ đã có trong chuyện; khi đọc, bảng nghĩa cho biết từ thuộc gốc nào (`DECISIONS.md` §198).
 - **v1.18** (2026-12-31): Word roots viết lại: 474 từ, mỗi từ một hình và lời giải thích từng bước; giải thích vì sao tiền tố có nghĩa đó, thêm trang Prefixes; trả lời *port* là cảng hay mang (`DECISIONS.md` §199).
+- **v1.19** (2026-12-31): Word roots: đối chiếu cả 258 từ chính với từ điển Webster 1913, sửa các nghĩa chưa đúng, ghi nguồn dưới từng từ; học từng từ một thay cho một trang dài; thêm bảng Prefix + root; bảng nghĩa khi đọc có hình và phần ghép của từ (`DECISIONS.md` §200).

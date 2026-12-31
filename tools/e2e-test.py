@@ -666,7 +666,7 @@ with sync_playwright() as pw:
         try: au.wait_for_function("id => EI.film && EI.film.data() && EI.film.data().id === id", arg=fid, timeout=8000)
         except Exception: fbad.append(fid + ': does not open'); continue
         fbad += [fid + ' ' + x for x in au.evaluate("id => { const F = EI.film.data(), out = [], r = EI.rById(id); for (let x = 0; x < F.total; x += .9) { try { EI.film.draw(x); } catch (e) { out.push(x.toFixed(1) + ': ' + e.message); } } if (!EI.film.slots().every(s => s.o === r.S[s.i])) out.push('sentences'); if (F.ev.some(e => !(e[0] >= 0 && e[0] < F.total))) out.push('a sound outside the film'); const all = EI.fullFilm(id); if (F.total < (all ? 180 : 60) || F.total > (all ? 480 : 150)) out.push('length ' + F.total); if (all !== (F.sl.length === r.S.length)) out.push('full or not'); if (!F.note) out.push('no note'); EI.film.seek(0); return out; }", fid)]
-    ok('Films: the first twenty tell every sentence of their stories', au.evaluate("() => EI.FILMS.slice(0, 20).filter(id => !EI.fullFilm(id))") == [])
+    ok('Films: the first forty tell every sentence of their stories', au.evaluate("() => EI.FILMS.slice(0, 40).filter(id => !EI.fullFilm(id))") == [])
     ok('Films: each one opens with its own story and can be drawn from start to end', not fbad, fbad[:4])
     au.evaluate("() => { EIui.go({ v: 'reading', level: 'A2', rid: 'a2-p1-02' }); document.querySelector('#film').scrollIntoView({ block: 'center' }); }"); au.wait_for_timeout(400)
     au.evaluate("() => EI.film.seek(EI.film.slots().find(s => s.i === 3).t0 - .4)"); au.click('.fctl [data-a=fPlay]'); au.wait_for_timeout(1800)

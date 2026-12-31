@@ -1804,3 +1804,15 @@ Chủ dự án duyệt “làm tất cả các đợt còn lại” của `PLAN-
 - **Hình của gốc mới** ghép từ biểu tượng và nét vẽ của ô thứ tám dòng `#`, không vẽ tay như 55 gốc đầu.
 - **Danh sách gốc xếp thành từng phần đóng mở**: chỉ mở phần đang học, để trang gần 190 mục không dài lê thê.
 - Tiền tố trùng cách viết (*an-* của *announce* và của *ancestor*) được chọn theo nghĩa ghi trong từ.
+
+## §203 · v1.22 · Phim đủ cả bài, đợt 2: a2-p1-23 … 42, 2027-01-01
+
+Chủ dự án yêu cầu “làm phần 2 và 3” của lộ trình phim. Đợt 2 gồm 20 phim; đợt 3 làm tiếp ngay sau, đăng riêng thành v1.23.
+
+- **40 trên 95 phim giờ đọc và vẽ đủ mọi câu của bài**. 20 phim mới dài 263–352 giây.
+- **Người còn sống chỉ vẽ từ phía sau hoặc bằng bóng đen**: Afroz Shah, Sunita Williams, Amr Mohamed, các nghệ sĩ và người tổ chức Live Aid. Nữ hoàng Elizabeth II cũng vẽ từ phía sau.
+- **Không vẽ cảnh thương vong**: vụ cháy King’s Cross chỉ có que diêm, bậc gỗ và hàng nến; con gấu trong chuyến săn của Roosevelt chỉ có cái cây và sợi dây; vết thương của Ötzi vẽ bằng ảnh X quang và sơ đồ mạch máu.
+- **Không vẽ lại tác phẩm thật**: Mona Lisa chỉ là hình khối đơn giản đã dùng ở bản ngắn; bức tranh của Berryman, bản đồ của Beck và lâu đài trong phim Cinderella là hình vẽ riêng, không chép.
+- Đồ vật theo đúng thời của chuyện: điện thoại bàn cho năm 1985, tủ đá có khối đá cho đầu thế kỷ 20.
+- Công cụ ghép phim báo lỗi ngay khi gọi tên một hình không có trong bộ đồ dùng chung.
+- Kiểm thử chặn: 40 phim đầu phải đủ mọi câu.

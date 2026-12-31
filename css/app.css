@@ -774,3 +774,6 @@ details.note summary{cursor:pointer;font-weight:600}
 .nb{white-space:nowrap} .mor>span{justify-content:flex-end} .rtile b{font-size:.97em} .mor span img{display:block;width:2.75rem;height:2.75rem;margin:0 auto .15rem} .ths.rts.rsm{grid-template-columns:repeat(auto-fill,minmax(9.5rem,1fr))} .ths.rts.rsm .th{padding:.6rem} div.wpic{cursor:default}
 @media (min-width:1000px) and (max-width:1699px){ .rlong .rtiles{max-height:19rem;overflow-y:auto;padding:3px .4rem .4rem 3px} }
 @media (min-width:1700px){ .rmain{position:sticky;top:1rem;align-self:start} }
+/* Latin roots: one fold for each part, so 150 pages of roots stay easy to look through */
+.rfold{border-top:1px solid var(--line);padding-top:.9rem;margin-top:0} .rfold>summary{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.1rem 1rem;align-items:baseline;list-style:none} .rfold>summary::-webkit-details-marker{display:none} .rfold>summary h2::before{content:'▸ ';color:var(--accent)} .rfold[open]>summary h2::before{content:'▾ '} .rfold>summary>.vi{grid-column:1} .rfold>summary>small{grid-column:2;grid-row:1} .rfold>summary:hover h2{color:var(--accent)} .rfold .rts{margin-top:.9rem}
+@media (max-width:560px){ .rfold>summary>small{grid-column:1;grid-row:auto} }

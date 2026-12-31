@@ -253,10 +253,10 @@ Chỉ làm khi chủ dự án yêu cầu. Hợp với bài có máy móc, địa
 - Địa chỉ web, biển hiệu trong phim phải là chữ chung (`www. • • • •`), không phải một trang hay công ty có thật.
 - Thêm mã bài vào `EI.FILMS` (`js/core.js`). Xem thử ở 390 và 2.500 px. Sau đó chạy `node tools/film-index.js`.
 
-## 4f. Gốc từ (`data/roots.js`, `data/rootpics.js`, từ v1.17, viết lại ở v1.18, thêm nguồn ở v1.19)
+## 4f. Gốc từ (`data/roots.js`, `data/smallroots.js`, `data/rootpics.js`, từ v1.17, viết lại ở v1.18, thêm nguồn ở v1.19, đủ bộ từ ở v1.21)
 
 - Cách viết từng loại dòng ghi ở đầu `data/roots.js`. Mỗi từ chính cần đủ: mảnh ghép, nghĩa đen → nghĩa nay, dòng `=`, dòng `~` và dòng `%`.
-- **Dòng `~` (nguồn) viết trước tiên**: chép ngắn điều từ điển nói về nguồn gốc (Webster 1913, bản GCIDE). Nghĩa đen phải khớp dòng này. Điều chỉ để dễ nhớ thì đặt ở dòng `=`. Từ mới hơn từ điển đó: bắt đầu bằng `parts:` và tra từng phần.
+- **Dòng `~` (nguồn) viết trước tiên**: chép ngắn điều từ điển nói về nguồn gốc (Webster 1913, bản GCIDE). Nghĩa đen phải khớp dòng này. Điều chỉ để dễ nhớ thì đặt ở dòng `=`. Từ mới hơn từ điển đó: bắt đầu bằng `parts:` và tra từng phần. Dòng lấy từ Etymonline: bắt đầu bằng `ety:`.
 - Nghĩa nay: nghĩa hay gặp nhất đứng trước, vì ô hình và bảng Prefix + root chỉ hiện nghĩa đầu tiên.
 - **Dòng `=` là phần quan trọng nhất**: một tình huống cụ thể, người đọc nhìn thấy được, dẫn từ nghĩa đen tới nghĩa nay. Đọc xong mà còn hỏi “sao lại thành nghĩa đó” thì viết lại. Không viết “X + Y = Z” rồi thôi.
 - Mảnh có dấu hai chấm là tiền tố hoặc hậu tố kèm nghĩa **trong chính từ đó**; tiền tố phải có trong bảng tiền tố, kèm một từ quen. Mảnh không có dấu hai chấm và không có gạch nối là gốc, mỗi từ đúng một.
@@ -264,6 +264,9 @@ Chỉ làm khi chủ dự án yêu cầu. Hợp với bài có máy móc, địa
 - Tra từ điển từ nguyên trước khi thêm (GCIDE, Etymonline); không chắc thì bỏ. Không bịa mẹo nhớ rồi gọi là gốc từ.
 - Từ không có trong bộ từ của web dùng dòng `@` (từ chính) hoặc `*` (từ phái sinh), tự có phiên âm kiểu Mỹ, nghĩa, câu, bản dịch và hình.
 - **Từ ghép và đuôi tiếng Anh** ở `data/parts.js` (từ v1.20), cách viết ghi ở đầu file. Mọi từ phải có trong bộ từ. Mỗi phần có nghĩa tiếng Việt; phần của nhóm thì để trống nghĩa. Chỉ viết lời giải thích khi hai phần chưa nói đủ. Từ mà hai phần không dẫn tới nghĩa (*understand*) thì nói thẳng.
+- **Gốc chỉ có một, hai từ** ở `data/smallroots.js` (từ v1.21): nhiều gốc chung một trang, xếp theo chủ đề. Mỗi từ một dòng, có dòng nguồn; dấu `*` đánh dấu phần là gốc và gốc có nghĩa riêng ngay trong dòng. Hình và câu lấy từ bộ từ. Khi một gốc có từ ba từ trở lên thì đưa sang `data/roots.js`.
+- Hình của gốc: ô thứ tám của dòng `#`, dùng cùng ký hiệu với dòng `%`; các gốc làm trước v1.21 có hình vẽ riêng trong `data/rootpics.js`.
+- Hai gốc trông giống nhau mà khác nguồn (*pati* / *pathos*, *fund* / *fund* “rót”, *par* “ngang” / *par* “chuẩn bị”, *thesis* / *theory*) phải tách thành hai gốc và nói rõ ở dòng `!` hoặc `?`.
 
 ## 5. File ngữ pháp — `data/grammar-<level>.js`
 

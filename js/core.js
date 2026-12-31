@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v1.20';
+EI.VERSION = 'v1.21';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -87,7 +87,7 @@ EI.RTP = []; EI.RPX = []; EI.RT = []; EI.rootPics = {}; EI.roots = (parts, pre, 
   const ex = (w, c) => ({ w, ipa: c[0], vi: c[1], en: c[2], evi: c[3] });
   EI.RTP = parts.trim().split('\n').map(l => { const [n, title, vi] = cells(l); return { n: +n, title, vi }; });
   EI.RPX = pre.trim().split('\n').map(l => { const [id, sp, vi, known, pic] = cells(l); return { id, sp: sp.split(' '), vi, known, pic: pic.slice(1) }; });
-  EI.RT = txt.trim().split(/\n\s*\n/).map(b => { const ls = b.split('\n'), [id, part, root, vi, forms, latin, cap] = cells(ls[0].slice(2)), g = { id, part: +part, root, vi, forms: forms.split(', '), latin, cap, note: '', qs: [], rows: [], no: [] };
+  EI.RT = txt.trim().split(/\n\s*\n/).map(b => { const ls = b.split('\n'), [id, part, root, vi, forms, latin, cap] = cells(ls[0].slice(2)), gpic = ls[0].split(' | ').slice(7).join(' | '), g = { id, part: +part, root, vi, forms: forms.split(', '), latin, cap, gpic, note: '', qs: [], rows: [], no: [] };
     ls.slice(1).forEach(l => { const k = l.slice(0, 2), t = l.slice(2), r = g.rows[g.rows.length - 1];
       if (k === '! ') g.note = t; else if (k === '? ') g.qs.push(cells(t)); else if (k === 'x ') g.no.push(cells(t)); else if (k === '= ') r.how = t; else if (k === '% ') r.pic = t; else if (k === '~ ') r.src = t;
       else if (k === '@ ') { const c = cells(t); r.x = Object.assign(ex(r.w, c), { k: +c[4] }); } else if (k === '+ ') { const [w, why] = cells(t); r.ds.push({ w, why: why || '' }); }
@@ -103,8 +103,12 @@ EI.PP = {}; EI.wordParts = (pics, txt) => {
       g.rows.push({ w, ps: ps.split(' + ').map(x => { const i = x.indexOf(':'); return i < 0 ? [x.trim(), ''] : [x.slice(0, i).trim(), x.slice(i + 1).trim()]; }), lit: li[0] === li[1] ? [li[1]] : li, how: how || '', src: '', pic: '', x: null, ds: [] }); });
     EI.RT.push(g); });
 };
+// small Latin and Greek roots (data/smallroots.js): many roots on one page, so every piece has its own meaning and the root is marked with a star (p[2] = 1); every row has its origin
+EI.smallRoots = txt => txt.trim().split(/\n\s*\n/).forEach(b => { const ls = b.split('\n'), [id, part, root, vi, pic] = cells(ls[0].slice(2));
+  EI.RT.push({ en: 1, sm: 1, id, part: +part, root, vi, gpic: pic, forms: [], note: '', qs: [], no: [], rows: ls.slice(1).map(l => { const [w, ps, lit, how, src] = cells(l), li = lit.split(' → ');
+    return { w, ps: ps.split(' + ').map(x => { const i = x.indexOf(':'), k = x[0] === '*' ? 1 : 0; return [(i < 0 ? x : x.slice(0, i)).slice(k).trim(), i < 0 ? '' : x.slice(i + 1).trim(), k]; }), lit: li[0] === li[1] ? [li[1]] : li, how: how || '', src: src || '', pic: '', x: null, ds: [] }; }) }); });
 let RTW = null; EI.rootOf = hw => { if (!RTW) { RTW = {}; EI.RT.forEach(g => g.rows.forEach(r => [r.w, ...r.ds.map(d => d.w)].forEach(w => { RTW[w] = { g, r }; }))); } return RTW[String(hw || '').toLowerCase()] || null; };
-EI.rootPre = p => { const t = p[0]; if (!/^[a-z]+-$/.test(t)) return null; return EI.RPX.find(x => (x.id === 'no') === /^không$/.test(p[1]) && x.sp.includes(t)) || null; };   // the prefix behind a piece: "sup-" → sub-
+EI.rootPre = p => { const t = p[0]; if (!/^[a-z]+-$/.test(t)) return null; const xs = EI.RPX.filter(x => (x.id === 'no') === /^không$/.test(p[1]) && x.sp.includes(t)); return xs.find(x => x.vi.includes(p[1])) || xs[0] || null; };   // the prefix behind a piece: "sup-" → sub-
 EI.MX = []; EI.mixups = txt => blocks(txt).forEach(([hd, ls]) => { const ws = hd.split(' · '), g = { id: ws.join('-').replace(/[^a-z]+/g, '-'), title: hd, ws, vi: '', items: [], x: null };
   ls.forEach(l => { if (l[0] === '!') g.vi = l.slice(1).trim(); else if (/^x /.test(l)) g.x = cells(l.slice(2)); else { const [f, use, ex, vi, no] = cells(l), fs = f.split(',').map(x => x.trim()); g.items.push({ w: fs[0], fs, use, ex, vi, no: no === '-' }); } }); EI.MX.push(g); });
 EI.mixOf = id => EI.MX.find(g => g.id === id); EI.mixFor = hw => EI.MX.filter(g => g.ws.includes(hw));

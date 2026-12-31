@@ -1790,3 +1790,17 @@ Chủ dự án duyệt đợt 1 và 2 của `PLAN-GOC-TU.md`.
 - *deadline*, *downtown*, *dashboard*, *undertake*, *undergo*, *outfit*, *workshop*, *abroad*, *responsible*, *finance*, *histogram*, *apology* tra thêm ở Etymonline. Liên hệ giữa *deadline* và trại tù thời Nội chiến chỉ là “có thể”, nên viết như vậy.
 - Trang đã gọi tên `EI.parts` cho các file phần của chuyện, nên hàm mới tên là `EI.wordParts`.
 - Phủ bộ từ: từ 346 lên khoảng 1.200 trên 3.212 từ (37%). Đợt 3–6 chờ chủ dự án đồng ý.
+
+## §202 · v1.21 · Word roots: đợt 3 đến đợt 6, xong kế hoạch phủ bộ từ, 2027-01-01
+
+Chủ dự án duyệt “làm tất cả các đợt còn lại” của `PLAN-GOC-TU.md`.
+
+- **Đợt 3–5: 128 gốc mới có trang riêng**, 335 từ chính. Mỗi từ chính có hình, phần ghép, nghĩa ghép, nghĩa ngày nay, cách nhớ, câu, bản dịch và dòng nguồn. Latin roots giờ có 183 gốc có trang riêng.
+- **Đợt 6: 118 từ có gốc chỉ xuất hiện một, hai lần**, gom vào sáu trang theo chủ đề (`data/smallroots.js`, hàm `EI.smallRoots`). Gốc mang nghĩa ngay trong từng từ. Hình lấy từ bộ từ, không vẽ hình riêng.
+- **Phủ bộ từ: 1.861 trên 3.212 từ (58%)**, đúng mức kế hoạch dự tính. Phần còn lại là từ đơn hoặc từ có gốc đã đổi chữ không còn nhìn ra; không tách.
+- **Không đưa vào**: *note, notebook* (từ điển cũ nối với *noscere*, nghiên cứu mới nói không đúng), *attach, attachment* (nguồn gốc không chắc). *Circle* không cùng nguồn với *cycle*, ghi ở “Not this root”.
+- **Sửa cách xếp của kế hoạch sau khi tra**: *sympathy* (Hy Lạp *pathos*) tách khỏi *patient, passion* (Latin *pati*); *theory* (nhìn ngắm) tách khỏi *thesis, theme* (đặt xuống); *effectively* về gốc *fact*.
+- **Nguồn**: Webster 1913 (GCIDE). Mười ba từ lấy theo Etymonline, giao diện ghi đúng nguồn đó: *thesis, theory, analysis, parallel, parallax, symmetric, orientation, vitamin, minutes, sophisticated, integrate, escalate, mystery*.
+- **Hình của gốc mới** ghép từ biểu tượng và nét vẽ của ô thứ tám dòng `#`, không vẽ tay như 55 gốc đầu.
+- **Danh sách gốc xếp thành từng phần đóng mở**: chỉ mở phần đang học, để trang gần 190 mục không dài lê thê.
+- Tiền tố trùng cách viết (*an-* của *announce* và của *ancestor*) được chọn theo nghĩa ghi trong từ.

@@ -1,12 +1,12 @@
-/* Word roots (Vocabulary → Word roots; DECISIONS.md §198–201; word parts in English are in data/parts.js).
+/* Word roots (Vocabulary → Word roots; DECISIONS.md §198–202; word parts in English: data/parts.js; roots with only one or two words: data/smallroots.js).
    EI.roots(parts of the path, prefixes, roots). A prefix: id | spellings | meaning | a word the learner knows: why | L + picture.
    In the roots text (one root = one block, blocks are divided by an empty line):
-     # id | part of the path | root | meaning (Vietnamese) | its spellings | the Latin word | what the picture shows
+     # id | part of the path | root | meaning (Vietnamese) | its spellings | the Latin word | what the picture shows | the picture, with the signs of a % line (a root without this cell has its own drawing in data/rootpics.js)
      ! why the root means this      ? a question a learner asks | the answer      x a word that only looks related | why
      word | piece + piece | literal meaning → today's meaning      "re-:về" = a prefix or an ending with its meaning; a piece without ":" and without "-" at its edge is the root
      @ ipa | meaning | sentence | translation | level (0 easy, 2 later)      only for a word that is not in the site's word lists
      = a way to remember: one situation that leads from the literal meaning to today's meaning
-     ~ what the dictionary says about its origin (Webster's 1913, GCIDE edition), shortened; “parts: …” when the word is newer than that dictionary
+     ~ what the dictionary says about its origin (Webster's 1913, GCIDE edition), shortened; “parts: …” when the word is newer than that dictionary, “ety: …” when the line comes from Etymonline
      % the picture (js in data/rootpics.js: EI.rootScene explains the signs); the orange arrow always shows the prefix or the direction of the root
      + a word of the word lists built on the word above | reason (may be empty)
      * a word that is not in the word lists | ipa | meaning | reason | sentence | translation | picture
@@ -19,19 +19,27 @@ EI.roots(`
 5 | Những gốc trông giống nhau | Hai gốc “cid” và hai gốc “cur” viết giống nhau nhưng nghĩa khác.
 9 | Đứng, bước, làm, dùng | Mười hai gốc có rất nhiều từ thường gặp.
 10 | Lời nói, con người, số phần | Vài gốc ở đây là tiếng Hy Lạp.
+11 | Thân thể và việc làm | Ngồi, bước, đi, lấy, thử, gỡ, chịu đựng.
+12 | Chấm, đáy, ranh giới | Những gốc về mức, chuẩn, sức mạnh và sự có mặt.
+13 | Nghĩ, nói, cảm thấy | Việc của đầu óc và lời nói; cái chung và cái riêng.
+14 | Đo, chia, đặt chỗ | Nhiều từ ở đây bạn gặp mỗi ngày trong phòng đo.
+15 | Gốc nhỏ: việc làm | Mỗi gốc chỉ có vài từ. Học khi gặp từ trong bài cũng được.
+16 | Gốc nhỏ: đồ vật, nơi chốn | Con đường, hòn đảo, quả cầu, thân thể.
+17 | Gốc nhỏ: tính chất, ý nghĩ | Sống, bằng, tin, giống, sạch.
+18 | Gốc chỉ có một, hai từ | Nhiều gốc chung một trang, xếp theo chủ đề.
 6 | Hai từ ghép lại | Hai từ ngắn thành một từ dài.
 7 | Phần nhỏ đứng trước | un-, re-, a- và vài phần khác.
 8 | Đuôi đứng sau | Đuôi cho biết từ đó là người, việc, tính chất hay cách làm.
 `, `
 re | re- r- | quay về, lùi lại, làm lại | return: quay trở về | L1f3e0
 ex | ex- e- ef- es- | ra ngoài | exit: lối đi ra | Lo-exit
-in | in- im- en- em- | vào trong, lên trên | in the box: ở trong hộp | L1f4e5
-no | in- un- non- | không | incorrect: không đúng | L274c
-sub | sub- sup- suf- suc- sus- su- sou- | ở dưới, từ dưới lên | subway: đường tàu nằm dưới mặt đất | L1f687
+in | in- im- en- em- il- | vào trong, lên trên | in the box: ở trong hộp | L1f4e5
+no | in- un- non- im- il- | không | incorrect: không đúng | L274c
+sub | sub- sug- sup- suf- suc- sus- su- sou- | ở dưới, từ dưới lên | subway: đường tàu nằm dưới mặt đất | L1f687
 trans | trans- | sang bên kia | translate: chuyển sang tiếng khác | L1f309
 pro | pro- pur- por- | ra phía trước | progress: tiến lên phía trước | L23e9
 per | per- | xuyên qua, trọn vẹn | permanent: ở lại suốt, vĩnh viễn | L1f309
-ad | ad- ac- af- ag- ap- as- at- a- | tới, về phía | add: đặt thêm vào | L2795
+ad | ad- ac- an- af- ag- ap- as- at- a- | tới, về phía | add: đặt thêm vào | L2795
 de | de- | xuống, rời ra | decrease: giảm xuống | L2b07
 con | con- com- co- col- cor- | cùng nhau; gom hết lại nên cũng là “hẳn” | connect: nối lại với nhau | L1f517
 intro | intro- | vào bên trong | intro: đoạn dẫn vào một bài hát | L1f6aa
@@ -47,7 +55,7 @@ auto | auto- | tự mình | automatic: tự động | L1f916
 manu | manu- main- mani- | bàn tay | manual: làm bằng tay | L270b
 uni | uni- | một | unit: một đơn vị | Ln-1
 contro | contro- contra- | ngược lại | contrast: trái ngược nhau | L1f500
-se | se- | tách khỏi, không có | separate: tách riêng ra | L2702
+se | se- | tách khỏi, không có | select: chọn riêng ra | L2702
 tele | tele- | ở xa | telephone: nói chuyện từ xa | L1f4de
 ver | ver- veri- | thật | very: ban đầu nghĩa là “thật” | L2705
 satis | satis- | đủ | satisfied: thấy đủ, hài lòng | L1f60c
@@ -63,7 +71,7 @@ ju | ju- justi- | luật | just: đúng luật, công bằng | L2696
 circum | circum- | xung quanh | circle: vòng tròn | L2b55
 multi | multi- | nhiều | multimedia: nhiều loại phương tiện | Ln-4
 du | du- | hai | duo: nhóm hai người | Ln-2
-sy | sy- | cùng nhau | synchronize: làm cho chạy cùng lúc | L1f91d
+sy | syn- sy- sym- | cùng nhau | synchronize: làm cho chạy cùng lúc | L1f91d
 dia | dia- | xuyên qua, ngang qua | diameter: đường đo xuyên qua tâm | Lt-dia
 apo | apo- | rời khỏi | apostrophe: dấu cho biết một chữ đã bị bỏ đi | L1f6b6
 ana | ana- | theo, dựa theo | analogy: so theo điểm giống nhau | L1f4c8
@@ -81,6 +89,15 @@ modi | modi- | mức, khuôn khổ | mode: kiểu, chế độ | L1f39b
 terri | terri- | sợ | terror: nỗi kinh hoàng | L1f631
 magni | magni- | lớn | magnify: phóng to | L1f50d
 arti | arti- | tay nghề | art: nghệ thuật, tay nghề | L1f3a8
+thermo | thermo- | nhiệt, nóng | thermal: thuộc về nhiệt | L1f321
+micro | micro- | rất nhỏ | microscope: kính để nhìn vật rất nhỏ | L1f52c
+geo | geo- | đất | geography: môn địa lý, vẽ và tả mặt đất | L1f30d
+amb | amb- ambi- | vòng quanh, cả hai phía | ambient: ở xung quanh | L1f504
+equi | equi- | bằng nhau | equal: bằng nhau | Lt-equil
+extra | extra- | ở ngoài | extra: thêm, ngoài số đã định | L2795
+hypo | hypo- | bên dưới | hypodermic: ở dưới da | L2b07
+proto | proto- | đầu tiên | prototype: bản mẫu đầu tiên | L1f947
+pos | pos- | ở vị trí làm chủ | position: vị trí | L1f4cd
 `, `
 # port | 1 | port | mang | port | portare | Một người mang chiếc hộp đi từ chỗ này sang chỗ khác.
 ! Trong tiếng Latin, *portare* nghĩa là mang, vác. Người khuân vác ở ga trong tiếng Anh vẫn gọi là *porter*.
@@ -1306,6 +1323,7 @@ effect | ef-:ra + fect | thứ được làm ra → kết quả, tác động
 ~ L. efficere: ex out + facere to make
 % 1f48a@44,62,46 1f60a@156,62,54 >74,62,120,62
 + effective | làm ra được kết quả
++ effectively
 affect | af-:tới + fect | làm gì đó tới một vật → ảnh hưởng tới
 = Khói thuốc bay tới người ngồi cạnh và làm họ ho. *Affect* là động từ; kết quả của nó là *effect*.
 ~ L. afficere: ad to + facere to do
@@ -2391,4 +2409,1954 @@ habitat | hab + -itat:nó ở | nơi nó ở → môi trường sống
 = Gấu trắng ở trên băng, lạc đà ở sa mạc.
 ~ L. habitat: it dwells; from habitare, habere
 % ~0,86,200 1f9ca@116,76,44 1f43b-200d-2744@100,48,52
+
+# sid | 11 | sid, sess | ngồi | sid, sess | sedere | Một người ngồi xuống ghế. | _ 1fa91@110,74,60 1f9d1@110,46,40<50,46
+! Latin *sedere* là ngồi, cùng họ với *sit* và *seat* trong tiếng Anh. Ngồi một chỗ thì có họp, có canh giữ, có ở lại.
+session | sess + -ion:lần, buổi | một buổi ngồi lại → phiên, buổi
+= Mọi người ngồi xuống thì buổi học bắt đầu, đứng dậy thì hết buổi. Mỗi lần ngồi như thế là một *session*.
+~ L. sessio, from sedere to sit
+% _ 1fa91@50,82,40 1fa91@100,82,40 1fa91@150,82,40 1f9d1@50,54,30 1f469@100,54,30 1f468@150,54,30 23f0@100,22,28
+assess | as-:cạnh + sess | ngồi bên cạnh (quan tòa) để định mức → đánh giá
+= Ngày xưa có người ngồi cạnh quan tòa để tính xem mỗi nhà phải đóng bao nhiêu thuế. Ngày nay ai ngồi xem kỹ rồi cho ý kiến cũng là *assess*.
+~ L. assidere: ad to, by + sedere to sit; LL. assessare to value for taxation
+% 1f9d1@44,60,46 1f3e0@112,64,50 1f4b0@166,64,40 >62,28,100,36
++ assessment
+possess | pos-:làm chủ + sess | ngồi trên thứ thuộc về mình → sở hữu
+= Ngồi hẳn lên cái rương thì không ai lấy được. Của bạn đấy.
+~ L. possidere: a prefix akin to that in position + sedere to sit
+% _ |66,72,68,32,#a8623c |66,72,68,7,#d9a11e 1f451@100,24,24 1f9d1@100,50,40
++ possession
+president | pre-:trước + sid + -ent:người | người ngồi trước mọi người → chủ tịch; tổng thống
+= Trong phòng họp, người điều khiển ngồi ở đầu, quay mặt về phía mọi người.
+~ L. praesidens, from praesidere: prae before + sedere to sit
+% |60,66,80,8,#a8623c 1f468-200d-1f4bc@100,44,44 1f464@40,98,30 1f464@80,98,30 1f464@120,98,30 1f464@160,98,30
+resident | re-:lại + sid + -ent:người | người ngồi lại đó → cư dân
+= Khách thì đến rồi đi. Người ngồi lại, ở luôn, là cư dân.
+~ L. residens, from residere: re back + sedere to sit
+% _ 1f3e0@72,64,72 1f9d1@124,82,40 1f9f3@176,86,30 >146,62,184,62
+
+# pass | 11 | pass | bước qua | pass, past | passus | Một người bước qua cổng. | _ o-gate@120,66,72 1f6b6@110,80,44<30,80
+! Latin *passus* là một bước chân. Tiếng Pháp làm ra động từ *passer*: bước qua, đi qua.
+? Có liên quan tới passion không? | Không. *Passion* và *patient* đến từ một từ Latin khác, nghĩa là “chịu đựng”.
+pass | pass | bước qua → đi qua; thi đỗ
+= Kỳ thi như một cánh cổng. Đủ điểm thì bạn bước qua được.
+~ F. passer, LL. passare, from L. passus step
+% _ o-gate@110,68,66 1f6b6@168,80,40<40,80 2705@110,22,28
++ past | dạng cũ của *passed*: đã đi qua rồi
+passage | pass + -age:nơi, việc | chỗ để bước qua → lối đi; đoạn văn
+= Hành lang là chỗ đi qua giữa hai phòng. Một đoạn văn là một quãng mà mắt bạn đi qua.
+~ F. passage, from passer to pass
+% |0,0,60,120,#c9c5e2 |140,0,60,120,#c9c5e2 |60,84,80,36,#dcb28a 1f6b6@100,70,46 >100,30,100,6
+passenger | passen + -ger:người | người đi qua bằng xe, tàu → hành khách
+= Hành khách chỉ ngồi để đi qua quãng đường. Người lái thì không phải hành khách. Ngày xưa viết là *passager*, chữ n thêm vào sau.
+~ OE. and F. passager, from passage
+% _ 1f68c@110,66,76 1f9f3@34,88,28 1f9d1@34,58,34
+
+# it | 11 | it | đi | it | ire, itum | Mũi tên đi ra khỏi cửa. | o-exit@70,60,70 >100,60,176,60
+! Latin *ire* là đi. Gốc này rất ngắn, chỉ còn hai chữ *it*, nên chỉ nhận ra khi có tiền tố đi kèm.
+exit | ex-:ra ngoài + it | đi ra → lối ra
+= Biển này treo trên cửa của mọi rạp phim và nhà máy.
+~ L. exit: he goes out, from exire: ex out + ire to go
+% o-exit@76,58,72 1f6b6@150,70,46<96,70 >168,40,192,40
+initial | in-:vào + it + -ial | lúc mới bước vào → ban đầu
+= Bước vào cửa là bắt đầu. *Initial results* là kết quả của những ngày đầu.
+~ L. initialis, from initium: in into + ire to go
+% 1f6aa@120,58,76 1f6b6@56,72,46<16,72 >70,30,104,30 "1@170,60,34,#2f8a63
++ initially
++ initiative | tự mình bước vào việc trước, không chờ ai bảo
+ambition | amb-:vòng quanh + it + -ion:việc | đi vòng quanh xin phiếu → tham vọng
+= Ở La Mã, người muốn làm quan đi quanh thành phố để xin từng lá phiếu. Đi vì rất muốn được chức.
+~ L. ambitio: a going around to ask for votes; ambi around + ire to go
+% 1f3db@100,60,50 1f6b6@36,70,38 1f5f3@164,70,36 >50,24,150,24 >150,106,50,106
++ ambitious
+transition | trans-:sang bên kia + it + -ion:việc | việc đi sang bên kia → sự chuyển tiếp
+= Từ đi học sang đi làm: bạn đang đi trên cây cầu giữa hai bên.
+~ L. transitio, from transire: trans across + ire to go
+% 1f309@100,66,84 1f392@24,44,32 1f4bc@178,44,32 >50,24,150,24
+
+# sume | 11 | sum | lấy | sum, sumpt | sumere | Một bàn tay lấy quả táo trên kệ. | |30,84,140,8,#8a5a2b 1f34e@120,62,38 1f34e@160,64,30 1f932@60,40,44<20,100
+! Latin *sumere* là lấy về mình. Danh từ có thêm chữ p: *assume* → *assumption*.
+assume | as-:về phía + sum + -e | lấy làm của mình → cho là đúng, mặc định
+= Chưa kiểm tra mà đã nhặt một ý lên và tin luôn. Đó là *assume*.
+~ L. assumere: ad to + sumere to take
+% 1f4ad@128,42,74 2753@128,38,30 1f9d1@56,76,52
++ assumption
+consume | con-:hết + sum + -e | lấy hết → tiêu thụ, ăn uống
+= Đĩa đầy, ăn hết. Bình đầy xăng, xe chạy hết.
+~ L. consumere: to take wholly; con + sumere to take
+% 1f35c@54,66,56 1f37d@150,66,56 >86,66,118,66
++ consumer
++ consumption
++ consumable | dùng là hết: găng tay, giấy, dầu
+resume | re-:lại + sum + -e | lấy lại, gom lại → bản tóm tắt nghề nghiệp
+= Bạn gom lại cả quãng đời đi làm vào một trang giấy. Tiếng Pháp viết *résumé*, nghĩa là “đã tóm lại”.
+~ F. résumé, from L. resumere: re back + sumere to take
+% 1f3eb@28,30,30 1f3ed@28,66,30 1f3e2@28,100,30 1f4c4@146,60,70 >48,60,102,60
+
+# manu | 11 | manu, man | bàn tay | manu, man, main | manus | Một bàn tay mở ra. | 270b@100,60,80
+! Latin *manus* là bàn tay. Ở phần tiền tố bạn đã gặp nó trong *manufacture* và *maintain*.
+manual | manu + -al:thuộc về | thuộc về bàn tay → làm bằng tay; sổ hướng dẫn
+= Cuốn sổ nhỏ vừa tay, thợ cầm theo để xem cách làm.
+~ L. manualis, from manus hand
+% 270b@56,64,60 1f4d8@142,60,58
+manage | man + -age | cầm cương ngựa bằng tay → điều khiển, quản lý; xoay xở được
+= Ngựa thì khỏe hơn người, nhưng nắm được dây cương thì ngựa đi theo ý mình. Việc khó mà nắm được cũng thế.
+~ It. maneggiare to manage (horses), from L. manus hand
+% _ 1f40e@110,68,70 1f590@34,54,40 -48,54,86,56,3,#8a5a2b
++ manager
++ management
+manner | mann + -er | cách dùng tay → cách thức; (manners) phép lịch sự
+= Người thì vẫy tay, người thì bắt tay. Mỗi cách làm là một *manner*.
+~ OF. maniere, from L. manuarius: belonging to the hand, manus
+% 1f44b@60,60,54 1f91d@142,60,60
+
+# fend | 11 | fend | đánh | fend, fens | fendere | Tấm khiên chặn cú đánh. | 2694@50,60,50 1f6e1@136,60,66<190,60
+! Latin *fendere* chỉ dùng kèm tiền tố, nghĩa là đánh, đâm vào. *De-* đẩy cú đánh ra xa, *of-* là lao vào người ta.
+defend | de-:ra xa + fend | đánh bật ra xa → bảo vệ, phòng thủ
+= Cú đấm lao tới, bạn gạt nó ra.
+~ L. defendere: de from, away + fendere to strike
+% 1f94a@36,56,46 1f6e1@116,60,62 1f9d1@168,66,46 >92,30,60,18
++ defender
++ defense | nước Anh viết *defence*
+offend | of-:vào + fend | đâm vào người khác → xúc phạm
+= Một câu nói cũng có thể đâm trúng người nghe.
+~ L. offendere: ob against + fendere to thrust
+% 1f5e3@44,60,52 1f622@160,62,52 >76,56,130,56
++ offense | nước Anh viết *offence*
++ offensive
++ offender | người vi phạm
+
+# cord | 11 | cord, cour | trái tim | cord, cour | cor, cordis | Một trái tim đang đập. | 2764@100,60,78
+! Latin *cor*, *cordis* là trái tim. Người xưa tin rằng trí nhớ và lòng dũng cảm đều nằm trong tim. Qua tiếng Pháp, *cor* thành *cour*.
+record | re-:lại + cord | đưa lại vào tim → ghi lại
+= Tiếng Anh nói *learn by heart* là học thuộc. Ghi lại một điều là cất nó để sau này “tim” vẫn còn nhớ.
+~ L. recordari to remember: re again + cor, cordis heart, mind
+% 2764@44,60,46 1f4dd@110,60,48 1f399@164,60,44
++ recording
+courage | cour + -age | sức của trái tim → lòng can đảm
+= Tim đập mạnh nhưng vẫn bước lên.
+~ OF. corage, from L. cor heart
+% _ 1f981@116,62,68 2764@46,56,44
+encourage | en-:đưa vào + cour + -age | đưa thêm can đảm vào → khuyến khích
+= Bạn vỗ vai: “Làm được mà!” Người kia có thêm gan.
+~ F. encourager: en in + courage
+% 1f44f@40,64,46 1f9d7@150,60,60 2764@94,40,30<56,60 >70,84,112,84
+discourage | dis-:lấy đi + cour + -age | lấy mất can đảm → làm nản lòng
+= Nghe “việc này không ai làm nổi đâu”, bạn mất hết khí thế.
+~ OF. descoragier: des- (L. dis-) + corage courage
+% 1f44e@44,60,46 1f61e@144,62,56 1f494@94,36,30<144,60
+
+# pati | 11 | pati, pass | chịu đựng | pati, pass | pati, passus | Một người ngồi chờ rất lâu. | _ 1fa91@110,80,44 1f9d1@110,52,38 23f3@168,60,42
+! Latin *pati* là chịu, chịu đau. Người chịu được lâu là người kiên nhẫn, người đang chịu đau là bệnh nhân.
+? Vì sao “bệnh nhân” và “kiên nhẫn” cùng là patient? | Cả hai đều là “người đang chịu”. Bệnh nhân chịu đau. Người kiên nhẫn chịu chờ.
+patient | pati + -ent:người, có tính | người chịu đựng → bệnh nhân; kiên nhẫn
+= Nằm trên giường bệnh thì phải chịu đau và chịu chờ. Một từ nói cả hai.
+~ L. patiens, from pati to suffer
+% 1f6cf@78,72,70 1f915@70,46,36 23f3@164,60,44
++ patience
+impatient | im-:không + pati + -ent:có tính | không chịu chờ được → nôn nóng
+= Đèn còn đỏ mà đã bấm còi.
+~ L. impatiens: in not + patiens patient
+% 1f6a6@40,58,52 1f697@112,82,48 1f624@166,46,44
+passion | pass + -ion:sự | nỗi đau rất mạnh trong lòng → niềm đam mê
+= Ban đầu là nỗi đau lớn, sau chỉ mọi tình cảm mạnh. Ai mê đàn thì đau tay vẫn chịu, vẫn tập.
+~ L. passio, from pati, passus to suffer
+% 1f3b8@62,60,60 1f525@142,58,60
++ passionate
+
+# path | 12 | path | cảm xúc, nỗi đau | path | pathos | Hai người cùng buồn. | 1f622@64,60,54 1f622@136,60,54
+! Tiếng Hy Lạp *pathos* là cảm xúc, nỗi đau. Nghĩa gần giống gốc Latin *pati* nhưng là một từ khác.
+? Path là “con đường” mà? | *Path* đứng một mình là con đường, từ gốc tiếng Anh cổ. *Path* trong *sympathy* là từ Hy Lạp, đọc cũng khác.
+sympathy | sym-:cùng + path + -y | cùng chung nỗi đau → sự cảm thông
+= Bạn của bạn khóc. Bạn cũng thấy buồn theo.
+~ Gr. sympatheia: syn together + pathos feeling, suffering
+% 1f622@60,62,50 1f614@140,62,50 2764@100,30,28
++ sympathetic
+
+# gest | 11 | gest | mang | gest, gist | gerere, gestum | Một người mang chồng sách tới. | _ 1f6b6@110,72,54<30,72 1f4da@140,58,30<60,58
+! Latin *gerere* là mang, đưa ra. Dạng quá khứ *gestum* cho ta *gest*; trong *register* nó đổi thành *gist*.
+suggest | sug-:từ dưới lên + gest | mang từ dưới lên, đặt ra → đề xuất, gợi ý
+= Bạn lấy một ý ra, đặt lên bàn cho mọi người xem. Lấy hay không là tùy họ.
+~ L. suggerere: sub under + gerere to carry, bring
+% |40,76,120,8,#a8623c 1f4a1@100,48,46<100,106 1f9d1@30,52,36 1f469@172,52,36
++ suggestion
+gesture | gest + -ure:sự | cách mang thân mình → cử chỉ
+= Không nói gì, chỉ giơ ngón cái lên.
+~ LL. gestura: mode of action, from L. gerere to bear, behave
+% 1f44d@52,62,48 1f44b@104,62,48 1f64f@156,62,48
+register | re-:về + gist + -er | mang tên về ghi vào sổ → đăng ký; sổ đăng ký
+= Tên bạn được mang vào cuốn sổ ở quầy. Có tên trong sổ là đã đăng ký.
+~ LL. registrum, from L. regerere: re back + gerere to carry
+% 1f4d6@130,68,66 "Lan@40,54,22 >66,48,102,56 1f58a@172,40,30
++ registration
+
+# volv | 11 | volv | cuộn, lăn | volv, volu | volvere | Một bánh xe lăn trên đường. | _ 1f6de@140,76,54<40,76 >34,76,96,76
+! Latin *volvere* là cuộn, lăn. Danh từ đổi v thành u: *evolve* → *evolution*.
+involve | in-:vào trong + volv + -e | cuộn vào trong → kéo vào, có sự tham gia của
+= Bạn chỉ định đứng xem, nhưng bị cuốn vào việc luôn.
+~ L. involvere: in in + volvere to roll, wrap
+% 1f300@120,60,76 1f9d1@120,60,32<30,60 >50,30,84,40
++ involved
+evolve | e-:ra + volv + -e | cuộn mở dần ra → tiến hóa, phát triển dần
+= Cuộn giấy mở ra từng chút, mỗi lúc thấy thêm một đoạn mới.
+~ L. evolvere: e out + volvere to roll
+% 1f95a@30,72,30 1f423@76,70,34 1f425@122,68,36 1f414@172,64,44 >40,28,160,28
++ evolution
+revolution | re-:lại + volu + -tion:sự | sự lăn một vòng → cuộc cách mạng
+= Bánh xe lăn một vòng: chỗ đang ở dưới lên trên. Cách mạng cũng lật ngược mọi thứ.
+~ L. revolutio, from revolvere: re back, again + volvere to roll
+% 1f3a1@100,60,84 >160,86,164,30
+volume | volu + -me | cuộn giấy viết → quyển sách; thể tích; âm lượng
+= Sách ngày xưa là một cuộn. Cuộn càng to thì chứa càng nhiều, nên sau này *volume* là độ lớn của thùng nước, rồi độ lớn của tiếng.
+~ L. volumen: a roll of writing, from volvere to roll
+% 1f4dc@40,60,44 1f4e6@102,60,44 1f50a@164,60,44
+
+# solv | 11 | solv | gỡ, tháo | solv, solu | solvere | Một nút dây được gỡ ra. | 1faa2@64,60,66 270c@150,60,44
+! Latin *solvere* là gỡ ra, làm cho rời. Danh từ dùng *solu*: *solve* → *solution*.
+solve | solv + -e | gỡ nút → giải, giải quyết
+= Bài toán như sợi dây rối. Tìm được đầu dây thì gỡ xong.
+~ L. solvere: to loosen
+% 1f9f6@50,62,54 1f4a1@150,58,48 >84,62,120,62
++ solution
+resolve | re-:hẳn + solv + -e | gỡ ra hết → giải quyết xong; quyết tâm
+= Gỡ rối từng điểm cho tới khi rõ hết, rồi mới quyết được phải làm gì.
+~ L. resolvere to untie, loosen: re + solvere; the sense “decide” comes from breaking into parts and settling
+% 1faa2@46,60,46 >74,60,104,60 2705@136,60,48
++ resolution
+absolute | ab-:rời khỏi + solu + -te | đã tháo khỏi mọi ràng buộc → tuyệt đối
+= Không “nếu”, không “trừ khi”. Không còn sợi dây nào buộc vào nữa.
+~ L. absolutus, from absolvere: ab from + solvere to loosen
+% 1f388@120,40,60<120,80 26d3@58,88,40 274c@58,88,24
++ absolutely
+
+# cern | 11 | cern, cert | phân ra, phân định | cern, cert | cernere, certus | Cái sàng tách sỏi khỏi cát. | |50,40,100,10,#8a5a2b 1faa8@80,28,24 1faa8@118,28,24 -70,56,70,96,3,#d9a860 -90,56,90,96,3,#d9a860 -110,56,110,96,3,#d9a860 -130,56,130,96,3,#d9a860
+! Latin *cernere* là sàng: tách cái này khỏi cái kia để nhìn cho rõ. Khi đã phân định xong thì gọi là *certus*, chắc chắn.
+concern | con-:cùng + cern | cho chung vào một cái sàng → liên quan đến; làm lo lắng
+= Việc này trộn lẫn với chuyện của bạn, nên bạn phải để tâm. Để tâm nhiều thì thành lo.
+~ L. concernere: to mix together, as in a sieve; con + cernere to sift, distinguish
+% 1f61f@100,56,56 1f3e0@36,40,34 1f4b0@164,40,34 1fa7a@36,92,32 1f476@164,92,32
++ concerned
+certain | cert + -ain | đã phân định rõ → chắc chắn
+= Trước đó có ba khả năng. Sàng xong chỉ còn một.
+~ L. certus: determined, fixed; originally from cernere to decide
+% 2753@34,60,34 2753@76,60,34 >98,60,124,60 2705@156,60,48
++ certainly
++ certainty
++ uncertainty | *un-*: chưa chắc. Ở phòng đo, đây là “độ không đảm bảo đo”.
+
+# prob | 11 | prob, prov | thử, chứng minh | prob, prov, proo | probare | Một người gõ thử xem có tốt không. | 1f528@66,50,46 1f9f1@120,76,50 2705@170,40,34
+! Latin *probare* là thử xem có tốt không. Thử rồi thấy tốt thì công nhận. Qua tiếng Pháp, b thành v: *prove*, *approve*.
+probe | prob + -e | cái dùng để thử → đầu dò
+= Đầu dò CMM chạm từng điểm để thử xem chi tiết đúng tới đâu.
+~ L. probare: to try, examine
+% t-probe@100,60,88
+probable | prob + -able:có thể | có thể chứng minh được → có khả năng xảy ra
+= Mây đen kéo tới. Chưa mưa, nhưng có đủ dấu hiệu để tin là sẽ mưa.
+~ L. probabilis, from probare to try, approve, prove
+% 2601@70,54,60 2602@148,60,54
++ probability
+prove | prov + -e | thử cho mọi người thấy → chứng minh
+= Bạn nói keo này chắc. Treo quả tạ lên: nó không rơi. Đã chứng minh.
+~ OF. prover, from L. probare to try, prove
+% -30,18,170,18,6,#8a5a2b -100,18,100,50,4,#8d89b8 1f3cb@100,74,48 2705@164,66,36
+proof | proof | cái đem ra thử → bằng chứng
+= Dấu chân trên cát là thứ bạn đưa ra để ai cũng tin.
+~ OF. prueve, from L. proba, from probare to prove
+% 1f463@66,62,50 1f50d@124,62,56
++ proofread | đọc bản in thử để tìm lỗi
+approve | ap-:tới + prov + -e | xem thử rồi công nhận là tốt → phê duyệt
+= Khách xem mẫu, thấy đạt, ký tên.
+~ L. approbare: ad to + probare to esteem as good
+% 1f4c4@72,60,60 1f58a@120,54,36 2705@158,72,44
++ approval
+
+# peri | 11 | peri | thử, trải qua | peri, per | experiri | Một người thử từng bước trên cầu treo. | -10,84,190,84,4,#8a5a2b 1f6b6@90,60,46<30,60 2601@40,24,30 2601@160,30,30
+! Latin *experiri* là thử cho biết. Thử nhiều lần thì có kinh nghiệm, và thành chuyên gia.
+experience | ex-:ra + peri + -ence:sự | điều biết ra sau khi thử → kinh nghiệm; trải nghiệm
+= Đọc sách không biết nước lạnh thế nào. Nhảy xuống thì biết.
+~ L. experientia, from experiri: ex out + the root of peritus, experienced
+% ~0,74,200 1f3ca@110,78,54 1f976@160,34,34
++ experienced
+experiment | ex-:ra + peri + -ment:việc | việc thử cho ra kết quả → thí nghiệm
+= Đổ hai chất vào nhau xem chuyện gì xảy ra.
+~ L. experimentum, from experiri to try
+% 1f9ea@66,60,56 2697@136,60,60
+expert | ex-:ra + per + -t | người đã thử nhiều → chuyên gia
+= Thử một nghìn lần thì biết rõ hơn người thử một lần.
+~ L. expertus, from experiri to try
+% 1f9d1-200d-1f52c@80,60,64 1f31f@140,36,36 "×1000@148,86,22
++ expertise
+
+# clar | 11 | clam, clar | kêu to; rõ | claim, clar, clear | clamare, clarus | Một tiếng gọi rất rõ. | 1f4e3@64,60,64 -112,40,150,26,4,#ea6a12 -116,60,160,60,4,#ea6a12 -112,80,150,94,4,#ea6a12
+! Latin *clamare* là kêu to, *clarus* là to, rõ, sáng. Hai từ được coi là cùng một nguồn: tiếng kêu to thì ai cũng nghe rõ.
+claim | claim | kêu lên là của mình → khẳng định; yêu cầu bồi thường
+= “Cái này của tôi!” Kêu lên như vậy là *claim*. Kêu chưa có nghĩa là đúng.
+~ OF. clamer, from L. clamare: to cry out, call
+% 1f9f3@128,72,52 1f5e3@52,56,56 "của_tôi!@128,30,20,#c4483b
+declare | de-:hẳn + clar + -e | làm cho thật rõ → tuyên bố
+= Đứng trước mọi người, nói rõ ràng để không ai hiểu nhầm.
+~ L. declarare: de + clarare to make clear, from clarus clear
+% 1f3a4@60,62,50 1f4dc@140,60,56
++ declaration
+clear | clear | rõ, trong → rõ ràng; trong; dọn sạch
+= Nước trong thì nhìn thấy đáy. Bàn dọn sạch thì không còn gì che.
+~ OF. cler, from L. clarus: clear, bright, loud
+% |60,30,80,70,#dff0f7 -60,30,60,100,4,#8d89b8 -140,30,140,100,4,#8d89b8 -60,100,140,100,4,#8d89b8 1f41f@100,72,40
++ clearly
++ clearance | chỗ được để trống giữa hai chi tiết
+
+# not | 12 | not, gn | biết | not, gn, cogn | noscere, notum | Bóng đèn sáng lên trong đầu. | 1f9e0@66,64,56 1f4a1@136,50,54<136,96
+! Latin *noscere* là biết, ngày xưa viết *gnoscere*. Chữ gn còn lại trong *recognize*. *Know* của tiếng Anh cùng họ: chữ k câm là dấu vết của chữ g đó.
+recognize | re-:lại + co-:hẳn + gn + -ize | biết lại lần nữa → nhận ra
+= Mười năm không gặp. Nhìn nụ cười, bạn biết ngay là ai.
+~ L. recognoscere: re again + cognoscere to know
+% 1f9d1@44,64,48 1f469@156,64,48 1f4a1@100,26,30 >70,66,128,66
++ recognition
+notice | not + -ice:điều | điều được biết → để ý thấy
+= Áo có một vết bẩn nhỏ. Trước không biết, giờ mắt bạn thấy.
+~ L. notitia: a being known, from noscere, notum to know
+% 1f455@120,62,66 1f440@42,54,44 |128,60,8,8,#6d4022 >66,56,112,62
+notion | not + -ion | điều đang biết trong đầu → ý niệm, khái niệm
+= Bạn chưa giải thích được hết, nhưng trong đầu đã có hình dung.
+~ L. notio, from noscere to know
+% 1f914@60,68,52 1f4ad@136,44,64
+x note, notebook | trông rất giống, nhưng Latin *nota* (dấu, vết ghi) chưa chắc cùng nguồn với *noscere*: từ điển cũ nói có, nghiên cứu mới nói không. Bạn cứ nhớ thẳng: *note* là ghi chú.
+
+# punct | 12 | point, punct | chấm, mũi nhọn | point, punct | punctum | Mũi kim chấm một điểm. | 1f4cd@100,48,64<100,10 -60,96,140,96,3,#8d89b8
+! Latin *pungere* là đâm bằng mũi nhọn, để lại một chấm *punctum*. Qua tiếng Pháp thành *point*.
+point | point | chấm do mũi nhọn → điểm; chỉ vào
+= Ngón tay cũng là một mũi nhọn: bạn chỉ đúng vào một điểm.
+~ F. point, L. punctum, from pungere to prick
+% 1f449@74,60,64 1f534@148,60,18
++ pointed
+appoint | ap-:tới + point | định tới đúng một điểm → hẹn; bổ nhiệm
+@ /əˈpɔɪnt/ | bổ nhiệm; ấn định | They appointed her head of the team. | Họ bổ nhiệm cô ấy làm trưởng nhóm. | 2
+= Trên lịch có 31 ngày. Bạn chấm đúng một ngày, đúng một giờ.
+~ OF. apointier to arrange: a to + point
+% 1f4c5@84,62,70 1f4cd@128,44,40<170,14
++ appointment
+disappoint | dis-:phá bỏ + ap-:tới + point | phá điều đã hẹn → làm thất vọng
+= Hẹn 7 giờ mà bạn không tới. Người chờ thất vọng.
+~ OF. desapointier: des- (L. dis-) + apointier to appoint
+% 1f4c5@52,60,54 274c@52,64,34 1f61e@146,62,54 >82,60,112,60
++ disappointed
++ disappointing
++ disappointment
+punctual | punct + -ual:có tính | đúng ngay điểm → đúng giờ
+= Kim chỉ đúng 8 giờ thì bạn bước vào.
+~ L. punctum: a point
+% 23f0@64,60,60 1f6aa@144,60,64 1f6b6@144,72,32
+
+# fund | 12 | fund, found | đáy, nền | fund, found | fundus | Lớp móng nằm dưới ngôi nhà. | |50,84,100,22,#8d89b8 1f3e0@100,54,66
+! Latin *fundus* là đáy. Muốn dựng gì thì phải có đáy vững trước đã.
+found | found | đặt phần đáy → thành lập
+= Viên gạch đầu tiên nằm ở đáy. Người đặt viên đó là người lập ra ngôi trường.
+~ F. fonder, L. fundare, from fundus bottom
+% |40,88,120,14,#8d89b8 1f9f1@100,72,30<100,20 1f3eb@160,64,46 1f477@44,60,44
++ founder
++ foundation
+fund | fund | phần đáy, vốn ban đầu → cấp vốn; quỹ
+= Muốn mở tiệm phải có tiền nằm sẵn ở dưới cùng rồi mới xây lên được.
+~ F. fonds, from L. fundus: bottom, ground, foundation
+% |60,84,80,20,#d9a11e 1f4b0@100,92,30 1f3ea@100,50,62
++ funding
+fundamental | fund + -amental:thuộc về | thuộc về phần nền → cơ bản, nền tảng
+= Rút phần này ra thì cả tòa nhà đổ.
+~ F. fondamental, from L. fundus bottom
+% |50,84,100,20,#d8412f |60,62,80,20,#8fb1c9 |70,40,60,20,#8fb1c9 |80,18,40,20,#8fb1c9 >20,94,46,94
++ fundamentally
+
+# termin | 12 | term | ranh giới, điểm cuối | term, termin | terminus | Cọc mốc ở cuối đường. | _ 1f6e3@84,80,56 1f6a9@156,68,56
+! Latin *terminus* là cọc mốc, ranh giới. Bến cuối của tuyến xe trong tiếng Anh vẫn gọi là *terminus*.
+term | term | khoảng có ranh giới → học kỳ, thời hạn; thuật ngữ
+= Học kỳ có ngày đầu và ngày cuối. Thuật ngữ là từ có nghĩa được vạch ranh giới rõ.
+~ F. terme, L. terminus: a boundary, limit, end
+% 1f6a9@24,56,40 1f4c5@100,60,54 1f6a9@176,56,40 -30,94,176,94,4,#8d89b8
++ terms | *terms* của hợp đồng: những ranh giới hai bên phải giữ
+terminal | term + -inal:thuộc về | chỗ tận cùng → nhà ga, bến cuối
+= Xe buýt chạy tới đây là hết đường.
+~ L. terminalis, from terminus end
+% _ 1f68c@64,80,50 1f3e2@150,64,72 1f6d1@108,30,28
+determine | de-:hẳn + term + -ine | vạch ranh giới cho rõ → xác định; quyết định
+= Cây này của ai? Vạch một đường: bên này của tôi, bên kia của anh. Xong.
+~ L. determinare: de + terminare to limit, from terminus
+% -100,14,100,104,5,#d8412f 1f333@50,62,50 1f333@150,62,50 270f@112,24,30
++ determined | đã vạch xong trong đầu, không đổi nữa
++ determination
+
+# norm | 12 | norm | thước vuông, chuẩn | norm | norma | Cây thước vuông của thợ mộc. | 1f4d0@100,60,84
+! Latin *norma* là cây thước vuông của thợ mộc, dùng để xem góc có đúng không. Từ đó thành “chuẩn”.
+norm | norm | cây thước chuẩn → chuẩn mực, điều thông thường
+= Ở đây ai cũng xếp hàng. Đó là cái thước mà mọi người tự đo mình.
+~ L. norma: a rule, pattern, carpenter's square
+% 1f4d0@44,60,46 1f9cd@100,66,38 1f9cd@132,66,38 1f9cd@164,66,38
+normal | norm + -al:thuộc về | đúng theo thước → bình thường
+= Đặt thước vào thấy khít, không lệch: bình thường.
+~ L. normalis, from norma rule, carpenter's square
+% |60,30,76,70,#c98f4e 1f4d0@84,72,56 2705@164,56,40
++ normally
+enormous | e-:ra ngoài + norm + -ous:có tính | vượt ra ngoài thước → khổng lồ
+= Cái thước chỉ dài tới đây, mà con voi còn vượt xa.
+~ L. enormis: out of rule; e out + norma rule
+% _ 1f418@124,60,88 1f4cf@34,80,40
+
+# uni | 12 | un | một | uni, un | unus | Nhiều sợi dây nhập thành một. | -20,26,110,60,5,#d8412f -20,60,110,60,5,#2f8a63 -20,94,110,60,5,#3b6fb6 -110,60,184,60,11,#7a4fa3
+! Latin *unus* là một. Bạn đã gặp nó trong *uniform* (một kiểu quần áo).
+unit | un + -it | một cái → đơn vị; bộ phận
+= Đo dài thì đếm từng mét. Một mét là một *unit*.
+~ from unity: L. unitas, from unus one
+% -20,70,180,70,4,#8d89b8 |20,56,50,26,#3b6fb6 [72,56,50,26 [124,56,50,26 "1@45,42,24
++ unity | sự là một: đoàn kết
+unite | un + -ite | làm thành một → hợp nhất
+= Hai đội nhập lại thành một đội.
+~ L. unire, unitus, from unus one
+% 1f465@44,60,48 1f465@156,60,48 1f91d@100,60,46
++ united
+union | un + -ion | sự thành một → liên minh, công đoàn
+= Một công nhân nói thì khó ai nghe. Cả nghìn người gộp lại thành một tiếng nói.
+~ L. unio: oneness, from unus one
+% 1f477@30,70,38 1f477@66,70,38 1f477@102,70,38 270a@156,56,56
+unique | un + -ique | chỉ có một → độc nhất
+= Cả thế giới chỉ có một cái như thế.
+~ F. unique, L. unicus, from unus one
+% 26aa@30,60,30 26aa@66,60,30 1f48e@110,56,46 26aa@152,60,30 26aa@184,60,26
+
+# min | 12 | min | nhỏ | min | minor, minimus | Một viên bi nhỏ cạnh viên bi to. | 1f535@70,60,76 1f534@150,80,20
+! Latin *minor* là nhỏ hơn, *minimus* là nhỏ nhất. *Minus* (dấu trừ) cũng cùng họ.
+minor | min + -or:hơn | nhỏ hơn → nhỏ, không đáng kể
+= Vết xước chỉ 1 mm. Có, nhưng nhỏ.
+~ L. minor: less, smaller
+% 1f697@96,62,76 1fa79@120,66,14 1f50d@160,42,40
++ minority | phía ít người hơn
+minimum | min + -imum:nhất | nhỏ nhất → mức tối thiểu
+= Dưới vạch này là không được. Ở xưởng, MIN là số nhỏ nhất đo được.
+~ L. minimum, from minimus: least
+% |30,34,24,70,#8fb1c9 |70,54,24,50,#8fb1c9 |110,82,24,22,#d8412f |150,44,24,60,#8fb1c9 >122,40,122,74
+minister | min + -ister:người | người ở vị trí nhỏ hơn, người phục vụ → bộ trưởng; mục sư
+= Đúng nghĩa ban đầu, bộ trưởng là người phục vụ đất nước, không phải ông chủ.
+~ L. minister: a servant, from the root of minor less
+% 1f935@66,60,56 1f3db@144,58,60
++ administration | *ad-*: phục vụ cho một nơi: công việc điều hành
+minutes | min + -utes | những dòng ghi nhỏ, tóm tắt → biên bản cuộc họp
+= Họp hai tiếng, ghi lại bằng vài dòng nhỏ. Không phải “phút”, dù viết giống hệt.
+~ ety: from L. minuta small; perhaps short for minuta scriptura, small writing, rough notes
+% 1f465@44,56,50 1f4dd@140,60,58 >74,60,104,60
+
+# vari | 12 | vari, vary | thay đổi, khác nhau | vari, vary | varius | Nhiều quả bóng khác màu. | 1f534@36,60,36 1f7e1@78,60,36 1f7e2@120,60,36 1f535@162,60,36
+! Latin *varius* là khác nhau, nhiều màu.
+various | vari + -ous:có tính | nhiều loại khác nhau → khác nhau, đa dạng
+= Một rổ hoa quả: táo, chuối, nho.
+~ L. varius: diverse
+% 1f34e@36,60,40 1f34c@80,60,40 1f347@124,60,40 1f34a@166,60,40
++ variety | sự nhiều loại
+vary | vary | trở nên khác nhau → thay đổi, dao động
+= Đo năm chi tiết cùng khuôn mà ra năm số khác nhau một chút.
+~ L. variare, from varius various
+% t-vary@100,60,92
++ variation
++ variability
++ variance
+
+# fort | 12 | fort, forc | mạnh | fort, forc | fortis | Một cánh tay gồng lên. | 1f4aa@100,60,84
+! Latin *fortis* là mạnh. *Fort* đứng một mình trong tiếng Anh là pháo đài, một chỗ làm cho mạnh.
+force | forc + -e | sức mạnh → lực; lực lượng
+= Đẩy cái tủ: phải có lực thì nó mới chịu đi.
+~ LL. fortia, from L. fortis strong
+% _ 1f4aa@44,60,50 1f5c4@140,68,64 >74,60,106,60
+effort | ef-:ra + fort | đưa sức ra → nỗ lực
+= Mặt đỏ, tay run: bạn đang đưa hết sức ra.
+~ F. effort, OF. esforcier: ex out + L. fortis strong
+% _ 1f3cb@96,64,74 1f4a6@154,34,34
+comfort | com-:thêm nhiều + fort | làm cho mạnh lên nhiều → an ủi; sự thoải mái
+= Bạn đang yếu lòng. Có người ngồi cạnh, đưa cốc trà nóng, bạn thấy có sức lại.
+~ L. confortare: to strengthen much; con + fortis strong
+% 1f6cb@84,72,72 2615@158,66,44
++ comfortable
++ uncomfortable
+reinforce | re-:thêm + in-:vào + forc + -e | đưa thêm sức vào → gia cố
+= Kệ bị võng. Bắt thêm một thanh sắt bên dưới.
+~ re- again + inforce (enforce): in + L. fortis strong
+% |20,44,160,10,#c98f4e 1f4e6@70,28,28 1f4e6@130,28,28 |92,54,16,50,#d8412f >140,84,112,84
+
+# val | 12 | val | có sức, đáng giá | val, vail | valere | Một viên ngọc trên cái cân. | 2696@100,66,76 1f48e@79,70,22
+! Latin *valere* là khỏe, có sức; rồi là đáng giá.
+value | val + -ue | sự đáng giá → giá trị
+= Cái đồng hồ cũ không chạy, nhưng là của ông nội. Với bạn nó đáng giá lắm.
+~ OF. value, from L. valere: to be strong, to be worth
+% 231a@64,60,56 2764@124,46,34 1f48e@156,78,38
++ valuable
+evaluate | e-:ra + val + -uate:làm | tìm ra xem đáng giá bao nhiêu → đánh giá
+= Người thợ vàng soi kính, cân, rồi mới nói giá.
+~ F. évaluer: é (L. ex) out + value, L. valere
+% 1f48d@62,62,48 1f50d@86,54,56 1f4b5@156,62,46
++ evaluation
+equivalent | equi-:bằng + val + -ent:có tính | có sức bằng nhau → tương đương
+= Một tờ 100 đổi được hai tờ 50. Khác tờ nhưng cùng giá.
+~ L. aequivalens: aequus equal + valere to be strong, be worth
+% "100@50,68,34 "=@98,66,30 "50@136,48,26 "50@160,84,26
+valid | val + -id:có | có sức → còn hiệu lực
+= Vé hôm nay thì vào được. Vé hôm qua hết “sức” rồi.
+~ L. validus: strong, from valere to be strong
+% 1f3ab@72,60,66 2705@144,60,48
++ validate
+available | a-:tới + vail + -able:có thể | có thể có ích ngay → có sẵn
+= Phòng đang trống, bạn vào dùng được ngay.
+~ from avail: L. ad to + valere to be strong, be worth
+% 1f6aa@76,60,68 1f7e2@116,36,20 1f511@154,66,44
+
+# ess | 12 | ess, sent | là, có mặt | ess, sent | esse | Một người đứng ngay trước mặt, vẫy tay. | _ 1f64b@110,66,70
+! Latin *esse* là “là, có, ở đó”, giống *be* của tiếng Anh. Khi ghép với *pre-*, nó thành *present*: đang ở trước mặt.
+essential | ess + -ential:thuộc về | thuộc về chính cái làm nên nó → thiết yếu
+= Bánh mì có thể thiếu mè, nhưng không thể thiếu bột. Bột làm cho nó *là* bánh mì.
+~ from essence: L. essentia, from esse to be
+% 1f35e@66,62,58 1f33e@144,60,56 2757@182,30,24
++ essentially
+present | pre-:trước mặt + sent | ở ngay trước mặt → có mặt; đưa ra trước mọi người
+= Điểm danh: “Có!” Bạn đang ở trước mặt thầy. Đưa một thứ ra trước mặt người khác cũng là *present*: trao quà, trình bày.
+~ L. praesens, from praeesse: prae before + esse to be
+% 1f64b@50,64,54 1f381@116,66,44 1f4ca@168,60,42
++ presence
++ presentation
++ presenter
+represent | re-:lại + pre-:trước mặt + sent | đưa ra trước mặt lần nữa, thay cho cái thật → đại diện, tượng trưng
+= Cả lớp không thể cùng lên sân khấu. Một bạn đứng đó thay cho cả lớp.
+~ L. repraesentare: re again + praesentare to place before
+% 1f465@40,64,40 1f465@78,64,40 >102,60,126,60 1f9d1@156,62,50 1f6a9@180,30,28
++ representative
+
+# soci | 12 | soci | bạn cùng | soci | socius | Hai người đi cùng nhau. | _ 1f46b@100,64,74
+! Latin *socius* là bạn đồng hành, người đi cùng.
+social | soci + -al:thuộc về | thuộc về việc có bạn cùng → có tính xã hội
+= Kiến sống cả đàn, làm gì cũng có nhau.
+~ L. socialis, from socius a companion
+% _ 1f41c@44,84,30 1f41c@82,84,30 1f41c@120,84,30 1f41c@158,84,30 1f34e@100,42,36
+society | soci + -ety:sự | nhóm người sống cùng nhau → xã hội
+= Một mình trên đảo thì không có luật. Có nhiều người sống cùng mới thành xã hội.
+~ L. societas, from socius a companion
+% 1f3d8@100,50,64 1f468-200d-1f469-200d-1f467@50,92,36 1f465@100,94,36 1f46b@150,92,36
+associate | as-:tới + soci + -ate:làm | cho đi cùng nhau → liên tưởng, gắn với
+= Nghe tiếng sóng, bạn nghĩ ngay tới kỳ nghỉ. Hai thứ đi cùng nhau trong đầu.
+~ L. associare: ad to + sociare to join, from socius companion
+% 1f30a@50,64,48 1f3d6@150,58,56 -78,60,120,60,4,#8d89b8
++ associated
++ association | nhiều người đi cùng nhau: hội
+
+# organ | 12 | organ | công cụ | organ | organon | Bộ dụng cụ, mỗi cái một việc. | 1f6e0@100,60,80
+! Tiếng Hy Lạp *organon* là công cụ, thứ dùng để làm việc.
+organ | organ | công cụ của cơ thể → cơ quan
+= Tim để bơm máu, phổi để thở. Cơ thể cũng có bộ dụng cụ của nó.
+~ L. organum, Gr. organon: instrument, akin to ergon work
+% 1fac0@44,60,46 1fac1@102,60,50 1f9e0@160,60,46
++ organic | thuộc về cơ thể sống, về thiên nhiên
+organize | organ + -ize:làm cho | làm cho mỗi phần có việc của nó → tổ chức, sắp xếp
+= Đồ nghề đổ đống thì không dùng được. Mỗi cái một ngăn thì thành một bộ.
+~ F. organiser, from organ: Gr. organon instrument
+% 1f527@30,40,26 1f529@52,74,24 1f528@30,96,26 >72,62,100,62 [108,26,80,72 1f527@124,62,24 1f528@148,62,24 1f529@172,62,24
++ organized
++ organizer
++ organization
+
+# electr | 12 | electr | hổ phách; điện | electr | elektron | Cục hổ phách hút sợi bông. | 1f7e0@80,64,50 26a1@136,54,52
+! Tiếng Hy Lạp *elektron* là hổ phách, một loại nhựa cây cứng màu vàng. Chà nó vào vải thì nó hút được giấy vụn. Tên gọi “điện” ra đời từ đó.
+electric | electr + -ic:thuộc về | giống như hổ phách bị chà → (thuộc) điện
+= Chải tóc khô bằng lược nhựa, tóc dựng lên. Hổ phách cũng làm được như vậy.
+~ L. electrum, Gr. elektron: amber; the name came from the electricity made by rubbing amber
+% 1f7e0@44,62,40 1f9e3@84,62,36 >108,60,130,60 26a1@160,58,52
++ electrical
++ electricity
+electronic | electr + -onic:thuộc về | thuộc về hạt điện electron → điện tử
+= Electron là tên đặt cho hạt điện rất nhỏ. Máy chạy nhờ điều khiển các hạt đó là máy điện tử.
+~ parts: electron (named from electric, Gr. elektron amber) + -ic
+% 26a1@44,60,44 1f4bb@112,60,54 1f4f1@168,60,40
++ electronics
+
+# fortun | 12 | fortun | may rủi | fortun | fortuna | Con xúc xắc và cỏ bốn lá. | 1f3b2@62,62,54 1f340@140,60,56
+! Latin *fortuna* là vận, may rủi. Không cùng gốc với *fort* (mạnh).
+fortune | fortun + -e | vận may → gia tài; vận may
+= Trúng số một lần thì thành giàu. Tiền lớn cũng gọi là *fortune*.
+~ L. fortuna, akin to fors chance
+% 1f3ab@44,60,46 >74,60,102,60 1f4b0@146,60,62
+fortunate | fortun + -ate:có | được vận may → may mắn
+= Vừa vào nhà thì trời đổ mưa.
+~ L. fortunatus, from fortuna
+% 1f3e0@110,64,68 1f327@44,44,48 1f340@168,44,34
++ fortunately
++ unfortunate
++ unfortunately
+
+# mem | 13 | mem | nhớ | mem | memor | Một tấm ảnh cũ trong đầu. | 1f9e0@56,64,54 1f5bc@142,58,58
+! Latin *memor* là còn nhớ. *Remember* cũng thuộc họ này.
+memory | mem + -ory | việc còn nhớ → trí nhớ; ký ức
+= Mùi bánh này đưa bạn về bếp nhà bà.
+~ L. memoria, from memor mindful
+% 1f9e0@50,64,50 1f475@130,54,50 1f370@168,84,32
++ memorize
++ memorable | đáng để nhớ
+
+# ment | 13 | ment | đầu óc | ment | mens, mentis | Một cái đầu đang nghĩ. | 1f914@100,64,72
+! Latin *mens*, *mentis* là đầu óc, tâm trí. Khác đuôi *-ment* trong *payment*: đuôi đó chỉ có nghĩa “việc, sự”.
+mental | ment + -al:thuộc về | thuộc về đầu óc → (thuộc) tinh thần
+= Cơ bắp khỏe là *physical*. Đầu óc khỏe là *mental*.
+~ L. mentalis, from mens, mentis the mind
+% 1f4aa@44,64,44 1f9e0@136,60,60 [96,22,84,78
+mention | ment + -ion:việc | việc gọi một điều vào trong đầu → nhắc đến
+= Đang nói chuyện khác, bạn nhắc tên một người. Cả bàn nhớ ra ngay.
+~ L. mentio, from the root of meminisse to remember, akin to mens mind
+% 1f5e3@44,64,50 1f4ac@118,40,56 1f464@118,36,26 1f4a1@172,70,34
+comment | com-:thêm + ment | nghĩ kỹ rồi nói ra → lời nhận xét
+= Đọc bài xong, nghĩ một chút, viết một dòng bên dưới.
+~ L. commentari: to think over, explain; com + the root of mens mind
+% |30,16,90,60,#ffffff |40,28,70,6,#c9c5e2 |40,42,70,6,#c9c5e2 |40,56,50,6,#c9c5e2 1f4ac@140,80,56
+
+# mon | 13 | mon, monstr | nhắc nhở, chỉ cho thấy | mon, monstr | monere, monstrare | Cái chuông nhắc việc. | 1f514@70,60,62 2757@146,58,44
+! Latin *monere* là nhắc nhở, cảnh báo. *Monstrare* cùng họ, nghĩa là chỉ cho thấy.
+monitor | mon + -itor:người, vật | vật canh và nhắc → màn hình theo dõi; giám sát
+= Máy ở bệnh viện canh nhịp tim cả đêm. Có gì lạ là nó kêu.
+~ L. monitor: one who reminds, from monere to warn, remind
+% 1f5a5@100,60,80 1f493@100,48,30
+monument | mon + -ument:vật | vật để nhắc người ta nhớ → đài tưởng niệm
+= Đi ngang qua bức tượng đá là nhớ tới người đã mất.
+~ L. monumentum, from monere to remind
+% _ 1f5ff@100,62,70 1f490@150,90,32
+monster | monst + -er | điềm báo của trời → quái vật
+= Người xưa tin con vật sinh ra dị dạng là lời cảnh báo của thần linh.
+~ L. monstrum: a divine omen of misfortune, akin to monere to warn
+% 26a1@40,40,46 1f479@118,64,70
+demonstrate | de-:hẳn + monstr + -ate:làm | chỉ ra cho thấy rõ → chứng minh; trình diễn
+= Người bán máy xay không chỉ nói. Anh ta bỏ quả táo vào và bật máy ngay trước mặt bạn.
+~ L. demonstrare: de + monstrare to show
+% 1f449@40,64,46 2699@110,64,56 1f440@170,50,40
++ demonstration
+
+# sens | 13 | sens, sent | cảm thấy | sens, sent | sentire, sensum | Ngón tay chạm vào chiếc lá. | 1f449@66,64,52 1f343@136,60,56
+! Latin *sentire* là cảm thấy, nhận ra bằng giác quan hoặc bằng đầu óc.
+sense | sens + -e | điều cảm thấy được → giác quan; sự hợp lý
+= Mắt, tai, mũi, lưỡi, da: năm *sense*. Đầu óc cũng “cảm” được một câu là hợp lý hay không.
+~ L. sensus, from sentire to perceive, feel
+% 1f441@30,60,34 1f442@66,60,34 1f443@100,60,34 1f445@134,60,34 270b@170,60,34
+sensible | sens + -ible:có thể | cảm được điều đúng → biết điều, khôn ngoan
+= Trời lạnh thì mặc áo ấm. Người nhận ra và làm như thế là *sensible*.
+~ L. sensibilis, from sensus sense
+% 2744@44,50,46 1f9e5@110,62,56 1f44d@168,62,40
+sensitive | sens + -itive:dễ | dễ cảm thấy → nhạy, nhạy cảm
+= Răng vừa chạm kem lạnh đã buốt. Cảm biến vừa có chút ánh sáng đã kêu.
+~ F. sensitif, from L. sensus sense
+% 1f366@50,60,54 1f9b7@128,60,56 26a1@168,34,30
+sentence | sent + -ence:điều | điều người ta nghĩ và nói ra → câu; kết án
+= Quan tòa nghĩ xong thì nói ra bằng một câu. Câu đó quyết định cả đời một người.
+~ L. sententia: opinion, from sentire to feel, think
+% 1f9d1-200d-2696@66,60,58 1f4ac@144,50,62
+
+# crit | 13 | crit, cris | phán xét | crit, cris | krinein | Người xem tranh và chấm điểm. | 1f5bc@70,58,64 1f9d0@146,66,54
+! Tiếng Hy Lạp *krinein* là phân ra, phán xét. Cùng họ xa với gốc Latin *cern* (sàng).
+critic | crit + -ic:người | người phán xét hay dở → nhà phê bình
+= Xem phim xong, người ta khóc hay cười. Nhà phê bình thì viết vì sao phim hay, vì sao dở.
+~ L. criticus, Gr. kritikos: able to judge, from krinein to judge
+% 1f3ac@52,60,54 1f9d0@116,62,52 1f4dd@168,64,42
++ critical | ở điểm quyết định: then chốt; hay phê phán
++ critically
++ criticism
++ criticize
+crisis | cris + -is | lúc phải ngã ngũ → khủng hoảng
+= Cơn sốt lên cao nhất. Qua đêm nay thì sống, không qua thì chết. Lúc đó gọi là *crisis*.
+~ L. crisis, from Gr. krinein to judge, decide
+% -20,90,70,70,5,#8d89b8 -70,70,104,26,5,#d8412f -104,26,136,64,5,#2f8a63 -104,26,140,100,5,#d8412f 2753@170,60,40
+criterion | crit + -erion:vật để | cái dùng để phán xét → tiêu chí
+= Chọn quán theo gì: ngon, rẻ, hay gần? Mỗi điều là một *criterion*. Số nhiều là *criteria*.
+~ Gr. kriterion: a means for judging, from krinein
+% 1f4cb@64,60,66 2696@144,60,58
+
+# put | 13 | put, count | tính, đếm | put, count | putare, computare | Bàn tính đang đếm. | 1f9ee@100,60,80
+! Latin *putare* là tính, nghĩ. *Computare* (tính gộp) cho ta *computer*, và qua tiếng Pháp co lại thành *count*.
+count | count | tính gộp lại → đếm
+= Một, hai, ba con vịt.
+~ OF. conter, compter, from L. computare: com together + putare to reckon
+% ~0,78,200 1f986@40,72,36 1f986@96,72,36 1f986@152,72,36 "1@40,36,24 "2@96,36,24 "3@152,36,24
+account | ac-:cho + count | tính ra cho người khác xem → tài khoản; lời kể, giải thích
+= Tiền vào, tiền ra, ghi từng dòng để người khác xem được. Kể lại từng việc đã xảy ra cũng là một *account*.
+~ OF. aconter: a (L. ad) to + conter to count, tell
+% 1f4d2@66,60,60 1f4b5@144,40,40 1f5e3@144,84,40
++ accountant
+discount | dis-:bớt đi + count | tính bớt đi → giảm giá; không tính đến
+= Giá 100, tính bớt 20, còn 80.
+~ OF. desconter: des- (L. dis-) away + conter to count
+% "100@46,54,34,#8d89b8 -20,42,74,42,4,#d8412f >84,46,112,46 "80@150,58,46,#2f8a63 "-20%@100,98,22,#d8412f
+reputation | re-:nhiều lần + put + -ation:sự | điều người ta nghĩ đi nghĩ lại về bạn → danh tiếng
+= Một lần giao trễ thì người ta quên. Mười lần giao đúng hẹn thì thành tiếng tốt.
+~ L. reputatio: a reckoning, consideration; re again + putare to reckon, think
+% 1f9d1@100,80,46 1f4ad@40,40,44 1f4ad@100,28,44 1f4ad@160,40,44 2b50@40,36,20 2b50@100,24,20 2b50@160,36,20
+
+# rat | 13 | rat, reason | tính, lý lẽ | rat, reason | reri, ratus | Hai số đặt cạnh nhau: ba phần và một phần. | t-ratio@100,60,84
+! Latin *ratus* là đã tính rồi. Tính cho đúng cũng là nghĩ cho có lý, nên tiếng Pháp làm ra *raison*, tiếng Anh là *reason*.
+rate | rat + -e | phần đã tính → tỷ lệ, tốc độ; xếp hạng
+= 60 km trong một giờ. Con số đã tính ra đó là *rate*.
+~ OF. from L. rata: reckoned, fixed by calculation
+% 1f697@56,70,50 "60_km/h@140,66,26
++ rating
+ratio | rat + -io | phép tính so hai số → tỷ số
+= Một phần xi măng, ba phần cát: 1 : 3.
+~ L. ratio: reckoning, from reri, ratus to reckon
+% |30,60,34,34,#8d89b8 |90,60,34,34,#d9a860 |126,60,34,34,#d9a860 |108,24,34,34,#d9a860 "1_:_3@46,44,24
+reasonable | reason + -able:có thể | tính ra thì thấy có lý → hợp lý, phải chăng
+= Phở 45 nghìn: được. Phở 450 nghìn: vô lý.
+~ F. raisonnable, from L. rationabilis, from ratio reckoning, reason
+% 1f35c@60,64,60 "45k@142,56,30,#2f8a63 1f44d@142,86,34
++ reasonably
+
+# fa | 13 | fa, fess | nói | fa, fess | fari | Người này kể cho người kia. | 1f5e3@50,60,52 1f442@150,60,52 >80,60,120,60
+! Latin *fari* là nói. *Fateri* (thú nhận, tuyên bố) cùng họ với nó và cho ta *fess*.
+fame | fam + -e | điều người ta nói về bạn → danh tiếng
+= Đi đâu cũng nghe người ta nói tên mình.
+~ L. fama, from fari to speak
+% 1f4e3@40,40,38 1f4e3@40,86,38 1f929@116,62,60 2b50@168,40,30
+fabulous | fab + -ulous:như trong | như trong chuyện kể → tuyệt vời
+= Đẹp như trong truyện cổ tích: lâu đài, kỳ lân, vàng ròng.
+~ L. fabulosus, from fabula a story, from fari to speak
+% 1f3f0@66,60,70 1f984@148,66,58
+profession | pro-:ra trước + fess + -ion:việc | việc mình nói ra trước mọi người là “tôi làm” → nghề nghiệp
+= Ban đầu là lời tuyên thệ. Bác sĩ, luật sư phải tuyên thệ trước khi hành nghề.
+~ L. professio, from profiteri: pro forth + fateri to own, declare
+% 1f9d1-200d-2695@100,64,64 1f4ac@160,34,44
++ professional
+professor | pro-:ra trước + fess + -or:người | người đứng ra nói trước lớp → giáo sư
+= Đứng trên bục, nói cho cả giảng đường nghe.
+~ L. professor: a public teacher, from profiteri to declare publicly
+% 1f9d1-200d-1f3eb@66,56,64 1f465@150,82,44 1f4ac@124,30,34
+
+# pleas | 13 | pleas | làm vừa lòng | pleas | placere | Một đứa trẻ nhận quà và cười. | 1f60a@64,60,60 1f381@140,64,54
+! Latin *placere* là làm vừa lòng. *Please* (làm ơn) là nói tắt của “nếu điều đó làm bạn vừa lòng”.
+please | pleas + -e | làm vừa lòng → làm hài lòng
+= Nấu đúng món mẹ thích.
+~ OF. plaisir, from L. placere to please
+% 1f372@60,66,56 1f60b@142,60,58
++ pleased
++ pleasure
+pleasant | pleas + -ant:có tính | làm người ta vừa lòng → dễ chịu
+= Trời mát, gió nhẹ, không ồn.
+~ F. plaisant, from plaisir to please
+% _ 1f333@50,64,62 1f324@118,34,46 1f60c@156,72,46
++ unpleasant
+
+# jus | 13 | jus, jur | luật, lẽ phải | jus, jur | jus, juris | Cái cân của tòa án. | 2696@100,60,84
+! Latin *jus*, *juris* là luật, lẽ phải.
+justice | just + -ice:sự | sự đúng theo lẽ phải → công lý
+= Hai bên cân bằng nhau, không ai được thiên vị.
+~ L. justitia, from justus just, from jus right, law
+% 2696@66,60,62 1f3db@146,60,60
+jury | jur + -y | nhóm người đã thề nói đúng theo luật → bồi thẩm đoàn
+= Mười hai người dân thường giơ tay thề, rồi cùng quyết định có tội hay không.
+~ OF. jurée, from L. jurare to swear, akin to jus, juris right, law
+% 1f9d1@30,46,30 1f469@66,46,30 1f468@102,46,30 1f9d1@138,46,30 1f469@174,46,30 |14,64,174,30,#a8623c 270b@100,90,28
+injury | in-:không + jur + -y | điều không đúng lẽ phải → vết thương, chấn thương
+= Đầu tiên là “điều sai trái gây ra cho ai đó”, sau chỉ luôn chỗ đau trên người.
+~ L. injuria: in not + jus, juris right, law
+% 1f915@66,60,58 1fa79@140,60,46
++ injure
++ injured
+
+# commun | 13 | commun, common | chung | commun, common | communis | Một cái bàn dùng chung. | |40,70,120,10,#a8623c -56,80,56,106,6,#8a5a2b -144,80,144,106,6,#8a5a2b 1f372@100,50,44 1f9d1@30,46,34 1f469@170,46,34
+! Latin *communis* là của chung.
+community | commun + -ity:sự | nhóm có cái chung → cộng đồng
+= Chung một con hẻm, chung một giếng nước, chung một ngày hội.
+~ L. communitas, from communis common
+% _ 1f3e1@40,74,46 1f3e1@100,74,46 1f3e1@160,74,46 1f465@100,34,40
+communicate | commun + -icate:làm cho | làm cho thành của chung → giao tiếp
+= Tin chỉ mình bạn biết. Nói ra thì cả hai cùng biết.
+~ L. communicare, from communis common
+% 1f9d1@36,76,46 1f469@164,76,46 1f4a1@100,44,44 >60,60,82,50 >140,60,118,50
++ communication
+common | common | của chung mọi người → phổ biến, thường gặp
+@ /ˈkɑːmən/ | phổ biến, thường gặp; chung | Why is the most common English letter, E, not in the middle? | Tại sao chữ cái phổ biến nhất trong tiếng Anh, E, không nằm ở giữa? | 0
+= Áo thun trắng: ai cũng có một cái.
+~ OF. comun, from L. communis
+% 1f455@40,60,44 1f455@100,60,44 1f455@160,60,44
++ commonly
+
+# nov | 13 | nov | mới | nov | novus | Một mầm cây mới nhú. | _ 1f331@100,74,60 2728@146,40,34
+! Latin *novus* là mới. *New* của tiếng Anh cùng họ xa với nó.
+novel | nov + -el:nhỏ | câu chuyện mới, nhỏ → tiểu thuyết
+= Ngày xưa người ta kể lại chuyện cũ. Chuyện mới nghĩ ra được gọi là *novel*.
+~ L. novellus, diminutive of novus new
+% 1f4d5@70,60,60 2728@140,40,40 1f4d6@150,80,40
++ novelist
+innovation | in-:đưa vào + nov + -ation:sự | đưa cái mới vào → sự đổi mới
+= Cả xưởng đo bằng tay. Có người đưa robot vào.
+~ L. innovatio, from innovare: in + novare to make new, from novus
+% 1f3ed@120,64,76 1f916@44,60,44 >68,50,90,58
++ innovative
+
+# propr | 13 | propr, proper | của riêng | propr, proper | proprius | Cái cặp có ghi tên. | 1f392@100,58,72 1f3f7@140,86,36
+! Latin *proprius* là của riêng mình, đúng của nó.
+proper | proper | đúng của nó → đúng, phù hợp
+= Mỗi ốc có một cái cờ lê của riêng nó. Dùng đúng cái thì vặn được.
+~ F. propre, from L. proprius: one's own
+% 1f529@66,64,48 1f527@134,58,54 2705@174,32,30
++ properly
+property | proper + -ty:điều | thứ của riêng → tài sản, nhà đất
+= Bên trong hàng rào này là của nhà tôi.
+~ OF. propriété, from L. proprietas, from proprius one's own
+% _ [30,20,140,84 1f3e1@84,68,58 1f511@144,64,36
+appropriate | ap-:tới + propr + -iate:có tính | hợp với riêng việc đó → phù hợp
+= Đi biển mặc đồ bơi. Đi đám cưới thì không.
+~ L. appropriare: ad to + proprius one's own
+% 1f3ca@44,60,44 1f3d6@100,60,44 2705@154,60,36
++ appropriately
+
+# ord | 13 | ord | thứ tự | ord, order | ordo, ordinis | Các khối xếp theo hàng. | |24,84,26,20,#8fb1c9 |62,70,26,34,#7a9fc0 |100,54,26,50,#5a7fb8 |138,36,26,68,#3b6fb6
+! Latin *ordo*, *ordinis* là hàng lối, thứ tự.
+order | order | hàng lối → thứ tự; đặt hàng, ra lệnh
+@ /ˈɔːrdər/ | thứ tự; mệnh lệnh; đơn hàng | So the original order of the rooms had to stay the same. | Vì vậy trật tự ban đầu của các phòng phải được giữ nguyên. | 0
+= Xếp hàng mua vé: ai đến trước đứng trước.
+~ F. ordre, from L. ordo, ordinis
+% _ 1f9cd@30,76,42 1f9cd@66,76,42 1f9cd@102,76,42 1f3ab@160,60,46
++ disorder | *dis-*: mất trật tự; cơ thể chạy sai trật tự là bệnh
+ordinary | ordin + -ary:thuộc về | theo thứ tự thường ngày → bình thường
+= Dậy, đánh răng, đi làm, về nhà. Ngày nào cũng theo thứ tự đó.
+~ L. ordinarius, from ordo, ordinis order
+% 23f0@30,60,36 1faa5@76,60,36 1f3ed@122,60,38 1f3e0@168,60,36
+extraordinary | extra-:ở ngoài + ordin + -ary:thuộc về | nằm ngoài điều thường ngày → phi thường
+= Đang đi làm thì thấy một con voi đứng giữa đường.
+~ L. extraordinarius: extra outside + ordo order
+% _ 1f697@30,86,30 1f697@66,86,30 1f418@130,66,68 2757@180,40,28
+coordinate | co-:cùng + ordin + -ate | cùng xếp theo thứ tự → tọa độ
+= Trục X một số, trục Y một số. Hai số xếp cùng nhau cho đúng một điểm.
+~ co- together + L. ordinare to set in order, from ordo
+% t-coord@100,60,92
+
+# dat | 13 | dat, don | cho | dat, don | dare, donum | Một bàn tay đưa món quà. | 1f381@130,60,56<70,60 1f932@130,96,44
+! Latin *dare* là cho. *Donum* là món quà.
+data | dat + -a | những điều đã cho → dữ liệu
+= Đề toán viết: “Cho a = 5, b = 3”. Những số đã cho sẵn để bạn làm việc là *data*.
+~ L. plural of datum: a thing given, from dare to give
+% |40,20,120,80,#ffffff "a_=_5@100,54,24 "b_=_3@100,86,24
++ database | *base*: nơi để dữ liệu nằm lên
+date | dat + -e | “đã trao ngày…” → ngày tháng
+= Cuối thư, người La Mã viết *data* rồi tới ngày, nghĩa là “thư này trao đi ngày…”.
+~ LL. data, from L. datus given, from dare to give
+% 1f4dc@60,60,58 1f4c5@144,60,54
+donate | don + -ate:làm | làm việc cho đi → quyên góp, hiến tặng
+= Quần áo cũ còn tốt, bạn gói lại mang cho.
+~ L. donare, from donum gift, from dare to give
+% 1f455@44,62,46 >74,60,104,60 1f4e6@142,62,54 2764@142,30,24
++ donation
+
+# pot | 13 | pot, poss | có sức làm được | pot, poss | posse, potens | Một mầm cây có thể thành cây to. | _ 1f331@40,86,34 >66,80,96,80 1f333@146,60,76
+! Latin *posse* là làm được, *potens* là có sức.
+possible | poss + -ible:có thể | có thể làm được → có thể
+@ /ˈpɑːsəbəl/ | có thể, có khả năng | It was not possible, he said, and he walked away. | Ông nói điều đó không thể, và bỏ đi. | 0
+= Thử một lần thấy được, vậy là *possible*.
+~ L. possibilis, from posse to be able
+% _ -100,44,100,104,4,#8d89b8 -160,44,160,104,4,#8d89b8 -96,52,164,52,4,#d8412f 1f938@130,26,40<40,80
++ possibly
++ possibility
++ impossible | *im-*: không
+potential | pot + -ential:có | có sức nhưng chưa dùng tới → tiềm năng
+= Hạt giống chưa là gì, nhưng bên trong có cả một cái cây.
+~ from potency: L. potentia, from potens able, powerful
+% 1f330@50,80,36 1f4ad@126,46,72 1f333@126,40,40
++ potentially
+
+# salv | 13 | salv, sav, saf | an toàn | sav, saf, sal | salvus | Phao cứu người dưới nước. | ~0,64,200 1f6df@110,66,52<110,10
+! Latin *salvus* là lành lặn, an toàn. Qua tiếng Pháp, *salv* thành *sauv*, rồi *save* và *safe*.
+save | sav + -e | làm cho an toàn → cứu; tiết kiệm; lưu
+= Kéo người lên khỏi nước, bỏ tiền vào heo đất, bấm lưu file: đều là giữ cho khỏi mất.
+~ F. sauver, L. salvare, from salvus safe
+% 1f6df@36,60,44 1f437@100,60,48 1f4be@164,60,44
+safe | saf + -e | lành lặn → an toàn
+= Xe đổ nhưng người không sao.
+~ F. sauf, from L. salvus
+% 1f6e1@66,60,60 1f60c@140,60,54
++ safety
+salutation | salut + -ation:lời | lời chúc khỏe mạnh → lời chào đầu thư
+= Người La Mã chào nhau bằng cách chúc sức khỏe. Trong email, đó là dòng *Dear Ms. Lee*.
+~ L. salutatio, from salus health, safety, akin to salvus
+% |30,24,140,76,#ffffff "Dear_...@72,50,20 -44,66,150,66,4,#c9c5e2 -44,82,130,82,4,#c9c5e2 1f44b@150,40,36
+
+# metr | 14 | meter, metr | đo | meter, metr | metron | Một cái thước. | 1f4cf@100,60,84
+! Tiếng Hy Lạp *metron* là số đo, thước đo. *Mét* cũng là từ này.
+diameter | dia-:xuyên qua + meter | số đo xuyên qua tâm → đường kính
+= Đo từ mép này, qua tâm, tới mép kia.
+~ Gr. diametros: dia through + metron measure
+% t-dia@100,60,90
+thermometer | thermo-:nhiệt + meter | cái đo nhiệt → nhiệt kế
+= Kẹp vào nách, đọc 38,5 độ.
+~ thermo- (Gr. thermos hot) + -meter, Gr. metron measure
+% 1f321@66,60,66 1f912@140,62,54
+micrometer | micro-:rất nhỏ + meter | cái đo khoảng rất nhỏ → panme
+= Panme đọc tới 0,001 mm.
+~ micro- (Gr. mikros small) + -meter, Gr. metron measure
+% t-mic@100,60,92
+geometric | geo-:đất + metr + -ic:thuộc về | thuộc về việc đo đất → thuộc hình học
+= Hình học ban đầu là để đo ruộng: ruộng vuông, ruộng tròn, ruộng tam giác.
+~ L. geometricus: Gr. ge earth + metron measure
+% t-geo@100,60,88
+symmetric | sym-:cùng + metr + -ic:có tính | hai bên cùng số đo → đối xứng
+= Gấp con bướm lại, hai cánh trùng khít.
+~ ety: from symmetry: Gr. syn with, together + metron measure
+% 1f98b@100,60,76 -100,14,100,106,3,#d8412f
+
+# mens | 14 | mens, meas | đo | mens, meas | metiri, mensus | Cuộn thước dây. | t-tape@100,60,88
+! Latin *metiri*, *mensus* là đo. Nó là anh em của *metron* trong tiếng Hy Lạp.
+measure | meas + -ure:việc | việc đo → đo
+= Đo hai lần, cắt một lần.
+~ F. mesure, L. mensura, from metiri, mensus to measure
+% t-caliper@100,60,96
++ measurement
+dimension | di-:ra các phía + mens + -ion:việc | số đo theo từng phía → kích thước
+= Dài một số, rộng một số, cao một số.
+~ L. dimensio, from dimetiri: dis- + metiri to measure out
+% t-dim@100,60,92
++ dimensional
+
+# mod | 14 | mod | khuôn mức | mod | modus | Cái ly có vạch đo. | 1f95b@84,60,64 -116,34,136,34,3,#8d89b8 -116,54,136,54,3,#d8412f -116,74,136,74,3,#8d89b8
+! Latin *modus* là mức, cách thức, khuôn khổ.
+mode | mod + -e | một cách chạy → chế độ
+= Điện thoại có chế độ máy bay, chế độ im lặng.
+~ L. modus: a measure, manner
+% 1f4f1@62,60,60 2708@130,36,34 1f507@130,84,34
+model | mod + -el:nhỏ | khuôn thu nhỏ → mô hình
+= Chưa xây tòa nhà thật thì làm một cái bằng bìa đặt trên bàn.
+~ It. modello, from L. modulus: a small measure, from modus
+% 1f3e2@140,54,76 >104,60,76,60 1f3e2@44,76,28 |20,92,56,6,#a8623c
+modest | mod + -est:giữ | giữ trong mức → khiêm tốn; vừa phải
+= Giỏi mười nhưng chỉ nói ba. Nhà đủ ở, không khoe.
+~ L. modestus, from modus measure
+% 1f3c5@44,62,42 1f64f@104,60,50 1f3e1@164,66,46
+accommodate | ac-:cho + com-:cùng + mod + -ate:làm | làm cho vừa khuôn → chứa được, cung cấp chỗ ở
+= Phòng này kê đủ bốn giường thì vừa.
+~ L. accommodare: ad to + commodare to make fit: com + modus measure
+% [30,18,140,86 1f6cf@66,44,40 1f6cf@134,44,40 1f6cf@66,84,40 1f6cf@134,84,40
++ accommodation
+
+# medi | 14 | medi | ở giữa | medi | medius | Một người đứng giữa hai người. | 1f468@40,64,46 1f469@160,64,46 1f9d1@100,60,58
+! Latin *medius* là ở giữa.
+medium | medi + -um | cái ở giữa → cỡ vừa; phương tiện truyền tin
+= Áo có S, M, L. M nằm giữa.
+~ L. medium: the middle
+% 1f455@36,70,30 1f455@94,64,46 1f455@164,58,64 "S@36,100,16 "M@94,104,18 "L@164,108,18
++ media | số nhiều của *medium*: báo, đài đứng giữa sự việc và người xem
+median | medi + -an | số đứng giữa → trung vị
+= Xếp năm số từ nhỏ tới lớn. Số thứ ba là *median*.
+~ L. medianus, from medius middle
+% t-median@100,60,92
+immediate | im-:không + medi + -ate | không có gì ở giữa → ngay lập tức
+= Bấm nút là đèn sáng. Giữa hai việc không có thời gian trống.
+~ from im- (L. in not) + mediate, L. medius middle
+% o-switch@50,60,54 >82,60,114,60 1f4a1@150,58,56
++ immediately
+
+# centr | 14 | center, centr | điểm giữa | center, centr | centrum | Chấm giữa hình tròn. | 1f3af@100,60,84
+! Tiếng Hy Lạp *kentron* là mũi nhọn, chỗ cắm chân com-pa để vẽ vòng tròn. Nước Anh viết *centre*.
+center | center | chỗ cắm chân com-pa → trung tâm; tập trung vào
+= Cắm mũi nhọn xuống giấy, quay một vòng. Chỗ cắm là tâm.
+~ F. centre, L. centrum, Gr. kentron: a sharp point, the point round which a circle is drawn
+% 2b55@100,60,84 1f4cd@103,48,34
++ centered
+central | centr + -al:thuộc về | thuộc về điểm giữa → ở trung tâm; chủ yếu
+= Ga trung tâm: mọi tuyến tàu đều đi qua.
+~ L. centralis, from centrum
+% -20,20,180,100,5,#3b6fb6 -20,100,180,20,5,#d8412f -100,8,100,112,5,#2f8a63 1f689@100,60,44
+concentrate | con-:cùng + centr + -ate:làm | cùng dồn về một điểm → tập trung
+= Kính lúp dồn nắng vào một chấm nhỏ, giấy cháy.
+~ con- together + L. centrum center
+% >20,20,78,54 >20,100,78,66 >180,20,122,54 >180,100,122,66 1f525@100,60,40
++ concentration
+telecentric | tele-:xa + centr + -ic:thuộc về | ống kính có tâm nhìn đặt ở rất xa → viễn tâm
+= Ống kính thường: vật gần thì to, vật xa thì nhỏ. Ống kính này xem như nhìn từ rất xa, nên gần xa đều to bằng nhau. Vì vậy máy đo 2D dùng nó.
+~ parts: tele- (Gr. tele far) + centric, from L. centrum center
+% t-tele@100,60,92
+
+# cycl | 14 | cycl | bánh xe, vòng | cycl | kyklos | Một bánh xe quay. | 1f6de@100,60,80
+! Tiếng Hy Lạp *kyklos* là vòng tròn, bánh xe. *Bicycle* là xe hai bánh.
+cycle | cycl + -e | một vòng quay → chu kỳ; đạp xe
+= Đóng khuôn, ép, nguội, mở khuôn, rồi lại đóng khuôn. Mỗi vòng là một *cycle*.
+~ LL. cyclus, from Gr. kyklos ring, circle
+% 1f504@66,60,62 1f6b2@146,62,58
+recycle | re-:lại + cycl + -e | đưa vào vòng lần nữa → tái chế
+= Chai cũ nấu chảy ra, thành chai mới.
+~ parts: re- again + cycle, Gr. kyklos circle
+% 267b@100,60,58 1f9f4@36,60,40 1f9f4@166,60,40
+x circle | cũng là vòng tròn nhưng đến từ Latin *circus*, từ khác với *kyklos*. Tiền tố *circum-* mới cùng họ với *circle*.
+
+# vid | 14 | vid, vis, vic | chia | vid, vis, vic | dividere | Cái bánh chia làm hai. | 1f355@60,60,58 1f355@140,60,58 -100,14,100,106,4,#8d89b8
+! Latin *dividere* là chia ra. Khác *vis* nghĩa là “nhìn” trong *visit*: ở đây luôn có *di-* hoặc *de-* đứng trước.
+divide | di-:ra nhiều phía + vid + -e | tách ra nhiều phần → chia
+= Một thanh sô-cô-la, bốn đứa trẻ.
+~ L. dividere: dis- apart + a root meaning to part
+% 1f36b@100,34,44 >86,58,40,84 >114,58,160,84 1f467@30,92,32 1f466@170,92,32
++ division
+individual | in-:không + di-:ra + vid + -ual:có tính | không chia nhỏ thêm được → từng cái, cá nhân
+= Lớp chia thành tổ, tổ chia thành người. Một người thì không chia được nữa.
+~ L. individuus: in not + dividuus divisible, from dividere
+% 1f465@40,60,52 >70,60,98,60 1f9d1@136,60,54 26d4@174,60,28
+device | de-:ra + vic + -e | cái được phân ra, tính ra cho một việc → thiết bị
+= Ban đầu là “cách chia việc, kế hoạch”. Sau đó là món đồ nghĩ ra theo kế hoạch.
+~ OF. devis division, plan; deviser to arrange, from L. dividere
+% 1f4d0@44,60,44 >72,60,100,60 1f4f1@140,60,56
+
+# loc | 14 | loc | chỗ | loc | locus | Cái ghim trên bản đồ. | 1f5fa@100,64,80 1f4cd@112,44,40<112,-10
+! Latin *locus* là chỗ, nơi.
+local | loc + -al:thuộc về | thuộc về chỗ này → địa phương, người địa phương
+= Hỏi đường người bán nước ở góc phố: họ ở đây từ nhỏ.
+~ L. localis, from locus place
+% 1f3e1@50,66,58 1f9d1@110,72,46 1f4cd@160,54,46
+locate | loc + -ate:làm | tìm ra chỗ → xác định vị trí
+= Bấm vào bản đồ xem điện thoại rơi ở đâu.
+~ L. locare to place, from locus place
+% 1f50d@66,60,58 1f4cd@142,58,56
++ located
++ location
++ relocate | *re-*: đổi sang chỗ khác
+
+# lev | 14 | lev, liev | nhẹ, nâng lên | lev, liev | levis, levare | Quả bóng bay lên. | 1f388@100,50,64<100,130
+! Latin *levis* là nhẹ, *levare* là nâng lên. Nhẹ thì nâng được.
+elevator | e-:lên + lev + -ator:vật | vật nâng người lên → thang máy
+= Bước vào, bấm số 9, nó nâng bạn lên.
+~ L. elevator: one who raises, from elevare: e out + levare to raise
+% 1f6d7@80,60,70 >146,96,146,26
+relieve | re-:lại + liev + -e | làm cho nhẹ lại → làm dịu
+= Uống viên thuốc, cái đầu nhẹ hẳn.
+~ L. relevare: re again + levare to raise, from levis light
+% 1f915@50,60,52 1f48a@100,60,30 1f60c@152,60,52
++ relief | danh từ, v đổi thành f
++ relieved
+relevant | re-:lên + lev + -ant:có tính | nâng vấn đề lên, giúp được cho nó → liên quan
+= Đang tìm chìa khóa. “Trên bàn có gì đó sáng” thì giúp được. “Hôm nay thứ Ba” thì không.
+~ F. relevant, from relever to raise again, relieve
+% 1f511@50,60,46 1f517@100,60,40 1f6aa@154,60,56
+
+# maj | 14 | maj, max, magn | lớn | maj, max, magn | magnus, major | Con voi cạnh con chuột. | _ 1f418@80,64,80 1f401@164,90,28
+! Latin *magnus* là lớn, *major* lớn hơn, *maximus* lớn nhất.
+major | maj + -or:hơn | lớn hơn → lớn, quan trọng
+= Đường nhỏ đổ ra đường lớn. Đường lớn là *major road*.
+~ L. major, comparative of magnus great
+% |0,40,200,44,#8d89b8 -10,62,190,62,3,#ffffff |92,84,16,36,#8d89b8 1f69b@60,60,38 1f697@140,60,30
++ majority | phía đông người hơn
+maximum | max + -imum:nhất | lớn nhất → tối đa
+= Thang máy ghi: tối đa 8 người. Người thứ chín phải chờ.
+~ L. maximum, from maximus: the greatest
+% |30,64,24,40,#8fb1c9 |70,24,24,80,#d8412f |110,54,24,50,#8fb1c9 |150,72,24,32,#8fb1c9 >122,40,100,30
+magnification | magn + -ification:làm cho | làm cho lớn lên → độ phóng đại
+= Con kiến dưới kính to bằng con mèo.
+~ from magnify: L. magnificare, magnus great + facere to make
+% 1f41c@40,80,24 1f50d@80,64,56 >112,60,132,60 1f41c@166,56,64
+
+# flu | 14 | flu | chảy | flu | fluere | Dòng nước chảy. | ~0,70,200 1f6f6@60,64,40<10,64 >110,96,170,96
+! Latin *fluere* là chảy.
+fluent | flu + -ent:có tính | trôi chảy như nước → lưu loát
+= Nói không vấp, không dừng để tìm từ.
+~ L. fluens, from fluere to flow
+% 1f5e3@50,60,54 1f30a@130,64,60
+influence | in-:vào + flu + -ence:sự | chảy vào trong → ảnh hưởng
+= Người xưa tin có một dòng từ các vì sao chảy vào người và đổi vận mệnh.
+~ F. influence, from L. influens: in in + fluere to flow
+% 2b50@40,34,40 >64,46,110,68 1f9d1@142,74,50
++ flu | nói tắt của *influenza*, tiếng Ý: “ảnh hưởng” của các vì sao gây ra bệnh
+fluctuate | fluct + -uate:làm | lên xuống như sóng → dao động
+= Giá xăng tuần này lên, tuần sau xuống.
+~ L. fluctuare, from fluctus wave, from fluere to flow
+% t-fluct@100,60,92
+
+# fus | 14 | fus | rót, đổ | fus | fundere, fusum | Rót nước từ bình ra. | 1fad7@70,50,60 1f4a7@128,66,26 1f375@128,96,34
+! Latin *fundere*, *fusum* là rót. Đừng nhầm với *fundus* (đáy) trong *foundation*.
+confuse | con-:chung + fus + -e | đổ chung lẫn vào nhau → làm lẫn lộn, bối rối
+= Đổ muối và đường vào một lọ. Giờ không biết hạt nào là hạt nào.
+~ L. confundere, confusus: con together + fundere to pour
+% 1f9c2@40,40,40 1f36c@160,40,40 >60,54,86,72 >140,54,114,72 1f635@100,88,44
++ confused
++ confusing
++ confusion
+refuse | re-:ngược lại + fus + -e | rót trả lại → từ chối
+= Người ta rót trà mời, bạn đổ trả lại vào ấm.
+~ F. refuser, probably from L. refundere: re back + fundere to pour
+% 1f375@56,64,46 >86,60,118,60 1f645@154,60,54
+
+# tect | 14 | tect | che | tect | tegere, tectum | Cái ô che mưa. | 1f327@100,24,40 2602@100,70,62
+! Latin *tegere* là che, đậy.
+protect | pro-:phía trước + tect | che ở phía trước → bảo vệ
+= Mái che trước mặt, mưa không tới được người.
+~ L. protegere: pro before + tegere to cover
+% 1f525@36,60,44 1f6e1@96,60,56 1f476@158,66,46
++ protection
+detect | de-:bỏ ra + tect | bỏ lớp che ra → phát hiện
+= Nhấc tấm khăn lên: dưới đó có một con chuột.
+~ L. detegere: de off + tegere to cover
+% 1f401@110,86,36 1f9e3@110,40,48<110,80 1f50d@44,60,46
++ detective | người lật từng tấm che để tìm sự thật
+
+# text | 14 | text | dệt | text | texere, textum | Khung dệt vải. | -20,30,180,30,4,#d8412f -20,54,180,54,4,#d8412f -20,78,180,78,4,#d8412f -40,16,40,104,4,#3b6fb6 -80,16,80,104,4,#3b6fb6 -120,16,120,104,4,#3b6fb6 -160,16,160,104,4,#3b6fb6
+! Latin *texere* là dệt. Viết một đoạn văn cũng là dệt các chữ vào nhau.
+text | text | chữ được dệt thành tấm → văn bản; nhắn tin
+= Một chữ rời thì chưa nói gì. Dệt lại thì thành bài.
+~ L. textus: texture, structure, from texere to weave
+% 1f9f6@44,60,46 >74,60,102,60 1f4c4@142,60,58
++ textbook
+context | con-:cùng + text | những thứ dệt liền xung quanh → ngữ cảnh
+= Cắt một mảnh ra khỏi tấm vải thì không biết nó là hoa hay lá. Nhìn cả tấm mới rõ.
+~ L. contextus: con together + texere to weave
+% |20,20,160,84,#fdf6e3 1f33c@50,42,28 1f33f@100,36,28 1f33c@150,42,28 1f33f@50,84,28 1f33c@150,84,28 [80,54,40,40 2753@100,74,26
+texture | text + -ure:sự | cách tấm vải được dệt → vân, độ nhám bề mặt
+= Lụa thì trơn, vải bố thì ráp. Mặt nhựa cũng có vân lấy từ khuôn.
+~ L. textura, from texere to weave
+% t-texture@100,60,92
+
+# camp | 14 | camp | cánh đồng | camp | campus | Cái lều trên cánh đồng. | _ 26fa@110,76,58 2600@40,30,34
+! Latin *campus* là cánh đồng bằng phẳng.
+camp | camp | dựng lều trên đồng → khu trại; cắm trại
+= Quân La Mã tập trên cánh đồng rồi ngủ lại đó.
+~ F. camp, from L. campus: field
+% _ 26fa@60,76,50 1f525@116,84,32 26fa@164,76,50
++ camping
+campaign | camp + -aign | quân kéo ra đồng → chiến dịch
+= Mùa đông quân ở trong thành. Mùa xuân họ ra đồng đánh nhau: một *campaign*.
+~ F. campagne, from L. Campania, from campus field
+% _ 1f3f0@36,70,56 >70,76,104,76 1f6e1@130,76,36 1f6e1@166,76,36
+campus | camp + -us | cánh đồng → khuôn viên trường
+= Trường đại học có bãi cỏ rộng giữa các tòa nhà.
+~ L. campus: a field
+% _ 1f3eb@44,66,60 1f333@106,76,42 1f3db@160,68,56
+
+# orig | 14 | ori | mọc lên | ori | oriri | Mặt trời mọc. | _ 1f31e@100,84,50<100,140 |0,104,200,16,#cfe3bf
+! Latin *oriri* là mọc lên. Mặt trời mọc ở phía đông, nên *Orient* là phương Đông.
+origin | ori + -gin | chỗ mọc lên → nguồn gốc
+= Con sông này mọc lên từ đâu? Từ một khe nước nhỏ trên núi.
+~ L. origo, originis, from oriri to rise
+% 26f0@50,48,70 -66,58,110,84,5,#5aa6de -110,84,190,100,9,#5aa6de 1f4cd@66,36,30
++ original | có từ lúc mới mọc lên: bản đầu tiên
++ originally
+orientation | ori + -entation:việc | việc quay mặt về phía mặt trời mọc để biết hướng → buổi định hướng
+= Biết đâu là hướng đông thì không lạc. Ngày đầu đi làm, người ta chỉ cho bạn mọi thứ ở đâu.
+~ ety: from orient, F. s'orienter: to face the east; L. oriens the rising sun, from oriri to rise
+% 1f31e@156,70,46 |120,92,80,28,#cfe3bf 1f9ed@52,60,52 >84,64,122,64
+
+# labor | 14 | labor | làm việc | labor | labor | Người công nhân làm việc. | _ 1f477@74,66,56 1faa8@140,80,44 26cf@110,40,38
+! Latin *labor* là công việc nặng.
+labor | labor | công việc nặng → lao động, nhân công
+= Giá một chiếc bàn gồm tiền gỗ và tiền công. Tiền công là *labor*. Nước Anh viết *labour*.
+~ OF. labour, from L. labor
+% _ 1f477@56,64,58 1f9f1@128,84,38 1f9f1@166,84,38 1f9f1@146,58,38
+laboratory | labor + -atory:nơi | nơi làm việc → phòng thí nghiệm
+= Nhà hóa học làm việc ở đó cả ngày với ống nghiệm.
+~ from L. laborare to work; Webster: shortened from elaboratory
+% 1f9ea@50,60,50 1f52c@112,60,56 1f97c@166,62,44
++ lab
+collaborate | col-:cùng + labor + -ate:làm | cùng làm việc → cộng tác
+= Hai người khiêng cái tủ mà một người không khiêng nổi.
+~ parts: col- (L. con together) + laborare to work
+% _ 1f5c4@100,62,52 1f9d1@40,70,46 1f469@160,70,46
+
+# strict | 15 | strict | siết chặt | strict | stringere, strictus | Sợi dây siết quanh cái hộp. | 1f4e6@100,62,64 -64,62,136,62,6,#d8412f -100,30,100,96,6,#d8412f >30,62,58,62 >170,62,142,62
+! Latin *stringere* là siết, buộc chặt.
+strict | strict | siết chặt → nghiêm khắc, nghiêm ngặt
+= Giờ vào lớp là 7:00. 7:01 là đứng ngoài. Không nới chút nào.
+~ L. strictus, from stringere to draw tight
+% 1f9d1-200d-1f3eb@66,60,60 23f0@136,50,44 26d4@170,86,26
++ strictly
+restrict | re-:lại + strict | siết lại → hạn chế
+= Đường này cấm xe tải: cái cổng bị thắt nhỏ lại.
+~ L. restringere: re back + stringere to draw tight
+% |0,0,200,26,#8d89b8 |0,94,200,26,#8d89b8 >100,30,100,46 >100,90,100,74 1f69a@40,60,40 26d4@154,60,32
++ restriction
+district | di-:tách ra + strict | vùng nằm trong tay một vị quan, bị giữ riêng ra → quận, khu vực
+= Trên bản đồ thành phố, mỗi quận có một đường viền siết quanh.
+~ LL. districtus, from L. distringere: dis- + stringere to draw tight
+% 1f3d9@56,60,56 1f3d8@148,60,56 [22,24,68,74 [112,24,72,74
+
+# trib | 15 | tribut | chia cho, giao cho | tribut | tribuere | Chia bánh cho từng người. | 1f355@100,34,46 >84,56,46,82 >100,60,100,84 >116,56,154,82 1f9d1@36,96,30 1f469@100,102,28 1f468@164,96,30
+! Latin *tribuere* là chia phần, giao cho. Nó cùng họ với *tribus*, một bộ tộc La Mã: việc và thuế ngày xưa được chia theo từng bộ tộc.
+contribute | con-:cùng + tribut + -e | cùng đưa phần của mình vào → đóng góp
+= Mỗi nhà mang một món, thành cả bàn tiệc.
+~ L. contribuere: con together + tribuere to grant
+% 1f35a@36,30,34 1f957@164,30,34 1f34e@36,92,34 1f35e@164,92,34 >56,40,80,52 >144,40,120,52 >56,84,80,70 >144,84,120,70 1f37d@100,60,42
++ contribution
+distribute | dis-:ra nhiều phía + tribut + -e | chia ra nhiều nơi → phân phối
+= Một kho hàng, xe chở đi khắp nơi.
+~ L. distribuere: dis- apart + tribuere to assign, give
+% 1f3ed@100,60,48 >78,48,44,28 >122,48,156,28 >78,74,44,94 >122,74,156,94 1f3ea@26,22,30 1f3ea@174,22,30 1f3ea@26,96,30 1f3ea@174,96,30
++ distribution
+tribe | trib + -e | một phần của dân La Mã → bộ tộc
+= Dân La Mã đời đầu được chia thành các *tribus*.
+~ L. tribus: a division of the Roman people
+% _ 1f6d6@50,76,50 1f6d6@150,76,50 1f465@100,76,50
+
+# tour | 15 | tour | quay một vòng | tour, tourn | tourner | Đi một vòng rồi về. | 1f3e0@100,34,40 >124,34,166,60 >160,72,110,96 >90,96,40,70 >36,60,74,36
+! Tiếng Pháp *tour* là một vòng, *tourner* là quay. *Turn* của tiếng Anh cùng họ, đều từ Latin *tornare*: tiện trên máy tiện.
+tour | tour | đi một vòng → chuyến tham quan
+= Xe đón bạn ở khách sạn, chạy qua năm chỗ, rồi thả bạn về đúng khách sạn đó.
+~ F. tour a turn, round; from tourner to turn
+% 1f68c@52,60,54 1f3db@112,34,38 1f5fd@164,40,42 1f3f0@132,88,38
++ tourism
+tournament | tourn + -ament:việc | việc quay ngựa đấu với nhau → giải đấu
+= Hiệp sĩ cưỡi ngựa lao vào nhau, trượt qua, quay đầu lại đấu tiếp.
+~ OF. torneiement: a turning or wheeling round
+% _ 1f3c7@54,70,58 1f504@124,44,36 1f3c6@168,68,46
+
+# ser | 15 | ser | nối, xếp hàng | ser, sert | serere, sertum | Các hạt được xâu thành chuỗi. | -10,60,190,60,4,#8d89b8 1f534@36,60,26 1f7e1@72,60,26 1f7e2@108,60,26 1f535@144,60,26
+! Latin *serere* là nối, xâu lại với nhau. Khác *serv* (giữ, phục vụ).
+series | ser + -ies | những thứ nối tiếp nhau → chuỗi, loạt
+= Phim bộ: hết tập 1 tới tập 2.
+~ L. series, from serere to join, bind together
+% 1f4fa@34,60,38 1f4fa@78,60,38 1f4fa@122,60,38 1f4fa@166,60,38
+insert | in-:vào + sert | xâu vào trong → đưa vào, lắp vào
+= Đẩy thẻ vào máy ATM.
+~ L. inserere: in in + serere to join
+% |110,30,70,70,#5a7fb8 |110,58,34,8,#2b2850 1f4b3@50,62,50<10,62 >78,62,106,62
+desert | de-:bỏ, tách + sert | bỏ mối nối, bỏ đi → rời bỏ; sa mạc
+= Nơi mọi người đã bỏ đi, không còn ai: sa mạc. Trọng âm khác nhau: DEsert là sa mạc, deSERT là rời bỏ.
+~ L. deserere: de- + serere to join together
+% 1f3dc@100,60,80
+
+# par | 15 | par | chuẩn bị, sắp sẵn | par | parare | Người đầu bếp bày sẵn nguyên liệu. | |20,84,160,10,#a8623c 1f52a@40,62,36 1f955@82,62,36 1f9c5@122,62,34 1f373@164,62,38
+! Latin *parare* là làm cho sẵn sàng.
+prepare | pre-:trước + par + -e | làm sẵn từ trước → chuẩn bị
+@ /prɪˈper/ | chuẩn bị | Each of these words is a question waiting for you: prepare one true story for each. | Mỗi từ trong đó là một câu hỏi đang chờ bạn: hãy chuẩn bị một câu chuyện có thật cho mỗi từ. | 0
+= Tối nay xếp ba lô cho chuyến đi sáng mai.
+~ L. praeparare: prae before + parare to make ready
+% 1f319@36,30,32 1f392@84,68,58 >120,68,144,68 1f305@170,60,46
++ prepared
++ preparation
+separate | se-:riêng ra + par + -ate:làm | sắp riêng ra → tách ra; riêng rẽ
+= Quần áo trắng một chậu, quần áo màu một chậu.
+~ L. separare: se- aside + parare to make ready
+% 1f9fa@50,72,48 1f9fa@150,72,48 26aa@50,36,24 1f534@150,36,24 -100,14,100,106,4,#8d89b8
+
+# vinc | 15 | vinc, vict | thắng | vinc, vict | vincere, victum | Người thắng giơ cao chiếc cúp. | 1f3c6@100,60,80
+! Latin *vincere* là thắng.
+victory | vict + -ory | việc đã thắng → chiến thắng
+= Hai ngón tay chữ V là chữ đầu của *victory*.
+~ L. victoria, from vincere, victum to conquer
+% 270c@60,60,60 1f3c6@140,60,58
+convince | con-:hẳn + vinc + -e | thắng hẳn bằng lý lẽ → thuyết phục
+= Bạn đưa hình, đưa số đo. Người kia hết cãi, gật đầu.
+~ L. convincere: con- + vincere to conquer
+% 1f4ca@44,60,48 >74,60,102,60 1f468@130,64,46 1f4a1@166,34,34
++ convinced
++ convincing
+
+# test | 15 | test | làm chứng | test | testis | Nhân chứng giơ tay thề. | 1f64b@70,64,60 2696@148,60,54
+! Latin *testis* là nhân chứng. Từ *test* (bài kiểm tra) lại đến từ một cái nồi nung thử vàng, không cùng nguồn.
+protest | pro-:trước mọi người + test | nói rõ trước mọi người như một nhân chứng → phản đối
+= Mọi người cầm bảng đứng trước cổng, nói to điều mình tin.
+~ L. protestari: pro before + testari to be a witness
+% 1faa7@44,56,50 1f4e2@104,56,46 270a@160,60,50
++ protester
+contest | con-:cùng + test | gọi nhân chứng để đấu nhau ở tòa → cuộc thi
+= Ban đầu là cuộc đấu lý lẽ trước tòa, sau thành mọi cuộc đấu.
+~ L. contestari: con- + testari to be a witness; to bring an action
+% 1f9d1@36,64,42 1f19a@100,60,40 1f469@164,64,42 1f3c5@100,22,26
+
+# clin | 15 | clin, clim | nghiêng, ngả | clin, clim | clinare, klinein | Một tấm ván nghiêng. | -30,96,170,34,7,#a8623c 26bd@132,30,30<160,16 -30,100,176,100,4,#8d89b8
+! Latin *clinare* và Hy Lạp *klinein* cùng họ, đều là nghiêng, ngả. *Lean* của tiếng Anh cũng cùng họ.
+decline | de-:xuống + clin + -e | nghiêng xuống → giảm; từ chối
+= Đường biểu đồ dốc xuống. Khi từ chối, người ta nghiêng mình tránh ra.
+~ L. declinare: de- + clinare to incline; to turn aside
+% 1f4c9@66,60,62 1f645@148,62,50
+climate | clim + -ate | độ nghiêng của mặt đất so với mặt trời → khí hậu
+= Người Hy Lạp chia Trái Đất theo độ nghiêng của nắng: nơi nắng đứng thì nóng, nơi nắng xiên thì lạnh.
+~ L. clima, from Gr. klinein to lean, slope
+% 1f30d@126,64,66 2600@36,40,40 >58,50,90,60
+clinic | clin + -ic:thuộc về | nơi có giường để nằm → phòng khám
+= *Kline* trong tiếng Hy Lạp là cái giường, vì ta ngả người lên đó.
+~ Gr. klinikos, from kline bed, from klinein to lean, recline
+% 1f6cf@70,68,56 1fa7a@140,56,50
+
+# auct | 15 | auct, auth | làm tăng, tạo ra | auct, auth | augere, auctum | Con số tăng dần. | "10@36,78,22 "20@84,64,28 "50@144,50,40 >30,110,176,82
+! Latin *augere* là làm tăng lên. *Auctor* là người làm cho một thứ lớn lên, sinh ra.
+auction | auct + -ion:việc | việc trả giá tăng dần → bán đấu giá
+= “Một triệu!” “Một triệu rưỡi!” “Hai triệu!”
+~ L. auctio: an increasing, from augere to increase
+% 1f5bc@44,60,50 "1@94,84,24 "2@124,70,30 "3@158,56,38 >86,104,178,74
+author | auth + -or:người | người làm cho cuốn sách sinh ra → tác giả
+= Trang giấy trắng. Người này viết, và có một câu chuyện.
+~ L. auctor, from augere to increase, produce
+% 270d@56,62,54 >88,60,114,60 1f4da@148,60,54
++ authority | *Auctor* nói thì người ta tin. Có quyền nói là *authority*.
+
+# urg | 15 | urg | thúc, đẩy | urg | urgere | Người sau đẩy người trước. | _ 1f6b6@66,72,48<40,72 1f6b6@130,72,48 >84,60,110,60
+! Latin *urgere* là đẩy, thúc.
+urge | urg + -e | thúc tới → thúc giục
+= “Đi khám đi, đi ngay hôm nay đi!”
+~ L. urgere: to press, push
+% 1f5e3@48,60,52 >82,60,110,60 1f3e5@150,60,58
+urgent | urg + -ent:đang | đang thúc sau lưng → khẩn cấp
+= Xe cứu thương hú còi: không chờ được.
+~ L. urgens, from urgere
+% 1f691@74,66,70 1f6a8@152,46,42 >116,86,184,86
++ urgency
+
+# mand | 15 | mand | giao việc, ra lệnh | mand | mandare | Ông chủ đưa tờ lệnh. | 1f468-200d-1f4bc@44,62,54 1f4dc@104,56,42<60,56 1f9d1@164,62,50
+! Latin *mandare* là giao vào tay, giao việc.
+command | com-:hẳn + mand | giao hẳn việc phải làm → mệnh lệnh, chỉ huy
+= “Tất cả, bước!” Cả hàng cùng bước.
+~ OF. comander: L. com- + mandare to commit to, command
+% 1f396@44,60,46 1f4e2@94,54,44 1f482@150,66,56
++ commander
+demand | de-:hẳn + mand | bắt phải giao → đòi hỏi; nhu cầu
+= Khách hỏi áo mưa suốt cả ngày mưa: *demand* cao.
+~ F. demander, from L. demandare: de- + mandare to commit, order
+% 1f44b@30,40,34 1f64b@80,68,44 1f64b@120,68,44 1f64b@160,68,44 2602@130,22,30
+
+# spir | 15 | spir | thở | spir | spirare | Hơi thở bay ra. | 1f62e-200d-1f4a8@70,60,66 1f32c@146,60,54
+! Latin *spirare* là thở. Người xưa coi hơi thở là thứ làm cho người ta sống.
+inspire | in-:vào + spir + -e | thổi hơi vào trong → truyền cảm hứng
+= Như có ai thổi vào người bạn một luồng khí. Bạn đứng dậy và làm.
+~ L. inspirare: in in + spirare to breathe
+% 1f32c@44,60,54 >78,60,106,60 1f9d1-200d-1f3a8@148,60,56
+spirit | spir + -it | hơi thở của sự sống → tinh thần
+= Người chết không còn thở. Thứ đã rời đi, người ta gọi là *spirit*.
+~ L. spiritus: breath, from spirare to breathe
+% 1f56f@60,64,54 1f54a@140,54,54
++ spiritual
+
+# firm | 15 | firm | chắc | firm | firmus | Cái cọc đóng chắc xuống đất. | _ |90,40,20,70,#8a5a2b 1f528@136,30,46<150,4
+! Latin *firmus* là chắc, vững.
+firm | firm | chắc chắn → vững; công ty
+= Chữ ký làm cho lời hứa thành chắc, tiếng Ý gọi chữ ký là *firma*. Tên ký dưới giấy tờ thành tên công ty.
+~ L. firmus; the business sense from It. firma: a (confirming) signature
+% 1f4dd@52,60,50 >82,60,106,60 1f3e2@148,58,64
++ firmly
+confirm | con-:thêm + firm | làm cho chắc thêm → xác nhận
+= Đã đặt phòng, khách sạn nhắn lại “OK”. Giờ thì chắc.
+~ L. confirmare: con- + firmare to make firm
+% 1f4c5@56,62,54 1f4f1@116,62,48 2705@168,58,40
+
+# flect | 15 | flect, flex | uốn, bẻ | flect, flex | flectere, flexum | Một thanh thép bị uốn cong. | -20,90,80,40,7,#8d89b8 -80,40,120,40,7,#8d89b8 -120,40,180,90,7,#8d89b8 >100,8,100,32
+! Latin *flectere* là uốn, làm đổi hướng.
+reflect | re-:trở lại + flect | bẻ hướng quay trở lại → phản chiếu, phản ánh
+= Tia sáng tới gương rồi bị bẻ ngược về mắt bạn.
+~ L. reflectere: re back + flectere to bend
+% |160,14,10,92,#8fb1c9 >30,24,154,58 >154,64,30,98
++ reflective
+flexible | flex + -ible:có thể | uốn được → dẻo; linh hoạt
+= Ống hút uốn cong mà không gãy. Người dễ đổi lịch cũng thế.
+~ L. flexibilis, from flectere to bend
+% 1f938@60,62,56 1f4c5@136,60,50 1f504@172,34,28
+
+# mix | 15 | mix | trộn | mix | miscere, mixtum | Trộn hai màu. | 1f534@50,50,40 1f7e1@110,50,40 >62,72,76,92 >100,72,88,92 1f7e0@160,70,44
+! Latin *miscere*, *mixtum* là trộn. Tiếng Anh cổ đã có từ gần giống từ trước.
+mix | mix | trộn → trộn; (mix up) nhầm lẫn
+= Bột, trứng, sữa vào một tô, quậy đều.
+~ AS. miscan, influenced by L. miscere, mixtum to mix
+% 1f95a@40,40,32 1f95b@80,36,32 1f963@132,68,64 >58,56,96,70
++ mixed
+mixture | mix + -ture:kết quả | thứ đã trộn xong → hỗn hợp
+= Bột bánh trong tô: không còn tách trứng ra được.
+~ L. mixtura, from miscere to mix
+% 1f963@100,60,76
+
+# tail | 15 | tail | cắt | tail | tailler | Cái kéo cắt vải. | 2702@70,60,56 1f9e3@136,62,54
+! Tiếng Pháp *tailler* là cắt. *Tailor*, người thợ may, là người cắt vải.
+? Tail là “cái đuôi” mà? | *Tail* đứng một mình là đuôi, một từ tiếng Anh cổ khác hẳn.
+detail | de-:nhỏ ra + tail | cắt nhỏ ra → chi tiết
+= Nhìn cả chiếc xe thì dễ. Tách ra từng con ốc mới là *detail*.
+~ F. détailler: to cut in pieces; dé- (L. de or dis-) + tailler to cut
+% 1f697@46,60,54 >78,60,104,60 2699@124,34,28 1f529@154,44,26 2699@136,82,26 1f529@168,84,26
++ detailed
+retail | re-:nữa + tail | cắt nữa ra miếng nhỏ mà bán → bán lẻ
+= Cả tấm vải về cửa hàng, khách mua hai mét thì cắt hai mét.
+~ OF. retailler: re- again + tailler to cut
+% 1f4e6@44,60,54 >76,60,102,60 1f6cd@126,40,34 1f6cd@164,40,34 1f6cd@126,84,34 1f6cd@164,84,34
+
+# vot | 15 | vot | thề, nguyện | vot | vovere, votum | Hai bàn tay chắp lại để nguyện. | 1f64f@70,60,60 1f56f@140,60,52
+! Latin *vovere* là thề, nguyện. *Vow* (lời thề) cùng họ.
+vote | vot + -e | điều mình nguyện, mong muốn → bỏ phiếu
+= Bỏ lá phiếu vào thùng là nói ra điều mình muốn.
+~ L. votum: a vow, wish, will, from vovere to vow
+% 1f5f3@100,60,76
++ voting
+devote | de-:hẳn + vot + -e | nguyện dành hẳn cho → cống hiến
+= Bà ấy dành ba mươi năm cho một ngôi trường nhỏ.
+~ L. devovere: de + vovere to vow
+% 1f475@50,62,54 2764@100,50,34 1f3eb@152,62,56
+
+# vest | 15 | vest | mặc áo | vest | vestis | Một chiếc áo vest. | 1f9ba@100,60,76
+! Latin *vestis* là quần áo.
+invest | in-:vào + vest | mặc áo mới cho đồng tiền → đầu tư
+= Tiền mặt được “mặc áo khác”: thành căn nhà, thành máy móc, rồi sinh lời.
+~ L. investire: in in + vestire to clothe
+% 1f4b5@40,60,46 >68,60,94,60 1f3ed@130,60,48 1f4c8@176,40,34
++ investment
++ investor
+
+# liber | 15 | liver | thả ra | liver, liber | liberare | Con chim bay khỏi lồng. | |20,30,64,70,#dff0f7 -36,30,36,100,3,#8d89b8 -52,30,52,100,3,#8d89b8 -68,30,68,100,3,#8d89b8 1f54a@150,50,54<54,66
+! Latin *liberare* là thả tự do. Tượng Nữ thần Tự do tên là *Liberty*.
+deliver | de-:ra khỏi tay + liver | thả ra khỏi tay mình, trao cho người khác → giao hàng
+= Người giao hàng buông gói hàng ra, nó là của bạn.
+~ LL. deliberare: de + L. liberare to set free
+% 1f69a@50,66,56 1f4e6@112,60,40<60,60 1f932@164,72,46
++ delivery
++ deliverable | thứ phải giao ra khi xong việc
+
+# nounc | 15 | nounc | báo tin | nounc, nunci | nuntiare | Chiếc loa đọc tờ tin. | 1f4e2@60,60,60 1f4dc@140,60,56
+! Latin *nuntius* là người đưa tin.
+announce | an-:tới + nounc + -e | báo tin tới mọi người → thông báo
+= Loa ở ga: “Tàu số 5 sắp vào ga.”
+~ L. annuntiare: ad to + nuntiare to report, from nuntius messenger
+% 1f4e2@50,56,54 1f465@148,72,56 >84,52,114,60
++ announcement
+pronounce | pro-:ra + nounc + -e | nói ra thành tiếng → phát âm
+= Mở miệng, đưa từng âm ra ngoài.
+~ L. pronunciare: pro forth + nuntiare to announce
+% 1f444@60,62,54 1f4ac@136,48,62 "th@136,52,24
+
+# oper | 15 | oper | làm việc | oper | opus, operis | Bàn tay điều khiển máy. | 1f579@66,60,56 1f3ed@146,60,58
+! Latin *opus*, *operis* là công việc, tác phẩm.
+operate | oper + -ate:làm | làm cho công việc chạy → vận hành; mổ
+= Đứng máy, bấm nút, canh từng chu kỳ.
+~ L. operari to work, from opus, operis work
+% 1f477@50,66,54 >82,60,108,60 2699@144,60,60
++ operation
++ operator
+opera | oper + -a | tác phẩm → nhạc kịch
+= Hát, diễn, dàn nhạc: một tác phẩm gồm cả ba.
+~ It. opera: work, composition, from L. opera work
+% 1f3bb@44,60,48 1f3a4@100,60,48 1f3ad@156,60,50
+
+# lys | 15 | lys | tháo rời | lys | lyein | Tháo chiếc đồng hồ ra từng phần. | 23f1@44,60,50 >74,60,100,60 2699@122,36,28 2699@154,46,26 1f529@128,82,24 1f529@162,84,24
+! Tiếng Hy Lạp *lyein* là tháo, gỡ ra.
+analysis | ana-:ra hết + lys + -is:việc | việc tháo ra hết → sự phân tích
+= Muốn hiểu cái máy thì tháo ra từng phần mà xem.
+~ ety: Gr. analysis, from analyein: ana up, throughout + lyein to unfasten
+% 1f9ea@52,60,48 >82,60,108,60 1f4ca@146,60,56
++ analyze
++ analyst
+
+# caus | 15 | caus, cus | lý do, việc kiện | caus, cus | causa | Ngón tay đẩy quân domino đầu tiên. | |60,40,14,64,#5a5588 |96,40,14,64,#5a5588 |132,40,14,64,#5a5588 1f449@30,58,40 _
+! Latin *causa* là lý do; cũng là vụ kiện ở tòa.
+cause | caus + -e | lý do → nguyên nhân; gây ra
+= Nền ướt là lý do người ta trượt ngã.
+~ L. causa: a reason
+% 1f4a7@44,70,40 >72,60,104,60 1f938@146,62,54
+accuse | ac-:tới + cus + -e | đưa ai tới vụ kiện → buộc tội
+= “Chính anh ta lấy!”
+~ L. accusare: ad to + causa cause, lawsuit
+% 1f620@44,60,50 1f449@96,60,40 1f628@154,60,50
+excuse | ex-:ra khỏi + cus + -e | đưa ra khỏi tội → tha lỗi; lý do bào chữa
+= “Xe hỏng nên em tới trễ.” Lý do này đưa bạn ra khỏi lỗi.
+~ L. excusare: ex out + causa cause
+% 1f647@50,64,52 1f4ac@110,40,54 1f697@110,38,26 1f44c@164,66,42
+
+# via | 16 | vi | đường | via, vi | via | Một con đường dài. | 1f6e3@100,62,80
+! Latin *via* là con đường.
+via | via | đi theo đường → qua, bằng cách qua
+= Bay từ Hà Nội tới Paris, dừng ở Doha: *via Doha*.
+~ L. via: way, road
+% -24,84,100,40,4,#8d89b8 -100,40,176,84,4,#8d89b8 1f4cd@24,70,28 1f534@100,40,16 1f4cd@176,70,28 2708@62,40,34
+previous | pre-:trước + vi + -ous:có tính | đi trước trên đường → trước đó
+= Hai xe trên cùng một con đường. Xe đã đi qua trước là *previous*.
+~ L. praevius: prae before + via way
+% |0,66,200,34,#8d89b8 1f697@150,62,42 1f697@56,62,42 >176,30,194,30
++ previously
+obvious | ob-:ngay trước + vi + -ous:có tính | nằm ngay giữa đường → hiển nhiên
+= Tảng đá to nằm giữa đường: ai cũng thấy.
+~ L. obvius: ob before + via way
+% |70,0,60,120,#8d89b8 1faa8@100,54,54 1f440@100,102,30
++ obviously
+
+# exter | 16 | extr | bên ngoài | extr, exter | exter, extra | Đứng bên ngoài hàng rào. | [20,24,90,80 1f465@64,64,46 1f9d1@156,64,46
+! Latin *exter* là ở ngoài.
+extra | extr + -a | ở ngoài số đã định → thêm
+= Mua mười hai cái bánh, người bán cho thêm một cái ngoài hộp.
+~ L. extra: outside, beyond, from exter
+% [20,30,100,70 1f369@46,52,26 1f369@92,52,26 1f369@46,82,26 1f369@92,82,26 1f369@156,66,34 2795@134,34,20
+extreme | extr + -eme:nhất | ở tận ngoài cùng → cực độ
+= Tận cùng phía bắc của bản đồ: lạnh kinh khủng.
+~ L. extremus: outermost, superlative of exter
+% 1f321@36,58,54 1f976@94,60,50 1f43b-200d-2744@152,64,54
++ extremely
+
+# typ | 16 | typ | dấu in, khuôn mẫu | typ | typos | Cái khuôn đập xuống để lại vết. | t-stamp@100,60,86
+! Tiếng Hy Lạp *typos* là dấu để lại sau khi đập xuống. Cùng một khuôn thì in ra dấu giống nhau.
+type | typ + -e | dấu in ra từ một khuôn → loại; gõ phím
+= Máy đánh chữ đập từng con chữ xuống giấy.
+~ L. typus, Gr. typos: the mark of a blow, impression, model
+% 2328@66,72,60 >100,46,126,34 1f4c4@154,56,50
+typical | typ + -ical:thuộc về | đúng như khuôn mẫu → điển hình
+= Sáng cà phê vỉa hè, trưa cơm văn phòng: một ngày điển hình.
+~ L. typicus, from Gr. typos model
+% 2615@44,60,46 1f35a@102,60,46 1f319@158,60,42
++ typically
+prototype | proto-:đầu tiên + typ + -e | cái mẫu đầu tiên → nguyên mẫu
+= Bản làm thử trước khi mở khuôn hàng loạt.
+~ Gr. prototypos: protos first + typos type, model
+% 1f947@44,30,34 1f697@66,70,56 >104,66,126,66 1f697@144,44,26 1f697@176,44,26 1f697@144,88,26 1f697@176,88,26
+
+# vant | 16 | vanc, vant | phía trước | vanc, vant | ab ante | Người chạy vượt lên trước. | _ 1f3c3@140,72,48<60,72 1f3c3@50,72,48
+! Tiếng Pháp *avant* là phía trước, từ Latin *ab ante*. Chữ d trong *advance* do người ta viết thêm nhầm.
+advance | ad:(viết thêm nhầm) + vanc + -e | ra phía trước → tiến lên; sự tiến bộ
+= Quân cờ đi thêm một ô.
+~ F. avancer, from L. ab from + ante before; the d was added by mistake
+% 265f@70,66,46<30,66 >96,66,150,66 1f3c1@176,60,34
++ advanced
+advantage | ad:(viết thêm nhầm) + vant + -age:sự | sự đứng phía trước → lợi thế
+= Chạy đua mà bạn được đứng trước mười mét.
+~ F. avantage, from avant before
+% _ 1f3c3@136,72,48 1f3c3@44,72,48 -90,20,90,104,3,#d8412f 1f44d@172,34,32
++ disadvantage
+
+# cruc | 16 | cruc, cross | dấu chéo, thập giá | cruc, cross, cruis | crux, crucis | Hai con đường cắt nhau. | |0,48,200,26,#8d89b8 |86,0,28,120,#8d89b8
+! Latin *crux*, *crucis* là cây thập giá, hình chữ thập.
+cross | cross | vạch cắt ngang → băng qua
+= Đi ngang qua đường thì lối đi của bạn và con đường thành hình chữ thập.
+~ OF. crois, from L. crux
+% |0,40,200,44,#8d89b8 1f6b6@100,34,40<100,96 >140,100,140,22
+crucial | cruc + -ial:thuộc về | ở ngay ngã tư, phải chọn đường → then chốt
+= Tới ngã tư: rẽ đúng thì tới nơi, rẽ sai thì lạc.
+~ F. crucial, from L. crux, crucis cross
+% |0,52,200,24,#8d89b8 |88,0,24,120,#8d89b8 2753@100,64,40
+cruise | cruis + -e | chạy ngang dọc trên biển → đi du ngoạn bằng tàu
+= Tàu không vội tới đâu cả, chạy qua chạy lại giữa các đảo.
+~ D. kruisen: to move crosswise or in a zigzag, from kruis cross
+% ~0,70,200 1f6f3@76,58,62 1f3dd@166,62,42
+
+# glob | 16 | glob | quả cầu | glob | globus | Quả địa cầu. | 1f30f@100,60,84
+! Latin *globus* là quả cầu, khối tròn.
+globe | glob + -e | quả cầu → địa cầu
+= Trái Đất thu nhỏ, đặt trên bàn, xoay được.
+~ L. globus: a ball
+% 1f310@66,60,60 1f30d@140,60,58
+global | glob + -al:thuộc về | thuộc cả quả cầu → toàn cầu
+= Một mẫu điện thoại bán ở mọi nước.
+~ from globe, L. globus
+% 1f30d@100,60,66 1f4f1@30,30,26 1f4f1@170,30,26 1f4f1@30,92,26 1f4f1@170,92,26
++ globalization
+
+# insul | 16 | insul, isol | hòn đảo | insul, isol | insula | Hòn đảo giữa biển. | ~0,70,200 1f3dd@100,56,70
+! Latin *insula* là hòn đảo; tiếng Ý là *isola*. Đảo thì tách riêng khỏi mọi thứ.
+insulation | insul + -ation:việc | làm cho thành đảo, không cho gì truyền qua → cách nhiệt, cách điện
+= Lớp xốp quanh ống: hơi nóng ở trong không ra được, như có biển bao quanh.
+~ from insulate: L. insulatus, from insula island
+% t-insul@100,60,90
+isolate | isol + -ate:làm | làm thành đảo → cách ly
+= Người bệnh ở riêng một phòng.
+~ It. isolare, from isola island, L. insula
+% [66,20,70,84 1f912@100,62,46 1f465@28,64,38 1f465@172,64,38
++ isolated
+
+# corp | 16 | corp | thân thể | corp | corpus | Một thân người. | 1f9cd@100,60,88
+! Latin *corpus* là thân thể.
+corporate | corp + -orate | được gộp thành một thân thể → (thuộc) công ty
+= Trăm người ký tên chung thành một “người” trước pháp luật: đó là công ty.
+~ L. corporare to shape into a body, from corpus body
+% 1f465@40,40,36 1f465@40,84,36 >66,60,96,60 1f3e2@142,58,66
++ corporation
+incorporate | in-:vào + corp + -orate | đưa vào trong thân → kết hợp, đưa vào
+= Ý kiến của khách được đưa vào bản vẽ mới.
+~ L. incorporare: in in + corporare to make into a body
+% 1f4a1@40,56,42<20,30 >66,58,96,58 1f4d0@136,60,58
+
+# domin | 16 | dom, domin | nhà, ông chủ | dom, domin | domus, dominus | Ngôi nhà và người chủ. | _ 1f3e0@80,64,74 1f468@148,74,46
+! Latin *domus* là nhà. *Dominus* là chủ của ngôi nhà đó.
+domestic | dom + -estic:thuộc về | thuộc về trong nhà → gia đình; trong nước
+= Bay từ Hà Nội vào Đà Nẵng: vẫn trong “nhà mình”.
+~ L. domesticus, from domus house
+% 1f3e0@60,62,60 1f6eb@136,48,50 1f408@150,92,32
+dominate | domin + -ate:làm | làm ông chủ → chi phối, thống trị
+= Một cây to che hết nắng, các cây nhỏ phải chịu.
+~ L. dominari, from dominus master, lord
+% _ 1f333@100,52,92 1f331@28,90,28 1f331@172,90,28
++ dominant
+
+# civ | 16 | civ, cit | người dân | civ, cit | civis | Người dân cầm thẻ. | 1f9d1@66,62,54 1faaa@138,62,50
+! Latin *civis* là người dân của một thành phố. *City* cùng họ.
+civil | civ + -il:thuộc về | thuộc về người dân, không phải quân đội → dân sự
+= Áo sơ mi, không phải quân phục.
+~ L. civilis, from civis citizen
+% 1f468@48,62,48 2705@48,102,22 1f482@148,60,52 274c@148,102,22
++ civilization | cách sống của người ở thành phố: có luật, có chữ viết
+citizen | cit + -izen:người | người của thành phố → công dân
+= Có quyền bầu cử, có nghĩa vụ đóng thuế.
+~ OF. citeain, from cité city, from L. civis
+% 1f3d9@66,56,66 1f9d1@136,66,46 1f5f3@172,80,34
+
+# polit | 16 | polit, polic | thành phố, việc nước | polit, polic | polis | Tòa nhà chung giữa các ngôi nhà. | _ 1f3db@100,58,64 1f3e0@36,78,40 1f3e0@164,78,40
+! Tiếng Hy Lạp *polis* là thành phố, cũng là một nước nhỏ. Việc chung của thành phố là chính trị.
+political | polit + -ical:thuộc về | thuộc về việc của thành phố → (thuộc) chính trị
+= Xây cầu hay xây trường trước? Đó là chuyện của cả thành phố.
+~ from politic: L. politicus, Gr. politikos, from polis city
+% 1f309@48,60,50 2753@100,60,30 1f3eb@152,60,50
++ politics
++ politician
+policy | polic + -y | cách điều hành việc chung → chính sách
+= Quy định của cửa hàng: đổi trả trong 7 ngày.
+~ L. politia, Gr. politeia: government, from polis city
+% 1f4dc@62,60,58 "7_ngày@142,56,28 1f504@142,88,30
+
+# merc | 16 | merc, mark | hàng hóa, buôn bán | merc, mark | merx, mercari | Một cửa hàng. | 1f3ea@100,60,80
+! Latin *merx*, *mercis* là hàng hóa. *Mercari* là buôn bán.
+market | mark + -et | chỗ buôn bán → chợ, thị trường; tiếp thị
+= Sáng sớm, rau cá bày hai bên đường.
+~ L. mercatus: trade, market place, from merx, mercis wares
+% 1f96c@36,72,40 1f41f@80,72,40 1f34a@124,72,40 1f5e3@168,60,40 |14,94,172,8,#a8623c
++ marketing
+commercial | com-:cùng + merc + -ial:thuộc về | thuộc về việc cùng mua bán → (thuộc) thương mại
+= Vẽ tranh để treo trong phòng thì không phải. Vẽ để bán thì là *commercial*.
+~ from commerce: L. com together + merx, mercis merchandise
+% 1f5bc@50,60,52 >80,60,106,60 1f4b5@146,60,52
+
+# econ | 16 | econ | việc nhà | econ | oikos | Ngôi nhà và cuốn sổ chi tiêu. | 1f3e0@60,58,60 1f4d2@132,64,50
+! Tiếng Hy Lạp *oikos* là nhà, *nomos* là quy tắc. Ghép lại là cách quản lý việc nhà.
+economy | econ + -omy | cách quản việc nhà → nền kinh tế
+= Tiền vào bao nhiêu, tiêu gì trước? Một nước cũng phải tính như một nhà.
+~ Gr. oikonomia: oikos house + nomos rule, law
+% 1f3e0@44,60,48 >74,60,100,60 1f3d9@142,58,64
++ economic
++ economics
++ economist
+
+# mechan | 16 | mechan, machin | máy | mechan, machin | mechane | Các bánh răng khớp nhau. | 2699@72,62,56 2699@124,44,44
+! Tiếng Hy Lạp *mechane* là cái máy, cách khéo để làm việc. Qua Latin thành *machina*.
+mechanic | mechan + -ic:người | người lo về máy → thợ máy
+= Tay dính dầu, nằm dưới gầm xe.
+~ Gr. mechanikos, from mechane a machine
+% 1f697@84,46,66 1f9d1-200d-1f527@84,96,40 1f527@156,66,46
++ mechanical
+mechanism | mechan + -ism | cách các phần của máy làm việc cùng nhau → cơ cấu; cơ chế
+= Xoay tay nắm, chốt cửa thụt vào.
+~ from mechanic, Gr. mechane a machine
+% 1f6aa@48,60,58 2699@112,52,40 2699@142,78,36 >172,60,190,60
+machining | machin + -ing:việc làm đó | việc làm bằng máy → gia công cơ khí
+= Phôi quay, dao cắt từng lớp mỏng.
+~ from machine: L. machina, Gr. mechane
+% t-lathe@100,60,92
+
+# journ | 16 | journ | ngày | journ | diurnus | Tờ lịch của một ngày. | 1f4c5@100,60,76
+! Latin *diurnus* là thuộc về một ngày. Tiếng Pháp *jour* là ngày, như trong *bonjour*.
+journal | journ + -al:thuộc về | sổ ghi từng ngày → nhật ký; tạp chí chuyên ngành
+= Mỗi ngày một trang.
+~ F. journal, from L. diurnalis: belonging to the day, from dies day
+% 1f4d3@66,60,58 1f4c5@136,60,48
+journalist | journ + -alist:người | người viết báo ra hằng ngày → nhà báo
+= Chuyện hôm nay phải có trên báo sáng mai.
+~ F. journaliste, from journal
+% 1f3a4@48,60,44 1f9d1@98,64,46 1f4f0@154,60,52
++ journalism
+
+# liter | 16 | liter | chữ | liter | littera | Những con chữ. | "a@50,76,50 "b@100,76,50 "c@150,76,50
+! Latin *littera* là chữ cái. *Letter* cùng họ.
+literature | liter + -ature:sự | những thứ viết bằng chữ → văn học
+= Thơ, truyện, kịch: tất cả đều làm từ chữ.
+~ L. litteratura, from littera letter
+% 1f4da@66,60,58 1fab6@140,56,54
++ literary
+literally | liter + -ally:một cách | theo đúng từng chữ → theo nghĩa đen
+= “Mưa như trút nước” thì không có ai trút cả. Hiểu đúng từng chữ là *literally*.
+~ from literal: L. litteralis, from littera letter
+% 1f327@60,56,56 1f4d6@142,58,54
+
+# lumin | 16 | lumin, lustr | ánh sáng | lumin, lustr | lumen, lustrare | Ngọn đèn chiếu sáng. | 1f526@60,64,56 1f4a1@142,56,54
+! Latin *lumen* là ánh sáng, *lustrare* là chiếu sáng. Cả hai cùng họ với *lux*.
+illumination | il-:vào + lumin + -ation:việc | việc rọi sáng vào → sự chiếu sáng
+= Bật đèn vòng dưới ống kính máy đo thì mép chi tiết mới hiện rõ.
+~ L. illuminatio, from illuminare: in + lumen, luminis light
+% 1f4a1@100,28,40 -80,50,40,104,4,#f1c84b -120,50,160,104,4,#f1c84b -100,54,100,104,4,#f1c84b |50,100,100,8,#8d89b8
+illustrate | il-:vào + lustr + -ate:làm | rọi sáng vào cho rõ → minh họa
+= Đọc mãi chưa hiểu. Có hình vẽ thì sáng ra.
+~ L. illustrare: in + lustrare to make bright
+% 1f4d6@56,62,54 1f5bc@130,62,54 1f4a1@172,28,28
++ illustration
+
+# temp | 16 | tempor | thời gian | tempor | tempus, temporis | Đồng hồ cát chảy. | 23f3@100,60,76
+! Latin *tempus*, *temporis* là thời gian. Đừng nhầm với *temperature*.
+temporary | tempor + -ary:thuộc về | chỉ thuộc về một quãng thời gian → tạm thời
+= Căn lều dựng cho ba ngày hội rồi dỡ.
+~ L. temporarius, from tempus, temporis time
+% _ 26fa@66,72,52 23f3@136,60,48
++ temporarily
+contemporary | con-:cùng + tempor + -ary:thuộc về | cùng một thời → đương đại, cùng thời
+= Hai họa sĩ sống cùng một thời, uống cà phê cùng quán.
+~ con- together + L. temporarius, from tempus time
+% 1f9d1-200d-1f3a8@50,62,48 1f9d1-200d-1f3a8@150,62,48 1f570@100,56,42
+
+# summ | 16 | sum | cao nhất; tổng | sum | summus | Con số tổng trên cùng. | "2@50,96,24 "3@100,96,24 "5@150,96,24 "10@100,46,44,#2f8a63 >100,74,100,54
+! Latin *summus* là cao nhất. Người La Mã cộng từ dưới lên và viết tổng ở trên cùng. *Summit* là đỉnh núi.
+sum | sum | con số ở trên cùng → tổng; khoản tiền
+= 2 + 3 + 5 = 10. Số 10 là *sum*.
+~ L. summa, from summus highest
+% "2+3+5@70,70,34 "=10@154,70,36,#2f8a63
+summary | sum + -mary | phần gộp lại → bản tóm tắt
+= Cuốn sách ba trăm trang, kể lại trong năm câu.
+~ L. summarium, from summa sum
+% 1f4da@54,60,56 >88,60,114,60 1f4c4@150,60,46
++ summarize
+
+# imag | 16 | imag | hình | imag | imago | Hình trong gương. | 1f9d1@52,62,46 1fa9e@134,60,72 1f9d1@132,54,32
+! Latin *imago* là hình giống như thật, cùng họ với *imitate* (bắt chước).
+image | imag + -e | hình giống vật thật → hình ảnh
+= Bạn và hình của bạn trong gương.
+~ L. imago, from the root of imitari to imitate
+% 1f5bc@66,60,58 1f4f7@142,60,54
+imagination | imag + -ination:việc | việc tạo hình trong đầu → trí tưởng tượng
+= Nhắm mắt, thấy con voi màu hồng.
+~ L. imaginatio, from imago image
+% 1f60c@50,72,48 1f4ad@126,48,82 1f418@126,40,38
+imaginary | imag + -inary:thuộc về | chỉ là hình trong đầu → không có thật
+= Người bạn mà chỉ đứa trẻ nhìn thấy.
+~ L. imaginarius, from imago image
+% 1f9d2@52,68,48 [100,20,70,86 1f47b@136,62,46
+
+# viv | 17 | viv, vit | sống | viv, vit | vivere, vita | Mầm cây mọc trên đá. | 1faa8@100,86,60 1f331@100,46,48
+! Latin *vivere* là sống, *vita* là sự sống.
+survive | sur-:vượt qua + viv + -e | sống vượt qua → sống sót
+= Cơn bão quét qua. Sáng ra, cái cây vẫn đứng.
+~ F. survivre, L. supervivere: super over + vivere to live
+% _ 1f32a@44,54,60 >80,60,106,60 1f334@148,64,68
++ survival
++ survivor
+vital | vit + -al:thuộc về | thuộc về sự sống → cực kỳ quan trọng
+= Tim ngừng là chết. Cái gì thiếu là hỏng hết thì gọi là *vital*.
+~ L. vitalis, from vita life
+% 1fac0@66,60,58 1f493@140,60,48
+vitamin | vit + -amin | chất amin của sự sống → vitamin
+= Năm 1912, người đặt tên tưởng chất này là *amine*. Sau biết không phải, nhưng tên thì giữ lại.
+~ ety: L. vita life + amine; coined in 1912
+% 1f34a@50,60,46 1f955@102,60,46 1f48a@154,60,42
+
+# equ | 17 | equ | bằng nhau | equ | aequus | Cái cân thăng bằng. | t-equil@100,60,88
+! Latin *aequus* là bằng, phẳng.
+equal | equ + -al:có tính | bằng → bằng nhau
+= Hai miếng bánh to như nhau, không ai tị.
+~ L. aequalis, from aequus even, equal
+% 1f370@44,60,48 "=@100,72,44 1f370@156,60,48
++ equally
+adequate | ad-:tới + equ + -ate | tới mức bằng với cái cần → đủ
+= Cần mười cái ghế, có đúng mười cái.
+~ L. adaequare: ad to + aequare to make equal, aequus equal
+% |40,40,40,64,#8fb1c9 |120,40,40,64,#2f8a63 -24,40,176,40,3,#d8412f 2705@140,20,26
++ adequately
+equilibrium | equ + -ilibrium | cân (libra) bằng nhau → trạng thái cân bằng
+= Hai đứa trẻ nặng bằng nhau ngồi bập bênh.
+~ L. aequilibrium: aequus equal + libra balance
+% |94,74,12,30,#8a5a2b -24,72,176,72,7,#a8623c 1f467@36,46,38 1f466@164,46,38
+
+# medic | 17 | medic | chữa bệnh | medic | medicus | Bác sĩ khám bệnh. | 1f9d1-200d-2695@70,60,60 1fa7a@146,60,46
+! Latin *medicus* là thầy thuốc. Khác *medi* (ở giữa).
+medical | medic + -al:thuộc về | thuộc về chữa bệnh → (thuộc) y khoa
+= Trường y, giấy khám bệnh, dụng cụ y tế.
+~ LL. medicalis, from L. medicus: belonging to healing
+% 1f3e5@60,58,58 1f489@132,60,46 1fa7b@172,60,30
+medicine | medic + -ine | thứ để chữa bệnh → thuốc; y học
+= Mỗi ngày hai viên sau khi ăn.
+~ L. medicina, from medicus, from mederi to heal
+% 1f48a@66,60,48 1f9f4@130,58,54
++ medication
+
+# thes | 17 | thes, them | đặt xuống | thes, them | tithenai | Đặt viên gạch xuống. | _ 1f9f1@100,84,44<100,24 >150,30,150,80
+! Tiếng Hy Lạp *thesis* là việc đặt xuống. Bạn đặt một ý lên bàn để bảo vệ nó.
+thesis | thes + -is | điều được đặt ra → luận văn, luận điểm
+= Bạn đặt ra một ý, rồi viết trăm trang để bảo vệ nó.
+~ ety: Gr. thesis: a setting down, a placing; later a proposition
+% 1f4d5@66,62,56 1f393@140,54,56
+hypothesis | hypo-:bên dưới + thes + -is | điều đặt ở dưới làm nền để thử → giả thuyết
+= “Nếu cây chết vì thiếu nắng…” Đặt câu này xuống trước, rồi làm thí nghiệm bên trên.
+~ Gr. hypothesis: hypo under + thesis a placing
+% |50,84,100,20,#8d89b8 "Nếu…@100,100,16,#ffffff 1f9ea@100,52,50
+theme | them + -e | điều được đặt ra để nói → chủ đề
+= Tiệc sinh nhật đặt chủ đề “biển”: cái gì cũng xanh.
+~ L. thema, Gr. thema: something laid down
+% 1f382@50,62,46 1f420@106,40,34 1f41a@106,84,32 1f30a@158,60,46
+
+# theor | 17 | theor | ngắm nhìn | theor | theorein | Đôi mắt ngắm bầu trời. | 1f440@64,60,56 1f30c@142,60,58
+! Tiếng Hy Lạp *theoros* là khán giả, người ngắm nhìn. *Theater* (nhà hát) cùng họ. Khác *thesis* (đặt ra).
+theory | theor + -y | điều thấy được khi ngắm kỹ và nghĩ → lý thuyết
+= Ngồi xem quả táo rơi, nghĩ mãi, rồi hiểu vì sao.
+~ ety: Gr. theoria: a looking at, contemplation, from theorein to look at
+% _ 1f333@136,56,76 1f34e@150,86,20<150,40 1f9d1@50,78,42 1f4ad@74,34,40
++ theoretical
+
+# celebr | 17 | celebr | đông người tới, nổi tiếng | celebr | celeber | Đám đông tụ tập ăn mừng. | 1f389@44,50,48 1f465@100,72,50 1f389@156,50,48
+! Latin *celeber* là nơi đông người tới, rồi thành “nổi tiếng”.
+celebrate | celebr + -ate:làm | tụ họp đông → ăn mừng
+= Bánh kem, nến, bạn bè đầy nhà.
+~ L. celebrare: to frequent, to celebrate, from celeber famous
+% 1f382@60,64,56 1f973@136,60,54
++ celebration
+celebrity | celebr + -ity:sự | sự được nhiều người vây quanh → người nổi tiếng
+= Vừa bước xuống xe đã có trăm người chụp hình.
+~ L. celebritas, from celeber famous
+% 1f929@100,64,54 1f4f8@36,60,40 1f4f8@164,60,40 2b50@100,20,26
+
+# phan | 17 | pha, phe, phan | hiện ra | pha, phe, phan | phainein | Mặt trăng hiện dần. | 1f311@30,60,38 1f319@76,60,38 1f313@122,60,38 1f315@168,60,38
+! Tiếng Hy Lạp *phainein* là làm cho hiện ra, cho thấy.
+phase | pha + -se | một dáng hiện ra của mặt trăng → giai đoạn
+= Trăng non, trăng khuyết, trăng tròn: mỗi dáng là một *phase*.
+~ NL. phasis, Gr. phasis, from phainein to make appear
+% 1f319@40,60,44 1f313@100,60,44 1f315@160,60,44
+phenomenon | phe + -nomenon | điều hiện ra trước mắt → hiện tượng
+= Cầu vồng hiện ra sau mưa. Số nhiều là *phenomena*.
+~ Gr. phainomenon, from phainesthai to appear
+% 1f327@40,40,42 1f308@122,60,80
+emphasis | em-:trong + pha + -sis | cho thấy rõ ngay trong lời nói → sự nhấn mạnh
+= “Tôi đã nói là NGÀY MAI!”
+~ Gr. emphasis: en in + phainein to show
+% "ngày@52,70,20 "MAI!@128,76,46,#d8412f
++ emphasize
+fantasy | fan + -tasy | hình hiện ra trong đầu → điều tưởng tượng
+= Bé cưỡi rồng bay qua mái nhà. Chữ ph ở đây viết thành f.
+~ Gr. phantasia, from phainein to show; the same word as fancy
+% 1f9d2@44,78,42 1f4ad@124,48,84 1f409@124,42,46
+
+# techn | 17 | techn | tay nghề | techn | tekhne | Đôi tay khéo léo. | 1f932@66,64,54 1f3fa@138,58,56
+! Tiếng Hy Lạp *tekhne* là tay nghề, sự khéo.
+technical | techn + -ical:thuộc về | thuộc về tay nghề → (thuộc) kỹ thuật
+= Bản vẽ này chỉ người trong nghề mới đọc được.
+~ Gr. tekhnikos, from tekhne art, skill
+% 1f4d0@60,60,52 1f9fe@138,60,50
+technique | techn + -ique | cách làm khéo của người trong nghề → kỹ thuật, cách làm
+= Cùng con dao, người đầu bếp thái mỏng tang.
+~ F. technique, from Gr. tekhne art, skill
+% 1f468-200d-1f373@52,62,54 1f52a@112,60,40 1f955@162,64,44
++ technician | người có tay nghề kỹ thuật
+
+# terror | 17 | terr | làm khiếp sợ | terr | terrere | Khuôn mặt khiếp sợ. | 1f631@100,60,76
+! Latin *terrere* là làm cho sợ. Khác *terra* (đất).
+terror | terr + -or:sự | sự khiếp sợ → nỗi kinh hoàng
+= Tiếng nổ giữa đêm, tim như ngừng đập.
+~ L. terror, akin to terrere to frighten
+% 1f311@40,30,30 1f4a5@66,72,48 1f631@144,62,54
++ terrorism
++ terrorist
+terribly | terr + -ibly:một cách | một cách đáng sợ → vô cùng; tệ hại
+= Ban đầu là “sợ lắm”. Giờ nói *terribly sorry* chỉ là “rất xin lỗi”.
+~ from terrible: L. terribilis, from terrere to frighten
+% 1f647@66,64,56 1f4ac@138,44,54
+
+# cred | 17 | cred | tin | cred | credere | Hai người bắt tay tin nhau. | 1f91d@100,60,76
+! Latin *credere* là tin.
+credit | cred + -it | tin ai đó sẽ trả → tín dụng; công lao
+= Quán quen cho bạn ăn trước, cuối tháng trả. Họ tin bạn.
+~ L. creditum: a loan, from credere to trust, believe
+% 1f4b3@66,60,54 1f91d@142,60,54
+incredible | in-:không + cred + -ible:có thể | không thể tin được → khó tin
+= Cá mà leo cây.
+~ L. incredibilis: in not + credere to believe
+% _ 1f333@72,60,74 1f41f@72,40,34 1f632@150,64,48
++ incredibly
+
+# fall | 17 | fail | đánh lừa, hụt | fail | fallere | Bước hụt chân. | |0,70,70,50,#8a5a3a |130,70,70,50,#8a5a3a 1f938@100,60,40<60,40
+! Latin *fallere* là đánh lừa, làm hụt. *False* (sai, giả) và *fault* (lỗi) cùng họ.
+fail | fail | bị hụt → thất bại; trượt
+= Nhảy qua hố mà hụt.
+~ F. faillir, from L. fallere to deceive
+% 1f4c4@62,60,52 "2/10@138,58,30,#d8412f 1f61e@138,90,34
++ failed
++ failure
+
+# ident | 17 | ident | giống hệt, chính nó | ident | idem | Hai người sinh đôi. | 1f467@66,62,56 1f467@134,62,56
+! Latin *idem* là “chính cái đó”, giống hệt.
+identical | ident + -ical:có tính | giống hệt → giống hệt nhau
+= Hai chị em sinh đôi, mẹ còn nhầm.
+~ F. identique, from LL. identitas, L. idem the same
+% 1f467@50,60,50 "=@100,72,40 1f467@150,60,50
+identity | ident + -ity:sự | sự là chính mình → danh tính
+= Mười năm trước, bây giờ, vẫn là người đó. Tấm thẻ căn cước nói điều ấy.
+~ LL. identitas, from L. idem the same
+% 1faaa@100,60,72
+identify | ident + -ify:làm cho | thấy đúng là người đó → xác định, nhận diện
+= Nhìn vân tay, biết đúng là ai.
+~ F. identifier, from the source of identity: L. idem the same
+% 1f50d@66,60,56 1f9d1@136,62,50
+
+# pari | 17 | par | ngang nhau | par | par | Hai cột cao bằng nhau. | |60,40,30,64,#3b6fb6 |110,40,30,64,#c4483b -40,40,160,40,3,#8d89b8 _
+! Latin *par* là ngang, bằng. *Pair* (một đôi) cùng họ. Khác *parare* (chuẩn bị).
+compare | com-:cùng nhau + par + -e | đặt cạnh nhau xem có ngang không → so sánh
+@ /kəmˈper/ | so sánh | Could you share your measurement method so that we can compare? | Ông có thể chia sẻ phương pháp đo của ông để chúng tôi so sánh không? | 0
+= Hai đứa trẻ đứng sát lưng xem ai cao hơn.
+~ L. comparare: com together + par equal
+% _ 1f466@80,78,46 1f467@122,70,60 -60,40,150,40,3,#d8412f
++ comparison
++ comparative
++ comparator | máy so hình chi tiết với hình mẫu trên màn chiếu
+
+# preci | 17 | preci, prais | giá | preci, prais | pretium | Cái nhãn giá. | 1f3f7@100,60,72
+! Latin *pretium* là giá. *Price* cùng họ.
+precious | preci + -ous:có tính | có giá cao → quý giá
+= Nước giữa sa mạc quý hơn vàng.
+~ L. pretiosus, from pretium price, worth
+% 1f3dc@52,62,58 1f4a7@128,58,40 1f48e@170,60,34
+appreciate | ap-:tới + preci + -ate:làm | định đúng giá → đánh giá cao, biết ơn
+= Bạn thấy hết công sức người ta bỏ ra, và nói cảm ơn.
+~ L. appretiare: ad to + pretium price
+% 1f381@50,62,48 1f64f@106,60,48 2764@156,56,38
+appraiser | ap-:tới + prais + -er:người | người định giá → người đo (trong Gage R&R)
+= Trong GR&R, ba người cùng đo một chi tiết rồi nói ra giá trị của nó.
+~ from appraise, from the source of appreciate: L. ad to + pretium price
+% 1f9d1@30,46,34 1f469@30,94,34 >56,60,84,60 t-caliper@128,60,80
+
+# sci | 17 | sci | biết | sci | scire | Cuốn sách và bộ não. | 1f4d6@66,66,56 1f9e0@140,56,52
+! Latin *scire* là biết. *Scientia* là sự hiểu biết: *science*.
+scientific | sci + -entific:làm ra | làm ra hiểu biết → (thuộc) khoa học
+= Đo, ghi lại, làm lại lần nữa, rồi mới kết luận.
+~ F. scientifique: L. scientia knowledge (from scire to know) + facere to make
+% 1f52c@66,60,58 1f4dd@142,60,50
+conscious | con-:cùng + sci + -ous:có tính | đang biết → tỉnh táo, có ý thức
+= Bác sĩ hỏi: “Anh có biết mình đang ở đâu không?” Biết là đang tỉnh.
+~ L. conscius: con- + scire to know
+% 1f6cf@66,72,58 1f441@140,56,50
++ unconscious
+
+# simil | 17 | simil, simul | giống | simil, simul | similis | Hai chiếc lá gần giống nhau. | 1f343@60,60,56 1f343@140,60,56
+! Latin *similis* là giống. *Same* của tiếng Anh cùng họ xa.
+similar | simil + -ar:có tính | giống → tương tự
+@ /ˈsɪmələr/ | giống, tương tự | His curve looked very similar to the old one. | Đường cong của anh trông rất giống đường cong cũ. | 0
+= Quả cam và quả quýt: gần giống nhau, không phải một.
+~ F. similaire, from L. similis like
+% 1f34a@60,60,58 1f34a@140,64,44
++ similarly
++ similarity
+simulation | simul + -ation:việc | việc làm cho giống thật → sự mô phỏng
+= Phi công tập trong buồng lái giả: hỏng máy cũng không ai bị sao.
+~ L. simulatio, from simulare to make like, from similis like
+% t-sim@100,60,92
+
+# decor | 17 | decor, dec | đẹp, hợp | decor, dec | decus, decere | Hoa và nơ để trang trí. | 1f33c@50,62,56 1f380@112,60,48 1f490@164,64,48
+! Latin *decus* là vẻ đẹp, *decere* là hợp, xứng.
+decorate | decor + -ate:làm | làm cho đẹp → trang trí
+= Treo đèn, dán giấy màu lên cây thông.
+~ L. decorare, from decus ornament
+% 1f332@50,62,62 >86,60,112,60 1f384@150,60,68
++ decoration
+decent | dec + -ent:có tính | hợp, coi được → tử tế; kha khá
+= Không sang, nhưng sạch, gọn, mặc đi đâu cũng được.
+~ L. decens, from decere to be fitting
+% 1f454@66,60,54 1f44c@138,60,48
+
+# para | 17 | para | bên cạnh | para | para | Hai đường ray chạy cạnh nhau. | -20,40,180,40,6,#8d89b8 -20,80,180,80,6,#8d89b8
+! Tiếng Hy Lạp *para* là bên cạnh. *Allos* là cái khác: *parallel* là “cái này cạnh cái kia”.
+parallel | para + -llel | nằm cạnh nhau → song song
+= Hai thanh ray đi cạnh nhau mãi mà không gặp.
+~ ety: Gr. parallelos: para beside + allelois each other
+% 1f6e4@66,60,64 t-para@144,60,72
++ parallelism
+parallax | para + -llax | đổi đi vì nhìn từ bên cạnh → thị sai
+= Đọc kim đồng hồ từ bên cạnh thì thấy lệch một vạch. Nhìn thẳng mới đúng.
+~ ety: Gr. parallaxis change: para beside + allassein to change
+% t-parallax@100,60,92
+
+# histor | 17 | histor | kể lại điều đã biết | histor | historia | Người già kể chuyện. | 1f474@54,62,54 1f4dc@136,60,56
+! Tiếng Hy Lạp *historia* là điều biết được nhờ tìm hỏi, rồi kể lại. *Story* cũng từ đây.
+historic | histor + -ic:thuộc về | đáng được kể mãi → có tính lịch sử
+= Ngày người đầu tiên bước lên Mặt Trăng.
+~ L. historicus, Gr. historikos, from historia
+% 1f469-200d-1f680@60,62,54 1f315@136,56,58
+historical | histor + -ical:thuộc về | thuộc về chuyện đã qua → (thuộc) lịch sử
+= Phim cổ trang, tài liệu cũ: chuyện ngày xưa, không nhất thiết phải quan trọng.
+~ L. historicus, Gr. historikos, from historia
+% 1f3ef@60,60,58 1f4dc@138,60,50
+historian | histor + -ian:người | người tìm và kể lại chuyện xưa → nhà sử học
+= Đọc thư cũ trong kho, ghép lại điều đã xảy ra.
+~ F. historien, from L. historia
+% 1f474@50,62,48 1f50d@100,60,40 1f4dc@152,60,50
+
+# pur | 17 | pur | sạch | pur | purus | Giọt nước trong. | 1f4a7@100,60,72
+! Latin *purus* là sạch.
+pure | pur + -e | sạch, không lẫn gì → nguyên chất
+= Nước cam vắt, không đường, không nước.
+~ F. pur, from L. purus
+% 1f34a@54,60,48 >82,60,106,60 1f4a7@144,60,48
++ purely
+purge | pur + -ge:làm | làm cho sạch → loại bỏ hết
+= Đổi màu nhựa: đẩy hết nhựa cũ ra khỏi nòng. Hàng nghi lỗi cũng bị gom ra hết như thế.
+~ L. purgare: purus pure + agere to make, do
+% 1f4e6@36,60,36 1f4e6@80,60,36 274c@80,60,24 >100,70,136,90 1f5d1@164,86,44
 `);

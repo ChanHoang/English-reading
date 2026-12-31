@@ -253,6 +253,15 @@ if (!only) ['A2', 'B1', 'B2'].forEach(l => {
   const g = rs.filter(r => { const n = r.predict.o.map(o => tx(o).length); return n[r.predict.a || 0] === Math.max(...n); }).length / (rs.length || 1);
   if (g > .5) Wn(l, 'the right guess before the story is the longest option in ' + Math.round(g * 100) + '% of the stories (keep it under 50%)');
 });
+// word roots (v1.17): every word is in the word lists and stands in a story, no word stands twice, and every root has its picture
+if (!only) {
+  const seen = {}; EI.RT.forEach(g => {
+    const id = 'root ' + g.id; if (!(EI.rootPics || {})[g.id]) E(id, 'no picture in data/rootpics.js'); if (!EI.RTP.some(p => p.n === g.part)) E(id, 'part ' + g.part + ' does not exist'); if (!g.vi || !g.latin || !g.cap) E(id, 'meaning, Latin word or caption is missing');
+    g.rows.forEach(r => { if (!r.lit[0]) E(id, r.w + ': no literal meaning'); if (r.ps.filter(p => !p[1] && !/^-|-$/.test(p[0])).length !== 1) E(id, r.w + ': the pieces must hold the root exactly once');
+      const glue = r.ps.map(p => p[0].replace(/[-()]/g, '')).join(''); if (glue !== r.w && r.ps.map(p => p[0].replace(/\([a-z]\)|[-()]/g, '')).join('') !== r.w) E(id, r.w + ': the pieces give “' + glue + '”');
+      [r.w, ...r.ds.map(d => d[0])].forEach(w => { if (seen[w]) E(id, w + ' stands twice (also in ' + seen[w] + ')'); seen[w] = g.id; const es = Object.values(EI.W).filter(e => e.hw === w); if (!es.length) E(id, w + ' is not in the word lists'); else if (!es.some(e => e.sents.length)) E(id, w + ' stands in no story'); if (!g.forms.some(f => w.includes(f))) E(id, w + ' does not hold ' + g.forms.join(' or ')); }); });
+  });
+}
 // films drawn in the page (v1.00): the sentences they speak must still be the sentences of the story
 if (!only) (EI.FILMS || []).forEach(id => {
   const r = EI.rById(id), f = 'data/films/' + id + '.js'; if (!r || !fs.existsSync(path.join(root, f))) { E(id, 'EI.FILMS names it, but the story or ' + f + ' is missing'); return; }

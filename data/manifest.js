@@ -642,7 +642,7 @@ EI.files = [
   'data/themes.js',
   'data/sounds.js',
   'data/phrases.js',
-  'data/family.js', 'data/phrasal.js', 'data/orders.js', 'data/calls.js', 'data/mixups.js',
+  'data/family.js', 'data/roots.js', 'data/rootpics.js', 'data/phrasal.js', 'data/orders.js', 'data/calls.js', 'data/mixups.js',
   'data/numbers.js',
   'data/basic.js',
   'data/senses.js',

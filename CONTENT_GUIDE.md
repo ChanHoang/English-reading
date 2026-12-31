@@ -253,6 +253,12 @@ Chỉ làm khi chủ dự án yêu cầu. Hợp với bài có máy móc, địa
 - Địa chỉ web, biển hiệu trong phim phải là chữ chung (`www. • • • •`), không phải một trang hay công ty có thật.
 - Thêm mã bài vào `EI.FILMS` (`js/core.js`). Xem thử ở 390 và 2.500 px. Sau đó chạy `node tools/film-index.js`.
 
+## 4f. Gốc từ (`data/roots.js`, `data/rootpics.js`, từ v1.17)
+
+- Chỉ dùng từ đã có trong bộ từ và trong bài đọc. Tra từ điển từ nguyên trước khi thêm; không chắc thì bỏ. Không bịa mẹo nhớ rồi gọi là gốc từ.
+- Dòng từ: `từ | mảnh + mảnh | nghĩa đen → nghĩa nay`. Mảnh có dấu hai chấm là tiền tố hoặc hậu tố kèm nghĩa **trong chính từ đó** (re- của report là “về”, không phải “lại”); mảnh không có dấu hai chấm và không có gạch nối là gốc, mỗi từ đúng một. Dòng `+` là từ phái sinh, dòng `x` là từ dễ nhầm và lý do.
+- Mỗi gốc một hình 200 × 120 trong `rootpics.js`; phần chuyển động nằm trong nhóm `rm`, vị trí đứng yên là lúc động tác đã xong.
+
 ## 5. File ngữ pháp — `data/grammar-<level>.js`
 
 ```js

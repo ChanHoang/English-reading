@@ -1735,3 +1735,16 @@ Chủ dự án yêu cầu: vào web phải đăng nhập bằng tài khoản đ�
 - Bảng “Who is learning” đặt ngay dưới chuyện của hôm nay: chuyện đang đọc, số chuyện của cấp, số từ đang ôn, số ngày học trong 7 ngày, lần học gần nhất. Xếp theo ID, không xếp hạng, không thi đua. Người chưa đặt tên thì chỉ hiện ID.
 - Settings: đặt tên hiển thị, đổi mật khẩu (ít nhất 6 ký tự, các máy khác phải đăng nhập lại), đăng xuất. Thẻ mã đồng bộ ẩn khi đã đăng nhập.
 - “Erase all progress” khi đã đăng nhập xóa cả tiến độ trên mạng: tài khoản nhận mã đồng bộ mới.
+
+## §198 · v1.17 · Gốc từ (Word roots), 2026-12-31
+
+Chủ dự án gửi một bài kiểu TikTok về gốc *spect*, hỏi có chính xác không, xem lộ trình thử rồi yêu cầu làm cả năm đợt một lần.
+
+- **31 gốc Latin, 295 từ**, tất cả đã có trong bộ từ và đứng trong bài đọc; không thêm từ mới. Dữ liệu `data/roots.js`, hình `data/rootpics.js` (31 hình vẽ riêng cho web). Mở từ Vocabulary → Word roots; không nằm trên Today.
+- **Thứ tự năm phần**: gốc dễ hình dung → làm và chuyển động → việc của bàn tay → vị trí, hướng → các gốc viết giống nhau (cid cắt / cid rơi, cur chạy / cur chăm lo) để cuối.
+- **Câu trước, tách từ sau**: mỗi từ hiện trong một câu của chuyện (ưu tiên chuyện đã đọc, đúng nghĩa trong bộ từ); bấm “Take it apart” mới thấy tiền tố + gốc, nghĩa đen → nghĩa nay. Không câu hỏi, không chấm điểm.
+- Từ B2 gập lại tới khi người học đã xong một bài B2.
+- Bảng nghĩa khi đọc, trang của từ và ô xem nhanh có dòng “Word root”, kèm các từ cùng gốc đã mở (`S.roots`, gộp được giữa các máy).
+- **Từ chỉ giống mặt chữ bị loại và được giải thích** ở “Not this root” (perform, opportunity, captain, divide…). Từ không chắc nguồn gốc thì không đưa vào. Đối chiếu với Etymonline các từ dễ sai: resign, entertain, maintain, educate, compose/propose/purpose, inventory, opportunity, deserve, captain, provide, advise, interview, succeed, expect, suspect, commit, decide, perform.
+- Hình chuyển động một lần từ lúc bắt đầu tới lúc xong động tác, bấm vào thì chạy lại; máy đặt “giảm chuyển động” thì đứng yên.
+- `tools/check-content.js` kiểm: từ có trong bộ từ và trong chuyện, không từ nào hai lần, các mảnh ghép lại đúng thành từ, gốc nào cũng có hình.

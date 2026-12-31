@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v1.16';
+EI.VERSION = 'v1.17';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -83,6 +83,14 @@ EI.FA = []; EI.FV = {}; EI.families = (txt, vi) => {
   txt.trim().split('\n').forEach(l => { const [id, title, ft, end, how, x, y] = l.split(' | ').map(t => t.replace(/\s*\|?$/, '').trim()), [f, t] = (ft || '').split(' '); EI.FA.push({ id, title, from: f || '', to: t || '', re: end && end !== '-' ? new RegExp(end) : null, vi: how, x: x ? [x, y] : null }); });
   vi.split(/;(?! )/).forEach(l => { const i = l.indexOf('='); EI.FV[l.slice(0, i)] = l.slice(i + 1); });
 };
+EI.RTP = []; EI.RT = []; EI.rootPics = {}; EI.roots = (parts, txt) => {   // word roots (data/roots.js): rows { w, ps: [[piece, meaning]], lit: [literal, …, today], ds: [[word, why]] }
+  EI.RTP = parts.trim().split('\n').map(l => { const [n, title, vi] = cells(l); return { n: +n, title, vi }; });
+  EI.RT = txt.trim().split(/\n\s*\n/).map(b => { const ls = b.split('\n'), [id, part, root, vi, forms, latin, cap] = cells(ls[0].slice(2)), g = { id, part: +part, root, vi, forms: forms.split(', '), latin, cap, note: '', rows: [], no: [] };
+    ls.slice(1).forEach(l => { const t = l.slice(2); if (/^! /.test(l)) g.note = t; else if (/^x /.test(l)) g.no.push(cells(t)); else if (/^\+ /.test(l)) g.rows[g.rows.length - 1].ds = t.split(/, (?=[a-z]+(?:$|:|, [a-z]))/).map(x => { const i = x.indexOf(':'); return i < 0 ? [x.trim(), ''] : [x.slice(0, i).trim(), x.slice(i + 1).trim()]; });
+      else { const [w, ps, lit] = cells(l), at = ps.split(' + ').map(x => { const i = x.indexOf(':'); return i < 0 ? [x, ''] : [x.slice(0, i), x.slice(i + 1)]; }); g.rows.push({ w, ps: at, lit: lit.split(' → '), ds: [] }); } });
+    return g; });
+};
+let RTW = null; EI.rootOf = hw => { if (!RTW) { RTW = {}; EI.RT.forEach(g => g.rows.forEach(r => [r.w, ...r.ds.map(d => d[0])].forEach(w => { RTW[w] = { g, r }; }))); } return RTW[String(hw || '').toLowerCase()] || null; };
 EI.MX = []; EI.mixups = txt => blocks(txt).forEach(([hd, ls]) => { const ws = hd.split(' · '), g = { id: ws.join('-').replace(/[^a-z]+/g, '-'), title: hd, ws, vi: '', items: [], x: null };
   ls.forEach(l => { if (l[0] === '!') g.vi = l.slice(1).trim(); else if (/^x /.test(l)) g.x = cells(l.slice(2)); else { const [f, use, ex, vi, no] = cells(l), fs = f.split(',').map(x => x.trim()); g.items.push({ w: fs[0], fs, use, ex, vi, no: no === '-' }); } }); EI.MX.push(g); });
 EI.mixOf = id => EI.MX.find(g => g.id === id); EI.mixFor = hw => EI.MX.filter(g => g.ws.includes(hw));
@@ -238,7 +246,7 @@ EI.blank = () => ({
   v: 1, created: EI.today(), lastExport: null, lastKind: null,
   settings: { theme: 'sepia', paper: 1, fs: 1, cap: 20, replayKey: 'Alt+R', keys: null, seek: 5, voice: '', vsrc: 'ai', rate: 1, hl: true,
     topics: { history: 2, science: 1, engineering: 1, nature: 1, body: 1, space: 1, life: 1, work: 1, travel: 1, food: 1, culture: 1, sport: 1, language: 1 } },
-  words: {}, gq: {}, lessons: {}, gram: {}, days: {}, errors: [], facts: [], sentences: [], scanned: {}, scores: {}, mine: {}, gstat: {}, skip: {}, trail: {}, calls: {}, slips: {}, own: {},
+  words: {}, gq: {}, lessons: {}, gram: {}, days: {}, errors: [], facts: [], sentences: [], scanned: {}, scores: {}, mine: {}, gstat: {}, skip: {}, trail: {}, calls: {}, slips: {}, own: {}, roots: {},
   cur: { v: 'today' }
 });
 EI.load = () => {
@@ -1164,6 +1172,7 @@ EI.importState = (o, mode) => {
   Object.assign(S.scanned, inc.scanned || {});
   S.mine = S.mine || {}; for (const k in inc.mine || {}) { const a = S.mine[k], b = inc.mine[k]; if (!a || more(b, a)) S.mine[k] = b; }
   S.own = S.own || {}; for (const k in inc.own || {}) { const a = S.own[k], b = inc.own[k]; if (!a || more(b, a)) S.own[k] = b; }
+  S.roots = S.roots || {}; for (const k in inc.roots || {}) S.roots[k] = [...new Set([...(S.roots[k] || []), ...inc.roots[k]])];   // word roots: the words opened on either device
   S.skip = S.skip || {}; for (const k in inc.skip || {}) { const a = S.skip[k], b = inc.skip[k]; if (!a || b[1] > a[1]) S.skip[k] = b; }
   S.gstat = S.gstat || {}; for (const k in inc.gstat || {}) { const a = S.gstat[k], b = inc.gstat[k]; if (!a || b.n > a.n) S.gstat[k] = b; }
   S.calls = S.calls || {}; for (const k in inc.calls || {}) if (!S.calls[k] || inc.calls[k] > S.calls[k]) S.calls[k] = inc.calls[k];

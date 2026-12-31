@@ -250,6 +250,8 @@ Chỉ làm khi chủ dự án yêu cầu. Hợp với bài có máy móc, địa
 - Từ v1.13 bộ đồ dùng chung có thêm: `horse`, `cat`, `cart`, `door`, `folk` (một hàng người khác nhau), `inC` (hình trong vòng tròn), `bg` (nền chuyển màu), `big` và `num` (chữ lớn, số lớn), `NT` (kiểu chữ số cho `tag`).
 - **Không dùng `X.filter`**: Safari không hỗ trợ, và máy khác vẽ chậm gấp nhiều lần. Muốn thành đen trắng thì phủ màu xám với `globalCompositeOperation = 'saturation'`.
 - Vẽ kín cả khung hình ở mọi cảnh; chỗ không tô sẽ lộ hình của cảnh trước. Nhãn chữ không che mặt người.
+- Đồ vật theo đúng thời của chuyện (chuyện năm 1985 không có điện thoại thông minh). Người ngồi hoặc đứng sau bàn: đặt chân ở khoảng y = 870, mặt bàn ở y = 660, để không giống đứng trên bàn.
+- Biểu đồ chỉ ghi số có trong bài. Bài không có số thì chỉ vẽ dài hơn, ngắn hơn.
 - Địa chỉ web, biển hiệu trong phim phải là chữ chung (`www. • • • •`), không phải một trang hay công ty có thật.
 - Thêm mã bài vào `EI.FILMS` (`js/core.js`). Xem thử ở 390 và 2.500 px. Sau đó chạy `node tools/film-index.js`.
 

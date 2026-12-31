@@ -1816,3 +1816,15 @@ Chủ dự án yêu cầu “làm phần 2 và 3” của lộ trình phim. Đ�
 - Đồ vật theo đúng thời của chuyện: điện thoại bàn cho năm 1985, tủ đá có khối đá cho đầu thế kỷ 20.
 - Công cụ ghép phim báo lỗi ngay khi gọi tên một hình không có trong bộ đồ dùng chung.
 - Kiểm thử chặn: 40 phim đầu phải đủ mọi câu.
+
+## §204 · v1.23 · Phim đủ cả bài, đợt 3: a2-p1-44 … 54 và a2-p2-01 … 09, 2027-01-01
+
+Phần sau của yêu cầu “làm phần 2 và 3” (§203).
+
+- **60 trên 95 phim giờ đọc và vẽ đủ mọi câu của bài**: xong toàn bộ phim của A2 · Pass 1, và chín phim đầu của Pass 2. 20 phim mới dài 261–329 giây.
+- **Người còn sống chỉ vẽ từ phía sau**: Keith Jarrett, Vera Brandes, Muhammad Yunus, Art Fry (sửa cả các cảnh cũ), Erica Morley, Daniel Robert, Ellen Cushman, và hai nhân vật của tờ vé số.
+- **Chuyện buồn vẽ trung tính**: nạn đói 1974 là cái bát không và ruộng khô, cái chết của nhân vật là bia mộ hoặc ngày trên lịch.
+- **Không vẽ bản đồ Việt Nam** ở câu về chuyến bay Hà Nội – TP. Hồ Chí Minh: chỉ hai thành phố và đường bay.
+- Biểu đồ trong phim chỉ dùng số có trong bài. Chỗ bài không có số thì dùng thanh dài, thanh ngắn, không ghi số.
+- Tạp chí, nhãn hàng, quảng cáo trong phim là tên chung (*Fashion*, *BUY COLA!*).
+- Kiểm thử chặn: 60 phim đầu phải đủ mọi câu. Còn đợt 4 (`a2-p2-10` … `29`) và đợt 5 (`a2-p2-30` … `45`), chờ chủ dự án yêu cầu.

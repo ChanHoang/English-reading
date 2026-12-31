@@ -304,3 +304,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v1.20** (2026-12-31): Word roots có hai lối vào: English parts (536 từ ghép, tiền tố và đuôi tiếng Anh, 46 nhóm) và Latin roots (thêm 24 gốc mới, từ 474 lên 799 từ); bấm từ khi đọc thấy cách ghép của khoảng 1.200 từ trong bộ từ (`DECISIONS.md` §201).
 - **v1.21** (2027-01-01): Word roots phủ xong bộ từ: thêm 128 gốc có trang riêng (tất cả 183) và sáu trang gom các gốc chỉ có một, hai từ; 1.861 trên 3.212 từ (58%) có cách ghép, nguồn gốc và hình; danh sách gốc xếp thành từng phần đóng mở (`DECISIONS.md` §202).
 - **v1.22** (2027-01-01): thêm hai mươi phim A2 (`a2-p1-23` … `a2-p1-42`) kể đủ cả bài, từng câu một; 40 trên 95 phim đã đủ (`DECISIONS.md` §203).
+- **v1.23** (2027-01-01): thêm hai mươi phim A2 (`a2-p1-44` … `54`, `a2-p2-01` … `09`) kể đủ cả bài; 60 trên 95 phim đã đủ (`DECISIONS.md` §204). Còn 35 phim, hai đợt.

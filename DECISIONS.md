@@ -1785,7 +1785,7 @@ Chủ dự án duyệt đợt 1 và 2 của `PLAN-GOC-TU.md`.
 - **Trang Word roots có hai lối**: *English parts* (mở mặc định) và *Latin roots*. Từ ghép và đuôi tiếng Anh dùng toàn từ đã biết nên đi trước.
 - **Đợt 1: 536 từ trong 46 nhóm** (`data/parts.js`, hàm `EI.wordParts`): từ ghép xếp theo từ chung (*work*, *line*, *time*…), phần đứng trước, đuôi. Mỗi từ: các phần kèm nghĩa → nghĩa ghép → nghĩa ngày nay; lời giải thích chỉ viết khi hai phần chưa nói đủ. Hình, câu, tiếng lấy từ bộ từ. Quy tắc chính tả (bỏ e, y thành i, viết đôi) do ứng dụng tự nói.
 - **Bỏ 6 từ của đợt 1**: *lazy, worry, enhance* (nguồn gốc không chắc hoặc không phải từ ghép), *necessary, necessity* (gốc không còn thấy), *cloth* (từ đơn). *Understand* có trong *understanding* nhưng nói rõ là đừng cố ghép.
-- **Đợt 2: 24 gốc mới, và bù từ cho 18 gốc cũ**; Latin roots từ 474 lên 799 từ, 419 từ chính. Mỗi từ chính có hình riêng, cách nhớ và dòng nguồn. 24 hình gốc mới vẽ riêng cho web.
+- **Đợt 2: 24 gốc mới, và bù từ cho 19 gốc cũ**; Latin roots từ 474 lên 799 từ, 419 từ chính. Mỗi từ chính có hình riêng, cách nhớ và dòng nguồn. 24 hình gốc mới vẽ riêng cho web.
 - **Không đưa vào**: *industry, industrial* (từ điển ghi nguồn gốc không chắc); *recover, recovery* không phải *re-* + *cover* mà từ *recuperare*, ghi ở “Not this root” của *cover*.
 - *deadline*, *downtown*, *dashboard*, *undertake*, *undergo*, *outfit*, *workshop*, *abroad*, *responsible*, *finance*, *histogram*, *apology* tra thêm ở Etymonline. Liên hệ giữa *deadline* và trại tù thời Nội chiến chỉ là “có thể”, nên viết như vậy.
 - Trang đã gọi tên `EI.parts` cho các file phần của chuyện, nên hàm mới tên là `EI.wordParts`.

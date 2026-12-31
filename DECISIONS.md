@@ -1748,3 +1748,15 @@ Chủ dự án gửi một bài kiểu TikTok về gốc *spect*, hỏi có chí
 - **Từ chỉ giống mặt chữ bị loại và được giải thích** ở “Not this root” (perform, opportunity, captain, divide…). Từ không chắc nguồn gốc thì không đưa vào. Đối chiếu với Etymonline các từ dễ sai: resign, entertain, maintain, educate, compose/propose/purpose, inventory, opportunity, deserve, captain, provide, advise, interview, succeed, expect, suspect, commit, decide, perform.
 - Hình chuyển động một lần từ lúc bắt đầu tới lúc xong động tác, bấm vào thì chạy lại; máy đặt “giảm chuyển động” thì đứng yên.
 - `tools/check-content.js` kiểm: từ có trong bộ từ và trong chuyện, không từ nào hai lần, các mảnh ghép lại đúng thành từ, gốc nào cũng có hình.
+
+## §199 · v1.18 · Viết lại Word roots, 2026-12-31
+
+Chủ dự án xem v1.17 và nêu năm lỗi: không giải thích vì sao *sup-* là “từ dưới lên”, *ex-* là “ra”; *port* cũng là “cảng”; mỗi gốc chỉ có một hình, từng từ không có; thiếu nhiều từ (ví dụ *pressing*); giải thích tối nghĩa (*pro-* + *duc* sao lại thành “sản xuất”). Cả năm đều đúng.
+
+- **Mỗi từ được giải thích theo bốn bước**: Ghép lại (nghĩa đen) → Hình dung (một tình huống cụ thể nối nghĩa đen với nghĩa nay) → Nên nghĩa là → Trong từ điển. Mũi tên “nghĩa đen → nghĩa nay” của v1.17 bỏ mất bước giữa, nên đọc không hiểu.
+- **Tiền tố được giải thích ngay dưới từ**: dạng gốc (*sup-* chính là *sub-*), vì sao viết khác, nghĩa, một từ quen làm bằng chứng (*subway*). Có trang Prefixes gom 35 tiền tố với mọi từ dùng nó.
+- **Mỗi gốc có phần “Vì sao … là …?”** và câu trả lời cho điều dễ thắc mắc: *port* cảng (portus) / mang (portare), *vent*, *captain*, *perform*, *cid*, *cur*, *serve*.
+- **258 từ chính đều có cảnh riêng** (dòng `%` trong `data/roots.js`, ghép từ `img/w` bằng `EI.rootScene`), mũi tên cam là hướng của tiền tố hoặc của gốc; 216 từ phái sinh có hình nhỏ.
+- **Từ 295 lên 474 từ.** Quét từ điển Webster 1913 (GCIDE) trên toàn bộ từ của web để tìm từ bị sót (promote, tent, component, unexpected, occupy…). Thêm cả từ ngoài bộ từ (pressing, compress, inspect, portable, scissors…): các từ này có phiên âm, nghĩa, câu và tiếng riêng, nhưng không vào lịch ôn. Bỏ quy tắc “chỉ dùng từ trong bài đọc” của §198.
+- **Nguồn gốc**: mọi từ chính đã đối chiếu với GCIDE hoặc Etymonline; từ phái sinh theo từ chính của nó. *face*, *fashion*, *necessary* không đưa vào vì nguồn gốc hoặc nghĩa chưa rõ.
+- Từ ngoài bộ từ đọc bằng câu trong chuyện nếu có, không thì câu tự viết, ưu tiên cảnh ở xưởng.

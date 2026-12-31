@@ -47,4 +47,21 @@
     serv: '#ece9f6|' + G('#c9c3dd') + F('M108 74h56v30h-56z', '#a8623c') + F('M108 74q0 -18 28 -18t28 18z', '#c47a48') + R(108, 72, 56, 5, '#d9a11e') + R(130, 72, 12, 14, '#f1c84b', 2) + C(136, 79, 2, I) + P(66, 104, { a: [14, 6], b: [-5, 18], c: '#8a2f3a' }) + F('M56 37q0 -17 11 -17t11 17z', '#8d89b8') + L('M82 104V18', '#6d4022', 3.5) + F('M82 8l5 14h-10z', '#8d89b8') + M(L('M94 40h14', I, 2.5) + F('M101 40v5', I) + L('M108 40v6', I, 2) + R(102, 46, 12, 15, '#f1c84b', 2) + L('M102 46h12v15h-12z', I, 1.8) + C(108, 54, 16, '#fff3bd', ' opacity=".45"'), '--x:-3px;--o:0'),
     dict: '#f0f0fd|' + G() + P(48, 104, { a: [16, 8], b: [-5, 18], c: '#2f8a63' }) + '<g transform="translate(74 52)">' + M(F('M0 4L20 -14V-34q0 -8 8 -8H104q8 0 8 8V8q0 8 -8 8H28q-8 0 -8 -8V2z', '#fff') + L('M0 4L20 -14V-34q0 -8 8 -8H104q8 0 8 8V8q0 8 -8 8H28q-8 0 -8 -8V2z', I, 2.6) + L('M34 -26h62M34 -13h50M34 0h58', '#8d89b8', 4), '--sx:.1;--sy:.1') + '</g>'
   };
+  // The picture of one word (the "%" lines of data/roots.js). Signs, divided by spaces, on a canvas of 200 × 120:
+  //   _ the ground   ~x,y,w water   |x,y,w,h,color a block   [x,y,w,h a dashed frame   -x1,y1,x2,y2,width,color a line   >x1,y1,x2,y2 the orange arrow
+  //   "text@x,y,size,color (a "_" is a space)   name@x,y,size[,r angle][<x0,y0] a picture of img/w with its middle at x,y; it moves there from x0,y0
+  const n = t => t.split(',').map(Number), A = '#ea6a12';
+  EI.rootScene = t => t.split(' ').map(q => {
+    const c = q[0], a = q.slice(1);
+    if (q === '_') return R(0, 104, 200, 16, '#cfe3bf');
+    if (c === '~') { const [x, y, w] = n(a); return R(x, y, w, 120 - y, '#8cc4dd'); }
+    if (c === '|') { const v = a.split(','); return R(v[0], v[1], v[2], v[3], v[4], 2); }
+    if (c === '[') { const [x, y, w, h] = n(a); return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="4" fill="#fff" fill-opacity=".45" stroke="#7d78a8" stroke-width="2.4" stroke-dasharray="6 5"/>'; }
+    if (c === '-') { const v = a.split(','); return L('M' + v[0] + ' ' + v[1] + 'L' + v[2] + ' ' + v[3], v[5], v[4]); }
+    if (c === '>') { const [x, y, X, Y] = n(a), d = Math.hypot(X - x, Y - y), ux = (X - x) / d, uy = (Y - y) / d, h = Math.min(11, d * .45), bx = X - ux * h, by = Y - uy * h, w = h * .72; return L('M' + x + ' ' + y + 'L' + (X - ux * h * .8).toFixed(1) + ' ' + (Y - uy * h * .8).toFixed(1), A, 5.5) + F('M' + X + ' ' + Y + 'L' + (bx - uy * w).toFixed(1) + ' ' + (by + ux * w).toFixed(1) + 'L' + (bx + uy * w).toFixed(1) + ' ' + (by - ux * w).toFixed(1) + 'z', A); }
+    const i = q.indexOf('@'), nm = q.slice(0, i), [at, from] = q.slice(i + 1).split('<'), v = at.split(',');
+    if (c === '"') return '<text x="' + v[0] + '" y="' + v[1] + '" text-anchor="middle" font-size="' + v[2] + '" font-weight="700" fill="' + (v[3] || I) + '" font-family="inherit">' + nm.slice(1).replace(/_/g, ' ') + '</text>';
+    const x = +v[0], y = +v[1], s = +v[2], im = '<image href="img/w/' + nm + '.svg?v=' + EI.picV + '" x="' + (x - s / 2) + '" y="' + (y - s / 2) + '" width="' + s + '" height="' + s + '"' + (v[3] ? ' transform="rotate(' + v[3].slice(1) + ' ' + x + ' ' + y + ')"' : '') + '/>';
+    if (!from) return im; const [fx, fy] = n(from); return M(im, '--x:' + (fx - x) + 'px;--y:' + (fy - y) + 'px');
+  }).join('');
 })();

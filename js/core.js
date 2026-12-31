@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v1.19';
+EI.VERSION = 'v1.20';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -94,6 +94,14 @@ EI.RTP = []; EI.RPX = []; EI.RT = []; EI.rootPics = {}; EI.roots = (parts, pre, 
       else if (k === '* ') { const [w, ipa, v, why, en, evi, pic] = cells(t); r.ds.push({ w, why, x: Object.assign(ex(w, [ipa, v, en, evi]), { pic }) }); }
       else { const [w, ps, lit] = cells(l); g.rows.push({ w, ps: ps.split(' + ').map(x => { const i = x.indexOf(':'); return i < 0 ? [x, ''] : [x.slice(0, i), x.slice(i + 1)]; }), lit: lit.split(' → '), how: '', src: '', pic: '', x: null, ds: [] }); } });
     return g; });
+};
+// word parts in English (data/parts.js): the same groups and rows as the Latin roots, with en: 1; a piece without a meaning is the part the group is about; pp = pictures of the pieces
+EI.PP = {}; EI.wordParts = (pics, txt) => {
+  pics.trim().split(/\s+/).forEach(x => { const i = x.indexOf('='); EI.PP[x.slice(0, i)] = x.slice(i + 1); });
+  txt.trim().split(/\n\s*\n/).forEach(b => { const ls = b.split('\n'), [id, part, root, vi, pic] = cells(ls[0].slice(2)), g = { en: 1, id, part: +part, root, vi, gpic: pic, forms: [], note: '', qs: [], rows: [], no: [] };
+    ls.slice(1).forEach(l => { if (l.startsWith('! ')) { g.note = l.slice(2); return; } const [w, ps, lit, how] = cells(l), li = lit.split(' → ');
+      g.rows.push({ w, ps: ps.split(' + ').map(x => { const i = x.indexOf(':'); return i < 0 ? [x.trim(), ''] : [x.slice(0, i).trim(), x.slice(i + 1).trim()]; }), lit: li[0] === li[1] ? [li[1]] : li, how: how || '', src: '', pic: '', x: null, ds: [] }); });
+    EI.RT.push(g); });
 };
 let RTW = null; EI.rootOf = hw => { if (!RTW) { RTW = {}; EI.RT.forEach(g => g.rows.forEach(r => [r.w, ...r.ds.map(d => d.w)].forEach(w => { RTW[w] = { g, r }; }))); } return RTW[String(hw || '').toLowerCase()] || null; };
 EI.rootPre = p => { const t = p[0]; if (!/^[a-z]+-$/.test(t)) return null; return EI.RPX.find(x => (x.id === 'no') === /^không$/.test(p[1]) && x.sp.includes(t)) || null; };   // the prefix behind a piece: "sup-" → sub-

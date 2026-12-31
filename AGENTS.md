@@ -21,6 +21,7 @@ data/themes.js                                    từ điển hình: từ xếp
 data/sounds.js, data/phrases.js                    âm người Việt hay sai; câu mẫu cho email công việc
 data/mixups.js, data/numbers.js                   từ hay nhầm; cách nói con số (DECISIONS.md §71)
 data/family.js                                    kiểu đổi từ (decide → decision); cặp từ lấy từ ô family của bộ từ (§86)
+data/roots.js, data/rootpics.js, data/parts.js    gốc từ Latin và hình; từ ghép, tiền tố, đuôi tiếng Anh (CONTENT_GUIDE 4f)
 data/calls.js                                     Practice a call: các cuộc nói chuyện tưởng tượng (§87)
 data/phrasal.js                                   cụm từ (give up, in front of) hiện ra khi bấm một từ trong cụm (§101)
 data/basic.js, data/mail.js                       nghĩa của từ cơ bản; cụm từ và email mẫu cho Read an email (DECISIONS.md §79)

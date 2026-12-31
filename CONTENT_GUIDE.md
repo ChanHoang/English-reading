@@ -263,6 +263,7 @@ Chỉ làm khi chủ dự án yêu cầu. Hợp với bài có máy móc, địa
 - Hình (`%`) phải vẽ đúng tình huống của dòng `=`; mũi tên cam chỉ hướng. Kiểm bằng mắt trước khi đăng.
 - Tra từ điển từ nguyên trước khi thêm (GCIDE, Etymonline); không chắc thì bỏ. Không bịa mẹo nhớ rồi gọi là gốc từ.
 - Từ không có trong bộ từ của web dùng dòng `@` (từ chính) hoặc `*` (từ phái sinh), tự có phiên âm kiểu Mỹ, nghĩa, câu, bản dịch và hình.
+- **Từ ghép và đuôi tiếng Anh** ở `data/parts.js` (từ v1.20), cách viết ghi ở đầu file. Mọi từ phải có trong bộ từ. Mỗi phần có nghĩa tiếng Việt; phần của nhóm thì để trống nghĩa. Chỉ viết lời giải thích khi hai phần chưa nói đủ. Từ mà hai phần không dẫn tới nghĩa (*understand*) thì nói thẳng.
 
 ## 5. File ngữ pháp — `data/grammar-<level>.js`
 

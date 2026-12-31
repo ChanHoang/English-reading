@@ -1,4 +1,4 @@
-/* Word roots (Vocabulary → Word roots; DECISIONS.md §198–200).
+/* Word roots (Vocabulary → Word roots; DECISIONS.md §198–201; word parts in English are in data/parts.js).
    EI.roots(parts of the path, prefixes, roots). A prefix: id | spellings | meaning | a word the learner knows: why | L + picture.
    In the roots text (one root = one block, blocks are divided by an empty line):
      # id | part of the path | root | meaning (Vietnamese) | its spellings | the Latin word | what the picture shows
@@ -16,35 +16,40 @@ EI.roots(`
 2 | Làm và chuyển động | Xây, kéo, chuyển động, đến, đánh dấu, căng.
 3 | Gửi, cầm, đặt, mang | Những việc của bàn tay.
 4 | Đi, quay, đứng, đóng | Vị trí và hướng đi.
-5 | Những gốc trông giống nhau | Hai gốc “cid” và hai gốc “cur” viết giống nhau nhưng nghĩa khác. Học sau cùng.
+5 | Những gốc trông giống nhau | Hai gốc “cid” và hai gốc “cur” viết giống nhau nhưng nghĩa khác.
+9 | Đứng, bước, làm, dùng | Mười hai gốc có rất nhiều từ thường gặp.
+10 | Lời nói, con người, số phần | Vài gốc ở đây là tiếng Hy Lạp.
+6 | Hai từ ghép lại | Hai từ ngắn thành một từ dài.
+7 | Phần nhỏ đứng trước | un-, re-, a- và vài phần khác.
+8 | Đuôi đứng sau | Đuôi cho biết từ đó là người, việc, tính chất hay cách làm.
 `, `
-re | re- | quay về, lùi lại, làm lại | return: quay trở về | L1f3e0
+re | re- r- | quay về, lùi lại, làm lại | return: quay trở về | L1f3e0
 ex | ex- e- ef- es- | ra ngoài | exit: lối đi ra | Lo-exit
-in | in- im- | vào trong, lên trên | in the box: ở trong hộp | L1f4e5
+in | in- im- en- em- | vào trong, lên trên | in the box: ở trong hộp | L1f4e5
 no | in- un- non- | không | incorrect: không đúng | L274c
 sub | sub- sup- suf- suc- sus- su- sou- | ở dưới, từ dưới lên | subway: đường tàu nằm dưới mặt đất | L1f687
 trans | trans- | sang bên kia | translate: chuyển sang tiếng khác | L1f309
 pro | pro- pur- por- | ra phía trước | progress: tiến lên phía trước | L23e9
 per | per- | xuyên qua, trọn vẹn | permanent: ở lại suốt, vĩnh viễn | L1f309
-ad | ad- ac- af- ap- as- at- a- | tới, về phía | add: đặt thêm vào | L2795
+ad | ad- ac- af- ag- ap- as- at- a- | tới, về phía | add: đặt thêm vào | L2795
 de | de- | xuống, rời ra | decrease: giảm xuống | L2b07
-con | con- com- co- | cùng nhau; gom hết lại nên cũng là “hẳn” | connect: nối lại với nhau | L1f517
+con | con- com- co- col- cor- | cùng nhau; gom hết lại nên cũng là “hẳn” | connect: nối lại với nhau | L1f517
 intro | intro- | vào bên trong | intro: đoạn dẫn vào một bài hát | L1f6aa
 ob | ob- op- of- oc- o- | ngay trước mặt, chặn lại | obstacle: vật đứng chắn trước mặt | L1f6a7
-inter | inter- enter- | ở giữa, lẫn nhau | international: giữa các nước với nhau | L1f91d
+inter | inter- enter- intel- | ở giữa, lẫn nhau | international: giữa các nước với nhau | L1f91d
 super | super- sur- | ở trên | superman: người ở trên mức người thường | L1f9b8
 dis | dis- dif- di- | ra xa, ra nhiều phía | distance: khoảng cách giữa hai thứ đứng xa nhau | L2194
 ab | abs- ab- | rời khỏi | absent: vắng mặt, đang ở chỗ khác | L1f6b6
 pre | pre- | trước | preview: xem trước | L1f51c
 post | post- | sau | p.m. = post meridiem: sau buổi trưa | L1f307
-ante | ante- an- | trước | a.m. = ante meridiem: trước buổi trưa | L1f305
+ante | ante- an- anti- | trước | a.m. = ante meridiem: trước buổi trưa | L1f305
 auto | auto- | tự mình | automatic: tự động | L1f916
 manu | manu- main- mani- | bàn tay | manual: làm bằng tay | L270b
 uni | uni- | một | unit: một đơn vị | Ln-1
 contro | contro- contra- | ngược lại | contrast: trái ngược nhau | L1f500
 se | se- | tách khỏi, không có | separate: tách riêng ra | L2702
 tele | tele- | ở xa | telephone: nói chuyện từ xa | L1f4de
-ver | ver- | thật | very: ban đầu nghĩa là “thật” | L2705
+ver | ver- veri- | thật | very: ban đầu nghĩa là “thật” | L2705
 satis | satis- | đủ | satisfied: thấy đủ, hài lòng | L1f60c
 bene | bene- | tốt | beneficial: có lợi | L1f44d
 anni | anni- | năm | annual: hằng năm | L1f4c5
@@ -54,7 +59,28 @@ certi | certi- | chắc chắn | certain: chắc chắn | L2714
 parti | parti- | phần | part: một phần | L1f9e9
 pesti | pesti- | sâu bọ gây hại | pest: con vật gây hại | L1f41b
 plat | plat- | phẳng | plate: cái đĩa phẳng | L1f37d
-ju | ju- | luật | just: đúng luật, công bằng | L2696
+ju | ju- justi- | luật | just: đúng luật, công bằng | L2696
+circum | circum- | xung quanh | circle: vòng tròn | L2b55
+multi | multi- | nhiều | multimedia: nhiều loại phương tiện | Ln-4
+du | du- | hai | duo: nhóm hai người | Ln-2
+sy | sy- | cùng nhau | synchronize: làm cho chạy cùng lúc | L1f91d
+dia | dia- | xuyên qua, ngang qua | diameter: đường đo xuyên qua tâm | Lt-dia
+apo | apo- | rời khỏi | apostrophe: dấu cho biết một chữ đã bị bỏ đi | L1f6b6
+ana | ana- | theo, dựa theo | analogy: so theo điểm giống nhau | L1f4c8
+bio | bio- | sự sống | bio: tiểu sử, viết về cuộc đời một người | L1f33f
+techno | techno- | tay nghề, kỹ thuật | tech: công nghệ | L1f916
+psycho | psycho- | tâm trí | psychiatrist: bác sĩ tâm thần | L1f9e0
+metro | metro- | đo | meter: cái đồng hồ đo | L1f4cf
+photo | photo- | ánh sáng | photo: ảnh, hình do ánh sáng vẽ ra | L1f4f7
+histo | histo- | vật dựng đứng | histogram: biểu đồ cột đứng | Lt-hist
+quali | quali- | như thế nào | quality: chất lượng, thứ đó như thế nào | L2705
+noti | noti- | được biết | notice: thấy, để ý tới | L1f514
+classi | classi- | nhóm, hạng | class: một lớp | L1f4c1
+clari | clari- | trong, rõ | clear: trong, rõ | L1f48e
+modi | modi- | mức, khuôn khổ | mode: kiểu, chế độ | L1f39b
+terri | terri- | sợ | terror: nỗi kinh hoàng | L1f631
+magni | magni- | lớn | magnify: phóng to | L1f50d
+arti | arti- | tay nghề | art: nghệ thuật, tay nghề | L1f3a8
 `, `
 # port | 1 | port | mang | port | portare | Một người mang chiếc hộp đi từ chỗ này sang chỗ khác.
 ! Trong tiếng Latin, *portare* nghĩa là mang, vác. Người khuân vác ở ga trong tiếng Anh vẫn gọi là *porter*.
@@ -92,6 +118,10 @@ portable | port + -able:có thể | có thể mang theo → xách tay, di độn
 = Máy tính để bàn thì phải để yên một chỗ. Máy tính xách tay thì mang theo được, nên gọi là *portable*.
 ~ L. portabilis, from portare: to carry
 % _ 1f6b6@74,74,52 1f4bb@112,82,32 >126,50,176,50
+rapport | r-:lại, về + ap-:tới + port | mang tới mang lui cho nhau → sự hòa hợp, thân thiện
+= Bạn mang chuyện của mình tới, người kia mang chuyện của họ lại. Trao qua trao lại như vậy thì hai người thành thân.
+~ F. rapporter: to bring again or back; re- + L. apportare to bring
+% _ 1f9d1@40,70,44 1f468@160,70,44 1f4ac@40,30,28 1f4ac@160,30,28 >66,58,134,58 >134,80,66,80
 x portion, proportion | thuộc một gốc khác, nghĩa là “phần”.
 
 # spect | 1 | spect | nhìn | spect, spec, pect, spic, spis | specere | Một người đứng nhìn con thuyền ở xa.
@@ -142,6 +172,9 @@ specific | spec + -ific:làm thành | làm thành một loại riêng → cụ t
 ~ L. species a particular sort + facere to make
 % 1f7e0@40,62,34 1f7e0@84,62,34 1f7e2@128,62,34 1f7e0@172,62,34 >128,14,128,38
 + species | những con vật có cùng dáng vẻ thì là một loài
++ specifically
++ specify | -ify là làm cho: ghi cho rõ từng điều
++ specification | việc ghi rõ từng điều; ở xưởng gọi tắt là *spec*
 specimen | spec + -imen:vật | vật đưa ra để nhìn → mẫu vật
 @ /ˈspesɪmən/ | mẫu vật, mẫu thử | We cut the specimen and looked at it under a microscope. | Chúng tôi cắt mẫu thử và xem nó dưới kính hiển vi. | 2
 = Người ta lấy ra một miếng nhỏ để nhìn kỹ dưới kính hiển vi. Miếng đó là mẫu vật.
@@ -151,6 +184,19 @@ despite | de-:xuống + spit(e) | nhìn xuống, coi thường → bất chấp,
 = Trời mưa nhưng bạn nhìn xuống cơn mưa, coi nó không đáng gì, và vẫn đi. Bất chấp mưa: *despite the rain*.
 ~ L. despicere: to look down upon
 % 1f327@100,32,54 _ 1f6b6@100,82,42<60,82 >126,82,170,82
+speculate | spec + -ulate | nhìn từ trạm canh → suy đoán
+= Lính trên chòi canh thấy bụi bay ở xa, chưa thấy rõ ai, nên đoán: có thể là quân địch. Nhìn chưa rõ rồi đoán là *speculate*.
+~ L. speculari: to spy out, from specula a lookout, specere to look
+% _ |40,50,34,54,#a8623c 1f9d1@57,36,30 1f32b@156,84,44 2753@156,46,30 >78,40,128,66
++ speculation
+special | spec + -ial:thuộc về | thuộc một loại riêng, nhìn là thấy khác → đặc biệt
+@ /ˈspeʃl/ | đặc biệt | But some families have a box of old silver for special days. | Nhưng vài gia đình có một hộp đồ bạc cũ cho những ngày đặc biệt. | 0
+= Trong một rổ trứng trắng có một quả vàng. Nhìn vào là thấy nó thuộc loại khác.
+~ L. specialis, from species: a particular sort; specere to look
+% 1f95a@44,70,38 1f95a@80,70,38 1f95a@152,70,38 1f31f@116,68,44 >116,14,116,40
++ especially
++ specialist | -ist là người: người giỏi riêng một việc
++ specialize | -ize là làm thành: chỉ làm riêng một việc
 
 # press | 1 | press | ép, ấn | press | premere | Tấm ép đi xuống, ấn hình ngôi sao vào khối đất.
 ! Từ này dễ nhớ vì *press* đứng một mình đã nghĩa là ấn: *press the button* (bấm nút). Latin là *premere*.
@@ -204,6 +250,7 @@ produce | pro-:ra phía trước + duc(e) | đưa ra phía trước → sản xu
 * product | /ˈprɑːdʌkt/ | sản phẩm | thứ đã được đưa ra | It was not a stupid idea, but it never became a product. | Đó không phải ý tưởng ngớ ngẩn, nhưng nó không bao giờ thành sản phẩm. | 1f4e6
 + production
 * productive | /prəˈdʌktɪv/ | năng suất, làm được nhiều |  | The question was reasonable and practical: does better lighting make workers more productive? | Câu hỏi hợp lý và thiết thực: ánh sáng tốt hơn có làm công nhân năng suất hơn không? | 1f4c8
++ reproducibility | re- lại + produce tạo ra + -ibility khả năng: người khác đo lại có ra cùng kết quả không
 introduce | intro-:vào trong + duc(e) | dẫn vào trong → giới thiệu
 @ /ˌɪntrəˈduːs/ | giới thiệu; đưa vào dùng | The University of Warwick notes that you may need to introduce yourself differently to a recruiter, a classmate or a teacher. | Đại học Warwick lưu ý rằng bạn có thể cần giới thiệu bản thân khác nhau với một chuyên viên tuyển dụng, một bạn học hay một giáo viên. | 0
 = Bạn dẫn một người mới vào phòng và nói tên người đó cho mọi người. Dẫn một người vào nhóm là giới thiệu.
@@ -221,6 +268,8 @@ education | e-:ra + duc + -ation:việc | nuôi dạy, dẫn dắt một đứa 
 ~ L. educare: to bring up a child; related to educere, to lead out
 % 1f469-200d-1f3eb@48,64,56 1f9d2@104,80,40<84,80 1f393@168,46,46 >118,56,146,46
 + educate | Latin *educare* là nuôi dạy một đứa trẻ, cùng họ với *educere*, “dẫn ra”
++ educated
++ educational
 conduct | con-:cùng + duct | dẫn đi cùng nhau → tiến hành, điều hành
 = Người chỉ huy dẫn cả nhóm làm cùng một việc, từ đầu tới cuối. Tiến hành một cuộc khảo sát cũng vậy: dẫn nó đi cho tới khi xong.
 ~ L. conducere: to bring together, lead
@@ -351,6 +400,10 @@ survey | sur-:từ trên + vey | nhìn bao quát từ trên → khảo sát
 = Đứng trên cao nhìn bao quát cả vùng, rồi ghi lại. Khảo sát ý kiến cũng là nhìn bao quát nhiều người.
 ~ OF. surveoir: sur over + L. videre to see
 % 1f681@52,26,46 |0,86,200,34,#cfe3bf 1f3d8@120,78,56 1f333@176,80,36 >64,48,104,70
+visa | vis + -a | tờ giấy đã được xem → thị thực
+= Nhân viên đại sứ quán xem hộ chiếu của bạn, thấy ổn thì đóng dấu “đã xem”. Dấu đó là *visa*.
+~ F. visa, from L. visus: seen; videre to see
+% 1f4d8@116,64,66 2705@134,82,30<170,30 1f440@38,54,42 >64,58,84,60
 x divide | thuộc một gốc khác, nghĩa là “chia”.
 
 # struct | 2 | struct | xây, chồng lên | struct, stroy, stru | struere | Cần cẩu đặt viên gạch cuối lên bức tường.
@@ -447,6 +500,7 @@ move | mov(e) | làm cho đổi chỗ → di chuyển
 + movement
 * movie | /ˈmuːvi/ | phim | hình biết chuyển động | At home, you just push a button to watch a movie. | Ở nhà, bạn chỉ cần bấm nút là xem được phim. | 1f3ac
 + motion
++ moving | câu chuyện làm lòng mình “động”, nên là cảm động
 remove | re-:ra xa + mov(e) | dời ra xa → lấy đi, loại bỏ
 = Có vật cản ở giữa đường, bạn dời nó ra chỗ khác. Lấy nó đi khỏi chỗ cũ là loại bỏ.
 ~ L. removere: re back, away + movere to move
@@ -476,10 +530,16 @@ motivation | mot + -iv(e) + -ation:việc | thứ làm mình chuyển động �
 ~ parts: from motive, L. movere: to move
 % 1f3c3@56,72,50<30,72 1f3af@160,56,52 >84,56,128,56
 * motive | /ˈmoʊtɪv/ | động cơ, lý do làm việc gì |  | The police do not know his motive. | Cảnh sát không biết động cơ của anh ta. | 1f575
++ motivate
++ motivated
 mobile | mob + -ile:dễ | dễ di chuyển → di động
 = Điện thoại bàn bị buộc vào dây. Điện thoại di động thì đi đâu cũng mang theo được.
 ~ L. mobilis, from movere: to move
 % _ 1f6b6@70,76,48 1f4f1@110,58,30 1f4f6@150,44,34 >118,90,172,90
+momentum | mo + -mentum:cái làm cho | sức đang chuyển động → đà
+= Quả bóng đang lăn xuống dốc khó dừng lại, vì nó có đà. Một dự án đang chạy tốt cũng có đà.
+~ L. momentum: movement, from movere to move
+% -20,40,150,104,5,#8a6a3a -150,104,190,104,5,#8a6a3a 26bd@120,74,34<40,34 >60,28,118,52
 
 # vent | 2 | vent | đến | ven, vent | venire | Một người đi đến trước cửa nhà.
 ! Latin *venire* nghĩa là đến. *Venue* là nơi mọi người đến dự sự kiện.
@@ -531,6 +591,10 @@ revenue | re-:về + ven + -ue | tiền quay về → doanh thu
 = Bạn bỏ tiền làm hàng rồi bán. Tiền từ khách quay về với bạn: đó là doanh thu.
 ~ F. revenir, L. revenire: to return
 % 1f3ea@52,66,58 1f4b5@120,54,36<176,54 1f4b5@120,86,36<176,86 >180,24,96,24
+venue | ven + -ue | nơi mọi người đến → địa điểm tổ chức
+= Vé ghi giờ và chỗ. Chỗ mà ai cũng phải đến là *venue*.
+~ F. venue: a coming, arrival; from venir, L. venire to come
+% _ 1f3df@140,68,64 1f6b6@36,80,40<14,80 1f6b6@66,80,40<40,80 >34,40,96,40
 
 # sign | 2 | sign | dấu | sign | signum | Con dấu để lại một dấu trên tờ giấy.
 ! Latin *signum* nghĩa là dấu, ký hiệu. *Sign* đứng một mình vẫn giữ đúng nghĩa đó. Trong *sign*, *design*, *resign* chữ g không đọc.
@@ -552,6 +616,7 @@ assign | as-:cho + sign | đánh dấu tên ai vào việc → giao việc
 ~ L. assignare: ad to + signare to mark out
 % 1f4cb@66,60,72 1f9d1-200d-1f527@158,64,54 >96,50,130,56
 + assignment
++ assignable | gán được cho một nguyên nhân cụ thể
 resign | re-:ngược lại + sign | đánh dấu ngược lại để hủy → từ chức
 = Người La Mã ghi một dấu vào sổ, rồi ghi dấu ngược lại để hủy khoản đó. Bạn hủy việc giữ chức của mình: từ chức.
 ~ L. resignare: to unseal, annul, give up
@@ -644,12 +709,14 @@ promise | pro-:ra trước + mis(e) | gửi lời ra trước → hứa
 = Việc chưa làm, nhưng bạn đưa lời ra trước: “Mai tôi sẽ gửi.” Lời đi trước việc là lời hứa.
 ~ L. promittere: to put forth, promise
 % 1f5e3@40,60,48 1f91e@98,46,40 1f4c5@160,60,48 >66,88,132,88
++ promising | như đang hứa một điều tốt sắp tới
 commit | com-:cùng, hẳn + mit | giao hẳn vào tay ai → cam kết; phạm (lỗi)
 = Bạn giao hẳn một việc cho ai, hoặc giao hẳn thời gian của mình cho một việc, không rút lại nữa: cam kết. Nghĩa “phạm tội, phạm lỗi” đã có từ tiếng Latin.
 ~ L. committere: to connect, to entrust
 % 1f91d@100,62,72 >34,30,72,50 >166,30,128,50
 + commitment
 + commission | việc được gửi gắm, giao phó
++ committee | nhóm người được giao một việc
 transmit | trans-:sang bên kia + mit | gửi sang bên kia → truyền
 = Đài phát ở bên này gửi sóng sang máy thu ở bên kia. Bệnh truyền từ người này sang người kia cũng vậy.
 ~ L. transmittere: trans across + mittere to send
@@ -722,15 +789,26 @@ capacity | cap + -acity:mức | mức cầm được → sức chứa, năng l�
 ~ L. capax, from capere: to take, hold
 % 1f964@54,64,56 o-gauge@146,64,62
 + capable | cầm được việc, nên có khả năng làm
++ capability | cầm nổi việc gì thì có năng lực làm việc đó
 occupy | oc-:trùm lên + cup(y) | cầm lấy chỗ → chiếm
 = Bạn đặt túi lên ghế, người khác không ngồi được nữa. Giữ lấy chỗ là chiếm chỗ.
 ~ L. occupare: ob over + a word akin to capere, to take
 % 1fa91@76,64,64 1f392@80,48,34<80,14 1f6ab@158,60,44
++ occupation | quân chiếm một nước; việc chiếm hết thời gian của bạn là nghề nghiệp
 participate | parti-:phần + cip + -ate | cầm lấy một phần → tham gia
 = Cái bánh chia thành nhiều phần, bạn cầm lấy một phần. Nhận một phần việc với mọi người là tham gia.
 ~ L. participare: pars a part + capere to take
 % 1f355@60,62,56 1f64b@150,64,60 >116,48,88,54
 + participant | người cầm một phần
++ participation
+anticipate | anti-:trước + cip + -ate | cầm lấy trước → lường trước
+= Trời còn nắng mà bạn đã cầm sẵn cái ô. Bạn nghĩ trước việc sẽ xảy ra và chuẩn bị trước.
+~ L. anticipare: ante before + capere to take
+% 1f9cd@50,72,54 2602@84,56,40 1f327@158,40,50 >104,62,132,50
+recipe | re-:nhận lấy + cip(e) | “hãy lấy…” → công thức nấu ăn
+= Đơn thuốc ngày xưa bắt đầu bằng chữ *Recipe*: “Hãy lấy…”, rồi liệt kê các vị thuốc. Công thức nấu ăn cũng bắt đầu như thế: lấy hai quả trứng, một cốc bột.
+~ L. recipe: take! (imperative of recipere, to take)
+% 1f4dc@50,62,60 1f95a@112,40,28 1f95b@142,40,28 1f9c8@128,78,28 >80,62,102,62
 
 # tain | 3 | tain, ten | giữ | tain, ten, tin | tenere | Một người giữ chặt sợi dây dắt chó.
 ! Latin *tenere* nghĩa là giữ, nắm chặt. *Tenant* là người giữ nhà (người thuê).
@@ -741,6 +819,7 @@ contain | con-:cùng nhau + tain | giữ chung bên trong → chứa
 % 1fad9@100,60,88 1f36c@90,74,20 1f36c@110,80,20 1f36c@100,60,20
 + container
 + content | thứ được giữ bên trong: nội dung
++ containment | giữ lỗi lại một chỗ, không cho lan ra
 continue | con-:liền nhau + tin + -ue | giữ cho liền nhau → tiếp tục
 = Đường kẻ không bị đứt, đoạn này nối liền đoạn kia. Không để đứt giữa chừng là tiếp tục.
 ~ L. continuare: to connect, from continere to hold together
@@ -851,8 +930,13 @@ disposable | dis-:ra chỗ khác + pos + -able:có thể | có thể đem bỏ �
 = Cốc giấy uống xong thì đặt vào thùng rác, không rửa để dùng lại.
 ~ F. disposer: dis apart + poser to place
 % 1f964@52,46,40<30,30 1f5d1@140,70,64 >80,46,112,50
++ disposition | đặt lô hàng lỗi đi đâu: sửa, trả lại hay bỏ
+pose | pos(e) | đặt mình vào một tư thế → tạo dáng; gây ra
+= Chụp ảnh thì bạn đặt tay, đặt chân cho đẹp. *Pose a risk* là “đặt” một rủi ro ra trước mặt người khác.
+~ F. poser: to place, put
+% _ 1f483@66,68,56 1f4f7@148,66,44 >126,60,96,60
 
-# fer | 3 | fer | mang, đưa | fer | ferre | Hai người cùng khiêng một chiếc giỏ.
+# fer | 3 | fer | mang, đưa | fer, lat | ferre | Hai người cùng khiêng một chiếc giỏ.
 ! Latin *ferre* cũng nghĩa là mang, gần giống *port*. Khác nhau: *port* thường là mang đồ vật, còn *fer* hay là đưa ý, đưa tin, đưa việc.
 offer | of-:tới trước mặt + fer | đưa tới trước mặt ai → mời, đề nghị
 = Bạn bưng đĩa bánh tới trước mặt khách: “Mời anh.” Đưa tới cho người ta chọn nhận hay không là mời.
@@ -898,6 +982,20 @@ fertile | fer + -tile:có thể | mang được hoa trái → màu mỡ
 = Đất tốt thì cây mang đầy quả. Đất “mang” được nhiều là đất màu mỡ.
 ~ L. fertilis, from ferre: to bear, produce
 % |0,90,200,30,#8a5a3a 1f33d@50,68,46 1f345@100,72,42 1f96c@150,72,44
+relate | re-:lại + lat(e) | mang trở lại với nhau → liên hệ, liên kết
+= *Lat* là dạng quá khứ của *fer*: hai chữ khác nhau nhưng cùng một động từ Latin. *Refer* là mang ý trở lại, *relate* là mang hai thứ lại gần nhau để thấy mối liên hệ.
+~ L. relatus, past form of referre: re back + ferre to bear, bring
+% 1f9e9@50,60,44<24,60 1f9e9@112,60,44 1f517@81,28,28 >140,60,176,60
++ related
++ relation
++ relationship
++ relative | người có liên hệ máu mủ với mình
++ relatively | đặt cạnh thứ khác mà so, chứ không tính riêng một mình
+translate | trans-:sang bên kia + lat(e) | mang sang bên kia → dịch
+= Bạn cầm một ý ở bên tiếng Anh, mang sang bên tiếng Việt. Ý vẫn vậy, chỉ đổi chỗ ở.
+~ L. translatus, past form of transferre: trans across + ferre to carry
+% [8,34,70,56 [122,34,70,56 "Hello@43,68,18 "Xin_chào@157,68,15 >84,62,116,62
++ translation
 
 # form | 3 | form | hình dạng | form | forma | Khuôn cắt để lại những ngôi sao cùng một hình.
 ! Latin *forma* là hình dạng, khuôn. *Form* đứng một mình cũng nghĩa là hình dạng, dạng.
@@ -931,6 +1029,8 @@ conform | con-:cùng + form | cùng một hình với mẫu → đúng yêu cầ
 ~ L. conformare: con together + formare to form
 % 2b50@52,60,46 2b50@148,60,46 1f7f0@100,60,30 2705@100,98,24
 * nonconformity | /ˌnɑːnkənˈfɔːrməti/ | sự không phù hợp, lỗi không đạt | non- là “không” | Write every nonconformity in the report. | Hãy ghi mọi điểm không phù hợp vào báo cáo. | 274c
++ conformance
++ nonconforming | non- là “không”: không cùng hình với mẫu, tức là NG
 inform | in-:vào + form | tạo hình trong đầu người khác → thông báo, cho biết
 = Bạn kể chuyện, trong đầu người nghe hiện dần hình ảnh. Đưa điều mình biết vào đầu người khác là thông báo.
 ~ L. informare: in + formare to form, shape
@@ -960,6 +1060,7 @@ succeed | suc-:theo sau + ceed | đi tiếp ngay sau, đi được tới nơi �
 % _ 1f6b6@70,78,46<26,78 1f3c6@154,64,54 >94,52,128,52
 * success | /səkˈses/ | sự thành công | việc đi được tới nơi | It was an enormous success, and people bought millions of pieces. | Đó là một thành công rất lớn, và người ta đã mua hàng triệu chiếc. | 1f3c6
 + successful
++ successfully
 process | pro-:về phía trước + cess | đi tới từng bước → quy trình, quá trình
 = Từ nguyên liệu tới thành phẩm phải qua bước 1, bước 2, bước 3. Các bước đi tới như thế là quy trình.
 ~ L. procedere: pro forward + cedere to go
@@ -1123,6 +1224,7 @@ expense | ex-:ra + pens(e) | cân tiền ra trả → chi phí
 ~ L. expendere: to weigh out, pay out
 % 2696@68,62,68 1fa99@152,62,34<104,62 >116,28,170,28
 + pension | khoản tiền được cân ra trả đều: lương hưu
++ spending | *spend* là *expend* rụng mất đầu, cũng là “cân tiền ra trả”
 
 # clud | 4 | clud, clos | đóng | clud, clus, clos | claudere | Cánh cửa đóng lại.
 ! Latin *claudere* nghĩa là đóng. *Close* là chính từ này đi qua tiếng Pháp.
@@ -1235,6 +1337,7 @@ satisfaction | satis-:đủ + fact + -ion:trạng thái | làm cho đủ → s�
 ~ L. satisfacere: satis enough + facere to do
 % 1f35a@52,70,50 1f60c@146,60,60
 + satisfy
++ satisfied
 efficient | ef-:ra + fic + -ient | làm ra được kết quả → hiệu quả, đỡ tốn
 = Cùng một cục pin, đèn này sáng mười giờ, đèn kia chỉ năm giờ. Làm ra nhiều mà tốn ít là *efficient*.
 ~ L. efficere: to effect, bring about
@@ -1251,10 +1354,78 @@ benefit | bene-:tốt + fit | việc làm điều tốt → lợi ích
 = Ngủ đủ làm điều tốt cho bạn: khỏe hơn, nhớ lâu hơn. Mỗi điều tốt như vậy là một lợi ích.
 ~ L. benefactum: bene well + facere to do
 % 1f634@50,62,54 1f4aa@146,62,56 >82,60,112,60
++ beneficial
 certificate | certi-:chắc chắn + fic + -ate | thứ làm cho chắc chắn → giấy chứng nhận
 = Nói miệng thì chưa chắc. Có tờ giấy đóng dấu thì ai cũng tin: nó làm cho điều đó thành chắc chắn.
 ~ LL. certificare: to make certain
 % 1f4dc@92,58,76 1f3c5@144,84,42
++ certify | -fy là “làm cho”: làm cho chắc chắn bằng giấy tờ
+facility | fac + -ility:sự | làm cho dễ → cơ sở, tiện ích
+= Latin *facilis* là “dễ làm”. Có phòng tập, có máy thì việc tập dễ hơn. Những thứ được dựng lên để việc dễ làm gọi là *facilities*.
+~ L. facilitas, from facilis easy (easy to do); facere to do
+% _ 1f3e2@100,62,70 1f6b0@38,78,32 1f3cb@164,78,34
++ facilitator | người làm cho cuộc họp chạy dễ hơn
+difficulty | dif-:ngược với + fic + -ulty | không dễ làm → khó khăn
+= Ngược với *facilis* (dễ làm). Việc gì làm mãi không xong thì là khó khăn.
+~ L. difficultas: dis- not + facilis easy to do
+% _ 1f9d7@58,60,62 26f0@144,64,76 1f4a6@92,28,20
+proficient | pro-:tiến lên + fic + -ient | làm và tiến lên → thành thạo
+= Làm lần đầu thì chậm. Làm mãi, mỗi lần khá hơn một chút, tới lúc thành thạo.
+~ L. proficere: pro forward + facere to do; to go forward, make progress
+% |20,84,34,20,#8fb1c9 |62,66,34,38,#7a9fc0 |104,48,34,56,#5a7fb8 1f9d1-200d-1f527@121,26,38<38,62 2b50@168,30,28
+official | of:công việc + fic + -ial | thuộc về công việc được giao → chính thức
+= Latin *officium* là công việc, bổn phận phải làm. Giấy có dấu của người đang làm bổn phận thì là giấy chính thức.
+~ L. officium: a duty, for opificium, ops help + facere to do
+% 1f3db@52,60,56 1f4c4@140,60,58 2705@158,82,26 >84,60,108,60
++ officer | người giữ một công việc nhà nước
+artificial | arti-:tay nghề + fic + -ial | do tay nghề làm ra → nhân tạo
+= Hoa thật mọc từ đất. Hoa giả do người thợ khéo tay làm ra.
+~ L. artificialis, from artificium: ars art, skill + facere to make
+% 1f337@50,62,48 "thật@50,106,13 1f337@150,58,48 2699@176,34,22 "người_làm@150,106,13 -100,20,100,100,2,#8d89b8
+magnificent | magni-:lớn + fic + -ent | làm nên điều lớn → tráng lệ
+= Đứng trước một lâu đài khổng lồ, bạn ngước lên: người ta đã làm nên một thứ thật lớn.
+~ L. magnificus: magnus great + facere to do, make
+% _ 1f3f0@112,54,84 1f9cd@30,86,34 >42,64,64,40
+defeat | de-:gỡ bỏ + feat | làm cho hỏng việc người khác → đánh bại
+= *Feat* là dạng tiếng Pháp của *fact*, “làm”. Đối thủ dựng lên kế hoạch gì, bạn gỡ bỏ hết cái đó. Vậy là họ thua.
+~ OF. desfaire: to undo; L. dis- + facere to do
+% 265f@128,76,42,r80 265f@66,62,52 >84,44,120,56
+qualify | quali-:như thế nào + f(y) | làm cho thành người như thế → đủ điều kiện
+= Đuôi *-fy* cũng là *fact*: “làm cho thành”. Bạn học, thi, có chứng chỉ: những việc đó làm bạn thành người đúng yêu cầu.
+~ LL. qualificare: L. qualis of what kind + facere to make
+% 1f9d1@40,68,50 1f393@154,62,54 1f4dd@98,40,32 >66,72,124,72
++ qualified
++ qualification
+verify | veri-:thật + f(y) | làm cho chắc là thật → xác minh
+= Có người nói lô hàng đạt. Bạn đo lại một lần để chắc điều đó là thật.
+~ LL. verificare: L. verus true + facere to make
+% t-caliper@70,64,72 1f4e6@136,72,42 2705@166,34,30
++ verification
++ verifiable
+notify | noti-:biết + f(y) | làm cho người ta biết → thông báo
+= Máy hỏng, bạn nhắn cho trưởng ca. Từ lúc đó ông ấy biết chuyện.
+~ L. notificare: notus known + facere to make
+% 1f9d1@36,72,48 1f4f1@94,58,36 1f514@156,46,44<120,46 >112,74,146,74
+classify | classi-:nhóm + f(y) | làm thành từng nhóm → phân loại
+= Một thùng táo và cam lẫn lộn. Bạn xếp táo một bên, cam một bên.
+~ L. classis class + facere to make
+% [16,48,72,52 [112,48,72,52 1f34e@36,74,26 1f34e@66,74,26 1f34a@132,74,26 1f34a@162,74,26 >92,20,58,42 >108,20,142,42
+clarify | clari-:trong, rõ + f(y) | làm cho trong → làm rõ
+= Nước đục thì không thấy đáy. Lắng cho trong thì thấy hết. Email khó hiểu, viết lại cho rõ cũng là *clarify*.
+~ L. clarificare: clarus clear + facere to make
+% 1f32b@48,60,58 1f48e@150,60,48 >82,60,118,60
+justify | justi-:đúng, công bằng + f(y) | làm cho thành đúng → chứng minh là hợp lý
+= Sếp hỏi vì sao mua máy đắt. Bạn đưa số liệu cho thấy việc đó là đúng.
+~ L. justificare: justus just + facere to make
+% 2696@64,58,60 1f4b0@112,82,26 1f4ca@148,56,42 2714@176,24,24
+modify | modi-:mức, khuôn khổ + f(y) | làm cho vào đúng mức → sửa đổi
+= Khuôn ra chi tiết hơi to. Bạn mài khuôn một chút cho về đúng mức.
+~ L. modificare: modus limit, measure + facere to make
+% t-mold@66,62,66 1f527@124,44,40 t-tol@160,78,40
+terrify | terri-:sợ + f(y) | làm cho sợ → làm khiếp sợ
+= *Terror* là nỗi sợ lớn. Con ma nhảy ra làm bạn sợ đứng tim.
+~ L. terrificare: terrere to frighten + facere to make
+% 1f47b@56,56,56 1f631@146,62,54 >86,56,116,58
 x face, fashion | *fashion* cùng gốc “làm” nhưng nghĩa đã đi quá xa; *face* (khuôn mặt) thì từ điển chưa thống nhất. Vì vậy không xếp vào đây.
 
 # cid | 5 | cid, cis | cắt | cid, cis | caedere | Chiếc kéo cắt đôi tờ giấy.
@@ -1333,6 +1504,10 @@ cascade | cas(c) + -ade | nước rơi từng tầng → thác; lan theo chuỗi
 = Nước rơi từ bậc này xuống bậc kia, bậc kia xuống bậc nữa.
 ~ It. cascata, from cascare: to fall
 % |10,26,54,94,#8d89b8 |64,54,54,66,#9d99c2 |118,82,72,38,#b9b5da 1f4a7@66,30,24<66,14 1f4a7@120,58,24<120,40 1f4a7@176,64,24<176,44
+casual | cas + -ual:có tính | rơi vào lúc nào thì hay lúc đó → tùy tiện, bình thường
+= Buổi hẹn trang trọng thì có lịch, có áo vest. Gặp nhau tình cờ thì mặc gì cũng được. *Casual* là kiểu “tình cờ mà có”.
+~ L. casualis, from casus: a fall, accident; cadere to fall
+% _ 1f455@62,60,46 1f45f@112,84,32 2615@150,60,38
 
 # cur | 5 | cur | chạy | cur, curr, cour, corr | currere | Một người đang chạy.
 ! Latin *currere* nghĩa là chạy. *Courier* (người đưa hàng) và *corridor* (hành lang) cũng từ gốc này.
@@ -1390,6 +1565,9 @@ sure | sur(e) | không phải lo → chắc chắn
 ~ OF. seur, L. securus: without care
 % 1f642@70,62,60 1f44d@140,62,54
 + assure | nói cho người ta hết lo: cam đoan
++ surely
++ ensure | en- là “làm cho”: làm cho chắc
++ insurance | mua để chắc rằng có người trả tiền khi gặp nạn
 accurate | ac-:vào + cur + -ate | làm với sự chăm lo → chính xác
 = Bạn đo cẩn thận, kiểm tra lại từng số. Vì chăm chút nên kết quả đúng.
 ~ L. accurare: ad + curare to take care of
@@ -1471,8 +1649,746 @@ indicate | in-:vào + dic + -ate | nói bằng cách chỉ vào → chỉ ra, ch
 = Kim đồng hồ chỉ vào số 3: nó “nói” cho bạn biết mấy giờ. Chỉ cho người ta thấy là *indicate*.
 ~ L. indicare: in + dicare to proclaim, to point out
 % t-gauge@120,60,70 1f449@46,60,44<24,60
++ indication
++ index | ngón tay trỏ là *index finger*; bảng chỉ mục chỉ cho bạn trang nào
 judge | ju-:luật + dg(e) | người nói luật → thẩm phán; đánh giá
 = Ai đúng ai sai thì nghe người nói luật. Từ nghĩa đó, *judge* còn là đánh giá.
 ~ L. judex: jus law + dicare to say, pronounce
 % 1f469-200d-2696@66,62,66 2696@142,62,56
++ judgment
+condition | con-:cùng + dit + -ion:điều | điều hai bên cùng nói ra → điều kiện; tình trạng
+= Trước khi ký, hai bên ngồi lại nói: “Tôi bán, với điều kiện anh trả trước.” Điều cùng nói ra đó là *condition*.
+~ L. condicio: agreement; con with + a root akin to dicere to say
+% 1f9d1@36,70,46 1f468@164,70,46 1f4c4@100,72,38 1f4ac@66,34,26 1f4ac@134,34,26
+
+# sta | 9 | sta | đứng | sta, stat, stan, stit, stin, ste | stare | Một cái cột đứng yên giữa gió.
+! Latin *stare* nghĩa là đứng, cùng họ với *stand* trong tiếng Anh. Đây là gốc có nhiều từ nhất trong bộ từ của bạn: thấy *sta* thì nghĩ tới thứ gì đó đứng, đứng yên, hoặc được dựng lên.
+? Sao có từ viết là stit? | *Stit* trong *institute* là *sta* bị đổi nguyên âm khi đứng sau tiền tố. Nghĩa vẫn là “dựng cho đứng”.
+stable | sta + -ble:có thể | đứng vững được → ổn định, vững chắc
+= Cái ghế bốn chân đứng trên nền phẳng thì không lung lay.
+~ L. stabilis: firm, from stare to stand
+% _ 1fa91@100,68,66 2705@156,40,30
+state | stat(e) | cách mà mọi thứ đang đứng → trạng thái; nhà nước; nêu ra
+= Bạn hỏi “tình hình đang đứng ở đâu?” để biết trạng thái. Một nước tự đứng được là một *state*. *State a fact* là dựng sự thật lên cho mọi người thấy.
+~ L. status: a standing, position; from stare to stand
+% _ 1f3db@110,58,70 1f6a9@46,56,44
+statue | stat + -ue | vật dựng cho đứng → bức tượng
+= Người thật đi lại. Bức tượng thì đứng mãi một chỗ.
+~ L. statua, from stare to stand
+% _ 1f5fd@100,58,86
+status | stat + -us | chỗ đang đứng → địa vị; tình trạng
+= Trên bậc thang của công ty, bạn đang đứng ở bậc nào? Đơn hàng đang đứng ở bước nào? Cả hai đều là *status*.
+~ L. status: a standing, position; from stare to stand
+% |20,84,40,20,#8fb1c9 |62,66,40,38,#7a9fc0 |104,46,40,58,#5a7fb8 1f9cd@82,44,40 1f4cd@164,40,34
+stance | stan + -ce | cách đứng → lập trường
+= Võ sĩ đứng thế nào thì đánh thế ấy. Trong tranh luận, chỗ bạn đứng là lập trường của bạn.
+~ OF. estance, from L. stare to stand
+% _ 1f94a@70,68,56 1f5e3@148,54,44
+constant | con-:hẳn + stan + -t | đứng hẳn một chỗ → không đổi; liên tục
+= Nhiệt độ phòng đo lúc nào cũng 20 độ. Nó đứng yên ở đó.
+~ L. constare: con together, firmly + stare to stand
+% 1f321@44,58,60 -84,60,184,60,5,#3b6fb6 "20°C@134,48,18
++ constantly
+circumstance | circum-:xung quanh + stan + -ce | những thứ đứng quanh bạn → hoàn cảnh
+= Bạn đứng ở giữa. Thời tiết, tiền bạc, gia đình đứng vòng quanh và ảnh hưởng tới bạn.
+~ L. circumstare: circum around + stare to stand
+% 1f9cd@100,62,42 1f327@44,36,30 1f4b0@156,36,30 1f468-200d-1f469-200d-1f467@44,88,30 23f0@156,88,30
+distance | di-:ra xa + stan + -ce | đứng cách xa nhau → khoảng cách
+= Hai người đứng xa nhau. Khoảng trống ở giữa là *distance*.
+~ L. distare: dis- apart + stare to stand
+% _ 1f9cd@24,76,46 1f9cd@176,76,46 >92,60,48,60 >108,60,152,60
++ distant
+instance | in-:ở ngay + stan + -ce | việc đang đứng ngay trước mắt → ví dụ, trường hợp
+= Nói chung chung thì khó hiểu. Bạn chỉ vào một việc đang có trước mắt: *for instance*.
+~ L. instantia, from instare: to stand upon, be present
+% [116,34,56,56 1f34e@144,62,38 1f449@66,62,48
+instant | in-:ở ngay + stan + -t | đứng sát bên → ngay lập tức
+= Việc đang đứng sát cạnh bạn thì không phải chờ. Mì ăn liền là *instant noodles*.
+~ L. instare: in upon + stare to stand
+% 1f35c@74,66,60 26a1@144,56,50
++ instantly
+substance | sub-:bên dưới + stan + -ce | thứ đứng bên dưới vẻ ngoài → chất, vật chất
+= Lớp sơn thì ở ngoài. Bên dưới là gỗ hay sắt? Thứ nằm dưới lớp vỏ là *substance*.
+~ L. substare: sub under + stare to stand
+% |60,30,80,16,#d8412f |60,46,80,48,#c98f4e >30,100,56,76 1f50d@160,66,38
+obstacle | ob-:chắn trước + sta + -cle | thứ đứng chắn trước mặt → chướng ngại
+= Bạn đang đi thì có tảng đá đứng giữa đường.
+~ L. obstare: ob before, against + stare to stand
+% _ 1f6b6@40,76,46 1faa8@128,76,54 26d4@128,30,26 >64,66,92,66
+establish | e:(tiếng Pháp thêm) + sta + -blish | làm cho đứng vững → thành lập; xác lập
+= Lập một công ty là dựng nó lên và làm cho nó đứng vững.
+~ L. stabilire: to make firm, from stabilis, stare to stand
+% _ 1f3e2@104,60,72<104,96 >164,96,164,36
+contrast | contra-:ngược lại + st | đứng ngược phía nhau → sự tương phản
+= Đặt con chó đen cạnh con chó trắng. Hai màu đứng ngược nhau nên ai cũng thấy khác. Chữ a của *contra* và *sta* nhập làm một.
+~ LL. contrastare: L. contra against + stare to stand
+% |0,0,100,120,#2b2850 |100,0,100,120,#ffffff 26aa@50,60,46 26ab@150,60,46
+institute | in-:vào + stit + -ute | thứ được dựng lên → viện nghiên cứu
+= Nhà nước dựng lên một nơi để nghiên cứu. Nơi đó đứng lâu dài, nên gọi là *institute*.
+~ L. instituere: in + statuere to cause to stand, set up
+% _ 1f3db@90,60,76 1f52c@164,72,40
++ institution
+destination | de-:hẳn + stin + -ation:chỗ | chỗ đã định để đứng lại → điểm đến
+= Bạn đi qua nhiều nơi, nhưng chỗ đã định sẵn để dừng chân chỉ có một.
+~ L. destinare: to make fast, determine; de + a root akin to stare to stand
+% _ 1f697@36,86,34 1f4cd@160,58,50 >60,60,130,60
+system | sy-:cùng nhau + ste + -m | nhiều thứ đứng cùng nhau → hệ thống
+= Một bánh răng thì không làm gì được. Nhiều bánh răng đặt khớp với nhau thì thành một hệ thống.
+~ Gr. systema: syn with + histanai to place, make stand
+% 2699@66,50,52 2699@112,76,44 2699@148,44,40
++ systemic
+statistic | stat + -istic | con số về nhà nước → số liệu thống kê
+= Ban đầu, đây là việc ghi số liệu của một nhà nước (*state*): bao nhiêu dân, bao nhiêu thuế.
+~ F. statistique, from the same source as state: L. status
+% 1f3db@50,60,60 1f4ca@146,60,56 >86,60,112,60
++ statistical
+x stage, stay | cũng thuộc họ này nhưng đi vòng qua tiếng Pháp nên khó thấy. Bạn cứ nhớ thẳng nghĩa của chúng.
+
+# act | 9 | act | làm | act, ag | agere | Một cánh tay gạt cần cho máy chạy.
+! Latin *agere* là làm, làm cho chạy. *Act* là dạng quá khứ của nó: “đã làm”.
+act | act | làm một việc → hành động; diễn
+= Nói thì dễ. *Act* là làm thật. Diễn viên cũng “làm” một nhân vật trên sân khấu.
+~ L. actus: done, from agere to do
+% _ 1f3ad@100,56,64
+active | act + -ive:hay | hay làm → năng động, đang hoạt động
+= Có người ngồi một chỗ, có người lúc nào cũng làm gì đó.
+~ L. activus, from agere to act
+% _ 1f3c3@66,68,52 1f6b4@142,68,50
++ activate | làm cho nó hoạt động
+actual | act + -ual | đã làm, đã xảy ra → thực tế
+= Kế hoạch là 100 cái. Số đã làm ra là 95. Con số 95 là *actual*.
+~ L. actualis, from agere to do, act
+% "100@50,56,30,#8d89b8 "95@150,56,34,#2f8a63 "kế_hoạch@50,86,13,#8d89b8 "đã_làm@150,86,13,#2f8a63 >82,48,114,48
++ actually
+interact | inter-:lẫn nhau + act | làm qua lại với nhau → tương tác
+= Bạn nói, họ đáp. Bạn gật đầu, họ cười. Người này làm thì người kia cũng làm.
+~ inter- between + act, L. agere to do
+% _ 1f9d1@34,72,46 1f468@166,72,46 >60,54,138,54 >138,78,60,78
++ interaction
+react | re-:lại + act | làm lại một việc đáp trả → phản ứng
+= Quả bóng bay tới, bạn giơ tay chụp. Có việc xảy ra trước, bạn làm một việc đáp lại.
+~ re- back + act, L. agere to do
+% 26be@36,40,32<8,30 1f932@136,66,56 >58,46,104,60
++ reaction
+exact | ex-:ra, tới cùng + act | làm tới cùng → chính xác
+= Cắt gần đúng thì ai cũng làm được. Làm tới cùng, không thừa không thiếu, thì mới là *exact*.
+~ L. exactus: precise; from exigere, ex out + agere to drive
+% 1f3af@100,60,80
++ exactly
+agent | ag + -ent:người | người làm việc thay → người đại diện
+= Ca sĩ thì hát. Việc gọi điện, ký hợp đồng có một người khác làm thay.
+~ L. agens: acting, from agere to act
+% 1f468-200d-1f4bc@66,66,56 1f4de@124,46,32 1f4dd@150,78,34
++ agency
+agenda | ag + -enda:những thứ phải | những việc phải làm → chương trình nghị sự
+= Trước cuộc họp, bạn viết ra: 1, 2, 3. Đó là danh sách việc phải làm trong buổi họp.
+~ L. agenda: things to be done, from agere to do
+% 1f4cb@100,60,80
+
+# gress | 9 | gress | bước | gress, grad, gred | gradi | Một người bước lên từng bậc.
+! Latin *gradi* là bước, *gradus* là một bước, một bậc thang. *Grade* (điểm, bậc) cũng từ đây.
+progress | pro-:ra phía trước + gress | bước về phía trước → sự tiến bộ
+= Hôm qua ở bậc 3, hôm nay ở bậc 4. Bạn đang bước tới.
+~ L. progredi: pro forward + gradi to step, go
+% |20,84,34,20,#8fb1c9 |58,66,34,38,#7a9fc0 |96,48,34,56,#5a7fb8 1f6b6@113,28,36<38,64 >142,40,186,40
++ progressive
+aggressive | ag-:tới + gress + -ive:hay | hay bước tới đối phương → hung hăng; quyết liệt
+= Người hiền thì đứng yên. Người hung hăng bước sát tới trước mặt bạn.
+~ L. aggredi: ad to + gradi to step
+% _ 1f620@66,60,46<30,60 1f628@156,60,40 >94,60,130,60
+gradient | grad + -ient | bước dần → độ chênh dần
+= Nhiệt độ trong khuôn không nhảy một phát từ 20 lên 80. Nó tăng từng bước nhỏ từ chỗ này tới chỗ kia.
+~ L. gradiens: stepping, from gradi to step
+% t-grad@100,60,86
+gradually | grad + -ually:một cách | từng bước một → dần dần
+= Trời không tối ngay. Nó tối từng bước một.
+~ from gradual, L. gradus a step
+% 1f315@30,60,38 1f313@78,60,38 1f319@126,60,38 1f311@172,60,38 >50,96,152,96
+graduate | grad + -uate | lên được một bậc → tốt nghiệp
+= Học xong bốn năm, bạn bước lên một bậc mới và nhận bằng.
+~ LL. graduatus, from L. gradus a step, degree
+% |96,66,56,38,#7a9fc0 |40,84,56,20,#8fb1c9 1f393@124,40,46 >60,70,96,48
++ graduation
+ingredient | in-:vào + gred + -ient | thứ bước vào trong nồi → nguyên liệu
+= Hành, thịt, muối lần lượt “đi vào” nồi. Thứ nào đi vào là nguyên liệu.
+~ L. ingredi: in into + gradi to go
+% 1f372@100,82,60 1f9c5@52,30,28 1f955@100,20,28 1f9c2@148,30,28 >76,34,90,54 >124,34,110,54
+
+# sequ | 9 | sequ | đi theo | sequ, secu, second, cut | sequi | Đàn vịt con đi theo vịt mẹ.
+! Latin *sequi* là đi theo. Việc này theo sau việc kia, nên các từ này nói về thứ tự và hậu quả.
+sequence | sequ + -ence:sự | cái này đi theo cái kia → trình tự, chuỗi
+= 1 rồi 2 rồi 3. Đảo lại thì sai, vì mỗi bước phải theo sau bước trước.
+~ L. sequentia, from sequi to follow
+% "1@34,74,40 "2@100,74,40 "3@166,74,40 >52,60,80,60 >118,60,146,60
+consequence | con-:cùng + sequ + -ence:điều | điều đi theo sau → hậu quả, kết quả
+= Bạn thức khuya. Sáng hôm sau, cơn buồn ngủ đi theo.
+~ L. consequentia: con with + sequi to follow
+% 1f319@40,54,44 1f62b@156,60,52 >70,60,122,60
++ consequently
+subsequent | sub-:ngay sau + sequ + -ent:có tính | theo sát ngay sau → sau đó, tiếp theo
+= Lô đầu có lỗi. Các lô theo ngay sau thì tốt.
+~ L. subsequi: sub under, close after + sequi to follow
+% 1f4e6@36,66,36 274c@36,34,20 1f4e6@96,66,36 1f4e6@136,66,36 1f4e6@176,66,36 >56,96,176,96
++ subsequently
+second | second | người đi theo sau người đầu → thứ hai
+= Người thứ nhất về đích. Người đi theo ngay sau là người thứ hai.
+~ L. secundus: following, second; from sequi to follow
+% _ 1f3c3@148,70,46 1f3c3@86,70,46<40,70 1f948@86,30,28
++ secondary
++ secondly
+executive | ex-:tới cùng + ecut + -ive:người | người theo việc tới cùng → giám đốc điều hành
+= Họp xong ai cũng về. Có một người phải theo việc đó cho tới khi xong: người điều hành. Sau *ex-*, chữ s của gốc bị nuốt.
+~ L. exsequi: ex out, to the end + sequi to follow
+% 1f468-200d-1f4bc@50,66,54 1f4cb@110,50,36 1f3c1@166,54,44 >84,86,146,86
+
+# plic | 9 | plic, ply | gấp | plic, ply, ploy, plex | plicare | Hai bàn tay gấp một tờ giấy.
+! Latin *plicare* là gấp, cuộn. Qua tiếng Pháp, nó thành *ply* và *ploy*: *apply*, *reply*, *employ*.
+apply | ap-:tới + ply | gấp áp sát vào → áp dụng; nộp đơn
+= Dán miếng băng: bạn áp nó sát vào da. Áp một quy tắc vào việc cũng là *apply*. Nộp đơn là “áp mình” vào một chỗ làm.
+~ L. applicare: ad to + plicare to fold; to join, attach to
+% 1fa79@110,50,46<110,18 270b@80,78,52 >150,30,130,46
++ application
++ applicant
+reply | re-:ngược lại + ply | gấp lại gửi trả → trả lời
+= Ngày xưa nhận thư, người ta viết câu trả lời, gấp lại rồi gửi về.
+~ L. replicare: re back + plicare to fold
+% 1f4e8@50,56,44 1f4e9@150,56,44 >122,80,78,80
+employ | em-:vào trong + ploy | gói vào trong việc → thuê, tuyển dụng
+= Công ty “gói” bạn vào trong công việc của nó. Từ hôm nay bạn là người ở bên trong.
+~ F. employer, L. implicare: in in + plicare to fold
+% [92,26,96,76 1f3ed@150,56,46 1f477@112,74,36<40,74 >30,40,84,40
++ employee | -ee: người được thuê
++ employer | -er: người đi thuê
++ employment
++ unemployed
++ unemployment
+imply | im-:vào trong + ply | gấp ý vào bên trong → ngụ ý
+= Bạn nói “Trong này nóng nhỉ”. Ý muốn mở cửa sổ được gấp kín bên trong câu nói.
+~ from the same source as employ, L. implicare: in + plicare to fold
+% 1f5e3@44,64,48 1f4ac@116,48,62 1fa9f@116,44,24
++ implication
+complicated | com-:cùng nhau + plic + -ated:bị | gấp nhiều lớp vào nhau → phức tạp
+= Một nếp gấp thì dễ mở. Gấp hai mươi lớp chồng nhau thì khó gỡ.
+~ L. complicare: com together + plicare to fold
+% 1f9f6@100,60,78
+complex | com-:cùng nhau + plex | nhiều sợi bện vào nhau → phức tạp; khu phức hợp
+= Dây điện sau tủ máy bện vào nhau. Nhiều tòa nhà nối với nhau cũng là một *complex*.
+~ L. complecti: com together + plectere to twist, akin to plicare to fold
+% 1f3e2@50,64,50 1f3e8@100,64,50 1f3ec@150,64,50 -50,96,150,96,5,#5a7fb8
+multiply | multi-:nhiều + ply | gấp lên nhiều lần → nhân lên
+= Tiếng Việt cũng nói “gấp ba”: 2 gấp ba lần là 6.
+~ L. multiplicare: multus many + plicare to fold
+% "2_×_3@58,68,30 "6@156,72,46,#c4483b >96,58,130,58
+duplicate | du-:hai + plic + -ate | gấp làm hai → bản sao
+= Gấp tờ giấy còn ướt mực làm đôi rồi mở ra: bên kia có hình y hệt.
+~ L. duplicare: to double, from duplex; duo two + plicare to fold
+% 1f4c4@60,60,56 1f4c4@140,60,56<60,60 >82,20,120,20
+
+# lect | 9 | lect, leg | nhặt, chọn; đọc | lect, leg, lig | legere | Một bàn tay nhặt quả vào giỏ.
+! Latin *legere* ban đầu là nhặt, gom. Đọc là “nhặt” từng chữ, nên *legere* cũng là đọc.
+collect | col-:cùng lại + lect | nhặt gom lại một chỗ → thu thập, sưu tầm
+= Vỏ sò nằm rải rác trên bãi biển. Bạn nhặt từng cái, bỏ chung vào một xô.
+~ L. colligere: con together + legere to gather
+% 1f41a@24,34,24 1f41a@176,30,24 1f41a@30,92,24 1f9fa@104,66,54 >44,44,76,58 >160,42,132,58
++ collection
++ collector
+select | se-:tách riêng + lect | nhặt ra để riêng → chọn
+= Trong mười quả táo, bạn nhặt quả đẹp nhất ra để riêng.
+~ L. seligere: se aside + legere to gather, choose
+% 1f34f@28,74,30 1f34f@58,74,30 1f34f@88,74,30 1f34e@158,52,42<100,74 >108,58,132,54
++ selection
+elect | e-:ra + lect | chọn ra một người → bầu
+= Cả lớp bỏ phiếu và chọn ra một lớp trưởng.
+~ L. eligere: e out + legere to choose
+% 1f5f3@56,66,58 1f64b@148,60,54 >90,60,118,60
++ election
+lecture | lect + -ure:việc | việc đọc cho người nghe → bài giảng
+= Thời chưa có sách in, thầy đứng trên bục đọc sách, học trò ngồi chép.
+~ LL. lectura, from L. legere to read
+% 1f468-200d-1f3eb@58,58,64 1f4d6@100,78,28 1f9d1-200d-1f393@160,78,42
+legend | leg + -end:thứ phải | chuyện đáng để đọc → truyền thuyết
+= Chuyện về các vị thánh được đọc to trong nhà thờ. Kể mãi, chuyện thành truyền thuyết.
+~ LL. legenda: things to be read, from legere to read
+% 1f4dc@52,60,60 1f409@142,56,66
+intelligent | intel-:ở giữa + lig + -ent:có tính | biết chọn ra giữa nhiều thứ → thông minh
+= Giữa nhiều ý kiến, người thông minh nhặt ra đúng cái hợp lý.
+~ L. intelligere: inter between + legere to gather, choose
+% 1f9e0@52,56,54 1f4a1@148,54,46 2753@100,30,22 2753@100,62,22 2753@100,94,22
++ intelligence
++ intellectual | intellect là phần đầu óc dùng để hiểu
+
+# reg | 9 | rect, reg | thẳng; cai quản | rect, reg, ress | regere | Một cái thước kẻ đường thẳng.
+! Latin *regere* là dẫn cho thẳng, rồi thành cai quản. *Rectum* là “thẳng”. Thẳng và đúng đi với nhau, giống tiếng Việt “ngay thẳng”.
+direct | di-:hẳn + rect | thẳng một mạch → trực tiếp
+= Chuyến bay thẳng không dừng ở đâu. Nói thẳng là không vòng vo.
+~ L. dirigere: to make straight; dis- + regere to guide
+% 2708@60,52,42<20,52 1f4cd@176,52,34 >84,52,152,52
++ direction
++ directly
++ director | người dẫn cả nhóm đi đúng hướng
++ indirect | in- là “không”: đi vòng
+correct | cor-:cho hẳn + rect | nắn cho thẳng → đúng; sửa cho đúng
+@ /kəˈrekt/ | đúng; sửa cho đúng | But “all correct” does not start with O and K. | Nhưng “all correct” không bắt đầu bằng O và K. | 0
+= Thanh sắt cong thì nắn cho thẳng. Câu sai thì sửa cho đúng.
+~ L. corrigere: cor- + regere to lead straight
+% -20,80,60,50,6,#8d89b8 -60,50,90,84,6,#8d89b8 >100,64,126,64 -134,64,190,64,6,#2f8a63 2705@162,34,26
++ correctly
++ incorrect | in- là “không”
++ corrective | để nắn lại cho đúng: *corrective action*
+region | reg + -ion:nơi | vùng do một người cai quản → vùng, khu vực
+= Vua chia nước thành từng phần, mỗi phần có một người trông coi.
+~ L. regio: a direction, boundary line, region; from regere to guide
+% 1f5fa@92,60,80 1f4cd@116,42,32
++ regional
+regular | reg + -ular | theo đúng thước → đều đặn; thông thường
+= Latin *regula* là cái thước. Các vạch trên thước cách đều nhau. Xe buýt mười phút một chuyến cũng đều như vậy.
+~ L. regularis, from regula a rule, ruler; regere to guide
+% 1f4cf@100,66,96
++ regularly
+regulate | reg + -ulate | đặt vào khuôn thước → điều tiết, quản lý
+= Van nước tự do thì chảy ào ào. Bạn vặn cho nó chảy đúng mức.
+~ L. regulare, from regula a rule
+% 1f6b0@62,60,56 1f39b@142,60,50
++ regulation
+address | ad-:tới + dress | hướng thẳng tới → phát biểu trước; giải quyết
+= Gửi thư thì ghi địa chỉ để thư đi thẳng tới một nhà. *Address a problem* là hướng thẳng vào vấn đề, không né. *Dress* ở đây không phải cái váy: nó là *direct* đi qua tiếng Pháp.
+~ OF. adrecier: to straighten, address; from L. ad to + directus straight
+% 2709@44,60,44 1f3e0@154,60,54 >74,60,120,60
+
+# pear | 9 | pear, par | hiện ra | pear, par | parere | Mặt trời hiện ra sau đám mây.
+! Latin *parere* là hiện ra cho người ta thấy.
+? Có liên quan tới quả lê (pear) không? | Không. *Pear* quả lê là từ khác, đọc /per/. *Appear* đọc /əˈpɪr/.
+appear | ap-:tới + pear | hiện ra trước mắt → xuất hiện
+= Mây tan, mặt trăng hiện ra.
+~ L. apparere: ad to + parere to come forth, be visible
+% 1f315@116,54,60 2601@52,70,66<100,60 >60,24,20,24
++ appearance
++ disappear | dis- là “ngược lại”
+apparent | ap-:tới + par + -ent:có tính | đang hiện ra trước mắt → rõ ràng; có vẻ như
+= Vết xước nằm ngay trên mặt sản phẩm, ai nhìn cũng thấy.
+~ L. apparens: appearing, from apparere
+% 1f440@50,56,46 1f4f1@142,62,56 -128,48,154,74,3,#d8412f >78,60,108,60
++ apparently
+transparent | trans-:xuyên qua + par + -ent:có tính | hiện ra xuyên qua → trong suốt
+= Đứng sau tấm kính, bạn vẫn thấy cái cây phía bên kia.
+~ L. trans through + parere to appear
+% 1f333@140,60,66 [84,16,22,88 1f440@38,60,42 >62,60,82,60
+
+# pris | 9 | pris, prehend | nắm lấy | pris, prent, prehens | prehendere | Một bàn tay chộp lấy quả bóng.
+! Latin *prehendere* là nắm lấy. Tiếng Pháp rút lại thành *prendre*, dạng quá khứ là *pris*.
+surprise | sur-:từ trên xuống + pris(e) | bị chụp bất ngờ → điều bất ngờ
+= Bạn đang ngồi, có người từ phía sau chụp lấy vai. Giật mình!
+~ F. surprendre: sur over + prendre to take, L. prehendere
+% 1f9d1@100,82,50 1f450@100,30,50<100,8 2757@156,56,30
++ surprised
++ surprising
+comprise | com-:cùng + pris(e) | nắm chung trong tay → gồm có
+= Một bàn tay nắm lại, bên trong có năm viên bi. Bàn tay đó *comprises* năm viên.
+~ F. comprendre, L. comprehendere: com together + prehendere to grasp
+% [40,24,120,72 1f534@68,46,24 1f535@100,46,24 1f7e2@132,46,24 1f7e1@84,76,24 1f534@116,76,24
+comprehensive | com-:cùng + prehens + -ive:có tính | nắm được hết mọi thứ → toàn diện
+= Bản kiểm tra nắm hết các kích thước, không sót cái nào.
+~ L. comprehendere: com together + prehendere to grasp
+% 1f932@100,92,64 1f4cb@66,42,32 1f4cf@100,34,32 1f4ca@134,42,32
+apprenticeship | ap-:tới + prentic + -eship:thời gian | thời gian nắm lấy cái nghề → thời gian học nghề
+= Người thợ trẻ đứng cạnh thầy, nắm dần từng thao tác. Hết thời gian đó thì thành nghề.
+~ from apprentice; OF. aprendre to learn, L. apprehendere to grasp
+% 1f468-200d-1f527@58,60,58 1f9d1-200d-1f527@136,72,44 1f527@98,40,26
+
+# cover | 9 | cover | che, phủ | cover | cooperire | Một tấm khăn phủ lên cái bàn.
+! Latin *cooperire* là che kín, qua tiếng Pháp *couvrir* thành *cover*.
+cover | cover | phủ lên → che; cái nắp, bìa
+= Trời mưa, bạn phủ tấm bạt lên xe.
+~ F. couvrir, L. cooperire to cover
+% _ 1f697@100,80,46 |62,40,76,14,#3b6fb6 >100,8,100,34
++ covered
++ coverage | phủ được bao nhiêu: bảo hiểm “phủ” những rủi ro nào, báo “phủ” tin nào
+discover | dis-:bỏ đi + cover | bỏ tấm che đi → khám phá
+= Kho báu nằm dưới lớp cát. Gạt cát đi, bạn thấy nó.
+~ OF. descovrir: des- (L. dis-) off + couvrir to cover
+% _ 1f4b0@100,78,46 1f343@50,40,26<90,70 1f343@154,40,26<110,70 2728@136,66,24
++ discovery
+x recover, recovery | nhìn như re- + cover nhưng không phải. Từ này đến từ Latin *recuperare*, nghĩa là lấy lại.
+
+# pet | 9 | pet | tìm tới, nhắm tới | pet, peat | petere | Hai người cùng lao tới một chiếc cúp.
+! Latin *petere* là nhắm tới, tìm để lấy cho được.
+compete | com-:cùng + pet(e) | cùng nhắm tới một thứ → thi đấu
+= Một chiếc cúp, hai người cùng muốn. Cả hai cùng lao tới.
+~ L. competere: com together + petere to seek
+% 1f3c6@36,60,54 1f3c3@124,36,44<170,36 1f3c3@142,86,44<188,86 >98,60,70,60
++ competition
++ competitor
++ competitive
++ competency | đủ sức để theo được việc
+repeat | re-:lại + peat | nhắm tới lần nữa → lặp lại
+= Đo một lần chưa chắc, bạn đo lại, rồi lại đo lần nữa, đúng điểm đó.
+~ L. repetere: re again + petere to fall upon, seek
+% 1f501@100,60,74
++ repeated
++ repeatable
++ repeatability | cùng một người đo lại có ra cùng kết quả không
+
+# us | 9 | us | dùng | us | uti, usus | Một bàn tay cầm dụng cụ.
+! Latin *uti* là dùng, dạng quá khứ là *usus*.
+use | us(e) | dùng → dùng; công dụng
+= Cái kìm nằm trong hộp thì chưa có ích. Cầm lên làm việc là *use*.
+~ L. usus use, from uti to use
+% 1f590@66,72,54 1f527@120,48,48
++ user
++ used | đã có người dùng rồi
++ useless | -less là không có: không có công dụng
++ usage
+usual | us + -ual:có tính | hay dùng tới → thường lệ
+= Quán quen, món quen, ghế quen: thứ bạn dùng hoài.
+~ L. usualis, from usus use
+% _ 2615@70,66,46 1f4c5@138,58,46
++ unusual | un- là “không”
+
+# log | 10 | log | lời nói; môn học | log | logos | Một người nói, chữ bay ra.
+! Từ này là tiếng Hy Lạp, không phải Latin. *Logos* là lời nói, lý lẽ. Nói có lý lẽ về một chủ đề thì thành môn học, nên *-logy* là “môn học về”.
+biology | bio-:sự sống + log + -y | môn học về sự sống → sinh học
+= *Bio* là sự sống. Cây, con vật, tế bào: thứ gì sống thì môn này học.
+~ Gr. bios life + -logy, logos speech
+% 1f33f@52,60,46 1f98b@104,44,38 1f9eb@154,66,44
++ biological
+technology | techno-:tay nghề, kỹ thuật + log + -y | môn học về kỹ thuật → công nghệ
+= *Techne* là tay nghề làm ra đồ vật.
+~ Gr. techne art, skill + -logy, logos speech
+% 1f916@60,58,56 1f4f1@120,48,36 2699@154,76,36
++ technological
+psychology | psycho-:tâm trí + log + -y | môn học về tâm trí → tâm lý học
+= *Psyche* là linh hồn, tâm trí. Môn này hỏi vì sao người ta nghĩ và làm như vậy. Chữ p không đọc: /saɪˈkɑːlədʒi/.
+~ Gr. psyche soul, mind + -logy, logos speech
+% 1f9d1@66,66,62 1f9e0@130,40,40 2753@166,72,28
++ psychological
++ psychologist
+metrology | metro-:đo + log + -y | môn học về đo → đo lường học
+= Nghề của bạn. *Metron* là đo, cùng họ với *meter*. Đừng nhầm với *meteorology* (khí tượng).
+~ Gr. metron measure + -logy, logos speech
+% t-caliper@62,58,70 t-cmm@144,58,66
+logical | log + -ical:có tính | có lý lẽ → hợp lý
+= Câu sau nối được với câu trước, không nhảy cóc.
+~ L. logicus, Gr. logikos: of speech or reason; logos
+% "A@34,70,34 "B@100,70,34 "C@166,70,34 >50,58,82,58 >116,58,148,58
+apology | apo-:rời khỏi + log + -y | lời nói để gỡ mình ra → lời xin lỗi
+= Ở tòa án Hy Lạp, đây là lời tự biện hộ, để tách mình khỏi lời buộc tội. Về sau nó thành lời nhận lỗi.
+~ Gr. apologia: apo from + logos speech; a speech in defense
+% 1f64f@58,66,52 1f4ac@132,48,58 1f494@132,44,24
++ apologize
+analog | ana-:theo + log | theo đúng tỷ lệ → dạng kim, không hiện số
+= Nhiệt độ lên bao nhiêu, kim chạy theo bấy nhiêu. Đồng hồ số thì nhảy từng con số.
+~ Gr. analogos: ana according to + logos ratio, speech
+% o-gauge@60,60,66 1f321@146,60,54
+
+# graph | 10 | graph, gram | viết, vẽ | graph, gram | graphein | Một cây bút đang vẽ một đường.
+! Tiếng Hy Lạp *graphein* là viết, vẽ. *Gramma* là thứ được viết ra. Vì vậy *-graph* và *-gram* là anh em.
+photograph | photo-:ánh sáng + graph | vẽ bằng ánh sáng → chụp ảnh; bức ảnh
+= Không cần cọ hay mực: ánh sáng đi vào máy và tự vẽ thành hình.
+~ Gr. phos, photos light + graphein to write
+% 2600@34,34,40 1f4f7@100,64,52 1f5bc@166,64,46 >52,46,76,58 >126,64,142,64
++ photographer
++ photography
+graphic | graph + -ic:thuộc về | thuộc về hình vẽ → đồ họa; sinh động
+= Kể mà người nghe thấy như đang nhìn tranh thì gọi là *graphic*.
+~ L. graphicus, Gr. graphikos, from graphein to write
+% 1f3a8@60,60,54 1f5a5@144,60,58
++ graphics
+diagram | dia-:xuyên qua, ngang qua + gram | hình vẽ bằng các đường kẻ ngang dọc → sơ đồ
+= Máy có hai mươi bộ phận, viết ra thì dài. Kẻ vài đường và ô là hiểu.
+~ Gr. diagramma: dia through + graphein to draw, write
+% [20,18,56,30 [124,18,56,30 [72,76,56,30 -76,33,124,33,3,#5a7fb8 -48,48,84,76,3,#5a7fb8 -152,48,116,76,3,#5a7fb8
+program | pro-:trước + gram | thứ viết ra trước → chương trình
+= Tờ chương trình ghi trước tiết mục nào diễn lúc nào. Chương trình máy tính cũng là các bước viết sẵn, máy cứ thế làm theo.
+~ Gr. programma: pro before + graphein to write; a public notice
+% 1f4dd@50,60,56 1f5a5@146,60,60 >84,60,110,60
++ programmer
++ programming
+histogram | histo-:cột dựng đứng + gram | hình vẽ các cột đứng → biểu đồ tần suất
+= *Histos* là vật dựng đứng. Biểu đồ này là một hàng cột đứng cạnh nhau, cột càng cao thì càng nhiều chi tiết rơi vào khoảng đó.
+~ parts: Gr. histos anything set upright + gramma a drawing, thing written
+% t-hist@100,60,96
+
+# spond | 10 | spond, spons | hứa | spond, spons | spondere | Hai người bắt tay, đưa ra lời hứa.
+! Latin *spondere* là hứa chắc một điều.
+respond | re-:đáp lại + spond | hứa lại → đáp lại
+= Người ta hứa với bạn một câu, bạn hứa lại một câu. Lời đi thì có lời về.
+~ L. respondere: re back + spondere to promise
+% 1f4ac@44,42,44 1f4ac@156,70,44 >74,36,128,36 >128,84,74,84
++ response
+responsible | re-:đáp lại + spons + -ible:có thể | người phải trả lời → chịu trách nhiệm
+= Có lỗi thì hỏi ai? Người phải đứng ra trả lời chính là người chịu trách nhiệm.
+~ L. respondere: to answer, promise in return
+% 1f468-200d-1f4bc@66,66,58 2753@154,40,34 >178,74,104,74
++ responsibility
++ responsive | hay đáp lại, nên “phản hồi nhanh”
+sponsor | spons + -or:người | người hứa sẽ lo → nhà tài trợ
+= Đội bóng thiếu tiền áo. Một công ty đứng ra hứa: để tôi trả.
+~ L. sponsor, from spondere to engage oneself, promise
+% 1f91d@58,60,50 1f4b0@112,60,36 1f455@162,60,44
++ sponsorship
+
+# gen | 10 | gen, gin | sinh ra; loại | gen, gin | gignere, genus | Một mầm cây mọc lên từ hạt.
+! Latin *gignere* là sinh ra. Những thứ cùng được sinh ra từ một gốc thì cùng một loại: *genus*.
+generate | gen + -erate:làm cho | làm cho sinh ra → tạo ra
+= Máy phát điện quay và điện sinh ra.
+~ L. generare: to beget, produce; from genus birth, kind
+% 2699@56,60,60 26a1@146,58,58 >92,60,118,60
++ generation | những người sinh ra cùng một thời
+gene | gen(e) | thứ sinh ra con người mình → gen
+= Bạn có mũi giống bố. Thứ truyền điều đó xuống là *gene*.
+~ parts: Gr. genea birth, race; from the same root as L. gignere to beget
+% 1f9ec@100,60,80
++ genetic
+genre | gen + -re | loại → thể loại
+= Phim hài một kệ, phim kinh dị một kệ.
+~ F. genre: kind, from L. genus kind
+% 1f602@44,60,44 1f47b@100,60,44 1f496@156,60,44
+gender | gen + -der | loại lúc sinh ra → giới tính
+= Trai hay gái là “loại” của một người khi sinh ra.
+~ OF. gendre, from L. genus: birth, kind
+% 1f467@62,60,52 1f466@138,60,52
+genius | gen + -ius | tài có sẵn từ lúc sinh ra → thiên tài
+= Người La Mã tin mỗi người sinh ra đều có một vị thần đi kèm, gọi là *genius*. Người tài lạ thường là do vị thần đó.
+~ L. genius: the spirit born with a person; from gignere to beget
+% 1f476@52,68,50 2728@52,28,26 1f9e0@146,54,54 >82,60,112,60
+engine | en-:bên trong + gin(e) | tài sinh ra ở bên trong → máy, động cơ
+= *Ingenium* ban đầu là tài năng bẩm sinh, rồi là thứ do tài năng nghĩ ra: cỗ máy.
+~ L. ingenium: natural capacity, invention; in + the root of gignere
+% o-engine@100,60,90
++ engineer | người nghĩ ra và làm máy
++ engineering
+general | gen + -eral:thuộc về | thuộc về cả loại → chung
+= Nói về cả loài mèo, không phải con mèo nhà bạn.
+~ L. generalis: of a whole kind, from genus kind
+% 1f408@36,52,36 1f408@84,52,36 1f408@36,90,36 1f408@84,90,36 -110,30,110,104,3,#5a7fb8 "tất_cả@154,74,18
++ generally
+generous | gen + -erous:có tính | sinh ra trong nhà quý tộc → hào phóng
+= Người quý tộc được trông đợi phải rộng tay. Từ “dòng dõi cao” thành “rộng rãi”.
+~ L. generosus: of noble birth, from genus birth
+% 1f451@44,40,36 1f9d1@44,82,44 1f381@110,66,36 1f381@154,66,36 >70,84,92,84
+genuine | gen + -uine:có tính | đúng dòng sinh ra → thật, chính hiệu
+= Hàng thật là hàng “sinh ra” đúng từ nhà máy đó, không phải hàng nhái.
+~ L. genuinus: native, from gignere to beget
+% 1f48e@74,62,58 2705@138,54,44
++ genuinely
+
+# nat | 10 | nat | sinh ra | nat | nasci, natus | Một em bé mới chào đời.
+! Latin *nasci* là được sinh ra. *Nat* cùng họ với *gen*, chỉ mất chữ g ở đầu.
+nation | nat + -ion:sự | những người sinh ra từ một nguồn → quốc gia, dân tộc
+= Cùng sinh ra trên một mảnh đất, cùng tổ tiên thì thành một dân tộc.
+~ L. natio: a being born, race; from nasci to be born
+% _ 1f30f@66,52,60 1f468-200d-1f469-200d-1f467@150,72,48
++ national
++ international | inter- là “giữa”: giữa các nước
+native | nat + -ive:có tính | sinh ra ở đó → bản địa, bản xứ
+= Người học tiếng Anh từ lúc sinh ra là *native speaker*.
+~ L. nativus, from nasci to be born
+% _ 1f476@66,68,48 1f3e1@142,60,60
+nature | nat + -ure:cái | cái có từ lúc sinh ra → tự nhiên, thiên nhiên
+= Núi, sông, cây tự sinh ra, không ai làm. Tính trời sinh của một người cũng là *nature*.
+~ L. natura, from nasci to be born
+% _ 1f3de@100,56,90
++ naturally
+
+# popul | 10 | popul, publ | người dân | popul, publ | populus | Một đám đông người dân.
+! Latin *populus* là người dân. *People* cũng từ đây. *Publicus* là “của người dân”.
+popular | popul + -ar:thuộc về | được người dân thích → phổ biến, được ưa chuộng
+@ /ˈpɑːpjələr/ | phổ biến, được nhiều người thích | In America, soccer is one of the most popular sports for girls. | Ở Mỹ, bóng đá là một trong những môn được các bé gái chơi nhiều nhất. | 0
+= Một người thích thì chưa phải. Cả đám đông đều thích thì mới là *popular*.
+~ L. popularis, from populus people
+% 1f465@44,74,40 1f465@156,74,40 2b50@100,48,52 1f44d@100,94,28
++ popularity
+population | popul + -ation:số | số người dân → dân số
+= Đếm hết người trong một thành phố.
+~ L. populatio, from populus people
+% 1f465@34,46,40 1f465@84,46,40 1f465@34,88,40 1f465@84,88,40 "9.000.000@154,72,17
+public | publ + -ic:thuộc về | thuộc về người dân → công cộng
+= Công viên là của mọi người. Ai vào cũng được.
+~ L. publicus, from populus people
+% _ 1f333@40,60,52 1fa91@100,82,34 1f46b@158,72,48
++ publicity | làm cho người dân biết tới
+publish | publ + -ish:làm cho | đưa ra cho người dân → xuất bản
+= Bản thảo nằm trong ngăn kéo thì chỉ bạn biết. In ra, bán ra thì ai cũng đọc được.
+~ F. publier, L. publicare: to make public
+% 1f4d6@44,60,46 1f465@156,38,34 1f465@156,84,34 >72,56,130,42 >72,68,130,82
++ publication
++ publishing
+
+# cresc | 10 | cre, cresc | lớn lên; tạo ra | cre, creas, crem, cret | crescere, creare | Một cái cây lớn dần.
+! Latin *crescere* là lớn lên, *creare* là làm cho sinh ra. Hai từ cùng một nhà. Trăng lưỡi liềm là *crescent*: trăng đang lớn.
+increase | in-:thêm vào + creas(e) | lớn thêm → tăng lên
+= Cây hôm qua một mét, hôm nay một mét hai.
+~ L. increscere: in + crescere to grow
+% |30,84,26,20,#8fb1c9 |70,64,26,40,#7a9fc0 |110,40,26,64,#5a7fb8 >150,96,150,24
++ increasingly
+decrease | de-:xuống + creas(e) | lớn ngược xuống → giảm
+= Ngược với *increase*: mỗi lần một ít đi.
+~ L. decrescere: de down + crescere to grow
+% |30,40,26,64,#5a7fb8 |70,64,26,40,#7a9fc0 |110,84,26,20,#8fb1c9 >150,24,150,96
+increment | in-:thêm vào + crem(ent) | mỗi lần lớn thêm một chút → bước tăng
+= Kim panme nhảy từng 0,01 mm. Mỗi bước nhỏ đó là một *increment*.
+~ L. incrementum: growth, from increscere
+% t-step@100,60,90
+concrete | con-:cùng nhau + cret(e) | lớn lên dính vào nhau → bê tông; cụ thể
+= Cát, đá, xi măng trộn lại rồi đông thành một khối. Thứ đã đông cứng, sờ được thì cũng là “cụ thể”.
+~ L. concrescere: con together + crescere to grow
+% 1f3d7@52,58,58 1f9f1@142,64,56
+create | cre + -ate:làm cho | làm cho sinh ra → tạo ra
+@ /kriˈeɪt/ | tạo ra | Very strict timetables can create pressure, and pressure can be dangerous. | Lịch chạy khắt khe có thể tạo áp lực, và áp lực có thể nguy hiểm. | 0
+= Trước đó chưa có gì. Bạn vẽ, và có một bức tranh.
+~ L. creare: to create, akin to crescere to grow
+% [24,30,60,60 1f58c@100,60,34 1f5bc@158,60,54
++ creation
++ creative
++ creativity
++ creature | thứ được tạo ra: con vật, sinh vật
+
+# ple | 10 | ple, pli | đầy, làm đầy | ple, pli, plen, plu, ply | plere, plenus | Một cốc nước được rót đầy.
+! Latin *plere* là làm đầy, *plenus* là đầy. *Full* và *fill* của tiếng Anh cũng cùng nguồn xa với nó.
+complete | com-:hẳn + ple + -te | làm đầy hẳn → hoàn thành; đầy đủ
+@ /kəmˈpliːt/ | hoàn thành; đầy đủ | If one dimension is forgotten, the report is not complete. | Nếu quên một kích thước, báo cáo chưa hoàn chỉnh. | 0
+= Bộ ghép hình còn thiếu một miếng. Đặt miếng cuối vào thì đầy đủ.
+~ L. complere: com + plere to fill
+% 1f9e9@72,60,52 1f9e9@128,60,52<166,20 2705@172,92,28
++ completely
++ completion
+supply | sup-:từ dưới lên + ply | làm đầy từ dưới lên → nguồn cung, cung cấp
+= Kệ hàng vơi đi, nhân viên chất thêm cho đầy.
+~ L. supplere: sub under + plere to fill
+% |40,24,110,8,#8a5a2b |40,64,110,8,#8a5a2b |40,104,110,8,#8a5a2b 1f4e6@64,86,30 1f4e6@98,86,30<98,116 1f96b@64,48,24 1f96b@94,48,24 >172,104,172,34
+implement | im-:vào + ple + -ment:việc | làm đầy điều đã hứa → thực hiện
+= Kế hoạch trên giấy còn rỗng. Làm thật thì nó mới “đầy”.
+~ L. implere: in in + plere to fill up, complete
+% 1f4cb@50,60,52 1f477@148,60,54 >82,60,116,60
+accomplish | ac-:tới + com-:hẳn + pli + -sh | làm cho đầy hẳn → hoàn thành
+= Leo tới đỉnh, cắm cờ: việc đã trọn vẹn.
+~ OF. acomplir: L. ad to + complere to fill up, complete
+% 26f0@100,72,84 1f6a9@100,24,32<100,70
++ accomplishment
+plenty | plen + -ty:sự | sự đầy → nhiều, dư dả
+= Bàn ăn đầy món, ăn không hết.
+~ L. plenitas, from plenus full
+% 1f35a@36,60,36 1f35c@78,60,36 1f355@120,60,36 1f957@162,60,36 |10,84,180,8,#a8623c
+plus | plu + -s | đầy hơn → cộng thêm
+= Đổ thêm nước thì cốc đầy hơn.
+~ L. plus more, akin to plenus full
+% 1f95b@56,62,50 2795@104,60,30 1f4a7@148,58,42
+
+# part | 10 | part | phần | part, port | pars, partis | Một chiếc bánh được cắt thành phần.
+! Latin *pars* là một phần. Cùng họ có *portio*, cũng là phần, nên *portion* thuộc nhóm này chứ không thuộc *port* (mang).
+part | part | phần → phần; chi tiết máy
+@ /pɑːrt/ | phần, bộ phận; chi tiết | The women could only take part in one sport, figure skating. | Phụ nữ chỉ được dự một môn, trượt băng nghệ thuật. | 0
+= Tháo máy ra thì được nhiều phần. Ở xưởng, mỗi chi tiết là một *part*.
+~ L. pars, partis: a part
+% 1f9e9@100,60,60
++ partly
++ part-time | làm một phần thời gian
++ partnership | mỗi người góp một phần
+particular | part + -icular:nhỏ | một phần nhỏ riêng → cụ thể, riêng
+= Không phải cả cái bánh, chỉ đúng miếng này.
+~ L. particularis, from particula: a small part
+% 1f370@138,60,52 1f449@66,62,46
++ particularly
+depart | de-:rời ra + part | tách mình ra → khởi hành, rời đi
+= Tàu tách khỏi ga. Bạn tách khỏi người tiễn.
+~ F. départir: L. de from + partire to divide, part
+% _ 1f689@158,64,54 1f682@60,78,46<116,78 >92,40,26,40
++ department | một phần tách ra của công ty: phòng, ban
++ departure
+portion | port + -ion:cái | phần chia cho một người → khẩu phần
+= Nồi cơm chia ra bốn bát. Mỗi bát là một *portion*.
+~ L. portio, akin to pars a part
+% 1f372@44,58,54 1f35a@112,40,30 1f35a@152,40,30 1f35a@112,82,30 1f35a@152,82,30
+proportion | pro-:theo + port + -ion:cái | theo phần của nó → tỷ lệ
+= Hai phần nước, một phần gạo. Nấu nhiều hay ít cũng giữ đúng như thế.
+~ L. proportio: pro for + portio part, share
+% 1f4a7@40,60,34 1f4a7@80,60,34 "∶@112,72,34 1f33e@150,60,36
+
+# prim | 10 | prim, prin | đầu tiên | prim, prin, prior | primus | Người về nhất đứng trên bục.
+! Latin *primus* là đầu tiên. *Prior* là “trước hơn”, cùng họ. Người đứng đầu thì quan trọng nhất.
+prime | prim(e) | đầu tiên → chính, hàng đầu
+= *Prime minister* là bộ trưởng đứng đầu, tức thủ tướng.
+~ L. primus: first
+% 1f947@100,60,72
++ primary
++ primarily
+prince | prin + -ce:người nắm | người nắm vị trí đầu → hoàng tử
+= Latin *princeps* là người đứng đầu. Sau này dùng cho con trai của vua.
+~ L. princeps: the first, chief; primus first + capere to take
+% 1f934@100,60,76
++ princess
+principal | prin + -cipal | thuộc về người đứng đầu → chính, chủ yếu
+= Hiệu trưởng ở Mỹ cũng là *principal*: người đứng đầu trường. Mẹo phân biệt với *principle*: *principal* có *pal* (bạn), chỉ người.
+~ L. principalis, from princeps: first, chief
+% 1f3eb@60,60,62 1f468-200d-1f4bc@144,62,56
+principle | prin + -ciple | điều đặt ra đầu tiên → nguyên tắc
+= Trước khi làm, đặt ra một điều gốc: đo trước, sửa sau. Mọi việc khác dựa vào đó.
+~ L. principium: beginning, foundation; from princeps
+% |50,84,100,16,#5a7fb8 1f3e0@100,54,58 >20,92,46,92
+prior | prior | trước hơn → trước, có trước
+= Xếp hàng: ai đứng trước bạn thì người đó *prior to you*.
+~ L. prior: former, previous; comparative of primus first
+% _ 1f9cd@50,74,44 1f9cd@92,74,44 1f9cd@134,74,44 >70,30,28,30
++ priority | việc được làm trước
++ prioritize
+
+# fin | 10 | fin | cuối, giới hạn | fin | finis | Một lá cờ đích ở cuối đường.
+! Latin *finis* là điểm cuối, đường biên. Phim cũ của Pháp kết thúc bằng chữ *Fin*.
+final | fin + -al:thuộc về | ở điểm cuối → cuối cùng; trận chung kết
+= Sau mọi vòng đấu chỉ còn một trận, đó là trận cuối.
+~ L. finalis, from finis: boundary, limit, end
+% 1f3c6@100,56,72
++ finally
+finish | fin + -ish:làm cho | làm cho tới điểm cuối → xong; đích
+= Chạy qua vạch cuối là xong.
+~ L. finire: to limit, end; from finis end
+% _ 1f3c1@158,56,56 1f3c3@92,72,48<30,72
+define | de-:hẳn + fin(e) | vạch rõ đường biên → định nghĩa, xác định
+= Vẽ một vòng rào quanh từ đó: trong vòng là nó, ngoài vòng không phải nó.
+~ L. definire: de + finire to limit, end
+% [36,22,128,76 1f34e@100,60,42 1f34c@20,96,24 1f347@184,96,24
++ definition
+definite | de-:hẳn + fin + -ite | đã vạch rõ biên → rõ ràng, chắc chắn
+= “Chắc tầm tuần sau” thì mơ hồ. “Thứ Ba, 9 giờ” thì *definite*.
+~ L. definitus, from definire: to limit, define
+% 1f4c5@66,60,56 1f558@142,60,48
++ definitely
+finance | fin + -ance:việc | kết thúc món nợ → tài chính
+= Trả xong tiền thì món nợ kết thúc. Từ “trả cho xong”, nó thành chuyện tiền bạc nói chung.
+~ F. finance, LL. financia payment of money; from L. finis end
+% 1f4b0@60,60,52 1f4c4@120,58,46 2705@160,36,30
++ financial
+
+# hab | 10 | hab, hib | có, giữ | hab, hib, ab | habere | Hai bàn tay giữ chặt một chiếc hộp.
+! Latin *habere* là có, giữ. *Able* là *habilis*, “dễ cầm, cầm nổi”, rụng mất chữ h.
+habit | hab + -it | điều mình giữ mãi → thói quen
+= Sáng nào cũng cà phê. Bạn giữ việc đó, rồi nó giữ bạn.
+~ L. habitus: state, dress; from habere to have
+% 2615@66,60,48 1f501@138,58,46
+able | ab + -le:có thể | cầm nổi → có thể, có khả năng
+= Cái tạ này bạn nhấc nổi thì bạn *able*.
+~ L. habilis: easily held, apt; from habere to have, hold
+% _ 1f3cb@100,64,66
++ ability
++ unable | un- là “không”
++ enable | en- là “làm cho”
++ disabled | dis- là “không”
++ disability
+exhibit | ex-:ra + hib + -it | giữ và chìa ra cho xem → trưng bày
+= Bảo tàng không cất tranh trong kho mà đưa ra cho mọi người nhìn.
+~ L. exhibere: ex out + habere to have, hold; to hold forth
+% 1f3db@44,58,54 1f5bc@120,56,46 1f440@170,58,34
++ exhibition
+prohibit | pro-:ở phía trước + hib + -it | giữ người ta lại từ phía trước → cấm
+= Bảo vệ đứng trước cửa và giữ bạn lại: không được vào.
+~ L. prohibere: pro before + habere to have, hold
+% 1f6b6@36,72,46 1f6ab@100,56,48 1f6aa@160,62,56
+inhabitant | in-:trong + hab + -itant:người | người giữ chỗ ở trong đó → cư dân
+= *Habitare* là “giữ mãi một chỗ”, tức là ở.
+~ L. inhabitare: in in + habitare to dwell, from habere
+% _ 1f3d8@112,58,80 1f9d1@34,78,42
+habitat | hab + -itat:nó ở | nơi nó ở → môi trường sống
+= Gấu trắng ở trên băng, lạc đà ở sa mạc.
+~ L. habitat: it dwells; from habitare, habere
+% ~0,86,200 1f9ca@116,76,44 1f43b-200d-2744@100,48,52
 `);

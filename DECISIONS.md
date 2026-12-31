@@ -1777,3 +1777,16 @@ Chủ dự án yêu cầu: bảo đảm nghĩa đúng, không phải tự nghĩ 
 - **Bảng Prefix + root**: 14 tiền tố × 30 gốc, 174 từ. Không phải trò chơi hay bài kiểm tra.
 - Trang của từ và bảng nghĩa khi đọc hiện hình của từ và phần ghép.
 - **Kế hoạch phủ bộ từ** nằm trong file dự án `PLAN-GOC-TU.md`: 346 → khoảng 1.880 trên 3.212 từ (58%), 6 đợt, từ ghép và đuôi tiếng Anh trước. Khoảng 1.200 từ là từ đơn, 133 từ có họ Latin nhưng nhìn không ra: không ép vào. Chưa làm, chờ chủ dự án đồng ý.
+
+## §201 · v1.20 · Word roots: đợt 1 và đợt 2 của kế hoạch phủ bộ từ, 2026-12-31
+
+Chủ dự án duyệt đợt 1 và 2 của `PLAN-GOC-TU.md`.
+
+- **Trang Word roots có hai lối**: *English parts* (mở mặc định) và *Latin roots*. Từ ghép và đuôi tiếng Anh dùng toàn từ đã biết nên đi trước.
+- **Đợt 1: 536 từ trong 46 nhóm** (`data/parts.js`, hàm `EI.wordParts`): từ ghép xếp theo từ chung (*work*, *line*, *time*…), phần đứng trước, đuôi. Mỗi từ: các phần kèm nghĩa → nghĩa ghép → nghĩa ngày nay; lời giải thích chỉ viết khi hai phần chưa nói đủ. Hình, câu, tiếng lấy từ bộ từ. Quy tắc chính tả (bỏ e, y thành i, viết đôi) do ứng dụng tự nói.
+- **Bỏ 6 từ của đợt 1**: *lazy, worry, enhance* (nguồn gốc không chắc hoặc không phải từ ghép), *necessary, necessity* (gốc không còn thấy), *cloth* (từ đơn). *Understand* có trong *understanding* nhưng nói rõ là đừng cố ghép.
+- **Đợt 2: 24 gốc mới, và bù từ cho 18 gốc cũ**; Latin roots từ 474 lên 799 từ, 419 từ chính. Mỗi từ chính có hình riêng, cách nhớ và dòng nguồn. 24 hình gốc mới vẽ riêng cho web.
+- **Không đưa vào**: *industry, industrial* (từ điển ghi nguồn gốc không chắc); *recover, recovery* không phải *re-* + *cover* mà từ *recuperare*, ghi ở “Not this root” của *cover*.
+- *deadline*, *downtown*, *dashboard*, *undertake*, *undergo*, *outfit*, *workshop*, *abroad*, *responsible*, *finance*, *histogram*, *apology* tra thêm ở Etymonline. Liên hệ giữa *deadline* và trại tù thời Nội chiến chỉ là “có thể”, nên viết như vậy.
+- Trang đã gọi tên `EI.parts` cho các file phần của chuyện, nên hàm mới tên là `EI.wordParts`.
+- Phủ bộ từ: từ 346 lên khoảng 1.200 trên 3.212 từ (37%). Đợt 3–6 chờ chủ dự án đồng ý.

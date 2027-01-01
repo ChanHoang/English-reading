@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v1.24';
+EI.VERSION = 'v1.25';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -284,11 +284,11 @@ EI.load = () => {
 /* Writing the whole progress takes time after a year of study (0.2 s on a slow phone), and nearly every tap saves something.
    So a save only marks the progress as changed; it is written a moment later, and at once when the page is hidden or closed. */
 let dirty = false, saveT = 0;
-/* the open lesson gets the time of its last change, so that two devices can tell whose copy is newer */
+/* the open lesson gets the time of its last change, so that two devices can tell whose copy is newer; the place on the page (scroll, rp) is no change: looking at a story must not win over work done on another device */
 let seenL = {};
 EI.stamp = () => {
   const c = EI.S.cur || {}, L = c.v === 'reading' && c.rid && EI.S.lessons[c.rid]; if (!L) return;
-  const at = L.at; delete L.at; const j = JSON.stringify(L); L.at = at && (seenL.L !== L || seenL.j === j) ? at : Date.now(); seenL = { L, j };
+  const at = L.at, sc = L.scroll, rp = L.rp; delete L.at; delete L.scroll; delete L.rp; const j = JSON.stringify(L); if (sc != null) L.scroll = sc; if (rp) L.rp = rp; L.at = at && (seenL.L !== L || seenL.j === j) ? at : Date.now(); seenL = { L, j };
 };
 EI.saveNow = () => { clearTimeout(saveT); saveT = 0; if (!dirty) return true; dirty = false; EI.stamp();
   try { localStorage.setItem(KEY, JSON.stringify(EI.S)); return true; } catch (e) { if (EI.onSaveFail) EI.onSaveFail(e); return false; } };

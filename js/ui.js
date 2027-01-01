@@ -62,15 +62,44 @@ function snap() { const c = S.cur, L = c.v === 'reading' && c.rid && S.lessons[c
 function pushNav() { try { NAVI++; NAVMAX = NAVI; history.pushState({ ei: snap(), i: NAVI }, ''); } catch (e) {} paintNav(); }
 function paintNav() { document.querySelectorAll('[data-a="navBack"]').forEach(b => { b.disabled = NAVI <= 0; }); document.querySelectorAll('[data-a="navFwd"]').forEach(b => { b.disabled = NAVI >= NAVMAX; }); }
 const navHTML = () => '<span class="navarrows"><button class="btn icon ghost" data-a="navBack" aria-label="Go back"' + (NAVI <= 0 ? ' disabled' : '') + '>' + ic('back') + '</button><button class="btn icon ghost" data-a="navFwd" aria-label="Go forward"' + (NAVI >= NAVMAX ? ' disabled' : '') + '>' + ic('fwd') + '</button></span>';
+/* ----- where each page was left ----- */
+const PHQ = '(max-width:820px),(max-width:960px) and (max-height:500px)', PH = () => matchMedia(PHQ).matches;   // a phone, also on its side; the same line as in css/app.css
+const POS = new Map(), posKey = c => { const k = Object.assign({}, c); ['w', 'ret', 'focus', 'veil', 'gr', 'from'].forEach(x => { if (x !== 'w' || PH()) delete k[x]; }); const L = c.v === 'reading' && c.rid && S.lessons[c.rid]; return JSON.stringify(k) + (c.w ? '#' + c.w : '') + (L ? L.stage : ''); };
+let BACK = false, skipPop = false, waiting = false, holding = null;
+const openRead = () => { const c = S && S.cur, L = c && c.v === 'reading' && c.rid && S.lessons[c.rid]; return L && L.stage === 'read' && $('#reader') ? L : null; };
+/* The place in a story is a sentence, not a number of pixels: it is still right with another text size, another width, or before the picture has loaded. */
+function savePlace() {
+  const L = openRead(), m = $('#main'); if (!L || !m || waiting || holding === m) return;
+  const t = m.getBoundingClientRect().top, a = $('#reader').getBoundingClientRect(), f = $('#film'); L.scroll = m.scrollTop; delete L.rp;
+  if (a.top - t > 0) return;
+  if (a.bottom - t > 40) { const el = [...document.querySelectorAll('#reader .sn')].find(x => x.getBoundingClientRect().bottom - t > 6); if (el) L.rp = [+el.dataset.si, Math.round(el.getBoundingClientRect().top - t)]; }
+  else if (f) L.rp = ['film', Math.round(f.getBoundingClientRect().top - t)];
+}
+function toPlace(L, m) {
+  const el = L.rp && (L.rp[0] === 'film' ? $('#film') : document.querySelector('#reader .sn[data-si="' + L.rp[0] + '"]'));
+  if (el) m.scrollTop += el.getBoundingClientRect().top - m.getBoundingClientRect().top - L.rp[1]; else if (L.scroll) m.scrollTop = L.scroll;
+}
+const fromTop = L => { L.scroll = 0; delete L.rp; };
+function leave() { savePlace(); const m = $('#main'), l = $('.list'); if (S && S.cur && m) POS.set(posKey(S.cur), [m.scrollTop, l ? l.scrollTop : 0]); }
+function returnTo() { if (openRead()) return; const p = POS.get(posKey(S.cur)), m = $('#main'), l = $('.list'); if (m) m.scrollTop = p ? p[0] : 0; if (p && l && PH()) l.scrollTop = p[1]; }
+let topT = 0;
+function topPill() {   // opened in the middle: say so, and offer the start
+  const o = $('#totop'); if (o) o.remove(); clearTimeout(topT); const L = openRead(), m = $('#main'); if (!L || !L.rp || m.scrollTop < 300) return;
+  const b = document.createElement('button'); b.id = 'totop'; b.dataset.a = 'toTop'; b.textContent = '↑ Start of the story'; document.body.appendChild(b); topT = setTimeout(() => b.remove(), 7000);
+}
+window.addEventListener('pagehide', () => { if (S && openRead()) { savePlace(); EI.save(); EI.saveNow(); } });
+document.addEventListener('keydown', () => { holding = null; }, true);
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden' && S && openRead()) { savePlace(); EI.save(); EI.saveNow(); } });
 window.addEventListener('popstate', e => {
-  const st = e.state && e.state.ei; if (!st || !S) return;
-  NAVI = e.state.i || 0; NAVMAX = Math.max(NAVMAX, NAVI);
+  const st = e.state && e.state.ei; if (skipPop) { skipPop = false; return; } if (!st || !S) return;
+  const pop = ['#sheet', '#modal'].map($).find(x => x && !x.hidden && x.innerHTML);   // the back gesture of a phone first closes what lies on top of the page
+  if (pop && (e.state.i || 0) < NAVI) { if (pop.id === 'sheet') closeSheet(); else A.closeModal(); skipPop = true; history.forward(); return; }
+  leave(); NAVI = e.state.i || 0; NAVMAX = Math.max(NAVMAX, NAVI);
   EI.audio.stop(); P.on = false; closeSheet(); run = null; runs.clear(); viOpen = false; openVi = new Set();
   const same = S.cur.v === st.cur.v, l0 = $('.list'), lt = l0 ? l0.scrollTop : 0;
   S.cur = st.cur; const L = S.cur.v === 'reading' && S.cur.rid && S.lessons[S.cur.rid];
   if (L && st.stage) { let g = st.stage; if (['practice', 'write', 'done'].includes(g)) g = L.pst || g; if (g === 'predict' && L.guess != null) g = 'learn'; L.stage = g; }
-  EI.save(); render(); const m = $('#main'); if (m && !(L && L.stage === 'read' && L.scroll)) m.scrollTop = 0;
-  const l2 = $('.list'); if (same && l2) l2.scrollTop = lt;
+  EI.save(); render(); const l2 = $('.list'); if (same && l2 && !PH()) l2.scrollTop = lt; returnTo();
 });
 
 /* ================= shell ================= */
@@ -82,20 +111,21 @@ function applyTheme() {
 }
 function go(cur) {   // the microphone never stays on when a page is left; same section (a word, a lesson or a story picked from the list): the list stays where it was
   if (HEAR.on) { HEAR.on = 0; try { HEAR.x.abort(); } catch (e) { /* already stopped */ } }
-  const same = S.cur && S.cur.v === cur.v, l0 = $('.list'), lt = l0 ? l0.scrollTop : 0;
+  leave(); const same = S.cur && S.cur.v === cur.v, l0 = $('.list'), lt = l0 ? l0.scrollTop : 0, L1 = cur.v === 'reading' && cur.rid && S.lessons[cur.rid];
+  if (L1 && L1.stage === 'read' && EI.lessonDone(cur.rid) && (L1.rp ? L1.rp[0] === 'film' || L1.rp[0] > EI.rById(cur.rid).S.length * .85 : L1.scroll)) fromTop(L1);   // read to the end before: start again at the top
   EI.audio.stop(); P.on = false; closeSheet(); keyCap = null; S.cur = cur; run = null; runs.clear(); viOpen = false; openVi = new Set();
-  EI.save(); render(); const m = $('#main'); if (m) m.scrollTop = 0; const l2 = $('.list'); if (same && l2) l2.scrollTop = lt; pushNav();
+  EI.save(); render(); const l2 = $('.list'); if (same && l2 && !(PH() && cur.v !== 'reading')) l2.scrollTop = lt; if (BACK) returnTo(); topPill(); pushNav();
 }
 function keep() { /* re-render without losing the scroll position (show/hide meaning, Known…) */
   const m = $('#main'), l = $('.list'), mt = m ? m.scrollTop : 0, lt = l ? l.scrollTop : 0;
-  render(); const m2 = $('#main'), l2 = $('.list'); if (m2) m2.scrollTop = mt; if (l2) l2.scrollTop = lt;
+  const was = waiting; render(); const m2 = $('#main'), l2 = $('.list'); if (m2 && !(was && openRead())) m2.scrollTop = mt; if (l2) l2.scrollTop = lt;   // was: only “Loading…” stood there, so 0 is not a place the reader chose
 }
 function render() {
   document.querySelectorAll('.qcard[data-q] [data-ans]').forEach(x => { const r = runs.get(x.closest('.qcard').dataset.q); if (r && !r.done && !x.disabled) r.val = x.value; });
   document.querySelectorAll('.qcard[data-q] [data-nt]').forEach(x => { const r = runs.get(x.closest('.qcard').dataset.q); if (r && !r.done) r.nt[+x.dataset.nt] = x.value; });
   document.querySelectorAll('.qcard[data-q] [data-cz]').forEach(x => { const r = runs.get(x.closest('.qcard').dataset.q); if (r && !r.done) r.fill[+x.dataset.cz] = x.value; });
   const c = S.cur, v = c.v;
-  applyTheme();
+  applyTheme(); document.documentElement.classList.remove('fsx');
   const sec = { review: 'today', mail: 'today', calls: c.from === 'vocab' ? 'vocab' : 'today', known: 'vocab', learned: 'vocab', scan: 'vocab', listen: 'reading', desk: 'today', back: 'progress', themes: 'vocab', sounds: 'vocab', mix: 'vocab', nums: 'vocab', sents: 'vocab', frames: 'vocab', book: 'progress', mini: 'reading', fam: 'vocab', roots: 'vocab', verbs: 'grammar', forms: 'grammar' }[v] || v;
   const noList = (v === 'grammar' && !c.gid) || ['today', 'verbs', 'forms', 'frames', 'book', 'mini', 'review', 'scan', 'listen', 'progress', 'desk', 'back', 'themes', 'sounds', 'mix', 'fam', 'roots', 'nums', 'sents', 'mail', 'calls', 'learned', 'known', 'settings'].includes(v) || (v === 'reading' && !c.rid);
   const detail = !((v === 'vocab' && !c.w) || (v === 'reading' && !c.rid));
@@ -105,7 +135,7 @@ function render() {
   const listH = noList ? '' : soft(listHTML), mainH = soft(mainHTML);
   $('#app').innerHTML =
     '<div class="shell s-' + sec + (noList ? ' no-list' : '') + (detail ? ' detail' : '') + (focus ? ' focus' : '') + '">' +
-    '<header class="topbar">' + (canBack ? '<button class="btn ghost small" data-a="back">' + (['reading', 'vocab', 'grammar'].includes(v) ? 'List' : 'Back') + '</button>' : '') +
+    '<header class="topbar">' + (canBack ? '<button class="btn ghost small" data-a="back">' + (!c.ret && ['reading', 'vocab', 'grammar'].includes(v) ? 'List' : 'Back') + '</button>' : '') +
       '<div class="brand">English <span>Improve</span></div>' + navHTML() +
       '<button class="btn icon ghost" data-a="search" aria-label="Search">' + ic('search') + '</button><button class="btn icon ghost" data-a="go" data-v="settings" aria-label="Settings">' + ic('gear') + '</button>' +
       '<button class="btn icon ghost" data-a="go" data-v="info" aria-label="Info">' + ic('info') + '</button><span class="ver" title="Version of the app">' + EI.VERSION + '</span></header>' +
@@ -114,32 +144,37 @@ function render() {
       '<div class="grow"></div>' +
       '<button class="nav' + (v === 'settings' ? ' on' : '') + '" data-a="go" data-v="settings">' + ic('gear') + 'Settings</button>' +
       '<button class="nav' + (v === 'info' ? ' on' : '') + '" data-a="go" data-v="info">' + ic('info') + 'Info<span class="ver">' + EI.VERSION + '</span></button></nav>' +
-    '<div class="list"' + (!detail && !noList && matchMedia('(max-width:820px)').matches ? ' role="main"' : ' role="complementary"') + ' aria-label="List">' + (noList ? '' : (detail ? '' : '<h1 class="vh">Vocabulary</h1>') + '<div class="lbar desk-only">' + navHTML() + '</div>' + listH) + '</div>' +
+    '<div class="list"' + (!detail && !noList && PH() ? ' role="main"' : ' role="complementary"') + ' aria-label="List">' + (noList ? '' : (detail ? '' : '<h1 class="vh">Vocabulary</h1>') + '<div class="lbar desk-only">' + navHTML() + '</div>' + listH) + '</div>' +
     '<main class="main" id="main">' + (noList ? '<div class="lbar mbar desk-only">' + navHTML() + '</div>' : '') + mainH + '</main>' +
     '<nav class="tabs" aria-label="Main menu">' + NAV.map(([k, t]) => '<button class="tab' + (sec === k ? ' on' : '') + '" data-a="go" data-v="' + k + '">' + ic(k) + t + '</button>').join('') + '</nav></div>';
-  if (wait) { if (!partErr) partOf(wait).then(() => { if (S.cur === c) keep(); }, () => { partErr = true; if (S.cur === c) keep(); }); return; }
+  waiting = !!wait; if (wait) { if (!partErr) partOf(wait).then(() => { if (S.cur === c) keep(); }, () => { partErr = true; if (S.cur === c) keep(); }); return; }
   partErr = false; const L = v === 'reading' && c.rid && S.lessons[c.rid];
   if (v === 'reading' && !c.rid) afterLib();
-  if (L && L.stage === 'read') { const m = $('#main'); filmIn(); if (L.scroll) m.scrollTop = L.scroll; m.onscroll = () => { L.scroll = m.scrollTop; paintRead(); }; paintRead(); paintPlayer(); const pl = $('.player'); if (pl) m.style.setProperty('--plh', (pl.offsetHeight + 8) + 'px'); if (sh) drawSheet(); }
+  if (L && L.stage === 'read') { const m = $('#main'); filmIn(); toPlace(L, m); let n = 0, t1 = 0; holding = L.rp ? m : null;
+    const free = () => { if (holding === m) holding = null; }, again = () => { if (holding !== m || !m.isConnected) return; if (P.on || ++n > 9) { free(); return; } toPlace(L, m); setTimeout(again, 300); }; if (L.rp) setTimeout(again, 80);   // letters, pictures and the film arrive late and push the text: the sentence is held until the reader touches the page
+    ['pointerdown', 'touchstart', 'wheel'].forEach(x => m.addEventListener(x, free, { passive: true }));
+    m.onscroll = () => { paintRead(); if (holding === m) return; clearTimeout(t1); t1 = setTimeout(() => { if (m.isConnected) { savePlace(); EI.save(); } }, 300); }; paintRead(); paintPlayer(); const pl = $('.player'); if (pl) m.style.setProperty('--plh', (pl.offsetHeight + 8) + 'px'); if (sh) drawSheet(); }
   const er = $('.tmb .on'); if (er) er.parentNode.scrollLeft = er.offsetLeft - er.parentNode.offsetLeft - er.parentNode.clientWidth / 2 + 20;
   if (v === 'listen') paintListen(); if (v === 'mini') paintMini();
   if (v === 'today') { paintOff(); if (EI.acct.on()) paintBoard(); } if (v === 'settings') paintVoices();
   const tb = $('.ltabs'), to = $('.ltabs .on'); if (tb && to && to.offsetLeft + to.offsetWidth > tb.offsetLeft + tb.clientWidth) tb.scrollLeft = to.offsetLeft - tb.offsetLeft - 40;
-  const inp = $('#ans'); if (inp && !inp.disabled && !matchMedia('(max-width:820px)').matches) inp.focus();
+  const inp = $('#ans'); if (inp && !inp.disabled && !PH()) inp.focus();
 }
 A.again = () => { partErr = false; render(); };
+const INFOJ = [['i-how', 'How to use'], ['i-srs', 'How review works'], ['i-data', 'Data sources'], ['i-src', 'Sources for each story'], ['i-audio', 'Audio']];
 function listHTML() {
   const v = S.cur.v;
   if (v === 'vocab') return lVocab();
   if (v === 'grammar') return lGrammar();
   if (v === 'reading') return lReading();
   const jump = (id, t) => '<button class="li" data-a="jump" data-id="' + id + '"><span class="t">' + t + '</span></button>';
-  if (v === 'info') return [['i-how', 'How to use'], ['i-srs', 'How review works'], ['i-data', 'Data sources'], ['i-src', 'Sources for each story'], ['i-audio', 'Audio']].map(x => jump(x[0], x[1])).join('');
+  if (v === 'info') return INFOJ.map(x => jump(x[0], x[1])).join('');
   return '';
 }
 const VTOOLS = [['learned', 'My words', '×5, next: Friday', 'Từ đang học: gặp mấy lần, nhớ được chưa, lần ôn sau là khi nào'], ['known', 'Known words', '<s>again</s> ✓', 'Các từ bạn đã bấm Known, xem lại hoặc đưa về lịch ôn'],
   ['sounds', 'Sounds', 'side / site', 'Âm người Việt hay sai, nghe từng cặp từ'], ['themes', 'Picture dictionary', '<img src="img/w/1f527.svg" alt=""><img src="img/w/1f3e0.svg" alt=""><img src="img/w/1f34e.svg" alt="">', 'Từ có hình, xếp theo chủ đề'], ['mix', 'Mix-ups', 'say, tell, speak', 'Những nhóm từ hay dùng nhầm'], ['roots', 'Word roots', 're + <mark>port</mark>', 'Tách từ dài thành gốc và tiền tố, để nhớ lâu hơn'], ['fam', 'Word families', 'measure, measurement', 'Danh từ, động từ, tính từ của một từ và chỗ đứng trong câu'],
   [':ssq', 'Real sentences', 'depend <mark>on</mark>', 'Tìm câu thật bằng tiếng Anh hoặc tiếng Việt'], ['frames', 'Sentence frames', 'It took … to …', 'Khung câu hay dùng, để viết câu của bạn'], ['nums', 'Numbers', '25 ± 0.05', 'Đọc và nghe số, ngày, dung sai'], [':calls', 'Practice a call', '“Could you say that again?”', 'Nghe người kia nói rồi tự trả lời']];
+const vtoolsH = () => '<div class="tools2">' + VTOOLS.map(x => '<button data-a="' + (x[0][0] === ':' ? x[0].slice(1) + '" data-from="vocab"' : 'go" data-v="' + x[0] + '"') + '><span class="tsm">' + x[2] + '</span><b>' + x[1] + '</b><span class="vi">' + x[3] + '</span></button>').join('') + '</div><div class="dash">' + wordsHTML() + '</div>';
 function mainHTML() {
   const c = S.cur;
   switch (c.v) {
@@ -158,7 +193,7 @@ function mainHTML() {
     case 'sents': return vSents();
     case 'mail': return vMail();
     case 'back': return EI.rById(c.rid) ? vBack() : vDesk();
-    case 'vocab': return c.w && EI.W[c.w] ? vWord(EI.W[c.w]) : wide('<div class="ph"><h1>Vocabulary</h1><p class="vi">Chọn một từ ở cột bên trái để xem chi tiết, hoặc mở một công cụ dưới đây.</p></div><div class="tools2">' + VTOOLS.map(x => '<button data-a="' + (x[0][0] === ':' ? x[0].slice(1) + '" data-from="vocab"' : 'go" data-v="' + x[0] + '"') + '><span class="tsm">' + x[2] + '</span><b>' + x[1] + '</b><span class="vi">' + x[3] + '</span></button>').join('') + '</div><div class="dash">' + wordsHTML() + '</div>');
+    case 'vocab': return c.w && EI.W[c.w] ? vWord(EI.W[c.w]) : PH() ? '' : wide('<div class="ph"><h1>Vocabulary</h1><p class="vi">Chọn một từ ở cột bên trái để xem chi tiết, hoặc mở một công cụ dưới đây.</p></div>' + vtoolsH());   // a phone shows them in the list column: lVocab
     case 'scan': return vScan();
     case 'listen': return vListen();
     case 'grammar': return c.gid && EI.gById(c.gid) ? vGram(EI.gById(c.gid)) : vGramHome();
@@ -274,7 +309,7 @@ A.voiceDel = async () => { await caches.delete(VOICES); paintVoices(); };
 A.start = () => { const ls = EI.plan().lesson; if (ls) openLesson(ls); };
 A.startLesson = A.start;
 A.review = () => { const p = EI.plan(); if (p.rev.length) go({ v: 'review', q: p.rev, i: 0 }); };
-function openLesson(ls) { if (ls.kind === 'reading') { const r = EI.rById(ls.id), L = S.lessons[r.id]; if (ls.again && L) { L.stage = 'read'; L.scroll = 0; } go({ v: 'reading', level: r.level, rid: r.id }); } else go({ v: 'grammar', gid: ls.id }); }
+function openLesson(ls) { if (ls.kind === 'reading') { const r = EI.rById(ls.id), L = S.lessons[r.id]; if (ls.again && L) { L.stage = 'read'; fromTop(L); } go({ v: 'reading', level: r.level, rid: r.id }); } else go({ v: 'grammar', gid: ls.id }); }
 
 /* ================= item runner (shared by story practice, grammar, review) ================= */
 function startItem(it, ctx, sig) {
@@ -709,12 +744,13 @@ function vFilter() {
   return Object.values(EI.W).filter(e => e.level === lv && (!q || (vi ? fold(e.vi).includes(q) : e.w.includes(q))) && (st === 'all' || EI.status(e.w) === st)).sort((a, b) => a.w.localeCompare(b.w));
 }
 function lVocab() {
-  const c = S.cur, vi = c.sl === 'vi'; lastLv = c.lv || 'A2';
+  const c = S.cur, vi = c.sl === 'vi', vt = !PH() || (c.q || '').trim() ? 'words' : S.settings.vt || 'tools'; lastLv = c.lv || 'A2';
   return '<div class="rowg" style="flex-wrap:nowrap"><input type="search" id="vq" style="flex:1;min-width:0" placeholder="' + (vi ? 'Gõ nghĩa tiếng Việt, vd: ky su' : 'Search a word') + '" aria-label="Search" value="' + esc(c.q || '') + '">' +
     '<select id="vsl" style="width:auto" aria-label="Search language"><option value="en"' + (vi ? '' : ' selected') + '>English</option><option value="vi"' + (vi ? ' selected' : '') + '>Tiếng Việt</option></select></div>' +
-    '<div class="rowg vlinks"><button class="btn" data-a="go" data-v="learned">My words</button><button class="btn" data-a="go" data-v="known">Known words</button><button class="btn" data-a="go" data-v="sounds">Sounds</button><button class="btn" data-a="go" data-v="themes">Picture dictionary</button><button class="btn" data-a="go" data-v="mix">Mix-ups</button><button class="btn" data-a="go" data-v="roots">Word roots</button><button class="btn" data-a="go" data-v="fam">Word families</button><button class="btn" data-a="ssq">Real sentences</button><button class="btn" data-a="go" data-v="frames">Sentence frames</button><button class="btn" data-a="go" data-v="nums">Numbers</button><button class="btn" data-a="calls" data-from="vocab">Practice a call</button></div><div class="rowg">' + LV.filter(l => EI.R.some(r => r.level === l)).map(l => '<button class="chip' + ((c.lv || 'A2') === l ? ' on' : '') + '" data-a="vlevel" data-l="' + l + '">' + lvName(l) + '</button>').join('') + '</div>' +
+    (PH() ? '<div class="vseg" role="tablist"><button role="tab" data-a="vTab" data-t="tools" class="' + (vt === 'tools' ? 'on' : '') + '" aria-selected="' + (vt === 'tools') + '">Tools</button><button role="tab" data-a="vTab" data-t="words" class="' + (vt === 'words' ? 'on' : '') + '" aria-selected="' + (vt === 'words') + '">Word list</button></div>' : '') +
+    '<div class="vbody" data-vt="' + vt + '">' + (PH() && !c.w ? '<div class="vtl">' + vtoolsH() + '</div>' : '') + '<div class="vwords"><div class="rowg">' + LV.filter(l => EI.R.some(r => r.level === l)).map(l => '<button class="chip' + ((c.lv || 'A2') === l ? ' on' : '') + '" data-a="vlevel" data-l="' + l + '">' + lvName(l) + '</button>').join('') + '</div>' +
     '<select id="vst" aria-label="Filter by memory state">' + ['all', 'New', 'Learning', 'Familiar', 'Strong', 'Mastered', 'Known', 'looked'].map(s => '<option value="' + s + '"' + ((c.st || 'all') === s ? ' selected' : '') + '>' + (s === 'all' ? 'All states' : s === 'looked' ? 'Looked up' : s) + '</option>').join('') + '</select>' +
-    '<button class="btn" data-a="go" data-v="scan">Quick scan</button><div id="vrows">' + vRows() + '</div>';
+    '<button class="btn" data-a="go" data-v="scan">Quick scan</button><div id="vrows">' + vRows() + '</div></div></div>';
 }
 function vRows() {
   const c = S.cur, all = vFilter(), per = c.per || 20, pages = Math.max(1, Math.ceil(all.length / per)), pg = Math.min(pages, Math.max(1, c.pg || 1));
@@ -724,6 +760,10 @@ function vRows() {
     return '<p class="vi">Các từ bạn đã mở nghĩa khi đọc, từ mọi cấp. Chúng tự vào lịch ôn. Từ nào nhớ chắc rồi thì mở từ đó và bấm Known.</p><div class="vtools"><span class="small muted">' + xs.length + ' words</span></div>' + (xs.length ? xs.map(x => { const op = vmOpen.has(x.w || x.k); return '<div class="wrow' + (x.w && c.w === x.w ? ' on' : '') + '"><button class="wmain" data-a="' + (x.w ? 'word' : 'openR') + '" ' + (x.w ? 'data-w="' + esc(x.w) + '"' : 'data-id="' + esc(x.rid) + '"') + '><i class="st ' + x.st + '"></i><b class="ww">' + esc(x.en) + '</b>' + (op ? '<span class="wm">' + esc(x.vi) + '</span>' : '') + '</button><button class="btn icon ghost wsay weye' + (op ? ' on' : '') + '" data-a="vEye" data-w="' + esc(x.w || x.k) + '" aria-pressed="' + op + '" aria-label="' + (op ? 'Hide' : 'Show') + ' the meaning of ' + esc(x.en) + '">' + ic(op ? 'eyeoff' : 'eye') + '</button><button class="btn icon ghost wsay" data-a="say" data-t="' + esc(x.en) + '" aria-label="Hear ' + esc(x.en) + '">' + ic('phones') + '</button></div>'; }).join('') : '<p class="vi">Chưa có từ nào. Khi đọc, bấm một từ rồi bấm Show meaning.</p>');
   }
   const viQ = c.sl === 'vi' && (c.q || '').trim();   // searching by Vietnamese: the meaning is what matched, so it shows on every row
+  if (!all.length && (c.q || '').trim()) {
+    const lv = c.lv || 'A2', els = LV.filter(l => l !== lv).map(l => { S.cur = Object.assign({}, c, { lv: l }); const xs = vFilter(); S.cur = c; return xs; }).flat().slice(0, 30);
+    return '<p class="vi">Không có ở ' + lv + (els.length ? '. Có ở cấp khác:' : ' và các cấp khác.') + '</p>' + els.map(e => '<div class="wrow"><button class="wmain" data-a="sGo" data-k="w" data-id="' + esc(e.w) + '"><i class="st ' + EI.status(e.w) + '"></i><b class="ww">' + esc(e.hw) + '</b><span class="wm">' + lvTab(e.level) + ' ' + esc(e.vi) + '</span></button></div>').join('');
+  }
   return '<div class="vtools"><span class="small muted">' + all.length + ' words</span></div>' +
     all.slice((pg - 1) * per, pg * per).map(e => { const op = viQ || vmOpen.has(e.w);   // the eye on each row opens that word’s meaning on the same line
       return '<div class="wrow' + (c.w === e.w ? ' on' : '') + '"><button class="wmain" data-a="word" data-w="' + esc(e.w) + '"><i class="st ' + EI.status(e.w) + '"></i><b class="ww">' + esc(e.hw) + '</b>' + (op ? '<span class="wm"><i>' + esc(e.pos) + '</i> ' + esc(e.vi) + '</span>' : '') + '</button>' +
@@ -731,9 +771,12 @@ function vRows() {
         '<button class="btn icon ghost wsay" data-a="say" data-t="' + esc(e.hw) + '" aria-label="Hear ' + esc(e.hw) + '">' + ic('phones') + '</button></div>'; }).join('') +
     '<div class="pager">Page <input type="number" id="vpg" min="1" max="' + pages + '" value="' + pg + '" aria-label="Page number"> of ' + pages + ' · <select id="vper" aria-label="Words per page">' + [20, 50, 100].map(n => '<option' + (per === n ? ' selected' : '') + '>' + n + '</option>').join('') + '</select> per page</div>';
 }
+A.vTab = d => { S.settings.vt = d.t; if (d.t === 'tools') S.cur.q = ''; EI.save(); render(); };
 A.vlevel = d => { S.cur.lv = lastLv = d.l; S.cur.pg = 1; EI.save(); render(); };
 A.vEye = d => { if (vmOpen.has(d.w)) vmOpen.delete(d.w); else vmOpen.add(d.w); $('#vrows').innerHTML = vRows(); };
-A.word = d => go(Object.assign({}, S.cur, { v: 'vocab', w: d.w }));
+const retOf = () => { const c = Object.assign({}, S.cur); delete c.ret; return c; };   // a word or a grammar point opened from another page: Back returns there
+A.word = d => go(S.cur.v === 'vocab' ? (c => { delete c.ret; return c; })(Object.assign({}, S.cur, { w: d.w })) : { v: 'vocab', lv: EI.W[d.w].level, per: 20, pg: 1, w: d.w, ret: retOf() });
+A.wStep = d => { const c = S.cur, xs = vFilter(), i = xs.findIndex(e => e.w === c.w) + +d.d; if (!xs[i]) return; EI.audio.stop(); viOpen = false; c.w = xs[i].w; c.pg = Math.floor(i / (c.per || 20)) + 1; EI.save(); render(); $('#main').scrollTop = 0; try { history.replaceState({ ei: snap(), i: NAVI }, ''); } catch (e) { /* ignore */ } };
 // the word in sentences of stories the learner has finished: one per story, the latest story first
 function metIn(e, not) {
   const out = [], seen = new Set();
@@ -752,7 +795,7 @@ function vWord(e) {
   const sos = ['th', 'dh', 'start-cluster', 'end-cluster', 'dark-l', 'voiced', 'sh', 'ch', 'ae', 'ee', 'final-s', 'rl'].map(EI.soundOf).filter(x => x && x.re.test(e.ipa)).slice(0, 3);
   const mx = EI.mixFor(e.hw); if (mx.length) h += '<div class="rowg"><span class="small muted">Easy to mix up:</span>' + mx.map(g => '<button class="chip" data-a="mix" data-g="' + g.id + '">' + esc(g.title) + '</button>').join('') + '</div>';
   if (sos.length) h += '<div class="rowg"><span class="small muted">Watch these sounds:</span>' + sos.map(x => '<button class="chip" data-a="sound" data-s="' + x.id + '">' + esc(x.vi) + '</button>').join('') + '</div>';
-  h += '<div class="rowg"><button class="btn" data-a="wReview" data-w="' + esc(e.w) + '">Review</button><button class="btn" data-a="ssq" data-q="' + esc(e.hw) + '">More sentences</button><button class="btn' + (st === 'Known' ? ' on' : '') + '" data-a="wKnown" data-w="' + esc(e.w) + '">' + (st === 'Known' ? 'Known ✓ (tap to undo)' : 'Known') + '</button></div>' +
+  h += '<div class="rowg"><button class="btn desk-only" data-a="wReview" data-w="' + esc(e.w) + '">Review</button><button class="btn" data-a="ssq" data-q="' + esc(e.hw) + '">More sentences</button><button class="btn desk-only' + (st === 'Known' ? ' on' : '') + '" data-a="wKnown" data-w="' + esc(e.w) + '">' + (st === 'Known' ? 'Known ✓ (tap to undo)' : 'Known') + '</button></div>' +
     '<p class="vi">Review: đưa từ vào hàng ôn ngay hôm nay. Known: bỏ từ khỏi hàng ôn.</p>';
   const met = metIn(e), rest = e.rids.filter(id => !EI.lessonDone(id));
   const h1 = h; h = '<section class="card"><h3>In stories</h3>' + (met.length ? '<p class="vi">Bạn đã gặp từ này trong ' + met.length + ' chuyện:</p>' + met.slice(0, 6).map(m => '<div class="met"><a href="#" class="small" data-a="openR" data-id="' + m.r.id + '">' + esc(m.r.title) + '</a>' + metQ(m, viOpen) + '</div>').join('') : e.rids.length ? '' : '<p class="vi">Chưa có bài đọc nào dùng từ này.</p>') +
@@ -761,7 +804,8 @@ function vWord(e) {
   if (r && r.s === 'srs') h += '<dl class="kv"><dt>State</dt><dd>' + st + (r.lap >= 3 ? ' · <b>hard word</b>' : '') + '</dd><dt>Next review</dt><dd>' + (r.due <= EI.today() ? 'due now' : EI.fmtDay(r.due) + ' (in ' + (r.due - EI.today()) + ' days)') + '</dd><dt>Misses</dt><dd>' + r.lap + '</dd><dt>Met again in other stories</dt><dd>' + (r.enc || 0) + '</dd></dl>' +
     (r.h.length ? '<p class="small muted">History</p>' + r.h.slice().reverse().map(x => '<p class="small num">' + EI.fmtDay(x[0]) + ' · ' + ({ A: 'story sentence', B: 'new sentence', C: 'listening', D: 'meaning in context', E: 'own sentence', seen: 'met in a story', L: 'learned in a story', G: 'grammar' }[x[1]] || x[1]) + ' · ' + ({ ok: 'remembered', hint: 'with help', bad: 'missed' }[x[2]]) + '</p>').join('') : '<p class="vi">Chưa ôn lần nào.</p>');
   else h += '<p class="vi">' + (st === 'Known' ? 'Bạn đã đánh dấu Known, từ này không nằm trong hàng ôn.' : 'Từ này chưa vào hàng ôn. Nó sẽ vào khi bạn học xong một bài đọc có nó, hoặc khi bạn bấm Review.') + '</p>';
-  return wide(duo(h1, h + '</section>'), 'wordp');
+  const ls = PH() && !S.cur.ret ? vFilter() : [], at = ls.findIndex(x => x.w === e.w), stp = (d, t, i) => at < 0 ? '' : '<button class="btn icon" data-a="wStep" data-d="' + d + '"' + (ls[at + d] ? '' : ' disabled') + ' aria-label="' + t + '">' + ic(i) + '</button>';
+  return wide(duo(h1, h + '</section>'), 'wordp') + '<div class="wbar">' + stp(-1, 'Previous word in the list', 'back') + '<button class="btn" data-a="wReview" data-w="' + esc(e.w) + '">Review</button><button class="btn' + (st === 'Known' ? ' on' : '') + '" data-a="wKnown" data-w="' + esc(e.w) + '">' + (st === 'Known' ? 'Known ✓' : 'Known') + '</button>' + stp(1, 'Next word in the list', 'fwd') + '</div>';
 }
 A.showVi = () => { viOpen = !viOpen; keep(); };
 A.say = d => EI.audio.say(d.t);
@@ -785,7 +829,7 @@ function lGrammar() {
   }
   return h;
 }
-A.gram = d => go({ v: 'grammar', gid: d.id });
+A.gram = d => go(S.cur.v === 'grammar' ? { v: 'grammar', gid: d.id } : { v: 'grammar', gid: d.id, ret: retOf() });
 /* The Grammar page: a picture for each point, grouped by what it is for, with the learner's own progress on it */
 const GTH = [
   ['Now, and until now', 'Hiện tại và từ trước tới giờ', 'present-simple-vs-continuous present-perfect present-perfect-vs-past-simple present-perfect-continuous'],
@@ -1206,7 +1250,7 @@ function vLesson(r) {
   if (S.cur.tr && !L.tr) L.tr = S.cur.tr;   // the learner follows this trail: Today shows its next story
   if (L.q && (!L.sc || !L.res || L.qv !== 3 || L.q.some(x => typeof x === 'number'))) { newTest(r, L); if (L.stage === 'practice') L.pi = 0; }   // older test formats (before v0.10.5) start again in the new, shorter form   // progress saved by an older version (one question per page)
   const sKey = { predict: 'learn', learn: 'learn', drill: 'learn', read: 'read', gram: 'gram', practice: 'practice', write: 'practice', done: 'practice' }[L.stage];
-  let h = '<div class="ph"><p class="eyebrow meta">' + meta(lvTab(r.level), r.job ? 'At work' : '<span class="nop">Pass ' + r.pass + '</span>', EI.TOPICS[r.topic], esc(r.era)) + '</p><h1>' + esc(r.title) + '</h1>' +
+  let h = '<div class="ph' + (/^(learn|drill|practice|write)$/.test(L.stage) ? ' cph' : '') + '"><p class="eyebrow meta">' + meta(lvTab(r.level), r.job ? 'At work' : '<span class="nop">Pass ' + r.pass + '</span>', EI.TOPICS[r.topic], esc(r.era)) + '</p><h1>' + esc(r.title) + '</h1>' +
     '<div class="stages" role="tablist" aria-label="Lesson steps">' + STAGES.map(s => '<button role="tab" aria-selected="' + (s[0] === sKey) + '" class="' + (s[0] === sKey ? 'on' : '') + '" data-a="stage" data-s="' + s[0] + '">' + s[1] + '</button>').join('') + '</div></div>';
   const top = h, pic = heroHTML(r);
   if (L.stage === 'predict') {
@@ -1539,11 +1583,11 @@ A.lKnown = d => { const on = EI.status(d.w) !== 'Known', W = wsOf(); EI.setKnown
 A.unKnown = d => { if (EI.status(d.w) === 'Known') { if (S.cur.v === 'reading' && S.cur.rid && EI.isFocus(EI.rById(S.cur.rid), d.w)) A.lKnown(d); else { EI.setKnown(d.w, false); EI.save(); keep(); } } if (d.p) modal(peekH(EI.W[d.w])); else if (sh) drawSheet(); toast('“' + EI.hw(d.w) + '” is no longer marked as Known.'); };
 A.stage = d => {
   const r = EI.rById(S.cur.rid), L = S.lessons[r.id]; let s = d.s;
-  EI.audio.stop(); P.on = false; S.cur.focus = false; closeSheet();
-  if (s === 'read' && EI.oldTelling(r)) { L.told = r.told; L.scroll = 0; delete L.back; }   // now they know the new telling, too
+  leave(); EI.audio.stop(); P.on = false; S.cur.focus = false; closeSheet();
+  if (s === 'read' && EI.oldTelling(r)) { L.told = r.told; fromTop(L); delete L.back; }   // now they know the new telling, too
   if (s === 'practice') { s = L.pst || 'practice'; if (s === 'practice' && !L.q) newTest(r, L); }
   L.stage = s; if (s === 'practice' || s === 'write' || s === 'done') L.pst = s;
-  run = null; EI.save(); render(); if (!(s === 'read' && L.scroll)) $('#main').scrollTop = 0; pushNav();
+  run = null; EI.save(); render(); if (s !== 'read') $('#main').scrollTop = 0; topPill(); pushNav();
 };
 A.longTest = () => { const r = EI.rById(S.cur.rid), L = S.lessons[r.id]; newTest(r, L, true); L.stage = L.pst = 'practice'; run = null; EI.save(); render(); $('#main').scrollTop = 0; };
 A.retake = () => { const r = EI.rById(S.cur.rid), L = S.lessons[r.id]; newTest(r, L); L.stage = L.pst = 'practice'; run = null; EI.save(); render(); $('#main').scrollTop = 0; };
@@ -1552,13 +1596,15 @@ A.tGr = (d, el) => { S.cur.gr = !S.cur.gr; EI.save(); $('#reader').classList.tog
 A.tVeil = (d, el) => { S.cur.veil = !S.cur.veil; EI.save(); $('#reader').classList.toggle('veil', S.cur.veil); el.classList.toggle('on', S.cur.veil); if (S.cur.veil) toast('Text is hidden until you hear each sentence.'); };
 function paintRead() { const m = $('#main'), b = $('.rdbar i'), a = $('#reader'); if (!b || !a) return; const t = a.offsetTop, h = a.offsetHeight - m.clientHeight * 0.6; b.style.width = Math.max(0, Math.min(100, (m.scrollTop - t + 80) / Math.max(1, h) * 100)) + '%'; }
 const FS = [0.9, 1, 1.15, 1.3], PAPER = [['sepia', 'Paper'], ['light', 'White'], ['dark', 'Night'], ['system', 'Auto']], LH = [[1.55, 'Tight'], [1.75, 'Normal'], [2.05, 'Loose']];
-const typeH = () => { const st = S.settings, i = FS.indexOf(st.fs); return '<h2>Text and paper</h2><div class="rowg"><button class="btn" data-a="tySize" data-d="-1"' + (i <= 0 ? ' disabled' : '') + ' aria-label="Smaller text">A−</button><button class="btn" data-a="tySize" data-d="1"' + (i >= FS.length - 1 ? ' disabled' : '') + ' aria-label="Larger text">A+</button></div><div class="rowg">' + LH.map(x => '<button class="btn small' + ((st.lh || 1.75) === x[0] ? ' on' : '') + '" data-a="tyLh" data-v="' + x[0] + '">' + x[1] + '</button>').join('') + '</div><div class="papers">' + PAPER.map(x => '<button class="pp ' + x[0] + (st.theme === x[0] ? ' on' : '') + '" data-a="tyPaper" data-v="' + x[0] + '">' + x[1] + '</button>').join('') + '</div><p class="reader">She opened the letter and read it twice.</p><div><button class="btn primary" data-a="closeModal">Done</button></div>'; };
+const typeH = () => { const st = S.settings, i = FS.indexOf(st.fs); return '<h2>Text and paper</h2><div class="rowg"><button class="btn" data-a="tySize" data-d="-1"' + (i <= 0 ? ' disabled' : '') + ' aria-label="Smaller text">A−</button><button class="btn" data-a="tySize" data-d="1"' + (i >= FS.length - 1 ? ' disabled' : '') + ' aria-label="Larger text">A+</button></div><div class="rowg">' + LH.map(x => '<button class="btn small' + ((st.lh || 1.75) === x[0] ? ' on' : '') + '" data-a="tyLh" data-v="' + x[0] + '">' + x[1] + '</button>').join('') + '</div><div class="papers">' + PAPER.map(x => '<button class="pp ' + x[0] + (st.theme === x[0] ? ' on' : '') + '" data-a="tyPaper" data-v="' + x[0] + '">' + x[1] + '</button>').join('') + '</div><div class="rowg"><span class="small muted">Player: back / forward by</span>' + STEPS.map(x => '<button class="btn small' + (step() === x ? ' on' : '') + '" data-a="tyStep" data-v="' + x + '">' + x + ' s</button>').join('') + '</div><p class="reader">She opened the letter and read it twice.</p><div><button class="btn primary" data-a="closeModal">Done</button></div>'; };
 const tyShow = () => { EI.save(); applyTheme(); modal(typeH()); };
 A.tType = () => modal(typeH());
 A.tySize = d => { S.settings.fs = FS[Math.max(0, Math.min(FS.length - 1, (FS.indexOf(S.settings.fs) < 0 ? 1 : FS.indexOf(S.settings.fs)) + +d.d))]; tyShow(); };
 A.tyLh = d => { S.settings.lh = +d.v; tyShow(); };
+A.tyStep = d => { S.settings.seek = +d.v; EI.save(); const b = $('.player [data-a=pBack]'), f = $('.player [data-a=pFwd]'), q = $('#pstep'); if (b) b.textContent = '−' + d.v + 's'; if (f) f.textContent = '+' + d.v + 's'; if (q) q.value = d.v; modal(typeH()); };
 A.tyPaper = d => { S.settings.theme = d.v; tyShow(); };
 A.picBig = d => { const r = EI.rById(d.id); modal('<figure class="zoomed">' + big(r) + '</figure><p><b>' + esc(r.title) + '</b></p><div><button class="btn" data-a="closeModal">Close</button></div>'); $('#modal').firstElementChild.classList.add('zoomd'); };
+A.toTop = () => { holding = null; const m = $('#main'), b = $('#totop'); if (b) b.remove(); if (m) m.scrollTo({ top: 0, behavior: 'smooth' }); };
 A.tFocus = () => { const m = $('#main').scrollTop; S.cur.focus = !S.cur.focus; EI.save(); render(); $('#main').scrollTop = m; };
 const copyFix = (what, lv, t) => {
   const msg = 'Tôi đang học tiếng Anh, trình độ ' + lv + '. ' + what + '\nHãy: (1) chỉ ra từng lỗi, giải thích ngắn bằng tiếng Việt và đưa câu đúng; (2) viết lại cả đoạn cho tự nhiên nhưng vẫn dùng từ dễ; (3) nêu một lỗi tôi nên chú ý nhất.\n\nĐoạn của tôi:\n' + t;
@@ -1635,7 +1681,8 @@ function speakIdx(auto) {
   const seq = ++P.seq, start = P.start || 0; P.start = 0; paintPlayer();
   EI.audio.say(r.S[P.i].plain, { start, next: auto ? r.S.slice(P.i + 1, P.i + 4).map(o => o.plain) : null, onend: ok => { if (seq !== P.seq) return; if (ok && auto && P.on) { if (P.i + 1 < r.S.length) { P.i++; speakIdx(true); } else { P.on = false; paintPlayer(); rdMark(); } } else if (!ok) { P.on = false; paintPlayer(); } } });
 }
-A.pPlay = () => { if (!EI.audio.ok) { toast('This device has no speech voice.'); return; } const r = EI.rById(S.cur.rid); if (P.rid !== r.id) { P.rid = r.id; P.i = 0; } P.on = !P.on; if (P.on) speakIdx(true); else { P.start = EI.audio.pos() || 0; P.seq++; EI.audio.stop(); paintPlayer(); EI.save(); } };
+const seenFirst = () => { const m = $('#main'), a = $('#reader'); if (!m || !a) return 0; const t = m.getBoundingClientRect().top, q = a.getBoundingClientRect(); if (q.top > t || q.bottom < t + 80) return 0; const x = [...a.querySelectorAll('.sn')].find(x => x.getBoundingClientRect().top >= t - 4); return x ? +x.dataset.si : 0; };   // the first play of a story starts with the first whole sentence on the screen
+A.pPlay = () => { if (!EI.audio.ok) { toast('This device has no speech voice.'); return; } const r = EI.rById(S.cur.rid); if (P.rid !== r.id) { P.rid = r.id; P.i = seenFirst(); } P.on = !P.on; if (P.on) speakIdx(true); else { P.start = EI.audio.pos() || 0; P.seq++; EI.audio.stop(); paintPlayer(); EI.save(); } };
 A.pPrev = () => { P.i--; P.start = 0; speakIdx(P.on); };
 A.pNext = () => { P.i++; P.start = 0; speakIdx(P.on); };
 A.pAgain = () => { P.start = 0; speakIdx(P.on); };
@@ -1660,7 +1707,7 @@ function filmHTML(r) {
   return '<section class="filmc" id="film"><div class="fhd"><h2>Watch the story</h2><p class="vi">' + (EI.fullFilm(r.id) ? 'Phim vẽ kể đủ cả bài, từng câu một.' : 'Phim vẽ bản ngắn, kể bằng một phần các câu trong bài.') + ' Xem sau khi đọc, vì phim cho biết phần kết.</p></div>' +
     '<figure class="film' + (S.settings.fen === 0 ? ' noen' : '') + (S.settings.fvi === 0 ? ' novi' : '') + '" data-id="' + r.id + '"><div class="fpic" data-a="fPlay"><button class="fbig" data-a="fPlay" aria-label="Play the film">' + ic('play') + '</button></div><div class="fcap" lang="en"></div>' +
     '<div class="fctl">' + b('fPlay', 'play', 'Play or pause the film') + b('fPrev', 'prev', 'Previous sentence of the film') + b('fAgain', 'again', 'Hear this sentence of the film again') + b('fNext', 'next', 'Next sentence of the film') +
-    '<input type="range" class="fseek" min="0" max="1" step="0.1" value="0" aria-label="Position in the film"><span class="ftime num"></span>' + (document.fullscreenEnabled ? b('fFull', 'zoom', 'Full screen') : '') + '</div></figure>' +
+    '<input type="range" class="fseek" min="0" max="1" step="0.1" value="0" aria-label="Position in the film"><span class="ftime num"></span>' + b('fFull', 'zoom', 'Full screen') + '</div></figure>' +
     '<div class="rowg fset"><span class="small muted">Show:</span>' + tg('fen', 'English') + tg('fvi', 'Tiếng Việt') + tg('fsnd', 'Sound effects') + '</div><p class="vi small fnote"></p></section>';
 }
 let filmIO = null;
@@ -1672,7 +1719,9 @@ function filmIn() {   // the code of a film is loaded when its place comes near 
   if (typeof IntersectionObserver === 'undefined') { load(); return; }
   filmIO = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { filmIO.disconnect(); filmIO = null; load(); } }, { root: $('#main'), rootMargin: '900px' }); filmIO.observe(x);
 }
+let filmSee = null;   // on a phone the film’s own controls and the player of the story would lie on top of each other
 function filmMount(x, r) {
+  if (filmSee) filmSee.disconnect(); if (typeof IntersectionObserver !== 'undefined') { filmSee = new IntersectionObserver(es => { const m = $('#main'); if (m) m.classList.toggle('filmon', es[es.length - 1].intersectionRatio > .45); }, { root: $('#main'), threshold: [0, .3, .45, .6, 1] }); filmSee.observe(x); }
   EI.film.mount(x, r, { icon: ic, end: () => rdMark(1), before: () => { if (P.on) { P.on = false; P.seq++; paintPlayer(); } if (sh) closeSheet(); } });
   // all captions lie on top of each other, so the space under the picture always fits the longest one
   x.querySelector('.fcap').innerHTML = '<div class="fc on" data-k="-1"><p class="vi" lang="vi">Bấm vào một từ dưới hình: phim dừng lại và hiện nghĩa của từ đó.</p></div>' + EI.film.slots().map((s, k) => { const n = s.o.plain.length; let c = 0;
@@ -1681,7 +1730,8 @@ function filmMount(x, r) {
 }
 A.fPlay = () => { if (EI.film) EI.film.toggle(); };
 A.fPrev = () => { if (EI.film) EI.film.sentence(-1); }; A.fNext = () => { if (EI.film) EI.film.sentence(1); }; A.fAgain = () => { if (EI.film) EI.film.sentence(0); };
-A.fFull = () => { const x = $('.film'); if (document.fullscreenElement) document.exitFullscreen(); else if (x && x.requestFullscreen) x.requestFullscreen().catch(() => {}); };
+A.fFull = () => { const x = $('.film'); if (document.fullscreenElement) document.exitFullscreen(); else if (x && document.fullscreenEnabled && x.requestFullscreen) x.requestFullscreen().catch(() => {}); else if (x) fsx(!x.classList.contains('fsx')); };
+const fsx = on => { const x = $('.film'); document.documentElement.classList.toggle('fsx', !!(on && x)); if (x) x.classList.toggle('fsx', !!on); if (EI.film) EI.film.resize(); if (on && innerHeight > innerWidth) toast('Xoay ngang điện thoại để phim to hơn. Bấm lại nút này để thoát.'); };   // an iPhone has no full screen for a page: the film covers the window
 A.fSet = (d, e) => { const v = S.settings[d.k] === 0 ? 1 : 0; S.settings[d.k] = v; EI.save(); e.classList.toggle('on', !!v); e.setAttribute('aria-pressed', !!v); const x = $('.film'); if (d.k === 'fsnd') { if (EI.film) EI.film.sound(); } else if (x) x.classList.toggle(d.k === 'fen' ? 'noen' : 'novi', !v); };
 document.addEventListener('fullscreenchange', () => { if (EI.film) EI.film.resize(); });
 document.addEventListener('input', e => { if (e.target.classList && e.target.classList.contains('fseek') && EI.film) EI.film.seek(+e.target.value); });
@@ -1758,26 +1808,28 @@ A.spkGo = d => { spkLine(sh.lines, Math.max(0, Math.min(sh.lines.length - 1, sh.
 function drawSheet() {
   if (!sh) return;
   const { r, o, t } = sh; let h = '';
-  const close = '<div class="rowg"><span class="grow" style="flex:1"></span><button class="btn icon ghost" data-a="closeSheet" aria-label="Close">' + ic('x') + '</button></div>';
+  const xb = '<button class="btn icon ghost" data-a="closeSheet" aria-label="Close">' + ic('x') + '</button>', close = t ? '' : '<div class="rowg"><b>This sentence</b><span style="flex:1"></span>' + xb + '</div>';
   if (t) {
     const lem = t.lem || EI.lem1(t.t), e = lem && EI.W[lem], g0 = !t.tg && glossOf(r, t.t), gl = !e && (g0 || (EI.look(t.t) || {}).vi), ctx = e && g0, on = sh.viW;   // ctx: untagged word whose meaning in this story differs from the list entry (World’s Fair vs fair = công bằng)
     const alt = e && !t.tg && !ctx && (EI.look(t.t) || {}).alt, ph = EI.phraseAt(o, sh.j), mean = ctx || alt || (e ? e.vi : gl);   // alt: can = có thể, before the entry can = lon
-    h += '<div class="rowg shw"><span class="sw">' + esc(t.t) + '</span><button class="btn icon" data-a="say" data-t="' + esc(e ? e.hw : t.t) + '" aria-label="Hear the word">' + ic('phones') + '</button></div>' +
+    h += '<div class="rowg shw"><span class="sw">' + esc(t.t) + '</span>' + (e && !alt ? '<span class="ipa">' + esc(e.ipa) + '</span>' : '') + '<button class="btn icon" data-a="say" data-t="' + esc(e ? e.hw : t.t) + '" aria-label="Hear the word">' + ic('phones') + '</button><span style="flex:1"></span>' + xb + '</div>' +
       (mean ? viT(on, mean, 'shViW') : '<p class="vi">Chưa có mục cho từ này. Xem bản dịch cả câu bên dưới, hoặc mở từ điển.</p>');
     if (on && ctx) h += '<p class="small muted">Trên là nghĩa trong câu này. Nghĩa thường gặp của <b>' + esc(e.hw) + '</b>: ' + esc(e.vi) + '</p>';
     if (on && alt) h += '<p class="vi">Nghĩa khác, có trong bộ từ của web: ' + esc(e.vi) + ' <i>(' + esc(e.pos) + ')</i></p>';
     if (ph) h += '<div class="phb"><p><b>' + esc(ph.at.map((k, i) => (i && k - ph.at[i - 1] > 2 ? '… ' : '') + o.tk[k].t).join(' ')) + '</b> <span class="muted small">phrase in this sentence</span></p>' + (on ? '<p class="vibox">' + esc(ph.vi) + '</p>' : '') + '</div>';
-    if (e && !alt) h += '<p><span class="ipa">' + esc(e.ipa) + '</span></p>' + (e.hw !== t.t.toLowerCase() ? '<p class="small muted">form of <b>' + esc(e.hw) + '</b> · ' + esc(e.pos) + '</p>' : '<p class="small muted">' + esc(e.pos) + '</p>') + (ctx ? '' : picH(e)) + '<p class="def">' + esc(e.def) + '</p>' +
+    if (e && !alt) h += (e.hw !== t.t.toLowerCase() ? '<p class="small muted">form of <b>' + esc(e.hw) + '</b> · ' + esc(e.pos) + '</p>' : '<p class="small muted">' + esc(e.pos) + '</p>') + (ctx ? '' : picH(e)) + '<p class="def">' + esc(e.def) + '</p>' +
       (ctx ? '' : metSheet(e, r)) + (e.fam ? '<p class="small"><span class="muted">Word family:</span> ' + esc(e.fam) + '</p>' : '') + (x => x ? '<p class="small rtl">' + x + '</p>' : '')(rootLine(e.hw)) +
       (t.tg || ctx ? '' : '<p class="small muted">Nghĩa trong từ điển của từ này; trong câu có thể khác đôi chút — xem bản dịch câu.</p>');
     h += '<p class="small">' + cambA(e ? e.w : t.t) + (e ? ' · <a href="#" data-a="word" data-w="' + esc(e.w) + '">full entry</a>' : '') + '</p>';
     const mk = t.t.toLowerCase(), own = !e || ctx || alt, stt = own ? null : EI.status(e.w), W0 = own ? S.mine[mk] : S.words[e.w], kept = W0 && W0.lk ? ' · in “Looked up”' : '';   // opening the meaning keeps the word (A.shViW)
+    h += '<div class="shact">';
     if (stt === 'Known') h += '<p class="small muted"><i class="st Known"></i> Marked as Known' + kept + '</p><div><button class="btn small" data-a="unKnown" data-w="' + esc(e.w) + '">Ask me this word again</button></div>';
     else if (!own) h += stt === 'New' ? '<div><button class="btn" data-a="shAdd">' + ic('star') + 'Add to my review</button></div>' : '<div class="rowg"><span class="small muted"><i class="st ' + stt + '"></i> In your review plan' + kept + '</span><button class="btn ghost small" data-a="shKn" data-w="' + esc(e.w) + '">I know this word</button></div>';
     else h += W0 ? '<div class="rowg"><span class="small muted">In your review plan' + kept + '</span>' + '<button class="btn ghost small" data-a="shRm">Take it out</button>' + '</div>' : '<div><button class="btn" data-a="shAdd">' + ic('star') + 'Add to my review</button></div>';
+    h += '<button class="btn ghost small shmini" data-a="shSent">This sentence ↓</button></div>';
     if (t.g && EI.gById(t.g)) h += '<div><button class="btn" data-a="gram" data-id="' + t.g + '">Grammar here: ' + esc(EI.gById(t.g).title) + '</button></div>';
   }
-  const cut = h.length;
+  const cut = h.length; if (t) h += '<i id="shsent"></i>';
   const pcs = o.plain.split(' ').length >= 10 ? EI.pieces(o.plain) : [], inP = pcs.length > 1 && (sh.shadow || S.settings.pcs);   // the pieces a voice makes; always shown for speaking
   h += (inP ? '<p class="exq pcs">' + pcs.map(x => '<span>' + esc(x) + '</span>').join(' ') + '</p>' : S.settings.flow ? '' : '<p class="exq">' + esc(o.plain) + '</p>') + (sh.vi ? '<p class="viline">' + esc(o.vi) + '</p>' : '');
   if (S.settings.flow) h += '<div class="flb">' + flowHTML(o.plain) + '<ul class="vi">' + flowWhy(o.plain, 3) + '</ul></div>';
@@ -1794,15 +1846,18 @@ function drawSheet() {
     side.innerHTML = (cut ? '<section class="card sidecard">' + close + h.slice(0, cut) + '</section><section class="card sidecard">' : '<section class="card sidecard">' + close) + h.slice(cut) + '</section>';
     s.hidden = true; s.innerHTML = ''; return;
   }
-  s.innerHTML = '<div class="sheet' + (t ? ' wd' : '') + (s.innerHTML ? ' still' : '') + '" role="dialog" aria-label="Word and sentence">' + close + h + '</div>'; s.hidden = false;
+  const so = s.firstElementChild, st0 = so && so.scrollTop || 0;
+  s.innerHTML = '<div class="sheet' + (t ? ' wd' : '') + (s.innerHTML ? ' still' : '') + '" role="dialog" aria-label="Word and sentence">' + close + h + '</div>'; s.hidden = false; if (sh.shown === sh.o.i + '-' + sh.j) s.firstElementChild.scrollTop = st0; sh.shown = sh.o.i + '-' + sh.j;
 }
 A.camPop = d => { const u = camb(d.w), W = 520, H = Math.min(760, screen.availHeight - 60);
   const w = window.open(u, 'cambridge', 'popup=yes,width=' + W + ',height=' + H + ',left=' + Math.max(0, screen.availWidth - W - 40) + ',top=40');
   if (w) { try { w.opener = null; } catch (e) {} w.focus(); } else window.open(u, '_blank', 'noopener'); };
-window.addEventListener('resize', () => { if (sh) drawSheet(); });   // side panel <-> pop-up when the window changes size
+window.addEventListener('resize', () => { if (sh) drawSheet(); });
+matchMedia(PHQ).addEventListener && matchMedia(PHQ).addEventListener('change', () => { const a = document.activeElement; if (S && S.cur && !(a && /^(INPUT|TEXTAREA)$/.test(a.tagName))) { savePlace(); keep(); const L = openRead(); if (L) toPlace(L, $('#main')); } });   // turned on its side and back   // side panel <-> pop-up when the window changes size
 A.navBack = () => history.back();
 A.navFwd = () => history.forward();
 A.closeSheet = closeSheet;
+A.shSent = () => { const x = $('#shsent'), s = $('.sheet'); if (x && s) s.scrollTo({ top: x.offsetTop - s.offsetTop - 60, behavior: 'smooth' }); };
 A.shAdd = () => { const lem = sh.t.lem || EI.lem1(sh.t.t), e = lem && EI.W[lem], other = e && !sh.t.tg && (glossOf(sh.r, sh.t.t) || (EI.look(sh.t.t) || {}).alt); if (e && !other) EI.enroll(e.w, EI.today()); else { const k = EI.addMine(sh.r, sh.o.i, sh.j); if (other) S.mine[k].vi = other; } EI.save(); drawSheet(); toast('Added. You will meet this word again in your reviews, inside this sentence.'); };
 A.shRm = () => { delete S.mine[sh.t.t.toLowerCase()]; EI.save(); drawSheet(); };
 A.mineRm = d => { delete S.mine[d.k]; EI.save(); render(); };
@@ -1947,7 +2002,7 @@ const peekH = e => { const st = EI.status(e.w); return '<div class="rowg"><span 
   '<div class="rowg">' + (st === 'New' ? '<button class="btn" data-a="peekAdd" data-w="' + esc(e.w) + '">' + ic('star') + 'Add to my review</button>' : '<span class="small muted"><i class="st ' + st + '"></i> ' + st + '</span>' + (st === 'Known' ? '<button class="btn" data-a="unKnown" data-p="1" data-w="' + esc(e.w) + '">Undo Known</button>' : '')) + '<button class="btn ghost" data-a="peekFull" data-w="' + esc(e.w) + '">Full entry</button><button class="btn primary" data-a="closeModal">Close</button></div>'; };
 A.peek = d => { const e = EI.W[d.w]; modal(peekH(e)); $('#modal').firstElementChild.classList.add('peek'); if (EI.audio.ok) EI.audio.say(e.hw); };
 A.peekAdd = d => { EI.enroll(d.w, EI.today()); EI.save(); keep(); modal(peekH(EI.W[d.w])); };
-A.peekFull = d => { A.closeModal(); go({ v: 'vocab', lv: EI.W[d.w].level, per: 20, pg: 1, w: d.w }); };
+A.peekFull = d => { A.closeModal(); go({ v: 'vocab', lv: EI.W[d.w].level, per: 20, pg: 1, w: d.w, ret: retOf() }); };
 
 /* ================= sounds: pronunciation for Vietnamese learners ================= */
 const ipaMark = (ipa, re) => { if (!re) return esc(ipa); const m = ipa.match(re); return m ? esc(ipa.slice(0, m.index)) + '<b>' + esc(m[0].replace(/^\/ˈ?|\/$/g, '')) + '</b>' + esc(ipa.slice(m.index + m[0].length)) + (/\/$/.test(m[0]) ? '/' : '') : esc(ipa); };
@@ -2648,14 +2703,14 @@ A.resetDo = async () => { const ac = EI.acct.on() && EI.acct.who(); if (ac && !(
 /* ================= Info ================= */
 function vInfo() {
   const lv = Object.keys(EI.meta);
-  let h = '<div class="ph"><h1>Info</h1></div>';
+  let h = '<div class="ph"><h1>Info</h1></div><div class="ijump">' + INFOJ.map(x => '<button class="chip" data-a="jump" data-id="' + x[0] + '">' + x[1] + '</button>').join('') + '</div>';
   h += '<section class="plain" id="i-how"><h2>How to use</h2><ul class="steps vi"><li><b>Today</b>: bấm Start để vào chuyện của hôm nay, hoặc chọn chuyện khác. Thoát giữa chừng vẫn được lưu đúng bước; bài đang dở mà chưa muốn học tiếp thì bấm <b>Để sau</b>. Muốn đổi cấp của chuyện mỗi ngày (chỉ A2, A2 và B1 xen kẽ…): Settings → Study.</li><li>Một bài gồm bốn bước: <b>Learn words → Read &amp; listen → Grammar → Practice</b>. Bước nào cũng bỏ qua được: <b>đọc hết bài, nghe hết hoặc xem hết phim là từ của bài vào lịch ôn</b>, Grammar và Practice làm thêm nếu muốn. Trước khi đọc, web hỏi nhanh tối đa năm từ cũ có trong chuyện đó. Từ cũ còn đang ôn có gạch chấm dưới chân. Từ nào bạn mở nghĩa khi đọc thì tự được giữ ở Vocabulary → Looked up và được hỏi lại. Learn words ở cấp A2: chọn các từ đã biết, rồi học từ mới theo nhóm năm từ: nhìn, nghe, đặt vào câu, ghép từ; chỉ cần bấm, chưa phải gõ. Ở B1 và B2: nhìn, nghe rồi viết. Khi ôn, từ ở mọi cấp đều bắt đầu bằng bấm chọn, khoảng hai tuần sau mới gõ. Muốn gõ ngay từ đầu: Settings → Study.</li><li><b>Say it, see the text</b> (cuối Practice): bạn nói, trình duyệt gõ lại thành chữ, rồi kiểm tra được câu như bài viết. Có trên Chrome, Edge và Safari.</li><li>Mỗi chuyện có một bản kể trong nửa phút bằng tiếng Anh dễ: ở cuối Practice (See one way to tell it), trước bài B1 và B2, và trong <b>Reading → One-minute stories</b> để nghe lại các chuyện đã đọc.</li><li><b>Half-minute reads</b> (Reading, hoặc Today): lướt từng chuyện trong sáu câu dễ có tiếng đọc; chuyện nào hay thì mở đọc cả bài.</li><li><b>Reading</b>: Stories (tìm và lọc theo cấp, chủ đề, đã đọc hay chưa), Trails (' + EI.T.length + ' mạch chuyện, mỗi mạch quanh một câu hỏi; đọc ba chuyện thì câu hỏi mở ra để bạn viết câu trả lời) Map (chuyện xảy ra ở đâu) và Time (mọi chuyện theo thứ tự lịch sử).</li><li><b>Grammar</b>: mỗi chủ điểm có một hình; bốn chấm cho biết bạn đang ở đâu (đã gặp trong chuyện, đang luyện, đúng phần lớn, vững). <b>The verb machine</b> dựng câu đúng cho 35 động từ ở 12 thì, kèm trục thời gian; <b>Irregular verbs</b> xếp động từ bất quy tắc theo cách biến đổi. Khi đọc, bấm một câu rồi bật <b>Verbs</b> để biết từng động từ ở thì nào và vì sao.</li><li><b>Sentence frames</b> (trong Vocabulary): ' + EI.FR.reduce((n, g) => n + g.ls.length, 0) + ' khung câu hay dùng kèm câu thật; cuối mỗi bài, <b>Borrow a sentence from the story</b> đưa một khung của chính chuyện đó vào bài viết.</li><li><b>Search</b> (kính lúp, hoặc Ctrl K): tìm chuyện, từ và ngữ pháp bằng tiếng Anh hoặc tiếng Việt không dấu.</li><li>Khi đọc: bấm một từ để xem nghĩa và câu bạn đã gặp từ đó trong chuyện cũ; bấm một câu để nghe và xem bản dịch (câu dài: <b>In pieces</b> chia thành từng cụm); nút <b>Say six lines</b> cho bạn nói sáu câu ngắn của chuyện, thu giọng và so nhịp nói với mẫu; nút <b>Aa</b> đổi cỡ chữ, giãn dòng và màu giấy; bấm vào ảnh để phóng to.</li><li><b>How it sounds</b> (bấm một câu khi đọc): câu đó nghe ra sao khi nói liền, từ nào đọc nhẹ, từ nào dính vào nhau. Tám điểm giải thích kỹ nằm ở Vocabulary → <b>Sounds</b> → When words meet.</li><li><b>Practice có chấm điểm</b>; dùng gợi ý được nửa điểm. Sau đó kể lại chuyện theo sáu hình, bằng chữ hoặc bằng giọng nói, không chấm.</li><li><b>My words</b> (Vocabulary): bảng các từ đang học, mỗi từ đã gặp mấy lần, đúng bao nhiêu phần trăm, nhớ được mấy ngày, lần ôn sau là khi nào. <b>Known words</b>: bảng các từ bạn đã bấm Known, bấm Ask me again để ôn lại.</li><li><b>Chuyện ở chỗ làm</b>: 20 bài về nghề đo lường và giao tiếp nằm trong A2 và B1; lọc bằng <b>At work</b> trong Reading.</li><li><b>Read an email</b> (Today): dán email tiếng Anh nhận được để xem người ta nhờ gì, hạn chót khi nào, nghĩa từng từ; chọn câu trả lời mẫu rồi sửa ở Writing desk.</li><li><b>Practice a call</b> (Today hoặc Vocabulary): nghe người kia nói, tự nói câu trả lời, rồi xem câu trả lời hay; ' + EI.CL.length + ' cuộc gọi ở chỗ làm và ngoài đời. Cuối trang có <b>Lines for talking at work</b>: câu ngắn để nói khi họp, dời lịch, hỏi lại, bên máy đo, khi khách tới.</li><li><b>How do people say it?</b> (Vocabulary hoặc Writing desk): gõ tiếng Việt hoặc tiếng Anh để tìm câu trong mọi bài; không có câu khớp hẳn thì trang đưa ra những câu gần nhất.</li><li>Bấm một từ trong bài: nếu từ đó nằm trong một cụm (gave up, in front of) thì nghĩa của cả cụm hiện trước. <b>Words you looked up</b> ở cuối bài liệt kê các từ bạn đã bấm.</li><li><b>Check my text</b> có ở mọi chỗ viết và ở <b>Writing desk</b> (Today, hoặc Progress → My writing): tìm lỗi người Việt hay mắc và lỗi chính tả ngay trên máy; dán email công việc vào cũng được, chữ không gửi đi đâu và không lưu lại. <b>Practice it later</b> giữ riêng một câu đã sửa (nếu bạn bật đồng bộ thì câu ấy cũng được đồng bộ); hôm sau câu quay lại trong Review với chỗ từng sai để trống. <b>Write it back</b>: dịch ngược một đoạn đã học rồi so với câu gốc.</li><li><b>Vocabulary → Picture dictionary</b>: từ xếp theo chủ đề, có hình. <b>Word roots</b>: ' + EI.RT.length + ' gốc Latin, mỗi gốc một hình; đọc câu trước, rồi tách từ thành tiền tố và gốc (report = re- + port). <b>Word families</b>: các dạng của một từ (approve → approval) và chỗ đứng của từng dạng trong câu. <b>Sounds</b>: ' + EI.SO.length + ' điểm phát âm người Việt hay vướng, có cặp từ để nghe chỗ khác.</li><li><b>Progress</b>: Collection giữ sự thật chính của mỗi chuyện đã học, xếp theo thời gian.</li></ul></section>';
   h += '<section class="plain" id="i-srs"><h2>How review works</h2><p class="vi">Lịch ôn dựa trên năm kết quả nghiên cứu về trí nhớ:</p><ul class="steps vi"><li><b>Đường cong quên lãng</b> (Ebbinghaus, 1885): ta quên nhanh nhất trong khoảng một ngày đầu, nên lần ôn đầu đến ngay cuối buổi học và lần hai sau 1 ngày.</li><li><b>Hiệu ứng giãn cách</b> (Cepeda và cộng sự, 2006): ôn rải ra nhiều ngày nhớ lâu hơn ôn dồn một lúc.</li><li><b>Luyện truy xuất</b> (Roediger &amp; Karpicke, 2006): tự nhớ lại rồi mới xem đáp án hiệu quả hơn đọc lại, nên mọi lần ôn đều hỏi trước, cho đáp án sau.</li><li><b>Khó vừa phải</b> (Bjork, “desirable difficulties”): ôn đúng lúc sắp quên; dạng ôn khó dần.</li><li><b>Gặp lại trong nhiều ngữ cảnh</b> (nghiên cứu từ vựng của Nation, Webb): một từ cần được gặp nhiều lần ở các câu khác nhau, nên mỗi lần ôn dùng một câu khác.</li></ul>' +
     '<p class="vi"><b>Lịch:</b> cuối buổi học → 1 → 3 → 7 → 14 → 30 → 60 → 120 ngày. Nhớ đúng, không cần gợi ý: sang mốc kế. Đúng nhưng cần gợi ý: lặp lại mốc. Sai: về mốc 1 ngày và lần sau dùng câu khác. <b>Việc làm trong bài học cũng được tính:</b> từ mới làm đúng ngay lần đầu ở Learn words thì quay lại sau 1–3 ngày; ở Pass 2, viết đúng một từ cũ là một lần ôn; chỉ đọc gặp trong chuyện thì được ghi lại nhưng không thay cho một lần ôn; từ phải mở nghĩa thì ngày mai được hỏi. <b>Gõ một từ khác cùng nghĩa</b> (large thay vì huge) hoặc cùng gốc không bị tính là quên: bạn được thử lại. Khoảng cách được nhân hệ số riêng cho từng từ (từ khó ngắn hơn, từ dễ dài hơn và bỏ bớt hai mốc; mỗi lần sai rút ngắn 15%).</p>' +
     '<p class="vi"><b>Từ sai quay lại ngay cuối buổi ôn</b>, tới khi đúng một lần, và ngày mai vẫn được hỏi. Từ chưa nhớ đúng đủ ba ngày khác nhau được hỏi trước: nhớ đúng một lần ở ba buổi cách nhau giữ được nhiều hơn hẳn ba lần trong một buổi (Rawson &amp; Dunlosky, 2022). Từ lần gặp thứ hai, khung từ đóng lúc đầu để bạn tự nhớ trước. Từ nhớ chắc thì bấm <b>Easy</b>: khoảng một tháng nữa mới hỏi lại một lần. Progress → Words cho biết bạn nhớ được bao nhiêu sau mỗi khoảng nghỉ; khi đủ 40 câu trả lời, khoảng nghỉ đó tự dài ra hoặc ngắn lại theo bạn. Các từ đến hạn được hỏi theo trang, mỗi trang tối đa năm câu. <b>Từ A2, đi từng bước:</b> nhận ra nghĩa của từ trong câu → chọn từ cho câu → nghe câu rồi chọn từ → ghép từ từ các mảnh → sau khoảng hai tuần mới gõ, có sẵn chữ cái đầu. Sai ở bước nào thì lùi về bước dễ. Lý do: ở giai đoạn đầu, bắt viết từ mới có thể làm giảm việc ghi nhớ từ đó (Barcroft, 2007; một nghiên cứu làm lại không thấy hại, và khi có nhiều thời gian thì viết còn có lợi, nên ở đây việc gõ chỉ lùi lại chứ không bỏ), còn tự nhớ lại với gợi ý bớt dần thì giúp nhớ lâu cả khi kiểm tra thông thường không có tác dụng (Fiechter &amp; Benjamin, 2018, 2019). <b>Từ B1, B2, khó dần:</b> câu gốc trong bài với từ bị che → nghe câu, gõ từ → nhìn nghĩa tiếng Việt, gõ từ tiếng Anh → câu mới, gõ từ còn thiếu → tự viết một câu. Không lặp một dạng hai lần liên tiếp cho cùng một từ. Từ sai từ 3 lần trở lên được đánh dấu <b>từ khó</b> và đổi cách hỏi, kèm cụm từ đi kèm và ghi chú.</p>' +
     '<p class="vi"><b>Năm trạng thái:</b> New → Learning (mốc 0–1 ngày) → Familiar (3–7 ngày) → Strong (14–30 ngày) → Mastered (60–120 ngày). Gặp lại một từ đúng nghĩa trong bài đọc khác được ghi là một lần gặp lại nhẹ, không làm từ lên bậc.</p></section>';
   h += '<section class="plain" id="i-data"><h2>Data sources</h2>' + lv.map(l => '<p class="vi"><b>' + l + ':</b> ' + esc(EI.meta[l].note) + '</p>').join('') + '<p class="vi">Định nghĩa, ví dụ, cụm từ, nghĩa tiếng Việt, ghi chú và mức độ khó do Claude (AI của Anthropic) soạn mới cho ứng dụng này; không sao chép từ từ điển nào. <b>Mức độ khó là ước tính, chưa được kiểm chứng.</b> Bản dịch tiếng Việt của các câu trong bài đọc cũng do AI soạn và chưa qua người hiệu đính.</p><p class="vi"><b>Ảnh của bài đọc:</b> lấy từ Wikimedia Commons, chỉ dùng ảnh phạm vi công cộng hoặc giấy phép CC0, CC BY, CC BY-SA. Dưới mỗi ảnh có tên tác giả (nếu Commons ghi), giấy phép và liên kết tới trang của ảnh. Ảnh được thu nhỏ và đổi sang định dạng WebP, ngoài ra không sửa.</p><p class="vi"><b>Hình của từ:</b> do Claude ghép từ các biểu tượng Fluent Emoji (Microsoft, MIT), Noto Emoji (Google, Apache 2.0), Material Design Icons (Pictogrammers, Apache 2.0), Tabler Icons (MIT) và game-icons.net (CC BY 3.0); hình kỹ thuật được vẽ riêng cho trang này. Với từ trừu tượng, hình chỉ là gợi ý: nghĩa đúng nằm ở định nghĩa. <a href="img/w/LICENSES.txt" target="_blank" rel="noopener">Giấy phép đầy đủ</a></p><p><b>Font chữ:</b> Literata, Be Vietnam Pro và Inter (chỉ cho phiên âm), giấy phép SIL Open Font License.</p></section>';
-  h += '<section class="plain" id="i-src"><h2>Sources for each story</h2><p class="vi">Bài 1–26: chi tiết chính được đối chiếu với ít nhất hai nguồn. Từ bài 27: mỗi bài dựa trên ít nhất một nguồn đã đọc hoặc kiến thức phổ thông; phần ghi chú của từng bài nói rõ chi tiết nào lấy từ đâu. Bài có dòng “sources not opened yet” được viết khi chưa mở được nguồn và cần kiểm tra lại. Mọi bài đều được viết lại bằng lời mới.</p>' + EI.R.map(r => '<details class="card" data-src="' + r.id + '"><summary><b>' + esc(r.title) + '</b> <span class="small muted">' + lvName(r.level) + '</span></summary></details>').join('') + '</section>';
+  h += '<section class="plain" id="i-src"><h2>Sources for each story</h2><p class="vi">Bài 1–26: chi tiết chính được đối chiếu với ít nhất hai nguồn. Từ bài 27: mỗi bài dựa trên ít nhất một nguồn đã đọc hoặc kiến thức phổ thông; phần ghi chú của từng bài nói rõ chi tiết nào lấy từ đâu. Bài có dòng “sources not opened yet” được viết khi chưa mở được nguồn và cần kiểm tra lại. Mọi bài đều được viết lại bằng lời mới.</p>' + (PH() ? '<details class="srcs"><summary>' + EI.R.length + ' stories</summary>' : '') + EI.R.map(r => '<details class="card" data-src="' + r.id + '"><summary><b>' + esc(r.title) + '</b> <span class="small muted">' + lvName(r.level) + '</span></summary></details>').join('') + (PH() ? '</details>' : '') + '</section>';
   h += '<section class="plain" id="i-ver"><h2>Version ' + EI.VERSION + '</h2><p class="vi">' + ['A2', 'B1', 'B2'].map(l => l + ': ' + Object.values(EI.W).filter(w => w.level === l).length + ' từ, ' + EI.R.filter(r => r.level === l).length + ' chuyện').join(' · ') + ' · ' + EI.G.length + ' bài ngữ pháp.</p></section>';
   h += '<section class="plain" id="i-audio"><h2>Audio</h2><p class="vi">Nguồn âm thanh đang dùng trên máy này: <b>' + esc(EI.audio.label()) + '</b>.</p><ul class="steps vi"><li><b>Bài đọc và từ vựng:</b> giọng AI tạo sẵn bằng Kokoro-82M (giấy phép Apache-2.0), bốn giọng Mỹ: Heart, Bella (nữ), Michael, Fenrir (nam). Mỗi chuyện một giọng cố định; từ vựng và câu ví dụ dùng giọng Heart. Đây là giọng máy, không phải người thật. Ngắt dài hơn ở dấu phẩy và cuối câu để dễ nghe. Đổi sang giọng trình duyệt trong Settings → Audio.</li><li><b>Phát âm người thật:</b> âm thanh của Cambridge Dictionary có bản quyền và điều khoản không cho lưu bản sao, nên ứng dụng chỉ kèm liên kết mở đúng mục từ trên Cambridge.</li><li><b>Câu bạn tự viết, câu không có file:</b> dùng giọng máy en-US của trình duyệt; chất lượng phụ thuộc thiết bị.</li><li><b>Speak along:</b> bản thu giọng bạn chỉ nằm trong bộ nhớ của trang, mất khi đóng bảng; cần trình duyệt cho phép micro (trang chạy qua https hoặc localhost).</li></ul></section>';
   return wide(h, 'infop');
@@ -2682,6 +2737,7 @@ A.sGo = d => { A.closeModal(); if (d.k === 'r') A.openR({ id: d.id }); else if (
 const vLv = () => ((S.cur.v === 'vocab' || S.cur.v === 'scan') && S.cur.lv) || lastLv || 'A2';
 A.go = d => go(d.v === 'vocab' ? { v: 'vocab', lv: vLv(), per: 20, pg: 1 } : d.v === 'scan' ? { v: 'scan', lv: vLv() } : d.v === 'reading' ? { v: 'reading' } : { v: d.v });
 A.back = () => { const c = S.cur; if (c.v === 'vocab') go(Object.assign({}, c, { w: null })); else if (c.v === 'grammar') go({ v: 'grammar' }); else if (c.v === 'reading') c.tr && c.rid ? A.trail({ id: c.tr }) : c.tid ? A.libTab({ t: 'trails' }) : (go({ v: 'reading', tab: c.from || 'stories' }), ($('#main').scrollTop = libPos[c.from || 'stories'] || 0)); else if (c.v === 'listen' && c.tr) A.trail({ id: c.tr }); else if (c.v === 'sounds') go(c.s ? { v: 'sounds' } : { v: 'vocab', lv: vLv(), per: 20, pg: 1 }); else if (c.v === 'sents' && c.from) go(c.from); else if (c.v === 'mail') { if (mlX) { mlX = mlS = null; render(); $('#main').scrollTop = 0; } else go({ v: c.from === 'desk' ? 'desk' : 'today' }); } else if (c.v === 'desk' && c.from === 'mail') go({ v: 'mail' }); else if (c.v === 'learned' || c.v === 'known' || c.v === 'nums' || c.v === 'sents') go({ v: 'vocab', lv: vLv(), per: 20, pg: 1 }); else if (c.v === 'calls') { rec.url = null; if (rec.on && rec.mr) rec.mr.stop(); go(c.id ? { v: 'calls', from: c.from } : c.from === 'vocab' ? { v: 'vocab', lv: vLv(), per: 20, pg: 1 } : { v: 'today' }); } else if (c.v === 'roots') go(c.rid ? { v: 'reading', level: EI.rById(c.rid).level, rid: c.rid } : c.r || c.p || c.tb ? { v: 'roots' } : { v: 'vocab', lv: vLv(), per: 20, pg: 1 }); else if (c.v === 'fam') go(c.f ? { v: 'fam' } : { v: 'vocab', lv: vLv(), per: 20, pg: 1 }); else if (c.v === 'mix') go(c.g ? { v: 'mix' } : { v: 'vocab', lv: vLv(), per: 20, pg: 1 }); else if (c.v === 'themes') go(c.t ? { v: 'themes' } : { v: 'vocab', lv: vLv(), per: 20, pg: 1 }); else if (c.v === 'desk') go({ v: 'today' }); else if (c.v === 'back') go(c.from === 'reading' ? { v: 'reading', level: EI.rById(c.rid).level, rid: c.rid } : c.from === 'desk' ? { v: 'desk' } : { v: 'progress', tab: 'writing' }); else if (c.v === 'scan') go({ v: 'vocab', lv: vLv(), per: 20, pg: 1 }); else go({ v: 'today' }); };
+{ const up = A.back; A.back = () => { BACK = true; try { const c = S.cur; if (c.ret && ((c.v === 'vocab' && c.w) || (c.v === 'grammar' && c.gid))) go(c.ret); else up(); } finally { BACK = false; } }; }   // one step up, to the place on that page where it was left
 const runOf = el => { const qc = el.closest && el.closest('.qcard[data-q]'); return qc ? runs.get(qc.dataset.q) || null : null; };
 document.addEventListener('click', e => {
   if (lp.fired) { lp.fired = false; e.preventDefault(); return; }
@@ -2695,7 +2751,7 @@ document.addEventListener('click', e => {
     act(() => f(el.dataset, el)); return;
   }
   const tk = e.target.closest('.tk'), sn = e.target.closest('.sn');
-  if (sn && sn.closest('.film')) { EI.film.stop(); if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); }   // a tap on a word stops the film and shows the word
+  if (sn && sn.closest('.film')) { EI.film.stop(); if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); if (document.documentElement.classList.contains('fsx')) fsx(false); }   // a tap on a word stops the film and shows the word
   if (sn && sn.closest('#reader, .film')) openSheet(+sn.dataset.si, tk ? +tk.dataset.j : null);
 });
 // press and hold a sentence -> Vietnamese translation
@@ -2713,7 +2769,7 @@ document.addEventListener('input', e => {
   else if (t.id === 'ssq') { S.cur.q = t.value; sentN = 20; clearTimeout(ssT); ssT = setTimeout(() => ssPaint(true), 220); }
   else if (t.dataset.rv != null) { if (rvm) rvm.val[t.dataset.rv] = t.value; }
   else if (t.dataset.ws != null) { const W = wsOf(); if (W) (W.val || (W.val = {}))[t.dataset.ws] = t.value; }
-  else if (t.id === 'vq') { S.cur.q = t.value; S.cur.pg = 1; $('#vrows').innerHTML = vRows(); }
+  else if (t.id === 'vq') { S.cur.q = t.value; S.cur.pg = 1; $('#vrows').innerHTML = vRows(); if (t.value.trim()) { const b = $('.vbody'); if (b) b.dataset.vt = 'words'; document.querySelectorAll('.vseg button').forEach(x => x.classList.toggle('on', x.dataset.t === 'words')); } }
   else if (t.id === 'wr') { const L = S.lessons[S.cur.rid]; if (L) { L.text = t.value; EI.save(); } }
   else if (t.id === 'said') { const L = S.lessons[S.cur.rid]; if (L) { L.said = t.value; EI.save(); } }
   else if (t.id === 'ans' && run) run.val = t.value;

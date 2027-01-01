@@ -1842,3 +1842,17 @@ Chủ dự án: “Việc nghe mãi 1 giọng khá chán”, rồi “random b�
 - Sau khi đăng phải chạy “Fill the voice store (R2)”, đợi ít nhất mười phút vì Worker giữ danh sách cũ mười phút.
 - Kết quả: 20 máy làm xong 22.505 file trong khoảng một giờ. Độ to trung bình bốn giọng lệch nhau không quá 0,5 dB. Michael đọc chậm hơn nên phim ngắn `a2-p2-25` dài 158 giây; mức chặn của phim ngắn nới từ 150 lên 170 giây.
 - Kokoro không có điều khiển cảm xúc. Giọng diễn cảm (Gemini-TTS, có phí) chưa làm, chờ chủ dự án.
+
+## §206 · v1.25 · Rà soát thao tác trên điện thoại, 2027-01-01
+
+Chủ dự án: “phần từ vựng khi nhấn vào không thấy các khu vực function như máy tính. Bài đọc out ra thì lại lên trang đầu. Hãy rà soát lại.” Chụp 31 màn hình ở 390 px, đối chiếu từng nút với bản 1.440 px, thử cả điện thoại xoay ngang (844 × 340).
+
+- **Bài đọc về đầu trang, hai nguyên nhân**: (1) `go()` cuộn về 0 sau khi vẽ, và sự kiện cuộn đó ghi 0 đè lên chỗ đang đọc; (2) mở lại trang thì `keep()` trả về 0 của màn “Loading…”. Giờ chỗ đọc được lưu theo **câu** (`L.rp`), không theo pixel, và giữ nguyên câu đó cho tới khi người đọc chạm vào trang, vì ảnh và chữ tải muộn đẩy bài xuống. Lưu cả khi chuyển ứng dụng hoặc đóng trang. Chỗ đọc không tính là thay đổi khi đồng bộ (`EI.stamp`), để máy chỉ mở xem không thắng máy vừa học.
+- Mở lại bài đang dở hiện nút “↑ Start of the story” trong bảy giây. Bài đã đọc tới cuối thì mở từ đầu. Bấm Play lần đầu thì đọc từ câu đầu tiên trên màn hình.
+- **Các trang khác cũng nhớ chỗ** khi bấm Back hoặc List (danh sách từ trước đây về đầu).
+- **Vocabulary**: cột công cụ của máy tính bị ẩn trên điện thoại, chỉ còn một hàng nút vuốt ngang. Giờ có hai thẻ Tools và Word list; gõ ở ô tìm thì sang danh sách; từ không có ở cấp đang chọn thì tìm ở cấp khác. Trang của từ có thanh dưới: từ trước, Review, Known, từ sau.
+- **Bảng nghĩa khi bấm từ**: từ, phiên âm, loa, nút đóng trên một hàng; nút ôn từ luôn nhìn thấy; “This sentence ↓” tới phần câu. Cử chỉ quay lại đóng bảng trước, không thoát bài. Back từ “full entry” về đúng bài đọc.
+- **Điện thoại xoay ngang** dùng giao diện điện thoại (trước đây nhảy sang giao diện máy tính). Điều kiện: rộng tối đa 820 px, hoặc tối đa 960 px và cao tối đa 500 px; một chỗ trong `js/ui.js` (`PHQ`) và các `@media` trong `css/app.css` phải giống nhau.
+- **Phim**: thanh phát của bài ẩn đi khi phim đang ở trước mắt; iPhone không có toàn màn hình cho trang web nên nút Full screen cho phim phủ cả cửa sổ.
+- Nút bấm cao ít nhất 40 px; ô nhập chữ 16 px (nhỏ hơn thì iPhone tự phóng to); thanh phát gọn lại, bước lùi/tiến chọn trong Aa; tiêu đề thu gọn ở Learn words và Practice; Info có mục lục và gói danh sách nguồn (70 màn hình còn khoảng 10).
+- Chưa thử trên iPhone thật; kiểm thử chạy bằng Chromium giả lập điện thoại.

@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v1.23';
+EI.VERSION = 'v1.24';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -1415,7 +1415,7 @@ const A = EI.audio = { tts: typeof speechSynthesis !== 'undefined' && typeof Spe
 // EI.AUDIO_URL: the Worker in front of Cloudflare R2 (media/README.md); empty = the files published with the site.
 EI.AUDIO_URL = 'https://ei-voice.chanhoang226.workers.dev';
 A.base = () => { let u = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? '' : EI.AUDIO_URL; try { u = localStorage.getItem('ei.audioUrl') || u; } catch (e) { /* no storage */ } return u ? u.replace(/\/+$/, '') + '/' : ''; };   // ei.audioUrl: override for tests
-const VNAME = { h: 'Heart', b: 'Bella' };
+const VNAME = { h: 'Heart', b: 'Bella', m: 'Michael', f: 'Fenrir' };
 let anyOf = null, anyIs = false; const hasAny = o => o === anyOf ? anyIs : (anyOf = o, anyIs = Object.keys(o).length > 0);   // the list has more than 30,000 lines and this is asked for every sentence: count once
 A.rec = () => !EI.inlined && EI.S.settings.vsrc !== 'browser' && typeof fetch === 'function' && typeof Audio !== 'undefined' && !!EI.audioIndex && hasAny(EI.audioIndex);
 A.fileFor = text => { if (!A.rec()) return null; const k = EI.audioKey(String(text || '').trim()), v = EI.audioIndex[k]; if (!v) return null; const p = v.split(':'); return { url: 'audio/' + k + '.mp3?v=' + p[1], voice: p[0], dur: p[2] ? +p[2] / 10 : null }; };
@@ -1431,7 +1431,7 @@ A.voice = () => A.voices.find(v => v.name === EI.S.settings.voice) || A.voices.f
 A.label = text => {
   const f = text ? A.fileFor(text) : null;
   if (f) return 'AI voice (Kokoro · ' + VNAME[f.voice] + ')';
-  if (!text && A.rec()) return 'AI voice (Kokoro: Heart, Bella)' + (A.tts ? ' · browser voice for other text' : '');
+  if (!text && A.rec()) return 'AI voice (Kokoro: ' + Object.values(VNAME).join(', ') + ')' + (A.tts ? ' · browser voice for other text' : '');
   return !A.tts ? 'No speech voice on this device' : 'Machine voice (browser, en-US)' + (A.voice() ? ' · ' + A.voice().name : '');
 };
 let el = null, seq = 0, blobUrl = null;

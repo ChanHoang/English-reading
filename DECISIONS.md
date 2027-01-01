@@ -1828,3 +1828,16 @@ Phần sau của yêu cầu “làm phần 2 và 3” (§203).
 - Biểu đồ trong phim chỉ dùng số có trong bài. Chỗ bài không có số thì dùng thanh dài, thanh ngắn, không ghi số.
 - Tạp chí, nhãn hàng, quảng cáo trong phim là tên chung (*Fashion*, *BUY COLA!*).
 - Kiểm thử chặn: 60 phim đầu phải đủ mọi câu. Còn đợt 4 (`a2-p2-10` … `29`) và đợt 5 (`a2-p2-30` … `45`), chờ chủ dự án yêu cầu.
+
+## §205 · v1.24 · Mỗi chuyện một người kể, 2027-01-01
+
+Chủ dự án: “Việc nghe mãi 1 giọng khá chán”, rồi “random bằng các giọng được đánh giá cao (2 nam - 2 nữ) cho tất cả các bài hiện tại”. Thay quyết định 2026-11-14 (mọi bài giọng Heart).
+
+- **Bốn giọng**: Heart, Bella (nữ), Michael, Fenrir (nam), đều là giọng Mỹ. Nhóm làm Kokoro chấm A, A-, C+, C+; C+ là điểm cao nhất của giọng nam Mỹ (Puck cũng C+).
+- **Chia**: 433 chuyện, mỗi giọng 107–110 chuyện. Ngẫu nhiên nhưng cố định theo mã bài: cứ bốn bài liền nhau đủ bốn giọng, hai bài liền số không trùng giọng. Thêm bài mới không làm đổi giọng bài cũ. Phần kể lại và phim dùng đúng giọng của bài.
+- **Vẫn là Heart**: từ, câu ví dụ, câu hỏi, email, cuộc gọi, gốc từ.
+- **Cân độ to**: đo trên 14 câu, Fenrir to hơn Heart 3,7 dB và méo đỉnh, Bella to hơn 1,1 dB, Michael nhỏ hơn 0,5 dB. Mỗi giọng nhân một hệ số cố định (`GAIN`). Michael đọc chậm hơn Heart khoảng 9%.
+- **Chạy song song**: “Make audio” chia việc cho tối đa 20 máy (`--shard`), một máy ghép lại (`--merge`) và commit. 22.505 file phải làm lại.
+- Chuyện đã lưu offline: khi có mạng thì tải giọng mới; không mạng thì vẫn phát file cũ. File cũ chỉ bị xóa khi file mới đã lưu.
+- Sau khi đăng phải chạy “Fill the voice store (R2)”, đợi ít nhất mười phút vì Worker giữ danh sách cũ mười phút.
+- Kokoro không có điều khiển cảm xúc. Giọng diễn cảm (Gemini-TTS, có phí) chưa làm, chờ chủ dự án.

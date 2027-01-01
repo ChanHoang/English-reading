@@ -305,3 +305,4 @@ Số bài và số từ của các giai đoạn chưa làm là **ước tính** 
 - **v1.21** (2027-01-01): Word roots phủ xong bộ từ: thêm 128 gốc có trang riêng (tất cả 183) và sáu trang gom các gốc chỉ có một, hai từ; 1.861 trên 3.212 từ (58%) có cách ghép, nguồn gốc và hình; danh sách gốc xếp thành từng phần đóng mở (`DECISIONS.md` §202).
 - **v1.22** (2027-01-01): thêm hai mươi phim A2 (`a2-p1-23` … `a2-p1-42`) kể đủ cả bài, từng câu một; 40 trên 95 phim đã đủ (`DECISIONS.md` §203).
 - **v1.23** (2027-01-01): thêm hai mươi phim A2 (`a2-p1-44` … `54`, `a2-p2-01` … `09`) kể đủ cả bài; 60 trên 95 phim đã đủ (`DECISIONS.md` §204). Còn 35 phim, hai đợt.
+- **v1.24** (2027-01-01): mỗi chuyện một người kể: Heart, Bella (nữ), Michael, Fenrir (nam), chia ngẫu nhiên đều cho 433 chuyện; phim và phần kể lại theo giọng của bài; từ vựng giữ giọng Heart (`DECISIONS.md` §205).

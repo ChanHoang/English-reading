@@ -1,7 +1,7 @@
 name: Make audio
 
-# After new content reaches main, make the recorded AI voice (Kokoro-82M, voice af_heart) for every new sentence,
-# word and example, commit it to main, then publish the site again.
+# After new content reaches main, make the recorded AI voice (Kokoro-82M) for every new sentence, word and example, commit it to main,
+# then publish the site again. Much work is shared by up to 20 machines (one for every 250 files): 22,500 files take under an hour.
 # A push made with GITHUB_TOKEN does not start other workflows, so this job starts "Publish site" itself.
 
 on:
@@ -19,9 +19,14 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  audio:
+  plan:
+    name: Anything to make?
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    outputs:
+      count: ${{ steps.n.outputs.count }}
+      shards: ${{ steps.n.outputs.shards }}
+      of: ${{ steps.n.outputs.of }}
+      sha: ${{ steps.n.outputs.sha }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -29,39 +34,88 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - id: n
+        run: |
+          c=$(python3 tools/make-audio.py --count); of=$(( (c + 249) / 250 )); [ $of -gt 20 ] && of=20; [ $of -lt 1 ] && of=1
+          echo "$c files, $of machines"
+          { echo "count=$c"; echo "of=$of"; echo "shards=[$(seq -s, 0 $((of - 1)))]"; echo "sha=$(git rev-parse HEAD)"; } >> "$GITHUB_OUTPUT"
+
+  make:
+    name: Make part ${{ matrix.shard }}
+    needs: plan
+    if: needs.plan.outputs.count != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJSON(needs.plan.outputs.shards) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.plan.outputs.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Anything to make?
-        id: need
-        run: |
-          if python3 tools/make-audio.py --check; then echo "make=no" >> "$GITHUB_OUTPUT"; else echo "make=yes" >> "$GITHUB_OUTPUT"; fi
       - name: Kokoro model files (cached)
-        if: steps.need.outputs.make == 'yes'
         uses: actions/cache@v4
         with:
           path: tools/.kokoro
           key: kokoro-model-v1.0
       - name: Install
-        if: steps.need.outputs.make == 'yes'
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install kokoro-onnx==0.6.1 soundfile numpy
       - name: Make audio
-        if: steps.need.outputs.make == 'yes'
         run: |
-          python3 tools/make-audio.py
-          python3 tools/make-audio.py --check
+          python3 tools/make-audio.py --shard ${{ matrix.shard }}/${{ needs.plan.outputs.of }}
+          git ls-files -z -m -o --exclude-standard audio | tar -cf part-${{ matrix.shard }}.tar --null -T -
+          ls -l part-*.tar
+      - uses: actions/upload-artifact@v4
+        with:
+          name: voice-${{ matrix.shard }}
+          path: part-${{ matrix.shard }}.tar
+          compression-level: 0
+          retention-days: 3
+
+  commit:
+    name: Commit and publish
+    needs: [plan, make]
+    if: ${{ !cancelled() && needs.plan.result == 'success' && needs.plan.outputs.count != '0' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.plan.outputs.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: voice-*
+          path: parts
+          merge-multiple: true
+      - name: Join the parts
+        run: |
+          for f in parts/*.tar; do tar -xf "$f"; done; rm -rf parts
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          python3 tools/make-audio.py --merge
           node tools/check-content.js
       - name: Commit and publish
-        if: steps.need.outputs.make == 'yes'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config http.postBuffer 524288000
           git add audio
           if git diff --cached --quiet; then echo "no change"; exit 0; fi
-          git commit -m "Add recorded AI voice for new texts (Kokoro, Heart)"
-          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
+          git commit -q -m "Add recorded AI voice for new texts (Kokoro)"
+          ok=; for i in 1 2 3; do git fetch -q --depth=50 origin main && git rebase -q FETCH_HEAD && git push -q origin HEAD:main && ok=1 && break; sleep 5; done; [ -n "$ok" ]
           gh workflow run pages.yml --ref main
+      - name: Every file made?
+        run: python3 tools/make-audio.py --check

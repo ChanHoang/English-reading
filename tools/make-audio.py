@@ -6,10 +6,11 @@
   python3 tools/make-audio.py --only a2-p1-51  # one reading (or a word: --only word:airline)
   python3 tools/make-audio.py --check          # make nothing; exit 1 if a file is missing or out of date
   python3 tools/make-audio.py --limit 20       # stop after 20 new files (for a quick test)
+  python3 tools/make-audio.py --shard 0/20     # one of 20 processes or machines; --merge joins their parts afterwards
 
 Output: audio/<key>.mp3 (key = EI.audioKey(text), the same function the app uses), audio/index.js (loaded by the
 app: which texts have a file, and the voice), audio/manifest.json (build record: text and settings hash per file).
-Voices: af_heart (h) and af_bella (b), fixed per reading and per word entry (tools/audio-items.js).
+Voices: one narrator per story from Heart, Bella, Michael and Fenrir; Heart for everything else (tools/audio-items.js).
 Pauses: Kokoro has no SSML, so each sentence is cut at , ; : — and the pieces are joined with silence.
 """
 import argparse, hashlib, io, json, os, re, subprocess, sys, time, urllib.request
@@ -19,7 +20,8 @@ AUDIO = os.path.join(ROOT, 'audio')
 MODEL_DIR = os.path.join(ROOT, 'tools', '.kokoro')
 MODEL_URL = 'https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/'
 FILES = ['kokoro-v1.0.onnx', 'voices-v1.0.bin']
-VOICES = {'h': 'af_heart', 'b': 'af_bella'}
+VOICES = {'h': 'af_heart', 'b': 'af_bella', 'm': 'am_michael', 'f': 'am_fenrir'}
+GAIN = {'b': 0.88, 'm': 1.06, 'f': 0.65}   # as loud as Heart (measured on 14 sentences: Bella +1.1 dB, Michael -0.5, Fenrir +3.7 and clipping)
 SPEED = 1.0
 PAUSE_COMMA = 0.45     # after ,
 PAUSE_MID = 0.55       # after ; : —
@@ -159,7 +161,7 @@ def render(k, text, voice, original=None):
             a, sr = k.create(t, voice=VOICES[voice], speed=SPEED, lang='en-us')
         a = trim(np.asarray(a, dtype=np.float32), sr)
         parts += [a, np.zeros(int(pause * sr), dtype=np.float32)]
-    return np.concatenate([np.zeros(int(LEAD * sr), dtype=np.float32)] + parts), sr
+    return np.clip(np.concatenate([np.zeros(int(LEAD * sr), dtype=np.float32)] + parts) * GAIN.get(voice, 1), -1, 1), sr
 
 def to_mp3(a, sr, path):
     import soundfile as sf
@@ -181,14 +183,14 @@ def write_index(man, shard=None):
             v['d'] = mp3_len(os.path.join(AUDIO, k + '.mp3'))
     idx = {k: v['v'] + ':' + v['h'][:4] + (':' + str(round(v['d'] * 10)) if 'd' in v else '') for k, v in sorted(man.items())}
     with open(os.path.join(AUDIO, 'index.js'), 'w') as f:
-        f.write('// Made by tools/make-audio.py: texts with a recorded AI voice (Kokoro-82M). key = EI.audioKey(text); value = voice (h = af_heart, b = af_bella), version, length in tenths of a second, joined by colons.\n')
+        f.write('// Made by tools/make-audio.py: texts with a recorded AI voice (Kokoro-82M). key = EI.audioKey(text); value = voice (h = Heart, b = Bella, m = Michael, f = Fenrir), version, length in tenths of a second, joined by colons.\n')
         f.write('EI.audioIndex = ' + json.dumps(idx, separators=(',', ':')) + ';\n')
     with open(os.path.join(AUDIO, 'manifest.json'), 'w') as f:
         json.dump(man, f, ensure_ascii=False, indent=0, sort_keys=True)
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--only'); ap.add_argument('--check', action='store_true'); ap.add_argument('--limit', type=int, default=0); ap.add_argument('--index-only', action='store_true', help='only rebuild audio/index.js from what exists (keeps part files)'); ap.add_argument('--shard', help='k/n: make every n-th file, for running n processes at once')
+    ap.add_argument('--merge', action='store_true', help='join the parts of a --shard run and make nothing'); ap.add_argument('--count', action='store_true', help='print how many files have to be made or removed'); ap.add_argument('--only'); ap.add_argument('--check', action='store_true'); ap.add_argument('--limit', type=int, default=0); ap.add_argument('--index-only', action='store_true', help='only rebuild audio/index.js from what exists (keeps part files)'); ap.add_argument('--shard', help='k/n: make every n-th file, for running n processes at once')
     o = ap.parse_args()
     items = json.loads(subprocess.run(['node', os.path.join(ROOT, 'tools', 'audio-items.js')], capture_output=True, check=True, text=True).stdout)
     lex = json.load(open(os.path.join(ROOT, 'tools', 'audio-lexicon.json'))); rules, het = lex['rules'], lex.get('heteronyms', [])
@@ -201,12 +203,14 @@ def main():
     want = {}
     for it in items:
         sp = spoken(it['text'], rules, het, lex.get('phonemes', []), lex.get('words', {}), lex.get('names', {}))
-        want[it['key']] = dict(v=it['voice'], t=it['text'], s=sp, src=it['src'], h=hashlib.sha1((sp + '|' + it['voice'] + '|' + CFG).encode()).hexdigest()[:10])
+        want[it['key']] = dict(v=it['voice'], t=it['text'], s=sp, src=it['src'], h=hashlib.sha1((sp + '|' + it['voice'] + '|' + CFG + (f"|{GAIN[it['voice']]}" if it['voice'] in GAIN else '')).encode()).hexdigest()[:10])
     todo = [k for k, w in want.items() if man.get(k, {}).get('h') != w['h'] or not os.path.exists(os.path.join(AUDIO, k + '.mp3'))]
     stale = [k for k in man if k not in want]
+    if o.count:
+        print(len(todo) + len(stale)); return
     if o.only:
         todo = [k for k in todo if want[k]['src'].startswith(o.only.replace('word:', 'word ')) or (o.only.startswith('word:') and want[k]['src'] == 'example ' + o.only[5:])]
-    print(f'{len(want)} texts · {len(todo)} to make · {len(stale)} no longer used', flush=True)
+    print(f'{len(want)} texts · {len(todo)} to make · {len(stale)} no longer used', file=sys.stderr if o.count else sys.stdout, flush=True)
     if o.index_only:
         man = {k: v for k, v in man.items() if os.path.exists(os.path.join(AUDIO, k + '.mp3'))}
         write_index(man); print(f'index: {len(man)} files'); return
@@ -217,6 +221,8 @@ def main():
             try: os.remove(os.path.join(AUDIO, k + '.mp3'))
             except FileNotFoundError: pass
             man.pop(k)
+    if o.merge:
+        todo = []
     shard = None
     if o.shard:
         i, n = map(int, o.shard.split('/')); shard = i; todo = todo[i::n]

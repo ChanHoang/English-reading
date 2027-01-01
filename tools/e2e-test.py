@@ -638,6 +638,11 @@ with sync_playwright() as pw:
     ok('Audio: a reading sentence has a recorded file and an honest label', txt and au.evaluate("t => EI.audio.label(t)", txt).startswith('AI voice (Kokoro'), txt)
     au.evaluate("t => EI.audio.say(t)", txt); au.wait_for_timeout(800)
     ok('Audio: playing that sentence fetches its MP3 file', any('.mp3' in u for u in reqs), reqs[:3])
+    vs = au.evaluate("() => EI.R.map(r => [r.id, [...new Set(r.S.map(o => EI.audio.label(o.plain)))]])")
+    ok('Audio: every voice has a name in the label', not [v for v in vs if any('undefined' in x for x in v[1])], vs[:3])
+    ov = au.evaluate("""async () => { const c = await caches.open('ei-audio-v1'), t = EI.R[0].S[0].plain, u = EI.audio.fileFor(t).url, o = u.replace(/v=.*/, 'v=0000'), z = EI.audio.fileFor(EI.R[0].S[1].plain).url.replace(/v=.*/, 'v=0000');
+      for (const x of [u, o, z]) await c.put(x, new Response('x')); await EIui.A.oldVoices(); const r = [!!(await c.match(u)), !!(await c.match(o)), !!(await c.match(z))]; for (const x of [u, z]) await c.delete(x); return r; }""")
+    ok('Audio: an older file goes only when the new one is stored', ov == [True, False, True], ov)
     ok('Audio: text without a file falls back to the browser voice', au.evaluate("() => EI.audio.fileFor('A sentence that nobody recorded, written just now.') === null"))
     au.evaluate("() => { EI.S.settings.vsrc = 'browser'; }")
     ok('Audio: choosing “Browser voice” in Settings turns the files off', au.evaluate("t => EI.audio.fileFor(t) === null && EI.audio.label(t).startsWith('Machine voice') || EI.audio.label(t).startsWith('No speech')", txt))

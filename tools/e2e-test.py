@@ -136,7 +136,7 @@ with sync_playwright() as pw:
     # ---- Today: Start goes straight into a story
     ok('Today shows the story of the day, without a time estimate', 'min' not in p.inner_text('.today h1') and p.locator('[data-a=start]').count() == 1)
     dt = p.evaluate("() => new Date().toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' })")
-    ok('Paper is the look of a new device; an old default moves to it, a chosen look stays', p.evaluate("""() => { const K = 'ei.v1', keep = localStorage.getItem(K), S0 = EI.S, t = x => { localStorage.setItem(K, JSON.stringify({ v: 1, settings: x })); EI.load(); return EI.S.settings.theme; }; const r = [document.documentElement.dataset.theme, t({ theme: 'system' }), t({ theme: 'dark' }), t({ theme: 'system', paper: 1 })].join(); if (keep == null) localStorage.removeItem(K); else localStorage.setItem(K, keep); EI.S = S0; return r; }""") == 'sepia,sepia,dark,system')
+    ok('The CAD look is the look of a new device; the old defaults move to it, a chosen look stays', p.evaluate("""() => { const K = 'ei.v1', keep = localStorage.getItem(K), S0 = EI.S, t = x => { localStorage.setItem(K, JSON.stringify({ v: 1, settings: x })); EI.load(); return EI.S.settings.theme; }; const r = [document.documentElement.dataset.theme, t({ theme: 'system' }), t({ theme: 'dark' }), t({ theme: 'system', paper: 1 }), t({ theme: 'sepia', paper: 1 }), t({ theme: 'sepia', paper: 2 })].join(); if (keep == null) localStorage.removeItem(K); else localStorage.setItem(K, keep); EI.S = S0; return r; }""") == 'light,light,dark,system,light,sepia')
     ok('Today: the title and the date each appear once', p.inner_text('.shell').count(dt) == 1 and not [h for h in p.locator('h1, h2').all_inner_texts() if h.strip() == 'Today'], p.locator('h1, h2').all_inner_texts())
     ok('Back / forward arrows sit above the page, not in the menu', p.locator('.lbar [data-a=navBack]').is_visible() and p.locator('.rail [data-a=navBack]').count() == 0)
     shot(p, '01-today-desktop')
@@ -883,7 +883,7 @@ with sync_playwright() as pw:
     wd.keyboard.press('k'); ok('Reader: the chosen play key starts the story', wd.evaluate("() => window.__said.length") == 1)
     wd.select_option('#pstep', '30'); wd.keyboard.press('Shift+ArrowRight')
     ok('Reader: the forward key jumps ahead by the seconds chosen in the player', wd.evaluate("() => { const r = EI.rById('a2-p1-01'); const t = window.__said[window.__said.length - 1]; return r.S.findIndex(o => o.plain === t) > 0; }"))
-    ok('Player: the back / forward buttons show the chosen seconds', wd.inner_text('[data-a=pFwd]') == '+30s')
+    ok('Player: the back / forward buttons show the chosen seconds', wd.evaluate("() => document.querySelector('[data-a=pFwd]').textContent") == '30')
     wd.evaluate("() => { EI.audio.say = window.__say; EI.audio.stop(); }")
     shot(wd, '16-wide-reader-centered')
     ok('No JavaScript errors on the wide screen', not werr, werr[:3])

@@ -3,7 +3,7 @@
 'use strict';
 const EI = window.EI = { W: {}, R: [], G: [], files: [], meta: {}, XV: {}, PIC: {}, MS: {}, EM: {} };
 // version: v0.<roadmap stage>.<small fix> — see ROADMAP.md (stage 1 = A2 Pass 1)
-EI.VERSION = 'v1.25';
+EI.VERSION = 'v1.26';
 
 /* ---------- data registry (data files call these) ---------- */
 // Word table: one word per line, fields separated by "|":
@@ -262,7 +262,7 @@ const KEY = 'ei.v1';
 EI.TOPICS = { history: 'History', science: 'Science', engineering: 'Engineering & making', nature: 'Nature', body: 'Human body & health', space: 'Space', life: 'Everyday life', work: 'Work & money', travel: 'Places & travel', food: 'Food & cooking', culture: 'Arts & media', sport: 'Sport', language: 'Words & language' };
 EI.blank = () => ({
   v: 1, created: EI.today(), lastExport: null, lastKind: null,
-  settings: { theme: 'sepia', paper: 1, fs: 1, cap: 20, replayKey: 'Alt+R', keys: null, seek: 5, voice: '', vsrc: 'ai', rate: 1, hl: true,
+  settings: { theme: 'light', paper: 2, fs: 1, cap: 20, replayKey: 'Alt+R', keys: null, seek: 5, voice: '', vsrc: 'ai', rate: 1, hl: true,
     topics: { history: 2, science: 1, engineering: 1, nature: 1, body: 1, space: 1, life: 1, work: 1, travel: 1, food: 1, culture: 1, sport: 1, language: 1 } },
   words: {}, gq: {}, lessons: {}, gram: {}, days: {}, errors: [], facts: [], sentences: [], scanned: {}, scores: {}, mine: {}, gstat: {}, skip: {}, trail: {}, calls: {}, slips: {}, own: {}, roots: {},
   cur: { v: 'today' }
@@ -275,7 +275,7 @@ EI.load = () => {
   EI.S.settings = Object.assign(EI.blank().settings, (s && s.settings) || {});
   EI.S.settings.topics = Object.assign(EI.blank().settings.topics, (s && s.settings && s.settings.topics) || {});
   if (EI.S.settings.rate < 0.75) EI.S.settings.rate = 0.75;   // 0.5 is no longer offered
-  if (s && !(s.settings || {}).paper && EI.S.settings.theme === 'system') EI.S.settings.theme = 'sepia';   // v0.97: paper is the default; “Follow the device” was only the old default. Light and Dark were chosen, so they stay
+  const p0 = s && (s.settings || {}).paper; if (s && p0 !== 2 && (EI.S.settings.theme === 'sepia' || (!p0 && EI.S.settings.theme === 'system'))) EI.S.settings.theme = 'light'; EI.S.settings.paper = 2;   // v1.26: the CAD look is the default; Paper was only the old default. A chosen Dark or “Follow the device” stays, and so does Paper chosen from now on
   if (!EI.S.settings.keys) {   // keyboard shortcuts are chosen by the learner; the old fixed "hear again" key carries over
     const k = EI.S.settings.replayKey;
     EI.S.settings.keys = k === 'Alt+R' ? { again: { code: 'KeyR', alt: 1, label: 'Alt+R' } } : k === 'R' ? { again: { code: 'KeyR', label: 'R' } } : k === 'Space' ? { again: { code: 'Space', label: 'Space' } } : {};

@@ -1856,3 +1856,13 @@ Chủ dự án: “phần từ vựng khi nhấn vào không thấy các khu v�
 - **Phim**: thanh phát của bài ẩn đi khi phim đang ở trước mắt; iPhone không có toàn màn hình cho trang web nên nút Full screen cho phim phủ cả cửa sổ.
 - Nút bấm cao ít nhất 40 px; ô nhập chữ 16 px (nhỏ hơn thì iPhone tự phóng to); thanh phát gọn lại, bước lùi/tiến chọn trong Aa; tiêu đề thu gọn ở Learn words và Practice; Info có mục lục và gói danh sách nguồn (70 màn hình còn khoảng 10).
 - Chưa thử trên iPhone thật; kiểm thử chạy bằng Chromium giả lập điện thoại.
+
+## §207 · v1.26 · Màu theo phần mềm Siemens NX, nút lệnh bằng biểu tượng, 2027-01-01
+
+Chủ dự án: “Tôi muốn website phối màu như phần mềm NX của Siemens. Và thay 1 số thành icon.”
+
+- **Màu đo từ ảnh chụp NX** (repo công khai lumberjack1970/EasyWeightforNX, giao diện tối): nền `#323232`, hộp thoại `#464646`, thanh tiêu đề `#3296b9`, dòng đang chọn `#004d73`, ô đang làm việc `#fcaf05` chữ đen. Giao diện **Dark** dùng đúng các màu này. Giao diện **Light** suy ra từ cùng bộ màu, chưa đo được từ ảnh NX nền sáng.
+- Màu cam giữ hai nghĩa như vàng trước đây: đang ở đâu, và từ cần nhớ. Xanh cho tiêu đề mục và liên kết. Góc gần vuông. Một số màu làm đậm hoặc nhạt hơn để chữ đạt độ tương phản 4,5:1 (đã kiểm 31 trang, cả hai giao diện).
+- **Light là mặc định mới**, thay Paper. Ai đang ở Paper (mặc định cũ) được chuyển sang Light một lần (`settings.paper = 2`); Dark và Follow the device giữ nguyên; Paper vẫn chọn lại được.
+- **Nút kiểu ribbon** (`rib()` trong `js/ui.js`): biểu tượng ở trên, nhãn ngắn ở dưới, hai nét mang màu cam. Không bỏ nhãn, vì chủ dự án vừa nói không tìm thấy chức năng trên điện thoại. Dùng cho hàng công cụ của bài đọc và hàng công cụ của câu. Chỉ dùng biểu tượng không nhãn khi nghĩa đã quen: danh sách, quay lại, lùi/tiến n giây, đọc lại câu. Bốn bước của bài có biểu tượng thay số. Review, Known, More sentences có thêm biểu tượng.
+- Không dùng logo, tên hay biểu tượng của NX trong giao diện; mọi biểu tượng tự vẽ.

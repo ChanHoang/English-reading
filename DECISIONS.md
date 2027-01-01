@@ -1840,4 +1840,5 @@ Chủ dự án: “Việc nghe mãi 1 giọng khá chán”, rồi “random b�
 - **Chạy song song**: “Make audio” chia việc cho tối đa 20 máy (`--shard`), một máy ghép lại (`--merge`) và commit. 22.505 file phải làm lại.
 - Chuyện đã lưu offline: khi có mạng thì tải giọng mới; không mạng thì vẫn phát file cũ. File cũ chỉ bị xóa khi file mới đã lưu.
 - Sau khi đăng phải chạy “Fill the voice store (R2)”, đợi ít nhất mười phút vì Worker giữ danh sách cũ mười phút.
+- Kết quả: 20 máy làm xong 22.505 file trong khoảng một giờ. Độ to trung bình bốn giọng lệch nhau không quá 0,5 dB. Michael đọc chậm hơn nên phim ngắn `a2-p2-25` dài 158 giây; mức chặn của phim ngắn nới từ 150 lên 170 giây.
 - Kokoro không có điều khiển cảm xúc. Giọng diễn cảm (Gemini-TTS, có phí) chưa làm, chờ chủ dự án.
